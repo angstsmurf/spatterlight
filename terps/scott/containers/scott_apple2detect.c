@@ -131,6 +131,64 @@ static void InitA2DiskImage(uint8_t *data, size_t datasize, int isnib)
         InitDskImage(data, datasize);
 }
 
+/* What ReadApple2DOSFile() finds on a disk; any of it may be missing */
+typedef struct {
+    uint8_t *database;
+    size_t database_size;
+    uint8_t *inventory_image;
+    size_t inventory_image_size;
+    uint8_t *m2;
+    uint8_t *m3;
+    size_t m3_size;
+    uint8_t *closeups;
+} A2DosFiles;
+
+static void FreeA2DosFiles(A2DosFiles *files)
+{
+    free(files->database);
+    free(files->inventory_image);
+    free(files->m2);
+    free(files->m3);
+    free(files->closeups);
+    *files = (A2DosFiles){ 0 };
+}
+
+/* Read the files of the disk image, which must be set up, into files.
+   What this disk has replaces what files held; the rest is kept, so a
+   second disk can fill in what the first lacked. */
+static void ReadA2DosFiles(uint8_t *disk, size_t disksize, A2DosFiles *files)
+{
+    A2DosFiles found = { 0 };
+    found.database_size = disksize;
+    found.database = ReadApple2DOSFile(disk, &found.database_size,
+        &found.inventory_image, &found.inventory_image_size,
+        &found.m2, &found.m3, &found.m3_size, &found.closeups);
+
+    if (found.database) {
+        free(files->database);
+        files->database = found.database;
+        files->database_size = found.database_size;
+    }
+    if (found.inventory_image) {
+        free(files->inventory_image);
+        files->inventory_image = found.inventory_image;
+        files->inventory_image_size = found.inventory_image_size;
+    }
+    if (found.m2) {
+        free(files->m2);
+        files->m2 = found.m2;
+    }
+    if (found.m3) {
+        free(files->m3);
+        files->m3 = found.m3;
+        files->m3_size = found.m3_size;
+    }
+    if (found.closeups) {
+        free(files->closeups);
+        files->closeups = found.closeups;
+    }
+}
+
 /* The inventory image is stored as a room image with index 98 */
 static void SetA2InventoryImage(uint8_t *data, size_t datasize)
 {
@@ -161,24 +219,19 @@ static GameIDType LoadApple2Database(uint8_t *database, size_t length)
 static int ReloadDatabaseFromCompanion(uint8_t *companionfile, size_t companionsize, int isnib)
 {
     int ok = 1;
-    uint8_t *invimg = NULL, *m2 = NULL, *m3 = NULL, *closeups = NULL;
-    size_t invimgsiz, m3len = 0;
+    A2DosFiles files = { 0 };
 
     FreeDiskImage();
     InitA2DiskImage(companionfile, companionsize, isnib);
-    uint8_t *temp = ReadApple2DOSFile(companionfile, &companionsize, &invimg, &invimgsiz, &m2, &m3, &m3len, &closeups);
-    if (temp) {
+    ReadA2DosFiles(companionfile, companionsize, &files);
+    if (files.database) {
         /* LoadBinaryDatabase has freed the first database by now, so a
            failure here loses the game */
-        if (companionsize <= A2_DATABASE_OFFSET
-            || LoadBinaryDatabase(temp + A2_DATABASE_OFFSET, companionsize - A2_DATABASE_OFFSET, *Game, 0) == UNKNOWN_GAME)
+        if (files.database_size <= A2_DATABASE_OFFSET
+            || LoadBinaryDatabase(files.database + A2_DATABASE_OFFSET, files.database_size - A2_DATABASE_OFFSET, *Game, 0) == UNKNOWN_GAME)
             ok = 0;
-        free(temp);
     }
-    free(invimg);
-    free(m2);
-    free(m3);
-    free(closeups);
+    FreeA2DosFiles(&files);
     return ok;
 }
 
@@ -251,15 +304,14 @@ static void SetA2Closeups(const uint8_t *table)
    and its table of close-ups (Pirate Adventure has a database on both). */
 static uint8_t *ReadA2CloseupsFromCompanion(uint8_t *companionfile, size_t companionsize, int isnib)
 {
-    uint8_t *invimg = NULL, *m2 = NULL, *m3 = NULL, *closeups = NULL;
-    size_t invimgsiz, m3len = 0;
+    A2DosFiles files = { 0 };
 
     InitA2DiskImage(companionfile, companionsize, isnib);
-    free(ReadApple2DOSFile(companionfile, &companionsize, &invimg, &invimgsiz, &m2, &m3, &m3len, &closeups));
+    ReadA2DosFiles(companionfile, companionsize, &files);
     FreeDiskImage();
-    free(invimg);
-    free(m2);
-    free(m3);
+    uint8_t *closeups = files.closeups;
+    files.closeups = NULL;
+    FreeA2DosFiles(&files);
     return closeups;
 }
 
@@ -279,47 +331,46 @@ GameIDType DetectApple2(uint8_t **sf, size_t *extent)
         InitDskImage(*sf, *extent);
     }
 
-    uint8_t *invimg = NULL, *m2 = NULL, *m3 = NULL, *closeups = NULL;
-    size_t invimgsiz, m3len = 0;
+    A2DosFiles files = { 0 };
     int isnib;
 
     size_t companionsize;
     uint8_t *companionfile = GetApple2CompanionFile(&companionsize, &isnib);
 
-    /* ReadApple2DOSFile() replaces the size of the disk with that of the
-       database, and we need both. */
+    /* *extent becomes the size of the database, and we need the size of
+       the disk too. */
     size_t disksize = *extent;
-    size_t datasize = disksize;
-    uint8_t *datafile = ReadApple2DOSFile(*sf, &datasize, &invimg, &invimgsiz, &m2, &m3, &m3len, &closeups);
+    ReadA2DosFiles(*sf, disksize, &files);
 
-    if (!datafile && companionfile != NULL) {
+    if (!files.database && companionfile != NULL) {
         FreeDiskImage();
         InitA2DiskImage(companionfile, companionsize, isnib);
-        datasize = companionsize;
-        datafile = ReadApple2DOSFile(companionfile, &datasize, &invimg, &invimgsiz, &m2, &m3, &m3len, &closeups);
-        if (datafile)
+        ReadA2DosFiles(companionfile, companionsize, &files);
+        if (files.database)
             SwapWithCompanionFile(sf, &disksize, &companionfile, &companionsize);
     }
-    if (datafile)
-        *extent = datasize;
+    if (files.database)
+        *extent = files.database_size;
 
     FreeDiskImage();
 
-    if (invimg)
-        SetA2InventoryImage(invimg, invimgsiz);
-
-    if (m2) {
-        descrambletable = m2;
+    if (files.inventory_image) {
+        SetA2InventoryImage(files.inventory_image, files.inventory_image_size);
+        files.inventory_image = NULL;
     }
 
-    if (m3) {
-        ExtractDrawingDataFromBuffer(m3, m3len);
-        free(m3);
+    if (files.m2) {
+        descrambletable = files.m2;
+        files.m2 = NULL;
     }
 
+    if (files.m3)
+        ExtractDrawingDataFromBuffer(files.m3, files.m3_size);
+
+    uint8_t *datafile = files.database;
     if (!datafile) {
         free(companionfile);
-        free(closeups);
+        FreeA2DosFiles(&files);
         debug_print("Failed loading database\n");
         return UNKNOWN_GAME;
     }
@@ -329,7 +380,7 @@ GameIDType DetectApple2(uint8_t **sf, size_t *extent)
     size_t data_start = A2_DATABASE_OFFSET;
 
     if (*extent > MAX_LENGTH || *extent < data_start) {
-        free(datafile);
+        FreeA2DosFiles(&files);
         free(companionfile);
         return UNKNOWN_GAME;
     }
@@ -341,20 +392,19 @@ GameIDType DetectApple2(uint8_t **sf, size_t *extent)
     GameIDType result = LoadApple2Database(database, newlength);
 
     if (result != UNKNOWN_GAME) {
-        if (closeups == NULL && companionfile != NULL)
-            closeups = ReadA2CloseupsFromCompanion(companionfile, companionsize, isnib);
+        if (files.closeups == NULL && companionfile != NULL)
+            files.closeups = ReadA2CloseupsFromCompanion(companionfile, companionsize, isnib);
         if (!SetUpApple2Images(datafile, *extent, companionfile, companionsize, isnib, *sf, disksize))
             result = UNKNOWN_GAME;
-        else if (closeups) {
-            SetA2Closeups(closeups);
+        else if (files.closeups) {
+            SetA2Closeups(files.closeups);
             AddExtraCloseups(result);
         }
     } else {
         free(companionfile);
         debug_print("Failed loading database\n");
     }
-    free(closeups);
-    free(datafile);
+    FreeA2DosFiles(&files);
     free(database);
     return result;
 }
