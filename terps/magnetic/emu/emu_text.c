@@ -7,7 +7,7 @@
 #include "emu_internal.h"
 
 /* What char_out() and write_string() keep between calls. */
-static struct
+struct text_state
 {
 	type8 lastchar;	/* the last character written */
 	type8 big;	/* the next letter is a capital */
@@ -15,15 +15,18 @@ static struct
 	type8 pipe;	/* before version 3, '|' drops the next character */
 	type32 offset;	/* where an unfinished string goes on */
 	type8 mask;
-} text_state;
+};
+static struct text_state text_state;
 
 static const char undo_ok[] = "\n[Previous turn undone.]";
 static const char undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
 
-/* Forget the last character written, as for a new game. */
+/* Forget everything about the text written so far, as for a new game. */
 void char_out_reset(void)
 {
-	text_state.lastchar = 0;
+	static const struct text_state no_text;
+
+	text_state = no_text;
 }
 
 /* A character for the status line, or in later games for the name of
