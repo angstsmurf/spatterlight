@@ -34,7 +34,7 @@ winid_t statuswin = NULL;
  * therefore through opch32(), oneitem() and listat()) is collected into
  * cap.text instead of being sent to a window, ready to be laid out. A
  * graphics character is kept as CAP_GLYPH and its code, and a colour code in
- * cap.raw as CAP_ATTR and the attribute (see display.h). Such a description
+ * cap.raw as CAP_ATTR and the attribute (see screen.h). Such a description
  * is laid out on the Spectrum's 32 columns (The Boggit centres its lines with
  * spaces and PRINT-comma tabs and stacks glyphs into letters two rows tall),
  * so it is printed as that screen, from cap.raw. */

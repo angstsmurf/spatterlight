@@ -10,6 +10,7 @@
 void text_init(void);		/* choose the text decoder, after loading */
 void oneitem(ushort table, uchar n);	/* text n of a table */
 void sysmess_text(uchar);	/* a system message, as it is */
-void text_char(uchar);		/* one character, through the decoder */
+void text_char(uchar);		/* one character, through the decoder:
+				 * the top layer of output.h's four */
 
 #endif /* UNQUILL_TEXT_H */

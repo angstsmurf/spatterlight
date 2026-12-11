@@ -48,7 +48,7 @@ uchar c64_paper(void);
 void set_attr(uchar a);		/* PRINT goes on in colours `a` */
 uchar plain_attr(void);		/* the colours of text with no codes */
 void screen_flush(void);	/* a CPC screen waiting for its inks */
-void out_char(uchar c);		/* a byte of the game's text, to Glk */
+void out_char(uchar c);		/* to the window, never captured (output.h) */
 void out_string(const char *s);
 void opattr(uchar code, uchar value);	/* a PRINTed colour code */
 
@@ -64,7 +64,8 @@ typedef struct
     int fed;				/* whether a line feed ended it */
 } screen_row;
 
-/* The interpreter's own text, past the capture. */
+/* The interpreter's own text: captured with a description, but not
+ * through opch32(). output.h tells the four layers apart. */
 void put_ch(char);
 void put_line_break(void);
 void put_str(const char *);
