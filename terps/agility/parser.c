@@ -31,6 +31,7 @@
 
 #include "agility.h"
 #include "interp.h"
+#include "exec.h"
 #include "dutch.h"
 
 
@@ -297,9 +298,15 @@ static int id_verb(void)
 }
 
 
-#define compr_prep(w1,w2,r) {if (w1==input[ip] && w2==input[ip+1]) \
-			       {ip+=2;return r;}}
-#define cprep(c1,c2,r)  compr_prep(ext_code[c1],ext_code[c2],ext_code[r])
+/* Whether the words at ip are c1 c2; if so ip moves past them */
+static rbool match_two_words(wtype c1, wtype c2)
+{
+  if (ext_code[c1]==input[ip] && ext_code[c2]==input[ip+1]) {
+    ip+=2;
+    return 1;
+  }
+  return 0;
+}
 
 /* Eventually should add support for the handful of two word preps */
 /* (eg IN TO, OUT OF,...); otherwise, this is pretty trivial. */
@@ -318,8 +325,8 @@ static int parse_prep(void)
       return syntbl[userprep[j]];
     }
   }
-  cprep(win,wto,winto);
-  cprep(wout,wof,wfrom);
+  if (match_two_words(win,wto)) return ext_code[winto];
+  if (match_two_words(wout,wof)) return ext_code[wfrom];
   for(i=win;i<=wabout;i++)
     if (ext_code[i]==input[ip]) return input[ip++];
   return 0;
@@ -336,30 +343,29 @@ static int noun_syn(word w,int obj)
 /* obj is encoded as ususal. */
 {
   int i;
+  word name, adj;
+  rbool has_syns;
+  slist syns;
 
   if (w<=0) return SYN_NONE;
 
-  if (obj>=first_noun && obj<=maxnoun)
-    {
-      obj=obj-first_noun;
-      if (w==noun[obj].name) return SYN_NOUN;
-      if (noun[obj].has_syns) 
-	for(i=noun[obj].syns;syntbl[i]!=0;i++)
-	  if (w==syntbl[i]) return (PURE_SYN ? SYN_NOUN : SYN_SYNONYM);
-      if (w==noun[obj].adj) return SYN_ADJ;
-      return SYN_NONE;
-    }
-  if (obj>=first_creat && obj<=maxcreat)
-    {
-      obj=obj-first_creat;
-      if (w==creature[obj].name) return SYN_NOUN;
-      if (creature[obj].has_syns) 
-	for(i=creature[obj].syns;syntbl[i]!=0;i++)
-	  if (w==syntbl[i]) return (PURE_SYN ? SYN_NOUN : SYN_SYNONYM);
-      if (w==creature[obj].adj) return SYN_ADJ;
-      return SYN_NONE;
-    }
-  return SYN_NONE; /* If the object doesn't exist, can't have synonyms */
+  if (obj>=first_noun && obj<=maxnoun) {
+    obj=obj-first_noun;
+    name=noun[obj].name; adj=noun[obj].adj;
+    has_syns=noun[obj].has_syns; syns=noun[obj].syns;
+  } else if (obj>=first_creat && obj<=maxcreat) {
+    obj=obj-first_creat;
+    name=creature[obj].name; adj=creature[obj].adj;
+    has_syns=creature[obj].has_syns; syns=creature[obj].syns;
+  } else 
+    return SYN_NONE; /* If the object doesn't exist, can't have synonyms */
+
+  if (w==name) return SYN_NOUN;
+  if (has_syns) 
+    for(i=syns;syntbl[i]!=0;i++)
+      if (w==syntbl[i]) return (PURE_SYN ? SYN_NOUN : SYN_SYNONYM);
+  if (w==adj) return SYN_ADJ;
+  return SYN_NONE;
 }
 
 
@@ -539,25 +545,12 @@ static void update_rec_words(parse_rec *nrec, parse_rec *newobj)
 
 static rbool ident_objrec(parse_rec *p1, parse_rec *p2)
 {
-  word noun1,adj1, noun2, adj2;
-
   if (p1->obj==p2->obj) return 1;
   if (p1->obj<=0 || p2->obj<=0) return 0;
-  if (tnoun(p1->obj)) {
-    noun1=noun[p1->obj-first_noun].name;
-    adj1=noun[p1->obj-first_noun].adj;
-  } else if (tcreat(p1->obj)) {
-    noun1=creature[p1->obj-first_creat].name;
-    adj1=creature[p1->obj-first_creat].adj;
-  } else return 0;
-  if (tnoun(p2->obj)) {
-    noun2=noun[p2->obj-first_noun].name;
-    adj2=noun[p2->obj-first_noun].adj;
-  } else if (tcreat(p2->obj)) {
-    noun2=creature[p2->obj-first_creat].name;
-    adj2=creature[p2->obj-first_creat].adj;
-  } else return 0;
-  return (noun1==noun2 && adj1==adj2);
+  if (!tnoun(p1->obj) && !tcreat(p1->obj)) return 0;
+  if (!tnoun(p2->obj) && !tcreat(p2->obj)) return 0;
+  return (it_name(p1->obj)==it_name(p2->obj) 
+	  && it_adj(p1->obj)==it_adj(p2->obj));
 }
 
 /*-------------------------------------------------------------------*/
@@ -878,9 +871,6 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
  went ok. Return -2 if we eliminate everything */
 /* *tn_ofs* contains the offset where truenoun is supposed to be used */
 
-#define list (*ilist)    /* in disambig_phrase only */
-
-
 static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 			   int ambig_type)
 /* Note that ilist is double dereferenced: this is so we can realloc it */
@@ -888,7 +878,9 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 {
   int ofs, i;
   char *s;
+  parse_rec *list;  /* *ilist, written back whenever it moves */
 
+  list=*ilist;
   ofs=0;
   if (list[0].info==D_END) return -1; /* No nouns, so no ambiguity */
   if (list[0].info==D_ALL) ofs=1;  /* might have ALL EXCEPT construction */
@@ -896,9 +888,9 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
   while(list[ofs].info!=D_END) { /* Go through each AND block */
     if (ofs==tn_ofs) {
       if (truenoun[0].info==D_ALL) /* Convert to ALL list */
-	list=convert_to_all(list,&ofs);
+	*ilist=list=convert_to_all(list,&ofs);
       else {
-	list=add_disambig_info(list,ofs,truenoun);
+	*ilist=list=add_disambig_info(list,ofs,truenoun);
 	if ( list[ofs].info==D_END) {  /* We have eliminated all matches */
 	  gen_sysmsg(240,"In that case, I don't know what you mean.",
 		     MSG_PARSE,"");
@@ -906,7 +898,7 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 	}
       }
     }
-    list=disambig_a_noun(list,ofs,ambig_type); 
+    *ilist=list=disambig_a_noun(list,ofs,ambig_type); 
     assert(list[ofs].info!=D_END && list[ofs].info!=D_AND);
     if (list[ofs+1].info!=D_END &&  list[ofs+1].info!=D_AND)
             /* Disambiguation failed */
@@ -927,14 +919,12 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 	 writeln("?");
 	 return ofs;}
     /* Skip forward to next AND  */
-    while((*ilist)[ofs].info!=D_END && (*ilist)[ofs].info!=D_AND)
+    while(list[ofs].info!=D_END && list[ofs].info!=D_AND)
       ofs++; 
-    if ((*ilist)[ofs].info==D_AND) ofs++;
+    if (list[ofs].info==D_AND) ofs++;
   }
   return -1;
 }
-
-#undef list
 
 static int disambig_ofs; /* Offset where disambig failed */
 
