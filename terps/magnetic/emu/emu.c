@@ -588,11 +588,16 @@ static void do_sub(type8 suba)
 
 enum logic_op { LOGIC_EOR, LOGIC_AND, LOGIC_OR };
 
+static type32 logic(enum logic_op op, type32 a, type32 b)
+{
+	return op == LOGIC_EOR ? a ^ b : op == LOGIC_AND ? a & b : a | b;
+}
+
 static void do_logic(enum logic_op op)
 {
 	type32 a = arg_read(arg1, opsize), b = arg_read(arg2, opsize);
 
-	arg_write(arg1, opsize, op == LOGIC_EOR ? a ^ b : op == LOGIC_AND ? a & b : a | b);
+	arg_write(arg1, opsize, logic(op, a, b));
 	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();	/* [1c2b] */
 }
@@ -756,134 +761,84 @@ static void ccr_set(type8 bits)
    the opcode; each group's cases are on the high seven bits. */
 
 /* 00-0F */
+
+/* ORI, ANDI and EORI [27df], to the CCR (30D9) or to an operand. */
+static void logic_immediate(enum logic_op op)
+{
+	static const char *const names[] = { "eor", "and", "or" };
+
+	(void)names;
+	if (byte2 == 0x3c || byte2 == 0x7c)
+	{
+		read_word();
+		LOG(("%s_ccr #%.2x", names[op], byte2));
+		ccr_set((type8)logic(op, ccr_get(), byte2));
+	}
+	else
+	{
+		LOG(("%s", names[op]));
+		get_arg();
+		do_logic(op);
+	}
+}
+
+/* Odd values of byte1, and 0x0e, are BTST, BCHG, BCLR and BSET with the
+   bit's number in a register: see check_btst(). */
 static void ops_00_0f(void)
 {
 	type8 l1c;
 
-	switch (byte1 >> 1)
+	if (byte1 & 1)
+	{
+		check_btst();
+		return;
+	}
+	switch (byte1)
 	{
 	case 0x00:
-		if (byte1 == 0x00)
-		{
-			if (byte2 == 0x3c || byte2 == 0x7c)
-			{
-				/* OR immediate to CCR (30D9) */
-				read_word();
-				LOG(("or_ccr #%.2x", byte2));
-				ccr_set(ccr_get() | byte2);
-			}
-			else
-			{
-				/* OR [27df] */
-				LOG(("or"));
-				get_arg();
-				do_logic(LOGIC_OR);
-			}
-		}
-		else
-			check_btst();
-		break;
-
-	case 0x01:
-		if (byte1 == 0x02)
-		{
-			if (byte2 == 0x3c || byte2 == 0x7c)
-			{
-				/* AND immediate to CCR */
-				read_word();
-				LOG(("and_ccr #%.2x", byte2));
-				ccr_set(ccr_get() & byte2);
-			}
-			else
-			{
-				/* AND */
-				LOG(("and"));
-				get_arg();
-				do_logic(LOGIC_AND);
-			}
-		}
-		else
-			check_btst();
+		logic_immediate(LOGIC_OR);
 		break;
 
 	case 0x02:
-		if (byte1 == 0x04)
-		{
-			/* SUB */
-			LOG(("sub"));
-			get_arg();
-			do_sub(0);
-		}
-		else
-			check_btst();
-		break;
-
-	case 0x03:
-		if (byte1 == 0x06)
-		{
-			/* ADD */
-			LOG(("addi"));
-			get_arg();
-			do_add(0);
-		}
-		else
-			check_btst();
+		logic_immediate(LOGIC_AND);
 		break;
 
 	case 0x04:
-		if (byte1 == 0x08)
-		{
-			/* bit operations (immediate) */
-			set_info((type8)(byte2 & 0x3f));
-			l1c = (effective(emu_cpu.pc))[1];
-			emu_cpu.pc += 2;
-			set_arg1();
-			do_bop(byte2, l1c);
-		}
-		else
-			check_btst();
-		break;
-
-	case 0x05:
-		if (byte1 == 0x0a)
-		{
-			if (byte2 == 0x3c || byte2 == 0x7c)
-			{
-				/* EOR immediate to CCR */
-				read_word();
-				LOG(("eor_ccr #%.2X", byte2));
-				ccr_set(ccr_get() ^ byte2);
-			}
-			else
-			{
-				/* EOR */
-				LOG(("eor"));
-				get_arg();
-				do_logic(LOGIC_EOR);
-			}
-		}
-		else
-			check_btst();
+		/* SUB */
+		LOG(("sub"));
+		get_arg();
+		do_sub(0);
 		break;
 
 	case 0x06:
-		if (byte1 == 0x0c)
-		{
-			/* CMP */
-			LOG(("cmp"));
-			get_arg();
-			do_cmp();
-		}
-		else
-			check_btst();
+		/* ADD */
+		LOG(("addi"));
+		get_arg();
+		do_add(0);
 		break;
 
-	case 0x07:
-		check_btst();
+	case 0x08:
+		/* bit operations (immediate) */
+		set_info((type8)(byte2 & 0x3f));
+		l1c = (effective(emu_cpu.pc))[1];
+		emu_cpu.pc += 2;
+		set_arg1();
+		do_bop(byte2, l1c);
+		break;
+
+	case 0x0a:
+		logic_immediate(LOGIC_EOR);
+		break;
+
+	case 0x0c:
+		/* CMP */
+		LOG(("cmp"));
+		get_arg();
+		do_cmp();
 		break;
 
 	default:
-		ms_fatal("Constants aren't and variables don't");
+		check_btst();
 	}
 }
 
