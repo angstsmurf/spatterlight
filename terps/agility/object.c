@@ -58,6 +58,20 @@ void free_all_parserec(void)
   rfree(actor_rec);rfree(dobj_rec);rfree(iobj_rec);
 }
 
+/* Make act, dorec and iorec the command's actor and objects, each
+   global record a fresh copy that free_all_parserec() will free.  The
+   records already there are not freed. */
+void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec)
+{
+  actor=act->obj; actor_rec=copy_parserec(act);
+  dobj=dorec->obj; dobj_rec=copy_parserec(dorec);
+  if (iorec==NULL) {
+    iobj=0; iobj_rec=make_parserec(0,NULL);
+  } else {
+    iobj=iorec->obj; iobj_rec=copy_parserec(iorec);
+  }
+}
+
 
 /* ------------------------------------------------------------------- */
 /* Functions for doing basic manipulation of items and extracting      */

@@ -1604,15 +1604,8 @@ static int objcheck_cycle(rbool *success, parse_rec *act, int verbid,
 {
   meta_result result;
 
-  actor=act->obj; actor_rec=copy_parserec(act);
   /* The xobj_rec don't really matter */
-  dobj=dorec->obj; dobj_rec=copy_parserec(dorec); 
-  if (iorec==NULL) {
-    iobj_rec=make_parserec(0,NULL);
-    iobj=0;
-  } else {
-    iobj=iorec->obj; iobj_rec=copy_parserec(iorec);
-  }
+  set_cmd_objects(act,dorec,iorec);
 
   *success=1;
   supress_debug=!debug_disambig;    

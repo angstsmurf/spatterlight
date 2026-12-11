@@ -981,33 +981,47 @@ void look_room(void)
 }
 
 
+/* The command being run: the penalty for vb, actor, etc being global
+   variables.  The saved records are copies, owned by the cmd_ctx until
+   ctx_restore() hands them back. */
+typedef struct {
+  int vb;
+  integer actor, dobj, iobj;
+  word prep;
+  parse_rec *actor_rec, *dobj_rec, *iobj_rec;
+} cmd_ctx;
+
+static void ctx_save(cmd_ctx *c)
+{
+  c->vb=vb; c->prep=prep;
+  c->actor=actor; c->dobj=dobj; c->iobj=iobj;
+  c->actor_rec=copy_parserec(actor_rec);
+  c->dobj_rec=copy_parserec(dobj_rec);
+  c->iobj_rec=copy_parserec(iobj_rec);
+}
+
+/* Free whatever records are current and put c's back */
+static void ctx_restore(const cmd_ctx *c)
+{
+  free_all_parserec();
+  vb=c->vb; prep=c->prep;
+  actor=c->actor; dobj=c->dobj; iobj=c->iobj;
+  actor_rec=c->actor_rec; dobj_rec=c->dobj_rec; iobj_rec=c->iobj_rec;
+}
+
 static void run_autoverb(void)
 {
   int v0; /* Will hold the verb number of the autoverb */
-  int savevb;
-  integer saveactor, savedobj, saveiobj;
-  parse_rec *save_actor_rec, *save_dobj_rec, *save_iobj_rec;
-  word saveprep;
-
+  cmd_ctx saved;
 
   beforecmd=1;
 
-  /* This is the penalty for vb, actor, etc being global variables. */
-  savevb=vb;
-  saveactor=actor; savedobj=dobj; saveprep=prep; saveiobj=iobj;
-  save_actor_rec=copy_parserec(actor_rec); 
-  save_dobj_rec=copy_parserec(dobj_rec); 
-  save_iobj_rec=copy_parserec(iobj_rec);
-
+  ctx_save(&saved);
   if (room[loc].autoverb!=0) {
     v0=verb_code(room[loc].autoverb);
     (void)scan_metacommand(0,v0,0,0,0,NULL);
   }
-  free_all_parserec(); 
-  vb=savevb;
-  actor=saveactor; dobj=savedobj; iobj=saveiobj;
-  actor_rec=save_actor_rec; dobj_rec=save_dobj_rec; iobj_rec=save_iobj_rec;
-  prep=saveprep;
+  ctx_restore(&saved);
 }
 
 
@@ -1252,14 +1266,9 @@ static void runverbs(parse_rec *actor0,int vnum,
   textbold=0;
   do_look=0;do_autoverb=0;
   was_metaverb=0;
-  actor=actor0->obj;
-  actor_rec=copy_parserec(actor0);
+  set_cmd_objects(actor0,lnoun,iobj0);
   vb=vnum;
-  dobj=lnoun[0].obj;
-  dobj_rec=copy_parserec(lnoun);
   prep=prep0;
-  iobj=iobj0->obj;
-  iobj_rec=copy_parserec(iobj0);
   set_pronoun(actor);  /* Basically the last one that isn't 0 will stick */
   set_pronoun(iobj0->obj);
   was_metaverb=0; /* Most verbs are not metaverbs; assume this by default */
@@ -1275,13 +1284,8 @@ static void runverbs(parse_rec *actor0,int vnum,
     if (currnoun->info!=D_AND) {
       free_all_parserec();
       end_of_turn=lastnoun(currnoun);
-      actor=actor0->obj;
-      actor_rec=copy_parserec(actor0);
+      set_cmd_objects(actor0,currnoun,iobj0);
       vb=vnum;
-      dobj=currnoun->obj;
-      dobj_rec=copy_parserec(currnoun);
-      iobj=iobj0->obj;
-      iobj_rec=copy_parserec(iobj0);
       set_pronoun(dobj);
       exec_verb();
       if (pending) return;

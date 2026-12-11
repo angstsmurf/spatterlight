@@ -96,6 +96,9 @@ void add_time(int dt);
 /* --------------------------------------------------------------------	*/
 parse_rec *copy_parserec(parse_rec *rec);
 void free_all_parserec(void); /* Freeds doj_rec, iobj_rec, and actor_rec */
+void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec);
+     /* actor, dobj, iobj and fresh copies of their records; iorec may
+	be NULL for no indirect object */
 
 rbool in_scope(int item);
 rbool in_scope_noflag(int item);
