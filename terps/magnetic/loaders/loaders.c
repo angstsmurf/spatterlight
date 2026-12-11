@@ -9,6 +9,11 @@
 
 #include "loader_internal.h"
 
+/* Every loader recognises its games by their contents and passes anything
+   else on (see struct ms_loader), so the order is only the order in which
+   they are tried. Two loaders do take the same files: 68k and cpc both
+   claim .dsk, and tell a Mac image from a CPC one by its contents; the
+   suite passes with this list reversed. */
 static const struct ms_loader *const loaders[] = {
 	&ms_loader_mw,
 	&ms_loader_mw_amiga,
