@@ -156,14 +156,19 @@ gagt_display_text_element (const glui32 *string,
  * Display a page buffer line, starting in the current Glk style, and
  * returning the new current Glk style.
  *
- * The function takes additional flags to force fixed width font, skip over
- * indentation and trailing line whitespace, and trim hyphens (if skipping
- * trailing whitespace).
+ * The flags force fixed width font, skip over indentation and trailing
+ * line whitespace, and trim hyphens (if skipping trailing whitespace).
  */
+enum {
+  LINE_FIXED_WIDTH = 1 << 0,
+  LINE_SKIP_INDENT = 1 << 1,
+  LINE_SKIP_OUTDENT = 1 << 2,
+  LINE_TRIM_HYPHEN = 1 << 3
+};
+
 static glui32
 gagt_display_line (const gagt_lineref_t line, glui32 current_style,
-                   int fixed_width, int skip_indent, int skip_outdent,
-                   int trim_hyphen)
+                   int flags)
 {
   int start, length;
   glui32 set_style;
@@ -174,24 +179,25 @@ gagt_display_line (const gagt_lineref_t line, glui32 current_style,
    */
   start = 0;
   length = line->buffer.length;
-  if (skip_indent)
+  if (flags & LINE_SKIP_INDENT)
     {
       start += line->indent;
       length -= line->indent;
     }
 
   /* Adjust length for skipping outdent and trimming hyphens. */
-  if (skip_outdent)
+  if (flags & LINE_SKIP_OUTDENT)
     {
       length -= line->outdent;
-      if (trim_hyphen && line->is_hyphenated && !line->keeps_hyphen)
+      if ((flags & LINE_TRIM_HYPHEN) && line->is_hyphenated && !line->keeps_hyphen)
         length--;
     }
 
   /* Display this line segment. */
   set_style = gagt_display_text_element (line->buffer.data + start,
                                          line->buffer.attributes + start,
-                                         length, current_style, fixed_width);
+                                         length, current_style,
+                                         (flags & LINE_FIXED_WIDTH) != 0);
 
   return set_style;
 }
@@ -215,7 +221,7 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
     {
     case HINT_FIXED_WIDTH:
       /* Force fixed width font on the line. */
-      style = gagt_display_line (line, style, TRUE, FALSE, FALSE, FALSE);
+      style = gagt_display_line (line, style, LINE_FIXED_WIDTH);
 
       glk_put_char ('\n');
       break;
@@ -227,10 +233,11 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
        * first line in the paragraph.  For all cases, trim the hyphen from
        * hyphenated lines.
        */
-      if (prior_hint == HINT_PROPORTIONAL || prior_hint == HINT_NONE)
-        style = gagt_display_line (line, style, FALSE, TRUE, TRUE, TRUE);
-      else
-        style = gagt_display_line (line, style, FALSE, FALSE, TRUE, TRUE);
+      style = gagt_display_line (line, style,
+                                 LINE_SKIP_OUTDENT | LINE_TRIM_HYPHEN
+                                 | (prior_hint == HINT_PROPORTIONAL
+                                    || prior_hint == HINT_NONE
+                                    ? LINE_SKIP_INDENT : 0));
 
       /*
        * Where the line is not hyphenated, output a space in place of newline.
@@ -247,10 +254,10 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
        * indent too under certain conditions; in this case, only when the
        * prior line suppressed newline.
        */
-      if (prior_hint == HINT_PROPORTIONAL)
-        style = gagt_display_line (line, style, FALSE, TRUE, TRUE, FALSE);
-      else
-        style = gagt_display_line (line, style, FALSE, FALSE, TRUE, FALSE);
+      style = gagt_display_line (line, style,
+                                 LINE_SKIP_OUTDENT
+                                 | (prior_hint == HINT_PROPORTIONAL
+                                    ? LINE_SKIP_INDENT : 0));
 
       glk_put_char ('\n');
       break;
@@ -265,6 +272,22 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
     }
 
   return style;
+}
+
+
+/*
+ * gagt_display_tail()
+ *
+ * The end of gagt_display_auto() and gagt_display_manual(): output any help
+ * hint, and the unterminated line left in the line buffer.
+ */
+static void
+gagt_display_tail (glui32 style, int fixed_width)
+{
+  style = gagt_display_provide_help_hint (style);
+  gagt_display_text_element (gagt_current_buffer.data,
+                             gagt_current_buffer.attributes,
+                             gagt_current_buffer.length, style, fixed_width);
 }
 
 
@@ -336,11 +359,7 @@ gagt_display_auto (void)
   if (!gagt_get_first_paragraph () && gagt_current_buffer.length > 0)
     glk_put_char ('\n');
 
-  /* Output any help hint and unterminated line from the line buffer. */
-  style = gagt_display_provide_help_hint (style);
-  gagt_display_text_element (gagt_current_buffer.data,
-                                     gagt_current_buffer.attributes,
-                                     gagt_current_buffer.length, style, FALSE);
+  gagt_display_tail (style, FALSE);
 }
 
 
@@ -379,18 +398,13 @@ gagt_display_manual (int fixed_width)
         }
       else
         {
-          style = gagt_display_line (line, style, fixed_width,
-                                     FALSE, FALSE, FALSE);
+          style = gagt_display_line (line, style,
+                                     fixed_width ? LINE_FIXED_WIDTH : 0);
           glk_put_char ('\n');
         }
     }
 
-  /* Output any help hint and unterminated line from the line buffer. */
-  style = gagt_display_provide_help_hint (style);
-  gagt_display_text_element (gagt_current_buffer.data,
-                                     gagt_current_buffer.attributes,
-                                     gagt_current_buffer.length,
-                                     style, fixed_width);
+  gagt_display_tail (style, fixed_width);
 }
 
 
