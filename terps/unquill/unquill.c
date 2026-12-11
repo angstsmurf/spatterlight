@@ -166,6 +166,22 @@ void glk_printf(const char *fmt, ...)
     glk_put_string(buf);
 }
 
+/* Ask the player for a file and open it, for usage (a fileusage_*) and
+ * mode (a filemode_*). NULL if they cancelled, which sets *cancelled, or
+ * if it could not be opened. */
+strid_t open_by_prompt(glui32 usage, glui32 mode, int *cancelled)
+{
+    frefid_t fref = glk_fileref_create_by_prompt(usage, mode, 0);
+    strid_t str;
+
+    *cancelled = !fref;
+    if (!fref)
+	return NULL;
+    str = glk_stream_open_file(fref, mode, 0);
+    glk_fileref_destroy(fref);
+    return str;
+}
+
 /* --- Transcript (scripting) --------------------------------------------- *
  * The "#transcript" meta-command toggles a running transcript of the session.
  * We use mainwin's echo stream: while it is set, the Glk library copies
@@ -188,7 +204,7 @@ static void script_close(void)
 
 void script_toggle(void)
 {
-    frefid_t fref;
+    int cancelled;
 
     if (scriptstr)		/* currently scripting: stop */
     {
@@ -198,15 +214,12 @@ void script_toggle(void)
 	return;
     }
 
-    fref = glk_fileref_create_by_prompt(fileusage_Transcript | fileusage_TextMode,
-					filemode_Write, 0);
-    if (!fref)			/* user cancelled the file prompt */
-	return;
-    scriptstr = glk_stream_open_file(fref, filemode_Write, 0);
-    glk_fileref_destroy(fref);
+    scriptstr = open_by_prompt(fileusage_Transcript | fileusage_TextMode,
+			       filemode_Write, &cancelled);
     if (!scriptstr)
     {
-	glk_put_string("\n[Could not start a transcript.]\n");
+	if (!cancelled)
+	    glk_put_string("\n[Could not start a transcript.]\n");
 	return;
     }
     glk_window_set_echo_stream(mainwin, scriptstr);

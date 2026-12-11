@@ -65,6 +65,8 @@ void dec32(ushort);		/* a number, printed by opch32() */
 void unquill_load(void);	/* load the game, from the command line */
 void open_main_window(void);	/* mainwin, or quit */
 extern winid_t mainwin;		/* the game's window */
+/* Ask for a file and open it; NULL if cancelled (*cancelled) or not opened */
+strid_t open_by_prompt(glui32 usage, glui32 mode, int *cancelled);
 /* "#transcript" meta-command: start/stop a transcript of the session */
 void script_toggle(void);
 

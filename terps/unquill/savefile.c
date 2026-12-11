@@ -159,8 +159,8 @@ static uchar save_sum(const uchar *buf)
 int savegame(void)
 {
     uchar buf[SAVE_FILE_LEN];
-    frefid_t fref;
     strid_t str;
+    int cancelled;
 
     opch32('\n');
     buf[0] = 2;
@@ -172,15 +172,12 @@ int savegame(void)
     /* The game's own SAVE keeps the position for the next part. */
     if (handoff_save_wanted() && part_save(buf, SAVE_FILE_LEN))
 	return handoff_kept();
-    fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
-					filemode_Write, 0);
-    if (!fref)
-	return 0;
-    str = glk_stream_open_file(fref, filemode_Write, 0);
-    glk_fileref_destroy(fref);
+    str = open_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+			 filemode_Write, &cancelled);
     if (!str)
     {
-	glk_put_string("Could not create the save file.\n");
+	if (!cancelled)
+	    glk_put_string("Could not create the save file.\n");
 	return 0;
     }
     if (c64_saves && arch == ARCH_C64)
@@ -267,9 +264,8 @@ void loadgame(void)
 {
     uchar buf[C64_SAVE_LEN + 1];
     char from[256];
-    frefid_t fref;
     strid_t str;
-    int origin;
+    int origin, cancelled;
     /* input_count when the player last cancelled the file dialog. */
     static unsigned long cancelled_at = (unsigned long)-1;
 
@@ -290,20 +286,14 @@ void loadgame(void)
 		       "go on without one.\n");
 	quit_game();
     }
-    fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
-					filemode_Read, 0);
-    if (!fref)
-    {
+    str = open_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+			 filemode_Read, &cancelled);
+    if (cancelled)
 	cancelled_at = input_count;
-	return;
-    }
-    str = glk_stream_open_file(fref, filemode_Read, 0);
-    glk_fileref_destroy(fref);
-    if (!str)
-    {
+    else if (!str)
 	glk_put_string("Could not open the save file.\n");
+    if (!str)
 	return;
-    }
     switch (read_save(str, buf, &origin, from, sizeof from))
     {
     case SAVE_SHORT:
