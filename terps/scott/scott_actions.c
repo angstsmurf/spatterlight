@@ -732,7 +732,7 @@ static int ExecuteOpcode(int op, LineState *line)
             Output("\n");
             break;
         case OP_NEWLINE:
-            if (!(Options & SPECTRUM_STYLE))
+            if (Layout->newline_opcode)
                 Output("\n");
             break;
         case OP_SWAP_ROOM:
@@ -804,7 +804,7 @@ static void HandleGo(int direction, int dark)
     int nl = Rooms[MyLoc].Exits[direction - 1];
     if (nl != 0) {
         GameBeforeMove();
-        if (Options & (SPECTRUM_STYLE | TI994A_STYLE))
+        if (Layout->ok_before_move)
             Output(sys[OK]);
         MyLoc = nl;
         RequestRedraw();

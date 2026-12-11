@@ -62,6 +62,27 @@ int ImageHeight = 96;
    redraws */
 int showing_inventory = 0;
 int showing_closeup = 0;
+
+/* clang-format off */
+static const LayoutStyle layouts[NUM_LAYOUTS] = {
+    /*                 exits  blank  nl after delim  period  period  window  newline OK on  status
+                       after  before "You    after  after   without delim   opcode  move   size
+                       items  exits  see"    item   items   items                          */
+    [LAYOUT_SCOTTFREE] = { 0,  0,     0,      0,     0,      0,      0,      1,      0,     80, 10 },
+    [LAYOUT_TRS80]     = { 0,  0,     0,      1,     0,      0,      '-',    1,      0,     64, 11 },
+    [LAYOUT_SPECTRUM]  = { 1,  1,     1,      1,     0,      0,      '*',    0,      1,     80, 10 },
+    [LAYOUT_TI994A]    = { 0,  0,     0,      0,     1,      0,      '-',    1,      1,     80, 10 },
+    [LAYOUT_PC]        = { 1,  0,     0,      1,     0,      1,      '*',    0,      1,     80, 10 },
+};
+/* clang-format on */
+
+const LayoutStyle *Layout = &layouts[LAYOUT_SCOTTFREE];
+
+void SetLayoutStyle(LayoutStyleID id)
+{
+    if (id >= 0 && id < NUM_LAYOUTS)
+        Layout = &layouts[id];
+}
 int last_image_index = -1;
 int lastwasnewline = 0;
 /* Set from the start, so that the first room has its picture even when no
@@ -83,7 +104,7 @@ static void PrintWindowDelimiter(void)
     if (Top != Bottom)
         glk_window_move_cursor(Top, 0, TopHeight - 1);
     glk_stream_set_current(glk_window_get_stream(Top));
-    if (Options & SPECTRUM_STYLE)
+    if (Layout->window_delimiter == '*')
         for (unsigned i = 0; i < TopWidth; i++)
             glk_put_char('*');
     else {
@@ -119,7 +140,7 @@ static void FlushRoomDescription(char *buf)
     if (Transcript && print_look_to_transcript)
         PutUnicodeString(Transcript, buf);
 
-    int print_delimiter = (Options & (TRS80_STYLE | SPECTRUM_STYLE | TI994A_STYLE));
+    int print_delimiter = (Layout->window_delimiter != 0);
 
     if (split_screen) {
         if (!ShowTextInTopWindow(Top, Bottom, buf, PrintTopLine))
@@ -414,22 +435,23 @@ static void WriteToRoomDescriptionStream(const char *fmt, ...)
     glk_put_string_stream(room_description_stream, msg);
 }
 
-/* List room exits. In ZX Spectrum style the list (with its header) is only
-   shown if there are exits; otherwise the header is always shown, with
-   "None" if there are no exits. */
-static void ListExits(int spectrum_style)
+/* List room exits. When they follow the items, the list (with its header)
+   is only shown if there are exits; otherwise the header is always shown,
+   with "None" if there are no exits. */
+static void ListExits(void)
 {
     int f = 0;
+    int after_items = Layout->exits_after_items;
 
-    if (!spectrum_style)
+    if (!after_items)
         WriteToRoomDescriptionStream("\n\n%s", sys[EXITS]);
 
     for (int ct = 0; ct < NUM_EXITS; ct++) {
         if (Rooms[MyLoc].Exits[ct] != 0) {
             if (f) {
                 WriteToRoomDescriptionStream("%s", sys[EXITS_DELIMITER]);
-            } else if (spectrum_style) {
-                if (!(Options & PC_STYLE))
+            } else if (after_items) {
+                if (Layout->blank_line_before_exits)
                     WriteToRoomDescriptionStream("\n\n");
                 WriteToRoomDescriptionStream("%s", sys[EXITS]);
             }
@@ -439,21 +461,21 @@ static void ListExits(int spectrum_style)
         }
     }
 
-    if (spectrum_style)
+    if (after_items)
         WriteToRoomDescriptionStream("\n");
     else if (f == 0)
         WriteToRoomDescriptionStream("%s", sys[NONE]);
 }
 
 /* Print one item of a room or inventory list. The delimiter goes before
-   every item but the first, or in TRS-80 and Spectrum style after every
-   item. */
+   every item but the first, or after every item in the styles that say
+   so. */
 static void PrintListItem(void (*print_function)(const char *fmt, ...), int item, int first)
 {
-    if (!first && !(Options & (TRS80_STYLE | SPECTRUM_STYLE)))
+    if (!first && !Layout->delimiter_after_item)
         print_function("%s", sys[ITEM_DELIMITER]);
     print_function("%s", Items[item].Text);
-    if (Options & (TRS80_STYLE | SPECTRUM_STYLE))
+    if (Layout->delimiter_after_item)
         print_function("%s", sys[ITEM_DELIMITER]);
 }
 
@@ -530,8 +552,8 @@ void Look(void)
         WriteToRoomDescriptionStream("%s%s", sys[YOU_ARE], r->Text);
     }
 
-    if (!(Options & SPECTRUM_STYLE)) {
-        ListExits(0);
+    if (!Layout->exits_after_items) {
+        ListExits();
         WriteToRoomDescriptionStream(".\n");
     }
 
@@ -539,20 +561,20 @@ void Look(void)
     for (ct = NextListedItem(MyLoc, 0); ct != -1; ct = NextListedItem(MyLoc, ct + 1)) {
         if (f == 0) {
             WriteToRoomDescriptionStream("%s", sys[YOU_SEE]);
-            if (Options & SPECTRUM_STYLE && !(Options & PC_STYLE))
+            if (Layout->newline_after_you_see)
                 WriteToRoomDescriptionStream("\n");
         }
         PrintListItem(WriteToRoomDescriptionStream, ct, f == 0);
         f = 1;
     }
 
-    if ((Options & TI994A_STYLE) && f) {
+    if (Layout->period_after_items && f) {
         WriteToRoomDescriptionStream(".");
-    } else if (Options & PC_STYLE && !f)
+    } else if (Layout->period_without_items && !f)
         WriteToRoomDescriptionStream(". ");
 
-    if (Options & SPECTRUM_STYLE) {
-        ListExits(1);
+    if (Layout->exits_after_items) {
+        ListExits();
     } else if (f) {
         WriteToRoomDescriptionStream("\n");
     }
@@ -598,7 +620,7 @@ void ListInventory(int upper)
     }
     if (lastitem == -1)
         print_function("%s", sys[NOTHING]);
-    else if (Options & TI994A_STYLE) {
+    else if (Layout->period_after_items) {
         if (!ItemEndsWithPeriod(lastitem))
             print_function(".");
         print_function(" ");

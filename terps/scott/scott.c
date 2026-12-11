@@ -69,12 +69,6 @@ int gli_slowdraw = 0;
 
 /* Defines only used in this file */
 
-/* Status window size in characters */
-#define TRS80_STATUS_WIDTH 64
-#define TRS80_STATUS_HEIGHT 11
-#define DEFAULT_STATUS_WIDTH 80
-#define DEFAULT_STATUS_HEIGHT 10
-
 #define LAMP_WARNING_THRESHOLD 25
 #define LAMP_WARNING_INTERVAL 5
 
@@ -289,25 +283,11 @@ static void TickLampTimer(void)
     }
 }
 
-/* The system messages of the US releases with graphics. */
-
-/* The -t option: replace the display style the game file asked for.
+/* The -t option replaces the display style the game file asked for.
    The system messages stay the game's own. */
-static void ApplyForcedStyle(void)
+static int StyleIsForced(void)
 {
-    static const int styles[] = {
-        0,                         /* 0: plain ScottFree */
-        TRS80_STYLE,               /* 1: TRS-80 */
-        SPECTRUM_STYLE,            /* 2: ZX Spectrum */
-        TI994A_STYLE,              /* 3: TI-99/4A */
-        SPECTRUM_STYLE | PC_STYLE, /* 4: IBM PC */
-    };
-
-    if (forced_style < 0 || forced_style >= (int)(sizeof styles / sizeof styles[0]))
-        return;
-
-    Options &= ~(TRS80_STYLE | SPECTRUM_STYLE | TI994A_STYLE | PC_STYLE);
-    Options |= styles[forced_style];
+    return forced_style >= 0 && forced_style < NUM_LAYOUTS;
 }
 
 /* Select the "You are" or the "I am" system message set */
@@ -332,12 +312,14 @@ void SetUpGame(void)
     if (game_type == UNKNOWN_GAME)
         Fatal("Unsupported game!");
 
-    if (game_type != SCOTTFREE && game_type != TI994A)
-        Options |= SPECTRUM_STYLE;
-    else if (game_type != TI994A)
-        Options |= TRS80_STYLE;
-
-    ApplyForcedStyle();
+    if (StyleIsForced())
+        SetLayoutStyle(forced_style);
+    else if (game_type == TI994A)
+        SetLayoutStyle(LAYOUT_TI994A);
+    else if (game_type == SCOTTFREE)
+        SetLayoutStyle(LAYOUT_TRS80);
+    else
+        SetLayoutStyle(LAYOUT_SPECTRUM);
 
     if (ZXLoadingScreen != NULL && Game->type != US_VARIANT)
         DrawZXTitleImage();
@@ -349,13 +331,8 @@ void SetUpGame(void)
             PrintTitleScreenBuffer();
     }
 
-    if (Options & TRS80_STYLE) {
-        TopWidth = TRS80_STATUS_WIDTH;
-        TopHeight = TRS80_STATUS_HEIGHT;
-    } else {
-        TopWidth = DEFAULT_STATUS_WIDTH;
-        TopHeight = DEFAULT_STATUS_HEIGHT;
-    }
+    TopWidth = Layout->status_width;
+    TopHeight = Layout->status_height;
 
     if (game_type == TI994A) {
         Display(Bottom, "In this adventure, you may abbreviate any word \
@@ -376,8 +353,8 @@ one letter.\n\nDo you want to restore previously saved game?\n",
             OpenGraphicsWindow();
             ApplyUSSysmess();
 
-            if (forced_style < 0)
-                Options |= PC_STYLE;
+            if (!StyleIsForced())
+                SetLayoutStyle(LAYOUT_PC);
         } else {
             CurrentGame = SCOTTFREE;
             Game->type = NO_TYPE;

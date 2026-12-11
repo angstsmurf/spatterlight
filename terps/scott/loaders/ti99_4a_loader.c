@@ -598,7 +598,6 @@ static GameIDType TryLoadingTI994A(const DATAHEADER *dh)
         sys[i] = sysdict_TI994A[i];
     }
 
-    Options |= TI994A_STYLE;
     CurrentSys = SYS_TI994A;
     return TI994A;
 }

@@ -109,21 +109,20 @@ typedef struct {
     uint8_t Image;
 } Item;
 
+/* The bits of Options. 0x8, 0x20, 0x40 and 0x1000 were the display
+   styles, which are a LayoutStyle now (scott_display.h). */
+
 /* clang-format off */
 
 #define YOUARE                 0x1     /* You are not I am */
 #define SCOTTLIGHT             0x2     /* Authentic Scott Adams light messages */
 #define DEBUGGING              0x4     /* Info from database load */
-#define TRS80_STYLE            0x8     /* Display in style used on TRS-80 */
 #define PREHISTORIC_LAMP      0x10     /* Destroy the lamp (very old databases) */
-#define SPECTRUM_STYLE        0x20     /* Display in style used on ZX Spectrum */
-#define TI994A_STYLE          0x40     /* Display in style used on TI-99/4A */
 #define NO_DELAYS             0x80     /* Skip all pauses */
 #define FORCE_PALETTE_ZX     0x100     /* Force ZX Spectrum image palette */
 #define FORCE_PALETTE_C64    0x200     /* Force CBM 64 image palette */
 #define FORCE_INVENTORY      0x400     /* Inventory in upper window always on */
 #define FORCE_INVENTORY_OFF  0x800     /* Inventory in upper window always off */
-#define PC_STYLE            0x1000     /* Display in style used on IBM PC (MS-DOS) */
 #define FLICKER_ON          0x2000     /* Flicker room description like some original games */
 
 /* clang-format on */

@@ -56,4 +56,38 @@ extern int should_draw_image;
 extern int should_look_in_transcript;
 extern int print_look_to_transcript;
 
+/* How the room description and the lists are laid out: the conventions of
+   one original interpreter. SetUpGame picks one for the game, and the -t
+   option can pick another. The numbers are those of -t. */
+typedef enum {
+    LAYOUT_SCOTTFREE, /* Plain ScottFree */
+    LAYOUT_TRS80,
+    LAYOUT_SPECTRUM,
+    LAYOUT_TI994A,
+    LAYOUT_PC, /* The MS-DOS releases, and the US releases with pictures */
+    NUM_LAYOUTS
+} LayoutStyleID;
+
+typedef struct {
+    /* The exits follow the items, and are only listed if there are any.
+       Otherwise they come first, with "none" if there are none. */
+    int exits_after_items;
+    int blank_line_before_exits; /* When they follow the items */
+    int newline_after_you_see; /* Each item list starts on a line of its own */
+    int delimiter_after_item; /* The item delimiter follows every item,
+                                 instead of going between them */
+    int period_after_items; /* "." after the items of a room or the
+                               inventory (unless the last one has one) */
+    int period_without_items; /* ". " after a room without items */
+    /* The line under the room description in the top window: 0 for none,
+       '*' for a row of asterisks, '-' for <------> */
+    int window_delimiter;
+    int newline_opcode; /* The newline opcode prints one */
+    int ok_before_move; /* A move says "OK" */
+    glui32 status_width, status_height; /* The top window, in characters */
+} LayoutStyle;
+
+extern const LayoutStyle *Layout;
+void SetLayoutStyle(LayoutStyleID id);
+
 #endif /* scott_display_h */
