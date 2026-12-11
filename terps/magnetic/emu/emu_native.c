@@ -385,10 +385,7 @@ static int native_read_line(void)
 		return 0;
 	/* The data with its last byte cleared; the pointer is moved past it. */
 	if (buffer >= emu_game.mem_size || length > emu_game.mem_size - buffer)
-	{
 		ms_fatal("Line buffer outside memory");
-		return 1;
-	}
 	if (length)
 	{
 		memcpy(emu_game.code + buffer, line, length);
@@ -559,9 +556,6 @@ static int native_hook(struct m68k *cpu, int vector)
 		}
 	}
 	ms_fatal("The game's code went wrong");
-	ms_stop();
-	m68k_stop(cpu);
-	return 1;
 }
 
 /* Starts the game from its beginning. */
@@ -596,10 +590,7 @@ type8 native_run(void)
 	}
 	native_cpu.state = M68K_RUNNING;
 	if (m68k_run(&native_cpu, 2000) == M68K_HALTED && emu_cpu.running)
-	{
 		ms_fatal("The game's code went wrong");
-		ms_stop();
-	}
 	emu_cpu.i_count++;
 	return emu_cpu.running;
 }

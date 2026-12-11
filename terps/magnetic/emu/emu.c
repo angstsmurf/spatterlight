@@ -79,10 +79,7 @@ type8 *effective(type32 ptr)
 	if ((emu_game.version < 4) && (emu_game.mem_size == 0x10000))
 		return &(emu_game.code[ptr & 0xffff]);
 	if (ptr >= emu_game.mem_size)
-	{
 		ms_fatal("Outside memory experience");
-		return emu_game.code;
-	}
 	return &(emu_game.code[ptr]);
 }
 
@@ -192,10 +189,7 @@ type32 read_reg(int i, int s)
 	type8 *ptr;
 
 	if (i > 15)
-	{
 		ms_fatal("invalid register in read_reg");
-		return 0;
-	}
 	if (i < 8)
 		ptr = (type8 *) & emu_cpu.dreg[i];
 	else
@@ -217,10 +211,7 @@ void write_reg(int i, int s, type32 val)
 	type8 *ptr;
 
 	if (i > 15)
-	{
 		ms_fatal("invalid register in write_reg");
-		return;
-	}
 	if (i < 8)
 		ptr = (type8 *) & emu_cpu.dreg[i];
 	else
@@ -699,9 +690,7 @@ static void check_lea(void)
 			ms_fatal("illegal addressing mode for LEA");
 	}
 	else
-	{
 		ms_fatal("unimplemented instruction CHK");
-	}
 }
 
 /* [33cc] */
@@ -895,7 +884,6 @@ static void ops_00_0f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1065,9 +1053,7 @@ static void op_4e(void)
 			ms_fatal("illegal addressing mode for JSR");
 	}
 	else
-	{
 		ms_fatal("unimplemented instructions 0x4EXX");
-	}
 }
 
 /* 40-4F: the instructions above by an even first byte; an odd one is LEA. */
@@ -1182,7 +1168,6 @@ static void ops_50_5f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1229,7 +1214,6 @@ static void ops_60_6f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1253,7 +1237,6 @@ static void ops_70_7f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1266,13 +1249,9 @@ static void ops_80_8f(void)
 	case 0x44: case 0x45: case 0x46: case 0x47:
 
 		if ((byte2 & 0xc0) == 0xc0)
-		{
 			ms_fatal("unimplemented instructions DIVS and DIVU");
-		}
 		else if (((byte2 & 0xf0) == 0) && ((byte1 & 0x01) != 0))
-		{
 			ms_fatal("unimplemented instruction SBCD");
-		}
 		else
 		{
 			LOG(("or?"));
@@ -1287,7 +1266,6 @@ static void ops_80_8f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1325,7 +1303,6 @@ static void ops_90_9f(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1423,7 +1400,6 @@ static void ops_b0_bf(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1440,9 +1416,7 @@ static void ops_c0_cf(void)
 		if ((byte1 & 0x01) == 0)
 		{
 			if ((byte2 & 0xc0) == 0xc0)
-			{
 				ms_fatal("unimplemented instruction MULU");
-			}
 			else
 			{
 				/* AND */
@@ -1493,9 +1467,7 @@ static void ops_c0_cf(void)
 			else
 			{
 				if ((byte2 & 0xc0) == 0xc0)
-				{
 					ms_fatal("unimplemented instruction MULS");
-				}
 				else
 				{
 					set_info(byte2);
@@ -1511,7 +1483,6 @@ static void ops_c0_cf(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1549,7 +1520,6 @@ static void ops_d0_df(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 
@@ -1626,7 +1596,6 @@ static void ops_e0_ef(void)
 
 	default:
 		ms_fatal("Constants aren't and variables don't");
-		break;
 	}
 }
 

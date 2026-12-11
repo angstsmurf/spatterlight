@@ -447,10 +447,7 @@ static void extract_frame(struct picture * pic)
 	type32 i, x, y, bit_x, mask, ywb, yw, value, values[4];
 
 	if (pic->width * pic->height > MAX_PICTURE_SIZE)
-	{
 		ms_fatal("picture too large");
-		return;
-	}
 
 	for (y = 0; y < pic->height; y++)
 	{
@@ -520,9 +517,9 @@ static type8 read_picture2(type32 offset, type32 length)
 /*
  * Reads the animation that follows a picture: its frames, the tables of
  * where they go, and the commands that play them (see ms_animate()).
- * Returns 0, after ms_fatal(), if a table is longer than ours.
+ * Stops with ms_fatal() if a table is longer than ours.
  */
-static type8 read_animation(type8 *data)
+static void read_animation(type8 *data)
 {
 	type8 *current;
 	type16 frame_count;
@@ -532,10 +529,7 @@ static type8 read_animation(type8 *data)
 	current = data + 6;
 	frame_count = read_w2(data + 2);
 	if (frame_count > MAX_ANIMS)
-	{
 		ms_fatal("animation frame array too short");
-		return 0;
-	}
 
 	/* Loop through each animation frame */
 	for (i = 0; i < frame_count; i++)
@@ -560,10 +554,7 @@ static type8 read_animation(type8 *data)
 	/* Get the positioning tables */
 	anim.pos_table_size = read_w2(current - 2);
 	if (anim.pos_table_size > MAX_POSITIONS)
-	{
 		ms_fatal("animation position array too short");
-		return 0;
-	}
 
 	LOG_GFX_EXT(("POSITION TABLE DUMP\n"));
 	for (i = 0; i < anim.pos_table_size; i++)
@@ -572,10 +563,7 @@ static type8 read_animation(type8 *data)
 		current += 4;
 
 		if (anim.pos_table_count[i] > MAX_ANIMS)
-		{
 			ms_fatal("animation position array too short");
-			return 0;
-		}
 
 		for (j = 0; j < anim.pos_table_count[i]; j++)
 		{
@@ -600,7 +588,6 @@ static type8 read_animation(type8 *data)
 	anim.repeat = 0;
 	anim.pos_table_index = -1;
 	anim.pos_table_max = -1;
-	return 1;
 }
 
 type8 *ms_extract2(const char *name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
@@ -641,8 +628,7 @@ type8 *ms_extract2(const char *name, type16 * w, type16 * h, type16 * pal, type8
 	{
 		if (is_anim != 0)
 			*is_anim = 1;
-		if (!read_animation(anim_data))
-			return 0;
+		read_animation(anim_data);
 	}
 	return gfx.buf;
 }
@@ -723,8 +709,8 @@ type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_a
 }
 
 /* Adds to anim.pos_array the next position of each table that is
-   playing. Returns 0, after ms_fatal(), if there are more than it holds. */
-static type8 anim_add_positions(type16 *count)
+   playing; ms_fatal() if there are more than it holds. */
+static void anim_add_positions(type16 *count)
 {
 	type16 i;
 
@@ -733,10 +719,7 @@ static type8 anim_add_positions(type16 *count)
 		if (anim.table[i].flag > -1)
 		{
 			if (*count >= MAX_FRAMES)
-			{
 				ms_fatal("returned animation array too short");
-				return 0;
-			}
 
 			anim.pos_array[*count] = anim.pos_table[i][anim.table[i].flag];
 			LOG_GFX_EXT(("Adding frame %d to buffer\n",anim.pos_array[*count].number));
@@ -750,11 +733,10 @@ static type8 anim_add_positions(type16 *count)
 				anim.table[i].flag = -1;
 		}
 	}
-	return 1;
 }
 
 /* Command 1: start a table of positions at a frame, for a count of them. */
-static type8 anim_load_table(void)
+static void anim_load_table(void)
 {
 	type16 ttable;
 
@@ -765,10 +747,7 @@ static type8 anim_load_table(void)
 	anim.command_index++;
 
 	if (ttable-1 >= MAX_POSITIONS)
-	{
 		ms_fatal("animation table too short");
-		return 0;
-	}
 
 	anim.table[ttable-1].flag = (type16s)(anim.command_table[anim.command_index]-1);
 	anim.command_index++;
@@ -788,7 +767,6 @@ static type8 anim_load_table(void)
 				anim.table[ttable-1].flag = -1;
 		}
 	}
-	return 1;
 }
 
 /* Command 3: the end, or with a v4_id (which nothing sets) go round again. */
@@ -837,7 +815,8 @@ static void anim_start_next_table(void)
 
 /*
  * Runs the next command of the animation. Returns 0 if ms_animate() is to
- * return 0: the animation has ended, or the command was not one we know.
+ * return 0: the animation has ended, or the command was 4, which is not
+ * read. An unknown command is fatal.
  */
 static type8 anim_command(void)
 {
@@ -853,7 +832,8 @@ static type8 anim_command(void)
 		anim.command_index = -1;
 		return 0;
 	case 0x01:
-		return anim_load_table();
+		anim_load_table();
+		return 1;
 	case 0x02:
 		LOG_GFX_EXT(("Animate: %d\n", anim.command_table[anim.command_index]));
 		anim.pos_table_max = anim.command_table[anim.command_index];
@@ -872,8 +852,6 @@ static type8 anim_command(void)
 		return 1;
 	default:
 		ms_fatal("unknown animation command");
-		anim.command_index = -1;
-		return 0;
 	}
 }
 
@@ -893,8 +871,7 @@ type8 ms_animate(struct ms_position ** positions, type16 * count)
 	{
 		if (anim.pos_table_max >= 0 && anim.pos_table_index < anim.pos_table_max)
 		{
-			if (!anim_add_positions(count))
-				return 0;
+			anim_add_positions(count);
 			if (*count > 0)
 			{
 				*positions = anim.pos_array;

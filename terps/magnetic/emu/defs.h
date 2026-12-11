@@ -159,12 +159,19 @@ void ms_showpic(type32 c, type8 mode);
 /****************************************************************************\
 * Function: ms_fatal
 *
-* Purpose: Handle fatal interpreter error
+* Purpose: Handle fatal interpreter error. It must not return: the
+*          interpreter goes on as if the error could not have happened.
 *
 * Parameter:    const char *txt message
 \****************************************************************************/
 
-void ms_fatal(const char *txt);
+#if defined(__GNUC__) || defined(__clang__)
+#define MS_NORETURN __attribute__((__noreturn__))
+#else
+#define MS_NORETURN
+#endif
+
+void ms_fatal(const char *txt) MS_NORETURN;
 
 #ifdef SPATTERLIGHT
 /****************************************************************************\
