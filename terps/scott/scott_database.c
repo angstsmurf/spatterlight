@@ -47,6 +47,8 @@ void SetGameHeader(const Header *h)
     GameHeader.Treasures = h->Treasures;
     GameHeader.LightTime = h->LightTime;
     LightRefill = h->LightTime;
+    LiveState.player_room = h->PlayerRoom;
+    LiveState.light_time = h->LightTime;
     GameHeader.NumMessages = h->NumMessages;
     GameHeader.TreasureRoom = h->TreasureRoom;
 }

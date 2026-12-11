@@ -355,7 +355,7 @@ void glk_main(void)
     printf("game %d \"%s\" sys %d\n", id, Game && Game->Title ? Game->Title : "", CurrentSys);
     printf("start room %d, max carry %d, light %d, treasures %d, treasure room %d, "
            "rooms %d, items %d, messages %d, words %d\n",
-        GameHeader.PlayerRoom, GameHeader.MaxCarry, GameHeader.LightTime,
+        MyLoc, GameHeader.MaxCarry, LiveState.light_time,
         GameHeader.Treasures, GameHeader.TreasureRoom, GameHeader.NumRooms,
         GameHeader.NumItems, GameHeader.NumMessages, GameHeader.NumWords);
 

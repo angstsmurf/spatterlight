@@ -17,17 +17,13 @@
 
 #include <stdint.h>
 
+#include "glk.h"
 #include "scott.h"
 
+/* A snapshot of the game: the live state and the item locations, for
+   undo, RAM save, restart and saved games */
 typedef struct SavedState {
-    int Counters[NUM_COUNTERS];
-    int RoomSaved[NUM_COUNTERS];
-    uint64_t BitFlags;
-    int CurrentLoc;
-    int CurrentCounter;
-    int SavedRoom;
-    int LightTime;
-    int AutoInventory;
+    GameState state;
     uint8_t *ItemLocations;
     struct SavedState *previousState;
     struct SavedState *nextState;
@@ -43,5 +39,11 @@ SavedState *SaveCurrentState(void);
 void RestoreState(SavedState *state);
 void FreeSavedState(SavedState *state);
 void FreeAllSavedStates(void);
+
+/* The text save format: write s to file, or read file into s. Reading
+   checks every value against the database and returns 0 if anything is
+   missing or out of range. */
+void WriteSavedState(strid_t file, const SavedState *s);
+int ReadSavedState(strid_t file, SavedState *s);
 
 #endif /* restore_state_h */

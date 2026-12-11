@@ -298,8 +298,8 @@ void glk_main(void)
     printf("header     items=%d actions=%d words=%d rooms=%d maxcarry=%d start=%d "
            "treasures=%d wordlen=%d light=%d messages=%d treasureroom=%d\n",
         GameHeader.NumItems, GameHeader.NumActions, GameHeader.NumWords,
-        GameHeader.NumRooms, GameHeader.MaxCarry, GameHeader.PlayerRoom,
-        GameHeader.Treasures, GameHeader.WordLength, GameHeader.LightTime,
+        GameHeader.NumRooms, GameHeader.MaxCarry, MyLoc,
+        GameHeader.Treasures, GameHeader.WordLength, LiveState.light_time,
         GameHeader.NumMessages, GameHeader.TreasureRoom);
     printf("picture    width=%d height=%d\n", ImageWidth, ImageHeight);
 

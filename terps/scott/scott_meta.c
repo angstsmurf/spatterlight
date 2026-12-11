@@ -57,90 +57,16 @@ static strid_t OpenPromptedStream(glui32 usage, glui32 mode, int unicode,
    Writes counters, room flags, bit flags, location, and item positions. */
 void SaveGame(void)
 {
-    int ct;
-    char buf[128];
-
     strid_t file = OpenPromptedStream(fileusage_TextMode | fileusage_SavedGame,
         filemode_Write, 0, NULL);
     if (file == NULL)
         return;
 
     SavedState *s = SaveCurrentState();
-
-    for (ct = 0; ct < NUM_COUNTERS; ct++) {
-        snprintf(buf, sizeof buf, "%d %d\n", s->Counters[ct], s->RoomSaved[ct]);
-        glk_put_string_stream(file, buf);
-    }
-    snprintf(buf, sizeof buf, "%lld %d %hd %d %d %hd %d\n",
-        (long long)s->BitFlags, (int)((s->BitFlags >> DARKBIT) & 1),
-        (short)s->CurrentLoc, s->CurrentCounter,
-        s->SavedRoom, (short)s->LightTime, s->AutoInventory);
-    glk_put_string_stream(file, buf);
-    for (ct = 0; ct <= GameHeader.NumItems; ct++) {
-        snprintf(buf, sizeof buf, "%hd\n", (short)s->ItemLocations[ct]);
-        glk_put_string_stream(file, buf);
-    }
-
+    WriteSavedState(file, s);
     FreeSavedState(s);
     glk_stream_close(file, NULL);
     Output(sys[SAVED]);
-}
-
-/* Read a saved game from an open stream into the snapshot s,
-   validating every value against the current database limits.
-   Returns 0 as soon as anything is missing or out of range. */
-static int ReadSavedGame(strid_t file, SavedState *s)
-{
-    char buf[128];
-    int ct;
-    short lo;
-    short DarkFlag, Loc, LightTime;
-
-    for (ct = 0; ct < NUM_COUNTERS; ct++) {
-        if (glk_get_line_stream(file, buf, sizeof buf) == 0
-            || sscanf(buf, "%d %d", &s->Counters[ct], &s->RoomSaved[ct]) != 2
-            || s->RoomSaved[ct] < 0 || s->RoomSaved[ct] > GameHeader.NumRooms)
-            return 0;
-    }
-
-    if (glk_get_line_stream(file, buf, sizeof buf) == 0)
-        return 0;
-    long long SavedBitFlags = 0;
-    /* Older saves have no AutoInventory field, which then keeps the
-       current value that s was created with */
-    int result = sscanf(buf, "%lld %hd %hd %d %d %hd %d\n", &SavedBitFlags,
-        &DarkFlag, &Loc, &s->CurrentCounter, &s->SavedRoom, &LightTime,
-        &s->AutoInventory);
-    if ((result != 7 && result != 6) || Loc > GameHeader.NumRooms || Loc < 1
-        || s->SavedRoom < 0 || s->SavedRoom > GameHeader.NumRooms)
-        return 0;
-    s->BitFlags = (uint64_t)SavedBitFlags;
-    s->CurrentLoc = Loc;
-    s->LightTime = LightTime;
-
-    /* DarkFlag is saved as a bit in BitFlags */
-    if (DarkFlag)
-        s->BitFlags |= (uint64_t)1 << DARKBIT;
-
-    /* The TI-99/4A cartridge restores the saved bytes as they are (GPL
-       >6981, a raw block LOAD) and never checks an item location against
-       the room count. CAVE1 and CAVE2 depend on that: a CAVE1 save has
-       items in rooms that the smaller CAVE2 database does not have. The
-       player's own room is still checked above. */
-    int max_item_room = CurrentGame == TI994A ? 255 : GameHeader.NumRooms;
-
-    for (ct = 0; ct <= GameHeader.NumItems; ct++) {
-        if (glk_get_line_stream(file, buf, sizeof buf) == 0
-            || sscanf(buf, "%hd\n", &lo) != 1
-            || lo < 0 || (lo > max_item_room && lo != CARRIED))
-            return 0;
-        s->ItemLocations[ct] = (unsigned char)lo;
-    }
-
-    /* There should be nothing left in the file */
-    glui32 position = glk_stream_get_position(file);
-    glk_stream_set_position(file, 0, seekmode_End);
-    return glk_stream_get_position(file) == position;
 }
 
 /* Load a saved game state from a file via Glk file prompts.
@@ -155,7 +81,7 @@ void LoadGame(void)
 
     SavedState *state = SaveCurrentState();
 
-    int success = ReadSavedGame(file, state);
+    int success = ReadSavedState(file, state);
     glk_stream_close(file, NULL);
 
     if (!success)

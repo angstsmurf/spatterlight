@@ -235,6 +235,8 @@ GameIDType LoadDatabase(FILE *f)
     if (!LoadHeader(f))
         return UNKNOWN_GAME;
     LightRefill = GameHeader.LightTime;
+    LiveState.player_room = GameHeader.PlayerRoom;
+    LiveState.light_time = GameHeader.LightTime;
     AllocateGameData();
 
     if (Options & DEBUGGING)

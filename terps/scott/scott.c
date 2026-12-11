@@ -80,16 +80,7 @@ int gli_slowdraw = 0;
 #define LAMP_WARNING_INTERVAL 5
 
 int LightRefill; /* Initial light duration, used when refilling the lamp */
-int Counters[NUM_COUNTERS] =
-    { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }; /* Range unknown */
-int CurrentCounter;
-int SavedRoom;
-int RoomSaved[NUM_COUNTERS] =
-    { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }; /* Range unknown */
-
-uint64_t BitFlags = 0; /* Might be >32 flags - I haven't seen >32 yet */
-
-int AutoInventory = 0; /* Auto-display inventory in room descriptions */
+GameState LiveState;
 int Options; /* Option flags set */
 
 Command *CurrentCommand = NULL; /* Current node in the parsed command chain */
@@ -279,21 +270,21 @@ void Output(const char *a) { Display(Bottom, "%s", a); }
    for infinite light. Warn when below 25 turns; extinguish at 0. */
 static void TickLampTimer(void)
 {
-    if (Items[LIGHT_SOURCE].Location != DESTROYED && GameHeader.LightTime != -1 && !StopTime) {
-        GameHeader.LightTime--;
-        if (GameHeader.LightTime < 1) {
+    if (Items[LIGHT_SOURCE].Location != DESTROYED && LiveState.light_time != -1 && !StopTime) {
+        LiveState.light_time--;
+        if (LiveState.light_time < 1) {
             SetBitFlag(LIGHTOUTBIT);
             if (IsPresent(LIGHT_SOURCE)) {
                 Output(sys[LIGHT_HAS_RUN_OUT]);
             }
             if ((Options & PREHISTORIC_LAMP) || (Game->subtype & MYSTERIOUS))
                 Items[LIGHT_SOURCE].Location = DESTROYED;
-        } else if (GameHeader.LightTime < LAMP_WARNING_THRESHOLD) {
+        } else if (LiveState.light_time < LAMP_WARNING_THRESHOLD) {
             if (IsPresent(LIGHT_SOURCE)) {
                 if ((Options & SCOTTLIGHT) || (Game->subtype & MYSTERIOUS)) {
-                    Display(Bottom, "%s %d %s\n", sys[LIGHT_RUNS_OUT_IN], GameHeader.LightTime, sys[TURNS]);
+                    Display(Bottom, "%s %d %s\n", sys[LIGHT_RUNS_OUT_IN], LiveState.light_time, sys[TURNS]);
                 } else {
-                    if (GameHeader.LightTime % LAMP_WARNING_INTERVAL == 0)
+                    if (LiveState.light_time % LAMP_WARNING_INTERVAL == 0)
                         Output(sys[LIGHT_GROWING_DIM]);
                 }
             }

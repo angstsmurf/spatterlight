@@ -132,7 +132,30 @@ typedef struct {
 
 /* Anything used by the other source files goes here */
 
-#define MyLoc (GameHeader.PlayerRoom)
+/* Everything that changes as the game is played, apart from the item
+   locations. A saved game or undo state is this plus the item locations
+   (SavedState in restore_state.h). GameHeader keeps the start room and
+   light time the database gives. */
+typedef struct {
+    int counters[NUM_COUNTERS];
+    int room_saved[NUM_COUNTERS];
+    uint64_t bit_flags; /* Might be >32 flags - I haven't seen >32 yet */
+    int player_room;
+    int current_counter;
+    int saved_room;
+    int light_time; /* Turns of light left, or -1 */
+    int auto_inventory; /* Show the inventory with the room description */
+} GameState;
+
+extern GameState LiveState;
+
+#define Counters (LiveState.counters)
+#define RoomSaved (LiveState.room_saved)
+#define BitFlags (LiveState.bit_flags)
+#define MyLoc (LiveState.player_room)
+#define CurrentCounter (LiveState.current_counter)
+#define SavedRoom (LiveState.saved_room)
+#define AutoInventory (LiveState.auto_inventory)
 
 #define CurrentGame (Game->gameID)
 
@@ -163,15 +186,7 @@ extern const char *sys[];
 /* The platform the game was written for */
 extern MachineType CurrentSys;
 
-/* The game state that is saved and restored, together with GameHeader and
-   the item locations (SavedState in restore_state.h) */
-extern uint64_t BitFlags;
-extern int Counters[];
-extern int CurrentCounter;
-extern int RoomSaved[];
-extern int SavedRoom;
 extern int LightRefill;
-extern int AutoInventory;
 extern int StopTime;
 /* StopTime value that keeps the implicit actions from running on the next
    turn (e.g. after SCORE or INVENTORY). */

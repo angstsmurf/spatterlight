@@ -207,7 +207,7 @@ void SetLight(void) {
 /* Refill the light source and put it in the player's hands. */
 void RefillLight(void)
 {
-    GameHeader.LightTime = LightRefill;
+    LiveState.light_time = LightRefill;
     Items[LIGHT_SOURCE].Location = CARRIED;
     ClearBitFlag(LIGHTOUTBIT);
 }

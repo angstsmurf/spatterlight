@@ -326,7 +326,7 @@ static void check(char *args)
 
 static void print_game_tables(void)
 {
-    printf("start %d lights %d\n", MyLoc, GameHeader.LightTime);
+    printf("start %d lights %d\n", MyLoc, LiveState.light_time);
     for (int i = 0; i <= GameHeader.NumRooms; i++)
         printf("room %d image %d exits %d %d %d %d %d %d \"%s\"\n", i, Rooms[i].Image,
                Rooms[i].Exits[0], Rooms[i].Exits[1], Rooms[i].Exits[2],

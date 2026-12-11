@@ -94,6 +94,7 @@ const uint32_t c64colors[16] = {
    run. */
 GameInfo *Game = NULL;
 Header GameHeader;
+GameState LiveState;
 MachineType CurrentSys = SYS_UNKNOWN;
 USImage *USImages = NULL;
 int ImageWidth = 0, ImageHeight = 0;
