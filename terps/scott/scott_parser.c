@@ -83,7 +83,8 @@ static const char *ItalianDirections[NUM_DIRECTIONS] = {
     "n", "s", "e", "o", "u", "g", "w"
 };
 
-static const char *Directions[NUM_DIRECTIONS];
+/* The lists of the current language; see SetParserLanguage() */
+static const char **Directions = EnglishDirections;
 
 /* Meta-command words recognized by the parser but not in the game's
    dictionary. Includes save/restore, undo, transcript, RAM save/load,
@@ -119,7 +120,7 @@ static const char *Directions[NUM_DIRECTIONS];
     "quicksave",              \
     "#qsave"
 
-static const char *ExtraCommands[NUM_EXTRA_COMMANDS] = {
+static const char *EnglishExtraCommands[NUM_EXTRA_COMMANDS] = {
     COMMON_EXTRA_COMMANDS,
     "except",
     "but",
@@ -215,7 +216,8 @@ static const char *ItalianExtraNouns[NUM_EXTRA_NOUNS] = {
     "tutto", "tutti", "esso", "attiva", "disattiva"
 };
 
-static const char *ExtraNouns[NUM_EXTRA_NOUNS];
+static const char **ExtraCommands = EnglishExtraCommands;
+static const char **ExtraNouns = EnglishExtraNouns;
 
 static const extra_command ExtraNounsKey[NUM_EXTRA_NOUNS] = {
     NO_COMMAND, GAME, GAME, ON, OFF, RAMLOAD,
@@ -259,7 +261,7 @@ static const char *ItalianSkipList[NUM_SKIPPABLE_WORDS] = {
     "al", "alla", "in", "nel", "nella", "verso", "mio", "mia"
 };
 
-static const char *SkipList[NUM_SKIPPABLE_WORDS];
+static const char **SkipList = EnglishSkipList;
 
 /* Words that separate multiple commands in a single input line */
 static const char *EnglishDelimiterList[NUM_DELIMITERS] = { NULL, ",", "and",
@@ -276,7 +278,7 @@ static const char *SpanishDelimiterList[NUM_DELIMITERS] = { NULL, ",", "y",
 static const char *ItalianDelimiterList[NUM_DELIMITERS] = { NULL, ",", "poi",
     "quindi", " " };
 
-static const char *DelimiterList[NUM_DELIMITERS];
+static const char **DelimiterList = EnglishDelimiterList;
 
 /* Free all tokenized input strings and the deferred error message */
 static void FreeStrings(void)
@@ -1392,17 +1394,9 @@ int RecheckForExtraCommand(void)
     return PerformExtraCommand(1);
 }
 
-static void CopyWordList(const char **dest, const char **src, int count)
-{
-    if (src == NULL)
-        return;
-    for (int i = 0; i < count; i++)
-        dest[i] = src[i];
-}
-
-/* Switch the parser's word lists to those of a language. A language that
-   has no list of its own keeps the one in use: ExtraCommands[] starts out
-   as the English list. */
+/* Switch the parser's word lists to those of a language. The lists are
+   pointers to the rows of lists[], so a test such as list == SkipList
+   still tells which list a word was found in. */
 void SetParserLanguage(ParserLanguage language)
 {
     static const struct {
@@ -1410,7 +1404,7 @@ void SetParserLanguage(ParserLanguage language)
             **extra_commands, **extra_nouns;
     } lists[] = {
         [PARSER_ENGLISH] = { EnglishDirections, EnglishSkipList,
-            EnglishDelimiterList, NULL, EnglishExtraNouns },
+            EnglishDelimiterList, EnglishExtraCommands, EnglishExtraNouns },
         [PARSER_GERMAN] = { GermanDirections, GermanSkipList,
             GermanDelimiterList, GermanExtraCommands, GermanExtraNouns },
         [PARSER_SPANISH] = { SpanishDirections, SpanishSkipList,
@@ -1419,9 +1413,9 @@ void SetParserLanguage(ParserLanguage language)
             ItalianDelimiterList, ItalianExtraCommands, ItalianExtraNouns },
     };
 
-    CopyWordList(Directions, lists[language].directions, NUM_DIRECTIONS);
-    CopyWordList(SkipList, lists[language].skip_list, NUM_SKIPPABLE_WORDS);
-    CopyWordList(DelimiterList, lists[language].delimiters, NUM_DELIMITERS);
-    CopyWordList(ExtraCommands, lists[language].extra_commands, NUM_EXTRA_COMMANDS);
-    CopyWordList(ExtraNouns, lists[language].extra_nouns, NUM_EXTRA_NOUNS);
+    Directions = lists[language].directions;
+    SkipList = lists[language].skip_list;
+    DelimiterList = lists[language].delimiters;
+    ExtraCommands = lists[language].extra_commands;
+    ExtraNouns = lists[language].extra_nouns;
 }
