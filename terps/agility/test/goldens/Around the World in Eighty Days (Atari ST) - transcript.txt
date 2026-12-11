@@ -37,8 +37,7 @@ You are about to set out on your voyage around the world in eighty days. You are
 
 > s
 [ Paris                                                   Score: 1  Moves: 1 ]
-You have arrived in Paris at the Gare du Nord railway station.  You see a
-sign_board at the entrance to the Paris Metro.
+You have arrived in Paris at the Gare du Nord railway station.  You see a sign_board at the entrance to the Paris Metro.
                      A sign_board at the entrance to the Paris Metro.
 
 > ne
@@ -51,10 +50,7 @@ You are at Frankfurt International Airport.  Flights are immediately available t
 
 > ne
 [ West Berlin                                             Score: 4  Moves: 4 ]
-You have arrived in West Berlin.  You are wondering which way to travel next
-when you spot a travel_magazine.  You have heard that there might be problems
-in crossing the Berlin Wall in order to travel further East, although this
-would considerably shorten your route around the world.
+You have arrived in West Berlin.  You are wondering which way to travel next when you spot a travel_magazine.  You have heard that there might be problems in crossing the Berlin Wall in order to travel further East, although this would considerably shorten your route around the world.
                      An English travel_magazine with tips for world-wide travel.
 
 > sw
@@ -71,8 +67,7 @@ You have arrived at the seaport of Brindisi from where a ferry service operates 
 
 > n
 [ Rome                                                    Score: 7  Moves: 8 ]
-You have arrived at Rome Central Station.  You see a newspaper lying on a
-bench in the waiting room.
+You have arrived at Rome Central Station.  You see a newspaper lying on a bench in the waiting room.
                      A discarded newspaper lying on a bench in the waiting room.
 
 > s
@@ -125,12 +120,7 @@ The tall skyscrapers of Hong Kong gleam in the dark as you land at Kai Tak Airpo
 
 > w
 [ Singapore                                             Score: 21  Moves: 21 ]
-In the international seaport of Singapore you can observe a blend of Oriental
-and European traditions.  You are relieved to find that almost everybody
-speaks English so that asking for travel information is no problem.  However,
-everyone offers a different opinion as to which direction you should take
-next.  You have managed to lay your hands on several travel_brochures from
-competing airlines.
+In the international seaport of Singapore you can observe a blend of Oriental and European traditions.  You are relieved to find that almost everybody speaks English so that asking for travel information is no problem.  However, everyone offers a different opinion as to which direction you should take next.  You have managed to lay your hands on several travel_brochures from competing airlines.
                      Travel_brochures from competing airlines
 
 > w
@@ -143,10 +133,7 @@ In Bombay you have a meal of ferociously hot curry which makes you feel quite il
 
 > ne
 [ New Delhi                                             Score: 24  Moves: 24 ]
-Everybody in New Delhi, the capital of India is bustling about you.  At your
-hotel you see a copy of last week's Sunday_Times.  You feel hot and bothered
-and wonder if you will ever accomplish your journey.  However, the 1 million
-dollars prize money is too tempting to give up, so you decide to continue.
+Everybody in New Delhi, the capital of India is bustling about you.  At your hotel you see a copy of last week's Sunday_Times.  You feel hot and bothered and wonder if you will ever accomplish your journey.  However, the 1 million dollars prize money is too tempting to give up, so you decide to continue.
                      In your hotel there is a copy of last week's Sunday_Times.
 
 > se
@@ -155,12 +142,7 @@ Calcutta is an enormous city.  To the west lie the great Indian cities of Bombay
 
 > se
 [ Singapore                                             Score: 24  Moves: 26 ]
-In the international seaport of Singapore you can observe a blend of Oriental
-and European traditions.  You are relieved to find that almost everybody
-speaks English so that asking for travel information is no problem.  However,
-everyone offers a different opinion as to which direction you should take
-next.  You have managed to lay your hands on several travel_brochures from
-competing airlines.
+In the international seaport of Singapore you can observe a blend of Oriental and European traditions.  You are relieved to find that almost everybody speaks English so that asking for travel information is no problem.  However, everyone offers a different opinion as to which direction you should take next.  You have managed to lay your hands on several travel_brochures from competing airlines.
                      Travel_brochures from competing airlines
 
 > n
@@ -185,12 +167,7 @@ You have arrived in Kuala Lumpur.  It is late  evening and there are only two mo
 
 > s
 [ Singapore                                             Score: 27  Moves: 32 ]
-In the international seaport of Singapore you can observe a blend of Oriental
-and European traditions.  You are relieved to find that almost everybody
-speaks English so that asking for travel information is no problem.  However,
-everyone offers a different opinion as to which direction you should take
-next.  You have managed to lay your hands on several travel_brochures from
-competing airlines.
+In the international seaport of Singapore you can observe a blend of Oriental and European traditions.  You are relieved to find that almost everybody speaks English so that asking for travel information is no problem.  However, everyone offers a different opinion as to which direction you should take next.  You have managed to lay your hands on several travel_brochures from competing airlines.
                      Travel_brochures from competing airlines
 
 > s

@@ -44,9 +44,7 @@ You are standing outside the Dallas County Criminal Courts Building, where all o
 [ The DCCCB                                              Score: 5   12:02 pm ]
 
 The DCCCB
-This is the Dallas County Criminal Courts Building. It is bustling with
-lawyers, judges, and tourists, most of which are seeking shelter from the
-Texas heat outside. There is an exit to the west.
+This is the Dallas County Criminal Courts Building. It is bustling with lawyers, judges, and tourists, most of which are seeking shelter from the Texas heat outside. There is an exit to the west.
    There is a quarter on the ground here.
 
   Illustrations:   scene
@@ -75,9 +73,7 @@ You're standing outside the Dallas County Records building. Your uncle was born 
 [ The DCRB                                              Score: 55   12:10 pm ]
 
 The DCRB
-You're standing in the Dallas County Records Building. WIth the possible
-exception of the receptionist and the tourists beating the heat, the place is
-empty. Cold, but empty. There is an exit to the east.
+You're standing in the Dallas County Records Building. WIth the possible exception of the receptionist and the tourists beating the heat, the place is empty. Cold, but empty. There is an exit to the east.
    There is a white hankerchief here.
 
   Illustrations:   scene
@@ -106,9 +102,7 @@ You're standing outside the Dal-Tex Building. You don't have a clue what Dal-Tex
 [ The Dal-Tex Building                                  Score: 60   12:19 pm ]
 
 The Dal-Tex Building
-This is the Dal-Tex Building, and the insides don't give much help as to
-exactly what in the hell the Dal-Tex Building is. There are some people here,
-and the place is at least air conditioned. There is an exit to the west.
+This is the Dal-Tex Building, and the insides don't give much help as to exactly what in the hell the Dal-Tex Building is. There are some people here, and the place is at least air conditioned. There is an exit to the west.
    There is a Camera here.
 
   Illustrations:   scene
@@ -128,13 +122,7 @@ You're standing outside the Dal-Tex Building. You don't have a clue what Dal-Tex
 [ Outside the SBD                                       Score: 60   12:24 pm ]
 
 Outside the SBD
-Well, you've made it to the School Book Depository. There are people hanging
-around outside, some even sitting down on the grass outside, to watch the
-parade. There are also some people sitting at open windows, hoping to catch
-a glimpse of the parade. The enterance to the School Book Depository is to
-the north. Across the street to the east is the Dal-Tex Building. Across Elm
-street to the south is a large grassy field. And to the southwest is
-Pergolas.
+Well, you've made it to the School Book Depository. There are people hanging around outside, some even sitting down on the grass outside, to watch the parade. There are also some people sitting at open windows, hoping to catch a glimpse of the parade. The enterance to the School Book Depository is to the north. Across the street to the east is the Dal-Tex Building. Across Elm street to the south is a large grassy field. And to the southwest is Pergolas.
    There is a man here, among others, standing particularly close to Elm Street.
 
   Illustrations:   scene
@@ -160,8 +148,7 @@ This is a Foyer of sorts, whose exits lead north, northeast, and to the south. T
 [ Mr. Truly's Office                                    Score: 60   12:25 pm ]
 
 Mr. Truly's Office
-This appears to be the somewhat well-kept (and somewhat empty) office of a Mr.
-Roy S. Truly. The only exit is to the southwest.
+This appears to be the somewhat well-kept (and somewhat empty) office of a Mr. Roy S. Truly. The only exit is to the southwest.
    There is a man sitting here, in a business suit.
 
   Illustrations:   scene
@@ -186,13 +173,7 @@ This is the School Book Depository's Main Entrance. The building appears to be b
 [ Outside the SBD                                       Score: 60   12:29 pm ]
 
 Outside the SBD
-Well, you've made it to the School Book Depository. There are people hanging
-around outside, some even sitting down on the grass outside, to watch the
-parade. There are also some people sitting at open windows, hoping to catch
-a glimpse of the parade. The enterance to the School Book Depository is to
-the north. Across the street to the east is the Dal-Tex Building. Across Elm
-street to the south is a large grassy field. And to the southwest is
-Pergolas.
+Well, you've made it to the School Book Depository. There are people hanging around outside, some even sitting down on the grass outside, to watch the parade. There are also some people sitting at open windows, hoping to catch a glimpse of the parade. The enterance to the School Book Depository is to the north. Across the street to the east is the Dal-Tex Building. Across Elm street to the south is a large grassy field. And to the southwest is Pergolas.
    There is a man here, among others, standing particularly close to Elm Street.
 
   Illustrations:   scene
@@ -213,10 +194,7 @@ He's been shot in the head.
 The limo drives on.
 
 Pergolas
-You're standing here outside some pergolas (structures consisting of parallel
-colonnades supporting an open roof of girders and cross rafters). Across Elm
-Street to the southeast is a large grassy field. To the northeast is the
-School Book Depository, and to the southwest, there is a grassy knoll.
+You're standing here outside some pergolas (structures consisting of parallel colonnades supporting an open roof of girders and cross rafters). Across Elm Street to the southeast is a large grassy field. To the northeast is the School Book Depository, and to the southwest, there is a grassy knoll.
    There is a man here, standing on the Stairwell, holding an 8mm Movie Camera.
 
   Illustrations:   scene
@@ -226,10 +204,7 @@ School Book Depository, and to the southwest, there is a grassy knoll.
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Grassy Knoll
-This appears to be a grassy knoll. As with everything today, there are a lot
-of people here. There is a nice shade tree here, right up near a spiked
-wooden fence. To the northeast are some pergolas, and across the street to
-the east, there is a grassy field. To the south, there is a triple underpass
+This appears to be a grassy knoll. As with everything today, there are a lot of people here. There is a nice shade tree here, right up near a spiked wooden fence. To the northeast are some pergolas, and across the street to the east, there is a grassy field. To the south, there is a triple underpass
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -243,9 +218,7 @@ There is pandemonium on the streets, with people running all over the place, cop
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Triple Underpass
-This is a triple underpass, formed by the convergence of Elm, Main and
-Commerce street, all coming together under the railroad overpass. There is
-a grassy field to the northeast, and a grassy knoll to the north.
+This is a triple underpass, formed by the convergence of Elm, Main and Commerce street, all coming together under the railroad overpass. There is a grassy field to the northeast, and a grassy knoll to the north.
    There is a woman here, staring at you.
    There is a man standing here, right next to the triple underpass.
 
@@ -256,11 +229,7 @@ a grassy field to the northeast, and a grassy knoll to the north.
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 A Grassy Field
-This grassy field looks like a great place for a picnic, and indeed there are
-some people picnicing here. You can also get a great view of the parade that's
-coming. Across Elm Street to the north is the School Book Depository, to the
-northwest, there are Pergolas, and to the west, there is a grassy knoll. To
-the southwest, there is a triple underpass.
+This grassy field looks like a great place for a picnic, and indeed there are some people picnicing here. You can also get a great view of the parade that's coming. Across Elm Street to the north is the School Book Depository, to the northwest, there are Pergolas, and to the west, there is a grassy knoll. To the southwest, there is a triple underpass.
    There is a woman here, staring at you.
    There are two women here, watching for the parade.
 
@@ -271,13 +240,7 @@ the southwest, there is a triple underpass.
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Outside the SBD
-Well, you've made it to the School Book Depository. There are people hanging
-around outside, some even sitting down on the grass outside, to watch the
-parade. There are also some people sitting at open windows, hoping to catch
-a glimpse of the parade. The enterance to the School Book Depository is to
-the north. Across the street to the east is the Dal-Tex Building. Across Elm
-street to the south is a large grassy field. And to the southwest is
-Pergolas.
+Well, you've made it to the School Book Depository. There are people hanging around outside, some even sitting down on the grass outside, to watch the parade. There are also some people sitting at open windows, hoping to catch a glimpse of the parade. The enterance to the School Book Depository is to the north. Across the street to the east is the Dal-Tex Building. Across Elm street to the south is a large grassy field. And to the southwest is Pergolas.
    There is a woman here, staring at you.
    There is a man here, among others, standing particularly close to Elm Street.
 
@@ -288,9 +251,7 @@ Pergolas.
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Elm and Main Street
- The man known as Oswald gets on a bus here at the intersection of Elm and
-Main Street. If you wish, you can board the bus and see where he goes, or
-you can go back to Dealy Plaza to the southeast.
+ The man known as Oswald gets on a bus here at the intersection of Elm and Main Street. If you wish, you can board the bus and see where he goes, or you can go back to Dealy Plaza to the southeast.
    There is a White Bus Here
    There is a woman here, staring at you.
 
@@ -301,8 +262,7 @@ you can go back to Dealy Plaza to the southeast.
 You get on the Bus, where the driver asks for a quarter. You give it to him, and then the bus goes to Paydras Street and Lamar Street. Then Oswald gets off the bus, as do you. Then Oswald goes to the southeast. You can also go to Dealy Plaza to the southwest.
 
 Paydras and Lamar Street
- Here, Oswald goes southeast. You can follow him, or go to the southwest, back
-to Dealy Plaza.
+ Here, Oswald goes southeast. You can follow him, or go to the southwest, back to Dealy Plaza.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -320,10 +280,7 @@ Commerce and Lamar Street.
 [ Beckley and Neely                                    Score: 200   12:54 pm ]
 
 Beckley and Neely
- You grab the bottom of the cab, and get out from under it when it gets to
-the intersection of Berkley and Neely Streets. Oswald doesn't see you. Hey, it
-could happen! Oswald isn't here, but you could've swore he went north. Might
-as well go North and follow him.
+ You grab the bottom of the cab, and get out from under it when it gets to the intersection of Berkley and Neely Streets. Oswald doesn't see you. Hey, it could happen! Oswald isn't here, but you could've swore he went north. Might as well go North and follow him.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -332,8 +289,7 @@ as well go North and follow him.
 [ 1026 North Beckley Ave.                              Score: 200    1:03 pm ]
 
 1026 North Beckley Ave.
- Here, at 1026 North Beckley Ave., is a rooming house. Oswald leaves here and
-goes south. Never even saw you.
+ Here, at 1026 North Beckley Ave., is a rooming house. Oswald leaves here and goes south. Never even saw you.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -342,8 +298,7 @@ goes south. Never even saw you.
 [ Davis and Beckley Street                             Score: 200    1:04 pm ]
 
 Davis and Beckley Street
- This is the intersection of Davis and Beckley Street. Oswald went east from
-here.
+ This is the intersection of Davis and Beckley Street. Oswald went east from here.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -352,8 +307,7 @@ here.
 [ Davis and Commerce Street                            Score: 200    1:05 pm ]
 
 Davis and Commerce Street
- This is the intersection of Davis and Crawford Street. Oswald went southeast
-from here.
+ This is the intersection of Davis and Crawford Street. Oswald went southeast from here.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -362,8 +316,7 @@ from here.
 [ 10th and Commerce Street                             Score: 200    1:06 pm ]
 
 10th and Commerce Street
- This is the intersection of 10th and Crawford Street. Oswald went northeast
-from here. From the northeast, you can hear gunshots. Great.
+ This is the intersection of 10th and Crawford Street. Oswald went northeast from here. From the northeast, you can hear gunshots. Great.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -372,8 +325,7 @@ from here. From the northeast, you can hear gunshots. Great.
 [ 10th St. and Patton Ave.                             Score: 200    1:16 pm ]
 
 10th St. and Patton Ave.
- This is the intersection of 10th St. and Patton Ave. You can see Oswald going
-southeast.
+ This is the intersection of 10th St. and Patton Ave. You can see Oswald going southeast.
     There is a body here.
    There is a woman here, staring at you.
 
@@ -383,8 +335,7 @@ southeast.
 [ Crawford St. and Jefferson Blv                       Score: 200    1:18 pm ]
 
 Crawford St. and Jefferson Blv
- This is the intersection of Crawford St. and Jefferson Blvd. Oswald probably
-went southwest from here
+ This is the intersection of Crawford St. and Jefferson Blvd. Oswald probably went southwest from here
    There is a nondescript jacket lying on the ground here.
    There is a woman here, staring at you.
 
@@ -394,9 +345,7 @@ went southwest from here
 [ Texas Theater                                        Score: 700    1:50 pm ]
 
 Texas Theater
- This is the Texas Theater, where you think you just saw Oswald go into.
-However, it is currently being swarmed by cops. You can enter the theater to
-the north, or start heading back to the south.
+ This is the Texas Theater, where you think you just saw Oswald go into. However, it is currently being swarmed by cops. You can enter the theater to the north, or start heading back to the south.
    There is a woman here, staring at you.
 
   Illustrations:   scene
@@ -406,8 +355,7 @@ the north, or start heading back to the south.
 "Well, since you obviously saw the incident, we have to take you in for questioning," says Officer Bill Cook. And with that, you are taken to jail.
 
 Jail Cell
- This is a jail cell in the Dallas Police Department, and you are alone. It
-is obvious that you will be here for a while.
+ This is a jail cell in the Dallas Police Department, and you are alone. It is obvious that you will be here for a while.
    There is a woman here, staring at you.
 
   Illustrations:   scene

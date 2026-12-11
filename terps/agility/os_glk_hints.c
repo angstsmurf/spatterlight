@@ -214,16 +214,20 @@ gagt_punctuation_threshold (int c)
  * formatting characters in it.  If we find one, we'll consider the
  * paragraph to be a "table", that is, it has some quality that we might
  * destroy if we used a proportional font.
+ *
+ * This and gagt_has_space_run() look at the lines from first_line to
+ * last_line, or to the end of the paragraph if last_line is NULL.
  */
 static int
-gagt_has_punctuation_run (gagt_lineref_t first_line)
+gagt_has_punctuation_run (gagt_lineref_t first_line, gagt_lineref_t last_line)
 {
   gagt_lineref_t line;
   int is_table;
 
   is_table = FALSE;
   for (line = first_line;
-       line && !is_table; line = gagt_get_next_paragraph_line (line))
+       line && !is_table;
+       line = line == last_line ? NULL : gagt_get_next_paragraph_line (line))
     {
       int index, counts[UCHAR_MAX + 1], total_counts;
 
@@ -289,14 +293,15 @@ gagt_has_punctuation_run (gagt_lineref_t first_line)
  * trailing spaces).
  */
 static int
-gagt_has_space_run (gagt_lineref_t first_line)
+gagt_has_space_run (gagt_lineref_t first_line, gagt_lineref_t last_line)
 {
   gagt_lineref_t line;
   int is_table;
 
   is_table = FALSE;
   for (line = first_line;
-       line && !is_table; line = gagt_get_next_paragraph_line (line))
+       line && !is_table;
+       line = line == last_line ? NULL : gagt_get_next_paragraph_line (line))
     {
       int index, count;
 
@@ -688,9 +693,26 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
       return;
     }
 
+  /*
+   * An object list is one entry to a line, so a line that looks like a
+   * table row is a table of its own, such as a creature drawn as a rule
+   * under the list.
+   */
+  if (first_line->in_list)
+    {
+      for (line = first_line;
+           line; line = gagt_get_next_paragraph_line (line))
+        {
+          if (gagt_has_punctuation_run (line, line)
+              || gagt_has_space_run (line, line))
+            gagt_set_font_hint_fixed_width (line);
+        }
+    }
+
   /* Phases 2 and 3 -- is the paragraph a table? */
-  is_table = gagt_has_punctuation_run (first_line)
-             || gagt_has_space_run (first_line);
+  is_table = !first_line->in_list
+             && (gagt_has_punctuation_run (first_line, NULL)
+                 || gagt_has_space_run (first_line, NULL));
 
   /*
    * If the paragraph appears to be a table, and if it consists of more than

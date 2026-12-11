@@ -37,9 +37,7 @@ Oh well.  You might as well look around while you're here...
 [ TARDIS Console Room                                     Score: 0  Moves: 0 ]
 Console Room
 
-You are in the TARDIS console room.  The room is dominated by a central console
-containing a mind-boggling array of controls and instruments.  There is a
-scanner mounted on the far wall beside the main doors.
+You are in the TARDIS console room.  The room is dominated by a central console containing a mind-boggling array of controls and instruments.  There is a scanner mounted on the far wall beside the main doors.
    There is a small metal device here.
 
 > get circuit
@@ -213,11 +211,7 @@ You squeeze through the window.
 
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    There is a dead body here.
    There is a brass key here.
@@ -428,11 +422,7 @@ You pick up the rifle.
 [ Storage Room                                           Score: 3  Moves: 76 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    There is a dead body here.
    Against a wall there is a wooden cabinet.
@@ -613,16 +603,12 @@ You slip the ring on your finger and the emerald starts to glow.
 [ Courtyard                                             Score: 3  Moves: 111 ]
 You walk into the courtyard but the mummies don't notice you.  You mingle with the mummies but I don't suggest that you linger.
 
-You are in the courtyard before what looks like a small pyramid.  All about
-you several mummies load machinery into the structure by way of a small
-ramp with leads up into the pyramid.
+You are in the courtyard before what looks like a small pyramid.  All about you several mummies load machinery into the structure by way of a small ramp with leads up into the pyramid.
    There is a piece of heavy equipment here. ( on the ramp )
 
 > in
 [ Inside the Structure                                  Score: 3  Moves: 112 ]
-There are a great many partially-assembled pieces of machinery here, including
-computer banks, fuel cells, and guidance systems.   There is what looks like
-an Egyptian funeral urn here.
+There are a great many partially-assembled pieces of machinery here, including computer banks, fuel cells, and guidance systems.   There is what looks like an Egyptian funeral urn here.
    There is what looks like a small battery here.
 
 > x urn
@@ -638,9 +624,7 @@ You pick up the pack.
 [ Courtyard                                            Score: 13  Moves: 115 ]
 The emerald on the ring has faded somewhat.
 
-You are in the courtyard before what looks like a small pyramid.  All about
-you several mummies load machinery into the structure by way of a small
-ramp with leads up into the pyramid.
+You are in the courtyard before what looks like a small pyramid.  All about you several mummies load machinery into the structure by way of a small ramp with leads up into the pyramid.
    There is a piece of heavy equipment here. ( on the ramp )
 
 > w
@@ -900,11 +884,7 @@ You are standing in a lovely English garden.  The flower beds, though meticulous
 [ Storage Room                                         Score: 25  Moves: 169 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    There is a dead body here.
    Against a wall there is a wooden cabinet.
@@ -1068,10 +1048,7 @@ Just to the south is a small, well-kept lodge.  It's door stands invitingly open
 
 > s
 [ The Lodge                                            Score: 27  Moves: 202 ]
-You are in the Lodge which lies on the grounds of the priory.  Laurence
-Scarman, a independent scientist (or "tinkerer") lives here.  The room is
-quaintly arranged with comfortable-looking furniture.  Upon the dining
-room table is a complicated-looking machine.
+You are in the Lodge which lies on the grounds of the priory.  Laurence Scarman, a independent scientist (or "tinkerer") lives here.  The room is quaintly arranged with comfortable-looking furniture.  Upon the dining room table is a complicated-looking machine.
    Laurence Scarman lies dead on the floor, choked to death.
    There is a framed photograph here.
    There is a magnifying glass here.
@@ -1134,11 +1111,7 @@ You are standing in a lovely English garden.  The flower beds, though meticulous
 [ Storage Room                                         Score: 27  Moves: 213 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    You see a crowbar on the floor.
    There is a dead body here.
@@ -1151,10 +1124,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 
 > e
 [ Temple                                               Score: 27  Moves: 215 ]
-This is the sitting room, or at least it WAS the sitting room until it had been
-converted into what looks like an Egyptian temple. Against one wall is an
-organ.  Various pieces of furniture are scattered across the room.  There is a
-large baywindow on the eastern wall.
+This is the sitting room, or at least it WAS the sitting room until it had been converted into what looks like an Egyptian temple. Against one wall is an organ.  Various pieces of furniture are scattered across the room.  There is a large baywindow on the eastern wall.
    Against the north wall of the room, you see a large sarcophagus.
 
 > examine wall with glass
@@ -1188,8 +1158,7 @@ again.  Marcus Scarman turns and heads out of the room.
 [Press any key...]
 g
 [ Priest's Hole                                        Score: 35  Moves: 218 ]
-This is a tiny priest's hole, with barely enough room to stretch your arms.
-An opening leads north into the main room.
+This is a tiny priest's hole, with barely enough room to stretch your arms. An opening leads north into the main room.
    There are some matches here.
 
 > get matches
@@ -1198,10 +1167,7 @@ You pick up the matches.
 
 > n
 [ Temple                                               Score: 35  Moves: 220 ]
-This is the sitting room, or at least it WAS the sitting room until it had been
-converted into what looks like an Egyptian temple. Against one wall is an
-organ.  Various pieces of furniture are scattered across the room.  There is a
-large baywindow on the eastern wall.
+This is the sitting room, or at least it WAS the sitting room until it had been converted into what looks like an Egyptian temple. Against one wall is an organ.  Various pieces of furniture are scattered across the room.  There is a large baywindow on the eastern wall.
    A small patch is visible in the wallpaper of the southern wall.
    Against the north wall of the room, you see a large sarcophagus.
 
@@ -1233,11 +1199,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 [ Storage Room                                         Score: 35  Moves: 224 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    You see a crowbar on the floor.
    There is a dead body here.
@@ -1268,9 +1230,7 @@ You are standing by a gate to the east.  Through the gate you can see what looks
 [ Courtyard                                            Score: 35  Moves: 229 ]
 You walk into the courtyard but the mummies don't notice you.  You mingle with the mummies but I don't suggest that you linger.
 
-You are in the courtyard before what looks like a small pyramid.  All about
-you several mummies load machinery into the structure by way of a small
-ramp with leads up into the pyramid.
+You are in the courtyard before what looks like a small pyramid.  All about you several mummies load machinery into the structure by way of a small ramp with leads up into the pyramid.
    There is a piece of heavy equipment here. ( on the ramp )
 
 > put gelignite on ramp
@@ -1318,11 +1278,7 @@ You are standing in a lovely English garden.  The flower beds, though meticulous
 [ Storage Room                                         Score: 45  Moves: 238 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    You see a crowbar on the floor.
    There is a dead body here.
@@ -1335,10 +1291,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 
 > e
 [ Temple                                               Score: 45  Moves: 240 ]
-This is the sitting room, or at least it WAS the sitting room until it had been
-converted into what looks like an Egyptian temple. Against one wall is an
-organ.  Various pieces of furniture are scattered across the room.  There is a
-large baywindow on the eastern wall.
+This is the sitting room, or at least it WAS the sitting room until it had been converted into what looks like an Egyptian temple. Against one wall is an organ.  Various pieces of furniture are scattered across the room.  There is a large baywindow on the eastern wall.
    There is a magnifying glass here.
    A small patch is visible in the wallpaper of the southern wall.
    Against the north wall of the room, you see a large sarcophagus.
@@ -1351,9 +1304,7 @@ The sarcophagus begins to glow an eerie green colour.  The lid of the sarcophagu
 [ Anteroom                                             Score: 45  Moves: 242 ]
 You step into the swirling vortex and feel yourself being lifted off your feet. You feel a sense of disorientation as violent patterns of light swirl around you.  Just as you feel you are about to black out...
 
-You are standing in a musty, dark chamber with walls of stone.  Hieroglyphics
-and tapestries adorn the walls of this small room.  To the east you see an open
-and foreboding passageway.  On the southern wall is a spinning vortex.
+You are standing in a musty, dark chamber with walls of stone.  Hieroglyphics and tapestries adorn the walls of this small room.  To the east you see an open and foreboding passageway.  On the southern wall is a spinning vortex.
    In the corner of the room sits an elaborately decorated chest.
    To the south is a swirling vortex.
 
@@ -1401,10 +1352,7 @@ Powerless to move, you can only stand and watch as the mummy puts its cold hands
 
 When you come round you look around you.  Scarman and the mummy have gone. You rub your aching throat.  "Respiratory bypass.  Quite useful in a tight squeeze," you say to yourself.
 
-This is the sitting room, or at least it WAS the sitting room until it had been
-converted into what looks like an Egyptian temple. Against one wall is an
-organ.  Various pieces of furniture are scattered across the room.  There is a
-large baywindow on the eastern wall.
+This is the sitting room, or at least it WAS the sitting room until it had been converted into what looks like an Egyptian temple. Against one wall is an organ.  Various pieces of furniture are scattered across the room.  There is a large baywindow on the eastern wall.
    There is a magnifying glass here.
    A small patch is visible in the wallpaper of the southern wall.
    Against the north wall of the room, you see a large sarcophagus.
@@ -1417,11 +1365,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 [ Storage Room                                         Score: 54  Moves: 248 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    You see a crowbar on the floor.
    There is a dead body here.
    You see a cage here.
@@ -1439,9 +1383,7 @@ You pick up the cage.
 [ TARDIS Console Room                                  Score: 59  Moves: 251 ]
 Console Room
 
-You are in the TARDIS console room.  The room is dominated by a central console
-containing a mind-boggling array of controls and instruments.  There is a
-scanner mounted on the far wall beside the main doors.
+You are in the TARDIS console room.  The room is dominated by a central console containing a mind-boggling array of controls and instruments.  There is a scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
 
 > push button
@@ -1633,9 +1575,7 @@ You are standing in what looks like the entrance chamber to an Egyptian pyramid.
 [ TARDIS Console Room                                  Score: 78  Moves: 295 ]
 Console Room
 
-You are in the TARDIS console room.  The room is dominated by a central console
-containing a mind-boggling array of controls and instruments.  There is a
-scanner mounted on the far wall beside the main doors.
+You are in the TARDIS console room.  The room is dominated by a central console containing a mind-boggling array of controls and instruments.  There is a scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
 
 > pull lever
@@ -1654,11 +1594,7 @@ With a quiet hum, the TARDIS doors open.
 [ Storage Room                                         Score: 78  Moves: 299 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    You see a crowbar on the floor.
    There is a dead body here.
@@ -1684,10 +1620,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 
 > e
 [ Temple                                               Score: 78  Moves: 304 ]
-This is the sitting room, or at least it WAS the sitting room until it had been
-converted into what looks like an Egyptian temple. Against one wall is an
-organ.  Various pieces of furniture are scattered across the room.  There is a
-large baywindow on the eastern wall.
+This is the sitting room, or at least it WAS the sitting room until it had been converted into what looks like an Egyptian temple. Against one wall is an organ.  Various pieces of furniture are scattered across the room.  There is a large baywindow on the eastern wall.
    There is a magnifying glass here.
    A small patch is visible in the wallpaper of the southern wall.
    Against the north wall of the room, you see a large sarcophagus.
@@ -1725,11 +1658,7 @@ You are in the main corridor of the priory.  Doors lead east and west, and the f
 [ Storage Room                                         Score: 93  Moves: 309 ]
 Storage Room
 
-This is a musty room which can't have been used in years.  The whole room is
-crammed with ancient Egyptian artifacts, some of them dating back to the first
-dynasty.  A large evil-looking mummy case stands among many funeral urns and
-painted chests.  There is a portrait handing on the wall.  Looking through the
-open west window, you see a lovely English garden.  A door is to the east.
+This is a musty room which can't have been used in years.  The whole room is crammed with ancient Egyptian artifacts, some of them dating back to the first dynasty.  A large evil-looking mummy case stands among many funeral urns and painted chests.  There is a portrait handing on the wall.  Looking through the open west window, you see a lovely English garden.  A door is to the east.
    The TARDIS is here.
    You see a crowbar on the floor.
    There is a dead body here.
@@ -1741,9 +1670,7 @@ You are finding it difficult to breathe in the smoke-filled air.
 
 Console Room
 
-You are in the TARDIS console room.  The room is dominated by a central console
-containing a mind-boggling array of controls and instruments.  There is a
-scanner mounted on the far wall beside the main doors.
+You are in the TARDIS console room.  The room is dominated by a central console containing a mind-boggling array of controls and instruments.  There is a scanner mounted on the far wall beside the main doors.
    Your felt hat is here.
 
 > pull lever

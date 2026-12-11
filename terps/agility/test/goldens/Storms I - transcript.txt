@@ -41,10 +41,7 @@ An Interactive Mystery Written by Ryan Burrus Copyright (c) 1990 Nightshade Prod
 l
 
 [ Your Room                                               Score: 0  Moves: 0 ]
-This is your rented room in the Stars Hotel. It is cheaply furnished, a bed,
-an ancient dresser, and a paisley lamp are the only adornments. An open
-doorway with a broken lock separates this closet-like room from the hallway to
-the west.
+This is your rented room in the Stars Hotel. It is cheaply furnished, a bed, an ancient dresser, and a paisley lamp are the only adornments. An open doorway with a broken lock separates this closet-like room from the hallway to the west.
    An ancient, tattered bed rests against the far wall of the room.
 
 > look under bed
@@ -53,21 +50,14 @@ You search under your bed, and discover your driver's license. It must have fall
 
 > w
 [ Hallway                                                Score: 10  Moves: 2 ]
-You are standing in the upstairs hallway of the Stars Hotel, which continues
-to the north. A rickety and dangerous-looking stairway, steeply inclined,
-descends into darkness.
+You are standing in the upstairs hallway of the Stars Hotel, which continues to the north. A rickety and dangerous-looking stairway, steeply inclined, descends into darkness.
    A yellow pamphlet has been left here.
 
 > s
 [ Hotel Lobby                                             Score: 5  Moves: 3 ]
 You quickly walk down the stairs.
 
-This is the lobby of the Stars Hotel. (But it is more commonly referred to
-by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
-almost-but-not-quite elegant room. An extremely steep and dangerous-looking
-stairway extends up into the depths of the arched ceiling. The front desk, in
-one corner of the room, looks ready to collapse. The main door is to the
-south.
+This is the lobby of the Stars Hotel. (But it is more commonly referred to by passing tourists as The Roach Motel.) A dusty chandelier hangs over the almost-but-not-quite elegant room. An extremely steep and dangerous-looking stairway extends up into the depths of the arched ceiling. The front desk, in one corner of the room, looks ready to collapse. The main door is to the south.
    The desk clerk is puttering around behind the front desk.
 
 > s
@@ -96,9 +86,7 @@ You are standing underneath an elaborately carved gate. Trimmed hedges and bushe
 [ Shady Path                                              Score: 5  Moves: 9 ]
 You are feeling extremely ill.
 
-You are in Winter Park. Large sycamore trees flourish in all directions,
-and a low cut hedge snakes around the small path between them. Strains of
-off-key music are coming from the east.
+You are in Winter Park. Large sycamore trees flourish in all directions, and a low cut hedge snakes around the small path between them. Strains of off-key music are coming from the east.
    There is a small, round stone here.
    A pear tree is growing along the side of the path.
    A ripe pear is here. (  growing on the tree )
@@ -145,8 +133,7 @@ You are in the Winter Creek Town Library, founded by Professor Nightshade in 193
 
 > s
 [ Front Desk                                             Score: 8  Moves: 20 ]
-You are at the front desk of the library. An arched doorway leads west into
-the Nightshade Reading Room. There is more of the library to the north.
+You are at the front desk of the library. An arched doorway leads west into the Nightshade Reading Room. There is more of the library to the north.
    There is a stack of books here. (  on the desk )
    A nosy librarian is standing behind the desk, sorting the books.
 
@@ -184,9 +171,7 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > n
 [ Flower Shop                                            Score: 8  Moves: 29 ]
-You are in a brightly-lit flower shop. Rows and rows of exotic flowers call
-out to an unsuspecting passerby. The shop is filled with the smell of cut
-grass, emanating from a large glass case in the back.
+You are in a brightly-lit flower shop. Rows and rows of exotic flowers call out to an unsuspecting passerby. The shop is filled with the smell of cut grass, emanating from a large glass case in the back.
    A glass display case shows off the freshest flowers.
    There is a beautiful rose here. (  in the display case )
    A smiling clerk is standing in front of the case.
@@ -232,8 +217,7 @@ You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded
 
 > e
 [ Cemetery                                               Score: 8  Moves: 39 ]
-You are in the Winter Cemetery, a dark, gloomy place with many cracked and
-faded statues and tombstones scattered about.
+You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded statues and tombstones scattered about.
    An ancient tombstone juts out of the ground in front of you.
    A stone vase is mounted on the grave.
 
@@ -251,9 +235,7 @@ You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded
 
 > in
 [ Mausoleum                                             Score: 13  Moves: 43 ]
-This is the Mausoleum of the Professor Nightshade. A lone, broken light bulb
-hangs above the dirty, tiled stone floor. You do a double take, and realize
-that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
+This is the Mausoleum of the Professor Nightshade. A lone, broken light bulb hangs above the dirty, tiled stone floor. You do a double take, and realize that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
    A small silver key is here. (  resting on the box )
    An unusual machine is here. (  on the floor )
    An orange lever is attatched to the side of the machine.
@@ -292,8 +274,7 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > s
 [ Post Office                                           Score: 13  Moves: 52 ]
-This is the Winter Creek Post Office. Rows of P.O. boxes line the walls, most
-of them empty of letters. A cluttered desk sits against the east wall.
+This is the Winter Creek Post Office. Rows of P.O. boxes line the walls, most of them empty of letters. A cluttered desk sits against the east wall.
    There is a purple envelope here. (  on the desk )
    A smiling clerk is watching you.
 
@@ -358,11 +339,7 @@ You are standing in front of a large white door. A road runs past the house to t
 
 > e
 [ Entry Hall                                            Score: 23  Moves: 67 ]
-You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
-an ornate little corner table with ball and claw legs in a corner. Through a
-magnificent archway to the south there is a brightly lit dining room, to the
-north a broad flight of stairs, and to the east another short hallway. You can
-leave the house to the west, through a large white door.
+You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
    Freeman, Professor Nightshade's butler, is in the room.
 
 > give letter to butler
@@ -373,12 +350,7 @@ The butler goes upstairs.
 
 > s
 [ Dining Room                                           Score: 23  Moves: 69 ]
-This is the dining room of the Nightshade estate, with a high ceiling
-supported by dark brown beams. Suspended from the highest point of the arch is
-an expensive 1845 Tiffany Lamp, adding an elegant atmosphere where none is
-needed. There are several circular windows in the south wall of the dining
-room, shedding a greyish light on the long stone dining table. Through a
-swinging door to the east is the kitchen; to the north is the entry hall.
+This is the dining room of the Nightshade estate, with a high ceiling supported by dark brown beams. Suspended from the highest point of the arch is an expensive 1845 Tiffany Lamp, adding an elegant atmosphere where none is needed. There are several circular windows in the south wall of the dining room, shedding a greyish light on the long stone dining table. Through a swinging door to the east is the kitchen; to the north is the entry hall.
    There is a green china cat here. (  on the table )
 
 > get cat
@@ -414,8 +386,7 @@ You are standing beneath a huge stack of wood, almost entirely obscuring the bac
 
 > w
 [ Shed                                                  Score: 28  Moves: 78 ]
-You have entered a small shed in the back of the woodpile. Everything is very
-dusty. Sunlight shines through cracks in the structure.
+You have entered a small shed in the back of the woodpile. Everything is very dusty. Sunlight shines through cracks in the structure.
    A pair of metal cutters has been dropped here.
 
 > get cutters
@@ -472,10 +443,7 @@ You are walking down an upstairs hallway, decorated in rich pastel colors and ac
 
 > n
 [ Bedroom                                               Score: 33  Moves: 92 ]
-You have entered a nicely decorated bedroom, done in golden tones. A large bed
-takes up most of the room. There is a dresser in the corner, and on it rests a
-beautiful gold statue of a soaring eagle. The only exit is through the doorway,
-into the hall to the south.
+You have entered a nicely decorated bedroom, done in golden tones. A large bed takes up most of the room. There is a dresser in the corner, and on it rests a beautiful gold statue of a soaring eagle. The only exit is through the doorway, into the hall to the south.
    A small box from which scratching noises can be heard is here.
 
 > get box
@@ -572,10 +540,7 @@ You are at the beginning of Creek Road, which continues to the east. Tall trees 
 
 > n
 [ Portico                                              Score: 28  Moves: 116 ]
-Tall, white columns hold up the roof of this fabulous mansion, accenting the
-gray stone bricks that form the walls of the structure. A marble archway
-surrounds the carved double mahogany doors to the north. Across the spacious
-lawn, you can see Creek Road.
+Tall, white columns hold up the roof of this fabulous mansion, accenting the gray stone bricks that form the walls of the structure. A marble archway surrounds the carved double mahogany doors to the north. Across the spacious lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > n
@@ -588,10 +553,7 @@ You have entered an extension of the foyer connecting the music room and living 
 
 > e
 [ Living Room                                          Score: 28  Moves: 119 ]
-This is the living room. It houses a small plaid couch, a table, and a marble
-fireplace.  To the north, through a pair of ornate doors, is the den. To the
-east, through another set of carved doors is the dining room, and the west,
-the foyer.
+This is the living room. It houses a small plaid couch, a table, and a marble fireplace.  To the north, through a pair of ornate doors, is the den. To the east, through another set of carved doors is the dining room, and the west, the foyer.
    Richard Winterborn is here.
 
 > n
@@ -600,13 +562,7 @@ You have entered a sizable paneled den with several leather couches and chairs. 
 
 > e
 [ Kitchen                                              Score: 33  Moves: 121 ]
-You have entered a sizable kitchen. The floor is tiled with cheap white
-plastic, and scars appear as you walk across it. Around the room runs a beige
-countertop. Above the marble sink is a tightly curtained window. Rays of
-yellow light seep through the small space between the curtain and the wall.
-An oak door opens into a pantry to the north. The eastern exit leads onto a
-dark staircase, the western, the living room, and the southern, the dining
-room.
+You have entered a sizable kitchen. The floor is tiled with cheap white plastic, and scars appear as you walk across it. Around the room runs a beige countertop. Above the marble sink is a tightly curtained window. Rays of yellow light seep through the small space between the curtain and the wall. An oak door opens into a pantry to the north. The eastern exit leads onto a dark staircase, the western, the living room, and the southern, the dining room.
    An ugly ceramic flower pot is here. (  on the window sill )
    A noisy cook, banging pots and pans, is preparing something on the stove.
 
@@ -627,10 +583,7 @@ You have entered a long room with a huge wood mahogany table in the direct cente
 
 > w
 [ Living Room                                          Score: 33  Moves: 126 ]
-This is the living room. It houses a small plaid couch, a table, and a marble
-fireplace.  To the north, through a pair of ornate doors, is the den. To the
-east, through another set of carved doors is the dining room, and the west,
-the foyer.
+This is the living room. It houses a small plaid couch, a table, and a marble fireplace.  To the north, through a pair of ornate doors, is the den. To the east, through another set of carved doors is the dining room, and the west, the foyer.
    Richard Winterborn is here.
 
 > w
@@ -671,9 +624,7 @@ You are at the end of a long, barren hallway painted gray. To the right is a set
 
 > e
 [ Library                                              Score: 33  Moves: 136 ]
-You are in a small personal library with shelves lining the walls, and a large
-Oriental rug in the center. There are exquisitely carved mahogany doors to the
-west, and another pair to the south.
+You are in a small personal library with shelves lining the walls, and a large Oriental rug in the center. There are exquisitely carved mahogany doors to the west, and another pair to the south.
    A shiny needle is here. (  stuck in the wall )
 
 > get needle
@@ -722,10 +673,7 @@ You have just entered a huge, domed foyer. At the top of the dome, a Tiffany cha
 
 > s
 [ Portico                                              Score: 33  Moves: 148 ]
-Tall, white columns hold up the roof of this fabulous mansion, accenting the
-gray stone bricks that form the walls of the structure. A marble archway
-surrounds the carved double mahogany doors to the north. Across the spacious
-lawn, you can see Creek Road.
+Tall, white columns hold up the roof of this fabulous mansion, accenting the gray stone bricks that form the walls of the structure. A marble archway surrounds the carved double mahogany doors to the north. Across the spacious lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > s
@@ -734,9 +682,7 @@ You are at the beginning of Creek Road, which continues to the east. Tall trees 
 
 > s
 [ Police Station                                       Score: 33  Moves: 150 ]
-You have entered the Police Station of Winter Creek, a small, dark place with
-one small window. A cluttered desk sits against the far wall, and an iron
-holding cell lies to the west.
+You have entered the Police Station of Winter Creek, a small, dark place with one small window. A cluttered desk sits against the far wall, and an iron holding cell lies to the west.
    A snoring police officer is slumped behind the desk.
 
 > drop needle
@@ -787,8 +733,7 @@ You are on East Hensings, a narrow two-lane road extending to the west. The Towe
 
 > n
 [ Dam Gate                                             Score: 38  Moves: 160 ]
-You are at the front of an elaborately carved iron gate. It opens into the
-small but efficient Tower dam.
+You are at the front of an elaborately carved iron gate. It opens into the small but efficient Tower dam.
    A rusty padlock anchors the gate shut.
 
 > break padlock
@@ -805,8 +750,7 @@ You are standing in the Tower Dam. Closed doors lead to the north and east, and 
 
 > s
 [ Power Room                                           Score: 43  Moves: 164 ]
-This is the Power Room. It must be the room that controls all of the functions
-of the Tower Dam, and the electricity of Winter Creek.
+This is the Power Room. It must be the room that controls all of the functions of the Tower Dam, and the electricity of Winter Creek.
    A purple button stands out among the wall.
 
 > push button
@@ -850,12 +794,7 @@ This is Greymist Road, an old, narrow two-lane road which heads off to the west 
 
 > n
 [ Hotel Lobby                                          Score: 38  Moves: 175 ]
-This is the lobby of the Stars Hotel. (But it is more commonly referred to
-by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
-almost-but-not-quite elegant room. An extremely steep and dangerous-looking
-stairway extends up into the depths of the arched ceiling. The front desk, in
-one corner of the room, looks ready to collapse. The main door is to the
-south.
+This is the lobby of the Stars Hotel. (But it is more commonly referred to by passing tourists as The Roach Motel.) A dusty chandelier hangs over the almost-but-not-quite elegant room. An extremely steep and dangerous-looking stairway extends up into the depths of the arched ceiling. The front desk, in one corner of the room, looks ready to collapse. The main door is to the south.
    Elizabeth Frost is here.
    The desk clerk is puttering around behind the front desk.
 
@@ -863,9 +802,7 @@ south.
 [ Hallway                                              Score: 43  Moves: 176 ]
 You quickly walk up the stairs.
 
-You are standing in the upstairs hallway of the Stars Hotel, which continues
-to the north. A rickety and dangerous-looking stairway, steeply inclined,
-descends into darkness.
+You are standing in the upstairs hallway of the Stars Hotel, which continues to the north. A rickety and dangerous-looking stairway, steeply inclined, descends into darkness.
    A yellow pamphlet has been left here.
 
 > n
@@ -887,21 +824,14 @@ You are standing in the upstairs hallway of the Stars Hotel. There is a doorway 
 
 > s
 [ Hallway                                              Score: 43  Moves: 181 ]
-You are standing in the upstairs hallway of the Stars Hotel, which continues
-to the north. A rickety and dangerous-looking stairway, steeply inclined,
-descends into darkness.
+You are standing in the upstairs hallway of the Stars Hotel, which continues to the north. A rickety and dangerous-looking stairway, steeply inclined, descends into darkness.
    A yellow pamphlet has been left here.
 
 > s
 [ Hotel Lobby                                          Score: 38  Moves: 182 ]
 You quickly walk down the stairs.
 
-This is the lobby of the Stars Hotel. (But it is more commonly referred to
-by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
-almost-but-not-quite elegant room. An extremely steep and dangerous-looking
-stairway extends up into the depths of the arched ceiling. The front desk, in
-one corner of the room, looks ready to collapse. The main door is to the
-south.
+This is the lobby of the Stars Hotel. (But it is more commonly referred to by passing tourists as The Roach Motel.) A dusty chandelier hangs over the almost-but-not-quite elegant room. An extremely steep and dangerous-looking stairway extends up into the depths of the arched ceiling. The front desk, in one corner of the room, looks ready to collapse. The main door is to the south.
    The desk clerk is puttering around behind the front desk.
 
 > s
@@ -910,8 +840,7 @@ This is Greymist Road, an old, narrow two-lane road which heads off to the west 
 
 > e
 [ Intersection                                         Score: 43  Moves: 184 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > s
@@ -964,8 +893,7 @@ You are at the foot of a narrow, short flight of stairs leading up to an attic. 
 
 > u
 [ Attic                                                Score: 43  Moves: 197 ]
-You are in a tightly narrow room formed by the beams of the roof. Dust has
-settled over everything, giving the room a very dingy, dirty look.
+You are in a tightly narrow room formed by the beams of the roof. Dust has settled over everything, giving the room a very dingy, dirty look.
    A burned and blackened torch has been left here.
 
 > get torch
@@ -1042,9 +970,7 @@ You are standing under a once gaudy park gate, now faded and splintered in spots
 
 > e
 [ Midway                                               Score: 38  Moves: 214 ]
-This is the midway of the amusement park. Broken walkways run across the
-ground, grass growing through the many cracks. A desolate roller-coaster is
-falling apart to the north. There is more of the midway to the south.
+This is the midway of the amusement park. Broken walkways run across the ground, grass growing through the many cracks. A desolate roller-coaster is falling apart to the north. There is more of the midway to the south.
    Elizabeth Frost is here.
 
 > s
@@ -1089,8 +1015,7 @@ SMASH! The mirror shatters into thousands of pieces.
 
 > e
 [ Small Chamber                                        Score: 48  Moves: 225 ]
-You are in a small chamber in the hall of mirrors. A shattered mirror reveals
-an opening to the west.
+You are in a small chamber in the hall of mirrors. A shattered mirror reveals an opening to the west.
    There is a small queen chess piece here.
 
 > get queen
@@ -1131,9 +1056,7 @@ You are on the midway of the forgotten amusement park. Broken walkways run acros
 
 > n
 [ Midway                                               Score: 48  Moves: 235 ]
-This is the midway of the amusement park. Broken walkways run across the
-ground, grass growing through the many cracks. A desolate roller-coaster is
-falling apart to the north. There is more of the midway to the south.
+This is the midway of the amusement park. Broken walkways run across the ground, grass growing through the many cracks. A desolate roller-coaster is falling apart to the north. There is more of the midway to the south.
    Elizabeth Frost is here.
 
 > w
@@ -1146,8 +1069,7 @@ You are on a broad main street going straight to the north and south. A once bri
 
 > n
 [ Intersection                                         Score: 53  Moves: 238 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > w
@@ -1156,12 +1078,7 @@ This is Greymist Road, an old, narrow two-lane road which heads off to the west 
 
 > n
 [ Hotel Lobby                                          Score: 48  Moves: 240 ]
-This is the lobby of the Stars Hotel. (But it is more commonly referred to
-by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
-almost-but-not-quite elegant room. An extremely steep and dangerous-looking
-stairway extends up into the depths of the arched ceiling. The front desk, in
-one corner of the room, looks ready to collapse. The main door is to the
-south.
+This is the lobby of the Stars Hotel. (But it is more commonly referred to by passing tourists as The Roach Motel.) A dusty chandelier hangs over the almost-but-not-quite elegant room. An extremely steep and dangerous-looking stairway extends up into the depths of the arched ceiling. The front desk, in one corner of the room, looks ready to collapse. The main door is to the south.
    The desk clerk is puttering around behind the front desk.
    Gavin Temple, a rather nervous-looking young man, is lounging about.
 
@@ -1169,9 +1086,7 @@ south.
 [ Hallway                                              Score: 53  Moves: 241 ]
 You quickly walk up the stairs.
 
-You are standing in the upstairs hallway of the Stars Hotel, which continues
-to the north. A rickety and dangerous-looking stairway, steeply inclined,
-descends into darkness.
+You are standing in the upstairs hallway of the Stars Hotel, which continues to the north. A rickety and dangerous-looking stairway, steeply inclined, descends into darkness.
    A yellow pamphlet has been left here.
 
 > w
@@ -1579,9 +1494,7 @@ You pick up the brass key.
 
 > e
 [ Hallway                                              Score: 58  Moves: 343 ]
-You are standing in the upstairs hallway of the Stars Hotel, which continues
-to the north. A rickety and dangerous-looking stairway, steeply inclined,
-descends into darkness.
+You are standing in the upstairs hallway of the Stars Hotel, which continues to the north. A rickety and dangerous-looking stairway, steeply inclined, descends into darkness.
    A yellow pamphlet has been left here.
    Elizabeth Frost is here.
 
@@ -1593,12 +1506,7 @@ You pick up the yellow pamphlet.
 [ Hotel Lobby                                          Score: 58  Moves: 345 ]
 You quickly walk down the stairs.
 
-This is the lobby of the Stars Hotel. (But it is more commonly referred to
-by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
-almost-but-not-quite elegant room. An extremely steep and dangerous-looking
-stairway extends up into the depths of the arched ceiling. The front desk, in
-one corner of the room, looks ready to collapse. The main door is to the
-south.
+This is the lobby of the Stars Hotel. (But it is more commonly referred to by passing tourists as The Roach Motel.) A dusty chandelier hangs over the almost-but-not-quite elegant room. An extremely steep and dangerous-looking stairway extends up into the depths of the arched ceiling. The front desk, in one corner of the room, looks ready to collapse. The main door is to the south.
    The desk clerk is puttering around behind the front desk.
 
 > s
@@ -1607,8 +1515,7 @@ This is Greymist Road, an old, narrow two-lane road which heads off to the west 
 
 > e
 [ Intersection                                         Score: 63  Moves: 347 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > s
@@ -1625,27 +1532,22 @@ This is a broad, three-lane side street which continues to the west. Gabled arch
 
 > n
 [ Museum Lobby                                         Score: 58  Moves: 351 ]
-You are standing in a luxurious lobby. Exquisite paintings and statues adorn
-the richly furnished room. A carpet of many colors covers the fine wood floor,
-forming a path leading through the museum.
+You are standing in a luxurious lobby. Exquisite paintings and statues adorn the richly furnished room. A carpet of many colors covers the fine wood floor, forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > n
 [ Museum Hall                                          Score: 58  Moves: 352 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room. The museum lobby is to the south.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > w
 [ Museum Hall                                          Score: 58  Moves: 353 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > n
 [ Museum Hall                                          Score: 58  Moves: 354 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > e
@@ -1662,8 +1564,7 @@ You drop the license.
 
 > e
 [ Storage Room                                         Score: 62  Moves: 358 ]
-You are in an "Employees Only" room in the Winter Creek museum.  Broken statues
-and clusters of junk hide the floor here. The only exit is to the west.
+You are in an "Employees Only" room in the Winter Creek museum.  Broken statues and clusters of junk hide the floor here. The only exit is to the west.
    A small form is here.
    The museum's security alarm panel is mounted on the wall.
 
@@ -1679,27 +1580,22 @@ The alarm panel emits a short BEEP, and clicks.
 
 > w
 [ Museum Hall                                          Score: 62  Moves: 361 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room. A narrow doorway marked "Employees Only" is to the
-east.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. A narrow doorway marked "Employees Only" is to the east.
    Your driver's license is here.
 
 > w
 [ Museum Hall                                          Score: 62  Moves: 362 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > s
 [ Museum Hall                                          Score: 62  Moves: 363 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > e
 [ Museum Hall                                          Score: 62  Moves: 364 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room. The museum lobby is to the south.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > get painting
@@ -1716,9 +1612,7 @@ You put on the pendant.
 
 > s
 [ Museum Lobby                                         Score: 72  Moves: 368 ]
-You are standing in a luxurious lobby. Exquisite paintings and statues adorn
-the richly furnished room. A carpet of many colors covers the fine wood floor,
-forming a path leading through the museum.
+You are standing in a luxurious lobby. Exquisite paintings and statues adorn the richly furnished room. A carpet of many colors covers the fine wood floor, forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > s
@@ -1739,8 +1633,7 @@ You are on a broad main street going straight to the north and south. A once bri
 
 > n
 [ Intersection                                         Score: 77  Moves: 373 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > w
@@ -1757,11 +1650,7 @@ You are standing at the end of Greymist Road, an old, narrow two lane street tha
 
 > w
 [ Etta's Antiques                                      Score: 77  Moves: 377 ]
-This is an old house which has been changed into an antique shop. There is a
-roaring fire in the fireplace, but it gives no heat to warm the strange bitter
-chill in the room. Numerous items fill a row of shelves and display cases
-lining the walls. Most of the doors are locked, but an open one looks very
-inviting to the south. Everything looks very fragile and very expensive.
+This is an old house which has been changed into an antique shop. There is a roaring fire in the fireplace, but it gives no heat to warm the strange bitter chill in the room. Numerous items fill a row of shelves and display cases lining the walls. Most of the doors are locked, but an open one looks very inviting to the south. Everything looks very fragile and very expensive.
    There is a beautifully intricate Greek urn here. (  on a antique table )
    An old woman is here, dusting the antiques.
 
@@ -1787,8 +1676,7 @@ This is Greymist Road, an old, narrow two-lane road which heads off to the west 
 
 > e
 [ Intersection                                         Score: 83  Moves: 383 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > n
@@ -1836,9 +1724,7 @@ You are in Winter Park. Large beech trees flourish in all directions, and a low 
 
 > s
 [ Winter Park                                          Score: 78  Moves: 394 ]
-The tall, ancient trees of the park tower above you, giving you a general
-feeling of unease. You catch the word,"Abracadabra!" from the center of the
-park.
+The tall, ancient trees of the park tower above you, giving you a general feeling of unease. You catch the word,"Abracadabra!" from the center of the park.
    A balloon vendor is walking about the park, hawking his wares.
 
 > buy balloon
@@ -1862,8 +1748,7 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > s
 [ Intersection                                         Score: 88  Moves: 399 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    A pair of metal cutters has been dropped here.
 
 > get cutters
@@ -1884,15 +1769,13 @@ You are in the Winter Creek Town Library, founded by Professor Nightshade in 193
 
 > s
 [ Front Desk                                           Score: 88  Moves: 404 ]
-You are at the front desk of the library. An arched doorway leads west into
-the Nightshade Reading Room. There is more of the library to the north.
+You are at the front desk of the library. An arched doorway leads west into the Nightshade Reading Room. There is more of the library to the north.
    There is a stack of books here. (  on the desk )
    A nosy librarian is standing behind the desk, sorting the books.
 
 > w
 [ Nightshade Reading Room                              Score: 93  Moves: 405 ]
-This is a sizable room filled with many antique benches, tables, and shelves
-of old books. An arched doorway heads east to the front desk.
+This is a sizable room filled with many antique benches, tables, and shelves of old books. An arched doorway heads east to the front desk.
    A folded newspaper tabloid is here. (  on a table )
 
 > get newspaper
@@ -1901,8 +1784,7 @@ You pick up the folded newspaper.
 
 > e
 [ Front Desk                                           Score: 93  Moves: 407 ]
-You are at the front desk of the library. An arched doorway leads west into
-the Nightshade Reading Room. There is more of the library to the north.
+You are at the front desk of the library. An arched doorway leads west into the Nightshade Reading Room. There is more of the library to the north.
    There is a stack of books here. (  on the desk )
    A nosy librarian is standing behind the desk, sorting the books.
 
@@ -1920,34 +1802,27 @@ This is a broad, three-lane side street which continues to the west. Gabled arch
 
 > n
 [ Museum Lobby                                         Score: 93  Moves: 411 ]
-You are standing in a luxurious lobby. Exquisite paintings and statues adorn
-the richly furnished room. A carpet of many colors covers the fine wood floor,
-forming a path leading through the museum.
+You are standing in a luxurious lobby. Exquisite paintings and statues adorn the richly furnished room. A carpet of many colors covers the fine wood floor, forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > n
 [ Museum Hall                                          Score: 93  Moves: 412 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room. The museum lobby is to the south.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > w
 [ Museum Hall                                          Score: 93  Moves: 413 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > n
 [ Museum Hall                                          Score: 93  Moves: 414 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > e
 [ Museum Hall                                          Score: 93  Moves: 415 ]
-This is a wide, richly furnished hall in the Winter Creek Museum. Art and
-statues adorn the room. A narrow doorway marked "Employees Only" is to the
-east.
+This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. A narrow doorway marked "Employees Only" is to the east.
    Your driver's license is here.
 
 > e
@@ -1955,8 +1830,7 @@ east.
 
 > e
 [ Storage Room                                         Score: 93  Moves: 417 ]
-You are in an "Employees Only" room in the Winter Creek museum.  Broken statues
-and clusters of junk hide the floor here. The only exit is to the west.
+You are in an "Employees Only" room in the Winter Creek museum.  Broken statues and clusters of junk hide the floor here. The only exit is to the west.
    The museum's security alarm panel is mounted on the wall.
 
 > turn panel
@@ -1971,8 +1845,7 @@ The alarm panel begins to BEEP loudly. There is a sound of running feet, and you
 
 For some reason, you break and try to run to freedom. The guard, however, has other ideas. He grabs you and takes you, struggling, to the holding cell in the police station.
 
-You are in a small, dark cell in the Winter Creek Police Station. Murky light
-is filtered in from the narrow window above.
+You are in a small, dark cell in the Winter Creek Police Station. Murky light is filtered in from the narrow window above.
    A small black key is here.
    Richard Winterborn is here.
 
@@ -2068,10 +1941,7 @@ You are at the beginning of Creek Road, which continues to the east. Tall trees 
 
 > n
 [ Portico                                              Score: 98  Moves: 436 ]
-Tall, white columns hold up the roof of this fabulous mansion, accenting the
-gray stone bricks that form the walls of the structure. A marble archway
-surrounds the carved double mahogany doors to the north. Across the spacious
-lawn, you can see Creek Road.
+Tall, white columns hold up the roof of this fabulous mansion, accenting the gray stone bricks that form the walls of the structure. A marble archway surrounds the carved double mahogany doors to the north. Across the spacious lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > n
@@ -2116,143 +1986,103 @@ You have now unlocked the door.
 
 > w
 [ Black Bedroom                                        Score: 98  Moves: 447 ]
-You are in a small bedroom, but the bed is missing. It is painted black, and
-has a black carpet. A doorway leads east.
+You are in a small bedroom, but the bed is missing. It is painted black, and has a black carpet. A doorway leads east.
    Professor Nightshade is here.
 
 > e
 [ Hallway                                              Score: 98  Moves: 448 ]
-You are in a long, barren hallway painted gray, that continues to the east and
-west. There is an open doorway to the south.
+You are in a long, barren hallway painted gray, that continues to the east and west. There is an open doorway to the south.
    Professor Nightshade is here.
 
 > w
 [ Hallway                                              Score: 98  Moves: 449 ]
-You are in a long, barren hallway painted gray that continues to the north and
-east. There is an open doorway to the west, and a wide, carpeted flight of
-stairs to the south.
+You are in a long, barren hallway painted gray that continues to the north and east. There is an open doorway to the west, and a wide, carpeted flight of stairs to the south.
    Professor Nightshade is here.
 
 > s
 [ Top of Stairs                                        Score: 98  Moves: 450 ]
-You are standing at the top of a wide staircase, covered with expensive
-carpeting and wood paneling. Various niches contain several small but detailed
-statues. To the north, the stairway breaks into a long, gray hallway.
+You are standing at the top of a wide staircase, covered with expensive carpeting and wood paneling. Various niches contain several small but detailed statues. To the north, the stairway breaks into a long, gray hallway.
    Professor Nightshade is here.
 
 > d
 [ Middle of Stairs                                     Score: 98  Moves: 451 ]
-You are walking on a wide staircase covered with expensive carpeting and wood
-paneling. Various niches house several little but very detailed statues.
+You are walking on a wide staircase covered with expensive carpeting and wood paneling. Various niches house several little but very detailed statues.
    Professor Nightshade is here.
 
 > d
 [ Bottom of Stairs                                     Score: 98  Moves: 452 ]
-You are at the bottom of a very wide and richly carpeted stairway. To the
-south is a large hall.
+You are at the bottom of a very wide and richly carpeted stairway. To the south is a large hall.
    Professor Nightshade is here.
 
 > s
 [ Foyer                                                Score: 98  Moves: 453 ]
-You have entered an extension of the foyer connecting the music room and
-living area, and it leads north to the bottom of a great staircase.
+You have entered an extension of the foyer connecting the music room and living area, and it leads north to the bottom of a great staircase.
    Professor Nightshade is here.
 
 > s
 [ Foyer                                                Score: 98  Moves: 454 ]
-You have just entered a huge, domed foyer. At the top of the dome, a Tiffany
-chandelier hangs, brightly lit. Exquisite paintings on the wall complement the
-expensive Oriental rug covering the floor. The foyer opens out to the north,
-and there is a oak coat closet to the west.
+You have just entered a huge, domed foyer. At the top of the dome, a Tiffany chandelier hangs, brightly lit. Exquisite paintings on the wall complement the expensive Oriental rug covering the floor. The foyer opens out to the north, and there is a oak coat closet to the west.
    Professor Nightshade is here.
 
 > s
 [ Portico                                              Score: 98  Moves: 455 ]
-Tall, white columns hold up the roof of this fabulous mansion, accenting the
-gray stone bricks that form the walls of the structure. A marble archway
-surrounds the carved double mahogany doors to the north. Across the spacious
-lawn, you can see Creek Road.
+Tall, white columns hold up the roof of this fabulous mansion, accenting the gray stone bricks that form the walls of the structure. A marble archway surrounds the carved double mahogany doors to the north. Across the spacious lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
    Professor Nightshade is here.
 
 > s
 [ Creek Road                                           Score: 98  Moves: 456 ]
-You are at the beginning of Creek Road, which continues to the east. Tall
-trees line the road on either side, shading the entire area. A dominant
-mansion adds a touch of splendor to the street. The Police Station is to
-the south.
+You are at the beginning of Creek Road, which continues to the east. Tall trees line the road on either side, shading the entire area. A dominant mansion adds a touch of splendor to the street. The Police Station is to the south.
    Professor Nightshade is here.
 
 > e
 [ Creek Road                                           Score: 98  Moves: 457 ]
-This is the middle of Creek Road. Tall trees line the street on each side,
-shading the area. Far to the west you can see a large mansion. A recently-
-built flower shop to the north hawks its wares in its large show windows.
-The Post Office is to the south.
+This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recently-built flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
    Professor Nightshade is here.
 
 > e
 [ Creek Road/Fleming                                   Score: 98  Moves: 458 ]
-The road turns south to an intersection here, and continues on to the west.
-A large, gabled park gate is open to the east. There is a small crowd forming
-around it. You can hear strains of off-key show themes coming from the
-direction of the park.
+The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
    Professor Nightshade is here.
 
 > s
 [ Fleming Avenue                                       Score: 98  Moves: 459 ]
-You are standing on a long road stretching out of sight to the south. The
-grass growing along the edge of the road is well manicured, but the street
-still looks shabby due to old dilapidated buildings rising up around it.
+You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
    Professor Nightshade is here.
 
 > s
 [ Intersection                                         Score: 98  Moves: 460 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
 
 > s
 [ Fleming Avenue                                       Score: 98  Moves: 461 ]
-You are on a broad main street going straight to the north and south. A once
-brightly colored park gate, now dull and fading, allows passage into a ruined
-amusement park to the east.
+You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
    Professor Nightshade is here.
 
 > s
 [ Fleming/Pheauzalt                                    Score: 98  Moves: 462 ]
-You are on a broad main street, curving to the west and north. A plain,
-unadorned two story building rises to the east, nestled among many ruined
-houses.
+You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
    Professor Nightshade is here.
 
 > w
 [ Pheazault Avenue                                     Score: 98  Moves: 463 ]
-This is a broad, three-lane side street which continues to the west. Gabled
-arches hold up many exquisitely carved pillars, adorning a sizable museum. The
-entrance is to the north of the street.
+This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
    Professor Nightshade is here.
 
 > w
 [ Pheazault Avenue                                     Score: 98  Moves: 464 ]
-You are on a broad, three-lane side street which continues on to the west,
-over a bridge. A beautiful three story mansion with two towers expands across
-several acres on the south side of the street.
+You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
    Professor Nightshade is here.
 
 > s
 [ Front Door                                           Score: 98  Moves: 465 ]
-You are standing in front of a large white door. A road runs past the house to
-the south. You may enter the house to the east.
+You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
    Professor Nightshade is here.
 
 > e
 [ Entry Hall                                           Score: 98  Moves: 466 ]
-You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
-an ornate little corner table with ball and claw legs in a corner. Through a
-magnificent archway to the south there is a brightly lit dining room, to the
-north a broad flight of stairs, and to the east another short hallway. You can
-leave the house to the west, through a large white door.
+You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
    Professor Nightshade is here.
 
 > e
@@ -2260,24 +2090,17 @@ leave the house to the west, through a large white door.
 
 > e
 [ Short Hallway                                        Score: 98  Moves: 468 ]
-You have entered a small, octagonal hallway with several paintings on the wall.
-There is a master bedroom to the north, a parlor to the east, and another hall
-to the west.
+You have entered a small, octagonal hallway with several paintings on the wall. There is a master bedroom to the north, a parlor to the east, and another hall to the west.
    Professor Nightshade is here.
 
 > e
 [ Living Room                                          Score: 98  Moves: 469 ]
-You have entered the living room, which consists of nothing but a couch and a
-few chairs. Arched doorways open to the west and east. A pair of double doors
-opens into the study to the north.
+You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
    Professor Nightshade is here.
 
 > n
 [ Study                                                Score: 98  Moves: 470 ]
-You have entered a wood-paneled study. Leather couches and chairs decorate the
-room, along with a stone fireplace and a beautiful French rug. An oak door is
-on the north wall, and a pair of mahogany doors are on the east wall. Through
-an arch to the south, you can see the living room.
+You have entered a wood-paneled study. Leather couches and chairs decorate the room, along with a stone fireplace and a beautiful French rug. An oak door is on the north wall, and a pair of mahogany doors are on the east wall. Through an arch to the south, you can see the living room.
    Professor Nightshade is here.
 
 > unlock door
@@ -2286,10 +2109,7 @@ You have now unlocked the door.
 
 > e
 [ Library                                              Score: 98  Moves: 472 ]
-You are in a dusty library. Bookshelves filled with ancient-looking books line
-the four walls, almost reaching the arched ceiling. A circular-woven rug is in
-the center of the room, and on that is a carved stone statue. To the west,
-through a pair of mahogany doors, is the study.
+You are in a dusty library. Bookshelves filled with ancient-looking books line the four walls, almost reaching the arched ceiling. A circular-woven rug is in the center of the room, and on that is a carved stone statue. To the west, through a pair of mahogany doors, is the study.
    An antique chess board is here. (  on an antique table )
    Professor Nightshade is here.
 
@@ -2299,15 +2119,12 @@ You move the queen to pawn four. There is a loud click, and a section of the wal
 
 > ne
 [ Bottom of Stairs                                     Score: 88  Moves: 474 ]
-You are in a circular room at the bottom of a winding spiral staircase. To the
-southwest the room opens into a library.
+You are in a circular room at the bottom of a winding spiral staircase. To the southwest the room opens into a library.
    Professor Nightshade is here.
 
 > u
 [ Middle of Stairs                                     Score: 88  Moves: 475 ]
-You are in the middle of a winding iron staircase. Several windows around you,
-set deep into the rock walls of the tower show an overgrown lawn with many
-weeds.
+You are in the middle of a winding iron staircase. Several windows around you, set deep into the rock walls of the tower show an overgrown lawn with many weeds.
    Professor Nightshade is here.
 
 > u
@@ -2322,11 +2139,7 @@ You hear a faint cry, as if from a raven. The trap door drops open with a bang.
 
 > u
 [ Cupola                                              Score: 118  Moves: 478 ]
-You have entered a hexagonally-shaped room. Four windows overlook the town of
-Winter Creek, and another town on the horizon to the west. Each wall is
-painted a different color, and on them hang barometers, thermometers, and
-other weather instruments. In the center of the room is a raised dais with a
-stone pillar on top of it. A winding staircase leads downstairs.
+You have entered a hexagonally-shaped room. Four windows overlook the town of Winter Creek, and another town on the horizon to the west. Each wall is painted a different color, and on them hang barometers, thermometers, and other weather instruments. In the center of the room is a raised dais with a stone pillar on top of it. A winding staircase leads downstairs.
    A large glass orb is here. (  on the pedestal )
 
    Professor Nightshade is here.
@@ -2345,129 +2158,97 @@ You are walking on an iron spiral staircase winding up through a trap door into 
 
 > d
 [ Middle of Stairs                                     Score: 93  Moves: 481 ]
-You are in the middle of a winding iron staircase. Several windows around you,
-set deep into the rock walls of the tower show an overgrown lawn with many
-weeds.
+You are in the middle of a winding iron staircase. Several windows around you, set deep into the rock walls of the tower show an overgrown lawn with many weeds.
    Professor Nightshade is here.
 
 > d
 [ Bottom of Stairs                                     Score: 93  Moves: 482 ]
 Lightning forks across the sky, charging the air around you.
 
-You are in a circular room at the bottom of a winding spiral staircase. To the
-southwest the room opens into a library.
+You are in a circular room at the bottom of a winding spiral staircase. To the southwest the room opens into a library.
    Professor Nightshade is here.
 
 > sw
 [ Library                                              Score: 93  Moves: 483 ]
-You are in a dusty library. Bookshelves filled with ancient-looking books line
-the four walls, almost reaching the arched ceiling. A circular-woven rug is in
-the center of the room, and on that is a carved stone statue. To the west,
-through a pair of mahogany doors, is the study.
+You are in a dusty library. Bookshelves filled with ancient-looking books line the four walls, almost reaching the arched ceiling. A circular-woven rug is in the center of the room, and on that is a carved stone statue. To the west, through a pair of mahogany doors, is the study.
    An antique chess board is here. (  on an antique table )
    Professor Nightshade is here.
 
 > w
 [ Study                                                Score: 93  Moves: 484 ]
-You have entered a wood-paneled study. Leather couches and chairs decorate the
-room, along with a stone fireplace and a beautiful French rug. An oak door is
-on the north wall, and a pair of mahogany doors are on the east wall. Through
-an arch to the south, you can see the living room.
+You have entered a wood-paneled study. Leather couches and chairs decorate the room, along with a stone fireplace and a beautiful French rug. An oak door is on the north wall, and a pair of mahogany doors are on the east wall. Through an arch to the south, you can see the living room.
    Professor Nightshade is here.
 
 > s
 [ Living Room                                          Score: 93  Moves: 485 ]
-You have entered the living room, which consists of nothing but a couch and a
-few chairs. Arched doorways open to the west and east. A pair of double doors
-opens into the study to the north.
+You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
    Professor Nightshade is here.
 
 > w
 [ Short Hallway                                        Score: 93  Moves: 486 ]
 Rain begins to pour from the sky, thoroughly drenching you.
 
-You have entered a small, octagonal hallway with several paintings on the wall.
-There is a master bedroom to the north, a parlor to the east, and another hall
-to the west.
+You have entered a small, octagonal hallway with several paintings on the wall. There is a master bedroom to the north, a parlor to the east, and another hall to the west.
    Professor Nightshade is here.
 
 > w
 [ Entry Hall                                           Score: 93  Moves: 487 ]
-You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
-an ornate little corner table with ball and claw legs in a corner. Through a
-magnificent archway to the south there is a brightly lit dining room, to the
-north a broad flight of stairs, and to the east another short hallway. You can
-leave the house to the west, through a large white door.
+You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
    Professor Nightshade is here.
 
 > w
 [ Front Door                                           Score: 93  Moves: 488 ]
-You are standing in front of a large white door. A road runs past the house to
-the south. You may enter the house to the east.
+You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
    Professor Nightshade is here.
 
 > n
 [ Pheazault Avenue                                     Score: 93  Moves: 489 ]
 A snow flurry blows up into your face, making you cough and gasp.
 
-You are on a broad, three-lane side street which continues on to the west,
-over a bridge. A beautiful three story mansion with two towers expands across
-several acres on the south side of the street.
+You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
    Professor Nightshade is here.
 
 > e
 [ Pheazault Avenue                                     Score: 93  Moves: 490 ]
-This is a broad, three-lane side street which continues to the west. Gabled
-arches hold up many exquisitely carved pillars, adorning a sizable museum. The
-entrance is to the north of the street.
+This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
    Professor Nightshade is here.
 
 > e
 [ Fleming/Pheauzalt                                    Score: 93  Moves: 491 ]
 Lightning forks across the sky, charging the air around you.
 
-You are on a broad main street, curving to the west and north. A plain,
-unadorned two story building rises to the east, nestled among many ruined
-houses.
+You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
    Professor Nightshade is here.
 
 > n
 [ Fleming Avenue                                       Score: 93  Moves: 492 ]
-You are on a broad main street going straight to the north and south. A once
-brightly colored park gate, now dull and fading, allows passage into a ruined
-amusement park to the east.
+You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
    Professor Nightshade is here.
 
 > n
 [ Intersection                                         Score: 93  Moves: 493 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
 
 > e
 [ West Hensings                                        Score: 93  Moves: 494 ]
 Lightning forks across the sky, charging the air around you.
 
-You are on Hensings, a narrow two-lane road leading to the east and west.
-Black marble rises to form the walls of Winter Creek's only bank, The Last
-National, to the north.
+You are on Hensings, a narrow two-lane road leading to the east and west. Black marble rises to form the walls of Winter Creek's only bank, The Last National, to the north.
    Professor Nightshade is here.
 
 > e
 [ East Hensings                                        Score: 93  Moves: 495 ]
 A snow flurry blows up into your face, making you cough and gasp.
 
-You are on East Hensings, a narrow two-lane road extending to the west. The
-Tower Dam rises up to the north, and a tall arched gate leads into Winter
-Cemetery to the south.
+You are on East Hensings, a narrow two-lane road extending to the west. The Tower Dam rises up to the north, and a tall arched gate leads into Winter Cemetery to the south.
    Professor Nightshade is here.
 
 > s
 [ Cemetery                                             Score: 93  Moves: 496 ]
 A snow flurry blows up into your face, making you cough and gasp.
 
-You are in the Winter Cemetery, a dark, gloomy place with many cracked and
-faded statues and tombstones scattered about.
+You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded statues and tombstones scattered about.
    Professor Nightshade is here.
 
 > s
@@ -2478,9 +2259,7 @@ You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded
 
 > in
 [ Mausoleum                                            Score: 98  Moves: 498 ]
-This is the Mausoleum of the Professor Nightshade. A lone, broken light bulb
-hangs above the dirty, tiled stone floor. You do a double take, and realize
-that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
+This is the Mausoleum of the Professor Nightshade. A lone, broken light bulb hangs above the dirty, tiled stone floor. You do a double take, and realize that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
    A small silver key is here. (  resting on the box )
    An unusual machine is here. (  on the floor )
    An orange lever is attatched to the side of the machine.
@@ -2515,31 +2294,25 @@ You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded
 
 > n
 [ Cemetery                                             Score: 98  Moves: 504 ]
-You are in the Winter Cemetery, a dark, gloomy place with many cracked and
-faded statues and tombstones scattered about.
+You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded statues and tombstones scattered about.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > n
 [ East Hensings                                        Score: 98  Moves: 505 ]
-You are on East Hensings, a narrow two-lane road extending to the west. The
-Tower Dam rises up to the north, and a tall arched gate leads into Winter
-Cemetery to the south.
+You are on East Hensings, a narrow two-lane road extending to the west. The Tower Dam rises up to the north, and a tall arched gate leads into Winter Cemetery to the south.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > w
 [ West Hensings                                        Score: 98  Moves: 506 ]
-You are on Hensings, a narrow two-lane road leading to the east and west.
-Black marble rises to form the walls of Winter Creek's only bank, The Last
-National, to the north.
+You are on Hensings, a narrow two-lane road leading to the east and west. Black marble rises to form the walls of Winter Creek's only bank, The Last National, to the north.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > w
 [ Intersection                                         Score: 98  Moves: 507 ]
-You are at an intersection of four streets. Fleming Avenue to the north and
-south, Greymist Road to the west, and Hensings, east.
+You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2547,74 +2320,55 @@ south, Greymist Road to the west, and Hensings, east.
 [ Fleming Avenue                                       Score: 98  Moves: 508 ]
 Lightning forks across the sky, charging the air around you.
 
-You are on a broad main street going straight to the north and south. A once
-brightly colored park gate, now dull and fading, allows passage into a ruined
-amusement park to the east.
+You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > s
 [ Fleming/Pheauzalt                                    Score: 98  Moves: 509 ]
-You are on a broad main street, curving to the west and north. A plain,
-unadorned two story building rises to the east, nestled among many ruined
-houses.
+You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > w
 [ Pheazault Avenue                                     Score: 98  Moves: 510 ]
-This is a broad, three-lane side street which continues to the west. Gabled
-arches hold up many exquisitely carved pillars, adorning a sizable museum. The
-entrance is to the north of the street.
+This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > w
 [ Pheazault Avenue                                     Score: 98  Moves: 511 ]
-You are on a broad, three-lane side street which continues on to the west,
-over a bridge. A beautiful three story mansion with two towers expands across
-several acres on the south side of the street.
+You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > s
 [ Front Door                                           Score: 98  Moves: 512 ]
-You are standing in front of a large white door. A road runs past the house to
-the south. You may enter the house to the east.
+You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > e
 [ Entry Hall                                           Score: 98  Moves: 513 ]
-You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
-an ornate little corner table with ball and claw legs in a corner. Through a
-magnificent archway to the south there is a brightly lit dining room, to the
-north a broad flight of stairs, and to the east another short hallway. You can
-leave the house to the west, through a large white door.
+You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > e
 [ Short Hallway                                        Score: 98  Moves: 514 ]
-You have entered a small, octagonal hallway with several paintings on the wall.
-There is a master bedroom to the north, a parlor to the east, and another hall
-to the west.
+You have entered a small, octagonal hallway with several paintings on the wall. There is a master bedroom to the north, a parlor to the east, and another hall to the west.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > e
 [ Living Room                                          Score: 98  Moves: 515 ]
-You have entered the living room, which consists of nothing but a couch and a
-few chairs. Arched doorways open to the west and east. A pair of double doors
-opens into the study to the north.
+You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > e
 [ Parlor                                               Score: 98  Moves: 516 ]
-This is the parlor, an antiquely-decorated room with several spiral floor
-lamps and a small paisley couch; next to the couch is an antique King Louis
-the IV table. A stained cedar door opens onto the back porch to the east.
+This is the parlor, an antiquely-decorated room with several spiral floor lamps and a small paisley couch; next to the couch is an antique King Louis the IV table. A stained cedar door opens onto the back porch to the east.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2622,9 +2376,7 @@ the IV table. A stained cedar door opens onto the back porch to the east.
 [ Back Porch                                           Score: 98  Moves: 517 ]
 Lightning forks across the sky, charging the air around you.
 
-You are standing on a large cement porch in the back lawn of the mansion. You
-see green, rolling hills to the east, which look a little bit overgrown. An
-enormous woodpile to the south has enough firewood to last three winters.
+You are standing on a large cement porch in the back lawn of the mansion. You see green, rolling hills to the east, which look a little bit overgrown. An enormous woodpile to the south has enough firewood to last three winters.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2645,9 +2397,7 @@ You pick up the moebius device.
 
 > n
 [ Back Porch                                          Score: 108  Moves: 521 ]
-You are standing on a large cement porch in the back lawn of the mansion. You
-see green, rolling hills to the east, which look a little bit overgrown. An
-enormous woodpile to the south has enough firewood to last three winters.
+You are standing on a large cement porch in the back lawn of the mansion. You see green, rolling hills to the east, which look a little bit overgrown. An enormous woodpile to the south has enough firewood to last three winters.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2655,26 +2405,19 @@ enormous woodpile to the south has enough firewood to last three winters.
 [ Parlor                                              Score: 108  Moves: 522 ]
 Rain begins to pour from the sky, thoroughly drenching you.
 
-This is the parlor, an antiquely-decorated room with several spiral floor
-lamps and a small paisley couch; next to the couch is an antique King Louis
-the IV table. A stained cedar door opens onto the back porch to the east.
+This is the parlor, an antiquely-decorated room with several spiral floor lamps and a small paisley couch; next to the couch is an antique King Louis the IV table. A stained cedar door opens onto the back porch to the east.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > w
 [ Living Room                                         Score: 108  Moves: 523 ]
-You have entered the living room, which consists of nothing but a couch and a
-few chairs. Arched doorways open to the west and east. A pair of double doors
-opens into the study to the north.
+You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > n
 [ Study                                               Score: 108  Moves: 524 ]
-You have entered a wood-paneled study. Leather couches and chairs decorate the
-room, along with a stone fireplace and a beautiful French rug. An oak door is
-on the north wall, and a pair of mahogany doors are on the east wall. Through
-an arch to the south, you can see the living room.
+You have entered a wood-paneled study. Leather couches and chairs decorate the room, along with a stone fireplace and a beautiful French rug. An oak door is on the north wall, and a pair of mahogany doors are on the east wall. Through an arch to the south, you can see the living room.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2682,10 +2425,7 @@ an arch to the south, you can see the living room.
 [ Library                                             Score: 108  Moves: 525 ]
 Lightning forks across the sky, charging the air around you.
 
-You are in a dusty library. Bookshelves filled with ancient-looking books line
-the four walls, almost reaching the arched ceiling. A circular-woven rug is in
-the center of the room, and on that is a carved stone statue. To the west,
-through a pair of mahogany doors, is the study.
+You are in a dusty library. Bookshelves filled with ancient-looking books line the four walls, almost reaching the arched ceiling. A circular-woven rug is in the center of the room, and on that is a carved stone statue. To the west, through a pair of mahogany doors, is the study.
    An antique chess board is here. (  on an antique table )
    Professor Nightshade is here.
    A cute green cat is here.
@@ -2694,16 +2434,13 @@ through a pair of mahogany doors, is the study.
 [ Bottom of Stairs                                    Score: 108  Moves: 526 ]
 A snow flurry blows up into your face, making you cough and gasp.
 
-You are in a circular room at the bottom of a winding spiral staircase. To the
-southwest the room opens into a library.
+You are in a circular room at the bottom of a winding spiral staircase. To the southwest the room opens into a library.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > u
 [ Middle of Stairs                                    Score: 108  Moves: 527 ]
-You are in the middle of a winding iron staircase. Several windows around you,
-set deep into the rock walls of the tower show an overgrown lawn with many
-weeds.
+You are in the middle of a winding iron staircase. Several windows around you, set deep into the rock walls of the tower show an overgrown lawn with many weeds.
    Professor Nightshade is here.
    A cute green cat is here.
 
@@ -2718,11 +2455,7 @@ You are walking on an iron spiral staircase winding up through a trap door into 
 
 > u
 [ Cupola                                              Score: 133  Moves: 529 ]
-You have entered a hexagonally-shaped room. Four windows overlook the town of
-Winter Creek, and another town on the horizon to the west. Each wall is
-painted a different color, and on them hang barometers, thermometers, and
-other weather instruments. In the center of the room is a raised dais with a
-stone pillar on top of it. A winding staircase leads downstairs.
+You have entered a hexagonally-shaped room. Four windows overlook the town of Winter Creek, and another town on the horizon to the west. Each wall is painted a different color, and on them hang barometers, thermometers, and other weather instruments. In the center of the room is a raised dais with a stone pillar on top of it. A winding staircase leads downstairs.
    A large glass orb is here. (  on the pedestal )
 
    Professor Nightshade is here.
@@ -2747,11 +2480,7 @@ Later, you learn that when you got Mr. Winterborn arrested, you foiled his plans
 
 Stay tuned for more of Professor Nightshade's adventures and inventions in STORMS II: In the Eye, coming soon exclusively from Nightshade. If you'd like to see a catalog of Nightshade's deluxe collection of Interactive Fiction or our graphic adventures, write us and we'll send you a catalog. STORMS I has been a Nightshade Production.
 
-You have entered a hexagonally-shaped room. Four windows overlook the town of
-Winter Creek, and another town on the horizon to the west. Each wall is
-painted a different color, and on them hang barometers, thermometers, and
-other weather instruments. In the center of the room is a raised dais with a
-stone pillar on top of it. A winding staircase leads downstairs.
+You have entered a hexagonally-shaped room. Four windows overlook the town of Winter Creek, and another town on the horizon to the west. Each wall is painted a different color, and on them hang barometers, thermometers, and other weather instruments. In the center of the room is a raised dais with a stone pillar on top of it. A winding staircase leads downstairs.
    A large glass orb is here. (  on the pedestal )
 
    Professor Nightshade is here.

@@ -211,6 +211,7 @@ struct gagt_line_s
   int is_hyphenated;              /* Line hyphenated flag. */
   int keeps_hyphen;               /* Hyphen stays when line is joined. */
   int is_list_item;               /* Line begins an object list entry. */
+  int in_list;                    /* Line is part of an object list. */
 
   gagt_paragraphref_t paragraph;  /* Paragraph containing the line. */
   gagt_font_hint_t font_hint;     /* Line's font hint. */
@@ -234,6 +235,7 @@ struct gagt_paragraph_s
   gagt_specialref_t special;      /* Special paragraph entry. */
 
   int line_count;                 /* Number of lines in the paragraph. */
+  int runs_on;                    /* No blank line before the next one. */
   int id;                         /* Paragraph id, sequence, for debug only. */
 
   gagt_paragraphref_t next;       /* List next element. */

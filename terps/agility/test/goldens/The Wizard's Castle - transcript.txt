@@ -37,8 +37,7 @@ This is the long, dusty road to the famous castle of the Weird Wizard. To the Ea
 
 > w
 [ This is the garden of a peasan                          Score: 0  Moves: 2 ]
-In the garden are two struggling daisies, and a lot of rocks. The
-door of the hut is locked. To the North is a small path.
+In the garden are two struggling daisies, and a lot of rocks. The door of the hut is locked. To the North is a small path.
    There is a long-handled shovel here.
 
 > get shovel
@@ -53,10 +52,7 @@ This is a small paddock, dug from the forest by the peasant. The soil seems to h
 [ In a paddock.                                           Score: 0  Moves: 5 ]
 Hello, what's this!
 
-This is a small paddock, dug from the forest by the peasant. The
-soil seems to have been freshly dug. To the North and West are
-dangerous woods, full of trolls and other unmentionables. South is
-the  small garden, and the road is East.
+This is a small paddock, dug from the forest by the peasant. The soil seems to have been freshly dug. To the North and West are dangerous woods, full of trolls and other unmentionables. South is the  small garden, and the road is East.
    A lovely ebony sword lies on the ground.
 
 > get sword
@@ -90,9 +86,7 @@ This is the long, dusty road to the famous castle of the Weird Wizard. To the Ea
 
 > e
 [ These are the frightening wood                         Score: 0  Moves: 13 ]
-There is a road West, and there is a small path North, but it is not
-safe to leave the beaten path in this area. In fact, it's not too safe
-ON the beaten path!
+There is a road West, and there is a small path North, but it is not safe to leave the beaten path in this area. In fact, it's not too safe ON the beaten path!
    There is a shiny brass trumpet here.
 
 > get trumpet
@@ -101,9 +95,7 @@ You pick up the brass trumpet.
 
 > n
 [ A clearing.                                            Score: 0  Moves: 15 ]
-This is a small clearing in the forest. Grim sounds float
-occasionally from the trees. The only safe paths seem to be West
-and South.
+This is a small clearing in the forest. Grim sounds float occasionally from the trees. The only safe paths seem to be West and South.
    A beautiful white horse is prancing about.
 
 > ride horse
@@ -122,8 +114,7 @@ The road seems to wind forever among cliffs and crevasses. It's a long way to an
 [ Outside the castle.                                    Score: 0  Moves: 19 ]
 The drawbridge is lowered. Strangely, you see nobody about!
 
-To the North lies the castle, its many turrets poking towards the
-sky. Around it is a moat, filled with ... logs?
+To the North lies the castle, its many turrets poking towards the sky. Around it is a moat, filled with ... logs?
    An open drawbridge invites you to ENTER the CASTLE.
    Around the castle is a moat.
 
@@ -135,9 +126,7 @@ This is the foyer of an imposing castle. South is an open drawbridge, North a co
 [ A magician's workroom.                                 Score: 0  Moves: 21 ]
 You leave your horse outside, being beautifully well-mannered.
 
-This is the workroom of a wizard or magician. There are locked
-cupboards around the walls, filled with wands, crystal balls and
-packs of cards. (He is a fiend for playing Patience).
+This is the workroom of a wizard or magician. There are locked cupboards around the walls, filled with wands, crystal balls and packs of cards. (He is a fiend for playing Patience).
    There is a book of spells here.
 
 > unlock book with key
@@ -154,9 +143,7 @@ You have memorized every spell in the book! You can CAST a SPELL at whatever you
 
 > n
 [ A bedroom.                                             Score: 0  Moves: 25 ]
-This is the magician's bedroom. The bed is unmade, and the
-cupboards are all magically locked. There is a small table by the
-bed.
+This is the magician's bedroom. The bed is unmade, and the cupboards are all magically locked. There is a small table by the bed.
    There is a can of Dragonicide here.
 
 > get can
@@ -165,9 +152,7 @@ You pick up the spray can.
 
 > s
 [ A magician's workroom.                                 Score: 0  Moves: 27 ]
-This is the workroom of a wizard or magician. There are locked
-cupboards around the walls, filled with wands, crystal balls and
-packs of cards. (He is a fiend for playing Patience).
+This is the workroom of a wizard or magician. There are locked cupboards around the walls, filled with wands, crystal balls and packs of cards. (He is a fiend for playing Patience).
    There is a book of spells here.
 
 > w
@@ -176,8 +161,7 @@ This is the foyer of an imposing castle. South is an open drawbridge, North a co
 
 > n
 [ The main corridor.                                     Score: 0  Moves: 29 ]
-This is the main corridor of this part of the castle. The North
-wall is solid stone, with carvings of strange creatures on it.
+This is the main corridor of this part of the castle. The North wall is solid stone, with carvings of strange creatures on it.
    The Black Knight bars your way!
 
 > attack knight
@@ -186,30 +170,24 @@ The Black Knight lunges back at you, and a flurry of blows are exchanged. You ar
 
 > w
 [ The dragon cage.                                       Score: 0  Moves: 31 ]
-This is a room where the magician likes to keep his pets. It has a
-lot of scratch marks and burn marks on the walls, and the
-furniture is strangely chewed.
+This is a room where the magician likes to keep his pets. It has a lot of scratch marks and burn marks on the walls, and the furniture is strangely chewed.
    To the west is a locked door.
    A large dragon is with you.
 
 > e
 [ The main corridor.                                     Score: 0  Moves: 32 ]
-This is the main corridor of this part of the castle. The North
-wall is solid stone, with carvings of strange creatures on it.
+This is the main corridor of this part of the castle. The North wall is solid stone, with carvings of strange creatures on it.
    An eldrich sword lies discarded on the ground.
    A large dragon is with you.
 
 > s
 [ The castle foyer.                                      Score: 0  Moves: 33 ]
-This is the foyer of an imposing castle. South is an open
-drawbridge, North a corridor which goes off to the left. East is a
-small, comfortable-looking room.
+This is the foyer of an imposing castle. South is an open drawbridge, North a corridor which goes off to the left. East is a small, comfortable-looking room.
    A large dragon is with you.
 
 > s
 [ Outside the castle.                                    Score: 0  Moves: 34 ]
-To the North lies the castle, its many turrets poking towards the
-sky. Around it is a moat, filled with ... logs?
+To the North lies the castle, its many turrets poking towards the sky. Around it is a moat, filled with ... logs?
    A beautiful white horse is prancing about.
    An open drawbridge invites you to ENTER the CASTLE.
    Around the castle is a moat.
@@ -226,15 +204,12 @@ This is the foyer of an imposing castle. South is an open drawbridge, North a co
 
 > n
 [ The main corridor.                                     Score: 0  Moves: 37 ]
-This is the main corridor of this part of the castle. The North
-wall is solid stone, with carvings of strange creatures on it.
+This is the main corridor of this part of the castle. The North wall is solid stone, with carvings of strange creatures on it.
    An eldrich sword lies discarded on the ground.
 
 > w
 [ The dragon cage.                                       Score: 0  Moves: 38 ]
-This is a room where the magician likes to keep his pets. It has a
-lot of scratch marks and burn marks on the walls, and the
-furniture is strangely chewed.
+This is a room where the magician likes to keep his pets. It has a lot of scratch marks and burn marks on the walls, and the furniture is strangely chewed.
    To the west is a locked door.
 
 > s
@@ -243,10 +218,7 @@ This is a dimly-lit room, with an alcove East, and a door North.
 
 > e
 [ The art gallery.                                       Score: 0  Moves: 40 ]
-This must be the castle art gallery. The walls are covered in
-paintings of varying quality, probably because the artist has
-economically tried to use blood instead of red paint. One of the
-wall panels is a slightly different colour from the others,
+This must be the castle art gallery. The walls are covered in paintings of varying quality, probably because the artist has economically tried to use blood instead of red paint. One of the wall panels is a slightly different colour from the others,
    and seems to have a lot of grubby handprints on it.
    Pictures on the walls stare at you.
 
@@ -254,9 +226,7 @@ wall panels is a slightly different colour from the others,
 [ A secret room.                                         Score: 0  Moves: 41 ]
 The panel swings back and you step through. Oh no! Not another locked box??
 
-This is a secret room. So secret that nobody has put any furniture
-in it. The only exit seems to be the panel you came in through to
-the west.
+This is a secret room. So secret that nobody has put any furniture in it. The only exit seems to be the panel you came in through to the west.
    A battered mahogany box is here.
 
 > open box
@@ -271,10 +241,7 @@ You pick up the beautiful ruby.
 
 > w
 [ The art gallery.                                       Score: 0  Moves: 44 ]
-This must be the castle art gallery. The walls are covered in
-paintings of varying quality, probably because the artist has
-economically tried to use blood instead of red paint. One of the
-wall panels is a slightly different colour from the others,
+This must be the castle art gallery. The walls are covered in paintings of varying quality, probably because the artist has economically tried to use blood instead of red paint. One of the wall panels is a slightly different colour from the others,
    and seems to have a lot of grubby handprints on it.
    Pictures on the walls stare at you.
 
@@ -284,15 +251,12 @@ This is a dimly-lit room, with an alcove East, and a door North.
 
 > n
 [ The dragon cage.                                       Score: 0  Moves: 46 ]
-This is a room where the magician likes to keep his pets. It has a
-lot of scratch marks and burn marks on the walls, and the
-furniture is strangely chewed.
+This is a room where the magician likes to keep his pets. It has a lot of scratch marks and burn marks on the walls, and the furniture is strangely chewed.
    To the west is a locked door.
 
 > e
 [ The main corridor.                                     Score: 0  Moves: 47 ]
-This is the main corridor of this part of the castle. The North
-wall is solid stone, with carvings of strange creatures on it.
+This is the main corridor of this part of the castle. The North wall is solid stone, with carvings of strange creatures on it.
    An eldrich sword lies discarded on the ground.
 
 > s
@@ -301,8 +265,7 @@ This is the foyer of an imposing castle. South is an open drawbridge, North a co
 
 > s
 [ Outside the castle.                                    Score: 0  Moves: 49 ]
-To the North lies the castle, its many turrets poking towards the
-sky. Around it is a moat, filled with ... logs?
+To the North lies the castle, its many turrets poking towards the sky. Around it is a moat, filled with ... logs?
    A beautiful white horse is prancing about.
    An open drawbridge invites you to ENTER the CASTLE.
    Around the castle is a moat.
@@ -313,9 +276,7 @@ The road is long, and seems to go on forever. East is a small clearing, but West
 
 > s
 [ On the Road.                                           Score: 0  Moves: 51 ]
-This is the long, dusty road to the famous castle of the Weird
-Wizard. To the East are the terrible woods. To the West is a
-peasant's cottage.
+This is the long, dusty road to the famous castle of the Weird Wizard. To the East are the terrible woods. To the West is a peasant's cottage.
    A vast skeleton army is in your way!
 
 > cast spell

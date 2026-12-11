@@ -38,41 +38,24 @@ There are other, smaller things to do, but you'll find out about them without me
 [Press any key...]
 
 [ Entrance                                                Score: 0  Moves: 0 ]
-You are standing in front of a very important looking entrance-thinger. You
-know the ones, with sandstone lions and big steps and stuff. Across the top of
-the entrance is written "Tumbulgum University", along with some Latin words
-that nobody can understand. The whole effect is very awe-inspiring, and gives
-you a feeling of total insignificance. There is only one thing for you to
-do.... enter. (After all, that's what entrances are for.)
+You are standing in front of a very important looking entrance-thinger. You know the ones, with sandstone lions and big steps and stuff. Across the top of the entrance is written "Tumbulgum University", along with some Latin words that nobody can understand. The whole effect is very awe-inspiring, and gives you a feeling of total insignificance. There is only one thing for you to do.... enter. (After all, that's what entrances are for.)
    Next to the entrance-thinger, there is a faded sign.
 
 > in
 [ Administration                                          Score: 0  Moves: 1 ]
-This is the foyer of the Administration building. It is large and very boring.
-It is filled with secretaries doing whatever it is that secretaries actually
-do. The roof is high and domed, and looks like it hasn't been cleaned since
-the University was opened (yesterday). There are exits, mostly through
-sandstone arches, in every direction except south. There is also a staircase,
-which appears to lead upward. (But only because you're at the bottom.)
+This is the foyer of the Administration building. It is large and very boring. It is filled with secretaries doing whatever it is that secretaries actually do. The roof is high and domed, and looks like it hasn't been cleaned since the University was opened (yesterday). There are exits, mostly through sandstone arches, in every direction except south. There is also a staircase, which appears to lead upward. (But only because you're at the bottom.)
    There is a large door to the west.
 
 > n
 [ Storeroom                                               Score: 0  Moves: 2 ]
-This is, in fact, a storeroom. (Perhaps this is why things are stored here.)
-The only exit is via the stairs to the south, leading up. To the east there is
-a wall. At the moment there is very little else of interest here except what
-I tell you on the next line. If there's nothing there, there's nothing here.
+This is, in fact, a storeroom. (Perhaps this is why things are stored here.) The only exit is via the stairs to the south, leading up. To the east there is a wall. At the moment there is very little else of interest here except what I tell you on the next line. If there's nothing there, there's nothing here.
    There is an ancient typewriter here.
 
 > push wall
 [ Room Of Much Dust                                       Score: 1  Moves: 3 ]
 Pushing the wall. Now there's a novel idea. Where'd you come up with that? The wall slides out of the way, revealing a passage to the east. Which, naturally, you enter. It's dark and musty, and probably full of the sorts of things your mother would jump on the table and scream about, but you enter it anyway. The wall reassumes its position behind you. The passage twists and turns until it finally opens into a junction.
 
-This set of tunnels was probably designed specifically so that girls could
-be smuggled into or out of the nearby college at night. There are three exits
-from this room, tunnels leading off to the northwest, northeast, and south.
-There is a huge amount of dust here, considering the University only opened
-yesterday. (It was probably imported specially.)
+This set of tunnels was probably designed specifically so that girls could be smuggled into or out of the nearby college at night. There are three exits from this room, tunnels leading off to the northwest, northeast, and south. There is a huge amount of dust here, considering the University only opened yesterday. (It was probably imported specially.)
    There is an Acme Halo Repair Kit here.
       There are Halo Repair instructions. (in the repair kit)
 
@@ -92,9 +75,7 @@ You are inside Tumbulgum Residential College. It has many architecturally useles
 
 > w
 [ Back Of College                                         Score: 1  Moves: 7 ]
-You are at the back of the college. To the east is a wall with a doorway in
-it leading into the college. West from here is a forested area. To the north
-is a strange hazy grey area, which swirls ceaselessly and has no shape.
+You are at the back of the college. To the east is a wall with a doorway in it leading into the college. West from here is a forested area. To the north is a strange hazy grey area, which swirls ceaselessly and has no shape.
    There is a tin of paint here.
    There is a sign to the north.
 
@@ -108,21 +89,12 @@ You are inside Tumbulgum Residential College. It has many architecturally useles
 
 > s
 [ A Long Garden Path                                     Score: 1  Moves: 10 ]
-This path differs from every other garden path in that it is very, very, very
-LONG. We're talking longer than the Yellow Brick Road here kids. Longer than
-a Baptist church service even. Longer than an elephant's.... boy, is it long!
-(You know it is not the Yellow Brick Road though. The distinct lack of yellow
-bricks is a dead giveaway.) The path runs northeast to southwest.
+This path differs from every other garden path in that it is very, very, very LONG. We're talking longer than the Yellow Brick Road here kids. Longer than a Baptist church service even. Longer than an elephant's.... boy, is it long! (You know it is not the Yellow Brick Road though. The distinct lack of yellow bricks is a dead giveaway.) The path runs northeast to southwest.
    Sprayed above the underpass is some graffiti.
 
 > sw
 [ A Garden Path                                          Score: 1  Moves: 11 ]
-You are on a nice grassy path outside the ARTS building. (This is possibly the
-most boring location in the whole game.) There are trees and all those other
-park-type plants all around. To the north and northwest, arches enter various
-parts of the ARTS building. Thankfully, trees block your view to the east. To
-the southwest are more lovely green things, while to the northeast an underpass
-has been constructed specifically so that path users do not have to enter ARTS.
+You are on a nice grassy path outside the ARTS building. (This is possibly the most boring location in the whole game.) There are trees and all those other park-type plants all around. To the north and northwest, arches enter various parts of the ARTS building. Thankfully, trees block your view to the east. To the southwest are more lovely green things, while to the northeast an underpass has been constructed specifically so that path users do not have to enter ARTS.
    There is a tube lying here.
 
 > get tube
@@ -163,8 +135,7 @@ Floor Four, and still no sign of a break in the never-ending whiteness. A small 
 
 > u
 [ Ivory Tower, Floor 5                                   Score: 1  Moves: 21 ]
-You are inside the Ivory Tower. I don't know what goes in this room yet, so
-come back later. A small spiral staircase winds both up and down from here.
+You are inside the Ivory Tower. I don't know what goes in this room yet, so come back later. A small spiral staircase winds both up and down from here.
    There is a form here. It looks important.
 
 > get form
@@ -177,13 +148,7 @@ This appears to be the Physics Research floor. You can tell that from the sign a
 
 > s
 [ Physics Research                                       Score: 1  Moves: 24 ]
-A Physics experiment is in progress here. There are lots of little bits of
-wire and small broken pieces of machinery embedded in the carpet, and the
-occasional tuft of hair indicates the level of frustration these people have
-reached. There are many scratches on the walls, and black soot stains cover
-the ceiling. It appears that whatever is being built here has exploded many
-times. Pages of notes are spread across the room in a haphazard fashion,
-covered in scrawls that could easily pass for Arabic. The only exit is north.
+A Physics experiment is in progress here. There are lots of little bits of wire and small broken pieces of machinery embedded in the carpet, and the occasional tuft of hair indicates the level of frustration these people have reached. There are many scratches on the walls, and black soot stains cover the ceiling. It appears that whatever is being built here has exploded many times. Pages of notes are spread across the room in a haphazard fashion, covered in scrawls that could easily pass for Arabic. The only exit is north.
    There is a machine here that looks very.... interesting.
    There is a control panel here. (attached to the machine)
    There is a Physics researcher here. She looks busy.
@@ -279,11 +244,7 @@ You are a cat. (I'm never going to let you forget this!)
 
 Gee, it's surprising what a difference being a cat can make! For instance, you get to see things that nobody else does. Like that machete I'm going to tell you about at the end of the next paragraph or so. It was there all along, hidden in the grass, and you just couldn't see it. Amazing, huh?
 
-This path differs from every other garden path in that it is very, very, very
-LONG. We're talking longer than the Yellow Brick Road here kids. Longer than
-a Baptist church service even. Longer than an elephant's.... boy, is it long!
-(You know it is not the Yellow Brick Road though. The distinct lack of yellow
-bricks is a dead giveaway.) The path runs northeast to southwest.
+This path differs from every other garden path in that it is very, very, very LONG. We're talking longer than the Yellow Brick Road here kids. Longer than a Baptist church service even. Longer than an elephant's.... boy, is it long! (You know it is not the Yellow Brick Road though. The distinct lack of yellow bricks is a dead giveaway.) The path runs northeast to southwest.
    There is a sharp machete here.
    Sprayed above the underpass is some graffiti.
 
@@ -371,11 +332,7 @@ You are in another part of the ARTS building. After the last room, this one shou
 [ Lost And Found                                         Score: 6  Moves: 55 ]
 You were once a cat. (I told you I wouldn't let you forget!)
 
-This room is much like the door leading to it. Small, nondescript, and
-vaguely room-shaped. People come here to find things they have lost, or lose
-things they have found. There is a counter here, where all the things that get
-lost usually end up. Some people are just so careless with their possessions.
-There is something sort of doorlike to the southwest.
+This room is much like the door leading to it. Small, nondescript, and vaguely room-shaped. People come here to find things they have lost, or lose things they have found. There is a counter here, where all the things that get lost usually end up. Some people are just so careless with their possessions. There is something sort of doorlike to the southwest.
    There is an Acme Halo Repair Kit here.
       There are Halo Repair instructions. (in the repair kit)
    There is a tube lying here.
@@ -412,10 +369,7 @@ You are on a nice grassy path outside the ARTS building. (This is possibly the m
 
 > sw
 [ A Garden Path                                          Score: 6  Moves: 60 ]
-Birds twitter as the sun filters peacefully onto this path. You take a deep
-breath of polluted air and pretend it tastes good. Trees abound. You can see
-the Medicine building to the southeast, while other exits can be found in most
-directions. There are many nasty bushes to the west.
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
    The nasty bushes have been hacked to bits by your lightning machete attack.
 
 > e
@@ -424,9 +378,7 @@ This is a narrow walkway between two buildings. Sandstone walls tower above you.
 
 > e
 [ Mall                                                   Score: 6  Moves: 62 ]
-It's a mall. What does it look like? I don't know! What do you expect a mall
-to look like? You've seen one before, use your imagination. There are exits in
-most directions.
+It's a mall. What does it look like? I don't know! What do you expect a mall to look like? You've seen one before, use your imagination. There are exits in most directions.
    There is a full waterpistol here.
 
 > get waterpistol
@@ -439,12 +391,7 @@ You are in a craft shop. Many leather and wooden and metal things for making oth
 
 > e
 [ Storeroom                                              Score: 6  Moves: 65 ]
-There are shelves full of little boxes, and the little boxes are full of many
-little leather and wooden and metal things. Who would have guessed there'd be
-such a huge market for stuff like that? Maybe there's not, which is why they're
-in the storeroom instead of some silly twit's pocket, or on his keyring, or
-making marks on his coffee table. There may be some objects of interest here,
-but it's unlikely, and finding them could be hell. Forget about it.
+There are shelves full of little boxes, and the little boxes are full of many little leather and wooden and metal things. Who would have guessed there'd be such a huge market for stuff like that? Maybe there's not, which is why they're in the storeroom instead of some silly twit's pocket, or on his keyring, or making marks on his coffee table. There may be some objects of interest here, but it's unlikely, and finding them could be hell. Forget about it.
    There is a small box here.
 
 > get glitter
@@ -465,10 +412,7 @@ This is a narrow walkway between two buildings. Sandstone walls tower above you.
 
 > w
 [ A Garden Path                                          Score: 6  Moves: 70 ]
-Birds twitter as the sun filters peacefully onto this path. You take a deep
-breath of polluted air and pretend it tastes good. Trees abound. You can see
-the Medicine building to the southeast, while other exits can be found in most
-directions. There are many nasty bushes to the west.
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
    The nasty bushes have been hacked to bits by your lightning machete attack.
 
 > se
@@ -521,9 +465,7 @@ Yep, I told you it would get more intersting. There is a doorway leading south. 
 
 > u
 [ Ivory Tower, Top                                       Score: 6  Moves: 83 ]
-This room has a cheerful air about it. It's still ivory-coloured, but you can
-overlook that. Everything seems brighter and better. In a radical break with
-tradition, the small spiral staircase winds only down from here.
+This room has a cheerful air about it. It's still ivory-coloured, but you can overlook that. Everything seems brighter and better. In a radical break with tradition, the small spiral staircase winds only down from here.
    There is a cracked halo lying here.
    Karen, the Nearest Thing To God is here. She is halo-less.
 
@@ -611,21 +553,12 @@ This room in the Medicine building is devoted to displaying the endeavours of me
 [ A Garden Path                                        Score: 12  Moves: 101 ]
 You were once a cat. (I told you I wouldn't let you forget!)
 
-Birds twitter as the sun filters peacefully onto this path. You take a deep
-breath of polluted air and pretend it tastes good. Trees abound. You can see
-the Medicine building to the southeast, while other exits can be found in most
-directions. There are many nasty bushes to the west.
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
    The nasty bushes have been hacked to bits by your lightning machete attack.
 
 > n
 [ A Garden Path                                        Score: 12  Moves: 102 ]
-This is a path. It looks like many new trees have been planted here by
-greenies on a weekend working bee. Some of the trees have been planted
-upside-down, suggesting that many of the planters were not paying attention at
-the time (or any time, for that matter). You can go north, east, or southwest
-to other paths. To the northeast is a building labelled ARTS in letters large
-enough for the visually impaired to read from the Moon. An arch is visible to
-the northwest. There are many nasty bushes to the south.
+This is a path. It looks like many new trees have been planted here by greenies on a weekend working bee. Some of the trees have been planted upside-down, suggesting that many of the planters were not paying attention at the time (or any time, for that matter). You can go north, east, or southwest to other paths. To the northeast is a building labelled ARTS in letters large enough for the visually impaired to read from the Moon. An arch is visible to the northwest. There are many nasty bushes to the south.
    There is a red brick here.
 
 > get brick
@@ -650,13 +583,7 @@ You are currently trying to swim in a neck-deep viscous brown goo that is allege
 
 > d
 [ Under The Lake                                       Score: 12  Moves: 108 ]
-It's a good thing you're wearing that mask and snorkel, otherwise you wouldn't
-be able to see a thing under here. Looking through the mask, you can now see
-some of the unmentionable wiggly things you felt before. There is also a lot of
-rubbish here, foremost among them a retired Kelvinator with bonus vegetable &
-fruit crisper. Other, more general junk, such as tins, wrappers, car tyres,
-duck droppings (from before they left), and other boring things can be found
-all around. Just the usual bottom of the duckpond type stuff.
+It's a good thing you're wearing that mask and snorkel, otherwise you wouldn't be able to see a thing under here. Looking through the mask, you can now see some of the unmentionable wiggly things you felt before. There is also a lot of rubbish here, foremost among them a retired Kelvinator with bonus vegetable & fruit crisper. Other, more general junk, such as tins, wrappers, car tyres, duck droppings (from before they left), and other boring things can be found all around. Just the usual bottom of the duckpond type stuff.
    There is a silver money card here. (  in the mud )
 
 > get card
@@ -683,10 +610,7 @@ This is a path. It looks like many new trees have been planted here by greenies 
 
 > e
 [ A Garden Path                                        Score: 12  Moves: 114 ]
-Birds twitter as the sun filters peacefully onto this path. You take a deep
-breath of polluted air and pretend it tastes good. Trees abound. You can see
-the Medicine building to the southeast, while other exits can be found in most
-directions. There are many nasty bushes to the west.
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
    The nasty bushes have been hacked to bits by your lightning machete attack.
 
 > e
@@ -699,12 +623,7 @@ It's a mall. What does it look like? I don't know! What do you expect a mall to 
 
 > e
 [ Outside The Bank                                     Score: 12  Moves: 117 ]
-You are currently standing just outside the Bank Of Tumbulgum. There is an
-impressive edifice here. If that doesn't impress you, what will? The bank doors
-are closed, and you have a feeling (mostly because I'm telling you) that they
-are locked. Yes, that's right, locked. However, there is an Automatic Teller
-Machine here which looks like it might be able to help, IF you have a card.
-Otherwise, unless you think you can open the doors, you might as well leave.
+You are currently standing just outside the Bank Of Tumbulgum. There is an impressive edifice here. If that doesn't impress you, what will? The bank doors are closed, and you have a feeling (mostly because I'm telling you) that they are locked. Yes, that's right, locked. However, there is an Automatic Teller Machine here which looks like it might be able to help, IF you have a card. Otherwise, unless you think you can open the doors, you might as well leave.
    The ATM is set into the east wall, next to the doors.
 
 > put card in machine
@@ -720,20 +639,12 @@ It's a mall. What does it look like? I don't know! What do you expect a mall to 
 
 > ne
 [ Wrecked Club                                         Score: 14  Moves: 120 ]
-You are currently inhaling enough alcohol to turn any given breathalyzer to
-green, back to orange, and then straight to black. You can't tell (anymore),
-but you guess that this must be the Wrecked Club, the on-campus drink-until-
-you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to
-the north and southwest (if they'd just stay still).
+You are currently inhaling enough alcohol to turn any given breathalyzer to green, back to orange, and then straight to black. You can't tell (anymore), but you guess that this must be the Wrecked Club, the on-campus drink-until-you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to the north and southwest (if they'd just stay still).
    There is a nerd standing here.
 
 > n
 [ Bar                                                  Score: 14  Moves: 121 ]
-This is the Bar. You know it is the Bar because you can see a Bar, with a
-bartender, and drinks. It would be very hard to recognize this as, say, a
-camel, or something. There is ankle deep beer washing over the floor, in time
-to the pulsing of the headache you now have. The only visible exit is south
-(which is a subtle hint to tell you that there just might be another way out).
+This is the Bar. You know it is the Bar because you can see a Bar, with a bartender, and drinks. It would be very hard to recognize this as, say, a camel, or something. There is ankle deep beer washing over the floor, in time to the pulsing of the headache you now have. The only visible exit is south (which is a subtle hint to tell you that there just might be another way out).
    There is a wooden Bar here (like I said) with a rail along the base.
    There is a large bartender behind the bar.
 
@@ -765,22 +676,14 @@ You pick up the green bottle.
 
 > u
 [ Bar                                                  Score: 20  Moves: 127 ]
-This is the Bar. You know it is the Bar because you can see a Bar, with a
-bartender, and drinks. It would be very hard to recognize this as, say, a
-camel, or something. There is ankle deep beer washing over the floor, in time
-to the pulsing of the headache you now have. The only visible exit is south
-(which is a subtle hint to tell you that there just might be another way out).
+This is the Bar. You know it is the Bar because you can see a Bar, with a bartender, and drinks. It would be very hard to recognize this as, say, a camel, or something. There is ankle deep beer washing over the floor, in time to the pulsing of the headache you now have. The only visible exit is south (which is a subtle hint to tell you that there just might be another way out).
    There is a wooden Bar here (like I said) with a rail along the base.
    There is a trapdoor here. (behind the bar)
    There is a large unconscious bartender here.
 
 > s
 [ Wrecked Club                                         Score: 20  Moves: 128 ]
-You are currently inhaling enough alcohol to turn any given breathalyzer to
-green, back to orange, and then straight to black. You can't tell (anymore),
-but you guess that this must be the Wrecked Club, the on-campus drink-until-
-you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to
-the north and southwest (if they'd just stay still).
+You are currently inhaling enough alcohol to turn any given breathalyzer to green, back to orange, and then straight to black. You can't tell (anymore), but you guess that this must be the Wrecked Club, the on-campus drink-until-you-fall-down-and-then-drink-until-you-fall-back-up place. There are doors to the north and southwest (if they'd just stay still).
    There is a nerd standing here.
 
 > sw
@@ -793,10 +696,7 @@ This is a narrow walkway between two buildings. Sandstone walls tower above you.
 
 > w
 [ A Garden Path                                        Score: 20  Moves: 131 ]
-Birds twitter as the sun filters peacefully onto this path. You take a deep
-breath of polluted air and pretend it tastes good. Trees abound. You can see
-the Medicine building to the southeast, while other exits can be found in most
-directions. There are many nasty bushes to the west.
+Birds twitter as the sun filters peacefully onto this path. You take a deep breath of polluted air and pretend it tastes good. Trees abound. You can see the Medicine building to the southeast, while other exits can be found in most directions. There are many nasty bushes to the west.
    The nasty bushes have been hacked to bits by your lightning machete attack.
 
 > n
@@ -805,22 +705,12 @@ This is a path. It looks like many new trees have been planted here by greenies 
 
 > nw
 [ Administration                                       Score: 20  Moves: 133 ]
-This is the foyer of the Administration building. It is large and very boring.
-It is filled with secretaries doing whatever it is that secretaries actually
-do. The roof is high and domed, and looks like it hasn't been cleaned since
-the University was opened (yesterday). There are exits, mostly through
-sandstone arches, in every direction except south. There is also a staircase,
-which appears to lead upward. (But only because you're at the bottom.)
+This is the foyer of the Administration building. It is large and very boring. It is filled with secretaries doing whatever it is that secretaries actually do. The roof is high and domed, and looks like it hasn't been cleaned since the University was opened (yesterday). There are exits, mostly through sandstone arches, in every direction except south. There is also a staircase, which appears to lead upward. (But only because you're at the bottom.)
    There is a large door to the west.
 
 > u
 [ Registrar's Office                                   Score: 20  Moves: 134 ]
-There is very little light in this room, despite the large window overlooking
-the University. The inhabitant obviously functions better in the dark. You read
-the label at the top of the screen and discover that this is the Registrar's
-Office. The room is dingy and full of paper. On the walls are many frames,
-telling anyone who cares to know that the owner is a registered Registrar.
-The only exit is down. You feel suddenly depressed.
+There is very little light in this room, despite the large window overlooking the University. The inhabitant obviously functions better in the dark. You read the label at the top of the screen and discover that this is the Registrar's Office. The room is dingy and full of paper. On the walls are many frames, telling anyone who cares to know that the owner is a registered Registrar. The only exit is down. You feel suddenly depressed.
    The registrar is hunched over his desk, scribbling furiously.
 
 > give bottle to registrar
@@ -836,22 +726,12 @@ go down to enrolments, and see the secretaries with all the appropriate bits.
 
 > d
 [ Administration                                       Score: 23  Moves: 136 ]
-This is the foyer of the Administration building. It is large and very boring.
-It is filled with secretaries doing whatever it is that secretaries actually
-do. The roof is high and domed, and looks like it hasn't been cleaned since
-the University was opened (yesterday). There are exits, mostly through
-sandstone arches, in every direction except south. There is also a staircase,
-which appears to lead upward. (But only because you're at the bottom.)
+This is the foyer of the Administration building. It is large and very boring. It is filled with secretaries doing whatever it is that secretaries actually do. The roof is high and domed, and looks like it hasn't been cleaned since the University was opened (yesterday). There are exits, mostly through sandstone arches, in every direction except south. There is also a staircase, which appears to lead upward. (But only because you're at the bottom.)
    There is a large door to the west.
 
 > nw
 [ Enrolments                                           Score: 23  Moves: 137 ]
-You are in the Enrolments section of the Administration building. This is the
-place where all enquiries about enrolments are made, and the person here tries
-very hard to ignore you. She takes her job seriously. There is carpet on the
-floor, which has tracks worn into it by the huge flow of people who come here
-to query things. (It only opened yesterday, too!) An arch leaves the room to
-the southeast. There is a sign here saying "Have a nice day".
+You are in the Enrolments section of the Administration building. This is the place where all enquiries about enrolments are made, and the person here tries very hard to ignore you. She takes her job seriously. There is carpet on the floor, which has tracks worn into it by the huge flow of people who come here to query things. (It only opened yesterday, too!) An arch leaves the room to the southeast. There is a sign here saying "Have a nice day".
    The Enrolments secretary is behind the counter, busily ignoring you.
 
 > give form to secretary
@@ -869,32 +749,17 @@ increased quite a chunk. (You clever little Vegemite, you.)
 
 > se
 [ Administration                                       Score: 31  Moves: 140 ]
-This is the foyer of the Administration building. It is large and very boring.
-It is filled with secretaries doing whatever it is that secretaries actually
-do. The roof is high and domed, and looks like it hasn't been cleaned since
-the University was opened (yesterday). There are exits, mostly through
-sandstone arches, in every direction except south. There is also a staircase,
-which appears to lead upward. (But only because you're at the bottom.)
+This is the foyer of the Administration building. It is large and very boring. It is filled with secretaries doing whatever it is that secretaries actually do. The roof is high and domed, and looks like it hasn't been cleaned since the University was opened (yesterday). There are exits, mostly through sandstone arches, in every direction except south. There is also a staircase, which appears to lead upward. (But only because you're at the bottom.)
    There is a large door to the west.
 
 > sw
 [ Psychology                                           Score: 31  Moves: 141 ]
-There are oak wall panels and stuffed leather couches in a deep burgundy here.
-Many pieces of paper are displayed around the room in a non-threatening
-manner. You feel safe, secure, and warm inside. You feel as if you could trust
-anybody, even someone with tattoos. The floor is covered in a nice expensive
-carpet, with relaxing geometric designs woven into it. You can leave through a
-beautiful door to the west, and arches to the northeast and southeast. There
-are no clocks here.
+There are oak wall panels and stuffed leather couches in a deep burgundy here. Many pieces of paper are displayed around the room in a non-threatening manner. You feel safe, secure, and warm inside. You feel as if you could trust anybody, even someone with tattoos. The floor is covered in a nice expensive carpet, with relaxing geometric designs woven into it. You can leave through a beautiful door to the west, and arches to the northeast and southeast. There are no clocks here.
    There is a nerd standing here.
 
 > se
 [ A Garden Path                                        Score: 31  Moves: 142 ]
-You are in a nice green space, specifically created to soothe tattered nerves,
-and to hide couples from prying eyes on Saturdays. There are lots of leaves on
-the ground, which look like they haven't been raked since the University opened
-(yesterday). Paths continue northeast and south, while to the northwest,
-southwest, and west are buildings. There are many nasty bushes to the east.
+You are in a nice green space, specifically created to soothe tattered nerves, and to hide couples from prying eyes on Saturdays. There are lots of leaves on the ground, which look like they haven't been raked since the University opened (yesterday). Paths continue northeast and south, while to the northwest, southwest, and west are buildings. There are many nasty bushes to the east.
    There is a tattered poster here. (  nailed to a tree )
 
 > s
@@ -903,24 +768,12 @@ Green. Green. Green. That pretty much wraps this place up. Trees and plants and 
 
 > s
 [ Between Buildings                                    Score: 31  Moves: 144 ]
-This is a narrow pathway between two tall sandstone buildings. To the west
-you can see one of the walls that make up the Science building. It has no door,
-so don't try to go in, you'll only hurt yourself. There is an arch to the
-east, leading into the Medicine building. Paths lead north and south into
-lovely green areas. (The Science building wall to the west still definitely has
-no door.) To the southeast is a huge ugly concrete and glass structure. It is
-probably a building, but you never can tell.
+This is a narrow pathway between two tall sandstone buildings. To the west you can see one of the walls that make up the Science building. It has no door, so don't try to go in, you'll only hurt yourself. There is an arch to the east, leading into the Medicine building. Paths lead north and south into lovely green areas. (The Science building wall to the west still definitely has no door.) To the southeast is a huge ugly concrete and glass structure. It is probably a building, but you never can tell.
    On the wall is some graffiti, the work of mindless vandals.
 
 > se
 [ Library                                              Score: 31  Moves: 145 ]
-This is the inside of the huge ugly concrete and glass structure. It is the
-library. There are books here; too many to count, but that's not important
-since you weren't trying to. A desk marked "Loans" can be found beside the
-door. There are lots of shelves here, but don't bother trying to examine them;
-they are boring so leave them alone. It is very quiet here, for no really good
-reason except that the librarian is bigger than you are. From here you can go
-northeast or northwest. To the east is a door marked "Bathroom".
+This is the inside of the huge ugly concrete and glass structure. It is the library. There are books here; too many to count, but that's not important since you weren't trying to. A desk marked "Loans" can be found beside the door. There are lots of shelves here, but don't bother trying to examine them; they are boring so leave them alone. It is very quiet here, for no really good reason except that the librarian is bigger than you are. From here you can go northeast or northwest. To the east is a door marked "Bathroom".
    There is a library book here. It looks expensive.
    There is a nerd standing here.
 
@@ -947,13 +800,7 @@ He dies, unable to face the thought of life without his beloved HP-28s.
 The librarian frowns, seems about to say something, thinks better of it, and
 goes back to doing whatever it is that librarians do.
 
-This is the inside of the huge ugly concrete and glass structure. It is the
-library. There are books here; too many to count, but that's not important
-since you weren't trying to. A desk marked "Loans" can be found beside the
-door. There are lots of shelves here, but don't bother trying to examine them;
-they are boring so leave them alone. It is very quiet here, for no really good
-reason except that the librarian is bigger than you are. From here you can go
-northeast or northwest. To the east is a door marked "Bathroom".
+This is the inside of the huge ugly concrete and glass structure. It is the library. There are books here; too many to count, but that's not important since you weren't trying to. A desk marked "Loans" can be found beside the door. There are lots of shelves here, but don't bother trying to examine them; they are boring so leave them alone. It is very quiet here, for no really good reason except that the librarian is bigger than you are. From here you can go northeast or northwest. To the east is a door marked "Bathroom".
    There is a dead nerd here. (Shame!)
    There is an interesting bit here. It looks like a nifty thing to have.
    There is a library book here. It looks expensive.
@@ -964,13 +811,7 @@ You pick up the interesting bit.
 
 > nw
 [ Between Buildings                                    Score: 33  Moves: 148 ]
-This is a narrow pathway between two tall sandstone buildings. To the west
-you can see one of the walls that make up the Science building. It has no door,
-so don't try to go in, you'll only hurt yourself. There is an arch to the
-east, leading into the Medicine building. Paths lead north and south into
-lovely green areas. (The Science building wall to the west still definitely has
-no door.) To the southeast is a huge ugly concrete and glass structure. It is
-probably a building, but you never can tell.
+This is a narrow pathway between two tall sandstone buildings. To the west you can see one of the walls that make up the Science building. It has no door, so don't try to go in, you'll only hurt yourself. There is an arch to the east, leading into the Medicine building. Paths lead north and south into lovely green areas. (The Science building wall to the west still definitely has no door.) To the southeast is a huge ugly concrete and glass structure. It is probably a building, but you never can tell.
    On the wall is some graffiti, the work of mindless vandals.
 
 > s
@@ -987,12 +828,7 @@ You are in the foyer of the Engineering building. It has a concrete floor, concr
 
 > se
 [ Lecture 2                                            Score: 33  Moves: 152 ]
-Picture a man, going on a journey.... a journey beyond sight and sound....
-this man has entered.... an Engineering lecture. You are currently in LT-2,
-and there is a lecture in progress. Something white flashes past, and you
-duck as another half-metre plane whizzes past your ear in hot pursuit. Most of
-the seats in the room are taken; however there appears to be one desk that is
-mostly empty. Doors lead northwest and west from this room.
+Picture a man, going on a journey.... a journey beyond sight and sound.... this man has entered.... an Engineering lecture. You are currently in LT-2, and there is a lecture in progress. Something white flashes past, and you duck as another half-metre plane whizzes past your ear in hot pursuit. Most of the seats in the room are taken; however there appears to be one desk that is mostly empty. Doors lead northwest and west from this room.
    The desk I mentioned about two lines ago is still free, if you're interested.
    The lecturer is at the blackboard, boring people to tears.
 
@@ -1034,9 +870,7 @@ You are in the foyer of the Engineering building. It has a concrete floor, concr
 
 > e
 [ Coke Machine Alcove                                  Score: 36  Moves: 159 ]
-You are surrounded on three sides by concrete walls. Boy, there's a lot of
-concrete here. This alcove is just big enough to fit the large red-and-white
-striped plastic and metal thing that you see before you.
+You are surrounded on three sides by concrete walls. Boy, there's a lot of concrete here. This alcove is just big enough to fit the large red-and-white striped plastic and metal thing that you see before you.
    (It's a Coke machine, for those of you who haven't picked that up yet.)
 
 > push button

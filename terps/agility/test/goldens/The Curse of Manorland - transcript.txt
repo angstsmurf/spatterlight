@@ -55,9 +55,7 @@ This garden is plainer than the back - just a flock of grass. To the south is a 
 [ Outside Jacobs house                                    Score: 6  Moves: 6 ]
 
 Outside Jacobs house
-You are on JacobsÆs front patio. The door to his house is in front of you and
-a window partly open is next to you. To the west is the park you regularly
-play. To the east is your place
+You are on JacobsÆs front patio. The door to his house is in front of you and a window partly open is next to you. To the west is the park you regularly play. To the east is your place
    Jacob is with you
 
 > talk to jacob
@@ -69,10 +67,7 @@ You talk to Jacob about random stuff for a while "so what do you want to do" You
 A stray strand of blonde hair falls into your vision. You push it away
 
 Park
-The park is a large green space with a golf course, and climbing frames.
-You have enjoyed many a times with Jacob here, you remember a time
-when a bunch of older teenagers had climbed the frames and you had ran
-for your life thinking they were going to hurt you.
+The park is a large green space with a golf course, and climbing frames. You have enjoyed many a times with Jacob here, you remember a time when a bunch of older teenagers had climbed the frames and you had ran for your life thinking they were going to hurt you.
    Richard Divey is here
    Jacob is with you
 
@@ -84,8 +79,7 @@ You kick the football and it sails on top of the climbing bars - Richard snarls 
 [ garages                                                Score: 8  Moves: 10 ]
 
 garages
-The garage block is full of garages including your garage to the north.
-east is the park
+The garage block is full of garages including your garage to the north. east is the park
    Jacob is with you
 
 > examine garage
@@ -117,9 +111,7 @@ It is very cold - you could use something to warm you up
 "weeee" you scream on the go kart riding down the pavement. "yow Chrissy - these are great" "yeah this is fun" you shout, laughing. going round a corner you see a puddle up ahead " avoid the puddle" you shout but Jacob was a bit up ahead, he runs straight into the puddle and disappears, you are unable to avoid the puddle "Jacob" you shout and go straight into the puddle with a splash. You find yourself dropping, there is a flash of light and you find yourself in the air. screaming you drop and drop until you land on top of a big castle, Jacob is nowhere in site. You are scared "Jacob you shout. You are still sitting on your go Kart and you look around.
 
 top of castle
-You see before you great skyÆs above and two suns above you, the castle ceiling
-is gold with silver stripes, there are turrets in each corner, obviously
-you think there must be walls on the edges.
+You see before you great skyÆs above and two suns above you, the castle ceiling is gold with silver stripes, there are turrets in each corner, obviously you think there must be walls on the edges.
    Your go kart is here
 
 > examine walls
@@ -130,9 +122,7 @@ You peek over the edge careful not to fall. you spot a ladder going down to the 
 [ castle courtyard                                      Score: 16  Moves: 18 ]
 
 castle courtyard
-You are standing on a big, shiny, grey circular space, to the south of you
-is the castle with an entranceway there is a forest to the north which you
-are scared to see his on fire.
+You are standing on a big, shiny, grey circular space, to the south of you is the castle with an entranceway there is a forest to the north which you are scared to see his on fire.
    A guard sleeps by the castle entrance
 
 > creep mode
@@ -190,9 +180,7 @@ The hall has a red carpet going to some double doors, surrounded by gold tiles, 
 [ Kings room                                            Score: 22  Moves: 31 ]
 
 Kings room
-The kingÆs room is probably about twice as large as your whole house back home,
-You marvel and the red carpet leading to the ornate throne. The walls sparkle
-gold with silver studs lining the walls. You marvel at its beauty
+The kingÆs room is probably about twice as large as your whole house back home, You marvel and the red carpet leading to the ornate throne. The walls sparkle gold with silver studs lining the walls. You marvel at its beauty
    princess Sarah sits to the right of the king
    prince Phil sits to the left of the king
    The king sits on a throne opposite you
@@ -211,9 +199,7 @@ The hall has a red carpet going to some double doors, surrounded by gold tiles, 
 [ castle courtyard                                      Score: 23  Moves: 34 ]
 
 castle courtyard
-You are standing on a big, shiny, grey circular space, to the south of you
-is the castle with an entranceway there is a forest to the north which you
-are scared to see his on fire.
+You are standing on a big, shiny, grey circular space, to the south of you is the castle with an entranceway there is a forest to the north which you are scared to see his on fire.
    A guard sleeps by the castle entrance
 
 > walk mode
@@ -225,8 +211,7 @@ you start to walk normally
 The suns begin to set, revealing an orangey, red glow
 
 fire forest
-The forest rather than covered with dirt is on fire, you cower a few metres
-away and cannot cross, south leads back to the courtyard
+The forest rather than covered with dirt is on fire, you cower a few metres away and cannot cross, south leads back to the courtyard
    a large tree is in front of you
 
 > chop tree with axe
@@ -247,10 +232,7 @@ to the south is the fire forest
 [ outside shop                                          Score: 26  Moves: 38 ]
 
 outside shop
-You are standing outside a small ramshackle shop made of un-painted bricks,
-to the east is the entrance
-to the northeast there is an alley leading to the back
-back to the west is the middle of the field.
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
    A small leather handbag is by one of the picnickers
    A group of picnickers are sitting eating in front of the store
 
@@ -262,9 +244,7 @@ It is very cold - you could use something to warm you up
 [ inside shop                                           Score: 26  Moves: 40 ]
 
 inside shop
-The shop is a small cubic building. Various wooden shelves line the walls,
-plain, dank, with no passion. They are stocked with assortments of pure
-junk. You look around in disgust.
+The shop is a small cubic building. Various wooden shelves line the walls, plain, dank, with no passion. They are stocked with assortments of pure junk. You look around in disgust.
    a brown rope lies on a table at the back of the shop
    A comfy looking red sweater lies on one of the shelves
    A blue jacket is here
@@ -300,10 +280,7 @@ The sun has now set and darkness befalls you It is very cold - you could use som
 [ outside shop                                          Score: 31  Moves: 47 ]
 
 outside shop
-You are standing outside a small ramshackle shop made of un-painted bricks,
-to the east is the entrance
-to the northeast there is an alley leading to the back
-back to the west is the middle of the field.
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
    A small leather handbag is by one of the picnickers
    A group of picnickers are sitting eating in front of the store
 
@@ -315,8 +292,7 @@ It is very cold - you could use something to warm you up
 [ back of shop                                          Score: 31  Moves: 49 ]
 
 back of shop
-You are standing at the back of the shop, it is surrounded by thorny rose
-bushes and you can hardly walk round the back without getting pricked
+You are standing at the back of the shop, it is surrounded by thorny rose bushes and you can hardly walk round the back without getting pricked
    A window lies in the middle of the wall
 
 > unlock window with window key
@@ -333,9 +309,7 @@ You unlock the window with the key.
 
 > open window
 [ back of shop                                          Score: 33  Moves: 53 ]
-The rain lets up and the sun pokes through
-You have opened the window.
-Inside, you see the following:
+The rain lets up and the sun pokes through You have opened the window. Inside, you see the following:
    A large piece of rope is here
 
 > get rope
@@ -346,10 +320,7 @@ You pick up the large rope.
 [ outside shop                                          Score: 33  Moves: 55 ]
 
 outside shop
-You are standing outside a small ramshackle shop made of un-painted bricks,
-to the east is the entrance
-to the northeast there is an alley leading to the back
-back to the west is the middle of the field.
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
    A small leather handbag is by one of the picnickers
    A group of picnickers are sitting eating in front of the store
 
@@ -385,8 +356,7 @@ You tie the rope to the tree
 With all your strength you climb to the top of the tree. You collapse panting loudly for a minute. You head breaks out in sweat.
 
 Nest
-You are standing in a very large nest, the suns blind you and you shield
-your eyes, it is a long climb down to the field.
+You are standing in a very large nest, the suns blind you and you shield your eyes, it is a long climb down to the field.
    A large sparkling blue diamond, larger than your hand lies here
 
 > wait
@@ -397,8 +367,7 @@ In the distance you see the outline of something coming toward you
 [ outside hut                                           Score: 39  Moves: 63 ]
 
 outside hut
-You are outside a little wooden hut, it is made up of wooden planks,
-unvarnished, east leads back to the middle of the field.
+You are outside a little wooden hut, it is made up of wooden planks, unvarnished, east leads back to the middle of the field.
    A Dwarf is standing here
 
 > east
@@ -414,10 +383,7 @@ to the south is the fire forest
 [ outside shop                                          Score: 39  Moves: 65 ]
 
 outside shop
-You are standing outside a small ramshackle shop made of un-painted bricks,
-to the east is the entrance
-to the northeast there is an alley leading to the back
-back to the west is the middle of the field.
+You are standing outside a small ramshackle shop made of un-painted bricks, to the east is the entrance to the northeast there is an alley leading to the back back to the west is the middle of the field.
    A small leather handbag is by one of the picnickers
    A group of picnickers are sitting eating in front of the store
 
@@ -442,8 +408,7 @@ to the south is the fire forest
 [ outside hut                                           Score: 41  Moves: 68 ]
 
 outside hut
-You are outside a little wooden hut, it is made up of wooden planks,
-unvarnished, east leads back to the middle of the field.
+You are outside a little wooden hut, it is made up of wooden planks, unvarnished, east leads back to the middle of the field.
    A small leather handbag is by one of the picnickers
    A Dwarf is standing here
    A group of picnickers are sitting eating in front of the store
@@ -525,9 +490,7 @@ You are freezing!
 [ inside shop                                           Score: 42  Moves: 85 ]
 
 inside shop
-The shop is a small cubic building. Various wooden shelves line the walls,
-plain, dank, with no passion. They are stocked with assortments of pure
-junk. You look around in disgust.
+The shop is a small cubic building. Various wooden shelves line the walls, plain, dank, with no passion. They are stocked with assortments of pure junk. You look around in disgust.
    a brown rope lies on a table at the back of the shop
    A comfy looking red sweater lies on one of the shelves
    A blue jacket is here
@@ -576,8 +539,7 @@ to the south is the fire forest
 The snow lets up and sun pokes through the clouds
 
 outside hut
-You are outside a little wooden hut, it is made up of wooden planks,
-unvarnished, east leads back to the middle of the field.
+You are outside a little wooden hut, it is made up of wooden planks, unvarnished, east leads back to the middle of the field.
    A mattress is here
    A Dwarf is standing here
    A group of picnickers are sitting eating in front of the store
@@ -587,8 +549,7 @@ unvarnished, east leads back to the middle of the field.
 With all your strength you climb to the top of the tree. You collapse panting loudly for a minute. You head breaks out in sweat.
 
 Nest
-You are standing in a very large nest, the suns blind you and you shield
-your eyes, it is a long climb down to the field.
+You are standing in a very large nest, the suns blind you and you shield your eyes, it is a long climb down to the field.
    A large sparkling blue diamond, larger than your hand lies here
 
 > wait
@@ -603,8 +564,7 @@ It is getting late, you put your sleeping bag on the floor and go to sleep. You 
 [ outside hut                                           Score: 52  Moves: 97 ]
 
 outside hut
-You are outside a little wooden hut, it is made up of wooden planks,
-unvarnished, east leads back to the middle of the field.
+You are outside a little wooden hut, it is made up of wooden planks, unvarnished, east leads back to the middle of the field.
    A mattress is here
    A Dwarf is standing here
    A group of picnickers are sitting eating in front of the store
@@ -630,9 +590,7 @@ to the south is the fire forest
 [ Normal Forest                                        Score: 53  Moves: 100 ]
 
 Normal Forest
-The forest is fairly large you see. Sounds of twittering birds invade your
-ears, it reminds you of the junior school woods, you used to play in
-before leaving last year. The dirt feels soft under your feet
+The forest is fairly large you see. Sounds of twittering birds invade your ears, it reminds you of the junior school woods, you used to play in before leaving last year. The dirt feels soft under your feet
    A wooden stump is here
    A Lengthy rope is tied to a large rock, flung over a branch
    A large rock is here
@@ -671,8 +629,7 @@ The suns begin to set, revealing an orangey, red glow You tie the ropes together
 [ edge of cliff                                        Score: 59  Moves: 106 ]
 
 edge of cliff
-You are standing at the edge of a very tall cliff, south leads to the forest.
-You see a large building at the bottom, plus a beach up ahead.
+You are standing at the edge of a very tall cliff, south leads to the forest. You see a large building at the bottom, plus a beach up ahead.
    A branch hangs over the cliff
 
 > tie rope to branch
@@ -689,10 +646,7 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ Hotel Lobby                                          Score: 62  Moves: 109 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
-and white wallpaper and doors. To the west is a door with a 1 on it.
-east is a door labelled "Dinning room" There is also a set of stairs leading
-up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -704,9 +658,7 @@ You turn the heat gauge right up past 35, really hot!
 [ Dinning room                                         Score: 64  Moves: 111 ]
 
 Dinning room
-The dinning room is large with various tables and people sit around them
-in general chatter. Several landscape paintings line the wall.
-West is the door to the lobby
+The dinning room is large with various tables and people sit around them in general chatter. Several landscape paintings line the wall. West is the door to the lobby
    A portable fan lies here
 
 > get fan
@@ -717,10 +669,7 @@ The rain begins to fall harder and you hear thunder, then a crack of lightning Y
 [ Hotel Lobby                                          Score: 64  Moves: 113 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
-and white wallpaper and doors. To the west is a door with a 1 on it.
-east is a door labelled "Dinning room" There is also a set of stairs leading
-up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -736,21 +685,14 @@ The sun has now set and darkness befalls you You look over to room 1 as the boy 
 [ upstairs hall                                        Score: 66  Moves: 116 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white
-walls are again peeling and cracking around you.
-To the north is a room labelled 6.
-to the east is a room labelled "bathroom"
-To the west is a door labelled "janitors closet"
-alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > west
 [ Janitors Closet                                      Score: 66  Moves: 117 ]
 
 Janitors Closet
-You are standing in a cramped closet, it is virtually pitch black but
-as your eyes adjust you make out a few supplies like a mop bucket, scrubbing
-brushes etc
+You are standing in a cramped closet, it is virtually pitch black but as your eyes adjust you make out a few supplies like a mop bucket, scrubbing brushes etc
    A bucket with a lid sits here
 
 > get bucket
@@ -765,22 +707,14 @@ It is getting late, you put your sleeping bag on the floor and go to sleep. You 
 [ upstairs hall                                        Score: 66  Moves: 120 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white
-walls are again peeling and cracking around you.
-To the north is a room labelled 6.
-to the east is a room labelled "bathroom"
-To the west is a door labelled "janitors closet"
-alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > down
 [ Hotel Lobby                                          Score: 66  Moves: 121 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
-and white wallpaper and doors. To the west is a door with a 1 on it.
-east is a door labelled "Dinning room" There is also a set of stairs leading
-up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -802,9 +736,7 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ side of hotel                                        Score: 66  Moves: 125 ]
 
 side of hotel
-The side of the hotel is dark where there is no sun, there is a window
-on the wall, and the ground is wet under your feet, the front of the hotel
-is to the southwest. You see a beach to the northeast
+The side of the hotel is dark where there is no sun, there is a window on the wall, and the ground is wet under your feet, the front of the hotel is to the southwest. You see a beach to the northeast
    A map lies here
    Muddy water is here
 
@@ -827,10 +759,7 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ Hotel Lobby                                          Score: 66  Moves: 129 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
-and white wallpaper and doors. To the west is a door with a 1 on it.
-east is a door labelled "Dinning room" There is also a set of stairs leading
-up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A small leather handbag is by one of the picnickers
    A plug Socket is against the east wall
    A portable fan lies here
@@ -840,21 +769,14 @@ up. South is the exit.
 [ upstairs hall                                        Score: 66  Moves: 130 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white
-walls are again peeling and cracking around you.
-To the north is a room labelled 6.
-to the east is a room labelled "bathroom"
-To the west is a door labelled "janitors closet"
-alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > east
 [ bathroom                                             Score: 66  Moves: 131 ]
 
 bathroom
-The bathroom is the usual plain grubby hotel toilet, sink and bath.
-A spider web lies in the corner. Good job you're not like most girls or
-you would have ran screaming!
+The bathroom is the usual plain grubby hotel toilet, sink and bath. A spider web lies in the corner. Good job you're not like most girls or you would have ran screaming!
    A Bath is here against the east wall
 
 > throw bucket in bath
@@ -869,12 +791,7 @@ You drop the bucket.
 [ upstairs hall                                        Score: 68  Moves: 134 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white
-walls are again peeling and cracking around you.
-To the north is a room labelled 6.
-to the east is a room labelled "bathroom"
-To the west is a door labelled "janitors closet"
-alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > talk to janitor
@@ -886,9 +803,7 @@ The janitor looks up, unimpressed "what" "someone made a mess in the bathroom" y
 [ Room 6                                               Score: 71  Moves: 136 ]
 
 Room 6
-The room has two bunk beds on the north and east walls, and a window on
-the west wall, overlooking deep forest. The walls are stained various shades
-of grey.
+The room has two bunk beds on the north and east walls, and a window on the west wall, overlooking deep forest. The walls are stained various shades of grey.
    A wooden desk lies on the south wall
    A fluffy pillow is here
    A wooden post is here sawn off from a bunk bed
@@ -915,11 +830,7 @@ You unlock the drawer with the key.
 
 > open drawer
 [ Room 6                                               Score: 73  Moves: 142 ]
-It is getting late, you put your sleeping bag on the floor and go to sleep.
-You awake feeling refreshed
-The rain lets up and the sun pokes through
-You have opened the drawer.
-Inside, you see the following:
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed The rain lets up and the sun pokes through You have opened the drawer. Inside, you see the following:
    A tiny key lies here (Inside desk drawer)
 
 > drop small key
@@ -940,10 +851,7 @@ You are standing in the upstairs hall, a blue carpet is under you and white wall
 [ Hotel Lobby                                          Score: 73  Moves: 146 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet
-and white wallpaper and doors. To the west is a door with a 1 on it.
-east is a door labelled "Dinning room" There is also a set of stairs leading
-up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A small leather handbag is by one of the picnickers
    A plug Socket is against the east wall
    A portable fan lies here
@@ -959,17 +867,14 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ edge of cliff                                        Score: 73  Moves: 148 ]
 
 edge of cliff
-You are standing at the edge of a very tall cliff, south leads to the forest.
-You see a large building at the bottom, plus a beach up ahead.
+You are standing at the edge of a very tall cliff, south leads to the forest. You see a large building at the bottom, plus a beach up ahead.
    A branch hangs over the cliff
 
 > south
 [ Normal Forest                                        Score: 73  Moves: 149 ]
 
 Normal Forest
-The forest is fairly large you see. Sounds of twittering birds invade your
-ears, it reminds you of the junior school woods, you used to play in
-before leaving last year. The dirt feels soft under your feet
+The forest is fairly large you see. Sounds of twittering birds invade your ears, it reminds you of the junior school woods, you used to play in before leaving last year. The dirt feels soft under your feet
    A wooden stump is here
    A large rock is here
 
@@ -1104,9 +1009,7 @@ You are standing in a large twisted cavern, paths branch north, east, south and 
 [ Cavern                                               Score: 95  Moves: 172 ]
 
 Cavern
-You are standing in a circular chamber. various ants and spiders, poke through
-the cracks. There is a podium in the centre of
-the room and a set of stairs in the north wall leading up.
+You are standing in a circular chamber. various ants and spiders, poke through the cracks. There is a podium in the centre of the room and a set of stairs in the north wall leading up.
    The great centrand diamond lies here
 
 > throw post at diamond
@@ -1118,9 +1021,7 @@ You throw the post at the diamond knocking it off the podium - you take the diam
 The suns begin to set, revealing an orangey, red glow
 
 Normal Forest
-The forest is fairly large you see. Sounds of twittering birds invade your
-ears, it reminds you of the junior school woods, you used to play in
-before leaving last year. The dirt feels soft under your feet
+The forest is fairly large you see. Sounds of twittering birds invade your ears, it reminds you of the junior school woods, you used to play in before leaving last year. The dirt feels soft under your feet
    A wooden stump is here
    A large rock is here
    A map lies here
@@ -1130,8 +1031,7 @@ before leaving last year. The dirt feels soft under your feet
 [ edge of cliff                                        Score: 97  Moves: 175 ]
 
 edge of cliff
-You are standing at the edge of a very tall cliff, south leads to the forest.
-You see a large building at the bottom, plus a beach up ahead.
+You are standing at the edge of a very tall cliff, south leads to the forest. You see a large building at the bottom, plus a beach up ahead.
    A branch hangs over the cliff
 
 > down
@@ -1150,9 +1050,7 @@ The side of the hotel is dark where there is no sun, there is a window on the wa
 [ Beach                                                Score: 97  Moves: 178 ]
 
 Beach
-The beach consists of layers of golden sand, to the south east leads round
-the side of the hotel, to the north you see he hazy outline of Rogeroves
-pirate ship in the distance, out at sea
+The beach consists of layers of golden sand, to the south east leads round the side of the hotel, to the north you see he hazy outline of Rogeroves pirate ship in the distance, out at sea
    A wooden sign sits here
    A fat man stands next to a small rowboat
    A woman in a bikini top swims a small way out to sea
@@ -1252,11 +1150,7 @@ You get out the sharp knife and scrape out the bricks that share Jacobs cell eve
 [ cell 2                                              Score: 112  Moves: 199 ]
 
 cell 2
-You are in a small, identical to your cell,
-cubed room, with grey bricks surrounding you. dirt is
-scattered at random intervals around the floor and the occasional rat pokes
-his head out from the small cracks. There is a hole leading east to the
-other cell. A clear skylight leads up.
+You are in a small, identical to your cell, cubed room, with grey bricks surrounding you. dirt is scattered at random intervals around the floor and the occasional rat pokes his head out from the small cracks. There is a hole leading east to the other cell. A clear skylight leads up.
    Jacob is with you
 
 > stand jacob
@@ -1268,9 +1162,7 @@ other cell. A clear skylight leads up.
 The rain begins to fall harder and you hear thunder, then a crack of lightning
 
 up on deck
-It is a plain wooden deck, the hatch below you leads down to the cells
-while east you see the anchor, which you can climb off the ship. North you
-see a large set of double doors
+It is a plain wooden deck, the hatch below you leads down to the cells while east you see the anchor, which you can climb off the ship. North you see a large set of double doors
    a life preserver lies here
    Jacob is with you
    A pirate stands with a large sword watching you
@@ -1280,9 +1172,7 @@ see a large set of double doors
 The pirate catches you and Jacob - "to the execution chamber har har har"
 
 Execution Chamber
-You are standing in a room with only a locked door and a screaming Jacob
-for company. On either side of you is a wall full of spikes, slowly closing
-in on you
+You are standing in a room with only a locked door and a screaming Jacob for company. On either side of you is a wall full of spikes, slowly closing in on you
    Jacob is with you
 
 > wedge post in walls
@@ -1290,9 +1180,7 @@ in on you
 You wedge the post between the walls. It is strong enough to stop the walls from closing in on you. "Jacob" you shout - It takes him a while t stop screaming "were saved" you say through his whimpers. "we are?" "come on" you take his hand and lead him to the door, which has unlocked itself. After a few flights of stairs, you find yourself up on deck once more. unfortunately another pirate is up on deck waiting for you.
 
 up on deck
-It is a plain wooden deck, the hatch below you leads down to the cells
-while east you see the anchor, which you can climb off the ship. North you
-see a large set of double doors
+It is a plain wooden deck, the hatch below you leads down to the cells while east you see the anchor, which you can climb off the ship. North you see a large set of double doors
    a life preserver lies here
    Jacob is with you
 
@@ -1305,8 +1193,7 @@ you brace yourself to run
 "run" you say. You and Jacob make a run for the double doors. You shut the door behind you just as the pirates sword penetrates the wood. You are breathing heavily. You see Rogerover standing before you his face is hideously deformed. He grins, one side of his face is skin, the other is bone, his left eye glows red, his right eye is just a deep hole. His clothes lie in tatters over his bones, drops of flesh, are visible through the gaps. "give me the diamond" He rasps "never" you say. Jacob cowers next to you. "ok - ill fight you for it" He walks over to his desk, one of his legs dragging after the other one. He takes two swords and gives you one "lunge me" he rasps
 
 Rogerovers Cabin
-You are in a smartly furnished cabin with gold linning walls. A door leads
-south
+You are in a smartly furnished cabin with gold linning walls. A door leads south
    A jet pack lies here
    Jacob is with you
    The Evil Pirate Rogerover is here
@@ -1359,9 +1246,7 @@ You pick up the jet pack.
 [ up on deck                                          Score: 151  Moves: 216 ]
 
 up on deck
-It is a plain wooden deck, the hatch below you leads down to the cells
-while east you see the anchor, which you can climb off the ship. North you
-see a large set of double doors
+It is a plain wooden deck, the hatch below you leads down to the cells while east you see the anchor, which you can climb off the ship. North you see a large set of double doors
    a life preserver lies here
    Jacob is with you
 
@@ -1370,9 +1255,7 @@ see a large set of double doors
 Rogerovers cabin door walls itself up so you can no longer enter
 
 up on deck
-It is a plain wooden deck, the hatch below you leads down to the cells
-while east you see the anchor, which you can climb off the ship. North you
-see a large set of double doors
+It is a plain wooden deck, the hatch below you leads down to the cells while east you see the anchor, which you can climb off the ship. North you see a large set of double doors
    a life preserver lies here
    Jacob is with you
 
@@ -1390,27 +1273,21 @@ You pick up the life preserver.
 The suns begin to set, revealing an orangey, red glow
 
 edge of ship
-You are treading water by the ship, waves lap against the solid wooden planks
-that make up the ships smooth surface. You crane your neck to see the top
-a flag with A jolly Roger waves in the wind
+You are treading water by the ship, waves lap against the solid wooden planks that make up the ships smooth surface. You crane your neck to see the top a flag with A jolly Roger waves in the wind
    Jacob is with you
 
 > south
 [ out at sea                                          Score: 153  Moves: 221 ]
 
 out at sea
-You are sitting on the small sail boat. You can see Rogerovers ship a short
-distance north but you do not want to row any further. You see the beach
-to the south
+You are sitting on the small sail boat. You can see Rogerovers ship a short distance north but you do not want to row any further. You see the beach to the south
    Jacob is with you
 
 > south
 [ Beach                                               Score: 153  Moves: 222 ]
 
 Beach
-The beach consists of layers of golden sand, to the south east leads round
-the side of the hotel, to the north you see he hazy outline of Rogeroves
-pirate ship in the distance, out at sea
+The beach consists of layers of golden sand, to the south east leads round the side of the hotel, to the north you see he hazy outline of Rogeroves pirate ship in the distance, out at sea
    A powerful flashlight sits on the shelf in the corner
    A wooden sign sits here
    A fat man stands next to a small rowboat
@@ -1421,27 +1298,21 @@ pirate ship in the distance, out at sea
 [ side of hotel                                       Score: 153  Moves: 223 ]
 
 side of hotel
-The side of the hotel is dark where there is no sun, there is a window
-on the wall, and the ground is wet under your feet, the front of the hotel
-is to the southwest. You see a beach to the northeast
+The side of the hotel is dark where there is no sun, there is a window on the wall, and the ground is wet under your feet, the front of the hotel is to the southwest. You see a beach to the northeast
    Jacob is with you
 
 > southwest
 [ outside hotel                                       Score: 153  Moves: 224 ]
 
 outside hotel
-You are standing at the bottom of the cliff outside a large building, painted
-white - a sign
-reads "Manor Hotel". The entrance is to the north. To the northwest there is
-a side alley, and a rope behind you enables you to climb UP the cliff
+You are standing at the bottom of the cliff outside a large building, painted white - a sign reads "Manor Hotel". The entrance is to the north. To the northwest there is a side alley, and a rope behind you enables you to climb UP the cliff
    Jacob is with you
 
 > up
 [ edge of cliff                                       Score: 153  Moves: 225 ]
 
 edge of cliff
-You are standing at the edge of a very tall cliff, south leads to the forest.
-You see a large building at the bottom, plus a beach up ahead.
+You are standing at the edge of a very tall cliff, south leads to the forest. You see a large building at the bottom, plus a beach up ahead.
    A branch hangs over the cliff
    Jacob is with you
 
@@ -1449,9 +1320,7 @@ You see a large building at the bottom, plus a beach up ahead.
 [ Normal Forest                                       Score: 153  Moves: 226 ]
 
 Normal Forest
-The forest is fairly large you see. Sounds of twittering birds invade your
-ears, it reminds you of the junior school woods, you used to play in
-before leaving last year. The dirt feels soft under your feet
+The forest is fairly large you see. Sounds of twittering birds invade your ears, it reminds you of the junior school woods, you used to play in before leaving last year. The dirt feels soft under your feet
    A wooden stump is here
    A large rock is here
    A map lies here
@@ -1476,8 +1345,7 @@ to the south is the fire forest
 [ fire forest                                         Score: 155  Moves: 229 ]
 
 fire forest
-The forest rather than covered with dirt is on fire, you cower a few metres
-away and cannot cross, south leads back to the courtyard
+The forest rather than covered with dirt is on fire, you cower a few metres away and cannot cross, south leads back to the courtyard
    a large tree is in front of you
    Jacob is with you
 
@@ -1486,9 +1354,7 @@ away and cannot cross, south leads back to the courtyard
 The sun has now set and darkness befalls you
 
 castle courtyard
-You are standing on a big, shiny, grey circular space, to the south of you
-is the castle with an entranceway there is a forest to the north which you
-are scared to see his on fire.
+You are standing on a big, shiny, grey circular space, to the south of you is the castle with an entranceway there is a forest to the north which you are scared to see his on fire.
    A guard sleeps by the castle entrance
    Jacob is with you
 
@@ -1497,17 +1363,14 @@ are scared to see his on fire.
 The rain lets up and the sun pokes through You take out the key and quickly unlock the castle entrance and step inside
 
 castle hall
-The hall has a red carpet going to some double doors, surrounded by gold
-tiles, a chandelier is above you
+The hall has a red carpet going to some double doors, surrounded by gold tiles, a chandelier is above you
    Jacob is with you
 
 > south
 [ Kings room                                          Score: 157  Moves: 232 ]
 
 Kings room
-The kingÆs room is probably about twice as large as your whole house back home,
-You marvel and the red carpet leading to the ornate throne. The walls sparkle
-gold with silver studs lining the walls. You marvel at its beauty
+The kingÆs room is probably about twice as large as your whole house back home, You marvel and the red carpet leading to the ornate throne. The walls sparkle gold with silver studs lining the walls. You marvel at its beauty
    princess Sarah sits to the right of the king
    prince Phil sits to the left of the king
    The king sits on a throne opposite you

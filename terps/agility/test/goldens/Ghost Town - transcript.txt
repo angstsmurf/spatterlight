@@ -80,9 +80,7 @@ You are in a narrow East to West Mountain Pass. The Mountains Northward and Sout
 
 > e
 [ Box Canyon                                             Score: 0  Moves: 10 ]
-You are in a very pretty box canyon. The surrounding mountains are covered in
-snow (sorry you can't climb them either). There is nothing but peace and
-quiet here. The only way out is the way you came.
+You are in a very pretty box canyon. The surrounding mountains are covered in snow (sorry you can't climb them either). There is nothing but peace and quiet here. The only way out is the way you came.
    You see a little rock
 
 > get rock
@@ -115,9 +113,7 @@ You are in a mountain pass. The pass generally travels North and south There foo
 
 > s
 [ Rocky cragg                                            Score: 0  Moves: 18 ]
-South you look back on the Prairie, Down below is a barely climbable
-ledge. Below that is nothing but a desert. The Cragg has a few niches
-and is very narrow. The foot path is only inches wide.
+South you look back on the Prairie, Down below is a barely climbable ledge. Below that is nothing but a desert. The Cragg has a few niches and is very narrow. The foot path is only inches wide.
    From a niche, a snake strikes at you as you try to pass
 
 > attack snake with rock
@@ -180,10 +176,7 @@ There are exits going East, West and North
 
 > e
 [ Mine                                                  Score: 75  Moves: 33 ]
-You have entered a mine shaft deep within the cave. Various tools used
-to dig in the mine are scattered about. So are a few fresh bones of
-other travelers. The walls sparkle with gold, but they also glint
-with the bright red color of drying blood!
+You have entered a mine shaft deep within the cave. Various tools used to dig in the mine are scattered about. So are a few fresh bones of other travelers. The walls sparkle with gold, but they also glint with the bright red color of drying blood!
    There is a brass key here
    There is a Long-handled shovel here
    There is an Iron axe here
@@ -255,8 +248,7 @@ You are in an unpenetrable Yucca forest. South and East are completely blocked w
 
 > w
 [ Yucca forest                                         Score: 110  Moves: 49 ]
-You are in an almost inpenetrable Yucca forest. Paths lead North, South and
-East.
+You are in an almost inpenetrable Yucca forest. Paths lead North, South and East.
    A hungry looking -semi transparent- mountain lion springs at you
 
 > attack lion with axe
@@ -281,9 +273,7 @@ on the Gaudy paint is peeling from them.
 
 > e
 [ Saloon                                               Score: 112  Moves: 54 ]
-You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet
-holes in the Tables and Bar. There are stairs which lead to landing and
-West of you is the street.
+You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet holes in the Tables and Bar. There are stairs which lead to landing and West of you is the street.
    There is a brass spitoon here
    There is a bottle of whisky here
    There is a long Oaken Bar here
@@ -317,9 +307,7 @@ You are the top of the stairs looking down toward the Saloon. East, North and So
 
 > e
 [ Bedroom                                              Score: 126  Moves: 61 ]
-You are in a bedroom. A large 4 poster bed and a dresser are all the
-furnishings in this room. It appears the young women who used this
-room plied a brisk trade. The bed is sagging in the middle.
+You are in a bedroom. A large 4 poster bed and a dresser are all the furnishings in this room. It appears the young women who used this room plied a brisk trade. The bed is sagging in the middle.
    A brass, four-poster bed occupies most of the room
    There is an old wooden dresser here.
    There is a lumpy, stained mattress here
@@ -340,9 +328,7 @@ You are the top of the stairs looking down toward the Saloon. East, North and So
 
 > d
 [ Saloon                                               Score: 132  Moves: 65 ]
-You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet
-holes in the Tables and Bar. There are stairs which lead to landing and
-West of you is the street.
+You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet holes in the Tables and Bar. There are stairs which lead to landing and West of you is the street.
    There is a brass spitoon here
    There is a long Oaken Bar here
 
@@ -356,9 +342,7 @@ on the Gaudy paint is peeling from them.
 
 > w
 [ Brimstone Hotel                                      Score: 131  Moves: 67 ]
-You are in the lobby of the old brimstone Hotel. The threadbare carpet
-attests to the traffic in this old building. East is the street. There
-are stairs leading to the rooms above.
+You are in the lobby of the old brimstone Hotel. The threadbare carpet attests to the traffic in this old building. East is the street. There are stairs leading to the rooms above.
    There is a Hotel registration book bolted to the counter
    There is an attractive Senorita Lounging about the lobby.
 
@@ -368,10 +352,7 @@ You are at the top of a winding staircase. There are three doors here labeled #1
 
 > w
 [ Room #2                                              Score: 132  Moves: 69 ]
-You are in room #2. A window overlooks the street and you notice a
-wisp of smoke coming from a pipe on top of the beanery across the street
-The room is otherwise empty except for the scratches on the peeling
-wallpaper. The scratches seem fresh.
+You are in room #2. A window overlooks the street and you notice a wisp of smoke coming from a pipe on top of the beanery across the street The room is otherwise empty except for the scratches on the peeling wallpaper. The scratches seem fresh.
    There is some crumpled bedding on the floor
    There is a woman's dress here
 
@@ -385,8 +366,7 @@ You are at the top of a winding staircase. There are three doors here labeled #1
 
 > s
 [ Room #3                                              Score: 143  Moves: 72 ]
-You are in room #3. There are signs here that someone had been kept a
-prisoner for a while in this room.
+You are in room #3. There are signs here that someone had been kept a prisoner for a while in this room.
    There is a piece of rope here
    There is a note here
 
@@ -404,9 +384,7 @@ You are at the top of a winding staircase. There are three doors here labeled #1
 
 > d
 [ Brimstone Hotel                                      Score: 143  Moves: 76 ]
-You are in the lobby of the old brimstone Hotel. The threadbare carpet
-attests to the traffic in this old building. East is the street. There
-are stairs leading to the rooms above.
+You are in the lobby of the old brimstone Hotel. The threadbare carpet attests to the traffic in this old building. East is the street. There are stairs leading to the rooms above.
    There is a Hotel registration book bolted to the counter
    There is an attractive Senorita Lounging about the lobby.
 
@@ -428,8 +406,7 @@ The street continues North and South. On the east side of the street is and old 
 
 > e
 [ Beanery                                              Score: 149  Moves: 80 ]
-You are in an old beanery. Scraps of food and food stains are all about.
-The tables and chairs are filthy and there is a kitchen to the East.
+You are in an old beanery. Scraps of food and food stains are all about. The tables and chairs are filthy and there is a kitchen to the East.
    There is a greasy menu here
    There is a dirty iron skillet here
 
@@ -447,10 +424,7 @@ The street continues North and South. But There is someone in the street south o
 
 > w
 [ Sheriff's Office                                     Score: 149  Moves: 84 ]
-You are in the Sheriff's office. There are two cells. One North of you
-and the other West. The Door on the West cell is securely locked and
-you notice a table and bunk inside. The other cell door is open. It
-looks as if someone may heve been in there recently.
+You are in the Sheriff's office. There are two cells. One North of you and the other West. The Door on the West cell is securely locked and you notice a table and bunk inside. The other cell door is open. It looks as if someone may heve been in there recently.
    There is a wanted poster here
 
 > get poster
@@ -463,9 +437,7 @@ The street continues North and South. But There is someone in the street south o
 
 > s
 [ Rutted street                                        Score: 149  Moves: 87 ]
-The street continues North and South. A man is hanging around he front of the
-Post office watching the street. The Post office is on the East side while
-there is a Bank on the West side.
+The street continues North and South. A man is hanging around he front of the Post office watching the street. The Post office is on the East side while there is a Bank on the West side.
    There is a gun man here with his guns drawn ready to shoot
 
 > attack man with gun
@@ -484,8 +456,7 @@ A sign on the wall says "Bank robbers will be hung, shot and otherwise
 
 > w
 [ Bank Vault                                           Score: 174  Moves: 91 ]
-You are inside the bank's vault. The Alarm goes off and you hear running
-feet. The only exit is back to the East
+You are inside the bank's vault. The Alarm goes off and you hear running feet. The only exit is back to the East
    There are money bags here
 
 > get bags
@@ -500,11 +471,7 @@ Inside, you see the following:
 
 > e
 [ WILL'S FAR-TO-GO BANK                                Score: 194  Moves: 94 ]
-You are in the bank. The vault behind you has closed. The Deputy sheriff
-holds a gun on you and proclaims you are a bank robber. He will escort you
-to Jail where you may not pass go or collect your $200.00. You see there
-is no point in arguing ... he has you point blank. He points you toward
-the Eastern door into the street and says,"Let's go pardner"
+You are in the bank. The vault behind you has closed. The Deputy sheriff holds a gun on you and proclaims you are a bank robber. He will escort you to Jail where you may not pass go or collect your $200.00. You see there is no point in arguing ... he has you point blank. He points you toward the Eastern door into the street and says,"Let's go pardner"
    There is a deputy here
 
 > e
@@ -541,8 +508,7 @@ The street continues North and South. On the east side of the street is and old 
 
 > e
 [ Beanery                                             Score: 199  Moves: 102 ]
-You are in an old beanery. Scraps of food and food stains are all about.
-The tables and chairs are filthy and there is a kitchen to the East.
+You are in an old beanery. Scraps of food and food stains are all about. The tables and chairs are filthy and there is a kitchen to the East.
    There is a dirty iron skillet here
 
 > e
@@ -569,8 +535,7 @@ You pick up the crying girl.
 
 > w
 [ Beanery                                             Score: 249  Moves: 108 ]
-You are in an old beanery. Scraps of food and food stains are all about.
-The tables and chairs are filthy and there is a kitchen to the East.
+You are in an old beanery. Scraps of food and food stains are all about. The tables and chairs are filthy and there is a kitchen to the East.
    There is a dirty iron skillet here
 
 > w
@@ -583,15 +548,12 @@ The street continues North and South. But There is someone in the street south o
 
 > e
 [ Undertaker's office                                 Score: 244  Moves: 111 ]
-You have entered a dark and somber room. It is the Undertaker's office.
-The smell of Formaldahyde and other chemicals stings your nose. All is
-painted black here.
+You have entered a dark and somber room. It is the Undertaker's office. The smell of Formaldahyde and other chemicals stings your nose. All is painted black here.
    There is an appointment calander here
 
 > e
 [ workshop                                            Score: 244  Moves: 112 ]
-You are in the Undertaker's workshop. The smell is awful. The workbench
-is covered in stains but all the knives and things seem to be missing.
+You are in the Undertaker's workshop. The smell is awful. The workbench is covered in stains but all the knives and things seem to be missing.
    Brass handles decorate the coffin
    A large pine coffin is here
 

@@ -68,8 +68,7 @@ At the sound of your voice, the door gives a sudden quiver and springs open!
 
 > north
 [ Hallway                                                 Score: 5  Moves: 5 ]
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
 
 > examine curtain
@@ -85,8 +84,7 @@ Suddenly, you are confronted by a terrifying apparition: a headless ghost! You t
                   "I think we are in rat's alley
                    Where the dead men lost their bones."
 
-You are in Rat's Alley. The bones of luckless adventurers litter the floor,
-mingled with sawdust, oyster shells, and castoff quotations.
+You are in Rat's Alley. The bones of luckless adventurers litter the floor, mingled with sawdust, oyster shells, and castoff quotations.
    There is a rechargeable flashlight here. ( in the ghost's hand )
    There is a ghost writer here.
 
@@ -110,8 +108,7 @@ The ghost snatches the flashlight away from you and smiles hollowly. "If you wan
 [ Hallway                                               Score: 15  Moves: 11 ]
 The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway. A second later the flashlight comes sailing through the curtain and hits you on the head.
 
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There is a rechargeable flashlight here.
    There seems to be a shimmering curtain of some kind to the north.
 
@@ -167,8 +164,7 @@ Inside, you see the following:
 
 > look
 [ Closet                                                Score: 15  Moves: 21 ]
-You are standing in a small, walk-in closet.  There are clothes hanging
-everywhere. You can exit to the south.
+You are standing in a small, walk-in closet.  There are clothes hanging everywhere. You can exit to the south.
    There is a wooden dresser here, piled with odds and ends.
       There is a tattered umbrella here. (in the dresser)
 
@@ -222,8 +218,7 @@ The fireplace is filled with cinders and soot.  It seems large enough for a tall
 
 > west
 [ Fireplace                                             Score: 15  Moves: 32 ]
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here.
 
 > up
@@ -242,9 +237,7 @@ You can hardly breathe in here.  Your claustrophobia seems to be getting the bet
 
 > up
 [ Roof                                                  Score: 15  Moves: 36 ]
-You are on the roof of Apley Court, where the tutorial staff of Dudley House
-is sunbathing in the nude. You are, of course, covered with soot and
-unrecognizable, so the tutors all ignore you completely.
+You are on the roof of Apley Court, where the tutorial staff of Dudley House is sunbathing in the nude. You are, of course, covered with soot and unrecognizable, so the tutors all ignore you completely.
    There is a small brown bottle here.
    There are nude tutors here.
 
@@ -283,8 +276,7 @@ You can hardly breathe in here.  Your claustrophobia seems to be getting the bet
 [ Fireplace                                             Score: 15  Moves: 44 ]
 The faithful pigeon is still here, waiting for you.  It coos happily to see you again.
 
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here.
 
 > east
@@ -305,9 +297,7 @@ This is an entryway of some kind with exits in all directions.
 
 > east
 [ Closet                                                Score: 15  Moves: 47 ]
-This is a small coat closet which has been converted to a kitchenette.  There
-are all manner of appliances here, most of which could use a good cleaning.
-You can exit to the west.
+This is a small coat closet which has been converted to a kitchenette.  There are all manner of appliances here, most of which could use a good cleaning. You can exit to the west.
    There is a sharp knife here.
    There is a small Japanese refrigerator here.
    There is a rather scruffy-looking pigeon here.
@@ -342,9 +332,7 @@ This is an entryway of some kind with exits in all directions.
 
 > west
 [ Bathroom                                              Score: 15  Moves: 54 ]
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days.
-There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here.
@@ -355,9 +343,7 @@ It is difficult to examine the tub from here. Perhaps you should climb into it.
 
 > enter tub
 [ Bathtub                                               Score: 15  Moves: 56 ]
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.
    There is a faucet here.
    There is a rather scruffy-looking pigeon here.
 
@@ -375,9 +361,7 @@ You turn the faucet on, but nothing happens at first. Then with a loud THUMP, so
 
 > look
 [ Bathtub                                               Score: 20  Moves: 60 ]
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.
    There is a faucet here.
    There is a brass key here.
    There is a rather scruffy-looking pigeon here.
@@ -392,9 +376,7 @@ This is a skeleton key made of sturdy brass. It looks pretty much like any other
 
 > exit
 [ Bathroom                                              Score: 20  Moves: 63 ]
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days.
-There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here.
@@ -407,44 +389,35 @@ This is an entryway of some kind with exits in all directions.
 
 > north
 [ Hallway                                               Score: 20  Moves: 65 ]
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
    There is a rather scruffy-looking pigeon here.
 
 > east
 [ Stairwell                                             Score: 20  Moves: 66 ]
-This is a large stairwell with steps leading down.
-There is a hallway to the west.
+This is a large stairwell with steps leading down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
 > down
 [ Stairwell                                             Score: 20  Moves: 67 ]
 ** The flashlight seems to be getting dimmer! **
 
-This is a large stairwell with steps leading up and down.
-There is a hallway to the west.
+This is a large stairwell with steps leading up and down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
 > west
 [ Hallway                                               Score: 20  Moves: 68 ]
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here.
 
 > north
 [ Cozy Room                                             Score: 20  Moves: 69 ]
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
 > east
 [ Bathroom                                              Score: 20  Moves: 70 ]
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. The sink leaks constantly.
-The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
    There is a glass here.
    There is a rather scruffy-looking pigeon here.
 
@@ -458,17 +431,12 @@ You hold the glass under the drip until it is full.
 
 > west
 [ Cozy Room                                             Score: 20  Moves: 73 ]
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
 > west
 [ Bedroom                                               Score: 20  Moves: 74 ]
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a dead flower here. ( on the plant )
    There is a rather scruffy-looking pigeon here.
    There is a dying plant here.
@@ -479,9 +447,7 @@ You pour the water on the begonia.  Suddenly, the plant begins to shudder and sh
 
 > look
 [ Bedroom                                               Score: 25  Moves: 76 ]
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a happy, thriving plant here.
    There is a fragrant flower here.
    There is a rather scruffy-looking pigeon here.
@@ -492,17 +458,12 @@ You pick up the fragrant flower.
 
 > east
 [ Cozy Room                                             Score: 25  Moves: 78 ]
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
 > east
 [ Bathroom                                              Score: 25  Moves: 79 ]
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. The sink leaks constantly.
-The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
    There is a rather scruffy-looking pigeon here.
 
 > fill glass with water
@@ -511,34 +472,27 @@ You hold the glass under the drip until it is full.
 
 > west
 [ Cozy Room                                             Score: 25  Moves: 81 ]
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
 > south
 [ Hallway                                               Score: 25  Moves: 82 ]
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here.
 
 > east
 [ Stairwell                                             Score: 25  Moves: 83 ]
-This is a large stairwell with steps leading up and down.
-There is a hallway to the west.
+This is a large stairwell with steps leading up and down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
 > down
 [ Lobby                                                 Score: 25  Moves: 84 ]
-This is the lobby of Apley Court.  There is a large stairway leading up,
-a smaller one leading down, and a locked door to the south.
+This is the lobby of Apley Court.  There is a large stairway leading up, a smaller one leading down, and a locked door to the south.
    There is a rather scruffy-looking pigeon here.
 
 > down
 [ Basement                                              Score: 25  Moves: 85 ]
-This is a dank, creepy basement.  There is a stairway leading up and a
-foreboding opening to the south.
+This is a dank, creepy basement.  There is a stairway leading up and a foreboding opening to the south.
    There is an enormous silverfish here, looking rather irritated.
    There is a rather scruffy-looking pigeon here.
 
@@ -578,8 +532,7 @@ You are in a maze of steam tunnels.
 
 > west
 [ Dead End                                              Score: 30  Moves: 93 ]
-You are at a dead end in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
+You are at a dead end in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here.
    There is a matted nest in one corner.
    There is a battered skeleton here. ( in the nest )
    There is a rather scruffy-looking pigeon here.
@@ -604,8 +557,7 @@ Inside, you see the following:
 [ Dead End                                              Score: 30  Moves: 97 ]
 ** The flashlight is definitely much dimmer now. **
 
-You are at a dead end in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
+You are at a dead end in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here.
    There is a matted nest in one corner.
    There is a battered skeleton here. ( in the nest )
       There is a map here. (in the skeleton)
@@ -680,8 +632,7 @@ You turn the LIGHT off.
 [ Lobby                                                Score: 35  Moves: 107 ]
 The light next to button 2 lights up, and you step through the doors.
 
-You are in the lobby of Lehman Hall. There are exits to the north, south, and
-west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a rather scruffy-looking pigeon here.
 
 > south
@@ -783,8 +734,7 @@ You turn the GNOMON to 8.  There is a sharp CLICK, and something slides out of t
 
 > look
 [ Dudley Garden                                        Score: 45  Moves: 129 ]
-This is a small, enclosed garden.  There are two curved stone benches here
-and a broken sundial.  The exit is southeast.
+This is a small, enclosed garden.  There are two curved stone benches here and a broken sundial.  The exit is southeast.
    There is an ID Card here.
 
 > drop slip
@@ -827,9 +777,7 @@ You are in the Science Center.  Classes must be in session, since the normally b
 
 > east
 [ Lecture Hall B                                       Score: 45  Moves: 139 ]
-This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a
-tweedy professor at the lectern, explaining Hellenic warrior culture to a rapt
-audience of large young men with no necks.
+This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a tweedy professor at the lectern, explaining Hellenic warrior culture to a rapt audience of large young men with no necks.
    There is a total zero here.
 
 > take zero
@@ -846,8 +794,7 @@ You are in the Science Center.  Classes must be in session, since the normally b
 
 > down
 [ Computer Room                                        Score: 45  Moves: 143 ]
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
 > examine computer
@@ -884,9 +831,7 @@ This is a small, private dining room. There are several tables of students here,
 
 > east
 [ Dining Hall                                          Score: 45  Moves: 152 ]
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
 > east
@@ -899,9 +844,7 @@ Mike looks at the card and then stares at you intently.  It's obvious that he su
 
 > east
 [ Grill                                                Score: 50  Moves: 155 ]
-You are in a small grill area, crammed with people buying food.  It is
-difficult even to move in such tight quarters.
-The door is to the west (if you can get to it).
+You are in a small grill area, crammed with people buying food.  It is difficult even to move in such tight quarters. The door is to the west (if you can get to it).
    There is an ancient alumnus here, hogging the line.
 
 > examine alumnus
@@ -951,9 +894,7 @@ This is a large (16 oz), undercooked lump of sirloin steak. You can't imagine wh
 
 > west
 [ Dining Hall                                          Score: 55  Moves: 161 ]
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
 > examine statue
@@ -989,9 +930,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 [ Mezzanine                                            Score: 55  Moves: 167 ]
 The light next to button 3 lights up, and you step through the doors.
 
-You are on the mezzanine.  From here you can look down on the dining hall
-to the north, where you see a security guard making his rounds.
-There is an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
    On the south wall is a display of modern artwork.
 
 > examine art
@@ -1002,9 +941,7 @@ One picture in particular catches your eye.  It shows an overlapping mosaic of b
 [ Junior Common Room                                   Score: 55  Moves: 169 ]
 Paul Hanson enters the room and nods to you.
 
-You are in a spacious, sunny area filled with plants and clustered with chairs
-and tables.  Here and there, people are reading or napping in the sun.  There
-is an exit to the east.
+You are in a spacious, sunny area filled with plants and clustered with chairs and tables.  Here and there, people are reading or napping in the sun.  There is an exit to the east.
    Against the north wall is a fine old grand piano.
 
 > examine piano
@@ -1017,9 +954,7 @@ You quickly dash off a spirited rendition of Beethoven's fifth, and blush at the
 
 > east
 [ Mezzanine                                            Score: 55  Moves: 172 ]
-You are on the mezzanine.  From here you can look down on the dining hall
-to the north, where you see a security guard making his rounds.
-There is an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
    On the south wall is a display of modern artwork.
 
 > push button
@@ -1043,8 +978,7 @@ the Senior Tutor.
 
 > north
 [ House Office                                         Score: 55  Moves: 176 ]
-This is a busy office, clearly the hub of house activity -- papers piled
-everywhere, phones ringing, people bustling in and out.  The exit is south.
+This is a busy office, clearly the hub of house activity -- papers piled everywhere, phones ringing, people bustling in and out.  The exit is south.
    There is a white-haired woman (Mrs J) seated here.
    There is a dark-haired woman (Mrs Handy) seated here.
 
@@ -1063,8 +997,7 @@ the Senior Tutor.
 
 > west
 [ Game Room                                            Score: 60  Moves: 179 ]
-You are in the game room.  There are a few people here, watching TV and
-relaxing.  You can exit to the east.
+You are in the game room.  There are a few people here, watching TV and relaxing.  You can exit to the east.
    There is a librarian here. ( shooting pool )
 
 > east
@@ -1114,10 +1047,7 @@ the Senior Tutor.
 
 > southwest
 [ Master's Office                                      Score: 60  Moves: 189 ]
-You are in the Master's office.  The room is spacious and cheerful, with
-numerous plants and a nice view of the yard.  Out the window you can see
-a woman in black flapping a small piece of newspaper at anyone who comes
-near her. You can exit to the northeast.
+You are in the Master's office.  The room is spacious and cheerful, with numerous plants and a nice view of the yard.  Out the window you can see a woman in black flapping a small piece of newspaper at anyone who comes near her. You can exit to the northeast.
    There is a large, ornate desk here.
 
 > examine desk
@@ -1132,10 +1062,7 @@ Inside, you see the following:
 
 > look
 [ Master's Office                                      Score: 60  Moves: 192 ]
-You are in the Master's office.  The room is spacious and cheerful, with
-numerous plants and a nice view of the yard.  Out the window you can see
-a woman in black flapping a small piece of newspaper at anyone who comes
-near her. You can exit to the northeast.
+You are in the Master's office.  The room is spacious and cheerful, with numerous plants and a nice view of the yard.  Out the window you can see a woman in black flapping a small piece of newspaper at anyone who comes near her. You can exit to the northeast.
    There is a large, ornate desk here.
       There is a small coin here. (in the desk)
 
@@ -1187,20 +1114,14 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 
 > east
 [ Library                                              Score: 65  Moves: 201 ]
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one student (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one student (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
 
 > look
 [ Library                                              Score: 65  Moves: 202 ]
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one student (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one student (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
@@ -1241,9 +1162,7 @@ You are in the lobby of Lehman Hall. There are exits to the north, south, and we
 
 > north
 [ Dining Hall                                          Score: 65  Moves: 210 ]
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a secret stairway here.
 
@@ -1310,8 +1229,7 @@ You are in a long, dark corridor with a stairway at the end.  There are doors al
 
 > north
 [ Animal House                                         Score: 65  Moves: 225 ]
-Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by
-loud music and cheap beer.
+Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by loud music and cheap beer.
    There is an MBTA pass here.
    There is a hard-core party animal here.
 
@@ -1353,8 +1271,7 @@ You are on the banks of the Charles River which flows by to the north.  The rive
 
 > east
 [ Harvard Square                                       Score: 70  Moves: 234 ]
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
 > down
@@ -1407,9 +1324,7 @@ This is the main building at M.I.T.  Above you, the sun streams through the dome
 
 > northwest
 [ Deserted Laboratory                                  Score: 80  Moves: 244 ]
-This is a deserted laboratory.  The slate counters are crowded with diodes,
-circuit boards, silicon chips, and solder.  There is the strong scent of
-burnt insulation in the air.  There is a button on the wall.
+This is a deserted laboratory.  The slate counters are crowded with diodes, circuit boards, silicon chips, and solder.  There is the strong scent of burnt insulation in the air.  There is a button on the wall.
    There is an MBTA pass here.
 
 > take pass
@@ -1436,9 +1351,7 @@ You are standing on a quiet residential street.  A nearby sign tells you that th
 
 > north
 [ Corn Patch                                           Score: 80  Moves: 250 ]
-This is a small patch of corn which someone has tended lovingly.  There are
-no houses adjacent, so the gardener has taken the obvious precaution against
-marauding birds:
+This is a small patch of corn which someone has tended lovingly.  There are no houses adjacent, so the gardener has taken the obvious precaution against marauding birds:
    There is a tired-looking scarecrow here.
 
 > examine scarecrow
@@ -1496,8 +1409,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
 
 > up
 [ Harvard Square                                       Score: 90  Moves: 260 ]
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
 > west
@@ -1516,9 +1428,7 @@ You are in the lobby of Lehman Hall. There are exits to the north, south, and we
 [ Dining Hall                                          Score: 90  Moves: 264 ]
 ** The flashlight seems to be getting dimmer! **
 
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a secret stairway here.
 
@@ -1566,9 +1476,7 @@ You hand the corn to one student, and he quickly prepares it. After toasting you
 
 The dinner conversation turns quickly to the Olympics, and the recent gold medal in swimming won by one of the residents.  Later, someone tells you about Damon Paine, who dropped into the Co-op for Thanksgiving dinner and stayed for twelve years.  You promise to leave right after the meal, which seems to make everyone happier, and one by one they drift away, leaving you alone amid the dirty dishes and debris.
 
-You see a sign through an open window which informs you that you are in the
-"CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the
-moment, there is a table piled high with the remains of a recent meal.
+You see a sign through an open window which informs you that you are in the "CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the moment, there is a table piled high with the remains of a recent meal.
    There is a swimmer's nose plug here.
    There is a tassel here.
 
@@ -1657,9 +1565,7 @@ You are floating in the Charles River.  The current is slow here, though the wat
 
 > south
 [ River Bank                                          Score: 100  Moves: 290 ]
-You are on the banks of the Charles River which flows by to the north.  The
-river continues on to the west, while off to the east you can see Harvard
-Square.  Peabody Terrace lies behind a fence to your south.
+You are on the banks of the Charles River which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  Peabody Terrace lies behind a fence to your south.
    There is a rechargeable flashlight here. (Providing light)
    There is a small brown bottle here.
    There is an ID Card here.
@@ -1688,9 +1594,7 @@ You find yourself in a large Botanic Gardens.  There is a profusion of plants an
 
 > north
 [ Flower Beds                                         Score: 100  Moves: 293 ]
-You are in the midst of a large flower garden. There are paths winding through
-the various beds of roses and chrysanthemums, and you see several large bats
-swooping above a nearby hedge maze.
+You are in the midst of a large flower garden. There are paths winding through the various beds of roses and chrysanthemums, and you see several large bats swooping above a nearby hedge maze.
    There is a big-horn ram here, grazing on the flowers.
 
 > enter maze
@@ -2075,8 +1979,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
 
 > up
 [ Harvard Square                                      Score: 110  Moves: 384 ]
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
 > west
@@ -2093,8 +1996,7 @@ You are in the Science Center.  Classes must be in session, since the normally b
 
 > down
 [ Computer Room                                       Score: 110  Moves: 388 ]
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
 > insert mouse
@@ -2258,8 +2160,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
 
 > up
 [ Harvard Square                                      Score: 110  Moves: 405 ]
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
 > west
@@ -2412,10 +2313,7 @@ You are standing in front of the statue of John Harvard.  The pigeons fly off at
 [ Harvard Yard                                        Score: 120  Moves: 435 ]
 A queer old Dean walks up to you and stares at you intently.
 
-You are standing in front of the statue of John Harvard.  The pigeons fly off
-at your approach, but there are flocks of tourists everywhere.
-There are paths leading in many directions.  Harvard Square is to the east,
-and University Hall lies to the west.
+You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
    There is a queer old Dean standing here.
 
 > show study card to dean
@@ -2534,10 +2432,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 
 > east
 [ Library                                             Score: 135  Moves: 456 ]
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one student (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one student (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
@@ -2597,10 +2492,7 @@ There is a large, gothic building to your south, with a constant stream of peopl
 
 > south
 [ Memorial Hall                                       Score: 145  Moves: 468 ]
-You are in Memorial Hall.  The stained-glass windows and crumbling statuary
-lend a medieval atmosphere to this building.  In fact, a scene of ancient
-torture is unfolding in front of you: a LONG line of students (study cards in
-hand) is waiting to see the registrar.
+You are in Memorial Hall.  The stained-glass windows and crumbling statuary lend a medieval atmosphere to this building.  In fact, a scene of ancient torture is unfolding in front of you: a LONG line of students (study cards in hand) is waiting to see the registrar.
    There is a scowling registrar here.
 
 > enter line
@@ -2643,9 +2535,7 @@ You are standing on a busy residential corner.  The traffic roars by, creating a
 
 > east
 [ Room 404                                            Score: 155  Moves: 475 ]
-This room is in total disarray.  The wiring hasn't been completed, the windows
-aren't fully installed, only two walls are plastered, and the carpeting is
-still in rolls.
+This room is in total disarray.  The wiring hasn't been completed, the windows aren't fully installed, only two walls are plastered, and the carpeting is still in rolls.
    There is a busy workman here, laying carpet.
 
 > examine workman
@@ -2685,8 +2575,7 @@ Suddenly you sit upright as you remember something else!  This is graduation day
 
 You shower in record time and pull on your clothes.  Your roommate has already left, wearing a rented cap and gown.  You look around for yours.
 
-You are in a large carpeted bedroom lined with bookshelves.  There is a door
-to the east.
+You are in a large carpeted bedroom lined with bookshelves.  There is a door to the east.
    There is a tassel here.
    There is a dirty mortarboard here.
    There is a black gown here.

@@ -91,9 +91,7 @@ At your feet all the water of the stream splashes into a 2-inch slit in the rock
 [ Outside grate                                           Score: 2  Moves: 7 ]
 
 Outside grate
-You are in a 20-foot depression floored with bare dirt. Set into the dirt is
-a strong steel grate mounted in concrete. A dry streambed leads into the
-depression.
+You are in a 20-foot depression floored with bare dirt. Set into the dirt is a strong steel grate mounted in concrete. A dry streambed leads into the depression.
    An iron grate covers a hole in the pit.
 
 >? unlock grate
@@ -108,8 +106,7 @@ You pass through the open grate and begin to descend a small ladder. Your foot s
 [ Your Bedroom                                            Score: 2  Moves: 9 ]
 
 Your Bedroom
-You are standing in your bedroom. As you look out the window, you remember
-you left something down at the lake. You can go west.
+You are standing in your bedroom. As you look out the window, you remember you left something down at the lake. You can go west.
    Your bed is here.
    A wooden dresser sits here. It's where you keep your clothes!
    On the dresser, a photograph of your best friend Richard shines in the light.
@@ -165,9 +162,7 @@ go east.
 [ Storage Room                                           Score: 2  Moves: 17 ]
 
 Storage Room
-You are standing in a storage room. Many boxes are stacked up. There are also
-several records here, with such artists as Bob Dylan and the Beatles. You can
-go east.
+You are standing in a storage room. Many boxes are stacked up. There are also several records here, with such artists as Bob Dylan and the Beatles. You can go east.
    There is a Shard of Memory here.
 
 >? get shard
@@ -233,8 +228,7 @@ You are standing at the south end of an upstairs hall. You can go north, east, a
 [ Mother's Bedroom                                      Score: 47  Moves: 24 ]
 
 Mother's Bedroom
-You are standing in your mother's bedroom. There are clothes on the floor here.
-The hall is back east.
+You are standing in your mother's bedroom. There are clothes on the floor here. The hall is back east.
    There is a birthday invitation here.
    There is a birthday present here.
 
@@ -242,8 +236,7 @@ The hall is back east.
 [ Mother's Bedroom                                      Score: 47  Moves: 25 ]
 
 Mother's Bedroom
-You are standing in your mother's bedroom. There are clothes on the floor here.
-The hall is back east.
+You are standing in your mother's bedroom. There are clothes on the floor here. The hall is back east.
    There is a birthday invitation here.
    There is a birthday present here.
 
@@ -309,9 +302,7 @@ You are down the stairs. Exits lead up, northeast, and south.
 [ Living Room                                           Score: 52  Moves: 34 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
    Your kid sister's doll is here.
 
@@ -319,9 +310,7 @@ steps.
 [ Living Room                                           Score: 52  Moves: 35 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
    Your kid sister's doll is here.
 
@@ -333,9 +322,7 @@ This is your kid sister's baby doll. She drags it around everywhere so you're su
 [ Porch                                                 Score: 52  Moves: 37 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
   There is an electrical outlet here.
 
@@ -347,9 +334,7 @@ house.
 [ Porch                                                 Score: 52  Moves: 38 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -363,8 +348,7 @@ This is your computer and it's awesome!! You play a lot of games on it, and you 
 [ Kitchen                                               Score: 62  Moves: 40 ]
 
 Kitchen
-You are standing in your kitchen. As you look out the window, you notice a
-chipmunk running outside. You can go northwest and south.
+You are standing in your kitchen. As you look out the window, you notice a chipmunk running outside. You can go northwest and south.
    There is a small green sheet of paper here.
    A calendar is nailed to the wall.
    There is a birthday card lying here.
@@ -373,8 +357,7 @@ chipmunk running outside. You can go northwest and south.
 [ Kitchen                                               Score: 62  Moves: 41 ]
 
 Kitchen
-You are standing in your kitchen. As you look out the window, you notice a
-chipmunk running outside. You can go northwest and south.
+You are standing in your kitchen. As you look out the window, you notice a chipmunk running outside. You can go northwest and south.
    There is a small green sheet of paper here.
    A calendar is nailed to the wall.
    There is a birthday card lying here.
@@ -420,8 +403,7 @@ You are standing in the entrance hall. You can go north and west.
 [ Kitchen                                               Score: 62  Moves: 48 ]
 
 Kitchen
-You are standing in your kitchen. As you look out the window, you notice a
-chipmunk running outside. You can go northwest and south.
+You are standing in your kitchen. As you look out the window, you notice a chipmunk running outside. You can go northwest and south.
    There is a small green sheet of paper here.
    A calendar is nailed to the wall.
 
@@ -429,9 +411,7 @@ chipmunk running outside. You can go northwest and south.
 [ Porch                                                 Score: 62  Moves: 49 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -470,9 +450,7 @@ You feel yourself transported somewhere else ...
 [ Deck                                                 Score: 112  Moves: 51 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? 
@@ -481,9 +459,7 @@ house.
 [ Deck                                                 Score: 112  Moves: 52 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? w
@@ -510,8 +486,7 @@ You stand in your garage. It's pretty empty and your mom's car is gone because s
 [ Garage                                               Score: 122  Moves: 55 ]
 
 Garage
-You stand in your garage. It's pretty empty and your mom's car is gone because
-she's at work. You can go east.
+You stand in your garage. It's pretty empty and your mom's car is gone because she's at work. You can go east.
    There is a Shard of Memory here.
 
 >? get shard
@@ -542,16 +517,14 @@ You are standing by a green shed on your lawn. You can travel north and south. A
 [ Green Shed                                           Score: 122  Moves: 60 ]
 
 Green Shed
-You are standing in the green shed. Lurid spider webs are dominating the
-walls. The light is very dim here. You can exit the shed.
+You are standing in the green shed. Lurid spider webs are dominating the walls. The light is very dim here. You can exit the shed.
    An uninflated raft is here.
 
 >? look
 [ Green Shed                                           Score: 122  Moves: 61 ]
 
 Green Shed
-You are standing in the green shed. Lurid spider webs are dominating the
-walls. The light is very dim here. You can exit the shed.
+You are standing in the green shed. Lurid spider webs are dominating the walls. The light is very dim here. You can exit the shed.
    An uninflated raft is here.
 
 >? out
@@ -575,17 +548,14 @@ your boat.
 [ By Boat                                              Score: 122  Moves: 64 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? in
 [ In Boat                                              Score: 132  Moves: 65 ]
 
 In Boat
-You are sitting in the boat. Here you can see more of the lagoon, as well
-as the lake. You can exit the boat.
+You are sitting in the boat. Here you can see more of the lagoon, as well as the lake. You can exit the boat.
    There is a primer bulb on the motor.
    There's a small instruction plate on the motor as well.
    There is a black motor attached to the boat here.
@@ -595,8 +565,7 @@ as the lake. You can exit the boat.
 [ In Boat                                              Score: 132  Moves: 66 ]
 
 In Boat
-You are sitting in the boat. Here you can see more of the lagoon, as well
-as the lake. You can exit the boat.
+You are sitting in the boat. Here you can see more of the lagoon, as well as the lake. You can exit the boat.
    There is a primer bulb on the motor.
    There's a small instruction plate on the motor as well.
    There is a black motor attached to the boat here.
@@ -606,9 +575,7 @@ as the lake. You can exit the boat.
 [ By Boat                                              Score: 132  Moves: 67 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? e
@@ -623,9 +590,7 @@ You are standing at the south end of a path leading down to the lake. To the wes
 [ By Boat                                              Score: 132  Moves: 69 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? s
@@ -644,18 +609,14 @@ You are standing on the lawn by your house. Here, the sun stops shining for a mo
 [ Deck                                                 Score: 132  Moves: 72 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? in
 [ Porch                                                Score: 132  Moves: 73 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -663,9 +624,7 @@ house.
 [ Living Room                                          Score: 132  Moves: 74 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
    Your kid sister's doll is here.
 
@@ -677,9 +636,7 @@ Taken.
 [ Porch                                                Score: 132  Moves: 76 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -687,18 +644,14 @@ house.
 [ Deck                                                 Score: 132  Moves: 77 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? look
 [ Deck                                                 Score: 132  Moves: 78 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? w
@@ -717,9 +670,7 @@ You are standing by a green shed on your lawn. You can travel north and south. A
 [ By Boat                                              Score: 132  Moves: 81 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? e
@@ -751,9 +702,7 @@ You are standing on the north end of a path leading down to the lake. To the nor
 [ By the Pier                                          Score: 132  Moves: 85 ]
 
 By the Pier
-You are standing down at the lake by your pier. As you look at the lake, you
-see sailboats racing. You can go north onto the pier or south back to the
-path.
+You are standing down at the lake by your pier. As you look at the lake, you see sailboats racing. You can go north onto the pier or south back to the path.
    There is a relatively long bench here.
    Your age-old nemesis is here.
 
@@ -771,17 +720,14 @@ The nemesis screams angrily and writhes in agony as he fades away in a cloud of 
 [ By the Pier                                          Score: 157  Moves: 87 ]
 
 By the Pier
-You are standing down at the lake by your pier. As you look at the lake, you
-see sailboats racing. You can go north onto the pier or south back to the
-path.
+You are standing down at the lake by your pier. As you look at the lake, you see sailboats racing. You can go north onto the pier or south back to the path.
    There is a relatively long bench here.
 
 >? n
 [ Pier                                                 Score: 157  Moves: 88 ]
 
 Pier
-You are standing on a long pier. You can see a lot of Okauchee Lake from this
-vantage point. You can go south. Or maybe you could try swimming!
+You are standing on a long pier. You can see a lot of Okauchee Lake from this vantage point. You can go south. Or maybe you could try swimming!
    Someone must have left a fishing pole here.
   Okauchee Lake is here, sparkling in the light.
 
@@ -795,9 +741,7 @@ Taken.
 [ By the Pier                                          Score: 157  Moves: 90 ]
 
 By the Pier
-You are standing down at the lake by your pier. As you look at the lake, you
-see sailboats racing. You can go north onto the pier or south back to the
-path.
+You are standing down at the lake by your pier. As you look at the lake, you see sailboats racing. You can go north onto the pier or south back to the path.
    There is a relatively long bench here.
 
 >? s
@@ -841,8 +785,7 @@ You are standing by a green shed on your lawn. You can travel north and south. A
 [ Green Shed                                           Score: 177  Moves: 97 ]
 
 Green Shed
-You are standing in the green shed. Lurid spider webs are dominating the
-walls. The light is very dim here. You can exit the shed.
+You are standing in the green shed. Lurid spider webs are dominating the walls. The light is very dim here. You can exit the shed.
    An uninflated raft is here.
 
 >? get raft
@@ -865,9 +808,7 @@ You are standing on the lawn by your house. Here, the sun stops shining for a mo
 [ Deck                                                Score: 177  Moves: 101 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? kiss cat
@@ -878,9 +819,7 @@ You kiss the cat, and she purrs happily.
 [ Porch                                               Score: 182  Moves: 103 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -888,9 +827,7 @@ house.
 [ Living Room                                         Score: 182  Moves: 104 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
 
 >? sw
@@ -918,16 +855,14 @@ The key turns easily and the door swings open.
 [ Basement                                            Score: 192  Moves: 108 ]
 
 Basement
-You are in your dim, musty basement. There are many shelves here crammed with
-random junk. The only exit is up.
+You are in your dim, musty basement. There are many shelves here crammed with random junk. The only exit is up.
    An air compressor is here.
 
 >? look
 [ Basement                                            Score: 192  Moves: 109 ]
 
 Basement
-You are in your dim, musty basement. There are many shelves here crammed with
-random junk. The only exit is up.
+You are in your dim, musty basement. There are many shelves here crammed with random junk. The only exit is up.
    An air compressor is here.
 
 >? get compressor
@@ -938,8 +873,7 @@ Taken.
 [ Even More Hall                                      Score: 192  Moves: 111 ]
 
 Even More Hall
-You are standing in a hallway downstairs. It is tastefully wallpapered in a
-country motif. There are exits to the north and east.
+You are standing in a hallway downstairs. It is tastefully wallpapered in a country motif. There are exits to the north and east.
    A door leads down into the basement.
 
 >? n
@@ -953,18 +887,14 @@ You are down the stairs. Exits lead up, northeast, and south.
 [ Living Room                                         Score: 192  Moves: 113 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
 
 >? ne
 [ Porch                                               Score: 192  Moves: 114 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
 
@@ -980,9 +910,7 @@ The raft is now filled with air and buoyant.
 [ Living Room                                         Score: 242  Moves: 117 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
 
 >? sw
@@ -1009,8 +937,7 @@ You are standing at the south end of an upstairs hall. You can go north, east, a
 [ Bathroom                                            Score: 242  Moves: 121 ]
 
 Bathroom
-You are standing in the bathroom. The smell of various cleaners tells you that
-the floor has been washed recently.
+You are standing in the bathroom. The smell of various cleaners tells you that the floor has been washed recently.
    There is a large mirror on the wall here.
 
 >? wear suit
@@ -1049,18 +976,14 @@ You are down the stairs. Exits lead up, northeast, and south.
 [ Living Room                                         Score: 242  Moves: 128 ]
 
 Living Room
-You're standing in your living room. It isn't used very much. You mostly spend
-time on the porch, which is northeast. You can also go southwest back to the
-steps.
+You're standing in your living room. It isn't used very much. You mostly spend time on the porch, which is northeast. You can also go southwest back to the steps.
    An old piano is against the wall in a corner.
 
 >? ne
 [ Porch                                               Score: 242  Moves: 129 ]
 
 Porch
-You are standing in the porch. You have a sense of warmth come over you as you
-look at this cozy room. You can go southwest, southeast, or, you can exit the
-house.
+You are standing in the porch. You have a sense of warmth come over you as you look at this cozy room. You can go southwest, southeast, or, you can exit the house.
    There is a TV sitting on an end table.
    There is an electrical outlet here.
    The air compressor is plugged into the outlet. Air blows out of its nozzle.
@@ -1069,9 +992,7 @@ house.
 [ Deck                                                Score: 242  Moves: 130 ]
 
 Deck
-You are standing on your wooden deck. It's about six feet off of the ground. Be
-careful so you don't fall off! You can go north, west, or, you can enter the
-house.
+You are standing on your wooden deck. It's about six feet off of the ground. Be careful so you don't fall off! You can go north, west, or, you can enter the house.
    Your calico cat sits here.
 
 >? w
@@ -1090,9 +1011,7 @@ You are standing by a green shed on your lawn. You can travel north and south. A
 [ By Boat                                             Score: 242  Moves: 133 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? e
@@ -1117,17 +1036,14 @@ You are standing on the north end of a path leading down to the lake. To the nor
 [ By the Pier                                         Score: 242  Moves: 137 ]
 
 By the Pier
-You are standing down at the lake by your pier. As you look at the lake, you
-see sailboats racing. You can go north onto the pier or south back to the
-path.
+You are standing down at the lake by your pier. As you look at the lake, you see sailboats racing. You can go north onto the pier or south back to the path.
    There is a relatively long bench here.
 
 >? n
 [ Pier                                                Score: 242  Moves: 138 ]
 
 Pier
-You are standing on a long pier. You can see a lot of Okauchee Lake from this
-vantage point. You can go south. Or maybe you could try swimming!
+You are standing on a long pier. You can see a lot of Okauchee Lake from this vantage point. You can go south. Or maybe you could try swimming!
    Okauchee Lake is here, sparkling in the light.
 
 >? remove glasses
@@ -1167,16 +1083,14 @@ You're still swimming in Okauchee Lake. To the north you see a raft. You could s
 [ Raft                                                Score: 252  Moves: 144 ]
 
 Raft
-You are standing on a wooden raft. You feel chilled as a cool northerly wind
-blows against your back.
+You are standing on a wooden raft. You feel chilled as a cool northerly wind blows against your back.
    There is a filled gas can here.
 
 >? look
 [ Raft                                                Score: 252  Moves: 145 ]
 
 Raft
-You are standing on a wooden raft. You feel chilled as a cool northerly wind
-blows against your back.
+You are standing on a wooden raft. You feel chilled as a cool northerly wind blows against your back.
    There is a filled gas can here.
 
 >? get can
@@ -1199,8 +1113,7 @@ You are swimming in Okauchee Lake. If you want to get back onto the pier, type E
 [ Pier                                                Score: 252  Moves: 149 ]
 
 Pier
-You are standing on a long pier. You can see a lot of Okauchee Lake from this
-vantage point. You can go south. Or maybe you could try swimming!
+You are standing on a long pier. You can see a lot of Okauchee Lake from this vantage point. You can go south. Or maybe you could try swimming!
    Your red glasses are here.
    Okauchee Lake is here, sparkling in the light.
 
@@ -1229,9 +1142,7 @@ You are wearing:
 [ By the Pier                                         Score: 252  Moves: 153 ]
 
 By the Pier
-You are standing down at the lake by your pier. As you look at the lake, you
-see sailboats racing. You can go north onto the pier or south back to the
-path.
+You are standing down at the lake by your pier. As you look at the lake, you see sailboats racing. You can go north onto the pier or south back to the path.
    There is a relatively long bench here.
 
 >? s
@@ -1256,17 +1167,14 @@ You are standing at the south end of a path leading down to the lake. To the wes
 [ By Boat                                             Score: 252  Moves: 157 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
    There is a boat floating in the lagoon here.
 
 >? in
 [ In Boat                                             Score: 252  Moves: 158 ]
 
 In Boat
-You are sitting in the boat. Here you can see more of the lagoon, as well
-as the lake. You can exit the boat.
+You are sitting in the boat. Here you can see more of the lagoon, as well as the lake. You can exit the boat.
    There is a primer bulb on the motor.
    There's a small instruction plate on the motor as well.
    There is a black motor attached to the boat here.
@@ -1433,8 +1341,7 @@ You are in your boat on the lake. There is a small island here with a few trees.
 You dock at the island.
 
 McDowell Island
-You are standing on McDowell Island. Various vegetation grows uncontrollably.
-In order to get back on the lake, type EXIT.
+You are standing on McDowell Island. Various vegetation grows uncontrollably. In order to get back on the lake, type EXIT.
    There is a Shard of Memory here.
   Luke, your archnemesis, is here, smoking a cigarette.
 
@@ -1445,8 +1352,7 @@ In order to get back on the lake, type EXIT.
 "I knew you'd be back. You're pathetic, just like your sister," Luke says.
 
 McDowell Island
-You are standing on McDowell Island. Various vegetation grows uncontrollably.
-In order to get back on the lake, type EXIT.
+You are standing on McDowell Island. Various vegetation grows uncontrollably. In order to get back on the lake, type EXIT.
    There is a Shard of Memory here.
    Luke, your archnemesis, is here, smoking a cigarette.
 
@@ -1499,8 +1405,7 @@ go west and north.
 [ Lake 24                                             Score: 452  Moves: 188 ]
 
 Lake 24
-You are driving your boat near the shoreline of Okauchee Lake. You can
-go west and north.
+You are driving your boat near the shoreline of Okauchee Lake. You can go west and north.
    There are some anchor earrings here.
 
 >? get earrings

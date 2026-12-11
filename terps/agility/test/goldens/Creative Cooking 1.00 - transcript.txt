@@ -50,10 +50,7 @@ My study, which doubles as both a living and dining room, as will this afternoon
 [ Kitchen                                                 Score: 0  Moves: 3 ]
 
 Kitchen
-This kitchen is well equipped with a complete set of cooking utensils, all
-created by myself.
-Further west is the pantry, and I can return east to the study.
-(I always appreciate this very functional layout...)
+This kitchen is well equipped with a complete set of cooking utensils, all created by myself. Further west is the pantry, and I can return east to the study. (I always appreciate this very functional layout...)
    My self-made set of cooking utensils lies ready on the table.
    My favorite cookbook lies on the table here
 
@@ -75,10 +72,7 @@ IFComp release
 [ Kitchen                                                 Score: 0  Moves: 5 ]
 
 Kitchen
-This kitchen is well equipped with a complete set of cooking utensils, all
-created by myself.
-Further west is the pantry, and I can return east to the study.
-(I always appreciate this very functional layout...)
+This kitchen is well equipped with a complete set of cooking utensils, all created by myself. Further west is the pantry, and I can return east to the study. (I always appreciate this very functional layout...)
    My self-made set of cooking utensils lies ready on the table.
    My favorite cookbook lies on the table here
 Now that I need ersatz recipes, I should read my cookbook.
@@ -154,13 +148,7 @@ The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. 
 [ Tunnel                                                 Score: 0  Moves: 18 ]
 
 Tunnel
-The tunnel, together with the bridge just west, connects the upper plaza east
-of here to the lower plaza beyond the bridge, and, more importantly, the two
-gates, East and west, forming a throughfare between the fields west and the
-road toward Sarneste and beyond. Luroz isn't, and never will be, a market
-town, but the easiness of carting the produce of the field is informally
-celebrated during the festival with stalls along this tunnel,
-stalls admittedly showing rather than selling our local produce.
+The tunnel, together with the bridge just west, connects the upper plaza east of here to the lower plaza beyond the bridge, and, more importantly, the two gates, East and west, forming a throughfare between the fields west and the road toward Sarneste and beyond. Luroz isn't, and never will be, a market town, but the easiness of carting the produce of the field is informally celebrated during the festival with stalls along this tunnel, stalls admittedly showing rather than selling our local produce.
    Ynola is here, behind her stall.
    Hopsia, the Zariga is here.
 
@@ -178,9 +166,7 @@ The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. 
 [ Garden                                                Score: 10  Moves: 21 ]
 
 Garden
-The garden, which is also the common green, is not only where the zarnest
-trees are, it is where the people relax; there are many benches.
-I can only return south to the upper plaza.
+The garden, which is also the common green, is not only where the zarnest trees are, it is where the people relax; there are many benches. I can only return south to the upper plaza.
    Under the zarnest trees are their fallen leaves.
 
 > take leaves
@@ -265,13 +251,7 @@ The upper plaza, the main square and hub of Luroz, is now prepped for tomorrow. 
 [ Tunnel                                                Score: 40  Moves: 36 ]
 
 Tunnel
-The tunnel, together with the bridge just west, connects the upper plaza east
-of here to the lower plaza beyond the bridge, and, more importantly, the two
-gates, East and west, forming a throughfare between the fields west and the
-road toward Sarneste and beyond. Luroz isn't, and never will be, a market
-town, but the easiness of carting the produce of the field is informally
-celebrated during the festival with stalls along this tunnel,
-stalls admittedly showing rather than selling our local produce.
+The tunnel, together with the bridge just west, connects the upper plaza east of here to the lower plaza beyond the bridge, and, more importantly, the two gates, East and west, forming a throughfare between the fields west and the road toward Sarneste and beyond. Luroz isn't, and never will be, a market town, but the easiness of carting the produce of the field is informally celebrated during the festival with stalls along this tunnel, stalls admittedly showing rather than selling our local produce.
    Ynola is here, behind her stall.
    Hopsia, the Zariga is here.
 
@@ -279,8 +259,7 @@ stalls admittedly showing rather than selling our local produce.
 [ Bridge                                                Score: 40  Moves: 37 ]
 
 Bridge
-This bridge above the large creek crossing Luroz connects the lower plaza,
-west, to the tunnel, east, towards to the upper plaza.
+This bridge above the large creek crossing Luroz connects the lower plaza, west, to the tunnel, east, towards to the upper plaza.
    Uzki is fishing here.
 
 > w

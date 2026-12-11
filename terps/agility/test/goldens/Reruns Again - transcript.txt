@@ -28,13 +28,7 @@ You have awakened from a particularly disturbing sleep; dreams of destruction an
 [Press any key...]
 
 [ Living Room                                             Score: 0  Moves: 0 ]
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    There are a few magazines here. ( on the coffee table )
 
 > get magazines
@@ -43,9 +37,7 @@ You pick up the various magazines.
 
 > w
 [ Kitchen                                                 Score: 0  Moves: 2 ]
-This is the kitchen.  There are cupboards hung above the sink and white
-enamel oven, a dog bed placed against the wall, a tiny, round dining
-table with two wooden chairs besides it and a door that leads outside.
+This is the kitchen.  There are cupboards hung above the sink and white enamel oven, a dog bed placed against the wall, a tiny, round dining table with two wooden chairs besides it and a door that leads outside.
    There is a ceramic cookie jar here.
    A large white refrigerator stands near the door.
 
@@ -106,11 +98,7 @@ Now on channel 5.
 [ Bradley Kitchen                                        Score: 0  Moves: 15 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
-antiseptic warmth and homeyness.
-A sliding-glass doorway leads east, out onto the patio and the living room
-is just to the south, past the dining table.
-An enormous sheet of opaque glass makes up one entire wall.
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes antiseptic warmth and homeyness. A sliding-glass doorway leads east, out onto the patio and the living room is just to the south, past the dining table. An enormous sheet of opaque glass makes up one entire wall.
    Gladys, the maid, is working here with a big grin on her face.
    Marcie, the elder teenage daughter is here.
    The middle boy, Paul is here.
@@ -119,25 +107,19 @@ An enormous sheet of opaque glass makes up one entire wall.
 [ Patio                                                  Score: 0  Moves: 16 ]
 The harmony of the Bradley household is broken by an argument going on between Marcie and Paul. "You stole my miniskirt!" shrieks Marcie. "Get outta town, man! Besides, you took my football!" "What would I want with your crummy old football anyway?" "Well what the heck would I want with your lousy miniskirt?" "You just want to make me miss my date with Steve tonight!" "Give me a break!" This goes on ad nauseam... "Did not!" "Did so!" "I did NOT!" etc. etc.
 
-This is the Bradley patio. Clean, white plastic lawn furniture is carefully
-positioned under a great, plastic umbrella.
-To the east is the backyard.
+This is the Bradley patio. Clean, white plastic lawn furniture is carefully positioned under a great, plastic umbrella. To the east is the backyard.
    Jane Bradley is here, arms crossed and impatient looking.
    Sally Bradley, in pigtails and lace, is standing here.
 
 > e
 [ Yard                                                   Score: 0  Moves: 17 ]
-This is the Bradley's back-yard. There is a see-saw and jungle gym that have
-seen some use, a small sand-box surrounded by broken Hot-Wheels cars and
-a dog-house to the east where Tippy stays during the day.
-The patio is directly to the west.
+This is the Bradley's back-yard. There is a see-saw and jungle gym that have seen some use, a small sand-box surrounded by broken Hot-Wheels cars and a dog-house to the east where Tippy stays during the day. The patio is directly to the west.
    Oldest boy, Grant, is here.
    The youngest boy, Billy Bradley, is here.
 
 > e
 [ Dog House                                             Score: 10  Moves: 18 ]
-The inside of Tippy's dog-house is very cramped and slightly damp. The
-floor is made of soft dirt liberally sprinkled with doggie surprises.
+The inside of Tippy's dog-house is very cramped and slightly damp. The floor is made of soft dirt liberally sprinkled with doggie surprises.
    Marcie's vinyl miniskirt is lying here.
    A hefty, leather football is sitting here.
    The Bradley's dog, Tippy, is crouched here.
@@ -158,10 +140,7 @@ You pick up the billy's football.
 
 > w
 [ Yard                                                  Score: 10  Moves: 22 ]
-This is the Bradley's back-yard. There is a see-saw and jungle gym that have
-seen some use, a small sand-box surrounded by broken Hot-Wheels cars and
-a dog-house to the east where Tippy stays during the day.
-The patio is directly to the west.
+This is the Bradley's back-yard. There is a see-saw and jungle gym that have seen some use, a small sand-box surrounded by broken Hot-Wheels cars and a dog-house to the east where Tippy stays during the day. The patio is directly to the west.
    Oldest boy, Grant, is here.
    The youngest boy, Billy Bradley, is here.
    The Bradley's dog, Tippy, is crouched here.
@@ -170,19 +149,13 @@ The patio is directly to the west.
 [ Patio                                                 Score: 10  Moves: 23 ]
 HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
-This is the Bradley patio. Clean, white plastic lawn furniture is carefully
-positioned under a great, plastic umbrella.
-To the east is the backyard.
+This is the Bradley patio. Clean, white plastic lawn furniture is carefully positioned under a great, plastic umbrella. To the east is the backyard.
    Jane Bradley is here, arms crossed and impatient looking.
    Sally Bradley, in pigtails and lace, is standing here.
 
 > w
 [ Bradley Kitchen                                       Score: 10  Moves: 24 ]
-This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
-antiseptic warmth and homeyness.
-A sliding-glass doorway leads east, out onto the patio and the living room
-is just to the south, past the dining table.
-An enormous sheet of opaque glass makes up one entire wall.
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes antiseptic warmth and homeyness. A sliding-glass doorway leads east, out onto the patio and the living room is just to the south, past the dining table. An enormous sheet of opaque glass makes up one entire wall.
    Gladys, the maid, is working here with a big grin on her face.
    Marcie, the elder teenage daughter is here.
    The middle boy, Paul is here.
@@ -216,9 +189,7 @@ The Bradley living room is a spotless wonderland of acrylic and polyester fabric
 [ The Den                                               Score: 10  Moves: 28 ]
 HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
-Mr. Bradley's den is a tidy little nook that Mr. Bradley uses for his
-take-home work. There is a wide desk here with papers on top of it, as well
-as a picture of the entire Bradley family. (Gladys and Tippy included)
+Mr. Bradley's den is a tidy little nook that Mr. Bradley uses for his take-home work. There is a wide desk here with papers on top of it, as well as a picture of the entire Bradley family. (Gladys and Tippy included)
    Mr. Bradley's wood driver is laying here.
    A University of South Dakota diploma is here. ( on the wall )
 
@@ -238,11 +209,7 @@ The Bradley living room is a spotless wonderland of acrylic and polyester fabric
 [ Bradley Kitchen                                       Score: 10  Moves: 32 ]
 HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
-This is the Bradley Family kitchen. Decorated in high kitsch, it exudes
-antiseptic warmth and homeyness.
-A sliding-glass doorway leads east, out onto the patio and the living room
-is just to the south, past the dining table.
-An enormous sheet of opaque glass makes up one entire wall.
+This is the Bradley Family kitchen. Decorated in high kitsch, it exudes antiseptic warmth and homeyness. A sliding-glass doorway leads east, out onto the patio and the living room is just to the south, past the dining table. An enormous sheet of opaque glass makes up one entire wall.
    Gladys, the maid, is working here with a big grin on her face.
    Mr. Bradley is here.
    Mrs. Bradley is here.
@@ -272,13 +239,7 @@ The rest of the image fades away in your memory...
 
 You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to some kind of 60's sitcom with a bunch of kids.
 
 > change channel
@@ -378,13 +339,7 @@ Now on channel 4.
 [ Clearing                                              Score: 15  Moves: 45 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
@@ -396,10 +351,7 @@ The jungle is quite a bit thicker here; large palms as well as heavy fronds and 
 
 > u
 [ Palm Tree                                             Score: 18  Moves: 47 ]
-As you shimmy up the palm tree as far as you can go, you begin to get the
-feeling that you are being watched by stealthy eyes.  Suddenly, a cackling
-shriek echoes through the jungle and you look up to see a small chimp in
-the fronds above you.
+As you shimmy up the palm tree as far as you can go, you begin to get the feeling that you are being watched by stealthy eyes.  Suddenly, a cackling shriek echoes through the jungle and you look up to see a small chimp in the fronds above you.
    There is a grinning chimp in the palm fronds above you.
 
 > give magazines to chimp
@@ -412,13 +364,7 @@ The jungle is quite a bit thicker here; large palms as well as heavy fronds and 
 
 > e
 [ Clearing                                              Score: 18  Moves: 50 ]
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
@@ -426,9 +372,7 @@ way to the enormous black, glass wall that blocks progress to the north.
 [ Yard                                                  Score: 18  Moves: 51 ]
 HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
-This small yard is surrounded by extraordinarily dense jungle. To the west
-is a clearing and to the east a semi-circle of shabby, grass huts forms a
-small 'street'.
+This small yard is surrounded by extraordinarily dense jungle. To the west is a clearing and to the east a semi-circle of shabby, grass huts forms a small 'street'.
    Amber, the TV star, is here; striking a pose.
 
 > se
@@ -451,11 +395,7 @@ was weird and cryptic and comes to you in a hazy memory:
  ...
 The rest of the image fades away in your memory...
 
-This is the Hoover's Hut and it is made up in quite a chic and elegant
-manner for a simple grass shelter. Giovanni-style drapes cover the windows
-while a rug made from many fur coats is spread across the sanded bamboo
-floor.  There is a bamboo bar against one wall with a variety of tropical
-mixers and such placed upon it.
+This is the Hoover's Hut and it is made up in quite a chic and elegant manner for a simple grass shelter. Giovanni-style drapes cover the windows while a rug made from many fur coats is spread across the sanded bamboo floor.  There is a bamboo bar against one wall with a variety of tropical mixers and such placed upon it.
    A large pile of money is sitting here.
    Mr. and Mrs. Hoover are here.
 
@@ -465,11 +405,7 @@ Mr. Hoover spots the driver that you are toting.
 "I say there, boy. How about dropping a tee in the yard. Mumsy and I will
  be there shortly for the tee-off."
 
-This is the Hoover's Hut and it is made up in quite a chic and elegant
-manner for a simple grass shelter. Giovanni-style drapes cover the windows
-while a rug made from many fur coats is spread across the sanded bamboo
-floor.  There is a bamboo bar against one wall with a variety of tropical
-mixers and such placed upon it.
+This is the Hoover's Hut and it is made up in quite a chic and elegant manner for a simple grass shelter. Giovanni-style drapes cover the windows while a rug made from many fur coats is spread across the sanded bamboo floor.  There is a bamboo bar against one wall with a variety of tropical mixers and such placed upon it.
    A large pile of money is sitting here.
    Mr. and Mrs. Hoover are here.
 
@@ -479,9 +415,7 @@ Mr. Hoover spots the driver that you are toting.
 "I say there, boy. How about dropping a tee in the yard. Mumsy and I will
  be there shortly for the tee-off."
 
-This small yard is surrounded by extraordinarily dense jungle. To the west
-is a clearing and to the east a semi-circle of shabby, grass huts forms a
-small 'street'.
+This small yard is surrounded by extraordinarily dense jungle. To the west is a clearing and to the east a semi-circle of shabby, grass huts forms a small 'street'.
    Amber, the TV star, is here; striking a pose.
 
 > drop tee
@@ -500,11 +434,7 @@ HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
 HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
-This is the Hoover's Hut and it is made up in quite a chic and elegant
-manner for a simple grass shelter. Giovanni-style drapes cover the windows
-while a rug made from many fur coats is spread across the sanded bamboo
-floor.  There is a bamboo bar against one wall with a variety of tropical
-mixers and such placed upon it.
+This is the Hoover's Hut and it is made up in quite a chic and elegant manner for a simple grass shelter. Giovanni-style drapes cover the windows while a rug made from many fur coats is spread across the sanded bamboo floor.  There is a bamboo bar against one wall with a variety of tropical mixers and such placed upon it.
    A large pile of money is sitting here.
 
 > get money
@@ -513,21 +443,13 @@ You pick up the mr. hoover's money.
 
 > nw
 [ Yard                                                  Score: 18  Moves: 59 ]
-This small yard is surrounded by extraordinarily dense jungle. To the west
-is a clearing and to the east a semi-circle of shabby, grass huts forms a
-small 'street'.
+This small yard is surrounded by extraordinarily dense jungle. To the west is a clearing and to the east a semi-circle of shabby, grass huts forms a small 'street'.
    Amber, the TV star, is here; striking a pose.
    Mr. and Mrs. Hoover are here.
 
 > w
 [ Clearing                                              Score: 18  Moves: 60 ]
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
@@ -535,13 +457,7 @@ way to the enormous black, glass wall that blocks progress to the north.
 [ Living Room                                           Score: 18  Moves: 61 ]
 You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to some kind of 60's sitcom about an island.
 
 > change channel
@@ -600,11 +516,7 @@ Now on channel 2.
 [ Pledge Room                                           Score: 18  Moves: 72 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-This is the PBS pledge room. There are phones lined along desks which are
-being answered by busy volunteers. A digital sign on the wall indicates the
-amount of money being received by viewers and above the sign sit the gifts
-given to those who donate.
-At one end of the room is a shiny, opaque wall made out of glass.
+This is the PBS pledge room. There are phones lined along desks which are being answered by busy volunteers. A digital sign on the wall indicates the amount of money being received by viewers and above the sign sit the gifts given to those who donate. At one end of the room is a shiny, opaque wall made out of glass.
    The PBS Pledge Host is here, begging and cajoling viewers for donations.
 
 > give money to host
@@ -624,13 +536,7 @@ towards the phones.
 [ Living Room                                           Score: 18  Moves: 74 ]
 You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to a drab-looking man droning on about something.
    A Channel 2 donation-gift ink pen is sitting here.
 
@@ -690,12 +596,7 @@ Now on channel 8.
 [ Office                                                Score: 18  Moves: 82 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-You are in an elegant legal office decorated with expensive art prints and
-hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs
-surround a desk lit by gilded banker's lamps and several framed degrees
-hang from the wall.
-The entire north wall is made up of thick, dull glass and door leads out
-into the eastern corridor.
+You are in an elegant legal office decorated with expensive art prints and hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs surround a desk lit by gilded banker's lamps and several framed degrees hang from the wall. The entire north wall is made up of thick, dull glass and door leads out into the eastern corridor.
    Vincent's evidence release forms are laying here.
    Vincent Cajones, powerful L.A. attorney, is here.
 
@@ -757,9 +658,7 @@ This is a busy L.A. street at mid-day and the traffic is terrible. To the west s
 
 > e
 [ Courtroom                                             Score: 38  Moves: 92 ]
-The L.A. courtroom, if not functional, is at least majestic. The judge's
-bench takes up a great deal of the far wall and set before the rows of
-chairs is the evidence table.
+The L.A. courtroom, if not functional, is at least majestic. The judge's bench takes up a great deal of the far wall and set before the rows of chairs is the evidence table.
    A nice, red sweater is here. ( on the evidence bench)
    A tube of Wacky Glue is sitting here. ( on the evidence bench)
    The court bailiff, an enormous man in a tight, blue uniform is standing here.
@@ -812,25 +711,14 @@ This corridor leads both west and east, through the halls and legal offices of W
 
 > w
 [ Office                                               Score: 38  Moves: 103 ]
-You are in an elegant legal office decorated with expensive art prints and
-hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs
-surround a desk lit by gilded banker's lamps and several framed degrees
-hang from the wall.
-The entire north wall is made up of thick, dull glass and door leads out
-into the eastern corridor.
+You are in an elegant legal office decorated with expensive art prints and hundreds of legal volumes stacked on oak shelves. Heavy, leather chairs surround a desk lit by gilded banker's lamps and several framed degrees hang from the wall. The entire north wall is made up of thick, dull glass and door leads out into the eastern corridor.
    Vincent Cajones, powerful L.A. attorney, is here.
 
 > touch wall
 [ Living Room                                          Score: 38  Moves: 104 ]
 You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to some kind of legal drama.
 
 > change channel
@@ -894,14 +782,7 @@ Now on channel 7.
 [ Bridge                                               Score: 38  Moves: 116 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-You are currently on the command bridge of the U.S.S. Entitlement; a
-SpaceFleet starship on a 5 season mission to seek out new life etc. etc.
-The bridge is made up of computer stations and ship controls, all of which
-are being monitored and manned by the intrepid crew.
-There is an enormous viewscreen to the front of the bridge as well as a
-wall of opaque glass that takes up one whole bulkhead.
-To the east of the bridge is the turbolift, which travels to the transporter
-room as well as other decks of the ship.
+You are currently on the command bridge of the U.S.S. Entitlement; a SpaceFleet starship on a 5 season mission to seek out new life etc. etc. The bridge is made up of computer stations and ship controls, all of which are being monitored and manned by the intrepid crew. There is an enormous viewscreen to the front of the bridge as well as a wall of opaque glass that takes up one whole bulkhead. To the east of the bridge is the turbolift, which travels to the transporter room as well as other decks of the ship.
    You see the planet Krelbourne on the viewscreen.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
@@ -938,11 +819,7 @@ sweater you're wearing.
 With that, Kirby gets up out of his chair and signals Cmdr. Spark to follow
 him to the transporter room.
 
-A quick jaunt brings you here: the transporter room.
-The transporter room is a medium-sized room who's floor is made up of
-small pads that break down a person's molecules in order to transport
-or 'beam' them long distances.
-The turbolift back to the bridge lies along the western wall.
+A quick jaunt brings you here: the transporter room. The transporter room is a medium-sized room who's floor is made up of small pads that break down a person's molecules in order to transport or 'beam' them long distances. The turbolift back to the bridge lies along the western wall.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
    Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
@@ -952,27 +829,21 @@ The turbolift back to the bridge lies along the western wall.
 [ Surface of Krelbourne                                Score: 83  Moves: 119 ]
 "Beam us down Snotty!" orders Kirby to Lt. Snott. You feel strangely disassociated with your body as you are broken down into you component molecules and transported instantly to the surface of the planet.
 
-Although a class 'M' world, this portion of the planet is a bare and desolate
-wasteland of dunes and broken stone, it is difficult to tell which way is
-which due to magnetic interference on the crew's tricorders.
+Although a class 'M' world, this portion of the planet is a bare and desolate wasteland of dunes and broken stone, it is difficult to tell which way is which due to magnetic interference on the crew's tricorders.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
    Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
 
 > n
 [ Surface of Krelbourne                                Score: 83  Moves: 120 ]
-Although a class 'M' world, this portion of the planet is a bare and desolate
-wasteland of dunes and broken stone, it is difficult to tell which way is
-which due to magnetic interference on the crew's tricorders.
+Although a class 'M' world, this portion of the planet is a bare and desolate wasteland of dunes and broken stone, it is difficult to tell which way is which due to magnetic interference on the crew's tricorders.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
    Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
 
 > n
 [ Surface of Krelbourne                                Score: 83  Moves: 121 ]
-Although a class 'M' world, this portion of the planet is a bare and desolate
-wasteland of dunes and broken stone, it is difficult to tell which way is
-which due to magnetic interference on the crew's tricorders.
+Although a class 'M' world, this portion of the planet is a bare and desolate wasteland of dunes and broken stone, it is difficult to tell which way is which due to magnetic interference on the crew's tricorders.
    There is a vast, super-computer here. Charged with power.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
@@ -1021,11 +892,7 @@ You pick up the computer antenna.
 
 "Four to beam up Snott." orders Kirby to Lt. Snott. Your surroundings suddenly shift as you reappear on the transporter pad aboard the Entitlement.
 
-A quick jaunt brings you here: the transporter room.
-The transporter room is a medium-sized room who's floor is made up of
-small pads that break down a person's molecules in order to transport
-or 'beam' them long distances.
-The turbolift back to the bridge lies along the western wall.
+A quick jaunt brings you here: the transporter room. The transporter room is a medium-sized room who's floor is made up of small pads that break down a person's molecules in order to transport or 'beam' them long distances. The turbolift back to the bridge lies along the western wall.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
    Lt. Dedmann, the red-shirted security officer, fingers his phaser nervously.
@@ -1033,14 +900,7 @@ The turbolift back to the bridge lies along the western wall.
 
 > w
 [ Bridge                                               Score: 83  Moves: 126 ]
-You are currently on the command bridge of the U.S.S. Entitlement; a
-SpaceFleet starship on a 5 season mission to seek out new life etc. etc.
-The bridge is made up of computer stations and ship controls, all of which
-are being monitored and manned by the intrepid crew.
-There is an enormous viewscreen to the front of the bridge as well as a
-wall of opaque glass that takes up one whole bulkhead.
-To the east of the bridge is the turbolift, which travels to the transporter
-room as well as other decks of the ship.
+You are currently on the command bridge of the U.S.S. Entitlement; a SpaceFleet starship on a 5 season mission to seek out new life etc. etc. The bridge is made up of computer stations and ship controls, all of which are being monitored and manned by the intrepid crew. There is an enormous viewscreen to the front of the bridge as well as a wall of opaque glass that takes up one whole bulkhead. To the east of the bridge is the turbolift, which travels to the transporter room as well as other decks of the ship.
    You see the planet Krelbourne on the viewscreen.
    Captain Kirby, one of SpaceFleet's best is here, ready for action.
    Mr. Spark, the Venusian science officer, is here, he raises an eyebrow.
@@ -1052,13 +912,7 @@ room as well as other decks of the ship.
 [ Living Room                                          Score: 83  Moves: 127 ]
 The landing party leaves the bridge and goes back to the transporter room. You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to some sci-fi television show.
 
 > z
@@ -1136,13 +990,7 @@ Now on channel 4.
 [ Clearing                                             Score: 83  Moves: 141 ]
 You put your hand against the glass screen of the television set and are at once shocked and amazed that you seem to be drawn into the swirling patterns... The images on the tv screen seem to grow in size until you feel as if you are plunging head-first into a jungle of color and pattern. Behind you, the familiar walls of your swinging bachelor pad fade away to be replaced by a stark wall of opaque glass and you find yourself somewhere else entirely.
 
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
@@ -1152,10 +1000,7 @@ The jungle is quite a bit thicker here; large palms as well as heavy fronds and 
 
 > u
 [ Palm Tree                                            Score: 83  Moves: 143 ]
-As you shimmy up the palm tree as far as you can go, you begin to get the
-feeling that you are being watched by stealthy eyes.  Suddenly, a cackling
-shriek echoes through the jungle and you look up to see a small chimp in
-the fronds above you.
+As you shimmy up the palm tree as far as you can go, you begin to get the feeling that you are being watched by stealthy eyes.  Suddenly, a cackling shriek echoes through the jungle and you look up to see a small chimp in the fronds above you.
    There is a grinning chimp in the palm fronds above you.
 
 > give jar to chimp
@@ -1172,21 +1017,13 @@ The jungle is quite a bit thicker here; large palms as well as heavy fronds and 
 
 > e
 [ Clearing                                             Score: 83  Moves: 146 ]
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
 > s
 [ Lagoon                                               Score: 83  Moves: 147 ]
-This is the Lagoon. The shore here is made up of smooth, white sands that
-stretch down into the ocean. The wreck of the S.S. Halibut is here, although
-there is not much left to the ship, no more than a wooden frame really.
+This is the Lagoon. The shore here is made up of smooth, white sands that stretch down into the ocean. The wreck of the S.S. Halibut is here, although there is not much left to the ship, no more than a wooden frame really.
    A deflated weather balloon is laying here.
    The Scientist is here. He is scratching his head and thinking.
    Mary-Loo is here.
@@ -1214,9 +1051,7 @@ miniskirt to the damaged balloon and seals the hole shut.
  a suitable piece of metal to act as an antenna for the radio
 transceiver."
 
-This is the Lagoon. The shore here is made up of smooth, white sands that
-stretch down into the ocean. The wreck of the S.S. Halibut is here, although
-there is not much left to the ship, no more than a wooden frame really.
+This is the Lagoon. The shore here is made up of smooth, white sands that stretch down into the ocean. The wreck of the S.S. Halibut is here, although there is not much left to the ship, no more than a wooden frame really.
    A deflated weather balloon is laying here.
    The Scientist is here. He is scratching his head and thinking.
    Mary-Loo is here.
@@ -1246,13 +1081,7 @@ You pick up the weather balloon.
 [ Clearing                                             Score: 83  Moves: 154 ]
 ...you feel a dim sense of realization for a brief moment but it passes. All you remember is something about the importance of the opaque wall that seems to be everywhere...
 
-This is the clearing in the middle of the jungle that the castaways use to
-meet with each other and to eat meals together.  There is a large bamboo
-dining table in the clearing that is surrounded by smaller bamboo chairs.
-A path leads south from the clearing to the lagoon and the huts of the
-castaways can be seen dotted along the wall of jungle foliage to the east.
-The western area of the clearing is edged by thick tropical jungle all the
-way to the enormous black, glass wall that blocks progress to the north.
+This is the clearing in the middle of the jungle that the castaways use to meet with each other and to eat meals together.  There is a large bamboo dining table in the clearing that is surrounded by smaller bamboo chairs. A path leads south from the clearing to the lagoon and the huts of the castaways can be seen dotted along the wall of jungle foliage to the east. The western area of the clearing is edged by thick tropical jungle all the way to the enormous black, glass wall that blocks progress to the north.
    Mulligan is standing here in his red shirt and wearing his sailor's cap.
    The Captain is here, he looks ticked off, as usual.
 
@@ -1312,13 +1141,7 @@ HA! HA! HEE-HEE! HE_HAW! Yuk! Yuk! Yuk! HA! HA! HA! (roars the laughtrack)
 
 You place your hand against the solid surface and it comes alive in a swirl of colors and sounds... you feel yourself pulled through instantly and you find yourself back in your apartment... looking at the images flickering across your television set.
 
-This is the living room.  The walls are decorated with photographs and
-some generic wall-art spaced between the windows.  A few pieces of
-furniture make up the room: a sofa, a recliner, coffee table, a table lamp,
-and a television set are placed strategically about the room.
-There is a doorway to the east that leads into the bedroom and the kitchen
-is to the west but the entire southern wall of the room is made up of
-opaque glass.
+This is the living room.  The walls are decorated with photographs and some generic wall-art spaced between the windows.  A few pieces of furniture make up the room: a sofa, a recliner, coffee table, a table lamp, and a television set are placed strategically about the room. There is a doorway to the east that leads into the bedroom and the kitchen is to the west but the entire southern wall of the room is made up of opaque glass.
    The TV is tuned to some kind of 60's sitcom about an island.
 
 > touch wall

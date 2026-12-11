@@ -54,10 +54,7 @@ You are an the area between the shore and the forest. The vegetation is scarce a
 
 > sw
 [ Western part of the island.                             Score: 0  Moves: 3 ]
-You are at the western part of the island. You are at the ocean. The
-beach is full of sharp stones, which makes it very unpleasant to walk
-here, even with shoes on. The beach continues north and south. To the
-east is the forest.
+You are at the western part of the island. You are at the ocean. The beach is full of sharp stones, which makes it very unpleasant to walk here, even with shoes on. The beach continues north and south. To the east is the forest.
    One of the stones is quite big.
    There is a mad man here.
 
@@ -75,10 +72,7 @@ You pick up the old map.
 
 > e
 [ Western part of the forest.                             Score: 0  Moves: 7 ]
-You are in the western part of the forest. The trees are standing quite
-close here and the forest becomes quite dense further east. The beach is
-to the west and you can see the volcano to the southeast. You can go in
-any direction.
+You are in the western part of the forest. The trees are standing quite close here and the forest becomes quite dense further east. The beach is to the west and you can see the volcano to the southeast. You can go in any direction.
    There is a mad woman here.
 
 > se
@@ -91,11 +85,7 @@ You are at the foot of the volcano. It is very hard to breathe here. The volcano
 
 > ne
 [ End of the plain.                                      Score: 0  Moves: 10 ]
-You are at the end of the plain, which stretches to the north. There is
-a lake here. You can see the volcano to the southwest. It is quite
-close and you find it hard to breathe here because of the poisonous
-vapours. The forest is to the west and you can see the ocean to the east.
-You can move in any direction.
+You are at the end of the plain, which stretches to the north. There is a lake here. You can see the volcano to the southwest. It is quite close and you find it hard to breathe here because of the poisonous vapours. The forest is to the west and you can see the ocean to the east. You can move in any direction.
    The lake is not very deep.
       There are some fish here. (in the lake)
    The water in the lake is calm.
@@ -118,10 +108,7 @@ You pick up the old book.
 
 > n
 [ Middle of plain.                                       Score: 5  Moves: 15 ]
-You are in the middle of the plain. The grass is quite high here and the
-only other vegetation you can see are some pines and spruces. You can go
-in any direction here. The plain continues north and south. To the east
-is the ocean.
+You are in the middle of the plain. The grass is quite high here and the only other vegetation you can see are some pines and spruces. You can go in any direction here. The plain continues north and south. To the east is the ocean.
    There is a mad man here.
 
 > give book to man
@@ -135,11 +122,7 @@ Congratulations! You literary knowledge earned you 10 points.
 
 > sw
 [ End of the plain.                                     Score: 15  Moves: 17 ]
-You are at the end of the plain, which stretches to the north. There is
-a lake here. You can see the volcano to the southwest. It is quite
-close and you find it hard to breathe here because of the poisonous
-vapours. The forest is to the west and you can see the ocean to the east.
-You can move in any direction.
+You are at the end of the plain, which stretches to the north. There is a lake here. You can see the volcano to the southwest. It is quite close and you find it hard to breathe here because of the poisonous vapours. The forest is to the west and you can see the ocean to the east. You can move in any direction.
    The lake is not very deep.
    The water in the lake is calm.
 
@@ -165,10 +148,7 @@ You pick up the old book.
 
 > n
 [ Western part of the forest.                           Score: 20  Moves: 23 ]
-You are in the western part of the forest. The trees are standing quite
-close here and the forest becomes quite dense further east. The beach is
-to the west and you can see the volcano to the southeast. You can go in
-any direction.
+You are in the western part of the forest. The trees are standing quite close here and the forest becomes quite dense further east. The beach is to the west and you can see the volcano to the southeast. You can go in any direction.
    There is a mad woman here.
 
 > give book to woman
@@ -206,10 +186,7 @@ You pick up the old book.
 
 > n
 [ Little grove.                                         Score: 35  Moves: 31 ]
-You are standing in a cozy little grove. There are small trees and low
-shrubbery everywhere. To the west you can see the little bay. To the
-east and southeast is the shore, while the hill flatens out to the south
-and southwest.
+You are standing in a cozy little grove. There are small trees and low shrubbery everywhere. To the west you can see the little bay. To the east and southeast is the shore, while the hill flatens out to the south and southwest.
    There is an oak tree here.
       There is a borrower's ticket here. (in the tree)
    There is a mad man here.
@@ -268,10 +245,7 @@ You pick up the old book.
 
 > n
 [ Western part of the island.                           Score: 60  Moves: 43 ]
-You are at the western part of the island. You are at the ocean. The
-beach is full of sharp stones, which makes it very unpleasant to walk
-here, even with shoes on. The beach continues north and south. To the
-east is the forest.
+You are at the western part of the island. You are at the ocean. The beach is full of sharp stones, which makes it very unpleasant to walk here, even with shoes on. The beach continues north and south. To the east is the forest.
    There is a mad man here.
 
 > give book to man
@@ -297,10 +271,7 @@ You are on the southern part of the beach. To the northeast the volcano is tower
 
 > e
 [ South of the volcano.                                 Score: 70  Moves: 48 ]
-You are just south of the volcano. Because of the wind from the
-north/northeast most of the vapours from the volcano are blown this way
-and consequently it is very difficult to breathe here. You can see the
-ocean to the south and west.
+You are just south of the volcano. Because of the wind from the north/northeast most of the vapours from the volcano are blown this way and consequently it is very difficult to breathe here. You can see the ocean to the south and west.
    There is a mad woman here.
 
 > s
@@ -317,10 +288,7 @@ You pick up the old book.
 
 > n
 [ South of the volcano.                                 Score: 75  Moves: 52 ]
-You are just south of the volcano. Because of the wind from the
-north/northeast most of the vapours from the volcano are blown this way
-and consequently it is very difficult to breathe here. You can see the
-ocean to the south and west.
+You are just south of the volcano. Because of the wind from the north/northeast most of the vapours from the volcano are blown this way and consequently it is very difficult to breathe here. You can see the ocean to the south and west.
    There is a mad woman here.
 
 > give book to woman
@@ -342,10 +310,7 @@ You are between the forest and the volcano. It is like a desert here, there is n
 
 > n
 [ Middle of the forest.                                 Score: 85  Moves: 56 ]
-You are in the middle of the forest. The tree are standing very close
-here and you can only move with difficulty. You cannot see the sky and
-the forest is in any direction, but your way is not blocked in any
-direction.
+You are in the middle of the forest. The tree are standing very close here and you can only move with difficulty. You cannot see the sky and the forest is in any direction, but your way is not blocked in any direction.
    There is a wooden stick here.
 
 > get stick
@@ -370,8 +335,7 @@ You pick up the old book.
 
 > n
 [ Middle of cliff.                                      Score: 90  Moves: 62 ]
-You are half way down the cliff. The top is to the west while you can
-see a little bay to the east. There is a lot of chalk here.
+You are half way down the cliff. The top is to the west while you can see a little bay to the east. There is a lot of chalk here.
    There is a mad man here.
 
 > give book to man
@@ -393,20 +357,13 @@ You are in the north eastern part of the forest. It is not very dense here, but 
 
 > se
 [ End of the plain.                                    Score: 100  Moves: 66 ]
-You are at the end of the plain, which stretches to the north. There is
-a lake here. You can see the volcano to the southwest. It is quite
-close and you find it hard to breathe here because of the poisonous
-vapours. The forest is to the west and you can see the ocean to the east.
-You can move in any direction.
+You are at the end of the plain, which stretches to the north. There is a lake here. You can see the volcano to the southwest. It is quite close and you find it hard to breathe here because of the poisonous vapours. The forest is to the west and you can see the ocean to the east. You can move in any direction.
    The lake is not very deep.
    The water in the lake is calm.
 
 > se
 [ At the ocean.                                        Score: 100  Moves: 67 ]
-You are standing on a little cliff overlooking the ocean. You are
-approximately 50 metres above the sea here. Because of the wind it is
-not hard to breathe here. The beach continues north and south, while
-the plain is to the northwest. The volcano is to the southwest.
+You are standing on a little cliff overlooking the ocean. You are approximately 50 metres above the sea here. Because of the wind it is not hard to breathe here. The beach continues north and south, while the plain is to the northwest. The volcano is to the southwest.
    There is a mad woman here.
 
 > s
@@ -423,10 +380,7 @@ You pick up the old book.
 
 > n
 [ At the ocean.                                        Score: 105  Moves: 71 ]
-You are standing on a little cliff overlooking the ocean. You are
-approximately 50 metres above the sea here. Because of the wind it is
-not hard to breathe here. The beach continues north and south, while
-the plain is to the northwest. The volcano is to the southwest.
+You are standing on a little cliff overlooking the ocean. You are approximately 50 metres above the sea here. Because of the wind it is not hard to breathe here. The beach continues north and south, while the plain is to the northwest. The volcano is to the southwest.
    There is a mad woman here.
 
 > give book to woman
@@ -465,8 +419,7 @@ You are standing in a magnificant room underneath the volcano. There is a bright
 
 > s
 [ Great hall                                           Score: 125  Moves: 78 ]
-You have entered a great hall. There is a fireplace in the middle of the
-room. You can go north, east, south and west.
+You have entered a great hall. There is a fireplace in the middle of the room. You can go north, east, south and west.
    The fireplace is warm and cozy.
 
 > light stick
@@ -530,8 +483,7 @@ You are in a little room. There are some shelves. The room continues south.
 
 > s
 [ Secret room.                                         Score: 135  Moves: 92 ]
-You are in a little room. There are some shelves. The room continues
-north.
+You are in a little room. There are some shelves. The room continues north.
    Watership Down, your favourite book is lying on the floor.
    There is a book shelf here.
 
@@ -603,8 +555,7 @@ You are in a little passage which leads east and west.
 
 > w
 [ Great hall                                          Score: 145  Moves: 109 ]
-You have entered a great hall. There is a fireplace in the middle of the
-room. You can go north, east, south and west.
+You have entered a great hall. There is a fireplace in the middle of the room. You can go north, east, south and west.
    The fireplace is warm and cozy.
 
 > n
@@ -613,11 +564,7 @@ You are standing in a magnificant room underneath the volcano. There is a bright
 
 > u
 [ Crater of the volcano.                              Score: 145  Moves: 111 ]
-You are standing on top of the volcano. You are almost knocked over by
-the vapours from the crater. You are at the highest point of the island
-and have a fantastic view of the various locations: The forest, the
-plain, the shape of the island, which is almost like a painter's
-pallette. You can move in any direction here.
+You are standing on top of the volcano. You are almost knocked over by the vapours from the crater. You are at the highest point of the island and have a fantastic view of the various locations: The forest, the plain, the shape of the island, which is almost like a painter's pallette. You can move in any direction here.
    A tall man is sitting here.
 
 > n
@@ -626,11 +573,7 @@ You are at the foot of the volcano. It is very hard to breathe here. The volcano
 
 > ne
 [ End of the plain.                                   Score: 145  Moves: 113 ]
-You are at the end of the plain, which stretches to the north. There is
-a lake here. You can see the volcano to the southwest. It is quite
-close and you find it hard to breathe here because of the poisonous
-vapours. The forest is to the west and you can see the ocean to the east.
-You can move in any direction.
+You are at the end of the plain, which stretches to the north. There is a lake here. You can see the volcano to the southwest. It is quite close and you find it hard to breathe here because of the poisonous vapours. The forest is to the west and you can see the ocean to the east. You can move in any direction.
    The lake is not very deep.
    The water in the lake is calm.
 

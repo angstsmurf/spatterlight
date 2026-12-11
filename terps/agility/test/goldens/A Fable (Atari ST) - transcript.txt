@@ -39,18 +39,7 @@ The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a
 
 > n
 [ [the theatre]                                           Score: 5  Moves: 1 ]
-Max is onstage. He is dressed in kahki fatigues. His head is
-shaved. He is playing the part of man trapped inside his own
-skin. Three other people, his "family" try to tell he is alright.
-But he is not alright. He is misunderstood. He cannot even begin
-to articulate how he feels. But there is a panic inside him,
-growing more desparate by the moment. He begins to scoop water
-out of a large metal pot and watch it trickle back. he does this
-for some time. the movement comforts him. then the panic strikes
-again. He spies something shiny in the water. He reaches in and
-grasps the object and hurls it into the air. A huge fish flies
-across the stage and lands wetly a few feet away. Everyone is
-suddenly very quiet.
+Max is onstage. He is dressed in kahki fatigues. His head is shaved. He is playing the part of man trapped inside his own skin. Three other people, his "family" try to tell he is alright. But he is not alright. He is misunderstood. He cannot even begin to articulate how he feels. But there is a panic inside him, growing more desparate by the moment. He begins to scoop water out of a large metal pot and watch it trickle back. he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air. A huge fish flies across the stage and lands wetly a few feet away. Everyone is suddenly very quiet.
    A huge fish lies at your feet.
 
 > get fish
@@ -78,9 +67,7 @@ Max is in bed with his grandfather Willie. Willie is snoring quite loudly. Max t
 Willie begins talking in his sleep.
 "What's the matter with you," he says. "You never listen to anything I tell you. You think you're so smart. You're a bum just like your father. Never listen to me."
 
-Willie begins to swing his hands in his sleep. Max ducks and
-dodges. Finally he lifts his pillow in self defense. Under the
-pillow is a wet cigar.
+Willie begins to swing his hands in his sleep. Max ducks and dodges. Finally he lifts his pillow in self defense. Under the pillow is a wet cigar.
    The wet cigar is burnt on one end and chewed on the other.
 
 > get cigar
@@ -105,8 +92,7 @@ Max is in cantor Diamond's study. The cantor is a tall man with an open face and
 
 Morris asks Max to repeat the passage. Although he does not have a bad singing voice, his chanting cannot compare with the cantor's. Max begins to weep, not for his lack of talent, but for his lack of feeling. How could he follow such a voice.
 
-Morris Diamond goes to his desk and opens a drawer. He takes out
-a small book and places it on the table before Max.
+Morris Diamond goes to his desk and opens a drawer. He takes out a small book and places it on the table before Max.
    The small book is locked.
 
 > get book

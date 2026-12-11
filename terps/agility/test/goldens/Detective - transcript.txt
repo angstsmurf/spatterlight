@@ -19,12 +19,7 @@ This game is being executed by:
 Choose <A>GiliTy Information or <other> to start the game
 
 [ Chief's Office                                         Score: 10  Moves: 0 ]
-You are standing in the Chief's office.  He is telling you
-"The mayor was murdered yeaterday night
-at 12:03 am.  I want you to solve it before we get any bad
-publicity or the FBI has to come in."
-"Yessir!" You reply.  He hands you a sheet of paper.
-Once you have read it, go north or west.
+You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in." "Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west.
    It is a white sheet of paper.
 
 > get paper
@@ -33,8 +28,7 @@ You pick up the white paper.
 
 > w
 [ Closet                                                 Score: 20  Moves: 2 ]
-You are in a closet.  There is a gun on the floor.  Better get it.
-To exit, go east.
+You are in a closet.  There is a gun on the floor.  Better get it. To exit, go east.
    It is a small black pistol.
 
 > get gun
@@ -59,8 +53,7 @@ You are in the house, at the scene of the crime.  You enter and flash your badge
 
 > w
 [ Dining Room                                            Score: 55  Moves: 8 ]
-You are in the dining room.  You look around and see a note on the
-table.  You can go back east.
+You are in the dining room.  You look around and see a note on the table.  You can go back east.
    It is a note.  With writing on it.
 
 > get note
@@ -73,9 +66,7 @@ You are in the house, at the scene of the crime.  You enter and flash your badge
 
 > e
 [ Living Room                                           Score: 65  Moves: 11 ]
-You are standing in the living room.  You see a battered piece of wood
-You wonder  "Should I pick this thing up?"
-Well, wether you do or don't the only way out of the room is back west.
+You are standing in the living room.  You see a battered piece of wood You wonder  "Should I pick this thing up?" Well, wether you do or don't the only way out of the room is back west.
    It is a battered brown piece of wood.
 
 > get wood
@@ -142,8 +133,7 @@ You are outside.  You can go north, south, east or west.
 
 > s
 [ McDonalds                                            Score: 115  Moves: 27 ]
-You are in a McDonalds.  You pay the guy behind the counter.  Now there
-is a hamburger there.  When you have picked it up, go north.
+You are in a McDonalds.  You pay the guy behind the counter.  Now there is a hamburger there.  When you have picked it up, go north.
    It is a hamburger wrapped in cheap paper.
 
 > get hamburger

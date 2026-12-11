@@ -240,12 +240,7 @@ You have opened the door.
 
 > north
 [ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 34 ]
-     Referring to this room as a "pig sty" would be an insult to
-pigs. It doesn't look like you've cleaned this place in weeks.
-There are a dozen soiled uniforms piled in the corner, stacks of
-dirty dishes with half eaten meals still on them, papers and
-manuals tossed everywhere. The exit from the room is to the
-south.
+Referring to this room as a "pig sty" would be an insult to pigs. It doesn't look like you've cleaned this place in weeks. There are a dozen soiled uniforms piled in the corner, stacks of dirty dishes with half eaten meals still on them, papers and manuals tossed everywhere. The exit from the room is to the south.
    A Pistol
       A Switch (in the pistol)
    An Onion Bagel

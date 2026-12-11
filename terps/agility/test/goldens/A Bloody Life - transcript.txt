@@ -33,35 +33,19 @@ This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncol
 
 > n
 [ Lobby                                                   Score: 0  Moves: 1 ]
-This was pompously referred to by the Institute's (never call it
-a hospital, please) Managing Executive Director, Adolf.A.White,
-as "the central nervous system of this glorious building". Right
-now, however, it resembles the large intestine of a person with
-long-standing constipation. Rows and rows of boring people with
-extremely boring people hang around, looking more for attention
-than for carbamezapine. You can go any way you want.
+This was pompously referred to by the Institute's (never call it a hospital, please) Managing Executive Director, Adolf.A.White, as "the central nervous system of this glorious building". Right now, however, it resembles the large intestine of a person with long-standing constipation. Rows and rows of boring people with extremely boring people hang around, looking more for attention than for carbamezapine. You can go any way you want.
    Your office door leads off east into your own private haven.
 
 > unlock door
 [ Office                                                 Score: 15  Moves: 2 ]
 You slowly unlock the door and sidle into your office.
 
-You stare in horror at your office. Papers have been strewn all
-over the floor, disgusting Hero Coffee has been spilt all over the
-table - including the blotter that your cousin sent you from
-Namibia - and your favourite chair has capsized. You wonder what
-kind of sadistic jerk has done this.
+You stare in horror at your office. Papers have been strewn all over the floor, disgusting Hero Coffee has been spilt all over the table - including the blotter that your cousin sent you from Namibia - and your favourite chair has capsized. You wonder what kind of sadistic jerk has done this.
    Your favourite blotter, stained a bright blue, is lying here.
 
 > w
 [ Lobby                                                  Score: 15  Moves: 3 ]
-This was pompously referred to by the Institute's (never call it
-a hospital, please) Managing Executive Director, Adolf.A.White,
-as "the central nervous system of this glorious building". Right
-now, however, it resembles the large intestine of a person with
-long-standing constipation. Rows and rows of boring people with
-extremely boring people hang around, looking more for attention
-than for carbamezapine. You can go any way you want.
+This was pompously referred to by the Institute's (never call it a hospital, please) Managing Executive Director, Adolf.A.White, as "the central nervous system of this glorious building". Right now, however, it resembles the large intestine of a person with long-standing constipation. Rows and rows of boring people with extremely boring people hang around, looking more for attention than for carbamezapine. You can go any way you want.
    Your office door leads off east into your own private haven.
 
 > s
@@ -70,34 +54,17 @@ This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncol
 
 > e
 [ East Sidewalk                                          Score: 15  Moves: 5 ]
-This part of the sidewalk encircling the Hospit....sorry,
-(500 expletives deleted) INSTITUTE continues further east,
-if you're interested. The view from here is magnificent ever
-since they cut down all those silly trees to make way
-for a huge office for the Director.
+This part of the sidewalk encircling the Hospit....sorry, (500 expletives deleted) INSTITUTE continues further east, if you're interested. The view from here is magnificent ever since they cut down all those silly trees to make way for a huge office for the Director.
    Look! Someone's dropped their thermostick here!
 
 > e
 [ End Of The Road                                        Score: 15  Moves: 6 ]
-End of the road. This is about as far as you're going to get on
-foot, though I suppose if you had a car you could drive on, far,
-far away, towards the big city lights. Northeast lies the
-Pharmacology Laboratory, if you're feeling suicidal. Otherwise,
-get back to where you came from
+End of the road. This is about as far as you're going to get on foot, though I suppose if you had a car you could drive on, far, far away, towards the big city lights. Northeast lies the Pharmacology Laboratory, if you're feeling suicidal. Otherwise, get back to where you came from
    There is a red sign on a signpost here.
 
 > ne
 [ Institute of Pharmacology                              Score: 15  Moves: 7 ]
-This is the first part of the Pharmacology block, where medical
-representatives, visiting lecturers and hangers-on alike all
-wait for appointments, lectures or nothing in particular. It's
-currently empty - you wonder why - and there is a small table and chair
-where the receptionist (if (s)he were actually present) would
-probably sit. All around are benches; beyond a placard saying
-"TOXIC CHEMICALS - UNAUTHORIZED PERSONNEL PROHIBITED", there
-is a passage leading north into the rest of the block - but the
-building is closed for renovation, so don't try going north just
-to see what happens.
+This is the first part of the Pharmacology block, where medical representatives, visiting lecturers and hangers-on alike all wait for appointments, lectures or nothing in particular. It's currently empty - you wonder why - and there is a small table and chair where the receptionist (if (s)he were actually present) would probably sit. All around are benches; beyond a placard saying "TOXIC CHEMICALS - UNAUTHORIZED PERSONNEL PROHIBITED", there is a passage leading north into the rest of the block - but the building is closed for renovation, so don't try going north just to see what happens.
    A small note is taped to the table.
    There is a blue pill here. ( above the note )
 
@@ -107,20 +74,12 @@ You pick up the blue pill.
 
 > sw
 [ End Of The Road                                        Score: 15  Moves: 9 ]
-End of the road. This is about as far as you're going to get on
-foot, though I suppose if you had a car you could drive on, far,
-far away, towards the big city lights. Northeast lies the
-Pharmacology Laboratory, if you're feeling suicidal. Otherwise,
-get back to where you came from
+End of the road. This is about as far as you're going to get on foot, though I suppose if you had a car you could drive on, far, far away, towards the big city lights. Northeast lies the Pharmacology Laboratory, if you're feeling suicidal. Otherwise, get back to where you came from
    There is a red sign on a signpost here.
 
 > w
 [ East Sidewalk                                         Score: 15  Moves: 10 ]
-This part of the sidewalk encircling the Hospit....sorry,
-(500 expletives deleted) INSTITUTE continues further east,
-if you're interested. The view from here is magnificent ever
-since they cut down all those silly trees to make way
-for a huge office for the Director.
+This part of the sidewalk encircling the Hospit....sorry, (500 expletives deleted) INSTITUTE continues further east, if you're interested. The view from here is magnificent ever since they cut down all those silly trees to make way for a huge office for the Director.
    Look! Someone's dropped their thermostick here!
 
 > w
@@ -129,13 +88,7 @@ This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncol
 
 > n
 [ Lobby                                                 Score: 15  Moves: 12 ]
-This was pompously referred to by the Institute's (never call it
-a hospital, please) Managing Executive Director, Adolf.A.White,
-as "the central nervous system of this glorious building". Right
-now, however, it resembles the large intestine of a person with
-long-standing constipation. Rows and rows of boring people with
-extremely boring people hang around, looking more for attention
-than for carbamezapine. You can go any way you want.
+This was pompously referred to by the Institute's (never call it a hospital, please) Managing Executive Director, Adolf.A.White, as "the central nervous system of this glorious building". Right now, however, it resembles the large intestine of a person with long-standing constipation. Rows and rows of boring people with extremely boring people hang around, looking more for attention than for carbamezapine. You can go any way you want.
    Your office door leads off east into your own private haven.
 
 > n
@@ -144,13 +97,7 @@ This is one of the principal arteries (ha, ha, nice medical pun there) of the In
 
 > n
 [ Main Corridor (middle)                                Score: 15  Moves: 14 ]
-Still embolizing along the same artery, and looking for a place to impact,
-more buildings surround you; directly on either side of you are the
-Surgical Examination Hall (left) and Clinical Demonstration Auditorium
-(right); the Terminal Care and Neurology rooms lie to your northeast
-and northwest, and the doctors' lounge and the genetics department
-lie to your southeast and southwest. A staircase also leads up, but
-you're not exactly sure where.
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
    Your daughter is sitting on one of the chairs, staring anxiously at you.
 
 > n
@@ -167,12 +114,7 @@ This segment of the corridor leads on to some of the less hallowed halls over he
 
 > e
 [ General Surgery                                       Score: 15  Moves: 18 ]
-When you say the word 'hospital ward', it immediately conjures up
-images, to the layman, of a gleaming-white, aseptic, and largely
-silent area, dedicated solely to scientific endeavours. But,
-what with visitors and nurses and what-not, the General Surgery
-ward looks more like an overcrowded community bedroom than anything
-else.
+When you say the word 'hospital ward', it immediately conjures up images, to the layman, of a gleaming-white, aseptic, and largely silent area, dedicated solely to scientific endeavours. But, what with visitors and nurses and what-not, the General Surgery ward looks more like an overcrowded community bedroom than anything else.
    Amidst the rows of bandaged patients, an old lady catches your attention.
 
 > give pill to patient
@@ -219,13 +161,7 @@ Yup, that's all there is to this corridor, Bill. Nothing interesting here except
 
 > s
 [ Main Corridor (middle)                                Score: 15  Moves: 24 ]
-Still embolizing along the same artery, and looking for a place to impact,
-more buildings surround you; directly on either side of you are the
-Surgical Examination Hall (left) and Clinical Demonstration Auditorium
-(right); the Terminal Care and Neurology rooms lie to your northeast
-and northwest, and the doctors' lounge and the genetics department
-lie to your southeast and southwest. A staircase also leads up, but
-you're not exactly sure where.
+Still embolizing along the same artery, and looking for a place to impact, more buildings surround you; directly on either side of you are the Surgical Examination Hall (left) and Clinical Demonstration Auditorium (right); the Terminal Care and Neurology rooms lie to your northeast and northwest, and the doctors' lounge and the genetics department lie to your southeast and southwest. A staircase also leads up, but you're not exactly sure where.
    Your daughter is sitting on one of the chairs, staring anxiously at you.
 
 > talk irons about bruce
@@ -252,9 +188,7 @@ This segment of the corridor leads on to some of the less hallowed halls over he
 
 > sw
 [ Janitor's room                                        Score: 65  Moves: 30 ]
-At last, a non-medical place! Though there's a predominant smell
-of disinfectant, the only person you can see here is the janitor;
-perhaps this would make a good hiding place.
+At last, a non-medical place! Though there's a predominant smell of disinfectant, the only person you can see here is the janitor; perhaps this would make a good hiding place.
    A disgruntled janitor prowls along the room.
 
 > give cupboard key to janitor
@@ -308,8 +242,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > w
 [ Physical Examination Hall                            Score: 120  Moves: 38 ]
-Minimalist. That's the only word to describe this room. But it sure does
-serve its purpose.
+Minimalist. That's the only word to describe this room. But it sure does serve its purpose.
    An elderly, jaundiced male is lying on the couch, looking eagerly around.
 
 > talk patient
@@ -344,11 +277,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > e
 [ Auditorium                                           Score: 170  Moves: 42 ]
-Rows and rows of bored students usually sit here, waiting eagerly for some
-professor to relieve their misery. You realize that this was probably
-old Dr. Hammett's lecture on physiology. He was probably the most
-crashing bore in the Institute until he started lecturing without
-referring to Hilton's Manual of Victorian Science.
+Rows and rows of bored students usually sit here, waiting eagerly for some professor to relieve their misery. You realize that this was probably old Dr. Hammett's lecture on physiology. He was probably the most crashing bore in the Institute until he started lecturing without referring to Hilton's Manual of Victorian Science.
    A wireless microphone lies on a nearby chair.
    An elderly, jaundiced male is lying on the couch, looking eagerly around.
    The crowd of students waits impatiently for their lecture.
@@ -377,11 +306,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > se
 [ Doctors' Lounge                                      Score: 195  Moves: 46 ]
-In theory, this is a place where doctors can relax, unwind,
-swap gynaecologist jokes, have an orange juice or two, or
-basically be themselves.
-However, in medicine, theory and practice don't often coincide.
-It looks comfortable enough, though. But rather empty.
+In theory, this is a place where doctors can relax, unwind, swap gynaecologist jokes, have an orange juice or two, or basically be themselves. However, in medicine, theory and practice don't often coincide. It looks comfortable enough, though. But rather empty.
    The only thing that looks bright over here is a disposable syringe.
 
 > get syringe
@@ -402,15 +327,7 @@ In case you've ever wondered how biomolecules and babies could ever coexist in t
 
 > n
 [ Accouchement Hall                                    Score: 195  Moves: 51 ]
-Frankly speaking, this department doesn't have the greatest reputation
-on earth. This is chiefly because while it is one thing to demonstrate
-that 5-methoxy d-thioseryl opioid derivatives cause total analgesia during
-rat parturition, proving it in practice is a risky business. No wonder
-all the expectant mothers of Anywhere have opted for the Community
-Hospital and good old epidural anaesthesia. There are five beds here,
-that - judging from the dust on them - were probably made 5 months ago.
-The whole effect is eerily reminescent of a ghost town. No instruments,
-no kidney trays, no doctors. (Until yourself, that is.)
+Frankly speaking, this department doesn't have the greatest reputation on earth. This is chiefly because while it is one thing to demonstrate that 5-methoxy d-thioseryl opioid derivatives cause total analgesia during rat parturition, proving it in practice is a risky business. No wonder all the expectant mothers of Anywhere have opted for the Community Hospital and good old epidural anaesthesia. There are five beds here, that - judging from the dust on them - were probably made 5 months ago. The whole effect is eerily reminescent of a ghost town. No instruments, no kidney trays, no doctors. (Until yourself, that is.)
    The only item to escape the holocaust is a pair of latex gloves.
 
 > get gloves
@@ -427,13 +344,7 @@ This is one of the principal arteries (ha, ha, nice medical pun there) of the In
 
 > s
 [ Lobby                                                Score: 195  Moves: 55 ]
-This was pompously referred to by the Institute's (never call it
-a hospital, please) Managing Executive Director, Adolf.A.White,
-as "the central nervous system of this glorious building". Right
-now, however, it resembles the large intestine of a person with
-long-standing constipation. Rows and rows of boring people with
-extremely boring people hang around, looking more for attention
-than for carbamezapine. You can go any way you want.
+This was pompously referred to by the Institute's (never call it a hospital, please) Managing Executive Director, Adolf.A.White, as "the central nervous system of this glorious building". Right now, however, it resembles the large intestine of a person with long-standing constipation. Rows and rows of boring people with extremely boring people hang around, looking more for attention than for carbamezapine. You can go any way you want.
    Your office door leads off east into your own private haven.
 
 > s
@@ -446,16 +357,7 @@ This totally nondescript corner of the sidewalk is noteworth only for the fact t
 
 > s
 [ Mystery Block                                        Score: 195  Moves: 58 ]
-Even while standing right inside it, you still can't fathom the
-purpose of this building. It resembles, since you're interested,
-a group of living-quarters more than anything else; the room you're
-in is brightly-lit and furnished like your average drawing-room,
-with tables, chairs and sofas of a rather high quality liberally
-organized, with not the slightest touch of dust on them. Strange,
-though, because the Institute has no residencies. A passage, lit
-with orange light, leads off to the west.
-A blazing fireplace - unusual in this environmentally conscious
-world - warms up the east corner of the room.
+Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west. A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
    A copy of a romantic novel lies here. ( on a sofa. )
 
 > get novel
@@ -464,22 +366,12 @@ You pick up the trashy novel.
 
 > w
 [ Dining-Room                                          Score: 195  Moves: 60 ]
-If this isn't the dining-room of a large, spacious, well-furnished
-family house, it sure is an excellent imitation. For God's sake,
-you didn't even know that such a place existed! You start to get
-the strange and unnatural suspicion that you are not in a hospital
-but a private residence, unrelated to medicine of any sort.....
-but that sign on the west wall contradicts your impression.
-South leads into another seemingly well-lit room; this room is
-illuminated by bright orange arc-lamps.
+If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression. South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
    The sign on the west wall chills you to the bone.
 
 > s
 [ Bedroom                                              Score: 195  Moves: 61 ]
-Any doubts you might have had about this being a house are permanently
-banished by this room; indeed it seems to be not only a house but a
-definitely inhabited one. A large bed stands in the centre of the
-room (if you're curious, it does have four posters.)
+Any doubts you might have had about this being a house are permanently banished by this room; indeed it seems to be not only a house but a definitely inhabited one. A large bed stands in the centre of the room (if you're curious, it does have four posters.)
    A small bedside table lies beside the giant bed, dwarfed by it.
    A bored, sleepy man is trying to play the violin to his wife.
    A woman - probably Newton's wife - sits here comfortably, reading.
@@ -542,14 +434,7 @@ You pick up the charivari violin.
 
 > n
 [ Dining-Room                                          Score: 265  Moves: 65 ]
-If this isn't the dining-room of a large, spacious, well-furnished
-family house, it sure is an excellent imitation. For God's sake,
-you didn't even know that such a place existed! You start to get
-the strange and unnatural suspicion that you are not in a hospital
-but a private residence, unrelated to medicine of any sort.....
-but that sign on the west wall contradicts your impression.
-South leads into another seemingly well-lit room; this room is
-illuminated by bright orange arc-lamps.
+If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression. South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
    The sign on the west wall chills you to the bone.
 
 > e
@@ -566,12 +451,7 @@ The only thing that's outdated about the Radiology Department is its name; besid
 
 > e
 [ Computerized Tomography                              Score: 265  Moves: 69 ]
-This is a place where Wilhelm Roentgen meets Alan Turing every day,
-where the latest in computerized fractional analysis is used to
-build up cross-sectional images from X-ray deflections. You suddenly
-feel that XOXO the robot would be far, far more at home here than
-you are. A door marked, rather unrobotically, "TOILET" leads
-northeast.
+This is a place where Wilhelm Roentgen meets Alan Turing every day, where the latest in computerized fractional analysis is used to build up cross-sectional images from X-ray deflections. You suddenly feel that XOXO the robot would be far, far more at home here than you are. A door marked, rather unrobotically, "TOILET" leads northeast.
    You can see an anatomical CD-ROM here.
 
 > get cd-rom
@@ -580,9 +460,7 @@ You pick up the anatomy cd-rom.
 
 > ne
 [ Lavatory                                             Score: 265  Moves: 71 ]
-This looks just like every toilet in the world, except that its
-ceiling looks especially designed for midgets or children under
-five. Besides, it's also a bit cleaner.
+This looks just like every toilet in the world, except that its ceiling looks especially designed for midgets or children under five. Besides, it's also a bit cleaner.
    A sprayed inscription (fancy talk for 'graffiti') decorates the wall.
    Well, not surprisingly, there's a toilet - a spotless one - over here.
 
@@ -616,13 +494,7 @@ This is the entrance to the Richard Aloysius Thompson Honoris Institute of Oncol
 
 > n
 [ Lobby                                                Score: 365  Moves: 79 ]
-This was pompously referred to by the Institute's (never call it
-a hospital, please) Managing Executive Director, Adolf.A.White,
-as "the central nervous system of this glorious building". Right
-now, however, it resembles the large intestine of a person with
-long-standing constipation. Rows and rows of boring people with
-extremely boring people hang around, looking more for attention
-than for carbamezapine. You can go any way you want.
+This was pompously referred to by the Institute's (never call it a hospital, please) Managing Executive Director, Adolf.A.White, as "the central nervous system of this glorious building". Right now, however, it resembles the large intestine of a person with long-standing constipation. Rows and rows of boring people with extremely boring people hang around, looking more for attention than for carbamezapine. You can go any way you want.
    Your office door leads off east into your own private haven.
 
 > n
@@ -631,12 +503,7 @@ This is one of the principal arteries (ha, ha, nice medical pun there) of the In
 
 > w
 [ Robotic Bypass Department                            Score: 365  Moves: 81 ]
-Move over, Theodore Billroth. XOXO-54, the world's first surgeon
-without a human brain (though many of your patients would argue
-that you were the first), can perform any operation without fumbling.
-The main theatre is over to the southwest - here, there are merely
-rows of CD-ROMS covering everything from enlarged prostates to
-quadruple bypasses, that XOXO uses to - er - steel himself.
+Move over, Theodore Billroth. XOXO-54, the world's first surgeon without a human brain (though many of your patients would argue that you were the first), can perform any operation without fumbling. The main theatre is over to the southwest - here, there are merely rows of CD-ROMS covering everything from enlarged prostates to quadruple bypasses, that XOXO uses to - er - steel himself.
    The only non-mechanical thing here is a blank memorandum form.
    Whatever you plan to do, hold on! A snarling pit bull inches closer to you.
 
@@ -651,11 +518,7 @@ Well, looks like you've cracked the game's toughest puzzle...
 
 > sw
 [ Robotic O.T.                                         Score: 425  Moves: 83 ]
-This is the operating theatre where XOXO performs every '-ectomy'
-under the sun, guided by his CD-ROM instructions. It looks clean,
-aseptic - in brief, the Ideal Operating Environment. Shelves full
-of tincture, disinfectant, diazepam, ketamine.......trolleys
-stacked with neat instruments......a surgeon's dream come true.
+This is the operating theatre where XOXO performs every '-ectomy' under the sun, guided by his CD-ROM instructions. It looks clean, aseptic - in brief, the Ideal Operating Environment. Shelves full of tincture, disinfectant, diazepam, ketamine.......trolleys stacked with neat instruments......a surgeon's dream come true.
    XOXO the Robot - as impassive as ever - awaits instructions.
    The surgery student you met in the Auditorium is waiting here.
    An unconscious patient lies here, awaiting XOXO's intervention.
@@ -759,12 +622,7 @@ You wonder where you heard that name before.
 
 > ne
 [ Robotic Bypass Department                            Score: 570  Moves: 90 ]
-Move over, Theodore Billroth. XOXO-54, the world's first surgeon
-without a human brain (though many of your patients would argue
-that you were the first), can perform any operation without fumbling.
-The main theatre is over to the southwest - here, there are merely
-rows of CD-ROMS covering everything from enlarged prostates to
-quadruple bypasses, that XOXO uses to - er - steel himself.
+Move over, Theodore Billroth. XOXO-54, the world's first surgeon without a human brain (though many of your patients would argue that you were the first), can perform any operation without fumbling. The main theatre is over to the southwest - here, there are merely rows of CD-ROMS covering everything from enlarged prostates to quadruple bypasses, that XOXO uses to - er - steel himself.
    The only non-mechanical thing here is a blank memorandum form.
 
 > e
@@ -777,9 +635,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > u
 [ Hallway                                              Score: 570  Moves: 93 ]
-This long hallway, decorated by several rows of flowers,
-(dahlias featuring prominently) leads the way into the
-- er - 'dark side' of the Institute. It continues south.
+This long hallway, decorated by several rows of flowers, (dahlias featuring prominently) leads the way into the - er - 'dark side' of the Institute. It continues south.
    A single red rose, lost among oceans of dahlias, catches your attention.
    There's a perfumed scrap of paper here.
 
@@ -789,10 +645,7 @@ The corridor leading off the stairs has openings - dimly illuminated, and progra
 
 > e
 [ Molecular Gastroenterology                           Score: 570  Moves: 95 ]
-One of the prime reasons for the Institute's fame, this is a squeaky-
-clean room full of electron microscopes where - by analysing the pattern
-of microvilli on an intestinal biopsy specimen - specialists can
-diagnose anything from Whipple's disease to tropical sprue.
+One of the prime reasons for the Institute's fame, this is a squeaky-clean room full of electron microscopes where - by analysing the pattern of microvilli on an intestinal biopsy specimen - specialists can diagnose anything from Whipple's disease to tropical sprue.
    Dr. Hugo Grahame, tugging away at his beard, glances at you.
 
 > talk grahame about rice
@@ -823,9 +676,7 @@ The corridor leading off the stairs has openings - dimly illuminated, and progra
 
 > n
 [ Hallway                                             Score: 740  Moves: 100 ]
-This long hallway, decorated by several rows of flowers,
-(dahlias featuring prominently) leads the way into the
-- er - 'dark side' of the Institute. It continues south.
+This long hallway, decorated by several rows of flowers, (dahlias featuring prominently) leads the way into the - er - 'dark side' of the Institute. It continues south.
    A single red rose, lost among oceans of dahlias, catches your attention.
    There's a perfumed scrap of paper here.
 
@@ -839,14 +690,7 @@ Yup, that's all there is to this corridor, Bill. Nothing interesting here except
 
 > ne
 [ Plastic Surgery Dept.                               Score: 740  Moves: 103 ]
-Another clean-scrubbed, white-tiled building, where the
-third-degree burns case and the ageing magnate are treated
-alike to make them look as good as new (well, almost.) You
-can only go back the way you came. The operating table
-and instruments gleam at you, but don't think of using them;
-ever since the hospital (oops!) got bombed by a group
-of Witnesses last month, skin grafts haven't been too
-common.
+Another clean-scrubbed, white-tiled building, where the third-degree burns case and the ageing magnate are treated alike to make them look as good as new (well, almost.) You can only go back the way you came. The operating table and instruments gleam at you, but don't think of using them; ever since the hospital (oops!) got bombed by a group of Witnesses last month, skin grafts haven't been too common.
    A face mask lies discarded here.
 
 > get rubber mask
@@ -863,12 +707,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > nw
 [ Neurology                                           Score: 740  Moves: 107 ]
-This is the place where you belong - Neurology. Your favourite
-subject. Your lifelong passion. Your reason for living. In short,
-all the things Dr. Rice is NOT! This is just a sort of antechamber
-where you gaze at people's pupils, test their reflexes, and use
-milligram quantities of edrophonium to check for myasthenia
-gravis. The Neurology Operating Theatre is to the north.
+This is the place where you belong - Neurology. Your favourite subject. Your lifelong passion. Your reason for living. In short, all the things Dr. Rice is NOT! This is just a sort of antechamber where you gaze at people's pupils, test their reflexes, and use milligram quantities of edrophonium to check for myasthenia gravis. The Neurology Operating Theatre is to the north.
    Dr. Bruce Darby, carrying a pile of folders, looks sorrowfully away.
 
 > wear mask
@@ -905,14 +744,7 @@ Yup, that's all there is to this corridor, Bill. Nothing interesting here except
 
 > nw
 [ Director's Office                                   Score: 785  Moves: 113 ]
-Well, after all the stories (ranging from the fact that it was
-an orgy palace to the rumour that it was the headquarters of
-the local K.K.K. chapter) you finally have got the nerve
-to walk into Director Adolf.A.White's office. And frankly,
-it's disappointing. No swastikas, no Satanic mottoes, no
-white hoods and bells (Of course, you think, he might have
-hidden them, but that's not likely). In fact, if Director
-White's office looks like one thing, it's an office.
+Well, after all the stories (ranging from the fact that it was an orgy palace to the rumour that it was the headquarters of the local K.K.K. chapter) you finally have got the nerve to walk into Director Adolf.A.White's office. And frankly, it's disappointing. No swastikas, no Satanic mottoes, no white hoods and bells (Of course, you think, he might have hidden them, but that's not likely). In fact, if Director White's office looks like one thing, it's an office.
    The executive director, Mr.A.A.White, is standing here looking grave.
 
 > talk white about report
@@ -947,9 +779,7 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > u
 [ Hallway                                             Score: 800  Moves: 116 ]
-This long hallway, decorated by several rows of flowers,
-(dahlias featuring prominently) leads the way into the
-- er - 'dark side' of the Institute. It continues south.
+This long hallway, decorated by several rows of flowers, (dahlias featuring prominently) leads the way into the - er - 'dark side' of the Institute. It continues south.
    A single red rose, lost among oceans of dahlias, catches your attention.
    There's a perfumed scrap of paper here.
 
@@ -963,8 +793,7 @@ The corridor leading off the stairs has openings - dimly illuminated, and progra
 
 > ne
 [ Storage Room                                        Score: 800  Moves: 119 ]
-Just your average storage room, where surgical supplies are kept, and
-where orderlies rule the roost. You don't really belong in here.
+Just your average storage room, where surgical supplies are kept, and where orderlies rule the roost. You don't really belong in here.
    A small vial of 2% lignocaine, well past date, lies unobtrusively here.
    A roll of sterile bandages, sealed in a pack of plastic, is here.
    A tube of quick-drying glue awaits you here.
@@ -987,12 +816,7 @@ The corridor leading off the stairs has openings - dimly illuminated, and progra
 
 > w
 [ Clinical Hepatology Ward                            Score: 800  Moves: 124 ]
-You feel kind of queasy about entering the Clinical Hepatology wing,
-and your eyes dart around nervously like a WWII sniper searching for
-the whites of Dr. Rice's eyes - pity, you don't have a gun. Well, it
-has a nice enough colour scheme (pale pink) to go with the yellow
-complexion of most of the patients. The Operating Theatre lies off
-to the north.......are you sure you want to go in there?
+You feel kind of queasy about entering the Clinical Hepatology wing, and your eyes dart around nervously like a WWII sniper searching for the whites of Dr. Rice's eyes - pity, you don't have a gun. Well, it has a nice enough colour scheme (pale pink) to go with the yellow complexion of most of the patients. The Operating Theatre lies off to the north.......are you sure you want to go in there?
    A tray full of brand new instruments is here.
 
 > get tray
@@ -1003,13 +827,7 @@ You pick up the instrument tray.
 [ Hepatological O.T.                                  Score: 800  Moves: 126 ]
 "Zero hour", you think, and mumble a few Pater Nosters under your breath.
 
-Yes, this is it. You're about to beard the enemy in its (actually,
-her) own den...Oh, yes, where was I? The room description. This looks
-like any other operating theatre, except that the only incisons used
-are either percutaneous or right paramedian. Surgeons and orderlies
-dash around, chopping livers up, resecting gall-bladders and
-falciform ligaments, suturing.....the entire activity goes on under
-a symbolically yellow light.
+Yes, this is it. You're about to beard the enemy in its (actually, her) own den...Oh, yes, where was I? The room description. This looks like any other operating theatre, except that the only incisons used are either percutaneous or right paramedian. Surgeons and orderlies dash around, chopping livers up, resecting gall-bladders and falciform ligaments, suturing.....the entire activity goes on under a symbolically yellow light.
    An oxygen mask, fitted out with pumping apparatus, is ready for use.
    A steam autoclave, bubbling joyously, is on the wall facing you.
    A teenager awaits medical intervention here.
@@ -1107,10 +925,7 @@ This is the end of the short upstairs corridor. The sound of music seems to grow
 
 > s
 [ Lounge                                             Score: 1020  Moves: 137 ]
-Your pulse starts to veer wildly as you enter the darkened lounge...in
-one corner a television is playing reruns of "Picket Fences". Is it just
-your imagination, or is there really a shadowy figure in the sofa opposite
-the T.V.?
+Your pulse starts to veer wildly as you enter the darkened lounge...in one corner a television is playing reruns of "Picket Fences". Is it just your imagination, or is there really a shadowy figure in the sofa opposite the T.V.?
    Horrors! Dr. Antoinetta Rice is here, smiling smugly.
 
 > talk rice about bruce

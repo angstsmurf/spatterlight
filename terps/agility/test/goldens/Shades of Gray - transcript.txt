@@ -2801,8 +2801,7 @@ Inside, you see the following:
    firm lemon ( in the basket )
    plump banana ( in the basket )
 
-The basket is cunningly made, and painted in bright colors.
-It has a hinged wooden lid.
+The basket is cunningly made, and painted in bright colors. It has a hinged wooden lid.
       There is a large orange here. (in the basket)
       There is a firm lemon here. (in the basket)
       There is a plump banana here. (in the basket)

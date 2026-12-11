@@ -84,8 +84,7 @@ You take off the knapsack.
 [ TOP OF TREE                                            Score: 0  Moves: 11 ]
 After walking around the tree to find the best footholds you haul yourself up into the lower branches. The bark feels rough under your hands as you climb to the very top and sit astride a branch.
 
-Sitting on a branch at the top of an ancient oak tree you have an excellent
-view of the countryside that lies beyond the Royal Forests.
+Sitting on a branch at the top of an ancient oak tree you have an excellent view of the countryside that lies beyond the Royal Forests.
    a bird's nest has been built on a branch
       there is a small wooden object here (in the nest)
 
@@ -95,12 +94,7 @@ You pick up the wooden dagger.
 
 > d
 [ ROYAL FOREST                                           Score: 0  Moves: 13 ]
-A sheltered glade in the Royal Forests, surrounded on all sides by tall,
-graceful trees. One in particular stands out because of its immense size. To
-the east a path meanders through the forest, while to the south can be seen a
-pit.  Northwards further progress is barred by high mountains, and dense
-forest stretches away as far as the eye can see to the west. The pleasant
-sound of chirping birds fills the air.
+A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
    some wooden matches are here
    a hunting horn is here
    you see a letter here
@@ -133,9 +127,7 @@ You pick up the hunting horn.
 
 > e
 [ FOREST PATH                                            Score: 3  Moves: 20 ]
-A stony east-west path splits here to turn south through the forest and
-continue eastwards. To the west is a clearing in the forest. The trees huddle
-closer together here, blotting the sky from view.
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
    a grey stone lies here
 
 > get stone
@@ -144,10 +136,7 @@ You pick up the grey stone.
 
 > s
 [ SHADY TRAIL                                            Score: 3  Moves: 22 ]
-You walk along a shady forest trail which peters out in a small clearing at a
-thick tangle of impenetrable undergrowth. Only a few trees grow here, which
-allows the sunlight to filter through in bright patches of warmth. The air is
-fragrant with the smell of herbs. The only exit is back the way you came.
+You walk along a shady forest trail which peters out in a small clearing at a thick tangle of impenetrable undergrowth. Only a few trees grow here, which allows the sunlight to filter through in bright patches of warmth. The air is fragrant with the smell of herbs. The only exit is back the way you came.
    A venomous rattlesnake is coiled on the ground
 
 > attack snake
@@ -228,9 +217,7 @@ You are standing on a wide sandy beach, on the shore of a clear blue lake which 
 
 > n
 [ SHELTERED BEACH                                        Score: 7  Moves: 40 ]
-This is the northern section of beach surrounding the lake. To the west and
-north are sheer cliffs that rear upwards towards the sky.  The only exit is
-back to the windswept beach.
+This is the northern section of beach surrounding the lake. To the west and north are sheer cliffs that rear upwards towards the sky.  The only exit is back to the windswept beach.
    a dirty shovel is here
 
 > get shovel
@@ -267,10 +254,7 @@ A stony east-west path splits here to turn south through the forest and continue
 
 > s
 [ SHADY TRAIL                                            Score: 7  Moves: 49 ]
-You walk along a shady forest trail which peters out in a small clearing at a
-thick tangle of impenetrable undergrowth. Only a few trees grow here, which
-allows the sunlight to filter through in bright patches of warmth. The air is
-fragrant with the smell of herbs. The only exit is back the way you came.
+You walk along a shady forest trail which peters out in a small clearing at a thick tangle of impenetrable undergrowth. Only a few trees grow here, which allows the sunlight to filter through in bright patches of warmth. The air is fragrant with the smell of herbs. The only exit is back the way you came.
    you see a cluster of straggly plants
 
 > dig
@@ -385,8 +369,7 @@ The cave widens here to form a large chamber filled with a myriad of limestone f
 [ BEHIND STALAGMITE                                     Score: 11  Moves: 73 ]
 You walk slowly around the huge stalagmite until you reach the opposite side.
 
-The stalagmite towers above you as you crouch in this cramped area between
-stalagmite and cave wall, while the bat flutters about overhead.
+The stalagmite towers above you as you crouch in this cramped area between stalagmite and cave wall, while the bat flutters about overhead.
    you see a length of cord
 
 > get cord
@@ -471,9 +454,7 @@ Entering a sandy east-west passage you see the misty cave to your west, while to
 
 > w
 [ MISTY CAVE                                            Score: 13  Moves: 91 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    there are four torn bits of paper here
 
 > d
@@ -486,9 +467,7 @@ Taking care not to scald your fingers in the hot spring you fill the horn with w
 
 > u
 [ MISTY CAVE                                            Score: 16  Moves: 94 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    there are four torn bits of paper here
 
 > nw
@@ -509,9 +488,7 @@ Entering a sandy east-west passage you see the misty cave to your west, while to
 
 > w
 [ MISTY CAVE                                            Score: 16  Moves: 98 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    there are four torn bits of paper here
 
 > drop stone
@@ -564,12 +541,7 @@ A stony east-west path splits here to turn south through the forest and continue
 
 > w
 [ ROYAL FOREST                                         Score: 16  Moves: 111 ]
-A sheltered glade in the Royal Forests, surrounded on all sides by tall,
-graceful trees. One in particular stands out because of its immense size. To
-the east a path meanders through the forest, while to the south can be seen a
-pit.  Northwards further progress is barred by high mountains, and dense
-forest stretches away as far as the eye can see to the west. The pleasant
-sound of chirping birds fills the air.
+A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
    this is a canvas knapsack
 
 > s
@@ -602,10 +574,7 @@ s
 [ WIDE TUNNEL                                          Score: 17  Moves: 117 ]
 Ooops. Your torch goes out. Looks like it's not literally everlasting.
 
-You find yourself in a wide rock tunnel that runs as far as you can see in
-either direction. The sides of the tunnel have a wet, earthy smell, and tree
-roots protrude through the walls and ceiling in great dangling clusters. Dim
-light filters down through a hole far above your head.
+You find yourself in a wide rock tunnel that runs as far as you can see in either direction. The sides of the tunnel have a wet, earthy smell, and tree roots protrude through the walls and ceiling in great dangling clusters. Dim light filters down through a hole far above your head.
    some wooden matches are here
    a dirty shovel is here
    you see a metal strainer
@@ -640,13 +609,7 @@ The rock tunnel is much broader and higher here; almost spacious in fact. You ha
 
 > n
 [ VAST CAVERN                                          Score: 19  Moves: 123 ]
-You have entered a vast underground cavern decorated with crystalline
-formations that must have taken millions of years to form. The ceiling and
-walls are too far away to be lit by the feeble light from your torch, but
-there is an atmosphere of great age and power here, accentuated by the
-presence of a dark throne situated in the centre of the cavern. Rocky tunnels
-lead east and south, while an imposing archway is barely perceptible in the
-far western wall of the cavern.
+You have entered a vast underground cavern decorated with crystalline formations that must have taken millions of years to form. The ceiling and walls are too far away to be lit by the feeble light from your torch, but there is an atmosphere of great age and power here, accentuated by the presence of a dark throne situated in the centre of the cavern. Rocky tunnels lead east and south, while an imposing archway is barely perceptible in the far western wall of the cavern.
    The Mountain Monarch is sitting on his throne.
 
 > give tulip to monarch
@@ -673,10 +636,7 @@ g
 [ PRIVATE CHAMBER                                      Score: 29  Moves: 128 ]
 Stretching out a forefinger, you push the black disk. You hear a quiet humming sound and simultaneously you experience a pleasant lifting sensation. Then, quite gently, every molecule in your body is scrambled, mixed up, and reassembled in a different location.
 
-This is the private chamber of the Mountain Monarch. The walls are studded
-with precious stones, and the high, curved ceiling and rich woven tapestries
-give this room a feeling of comfort and luxury. A large gilt-edged mirror
-adorns the south wall.
+This is the private chamber of the Mountain Monarch. The walls are studded with precious stones, and the high, curved ceiling and rich woven tapestries give this room a feeling of comfort and luxury. A large gilt-edged mirror adorns the south wall.
    there is a heavy jade amulet here
 
 > get amulet
@@ -742,8 +702,7 @@ Scrambling along on hands and knees you shuffle awkwardly along a narrow downwar
 
 > w
 [ EAST OF BRIDGE                                       Score: 39  Moves: 143 ]
-This is the east side of a rickety bridge which crosses over a deep chasm.
-Far below a fast-flowing river churns along on its journey underground.
+This is the east side of a rickety bridge which crosses over a deep chasm. Far below a fast-flowing river churns along on its journey underground.
    An ugly troll lurks near the bridge.
 
 > give chocolates to troll
@@ -775,8 +734,7 @@ You have entered a vast underground cavern decorated with crystalline formations
 [ UNDERNEATH THRONE                                    Score: 47  Moves: 150 ]
 Bending down low you crawl forwards on hands and knees...
 
-Dark shadows surround you, and you can see the four carved legs of the throne
-looming at each corner of the throne's seat like four strange guardians.
+Dark shadows surround you, and you can see the four carved legs of the throne looming at each corner of the throne's seat like four strange guardians.
    a dragon's scale is here
 
 > get ruby
@@ -795,10 +753,7 @@ The rock tunnel is much broader and higher here; almost spacious in fact. You ha
 
 > s
 [ WIDE TUNNEL                                          Score: 47  Moves: 154 ]
-You find yourself in a wide rock tunnel that runs as far as you can see in
-either direction. The sides of the tunnel have a wet, earthy smell, and tree
-roots protrude through the walls and ceiling in great dangling clusters. Dim
-light filters down through a hole far above your head.
+You find yourself in a wide rock tunnel that runs as far as you can see in either direction. The sides of the tunnel have a wet, earthy smell, and tree roots protrude through the walls and ceiling in great dangling clusters. Dim light filters down through a hole far above your head.
    a dirty shovel is here
 
 > s
@@ -830,13 +785,7 @@ What matches?  There is no matches here.
 
 > s
 [ THIN STRIP OF BEACH                                  Score: 47  Moves: 160 ]
-After clambering out of the lake you find yourself on a thin strip of beach
-which is fringed with a belt of tall, white trees to the south. Above you to
-the west looms the cliff that you jumped from, and far away to the northeast
-stands a high headland, with an old building perched precariously close to
-the edge. This would be an ideal spot for a picnic, if it was more
-accessible. You notice a long cleft in the rock to the west, little more than
-a dark shadow in the cliff face.
+After clambering out of the lake you find yourself on a thin strip of beach which is fringed with a belt of tall, white trees to the south. Above you to the west looms the cliff that you jumped from, and far away to the northeast stands a high headland, with an old building perched precariously close to the edge. This would be an ideal spot for a picnic, if it was more accessible. You notice a long cleft in the rock to the west, little more than a dark shadow in the cliff face.
    this is an unlit torch
 
 > get torch
@@ -879,9 +828,7 @@ Standing just inside the cave entrance you see an airy passage stretching ahead,
 
 > n
 [ MISTY CAVE                                           Score: 55  Moves: 170 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    a grey stone lies here
    a dead snake is here
    a hunting horn is here
@@ -910,9 +857,7 @@ Entering a sandy east-west passage you see the misty cave to your west, while to
 
 > w
 [ MISTY CAVE                                           Score: 55  Moves: 175 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    a grey stone lies here
    a dead snake is here
    a hunting horn is here
@@ -937,12 +882,7 @@ You pick up the clean rag.
 
 > w
 [ SUNLIT CHAMBER                                       Score: 55  Moves: 177 ]
-You have reached a high rocky chamber just west of the misty cave. It is
-uncomfortably hot in here as brilliant sunlight pours down through a circular
-glass dome in the chamber ceiling, falling directly on a long, dark altar in
-the centre of the room and bathing everything in a hot yellow glow. Taking a
-look around you feel this is a place where you could perhaps sit and
-think, or just rest for a while.
+You have reached a high rocky chamber just west of the misty cave. It is uncomfortably hot in here as brilliant sunlight pours down through a circular glass dome in the chamber ceiling, falling directly on a long, dark altar in the centre of the room and bathing everything in a hot yellow glow. Taking a look around you feel this is a place where you could perhaps sit and think, or just rest for a while.
    An elderly sage is here.
 
 > put matches on altar
@@ -971,10 +911,7 @@ A stony east-west path splits here to turn south through the forest and continue
 
 > s
 [ SHADY TRAIL                                          Score: 55  Moves: 184 ]
-You walk along a shady forest trail which peters out in a small clearing at a
-thick tangle of impenetrable undergrowth. Only a few trees grow here, which
-allows the sunlight to filter through in bright patches of warmth. The air is
-fragrant with the smell of herbs. The only exit is back the way you came.
+You walk along a shady forest trail which peters out in a small clearing at a thick tangle of impenetrable undergrowth. Only a few trees grow here, which allows the sunlight to filter through in bright patches of warmth. The air is fragrant with the smell of herbs. The only exit is back the way you came.
    you see a cluster of straggly plants
 
 > chop plants
@@ -1055,12 +992,7 @@ A stony east-west path splits here to turn south through the forest and continue
 
 > w
 [ ROYAL FOREST                                         Score: 60  Moves: 194 ]
-A sheltered glade in the Royal Forests, surrounded on all sides by tall,
-graceful trees. One in particular stands out because of its immense size. To
-the east a path meanders through the forest, while to the south can be seen a
-pit.  Northwards further progress is barred by high mountains, and dense
-forest stretches away as far as the eye can see to the west. The pleasant
-sound of chirping birds fills the air.
+A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
    this is a canvas knapsack
 
 > prise nails
@@ -1095,12 +1027,7 @@ This is a circular cave filled with wispy strands of mist drifting up from somew
 
 > w
 [ SUNLIT CHAMBER                                       Score: 60  Moves: 202 ]
-You have reached a high rocky chamber just west of the misty cave. It is
-uncomfortably hot in here as brilliant sunlight pours down through a circular
-glass dome in the chamber ceiling, falling directly on a long, dark altar in
-the centre of the room and bathing everything in a hot yellow glow. Taking a
-look around you feel this is a place where you could perhaps sit and
-think, or just rest for a while.
+You have reached a high rocky chamber just west of the misty cave. It is uncomfortably hot in here as brilliant sunlight pours down through a circular glass dome in the chamber ceiling, falling directly on a long, dark altar in the centre of the room and bathing everything in a hot yellow glow. Taking a look around you feel this is a place where you could perhaps sit and think, or just rest for a while.
    An elderly sage is here.
 
 > put leaves on altar
@@ -1125,10 +1052,7 @@ Entering a sandy east-west passage you see the misty cave to your west, while to
 
 > e
 [ WINDSWEPT BEACH                                      Score: 66  Moves: 208 ]
-You are standing on a wide sandy beach, on the shore of a clear blue lake
-which looks clean and crystal clear. There is more beach north and south of
-you, and as you glance across the lake you notice a distant shore on the
-opposite side. A trail of footprints leads to the edge of the lake.
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
    you see a pile of logs
 
 > s
@@ -1139,9 +1063,7 @@ At the southern end of a long beach that runs north, following the curve of the 
 [ ISOLATED BEACH                                       Score: 68  Moves: 210 ]
 You insert the stick into the hole and jiggle it about. After a few minutes something is dislodged, and is forced out by the rush of water. It lands near your feet.
 
-At the southern end of a long beach that runs north, following the curve of
-the lake. To the west and south are sheer cliffs that extend upwards. A
-fast-flowing river rushes out from a hole in the western cliff face.
+At the southern end of a long beach that runs north, following the curve of the lake. To the west and south are sheer cliffs that extend upwards. A fast-flowing river rushes out from a hole in the western cliff face.
    a long pole is here
 
 > get pole
@@ -1150,10 +1072,7 @@ You pick up the bamboo pole.
 
 > n
 [ WINDSWEPT BEACH                                      Score: 68  Moves: 212 ]
-You are standing on a wide sandy beach, on the shore of a clear blue lake
-which looks clean and crystal clear. There is more beach north and south of
-you, and as you glance across the lake you notice a distant shore on the
-opposite side. A trail of footprints leads to the edge of the lake.
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
    you see a pile of logs
 
 > make raft
@@ -1164,9 +1083,7 @@ After making sure you have everything you need to construct a raft, you set to w
 [ CRESCENT BAY                                         Score: 72  Moves: 214 ]
 You drag the raft down to the edge of the water and give it a shove to launch it. Then you wade in behind the raft, leap aboard, and use the pole to propel the raft across the lake. You keep to the shallow water near the lake edge and before long you reach the opposite shore, where you beach the raft.
 
-Standing on the beach of a small crescent-shaped bay at the far side of the
-lake. Two faint tracks slope upward from the beach - one to the north and the
-other south.
+Standing on the beach of a small crescent-shaped bay at the far side of the lake. Two faint tracks slope upward from the beach - one to the north and the other south.
    a long pole is here
    a wooden raft is here
    A large crocodile lies motionless here.
@@ -1256,10 +1173,7 @@ You pick up the lustrous pearl.
 [ DESERTED BLUFF                                       Score: 82  Moves: 230 ]
 Taking a deep breath, you ease yourself slowly through the narrow gap...
 
-From the heights of this lonely bluff you can look down over the blue lake
-to the west, or across an inaccessible valley to the east. The only exit is
-to retrace your steps. There is nothing on this windswept headland, except
-for a ramshackle shed to the southwest. It's only door is firmly shut.
+From the heights of this lonely bluff you can look down over the blue lake to the west, or across an inaccessible valley to the east. The only exit is to retrace your steps. There is nothing on this windswept headland, except for a ramshackle shed to the southwest. It's only door is firmly shut.
    a grey stone lies here
    some wooden matches are here
    a hunting horn is here
@@ -1306,17 +1220,13 @@ You pick up the rusty tin.
 
 > n
 [ CRESCENT BAY                                         Score: 82  Moves: 232 ]
-Standing on the beach of a small crescent-shaped bay at the far side of the
-lake. Two faint tracks slope upward from the beach - one to the north and the
-other south.
+Standing on the beach of a small crescent-shaped bay at the far side of the lake. Two faint tracks slope upward from the beach - one to the north and the other south.
    a long pole is here
    a wooden raft is here
 
 > n
 [ GRASSY MEADOW                                        Score: 82  Moves: 233 ]
-You arrive at a picturesque green meadow set between high cliffs on either
-side. A path meanders northwest through the lush grass, and a faint track
-leads south. Several ponies graze contentedly in the far distance.
+You arrive at a picturesque green meadow set between high cliffs on either side. A path meanders northwest through the lush grass, and a faint track leads south. Several ponies graze contentedly in the far distance.
    A powerful-looking Gnome is on guard duty here.
 
 > give cigarettes to gnome
@@ -1331,9 +1241,7 @@ The Gnome thanks you profusely, and immediately lights one of the cigarettes. Yo
 [ GRASSY MEADOW                                        Score: 85  Moves: 236 ]
 You search the Gnome thoroughly, until you hear a metallic "THUNK" and something falls from his belt.
 
-You arrive at a picturesque green meadow set between high cliffs on either
-side. A path meanders northwest through the lush grass, and a faint track
-leads south. Several ponies graze contentedly in the far distance.
+You arrive at a picturesque green meadow set between high cliffs on either side. A path meanders northwest through the lush grass, and a faint track leads south. Several ponies graze contentedly in the far distance.
    a small brass key is here
    A Gnome lies here, fast asleep.
 
@@ -1351,8 +1259,7 @@ You bend down and pick a handful of grass.
 
 > nw
 [ OUTSIDE COTTAGE                                      Score: 85  Moves: 240 ]
-Towering cliffs surround you on three sides, and the meadow peters out in
-front of a square stone building. A grassy path leads southeast.
+Towering cliffs surround you on three sides, and the meadow peters out in front of a square stone building. A grassy path leads southeast.
    A solid oak door is set into the front wall of the building.
 
 > unlock door
@@ -1361,8 +1268,7 @@ You insert the iron key into the lock and twist it around until you hear a soft 
 
 > w
 [ COMFY STABLE                                         Score: 86  Moves: 242 ]
-The single-room cottage has been altered into a comfy stable. A long, thin
-chain is fixed to the west wall.
+The single-room cottage has been altered into a comfy stable. A long, thin chain is fixed to the west wall.
    A heavy stone trough stands in a corner of the stable.
    The lovely Princess Zandria is here.
 
@@ -1422,24 +1328,19 @@ You pick up the rusty tin.
 
 > e
 [ OUTSIDE COTTAGE                                      Score: 95  Moves: 251 ]
-Towering cliffs surround you on three sides, and the meadow peters out in
-front of a square stone building. A grassy path leads southeast.
+Towering cliffs surround you on three sides, and the meadow peters out in front of a square stone building. A grassy path leads southeast.
    A solid oak door is set into the front wall of the building.
    The lovely Princess Zandria is here.
 
 > se
 [ GRASSY MEADOW                                        Score: 95  Moves: 252 ]
-You arrive at a picturesque green meadow set between high cliffs on either
-side. A path meanders northwest through the lush grass, and a faint track
-leads south. Several ponies graze contentedly in the far distance.
+You arrive at a picturesque green meadow set between high cliffs on either side. A path meanders northwest through the lush grass, and a faint track leads south. Several ponies graze contentedly in the far distance.
    A Gnome lies here, fast asleep.
    The lovely Princess Zandria is here.
 
 > s
 [ CRESCENT BAY                                         Score: 95  Moves: 253 ]
-Standing on the beach of a small crescent-shaped bay at the far side of the
-lake. Two faint tracks slope upward from the beach - one to the north and the
-other south.
+Standing on the beach of a small crescent-shaped bay at the far side of the lake. Two faint tracks slope upward from the beach - one to the north and the other south.
    a long pole is here
    a wooden raft is here
    The lovely Princess Zandria is here.
@@ -1448,65 +1349,44 @@ other south.
 [ WINDSWEPT BEACH                                      Score: 95  Moves: 254 ]
 You drag the raft down to the edge of the water and give it a shove to launch it. Then you wade in behind the raft, leap aboard, and use the pole to propel the raft across the lake. You keep to the shallow water near the lake edge and before long you reach the opposite shore, where you beach the raft.
 
-You are standing on a wide sandy beach, on the shore of a clear blue lake
-which looks clean and crystal clear. There is more beach north and south of
-you, and as you glance across the lake you notice a distant shore on the
-opposite side. A trail of footprints leads to the edge of the lake.
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
    a long pole is here
    a wooden raft is here
    The lovely Princess Zandria is here.
 
 > w
 [ SANDY PASSAGE                                        Score: 95  Moves: 255 ]
-Entering a sandy east-west passage you see the misty cave to your west, while
-to the east you hear the sound of water lapping on a shore.
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
    The lovely Princess Zandria is here.
 
 > w
 [ MISTY CAVE                                           Score: 95  Moves: 256 ]
-This is a circular cave filled with wispy strands of mist drifting up from
-somewhere below. It's pleasantly warm in here, with sunlight entering from
-both east and west. Smaller passages and tunnels lead in most directions.
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
    The lovely Princess Zandria is here.
 
 > s
 [ AIRY PASSAGE                                         Score: 95  Moves: 257 ]
-Standing just inside the cave entrance you see an airy passage stretching
-ahead, dimly-lit by sunlight shining in from the south. The air smells
-pleasantly damp here, and hazy tendrils of mist drift in from the north.
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
    The lovely Princess Zandria is here.
 
 > s
 [ BOTTOM OF HILL                                       Score: 95  Moves: 258 ]
-You are north of the tulip fields, standing at the bottom of a small hill. A
-barely visible trail winds south, and in the sheer cliff to the north you
-see the gaping entrance to a cave. A grassy path winds up to the summit of
-the hill.
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
    The lovely Princess Zandria is here.
 
 > s
 [ TULIP FIELDS                                         Score: 95  Moves: 259 ]
-Standing at the edge of the King's tulip fields you can't help but admire the
-expanse of tulips which carpet the area all around you, except for the path
-which leads back west into the forest. These are the King's most prized
-flowers, and woe betide anyone who damages them.
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
    The lovely Princess Zandria is here.
 
 > w
 [ FOREST PATH                                          Score: 95  Moves: 260 ]
-A stony east-west path splits here to turn south through the forest and
-continue eastwards. To the west is a clearing in the forest. The trees huddle
-closer together here, blotting the sky from view.
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
    The lovely Princess Zandria is here.
 
 > w
 [ ROYAL FOREST                                         Score: 95  Moves: 261 ]
-A sheltered glade in the Royal Forests, surrounded on all sides by tall,
-graceful trees. One in particular stands out because of its immense size. To
-the east a path meanders through the forest, while to the south can be seen a
-pit.  Northwards further progress is barred by high mountains, and dense
-forest stretches away as far as the eye can see to the west. The pleasant
-sound of chirping birds fills the air.
+A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
    this is a canvas knapsack
    The lovely Princess Zandria is here.
 
@@ -1520,13 +1400,7 @@ A mighty blast from the horn echoes all around you.
 Time passes...
 Three of the King's huntsmen arrive, and seeing Zandria with you, they congratulate you warmly and escort you back to the palace....
 
-You enter the palace courtyard with Zandria at your side, and as you approach
-the great wooden doors leading into the palace the King and Queen walk out to
-greet you. The King is overjoyed to see his precious Zandria safe and sound
-once more. He hugs and pats her, and is rewarded with a swift nip on the
-shoulder. Typical. You can't help thinking what an obnoxious little beast she
-is, but the King is so pleased to have Zandria back that he promises you
-riches and titles beyond your wildest dreams!
+You enter the palace courtyard with Zandria at your side, and as you approach the great wooden doors leading into the palace the King and Queen walk out to greet you. The King is overjoyed to see his precious Zandria safe and sound once more. He hugs and pats her, and is rewarded with a swift nip on the shoulder. Typical. You can't help thinking what an obnoxious little beast she is, but the King is so pleased to have Zandria back that he promises you riches and titles beyond your wildest dreams!
    The lovely Princess Zandria is here.
 
 > look
@@ -1536,13 +1410,7 @@ CONGRATULATIONS!! YOU HAVE RESCUED PRINCESS ZANDRIA, FOUND THE QUEEN'S BROOCH
 AND FINISHED THE GAME FLUSHED WITH SUCCESS AND GLORY! YOU ARE A TRUE HERO, A
 WORTHY NOBLEMAN OF THE REALM OF HARTZ!
 
-You enter the palace courtyard with Zandria at your side, and as you approach
-the great wooden doors leading into the palace the King and Queen walk out to
-greet you. The King is overjoyed to see his precious Zandria safe and sound
-once more. He hugs and pats her, and is rewarded with a swift nip on the
-shoulder. Typical. You can't help thinking what an obnoxious little beast she
-is, but the King is so pleased to have Zandria back that he promises you
-riches and titles beyond your wildest dreams!
+You enter the palace courtyard with Zandria at your side, and as you approach the great wooden doors leading into the palace the King and Queen walk out to greet you. The King is overjoyed to see his precious Zandria safe and sound once more. He hugs and pats her, and is rewarded with a swift nip on the shoulder. Typical. You can't help thinking what an obnoxious little beast she is, but the King is so pleased to have Zandria back that he promises you riches and titles beyond your wildest dreams!
    The lovely Princess Zandria is here.
 
 ***** You have won! *****

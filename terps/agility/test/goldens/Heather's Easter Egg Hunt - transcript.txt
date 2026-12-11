@@ -47,10 +47,7 @@ Alan the Bink found some colored locks.  He put them on doors and cabinets and t
 [Press any key...]
 
 [ Front Deck                                              Score: 0  Moves: 0 ]
-You are on the front deck. It is made of wood.  To the North is
-Kathy and Bob Gomber's house.  To the EAST are the stairs leading
-to the front yard.  To the WEST is the sliding glass door that leads
-to the living room.
+You are on the front deck. It is made of wood.  To the North is Kathy and Bob Gomber's house.  To the EAST are the stairs leading to the front yard.  To the WEST is the sliding glass door that leads to the living room.
    A large glass  TABLE sits in the middle of the deck.
    Around the TABLE are several deck CHAIRS.
    On the table is a SMALL PLANT.
@@ -74,9 +71,7 @@ These are the stairs from the deck down to the front yard. EAST is the front yar
 
 > e
 [ Front Yard                                              Score: 1  Moves: 5 ]
-You are in the front yard.  EAST is the iron gate that
-leads to the street. If you go NORTH you will go to the Gomber's
-house. WEST are the stairs leading to the deck.
+You are in the front yard.  EAST is the iron gate that leads to the street. If you go NORTH you will go to the Gomber's house. WEST are the stairs leading to the deck.
    There is the LARGE TREE with oranges and grapefruit.
    There is an OLD TREE.  It is dead.
 
@@ -94,21 +89,14 @@ These are the stairs from the deck down to the front yard. EAST is the front yar
 
 > w
 [ Front Deck                                              Score: 2  Moves: 9 ]
-You are on the front deck. It is made of wood.  To the North is
-Kathy and Bob Gomber's house.  To the EAST are the stairs leading
-to the front yard.  To the WEST is the sliding glass door that leads
-to the living room.
+You are on the front deck. It is made of wood.  To the North is Kathy and Bob Gomber's house.  To the EAST are the stairs leading to the front yard.  To the WEST is the sliding glass door that leads to the living room.
    A large glass  TABLE sits in the middle of the deck.
    Around the TABLE are several deck CHAIRS.
    On the table is a SMALL PLANT.
 
 > w
 [ Living Room                                            Score: 2  Moves: 10 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -124,10 +112,7 @@ You pick up the red key.
 
 > e
 [ Front Deck                                             Score: 2  Moves: 13 ]
-You are on the front deck. It is made of wood.  To the North is
-Kathy and Bob Gomber's house.  To the EAST are the stairs leading
-to the front yard.  To the WEST is the sliding glass door that leads
-to the living room.
+You are on the front deck. It is made of wood.  To the North is Kathy and Bob Gomber's house.  To the EAST are the stairs leading to the front yard.  To the WEST is the sliding glass door that leads to the living room.
    A large glass  TABLE sits in the middle of the deck.
    Around the TABLE are several deck CHAIRS.
    On the table is a SMALL PLANT.
@@ -138,9 +123,7 @@ These are the stairs from the deck down to the front yard. EAST is the front yar
 
 > e
 [ Front Yard                                             Score: 2  Moves: 15 ]
-You are in the front yard.  EAST is the iron gate that
-leads to the street. If you go NORTH you will go to the Gomber's
-house. WEST are the stairs leading to the deck.
+You are in the front yard.  EAST is the iron gate that leads to the street. If you go NORTH you will go to the Gomber's house. WEST are the stairs leading to the deck.
    There is the LARGE TREE with oranges and grapefruit.
    There is an OLD TREE.  It is dead.
 
@@ -168,9 +151,7 @@ You pick up the white egg.
 
 > s
 [ Front Yard                                             Score: 3  Moves: 21 ]
-You are in the front yard.  EAST is the iron gate that
-leads to the street. If you go NORTH you will go to the Gomber's
-house. WEST are the stairs leading to the deck.
+You are in the front yard.  EAST is the iron gate that leads to the street. If you go NORTH you will go to the Gomber's house. WEST are the stairs leading to the deck.
    There is the LARGE TREE with oranges and grapefruit.
    There is an OLD TREE.  It is dead.
 
@@ -180,21 +161,14 @@ These are the stairs from the deck down to the front yard. EAST is the front yar
 
 > w
 [ Front Deck                                             Score: 3  Moves: 23 ]
-You are on the front deck. It is made of wood.  To the North is
-Kathy and Bob Gomber's house.  To the EAST are the stairs leading
-to the front yard.  To the WEST is the sliding glass door that leads
-to the living room.
+You are on the front deck. It is made of wood.  To the North is Kathy and Bob Gomber's house.  To the EAST are the stairs leading to the front yard.  To the WEST is the sliding glass door that leads to the living room.
    A large glass  TABLE sits in the middle of the deck.
    Around the TABLE are several deck CHAIRS.
    On the table is a SMALL PLANT.
 
 > w
 [ Living Room                                            Score: 3  Moves: 24 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -202,10 +176,7 @@ sliding glass door leading to the porch.
 
 > w
 [ Dining Room                                            Score: 3  Moves: 25 ]
-You are in the dining room.  To one side is a large dining room
-table covered with a tablecloth.  EAST you will enter the living
-room.  To the NORTHWEST (NW) is the opening to the hall while to
-the SOUTHWEST (SW) is the kitchen.
+You are in the dining room.  To one side is a large dining room table covered with a tablecloth.  EAST you will enter the living room.  To the NORTHWEST (NW) is the opening to the hall while to the SOUTHWEST (SW) is the kitchen.
    A RED FIREPLACE, made of brick, is against one wall.
    Above the fireplace is a WOODEN MANTLE.
    In the middle of the table is a NAPKIN HOLDER.
@@ -230,11 +201,7 @@ You pick up the yellow key.
 
 > e
 [ Living Room                                            Score: 4  Moves: 30 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -242,10 +209,7 @@ sliding glass door leading to the porch.
 
 > n
 [ Parent's Bedroom                                       Score: 4  Moves: 31 ]
-This is your parents bed room.  To the SOUTH is the door to
-the living room.  Another door, to the WEST, leads to your
-parent's bathroom.  Along one wall is a dresser.  It is covered
-with books.
+This is your parents bed room.  To the SOUTH is the door to the living room.  Another door, to the WEST, leads to your parent's bathroom.  Along one wall is a dresser.  It is covered with books.
    In the middle of the room is a LARGE BED.
    There is a TELEVISION SET on the dresser
    Right next to you is the CLOSET DOOR.
@@ -269,11 +233,7 @@ You pick up the green egg.
 
 > s
 [ Living Room                                            Score: 5  Moves: 36 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -281,10 +241,7 @@ sliding glass door leading to the porch.
 
 > w
 [ Dining Room                                            Score: 5  Moves: 37 ]
-You are in the dining room.  To one side is a large dining room
-table covered with a tablecloth.  EAST you will enter the living
-room.  To the NORTHWEST (NW) is the opening to the hall while to
-the SOUTHWEST (SW) is the kitchen.
+You are in the dining room.  To one side is a large dining room table covered with a tablecloth.  EAST you will enter the living room.  To the NORTHWEST (NW) is the opening to the hall while to the SOUTHWEST (SW) is the kitchen.
    A RED FIREPLACE, made of brick, is against one wall.
    Above the fireplace is a WOODEN MANTLE.
    In the middle of the table is a NAPKIN HOLDER.
@@ -292,17 +249,12 @@ the SOUTHWEST (SW) is the kitchen.
 
 > nw
 [ Hall                                                   Score: 5  Moves: 38 ]
-You are in the small hall.  To the NORTHEAST (NE) is the door
-to the kid's room.  To the NORTHWEST (NW) is the door to the
-back bedroom.  WEST is the kid's bathroom. EAST is the Dining
-Room.
+You are in the small hall.  To the NORTHEAST (NE) is the door to the kid's room.  To the NORTHWEST (NW) is the door to the back bedroom.  WEST is the kid's bathroom. EAST is the Dining Room.
    Along one wall is a LARGE CLOSET.
 
 > ne
 [ Kid's Room                                             Score: 5  Moves: 39 ]
-You are in Heather's room.  Heather and Alan the Bink sleep
-here. Where is he anyway?  You see your bed off to one side.
-The hall is SOUTH.
+You are in Heather's room.  Heather and Alan the Bink sleep here. Where is he anyway?  You see your bed off to one side. The hall is SOUTH.
    There is a WHITE DRESSER in the room.
    There a bunch of ORANGE CRATES nailed to one wall.
    There is a Purple Key here
@@ -335,10 +287,7 @@ man dressed in pure white emerges from the light.  The man has marks on his hand
 
 > s
 [ Hall                                                   Score: 6  Moves: 46 ]
-You are in the small hall.  To the NORTHEAST (NE) is the door
-to the kid's room.  To the NORTHWEST (NW) is the door to the
-back bedroom.  WEST is the kid's bathroom. EAST is the Dining
-Room.
+You are in the small hall.  To the NORTHEAST (NE) is the door to the kid's room.  To the NORTHWEST (NW) is the door to the back bedroom.  WEST is the kid's bathroom. EAST is the Dining Room.
    Along one wall is a LARGE CLOSET.
 
 > unlock closet with brown key
@@ -359,8 +308,7 @@ You pick up the striped egg.
 
 > w
 [ Bathroom                                               Score: 7  Moves: 51 ]
-You are in the kid's bathroom.  EAST is the
-hall.
+You are in the kid's bathroom.  EAST is the hall.
    There is a SHOWER STALL at one end of the room.
 
 > open stall
@@ -378,18 +326,12 @@ You pick up the indigo egg.
 
 > e
 [ Hall                                                   Score: 8  Moves: 55 ]
-You are in the small hall.  To the NORTHEAST (NE) is the door
-to the kid's room.  To the NORTHWEST (NW) is the door to the
-back bedroom.  WEST is the kid's bathroom. EAST is the Dining
-Room.
+You are in the small hall.  To the NORTHEAST (NE) is the door to the kid's room.  To the NORTHWEST (NW) is the door to the back bedroom.  WEST is the kid's bathroom. EAST is the Dining Room.
    Along one wall is a LARGE CLOSET.
 
 > e
 [ Dining Room                                            Score: 8  Moves: 56 ]
-You are in the dining room.  To one side is a large dining room
-table covered with a tablecloth.  EAST you will enter the living
-room.  To the NORTHWEST (NW) is the opening to the hall while to
-the SOUTHWEST (SW) is the kitchen.
+You are in the dining room.  To one side is a large dining room table covered with a tablecloth.  EAST you will enter the living room.  To the NORTHWEST (NW) is the opening to the hall while to the SOUTHWEST (SW) is the kitchen.
    A RED FIREPLACE, made of brick, is against one wall.
    Above the fireplace is a WOODEN MANTLE.
    In the middle of the table is a NAPKIN HOLDER.
@@ -509,10 +451,7 @@ This is the kitchen.  All the cabinet doors are open.  Pots and pans are spread 
 
 > e
 [ Dining Room                                           Score: 11  Moves: 79 ]
-You are in the dining room.  To one side is a large dining room
-table covered with a tablecloth.  EAST you will enter the living
-room.  To the NORTHWEST (NW) is the opening to the hall while to
-the SOUTHWEST (SW) is the kitchen.
+You are in the dining room.  To one side is a large dining room table covered with a tablecloth.  EAST you will enter the living room.  To the NORTHWEST (NW) is the opening to the hall while to the SOUTHWEST (SW) is the kitchen.
    A RED FIREPLACE, made of brick, is against one wall.
    Above the fireplace is a WOODEN MANTLE.
    In the middle of the table is a NAPKIN HOLDER.
@@ -520,11 +459,7 @@ the SOUTHWEST (SW) is the kitchen.
 
 > e
 [ Living Room                                           Score: 11  Moves: 80 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -532,10 +467,7 @@ sliding glass door leading to the porch.
 
 > n
 [ Parent's Bedroom                                      Score: 11  Moves: 81 ]
-This is your parents bed room.  To the SOUTH is the door to
-the living room.  Another door, to the WEST, leads to your
-parent's bathroom.  Along one wall is a dresser.  It is covered
-with books.
+This is your parents bed room.  To the SOUTH is the door to the living room.  Another door, to the WEST, leads to your parent's bathroom.  Along one wall is a dresser.  It is covered with books.
    In the middle of the room is a LARGE BED.
    There is a TELEVISION SET on the dresser
    Right next to you is the CLOSET DOOR.
@@ -543,8 +475,7 @@ with books.
 
 > w
 [ Bathroom                                              Score: 11  Moves: 82 ]
-This is your mother and father's bathroom.  On the EAST
-wall is the door to your parent's bedroom.
+This is your mother and father's bathroom.  On the EAST wall is the door to your parent's bedroom.
    There is a WASH BASIN here.
    Above the Wash Basin there is a LONG CABINET.
    At the end of the room is a glass SHOWER DOOR.
@@ -567,10 +498,7 @@ You Fill the Pot with water
 
 > e
 [ Parent's Bedroom                                      Score: 12  Moves: 87 ]
-This is your parents bed room.  To the SOUTH is the door to
-the living room.  Another door, to the WEST, leads to your
-parent's bathroom.  Along one wall is a dresser.  It is covered
-with books.
+This is your parents bed room.  To the SOUTH is the door to the living room.  Another door, to the WEST, leads to your parent's bathroom.  Along one wall is a dresser.  It is covered with books.
    In the middle of the room is a LARGE BED.
    There is a TELEVISION SET on the dresser
    Right next to you is the CLOSET DOOR.
@@ -578,11 +506,7 @@ with books.
 
 > s
 [ Living Room                                           Score: 12  Moves: 88 ]
-You are in the living room.  Against one wall there is a set of
-stereo speakers.  A room divider divides the living room from the
-dining room.  To the NORTH is the door to your parent's bedroom.
-If you go WEST you will be in the dining room.  EAST is the
-sliding glass door leading to the porch.
+You are in the living room.  Against one wall there is a set of stereo speakers.  A room divider divides the living room from the dining room.  To the NORTH is the door to your parent's bedroom. If you go WEST you will be in the dining room.  EAST is the sliding glass door leading to the porch.
    There are two WHITE COUCHES arranged around a coffee table.
    There is a new color TELEVISION SET sitting on the speakers.
    Also sitting on the speakers is a FISH TANK with tropical fish.
@@ -590,10 +514,7 @@ sliding glass door leading to the porch.
 
 > w
 [ Dining Room                                           Score: 12  Moves: 89 ]
-You are in the dining room.  To one side is a large dining room
-table covered with a tablecloth.  EAST you will enter the living
-room.  To the NORTHWEST (NW) is the opening to the hall while to
-the SOUTHWEST (SW) is the kitchen.
+You are in the dining room.  To one side is a large dining room table covered with a tablecloth.  EAST you will enter the living room.  To the NORTHWEST (NW) is the opening to the hall while to the SOUTHWEST (SW) is the kitchen.
    A RED FIREPLACE, made of brick, is against one wall.
    Above the fireplace is a WOODEN MANTLE.
    In the middle of the table is a NAPKIN HOLDER.

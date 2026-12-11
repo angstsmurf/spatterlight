@@ -27,9 +27,7 @@ You are in an octagonal room filled with hundreds of elves.  Each of the elves i
 
 > w
 [ Bunkhouse                                               Score: 0  Moves: 1 ]
-From the looks of this room, you are in the elves' bunkhouse.  There is a
-closet to the south, a few sets of bunk beds, an oak bureau, and the door to
-the workshop to the west.
+From the looks of this room, you are in the elves' bunkhouse.  There is a closet to the south, a few sets of bunk beds, an oak bureau, and the door to the workshop to the west.
    A large oak bureau sits against the wall.
       The top drawer is the one above the middle one. (in the bureau)
       The middle drawer is the one in the middle. (in the bureau)
@@ -53,8 +51,7 @@ The lantern is now on.
 
 > s
 [ Elves' Closet                                           Score: 0  Moves: 5 ]
-The closet is about 1 metre square.  Good thing you brought your nifty lantern.
-There's no other light in here.
+The closet is about 1 metre square.  Good thing you brought your nifty lantern. There's no other light in here.
    Your nice heavy parka is here.
       There is a pocket on the right side of the parka. (in the parka)
       And, strangly enough, a pocket on the left side also. (in the parka)
@@ -70,9 +67,7 @@ You put on the parka.
 
 > n
 [ Bunkhouse                                               Score: 0  Moves: 8 ]
-From the looks of this room, you are in the elves' bunkhouse.  There is a
-closet to the south, a few sets of bunk beds, an oak bureau, and the door to
-the workshop to the west.
+From the looks of this room, you are in the elves' bunkhouse.  There is a closet to the south, a few sets of bunk beds, an oak bureau, and the door to the workshop to the west.
    A large oak bureau sits against the wall.
       The top drawer is the one above the middle one. (in the bureau)
       The middle drawer is the one in the middle. (in the bureau)
@@ -187,11 +182,7 @@ You've stepped out onto a mass of hexagonal ice floes, each identical to the oth
 
 > n
 [ On an ice floe                                        Score: 40  Moves: 32 ]
-As you step to the next floe, the ice crumbles beneath your feet.  You barely
-are able to scramble across the widening gap.  The floe rocks unsteadily and
-creaks and moans under your weight.  You can't go back the way you came.  That
-last floe seems to have entirely broken up.  You make a mental note to lay off
-the figgy pudding next Christmas.
+As you step to the next floe, the ice crumbles beneath your feet.  You barely are able to scramble across the widening gap.  The floe rocks unsteadily and creaks and moans under your weight.  You can't go back the way you came.  That last floe seems to have entirely broken up.  You make a mental note to lay off the figgy pudding next Christmas.
    You see Percival Penguin.  He is all dressed up with no place to go.
 
 > se
@@ -216,14 +207,7 @@ You are on an ice floe.
 
 > nw
 [ In the ice crystal garden                             Score: 50  Moves: 37 ]
-In order to step onto this ice floe you have to duck under an archway of
-ice....... You have found yourself in a place that you have only seen in your
-imagination.  How many times have you dreamed of the Ice Caves?  The older
-elves used to sit around after a hard day of work and tell tales of these
-caves.  All that remains of a once perfect ice crystal flower garden is a
-single delicate poinsettia.  Some unknown force has destroyed all the other
-flowers, leaving a scattered array of broken stems and petals in it's wake.
-The lone poinsettia is encased in an orb of frost and jagged shards of ice.
+In order to step onto this ice floe you have to duck under an archway of ice....... You have found yourself in a place that you have only seen in your imagination.  How many times have you dreamed of the Ice Caves?  The older elves used to sit around after a hard day of work and tell tales of these caves.  All that remains of a once perfect ice crystal flower garden is a single delicate poinsettia.  Some unknown force has destroyed all the other flowers, leaving a scattered array of broken stems and petals in it's wake. The lone poinsettia is encased in an orb of frost and jagged shards of ice.
    There is an translucent orb here.
    You see Percival Penguin.  He is all dressed up with no place to go.
 
@@ -245,12 +229,7 @@ You are on an ice floe.
 
 > se
 [ In the great ice hall                                 Score: 60  Moves: 41 ]
-This ice floe has formed itself into a cave.  The front of the cavern emanates
-an eerie bluish glow which sparkles and glistens off the walls, gradually
-fading as your eyes look deeper and deeper into the furthest recesses.  You
-are in a great hall which was carved eons ago by the great Christmas elves.
-You sense great powers at work in the ice.  The source of all Christmas magic
-flows from within.
+This ice floe has formed itself into a cave.  The front of the cavern emanates an eerie bluish glow which sparkles and glistens off the walls, gradually fading as your eyes look deeper and deeper into the furthest recesses.  You are in a great hall which was carved eons ago by the great Christmas elves. You sense great powers at work in the ice.  The source of all Christmas magic flows from within.
    There is an old silk hat here.
 
 > get hat
@@ -285,9 +264,7 @@ You are standing at the foot of a small knoll at the edge of an enormous plain o
 [ Bunkhouse                                             Score: 60  Moves: 49 ]
 You are temporarily stunned by a flash of blinding light.
 
-From the looks of this room, you are in the elves' bunkhouse.  There is a
-closet to the south, a few sets of bunk beds, an oak bureau, and the door to
-the workshop to the west.
+From the looks of this room, you are in the elves' bunkhouse.  There is a closet to the south, a few sets of bunk beds, an oak bureau, and the door to the workshop to the west.
    A large oak bureau sits against the wall.
       The top drawer is the one above the middle one. (in the bureau)
       The middle drawer is the one in the middle. (in the bureau)
@@ -298,24 +275,12 @@ the workshop to the west.
 
 > w
 [ Santa's Workshop                                      Score: 60  Moves: 50 ]
-This is Santa's Workshop.  Not many people have laid their eyes on this room.
-All around you is a clutter of toys, in various stages of development and tools
-of all descriptions.  To the north there is a door.  Doors also lie to the
-south, east and west.  Work benches line all four walls.  Above each bench is a
-peg board full of hooks.  Tools hang from the hooks.  The tops of the benches
-are covered with an array of items, from scraps of building materials, the odd
-nail and screw, paint brushes, cans of paint some open and some closed to
-blueprints and plans of toys.  The floor is cluttered with toys.  These toys
-represent just about every stage of development possible.  In fact the clutter
-on the floor is so bad, that you have to kick a path in order to move about the
-room.
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
    There are toys here.  Enough for all the good boys and girls.
 
 > w
 [ In the two-sled garage                                Score: 60  Moves: 51 ]
-This appears to be a two-sled garage.  To the west is the double garage door
-which is securely locked and bolted from the outside.  To the east is the door
-to the Workshop.
+This appears to be a two-sled garage.  To the west is the double garage door which is securely locked and bolted from the outside.  To the east is the door to the Workshop.
    There is a square white box here.
 
 > get cooler
@@ -324,26 +289,12 @@ You pick up the styrofoam cooler.
 
 > e
 [ Santa's Workshop                                      Score: 60  Moves: 53 ]
-This is Santa's Workshop.  Not many people have laid their eyes on this room.
-All around you is a clutter of toys, in various stages of development and tools
-of all descriptions.  To the north there is a door.  Doors also lie to the
-south, east and west.  Work benches line all four walls.  Above each bench is a
-peg board full of hooks.  Tools hang from the hooks.  The tops of the benches
-are covered with an array of items, from scraps of building materials, the odd
-nail and screw, paint brushes, cans of paint some open and some closed to
-blueprints and plans of toys.  The floor is cluttered with toys.  These toys
-represent just about every stage of development possible.  In fact the clutter
-on the floor is so bad, that you have to kick a path in order to move about the
-room.
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
    There are toys here.  Enough for all the good boys and girls.
 
 > s
 [ Gift Wrapping Room                                    Score: 60  Moves: 54 ]
-Now this is a room that most people would give their eye teeth to own,
-especially during the Christmas Season.  It's a gift wrapping room.  Can you
-just imagine a never ending supply of scotch tape.  By the looks of the rolls
-of tape here, you would never run out.  The table here is laden with an
-assortment of paraphernalia used to wrap gifts.
+Now this is a room that most people would give their eye teeth to own, especially during the Christmas Season.  It's a gift wrapping room.  Can you just imagine a never ending supply of scotch tape.  By the looks of the rolls of tape here, you would never run out.  The table here is laden with an assortment of paraphernalia used to wrap gifts.
    There is a hugh table in the middle of the room.
    There are some tacky plastic poinsettias here. ( on the table )
    There are some Christmas cards and labels here.
@@ -354,17 +305,7 @@ You pick up the plastic poinsettia.
 
 > n
 [ Santa's Workshop                                      Score: 60  Moves: 56 ]
-This is Santa's Workshop.  Not many people have laid their eyes on this room.
-All around you is a clutter of toys, in various stages of development and tools
-of all descriptions.  To the north there is a door.  Doors also lie to the
-south, east and west.  Work benches line all four walls.  Above each bench is a
-peg board full of hooks.  Tools hang from the hooks.  The tops of the benches
-are covered with an array of items, from scraps of building materials, the odd
-nail and screw, paint brushes, cans of paint some open and some closed to
-blueprints and plans of toys.  The floor is cluttered with toys.  These toys
-represent just about every stage of development possible.  In fact the clutter
-on the floor is so bad, that you have to kick a path in order to move about the
-room.
+This is Santa's Workshop.  Not many people have laid their eyes on this room. All around you is a clutter of toys, in various stages of development and tools of all descriptions.  To the north there is a door.  Doors also lie to the south, east and west.  Work benches line all four walls.  Above each bench is a peg board full of hooks.  Tools hang from the hooks.  The tops of the benches are covered with an array of items, from scraps of building materials, the odd nail and screw, paint brushes, cans of paint some open and some closed to blueprints and plans of toys.  The floor is cluttered with toys.  These toys represent just about every stage of development possible.  In fact the clutter on the floor is so bad, that you have to kick a path in order to move about the room.
    There are toys here.  Enough for all the good boys and girls.
 
 > n
@@ -451,10 +392,7 @@ You are outside, south of the Workshop, standing on a path made of soapstone.
 
 > s
 [ Outside Santa's cottage                              Score: 115  Moves: 77 ]
-The sight of the cottage warms your heart.  It looks positively, absolutely
-edible.  The door is delicately decorated with swirling patterns of icing and
-those little candies that look and taste like ball bearings.  Oddly, the front
-door is open.
+The sight of the cottage warms your heart.  It looks positively, absolutely edible.  The door is delicately decorated with swirling patterns of icing and those little candies that look and taste like ball bearings.  Oddly, the front door is open.
    The official North Pole weather thermometer is here.
 
 > get thermometer
@@ -463,11 +401,7 @@ You pick up the weather thermometer.
 
 > s
 [ In Santa's chaotic cottage                           Score: 115  Moves: 79 ]
-Wow, talk about chaos!  Santa Claus is here rushing around trying to get ready
-for the big trip tonight.  You would think that with a whole year to get ready
-and with all the practice he's had that he'd be leisurely sitting by the fire
-with his feet up, collecting his thoughts before he heads out.  Not so.
-Everything is in a state of uproar and the weather isn't helping any either.
+Wow, talk about chaos!  Santa Claus is here rushing around trying to get ready for the big trip tonight.  You would think that with a whole year to get ready and with all the practice he's had that he'd be leisurely sitting by the fire with his feet up, collecting his thoughts before he heads out.  Not so. Everything is in a state of uproar and the weather isn't helping any either.
    Santa's blender is here.
    Santa is trying to decide between his usual red suit or a rain slicker.
 
@@ -549,8 +483,7 @@ There is a blinding flash of light and a puff of greasy black smoke (no adventur
 
 > ne
 [ In the reindeer corral                               Score: 200  Moves: 98 ]
-Whew!  If you thought it smelled bad in the barn...  By the smell of things,
-there's been a large herd of reindeer here recently.  Very recently!!!
+Whew!  If you thought it smelled bad in the barn...  By the smell of things, there's been a large herd of reindeer here recently.  Very recently!!!
    Rudolph the red nosed reindeer is here.
 
 > give juice to reindeer

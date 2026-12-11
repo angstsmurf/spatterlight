@@ -185,8 +185,7 @@ The parrot flies along behind you.
 You climb up the path to the top of the hill.
 
 Top of Hill
-You are on the top of small hill.  Below you is Pirate's Island.  A path
-leads down.
+You are on the top of small hill.  Below you is Pirate's Island.  A path leads down.
    There is a rock wall with a narrow crack in it.
 
 > go crack
@@ -228,8 +227,7 @@ The parrot flies along behind you.
 check the chest!"
 
 Large Cavern
-You are in a large cavern.  There is a narrow crack with day-light shining
-through it.
+You are in a large cavern.  There is a narrow crack with day-light shining through it.
    There is a walk-in tool shed to the south.  Its door is open.
    You see a large pile of sails here.
    You see a some precut lumber here.
@@ -241,8 +239,7 @@ The parrot flies along behind you.
 You just manage to squeeze through the crack to the other side.
 
 Top of Hill
-You are on the top of small hill.  Below you is Pirate's Island.  A path
-leads down.
+You are on the top of small hill.  Below you is Pirate's Island.  A path leads down.
    There is a rock wall with a narrow crack in it.
 
 > extinguish torch
@@ -608,8 +605,7 @@ The parrot flies along behind you.
 the tide is changing, matey."
 
 Large Cavern
-You are in a large cavern.  There is a narrow crack with day-light shining
-through it.
+You are in a large cavern.  There is a narrow crack with day-light shining through it.
    There is a walk-in tool shed to the south.  Its door is open.
    You see a large pile of sails here.
    You see a some precut lumber here.
@@ -631,8 +627,7 @@ You are now carrying the large shovel.
 The parrot flies along behind you.
 
 Large Cavern
-You are in a large cavern.  There is a narrow crack with day-light shining
-through it.
+You are in a large cavern.  There is a narrow crack with day-light shining through it.
    There is a walk-in tool shed to the south.  Its door is open.
    You see a large pile of sails here.
    You see a some precut lumber here.
@@ -998,8 +993,7 @@ The parrot flies along behind you.
 You row your dinghy to the island.
 
 On Beach
-You are on the beach at treasure island.  Your ship is anchored off-shore.
-There is a graveyard to the south.
+You are on the beach at treasure island.  Your ship is anchored off-shore. There is a graveyard to the south.
    There is a mean and wicked-looking pirate here.
    Your dinghy is on the beach.  Half in and half out of the water.
 
@@ -1012,8 +1006,7 @@ You dig up a bottle of rum.
 The pirate grabs the rum and scuttles off chortling.
 
 On Beach
-You are on the beach at treasure island.  Your ship is anchored off-shore.
-There is a graveyard to the south.
+You are on the beach at treasure island.  Your ship is anchored off-shore. There is a graveyard to the south.
    You see a small green parrot flying madly about.
    Your dinghy is on the beach.  Half in and half out of the water.
 
@@ -1104,8 +1097,7 @@ The pirate says - 'Aye matey, we be casting off soon."  He then runs away. Just 
 The parrot flies along behind you.
 
 On Beach
-You are on the beach at treasure island.  Your ship is anchored off-shore.
-There is a graveyard to the south.
+You are on the beach at treasure island.  Your ship is anchored off-shore. There is a graveyard to the south.
    Your dinghy is on the beach.  Half in and half out of the water.
 
 > go dinghy

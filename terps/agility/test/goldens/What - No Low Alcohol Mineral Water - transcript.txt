@@ -33,8 +33,7 @@ For a full game plot see the end of the instructions.
 [Press any key...]
 
 [ Nest.                                                   Score: 0  Moves: 0 ]
-The nest is made from bird guano and large branches, the large branches are
-interlaced with smaller ones, the nest is perfect in almost every way.
+The nest is made from bird guano and large branches, the large branches are interlaced with smaller ones, the nest is perfect in almost every way.
    There is a small twig sticking out of the nest here.
 
 > pull twig
@@ -49,9 +48,7 @@ The crossroads at which your are standing is at the top of a large cliff, it lea
 
 > n
 [ Crossroad.                                             Score: 40  Moves: 3 ]
- The crossroad has three turnings, northwest, south and northeast. You cannot
-see what lies to the northeast or northwest but can see a crossroads to the
-south. The seems to be getting constantly thicker.
+The crossroad has three turnings, northwest, south and northeast. You cannot see what lies to the northeast or northwest but can see a crossroads to the south. The seems to be getting constantly thicker.
    A sign has been driven into the road here.
 
 > nw
@@ -60,21 +57,14 @@ You are standing outside the cottage which is to the west. A path leads from whe
 
 > w
 [ Inside Shack.                                          Score: 40  Moves: 5 ]
- The shack is quite small, there is some sort of small attachment to the
-outside of the shack, you can see an object glowing inside it but you cannot
-get in. Shelves line the walls of the shack, each shelf containing something
-different. One shelf is full of books, another has jars on it. There are some
-truly amazing things here. You feel like taking some of the more fanciful
-things but that would be immoral, wouldn't it?
+The shack is quite small, there is some sort of small attachment to the outside of the shack, you can see an object glowing inside it but you cannot get in. Shelves line the walls of the shack, each shelf containing something different. One shelf is full of books, another has jars on it. There are some truly amazing things here. You feel like taking some of the more fanciful things but that would be immoral, wouldn't it?
    There is a glass jar here.
 
 > open jar
 [ Inside Attachment to Shack.                           Score: 733  Moves: 6 ]
 An opening has appeared in the wall which blocked your way to the attachment, you walk through the small hole into the other small room.
 
- The small attachment is only large enough to squat-down in, a small table is
-in the left-most corner. There is an opening to the east leading back into the
-shack. You start to feel claustrophobic and want to SHOUT.
+The small attachment is only large enough to squat-down in, a small table is in the left-most corner. There is an opening to the east leading back into the shack. You start to feel claustrophobic and want to SHOUT.
    There is a gray stone here.
 
 > get gray stone
@@ -83,12 +73,7 @@ You pick up the gray stone.
 
 > e
 [ Inside Shack.                                         Score: 733  Moves: 8 ]
- The shack is quite small, there is some sort of small attachment to the
-outside of the shack, you can see an object glowing inside it but you cannot
-get in. Shelves line the walls of the shack, each shelf containing something
-different. One shelf is full of books, another has jars on it. There are some
-truly amazing things here. You feel like taking some of the more fanciful
-things but that would be immoral, wouldn't it?
+The shack is quite small, there is some sort of small attachment to the outside of the shack, you can see an object glowing inside it but you cannot get in. Shelves line the walls of the shack, each shelf containing something different. One shelf is full of books, another has jars on it. There are some truly amazing things here. You feel like taking some of the more fanciful things but that would be immoral, wouldn't it?
    There is a glass jar here.
 
 > e
@@ -103,9 +88,7 @@ You are standing outside the cottage which is to the west. A path leads from whe
 
 > se
 [ Crossroad.                                           Score: 733  Moves: 11 ]
- The crossroad has three turnings, northwest, south and northeast. You cannot
-see what lies to the northeast or northwest but can see a crossroads to the
-south. The seems to be getting constantly thicker.
+The crossroad has three turnings, northwest, south and northeast. You cannot see what lies to the northeast or northwest but can see a crossroads to the south. The seems to be getting constantly thicker.
    A sign has been driven into the road here.
 
 > s
@@ -120,9 +103,7 @@ The church has recently been white-washed and looks spanking new. The church doo
 [ Inside Church.                                       Score: 733  Moves: 14 ]
 You kneel down and start to pray to God, there is a blinding flash of light and the doors of the church open themselves, you stand-up and walk into the church.
 
- The church is beutiful, there are two isles of seats, one to your left and
-one to your right, at the end of them is a small pew where the rector does his
-sermons.
+The church is beutiful, there are two isles of seats, one to your left and one to your right, at the end of them is a small pew where the rector does his sermons.
    There is a dog biscuit here.
 
 > get biscuit
@@ -143,8 +124,7 @@ The mountain looms overhead, it casts a shadow on you and just about everything 
 
 > se
 [ V in Path.                                           Score: 733  Moves: 19 ]
- The V in the path leads to a mountain to the northwest and a forest to the
-northeast, it also goes to the south.
+The V in the path leads to a mountain to the northwest and a forest to the northeast, it also goes to the south.
    An evil little elf blocks your way, you can't get past it.
 
 > give biscuit to elf
@@ -178,9 +158,7 @@ The shack is quite large in size but seems crowded as there are lots of people k
 
 > n
 [ In front of Throne.                                  Score: 970  Moves: 27 ]
- The throne is decorated with gold, silver and precious jewels of all kinds. A
-tall thin slender man is sitting on it with great pride, you wave to him, he
-looks at you in a strange sort of way and reluctantly waves back.
+The throne is decorated with gold, silver and precious jewels of all kinds. A tall thin slender man is sitting on it with great pride, you wave to him, he looks at you in a strange sort of way and reluctantly waves back.
    The king is sitting on his throne.
 
 > give can to king
@@ -209,8 +187,7 @@ You're leaning against the east side of a wooden gate which is the only boundary
 
 > sw
 [ V in Path.                                          Score: 1009  Moves: 34 ]
- The V in the path leads to a mountain to the northwest and a forest to the
-northeast, it also goes to the south.
+The V in the path leads to a mountain to the northwest and a forest to the northeast, it also goes to the south.
    There is a forest rangers map here.
 
 > s
@@ -221,11 +198,7 @@ You are standing at a crossroads, the path goes west to a forest, north to a V i
 [ Cell.                                               Score: 1009  Moves: 36 ]
 You walk to the east, everything goes blurry, you find yourself floating in space, an object hits you from behind, you black-out for a while. When you wake-up you see that you're in a strange room.
 
- You're standing in a damp cell, there is ooze dripping from the ceiling onto
-the floor all around you. The stench is almost unbearable, as a matter of
-fact it smells rather like linx MUSK, you stomach begins to churn as the foul
-air begins to fill-up you stomach. The only exit is through a door to the
-north.
+You're standing in a damp cell, there is ooze dripping from the ceiling onto the floor all around you. The stench is almost unbearable, as a matter of fact it smells rather like linx MUSK, you stomach begins to churn as the foul air begins to fill-up you stomach. The only exit is through a door to the north.
    There's a sink plug here.
    There is a male prisoner lying on the ground injured.
 
@@ -235,13 +208,7 @@ You pick up the sink plug.
 
 > n
 [ Wash-Room.                                          Score: 1009  Moves: 38 ]
- The door from which you came has now shut tight and you can't get back
-through it. This seems to be a wash-room of some sort, perhaps it was were the
-poor devils that dwelled in the cell washed, they must definitely have needed
-it after sitting in there for any great length of time. A bath abides in the
-left most corner of the room, beside it is a small shower unit, the gunge
-which you unfortunately encountered in the cell is lying on the floor all
-about this room, it has even managed to get into the bath and shower.
+The door from which you came has now shut tight and you can't get back through it. This seems to be a wash-room of some sort, perhaps it was were the poor devils that dwelled in the cell washed, they must definitely have needed it after sitting in there for any great length of time. A bath abides in the left most corner of the room, beside it is a small shower unit, the gunge which you unfortunately encountered in the cell is lying on the floor all about this room, it has even managed to get into the bath and shower.
    There is a marble sink leaning against the east wall here.
    There are two metal taps on the sink.
 
@@ -252,8 +219,7 @@ about this room, it has even managed to get into the bath and shower.
 [ Middle of Corridor.                                 Score: 2432  Moves: 40 ]
 The sink starts to fill-up with water, after a few minutes the level of the water is around your neck, as the level of the water rises you are lifted closer and closer towards the ceiling, the water eventually pushes you through a hole in the ceiling, you find yourself in another room.
 
- You're standing in the middle of a long and melancholy looking corridor. It
-extends off to the east and also to the west.
+You're standing in the middle of a long and melancholy looking corridor. It extends off to the east and also to the west.
    There is an oil lamp here.
 
 > get lamp
@@ -266,9 +232,7 @@ You walk along the corridor, you footsteps echo along the vast abyss of darkness
 
 > e
 [ East end of Corridor.                               Score: 2432  Moves: 43 ]
- There is a flight of stairs here leading up to a small room, torches light
-the way up to it, it looks quite inviting and warm, it definitely makes a
-change from the usual around these parts.
+There is a flight of stairs here leading up to a small room, torches light the way up to it, it looks quite inviting and warm, it definitely makes a change from the usual around these parts.
    There is a petrolium can here.
 
 > get petrolium can
@@ -297,11 +261,7 @@ The tower has no prominent features, it looks quite bland really! The roof thank
 
 > enter
 [ Window Ledge.                                       Score: 2432  Moves: 50 ]
- You're standing on the ledge of the window now, it's quite a thrilling
-experience as one false move and you'd be sent flying over the edge on the
-rocks below. Aaaaaaahhhhh, excitement, there's nothing like it for the heart.
-There are only two places to go, one, you could enter the window, or two you
-could kill yourself.
+You're standing on the ledge of the window now, it's quite a thrilling experience as one false move and you'd be sent flying over the edge on the rocks below. Aaaaaaahhhhh, excitement, there's nothing like it for the heart. There are only two places to go, one, you could enter the window, or two you could kill yourself.
    There's a small red stone here.
 
 > get red stone
@@ -316,8 +276,7 @@ You are standing at a crossroads, the path goes west to a forest, north to a V i
 
 > n
 [ V in Path.                                          Score: 2581  Moves: 53 ]
- The V in the path leads to a mountain to the northwest and a forest to the
-northeast, it also goes to the south.
+The V in the path leads to a mountain to the northwest and a forest to the northeast, it also goes to the south.
    There is a forest rangers map here.
 
 > ne
@@ -334,8 +293,7 @@ The forest trail goes west and southeast from here. Large trees line either side
 
 > se
 [ Trail Junction.                                     Score: 2581  Moves: 57 ]
- Three trails meet here, one from the north, one from the east and another
-from the northwest. Under your feet are a few scattered leaves and branches.
+Three trails meet here, one from the north, one from the east and another from the northwest. Under your feet are a few scattered leaves and branches.
    There is a metal sign hammered into the ground here.
 
 > light lamp
@@ -370,10 +328,7 @@ You're standing on the steps which lead-up to the great entrance hall of the man
 
 > n
 [ West end of Entrance Hall.                          Score: 2626  Moves: 65 ]
- This is the immensly oversized west-end of the entrance hall to the mansion.
-Large suits of armour which have been heavily laden with weapons line the
-walls to the north, the only break in which is for the door to the library.
-The mansion exit is to the south.
+This is the immensly oversized west-end of the entrance hall to the mansion. Large suits of armour which have been heavily laden with weapons line the walls to the north, the only break in which is for the door to the library. The mansion exit is to the south.
    The door to the bedroom lies to the west, it's closed.
 
 > open bedroom door
@@ -384,9 +339,7 @@ You have opened the door.
 [ Beutiful Bedroom.                                   Score: 2626  Moves: 67 ]
 You walk through the door into the next room.
 
- The bedroom is heavily decorated with gold and silver trimmings, the one
-thing which seems strange about this room is the bed in the centre of it. The
-bed unlike the rest of the room is plain and undecorated.
+The bedroom is heavily decorated with gold and silver trimmings, the one thing which seems strange about this room is the bed in the centre of it. The bed unlike the rest of the room is plain and undecorated.
    There is a fireplace to the west, pity is isn't lit.
    There is an ice block here.
 
@@ -399,18 +352,12 @@ The torch slips from your hand into the fire, the petrolium can catches fire. Th
 
 > e
 [ West end of Entrance Hall.                          Score: 3069  Moves: 70 ]
- This is the immensly oversized west-end of the entrance hall to the mansion.
-Large suits of armour which have been heavily laden with weapons line the
-walls to the north, the only break in which is for the door to the library.
-The mansion exit is to the south.
+This is the immensly oversized west-end of the entrance hall to the mansion. Large suits of armour which have been heavily laden with weapons line the walls to the north, the only break in which is for the door to the library. The mansion exit is to the south.
    The door to the bedroom lies to the west, it's closed.
 
 > n
 [ Library.                                            Score: 3069  Moves: 71 ]
- The library walls are covered in shelves which are full to the brim with
-books of every type. Along the many books are those about physics,
-chemistry, biology and stone collecting. There are two open doors here, one
-leads to the south to the entrance hall and the other east to the dining-room.
+The library walls are covered in shelves which are full to the brim with books of every type. Along the many books are those about physics, chemistry, biology and stone collecting. There are two open doors here, one leads to the south to the entrance hall and the other east to the dining-room.
    The door to the bedroom is to your west. It is closed.
    There is a book about stones here.
 
@@ -418,10 +365,7 @@ leads to the south to the entrance hall and the other east to the dining-room.
 [ Study.                                              Score: 3069  Moves: 72 ]
 You pull the book from its shelf, a secret panel opens, you are just the right size to crawl through it, you do so and find yourself in another room.
 
- The study is a small dark room for which the only light is that which comes
-from a small paraffin lamp burning in a corner, an oak desk takes-up most of
-the little room, the space which is left has just about been taken-up by a
-large arm-chair. The entrance from which you came is to the south.
+The study is a small dark room for which the only light is that which comes from a small paraffin lamp burning in a corner, an oak desk takes-up most of the little room, the space which is left has just about been taken-up by a large arm-chair. The entrance from which you came is to the south.
    There is a can opener here.
 
 > get opener
@@ -430,10 +374,7 @@ You pick up the can opener.
 
 > s
 [ Library.                                            Score: 3069  Moves: 74 ]
- The library walls are covered in shelves which are full to the brim with
-books of every type. Along the many books are those about physics,
-chemistry, biology and stone collecting. There are two open doors here, one
-leads to the south to the entrance hall and the other east to the dining-room.
+The library walls are covered in shelves which are full to the brim with books of every type. Along the many books are those about physics, chemistry, biology and stone collecting. There are two open doors here, one leads to the south to the entrance hall and the other east to the dining-room.
    The door to the bedroom is to your west. It is closed.
    There is a book about stones here.
 
@@ -443,10 +384,7 @@ A large table runs along from one side of the room to the other here. Every so o
 
 > e
 [ Kitchen.                                            Score: 3069  Moves: 76 ]
- The kitchen is just a white-washed room with a bench nailed against one wall,
-on the bench is a hole with a basin placed in it, this must be the kitchen
-sink. Three doors are here, one to the west, another to the south and yet
-another to the east.
+The kitchen is just a white-washed room with a bench nailed against one wall, on the bench is a hole with a basin placed in it, this must be the kitchen sink. Three doors are here, one to the west, another to the south and yet another to the east.
    The door to the store is to the east.
 
 > open store door
@@ -457,9 +395,7 @@ You have opened the door.
 [ Store.                                              Score: 3069  Moves: 78 ]
 You walk through the door and into the store.
 
- The store has three shelves all of which are filled with food of some sort.
-There are bottles of wine of the top shelve hidden behind some fruits. The
-door to the kitchen is to the north.
+The store has three shelves all of which are filled with food of some sort. There are bottles of wine of the top shelve hidden behind some fruits. The door to the kitchen is to the north.
    There is a paper bag here.
 
 > open bag
@@ -488,10 +424,7 @@ You pick up the black stone.
 
 > w
 [ Kitchen.                                            Score: 3116  Moves: 84 ]
- The kitchen is just a white-washed room with a bench nailed against one wall,
-on the bench is a hole with a basin placed in it, this must be the kitchen
-sink. Three doors are here, one to the west, another to the south and yet
-another to the east.
+The kitchen is just a white-washed room with a bench nailed against one wall, on the bench is a hole with a basin placed in it, this must be the kitchen sink. Three doors are here, one to the west, another to the south and yet another to the east.
    The door to the store is to the east.
 
 > w
@@ -500,19 +433,13 @@ A large table runs along from one side of the room to the other here. Every so o
 
 > w
 [ Library.                                            Score: 3116  Moves: 86 ]
- The library walls are covered in shelves which are full to the brim with
-books of every type. Along the many books are those about physics,
-chemistry, biology and stone collecting. There are two open doors here, one
-leads to the south to the entrance hall and the other east to the dining-room.
+The library walls are covered in shelves which are full to the brim with books of every type. Along the many books are those about physics, chemistry, biology and stone collecting. There are two open doors here, one leads to the south to the entrance hall and the other east to the dining-room.
    The door to the bedroom is to your west. It is closed.
    There is a book about stones here.
 
 > s
 [ West end of Entrance Hall.                          Score: 3116  Moves: 87 ]
- This is the immensly oversized west-end of the entrance hall to the mansion.
-Large suits of armour which have been heavily laden with weapons line the
-walls to the north, the only break in which is for the door to the library.
-The mansion exit is to the south.
+This is the immensly oversized west-end of the entrance hall to the mansion. Large suits of armour which have been heavily laden with weapons line the walls to the north, the only break in which is for the door to the library. The mansion exit is to the south.
    The door to the bedroom lies to the west, it's closed.
 
 > s
@@ -541,8 +468,7 @@ The tunnel is quite dark, the moistness of the air is instantly felt as your lun
 
 > u
 [ Trail Junction.                                     Score: 3116  Moves: 94 ]
- Three trails meet here, one from the north, one from the east and another
-from the northwest. Under your feet are a few scattered leaves and branches.
+Three trails meet here, one from the north, one from the east and another from the northwest. Under your feet are a few scattered leaves and branches.
    There is a metal sign hammered into the ground here.
 
 > nw
@@ -559,8 +485,7 @@ You're leaning against the east side of a wooden gate which is the only boundary
 
 > sw
 [ V in Path.                                          Score: 3116  Moves: 98 ]
- The V in the path leads to a mountain to the northwest and a forest to the
-northeast, it also goes to the south.
+The V in the path leads to a mountain to the northwest and a forest to the northeast, it also goes to the south.
    There is a forest rangers map here.
 
 > s
@@ -614,13 +539,7 @@ The inside of the tower is bland and boring, you have a feeling of death and des
 
 > u
 [ Second Floor of Tower.                             Score: 3195  Moves: 110 ]
- The roof of the tower has been damaged quite badly here but seems to keep
-out what rain there is on this desolate planet. Tiles are scattered about the
-floor, there are only three exits, down, a shut door to your west and if
-you're a mascacist, out the window where you would definitely plunge to your
-death on the jagged rocks below, that's if you don't have wings of course.
-Strangly enough there is a plug on one of the walls. Through the door you can
-hear laughter and people joking, it must be the bar from which you came.
+The roof of the tower has been damaged quite badly here but seems to keep out what rain there is on this desolate planet. Tiles are scattered about the floor, there are only three exits, down, a shut door to your west and if you're a mascacist, out the window where you would definitely plunge to your death on the jagged rocks below, that's if you don't have wings of course. Strangly enough there is a plug on one of the walls. Through the door you can hear laughter and people joking, it must be the bar from which you came.
    There is a large machine placed against the eastern wall.
 
 > throw spell at stones
@@ -631,10 +550,7 @@ The stones start to glow and in a blinding flash of light are merged together in
 [ Octagonal Room.                                    Score: 4398  Moves: 112 ]
 As you place the chip in the machine a small hole starts to develop in the floor, the hole gets bigger and bigger until it's big enough for you to fit through it, amazingly enough you do, you fall through the floor and land in another room.
 
- The room is plane, boring and quite depressing overall really. There is a
-large hole in the roof and the floor, a ladder runs directly through both
-therefore creating an exit both up and down, there is one door on each of the
-eight walls. Each od the doors are open.
+The room is plane, boring and quite depressing overall really. There is a large hole in the roof and the floor, a ladder runs directly through both therefore creating an exit both up and down, there is one door on each of the eight walls. Each od the doors are open.
    There is a leather chair placed near the hole here.
 
 > 

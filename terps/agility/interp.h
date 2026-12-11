@@ -524,12 +524,17 @@ int musiccmd(int cmd,int song); /* an agt_music_cmd */
 /* --------------------------------------------------------------------	*/
 /* init_interface() (in os_?????.c) is responsible for initializing these */
 extern rbool par_fill_on, center_on;
-rbool take_list_line(void); /* (object.c) Whether the line being ended is
-			       one entry of an object list, which the front
-			       end may keep on its own line. print_obj()
-			       marks the line; this reads and clears the
-			       mark, so call it once as each line ends
-			       (os_glk_buffer.c). */
+int take_list_line(void); /* (object.c) Whether the line being ended
+			     belongs to an entry of an object list:
+			     LIST_ENTRY_START for an entry's first line,
+			     which the front end may keep on a line of its
+			     own, LIST_ENTRY_MORE for the rest of a wrapped
+			     entry, 0 for a line outside any list.
+			     print_obj() marks the lines; this reads and
+			     clears the mark, so call it once as each line
+			     ends (os_glk_buffer.c). */
+#define LIST_ENTRY_START 1
+#define LIST_ENTRY_MORE 2
 extern rbool textbold;  /* Is the text currently bold? */
 
 void wait_return(void);

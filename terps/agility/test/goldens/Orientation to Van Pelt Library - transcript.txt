@@ -42,15 +42,12 @@ JScheinman, Lawrence.
 [Press any key...]
 
 [ Main Entrance                                           Score: 0  Moves: 0 ]
-You are at the top of the steps which lead to the Main Entrance of the Van
-Pelt Library.  In front of you is a glass door.
+You are at the top of the steps which lead to the Main Entrance of the Van Pelt Library.  In front of you is a glass door.
    There is a large notice on the door.
 
 > in
 [ Security                                               Score: 10  Moves: 1 ]
-You are in a small area between the Library Entrance and the Main Lobby.  You
-may exit the library through a glass door.  If you want to enter the Main
-Lobby you will have to show your ID to the security guard.
+You are in a small area between the Library Entrance and the Main Lobby.  You may exit the library through a glass door.  If you want to enter the Main Lobby you will have to show your ID to the security guard.
    Your Penn ID is in your hip pocket.
 
 > get id
@@ -61,10 +58,7 @@ You pick up the penn id.
 [ Lobby                                                  Score: 20  Moves: 3 ]
 The security guard looks up at you and then looks at your ID.  He waves you through.
 
-You are in the Main Lobby of Van Pelt library.  An opening leads west to a
-lounge and the lobby continues to the east.  If you go north you will be
-standing outside the elevators.  You may exit the library through a door to
-the south.  A security guard is on duty at the door checking people's bags.
+You are in the Main Lobby of Van Pelt library.  An opening leads west to a lounge and the lobby continues to the east.  If you go north you will be standing outside the elevators.  You may exit the library through a door to the south.  A security guard is on duty at the door checking people's bags.
    There is a leaflet here.
    You are carrying a book bag containing pens and paper.
 
@@ -110,11 +104,7 @@ You are in a darkened picture gallery.  Old prints and paintings of the Universi
 
 > w
 [ Lea Library                                           Score: 30  Moves: 14 ]
-This room is a dark, wood panelled library.  The shelves contain ancient books
-and manuscripts on ghosts, magic, and witchcraft.  In the center of the room
-there is a white marble bust of Henry Charles Lea, the nineteenth century
-historian for whom the room is named.  The only exit from this room is the
-door through which you entered.
+This room is a dark, wood panelled library.  The shelves contain ancient books and manuscripts on ghosts, magic, and witchcraft.  In the center of the room there is a white marble bust of Henry Charles Lea, the nineteenth century historian for whom the room is named.  The only exit from this room is the door through which you entered.
    There is a jeweled crucifix on the wall here.
    The ghost of Henry Charles Lea haunts this room.
 

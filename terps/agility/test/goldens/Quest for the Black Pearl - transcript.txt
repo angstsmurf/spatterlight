@@ -46,10 +46,7 @@ As you watch the helicopter rise above the tropical growth, you wonder about the
 e
 
 [ Clearing in the Jungle                                  Score: 0  Moves: 0 ]
-You are standing in a large clearing in the midst of a tropical jungle.
-The undergrowth is very thick, and no trails are obvious.  While you
-would expect the jungle to be noisy, it is eerily quiet, except for a soft
-roaring sound coming from the south.
+You are standing in a large clearing in the midst of a tropical jungle. The undergrowth is very thick, and no trails are obvious.  While you would expect the jungle to be noisy, it is eerily quiet, except for a soft roaring sound coming from the south.
    There is a faded sign off to the right.
    There is a yellow tube here.
 
@@ -69,9 +66,7 @@ You are standing on a beach composed of small rocks.  The ocean stretches out in
 
 > s
 [ Sand Castle                                             Score: 0  Moves: 4 ]
-You are standing inside the largest sand castle you have ever seen.  The
-small area in which you are standing has been hollowed out, but most of the
-castle is solid sand.  This is truly an amazing piece of work!
+You are standing inside the largest sand castle you have ever seen.  The small area in which you are standing has been hollowed out, but most of the castle is solid sand.  This is truly an amazing piece of work!
    There is a brightly colored plastic pail here.
 
 > get pail
@@ -121,30 +116,19 @@ Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrecti
 [ Clearing in the Jungle                                Score: 15  Moves: 10 ]
 You emerge coughing from a cloud of dark green smoke.
 
-You are standing in a large clearing in the midst of a tropical jungle.
-The undergrowth is very thick, and no trails are obvious.  While you
-would expect the jungle to be noisy, it is eerily quiet, except for a soft
-roaring sound coming from the south.
+You are standing in a large clearing in the midst of a tropical jungle. The undergrowth is very thick, and no trails are obvious.  While you would expect the jungle to be noisy, it is eerily quiet, except for a soft roaring sound coming from the south.
    There is a faded sign off to the right.
 
 > s
 [ Rock Outcroppings                                     Score: 15  Moves: 11 ]
-You are moving through the jungle growth.  Outcroppings of rock have
-appeared on either side of you.  To the south, the growth gives way to more
-rocks in what appears to be a small grotto.  The jungle leads back to the
-north.
+You are moving through the jungle growth.  Outcroppings of rock have appeared on either side of you.  To the south, the growth gives way to more rocks in what appears to be a small grotto.  The jungle leads back to the north.
    There is a colorful parrot sitting up here, watching you.
 
 > s
 [ Grotto                                                Score: 15  Moves: 12 ]
 Squaaak!  Evacuate!  Evacuate!  I've lost my damn card!  Evacuate!
 
-You are standing in a small grotto.  The air here is damp, but full of
-exotic jungle scents.  To the east, a waterfall pours over a rock formation
-and into a pool directly in front of you.  The pool is surrounded by rock
-formations and lovely flowers.  The rocks are too sharp to walk on except
-for the flat area where you are standing.  There is a barely visible trail
-through the rocks to the north.
+You are standing in a small grotto.  The air here is damp, but full of exotic jungle scents.  To the east, a waterfall pours over a rock formation and into a pool directly in front of you.  The pool is surrounded by rock formations and lovely flowers.  The rocks are too sharp to walk on except for the flat area where you are standing.  There is a barely visible trail through the rocks to the north.
    There is a colorful parrot sitting up here, watching you.
 
 > enter pool
@@ -153,21 +137,14 @@ Squaaak!  Evacuate!  Evacuate!  I've lost my damn card!  Evacuate!
 
 You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
 
-You are swimming on the surface of a small pool of water.  Rocks surround
-the pool on all sides, but you could probably climb out on the northern
-edge.  To the east, a waterfall cascades over a rock outcropping into the
-pool.  The water in the pool is clear, and does not seem too deep.  The
-turbulence created by the waterfall makes it difficult to see the sandy
-bottom of the pool while swimming on the surface.
+You are swimming on the surface of a small pool of water.  Rocks surround the pool on all sides, but you could probably climb out on the northern edge.  To the east, a waterfall cascades over a rock outcropping into the pool.  The water in the pool is clear, and does not seem too deep.  The turbulence created by the waterfall makes it difficult to see the sandy bottom of the pool while swimming on the surface.
    There is a colorful parrot sitting up here, watching you.
 
 > d
 [ Underwater                                            Score: 40  Moves: 14 ]
 The parrot gets bored with your company and flies away.
 
-You are swimming underwater in a small pool.  Strange ferns sway in the
-moving water, and a few brightly colored fish swim by.  The bottom of the
-pool is covered with a fine, pink sand.
+You are swimming underwater in a small pool.  Strange ferns sway in the moving water, and a few brightly colored fish swim by.  The bottom of the pool is covered with a fine, pink sand.
    There is a large shiny steel key here. (  in the sand )
 
 > get key
@@ -180,28 +157,21 @@ You are swimming on the surface of a small pool of water.  Rocks surround the po
 
 > e
 [ Behind Waterfall                                      Score: 50  Moves: 17 ]
-You are standing on a small shelf of rock behind a waterfall, which pours
-over an outcropping of rock a few feet above your head.  Below you and to
-the west is the pool.
+You are standing on a small shelf of rock behind a waterfall, which pours over an outcropping of rock a few feet above your head.  Below you and to the west is the pool.
    Before you, a large wooden door is set into the rock.
 
 > unlock door with key
 [ Glowing Cave                                          Score: 70  Moves: 18 ]
 The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
 
-You are standing in a cave filled with glowing light.  The walls are
-covered with brightly colored mosses and lichens which glow warmly.  To the
-west is a doorway, and there is a room to the east that is not as brightly
-lit as this one.
+You are standing in a cave filled with glowing light.  The walls are covered with brightly colored mosses and lichens which glow warmly.  To the west is a doorway, and there is a room to the east that is not as brightly lit as this one.
    Before you, a large wooden door is set into the rock.
 
 > e
 [ Dimly Lit Room                                        Score: 70  Moves: 19 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a room dimly lit from the west.  You can see entrances
-to other rooms to the north and south.  The room to the north has a funny
-smell.  To the east is an elaborate archway.
+You are standing in a room dimly lit from the west.  You can see entrances to other rooms to the north and south.  The room to the north has a funny smell.  To the east is an elaborate archway.
    A Brass Lamp is lying nearby.
 
 > get lamp
@@ -216,8 +186,7 @@ Without warning, the ground underneath your feet jerks violently, and a rumbling
 [ Maze Entrance                                         Score: 80  Moves: 22 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a room of polished black granite, with exits in several
-different directions.  To the southwest is an elaborate archway.
+You are standing in a room of polished black granite, with exits in several different directions.  To the southwest is an elaborate archway.
    There is a polished brass plaque mounted on the wall.
 
 > s
@@ -266,8 +235,7 @@ You are standing in a room of polished black granite.  Exits lead off in several
 [ Granite Chamber                                       Score: 90  Moves: 31 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a room of rough black granite, with steps leading up at
-one end.
+You are standing in a room of rough black granite, with steps leading up at one end.
    Off to the side lies a rusty old gas powered stone polisher.
    A dusty skeleton lies in the corner near the stone polisher.
    There is a tattered piece of paper lying here. (  in the skeleton's ha)
@@ -314,8 +282,7 @@ You are standing in a room of polished black granite, with several exits in diff
 [ Maze Entrance                                         Score: 90  Moves: 40 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a room of polished black granite, with exits in several
-different directions.  To the southwest is an elaborate archway.
+You are standing in a room of polished black granite, with exits in several different directions.  To the southwest is an elaborate archway.
    There is a polished brass plaque mounted on the wall.
 
 > sw
@@ -328,8 +295,7 @@ You are standing in a room dimly lit from the west.  You can see entrances to ot
 [ Locker Room                                           Score: 90  Moves: 42 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are in a large room that smells like old tennis shoes.  Rows and rows
-of lockers sit open and empty before you.
+You are in a large room that smells like old tennis shoes.  Rows and rows of lockers sit open and empty before you.
    One of the lockers in the room is closed and locked, and has a name on it.
    The locker is fitted with a combination lock.
 
@@ -364,8 +330,7 @@ left
 
 Enter a number from 1 to 70: 60
 [ Locker Room                                          Score: 100  Moves: 45 ]
-After turning the dial to the last number, you pull up on the handle.
-There is a small puff of blue smoke, and the locker door swings open.
+After turning the dial to the last number, you pull up on the handle. There is a small puff of blue smoke, and the locker door swings open.
    There are some heavily padded gloves here.
 
 > get gloves
@@ -390,18 +355,14 @@ You are in a sloping passage which seems to be curving to the west, and there is
 [ East Side of Bridge                                  Score: 100  Moves: 50 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing at the eastern end of a very old rope and plank bridge
-which stretches out over a misty chasm.  There is no way to see through the
-mists to the bottom of the chasm (assuming it HAS a bottom).
+You are standing at the eastern end of a very old rope and plank bridge which stretches out over a misty chasm.  There is no way to see through the mists to the bottom of the chasm (assuming it HAS a bottom).
    There is a large sign here in front of the bridge.
 
 > go bridge
 [ Western End of Bridge                                Score: 110  Moves: 51 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
 
-You are standing at a branch in a corridor.  To the east, an old rope
-bridge is swaying over a misty chasm.  Warm air blows out of the western
-passage, and there is an opening to the south.
+You are standing at a branch in a corridor.  To the east, an old rope bridge is swaying over a misty chasm.  Warm air blows out of the western passage, and there is an opening to the south.
    There is a large sign here in front of the bridge.
 
 > w
@@ -416,9 +377,7 @@ You are standing in a warm junction.  Passages lead off to the north, south, eas
 
 > s
 [ Hot Room                                             Score: 110  Moves: 54 ]
-Wow!  This room is so hot you can barely stand it!  The air shimmers in the
-heat.  The walls and floor are too hot to touch.  You can't stay in here
-much longer.  The only way out is to the North.
+Wow!  This room is so hot you can barely stand it!  The air shimmers in the heat.  The walls and floor are too hot to touch.  You can't stay in here much longer.  The only way out is to the North.
    An iron box with a sturdy lock sits nearby.
 
 > wear gloves
@@ -441,12 +400,7 @@ This is a very noisy room.  You can hear running water, but it is overshadowed b
 
 > drop box in water
 [ Noisy Room                                           Score: 145  Moves: 59 ]
-Without warning, the ground underneath your feet jerks violently, and a
-rumbling sound can be heard in the distance.
-As the box hits the water there is a hissing noise as most of the water is
-turned to steam, followed by a shrieking sound from the box.  Apparently,
-the temperature change was too much for the metal to take, and the box has
-shattered (although it is now much cooler).
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. As the box hits the water there is a hissing noise as most of the water is turned to steam, followed by a shrieking sound from the box.  Apparently, the temperature change was too much for the metal to take, and the box has shattered (although it is now much cooler).
    There is a beautiful amulet here, of great age.
 
 > get amulet
@@ -519,10 +473,7 @@ You are standing on a ledge only about two feet wide.  Above you, the sun shines
 
 > u
 [ Midway                                               Score: 145  Moves: 74 ]
-You are about midway between the top of the volcano and the opening on the
-ledge where you entered.  There is a small recess in the rock, which has
-collected a lot of ash during the recent eruptions.  There appears to be
-some type of carving on the back wall of the recess.
+You are about midway between the top of the volcano and the opening on the ledge where you entered.  There is a small recess in the rock, which has collected a lot of ash during the recent eruptions.  There appears to be some type of carving on the back wall of the recess.
    Some black ash lies here.
 
 > get ash
@@ -544,30 +495,19 @@ Please answer <y>es or <n>o. y
 [ Clearing in the Jungle                               Score: 145  Moves: 75 ]
 You emerge coughing from a cloud of dark green smoke.
 
-You are standing in a large clearing in the midst of a tropical jungle.
-The undergrowth is very thick, and no trails are obvious.  While you
-would expect the jungle to be noisy, it is eerily quiet, except for a soft
-roaring sound coming from the south.
+You are standing in a large clearing in the midst of a tropical jungle. The undergrowth is very thick, and no trails are obvious.  While you would expect the jungle to be noisy, it is eerily quiet, except for a soft roaring sound coming from the south.
    There is a faded sign off to the right.
 
 > s
 [ Rock Outcroppings                                    Score: 145  Moves: 76 ]
-You are moving through the jungle growth.  Outcroppings of rock have
-appeared on either side of you.  To the south, the growth gives way to more
-rocks in what appears to be a small grotto.  The jungle leads back to the
-north.
+You are moving through the jungle growth.  Outcroppings of rock have appeared on either side of you.  To the south, the growth gives way to more rocks in what appears to be a small grotto.  The jungle leads back to the north.
    There is a colorful parrot sitting up here, watching you.
 
 > s
 [ Grotto                                               Score: 145  Moves: 77 ]
 Squaaak!  Feed it!  Feed It!   Squaaak!
 
-You are standing in a small grotto.  The air here is damp, but full of
-exotic jungle scents.  To the east, a waterfall pours over a rock formation
-and into a pool directly in front of you.  The pool is surrounded by rock
-formations and lovely flowers.  The rocks are too sharp to walk on except
-for the flat area where you are standing.  There is a barely visible trail
-through the rocks to the north.
+You are standing in a small grotto.  The air here is damp, but full of exotic jungle scents.  To the east, a waterfall pours over a rock formation and into a pool directly in front of you.  The pool is surrounded by rock formations and lovely flowers.  The rocks are too sharp to walk on except for the flat area where you are standing.  There is a barely visible trail through the rocks to the north.
    There is a colorful parrot sitting up here, watching you.
 
 > enter pool
@@ -576,12 +516,7 @@ Squaaak!  Volcano erupting!  Volcano erupting!  Squaaak!
 
 You execute a beautiful swan dive into the pool.  As your body cuts into the water, you swear the orchids near the waterfall are holding up little cards with tiny numbers on them.
 
-You are swimming on the surface of a small pool of water.  Rocks surround
-the pool on all sides, but you could probably climb out on the northern
-edge.  To the east, a waterfall cascades over a rock outcropping into the
-pool.  The water in the pool is clear, and does not seem too deep.  The
-turbulence created by the waterfall makes it difficult to see the sandy
-bottom of the pool while swimming on the surface.
+You are swimming on the surface of a small pool of water.  Rocks surround the pool on all sides, but you could probably climb out on the northern edge.  To the east, a waterfall cascades over a rock outcropping into the pool.  The water in the pool is clear, and does not seem too deep.  The turbulence created by the waterfall makes it difficult to see the sandy bottom of the pool while swimming on the surface.
    There is a colorful parrot sitting up here, watching you.
 
 > e
@@ -594,10 +529,7 @@ You are standing on a small shelf of rock behind a waterfall, which pours over a
 [ Glowing Cave                                         Score: 145  Moves: 80 ]
 The door swings open, and you step through.  Suddenly, the door slams behind you, and you hear a loud CLICK.
 
-You are standing in a cave filled with glowing light.  The walls are
-covered with brightly colored mosses and lichens which glow warmly.  To the
-west is a doorway, and there is a room to the east that is not as brightly
-lit as this one.
+You are standing in a cave filled with glowing light.  The walls are covered with brightly colored mosses and lichens which glow warmly.  To the west is a doorway, and there is a room to the east that is not as brightly lit as this one.
    Before you, a large wooden door is set into the rock.
 
 > e
@@ -626,18 +558,12 @@ You are standing at the eastern end of a very old rope and plank bridge which st
 [ Western End of Bridge                                Score: 145  Moves: 85 ]
 As you step on the bridge, it begins to sway back and forth.  You notice the quality of the knots is very poor, and the wood is extremely weak in several places.  It looks like this bridge has fallen apart and been put back together many times.  Fortuntely for you, you make it safely across.
 
-You are standing at a branch in a corridor.  To the east, an old rope
-bridge is swaying over a misty chasm.  Warm air blows out of the western
-passage, and there is an opening to the south.
+You are standing at a branch in a corridor.  To the east, an old rope bridge is swaying over a misty chasm.  Warm air blows out of the western passage, and there is an opening to the south.
    There is a large sign here in front of the bridge.
 
 > s
 [ Warm Sand                                            Score: 145  Moves: 86 ]
-You are walking through ankle-deep warm sand.  Rocks rise steeply to the
-west, and the sand gives way to a misty chasm to the east.  The rocks curve
-around this sandy area.  There is an obvious entrance through the rocks to
-the north, and you might be able to climb through the rocks to the
-southwest.
+You are walking through ankle-deep warm sand.  Rocks rise steeply to the west, and the sand gives way to a misty chasm to the east.  The rocks curve around this sandy area.  There is an obvious entrance through the rocks to the north, and you might be able to climb through the rocks to the southwest.
    There is some white sand here.
 
 > sw
@@ -686,11 +612,7 @@ You are standing by the counter area of the dining room, which extends to the ea
 
 > nw
 [ Kitchen                                              Score: 170  Moves: 96 ]
-This looks like a typical restaurant kitchen:  big stove, lots of pots and
-pans and dishes, refrigerator, etc.  A sign on the wall reads "Theft of
-DINER items protected by WRESTO spell!"  I guess that means you can't take
-any pans or the refrigerator.  There are exits to the northeast and
-southeast from this room.
+This looks like a typical restaurant kitchen:  big stove, lots of pots and pans and dishes, refrigerator, etc.  A sign on the wall reads "Theft of DINER items protected by WRESTO spell!"  I guess that means you can't take any pans or the refrigerator.  There are exits to the northeast and southeast from this room.
    A beautiful silver chalice is here.
 
 > get chalice
@@ -701,15 +623,12 @@ Without warning, the ground underneath your feet jerks violently, and a rumbling
 [ Pantry                                               Score: 170  Moves: 98 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-This is the food storage area for the diner.  It consists of a small room
-with several shelves built into the walls.  The shelves are virtually
-empty.
+This is the food storage area for the diner.  It consists of a small room with several shelves built into the walls.  The shelves are virtually empty.
    There is a box of cereal here.
 
 > open box
 [ Pantry                                               Score: 180  Moves: 99 ]
-Without warning, the ground underneath your feet jerks violently, and a
-rumbling sound can be heard in the distance.
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
    There are some WIZARD BITS scattered here.
    There is a magic book here.
 
@@ -804,18 +723,7 @@ Without warning, the ground underneath your feet jerks violently, and a rumbling
 [ Prop Room                                           Score: 200  Moves: 114 ]
 You grab the protruding corner of the plywood and pull.  With a groan, the wood gives just enough for you to squeeze through into the room beyond...
 
-You are standing in a room full of dusty adventure game props.  In the
-nearest corner sits a variety of science fiction props: spacesuits, ray
-guns, and some really neat model spaceships.  Across from that sits a great
-deal of medieval props:  suits of armor, a wizard's cap, swords, lances,
-shields, and a wide variety of ladies-in-waiting apparel.  The back part of
-the room is full of furniture from various eras, as well as larger pieces
-like building facades.  The southern wall is plywood nailed to a wooden
-frame.  One piece of plywood seems to bend into the wall slightly.  Behind
-all the props to the north, you can just barely make out an opening in the
-wall.  However, there is no way to move any of the props--the room is
-crammed full except where you're standing.  There is a green glowing sign
-on the wall just to your left.
+You are standing in a room full of dusty adventure game props.  In the nearest corner sits a variety of science fiction props: spacesuits, ray guns, and some really neat model spaceships.  Across from that sits a great deal of medieval props:  suits of armor, a wizard's cap, swords, lances, shields, and a wide variety of ladies-in-waiting apparel.  The back part of the room is full of furniture from various eras, as well as larger pieces like building facades.  The southern wall is plywood nailed to a wooden frame.  One piece of plywood seems to bend into the wall slightly.  Behind all the props to the north, you can just barely make out an opening in the wall.  However, there is no way to move any of the props--the room is crammed full except where you're standing.  There is a green glowing sign on the wall just to your left.
    There is a memo pinned to the wall nearby.
 
 > push plywood
@@ -855,25 +763,14 @@ You are at the top of a metal staircase that winds down through a hole in the fl
 
 > d
 [ Bottom of Stairs                                    Score: 200  Moves: 120 ]
-You are standing at the bottom of a circular staircase that ascends upward
-through a dark hole in the ceiling.  Most of the western wall is
-transparent, and the room on the other side is lit with fluorescent
-lighting.  It looks like an office lobby of some kind.  In the center of
-the wall is a metal door painted red, and next to it is a small slot built
-into the door's framework.  The slot is red also.
+You are standing at the bottom of a circular staircase that ascends upward through a dark hole in the ceiling.  Most of the western wall is transparent, and the room on the other side is lit with fluorescent lighting.  It looks like an office lobby of some kind.  In the center of the wall is a metal door painted red, and next to it is a small slot built into the door's framework.  The slot is red also.
    There is a red slot beside the door.
 
 > put card in slot
 [ Game Office                                         Score: 210  Moves: 121 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You insert the card in the slot, and a small light above the slot glows green.  The door slides open, and you step through into the next room, taking the card with you.
 
-You are standing in a nicely furnished office waiting area.  There is a
-large reception area here, and a few desks in the area behind it.  Most of
-the eastern wall is transparent, and through it you can see a metal
-staircase ascending out of the room beyond.  The door through that wall is
-painted red and is also equipped with a slot.  There are three doorways
-leading out of the reception area: One to the north, is marked "STAFF," one
-to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+You are standing in a nicely furnished office waiting area.  There is a large reception area here, and a few desks in the area behind it.  Most of the eastern wall is transparent, and through it you can see a metal staircase ascending out of the room beyond.  The door through that wall is painted red and is also equipped with a slot.  There are three doorways leading out of the reception area: One to the north, is marked "STAFF," one to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
    There is a red slot beside the door.
    A magazine is lying here.
 
@@ -894,13 +791,7 @@ Without warning, the ground underneath your feet jerks violently, and a rumbling
 [ Game Office                                         Score: 215  Moves: 125 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a nicely furnished office waiting area.  There is a
-large reception area here, and a few desks in the area behind it.  Most of
-the eastern wall is transparent, and through it you can see a metal
-staircase ascending out of the room beyond.  The door through that wall is
-painted red and is also equipped with a slot.  There are three doorways
-leading out of the reception area: One to the north, is marked "STAFF," one
-to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+You are standing in a nicely furnished office waiting area.  There is a large reception area here, and a few desks in the area behind it.  Most of the eastern wall is transparent, and through it you can see a metal staircase ascending out of the room beyond.  The door through that wall is painted red and is also equipped with a slot.  There are three doorways leading out of the reception area: One to the north, is marked "STAFF," one to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
    There is a red slot beside the door.
    A magazine is lying here.
 
@@ -908,9 +799,7 @@ to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
 [ Programmer's Office                                 Score: 215  Moves: 126 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-This is a very nice office.  There is a large oak roll-top desk on the
-northern wall, and a matching credenza on the western wall.  The southern
-wall has a leather sofa.  The desk and credenza appear to be locked.
+This is a very nice office.  There is a large oak roll-top desk on the northern wall, and a matching credenza on the western wall.  The southern wall has a leather sofa.  The desk and credenza appear to be locked.
    A Personal Computer sits atop the credenza.
 
 > turn computer
@@ -943,13 +832,7 @@ COMPUTER OFF SAFELY.
 [ Game Office                                         Score: 225  Moves: 128 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
 
-You are standing in a nicely furnished office waiting area.  There is a
-large reception area here, and a few desks in the area behind it.  Most of
-the eastern wall is transparent, and through it you can see a metal
-staircase ascending out of the room beyond.  The door through that wall is
-painted red and is also equipped with a slot.  There are three doorways
-leading out of the reception area: One to the north, is marked "STAFF," one
-to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
+You are standing in a nicely furnished office waiting area.  There is a large reception area here, and a few desks in the area behind it.  Most of the eastern wall is transparent, and through it you can see a metal staircase ascending out of the room beyond.  The door through that wall is painted red and is also equipped with a slot.  There are three doorways leading out of the reception area: One to the north, is marked "STAFF," one to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
    There is a red slot beside the door.
    A magazine is lying here.
 
@@ -957,12 +840,7 @@ to the west, marked "PRIVATE," and one to the south, marked "CONTROL ROOM."
 [ Bottom of Stairs                                    Score: 225  Moves: 129 ]
 Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance. You insert the card in the slot, and a small light above the slot glows green.  The door slides open, and you step through into the next room, taking the card with you.
 
-You are standing at the bottom of a circular staircase that ascends upward
-through a dark hole in the ceiling.  Most of the western wall is
-transparent, and the room on the other side is lit with fluorescent
-lighting.  It looks like an office lobby of some kind.  In the center of
-the wall is a metal door painted red, and next to it is a small slot built
-into the door's framework.  The slot is red also.
+You are standing at the bottom of a circular staircase that ascends upward through a dark hole in the ceiling.  Most of the western wall is transparent, and the room on the other side is lit with fluorescent lighting.  It looks like an office lobby of some kind.  In the center of the wall is a metal door painted red, and next to it is a small slot built into the door's framework.  The slot is red also.
    There is a red slot beside the door.
 
 > u
@@ -1059,8 +937,7 @@ dominated by a large altar overlaid with mother-of-pearl.
 
 > open altar
 [ Inside Temple                                       Score: 225  Moves: 143 ]
-Without warning, the ground underneath your feet jerks violently, and a
-rumbling sound can be heard in the distance.
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
    A sharp, nasty-looking knife lies here.
 
 > get knife
@@ -1093,8 +970,7 @@ You are standing in the entrance to a strange room.  There is a visible seam bet
 
 > open tube
 [ Entrance to Strange Room                            Score: 260  Moves: 150 ]
-Without warning, the ground underneath your feet jerks violently, and a
-rumbling sound can be heard in the distance.
+Without warning, the ground underneath your feet jerks violently, and a rumbling sound can be heard in the distance.
    There is some creamy sunscreen here.
 
 > wear sunscreen
@@ -1115,8 +991,7 @@ You are walking between square shallow pools of water that appear to be filled w
 
 > s
 [ Basin Room                                          Score: 290  Moves: 154 ]
-This is it!  The far wall of this room is dominated by a huge stone basin
-that seems to hold only one very large oyster and some seaweed.
+This is it!  The far wall of this room is dominated by a huge stone basin that seems to hold only one very large oyster and some seaweed.
    A giant oyster rests in the basin, atop some seaweed!
 
 > put ash in chalice
@@ -1136,9 +1011,7 @@ The chalice glows lavender for a brief instant, and a voice booms out,
 
 ash
 [ Basin Room                                          Score: 355  Moves: 157 ]
-Accustomed to this type of feeding, the oyster opens up all the way to
-accept more ash, revealing a beautiful black pearl about the size of a
-grapefruit.
+Accustomed to this type of feeding, the oyster opens up all the way to accept more ash, revealing a beautiful black pearl about the size of a grapefruit.
    There is a huge black pearl lying here.
 
 > get pearl
@@ -1191,11 +1064,7 @@ You are climbing through some rock outcroppings.  While most of the rock here is
 
 > n
 [ Warm Sand                                           Score: 355  Moves: 168 ]
-You are walking through ankle-deep warm sand.  Rocks rise steeply to the
-west, and the sand gives way to a misty chasm to the east.  The rocks curve
-around this sandy area.  There is an obvious entrance through the rocks to
-the north, and you might be able to climb through the rocks to the
-southwest.
+You are walking through ankle-deep warm sand.  Rocks rise steeply to the west, and the sand gives way to a misty chasm to the east.  The rocks curve around this sandy area.  There is an obvious entrance through the rocks to the north, and you might be able to climb through the rocks to the southwest.
    There is some white sand here.
 
 > e
@@ -1214,10 +1083,7 @@ You fall through the mists into a beautiful coral formation.  Spires of coral in
 [ Clearing in the Jungle                              Score: 365  Moves: 168 ]
 You emerge coughing from a cloud of dark green smoke.
 
-You are standing in a large clearing in the midst of a tropical jungle.
-The undergrowth is very thick, and no trails are obvious.  While you
-would expect the jungle to be noisy, it is eerily quiet, except for a soft
-roaring sound coming from the south.
+You are standing in a large clearing in the midst of a tropical jungle. The undergrowth is very thick, and no trails are obvious.  While you would expect the jungle to be noisy, it is eerily quiet, except for a soft roaring sound coming from the south.
    There is a faded sign off to the right.
 
 > z

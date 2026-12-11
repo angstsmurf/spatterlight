@@ -282,7 +282,8 @@ This is another laboratory, somewhat smaller than the first.  Once again, the wa
 
    There is an NMR spectrometer here
    There is an NMR salesman here
-   There is a horrible looking alien in the room with you! The alien seems to be getting angrier.
+   There is a horrible looking alien in the room with you!
+The alien seems to be getting angrier.
 
 > put tube in spectrometer
 [ Small NMR Room                                       Score: 385  Moves: 46 ]

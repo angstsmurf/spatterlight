@@ -53,10 +53,7 @@ The Game of ZORK is absolutely fantastic, and what is more, is currently availab
 g
 
 [ Bottom of Crevice                                       Score: 0  Moves: 0 ]
-This is the bottom of a deep crevice, where you fell after the earthquake
-as you finished PORK I: The Great Underground Sewer System. Far above,
-much too high to reach, is the house where you started the PORK adventure.
-A narrow tunnel continues to the South of here.
+This is the bottom of a deep crevice, where you fell after the earthquake as you finished PORK I: The Great Underground Sewer System. Far above, much too high to reach, is the house where you started the PORK adventure. A narrow tunnel continues to the South of here.
    Your trusty old Brass Lamp from PORK I is here.
    A large Silver Plaque hangs on the wall.  There is some writing on it.
 
@@ -208,8 +205,7 @@ This is a large, desolate parking lot, which continues off to the South. To the 
 [ Picnic Area                                            Score: 0  Moves: 32 ]
 A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
 
-This is a grassy picnic area in the middle of the parking lot. You can
-exit the picnic area back to the parking lot.
+This is a grassy picnic area in the middle of the parking lot. You can exit the picnic area back to the parking lot.
    This is a gasoline can. It is currently empty.
    You see a motorcycle parked here, of the type used by motorcycle gangs.
    You see an ordinary, strike anywhere wooden match.
@@ -279,32 +275,25 @@ This is a street. To the South, you see the entrance to the Fitness Club. To the
 
 > n
 [ Biker's ClubHouse                                      Score: 0  Moves: 48 ]
-This is the Biker's Club Headquarters. Exits lead South (to the Street),
-East (to the back room of the club), and West (to another building). If
-there are any bikers around, I would suggest you head back out the way
-you came in, FAST!
+This is the Biker's Club Headquarters. Exits lead South (to the Street), East (to the back room of the club), and West (to another building). If there are any bikers around, I would suggest you head back out the way you came in, FAST!
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 
 > s
 [ Street                                                 Score: 0  Moves: 49 ]
 Oh, Oh! The biker starts to follow you. And I don't think it's because he likes you, either!
 
-This is a street. To the South, you see the entrance to the Fitness Club.
-To the North, there is a ramshackle building.
+This is a street. To the South, you see the entrance to the Fitness Club. To the North, there is a ramshackle building.
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 
 > s
 [ Fitness Club                                           Score: 0  Moves: 50 ]
-This is the Fitness Club. Exits lead North (to the street) and East to the
-Golf Course.  To the West is the door to the shower room.
+This is the Fitness Club. Exits lead North (to the street) and East to the Golf Course.  To the West is the door to the shower room.
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 The biker seems to be getting angrier.
 
 > w
 [ Shower Room                                            Score: 0  Moves: 51 ]
-This is the shower room of the fitness club. The showers are all turned on,
-filling the room with so much steam that you can only barely see the
-doorway to the East where you came in.
+This is the shower room of the fitness club. The showers are all turned on, filling the room with so much steam that you can only barely see the doorway to the East where you came in.
    A filthy, angry, and huge biker is coming toward you with a lead pipe!
 The biker seems to be getting angrier.
 
@@ -331,10 +320,7 @@ This is the Biker's Club Headquarters. Exits lead South (to the Street), East (t
 
 > w
 [ Bank                                                  Score: 15  Moves: 56 ]
-This is the local bank. It seems strange, but the only exit is through
-the Biker's Club to the East. May not be good for keeping customers,
-but I'll bet the bank doesn't get robbed (at least not by anyone other than
-the bikers!)
+This is the local bank. It seems strange, but the only exit is through the Biker's Club to the East. May not be good for keeping customers, but I'll bet the bank doesn't get robbed (at least not by anyone other than the bikers!)
    You see a jar of metal polish.
 
 > get polish
@@ -349,8 +335,7 @@ This is the Biker's Club Headquarters. Exits lead South (to the Street), East (t
 [ Bikers' Back Room                                     Score: 20  Moves: 59 ]
 As you walk into the biker's back room, you see a beautiful girl. She is sobbing and obviously afraid of the biker you have just disposed of. You feel sorry for the poor girl, who has clearly been taken advantage of by the nasty biker.
 
-This is the back room of the Biker's club. There is an unmade bed here.
-The only exit is West to the main room.
+This is the back room of the Biker's club. There is an unmade bed here. The only exit is West to the main room.
    You see the biker's girlfriend.
 
 > z
@@ -376,9 +361,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Outside Burlesque Theater                             Score: 20  Moves: 64 ]
-You find yourself outside the Burlesque Theater, which is to your South.
-You hear the sound of tapdancing coming from the Theater. The smoke-filled
-room is back to your NorthEast.
+You find yourself outside the Burlesque Theater, which is to your South. You hear the sound of tapdancing coming from the Theater. The smoke-filled room is back to your NorthEast.
    You see a stick of dynamite.
 
 > get dynamite
@@ -391,8 +374,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Cajun Chicken House                                   Score: 20  Moves: 67 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
+This is a fast-food restaurant specializing in spicy Cajun fried chicken. The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > n
@@ -401,8 +383,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Parking Lot                                           Score: 20  Moves: 69 ]
-This is the south end of the parking lot, which continues to the north.
-A path leads West toward a cloudy area.
+This is the south end of the parking lot, which continues to the north. A path leads West toward a cloudy area.
    A group of mean-looking Bikers is here.
 
 > w
@@ -419,8 +400,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Cajun Chicken House                                   Score: 20  Moves: 73 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
+This is a fast-food restaurant specializing in spicy Cajun fried chicken. The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > n
@@ -483,8 +463,7 @@ This is the shower room of the fitness club. Now that the biker broke the shower
 
 > w
 [ Base of Dam                                           Score: 20  Moves: 88 ]
-This is the base of a large brick dam. To the east is the Shower room of
-the fitness club. You can see a glimmer off to the West.
+This is the base of a large brick dam. To the east is the Shower room of the fitness club. You can see a glimmer off to the West.
    The dam has a hole in it from which water is gushing, blocking the path.
 
 > plug dam
@@ -497,10 +476,7 @@ You are to the west of the dam, which you can reach by going East. To your West,
 
 > w
 [ Giant Kitchen                                         Score: 25  Moves: 91 ]
-This is the largest kitchen you have ever seen! The stove is 20 feet high,
-and the refrigerator stretches out of sight above! Everything in the
-kitchen, even the pots and pans, are correspondingly huge!
-The only way out is East where you came in.
+This is the largest kitchen you have ever seen! The stove is 20 feet high, and the refrigerator stretches out of sight above! Everything in the kitchen, even the pots and pans, are correspondingly huge! The only way out is East where you came in.
    You see an enormous copper skillet here.
 
 > get skillet
@@ -513,8 +489,7 @@ You are to the west of the dam, which you can reach by going East. To your West,
 
 > e
 [ Base of Dam                                           Score: 25  Moves: 94 ]
-This is the base of a large brick dam. To the east is the Shower room of
-the fitness club. You can see a glimmer off to the West.
+This is the base of a large brick dam. To the east is the Shower room of the fitness club. You can see a glimmer off to the West.
    The dam has a hole in it which you have now plugged with the dynamite.
 
 > e
@@ -593,8 +568,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Cajun Chicken House                                  Score: 25  Moves: 113 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
+This is a fast-food restaurant specializing in spicy Cajun fried chicken. The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > n
@@ -627,8 +601,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Cajun Chicken House                                  Score: 25  Moves: 121 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
+This is a fast-food restaurant specializing in spicy Cajun fried chicken. The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > n
@@ -637,8 +610,7 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Parking Lot                                          Score: 25  Moves: 123 ]
-This is the south end of the parking lot, which continues to the north.
-A path leads West toward a cloudy area.
+This is the south end of the parking lot, which continues to the north. A path leads West toward a cloudy area.
    A group of mean-looking Bikers is here.
 
 > w
@@ -662,9 +634,7 @@ As you correctly answer the riddle, the door to the East opens without
 
 > e
 [ Bottom of Escalator                                  Score: 25  Moves: 127 ]
-You are at the bottom of an escalator, leading upward a dizzying height.
-An escalator is essential here, since it is clearly too far to climb on
-foot. The doorway to the Riddle Room to the West is now open.
+You are at the bottom of an escalator, leading upward a dizzying height. An escalator is essential here, since it is clearly too far to climb on foot. The doorway to the Riddle Room to the West is now open.
    An escalator leads upward. Unfortunately, the escalator is currently off.
 
 > fill escalator
@@ -677,8 +647,7 @@ This is the top of the long escalator, which is now running down as well as up. 
 
 > n
 [ Robot Room                                           Score: 35  Moves: 130 ]
-This is a robot storage and repair room. The only exit is South.
-There is a large power switch here. There is some writing on the switch.
+This is a robot storage and repair room. The only exit is South. There is a large power switch here. There is some writing on the switch.
    There is a large power switch, with writing on it.
    A large metal robot is in the room. He seems angry at you!
 
@@ -695,9 +664,7 @@ This is the top of the long escalator, which is now running down as well as up. 
 
 > d
 [ Bottom of Escalator                                  Score: 45  Moves: 134 ]
-You are at the bottom of an escalator, leading upward a dizzying height.
-An escalator is essential here, since it is clearly too far to climb on
-foot. The doorway to the Riddle Room to the West is now open.
+You are at the bottom of an escalator, leading upward a dizzying height. An escalator is essential here, since it is clearly too far to climb on foot. The doorway to the Riddle Room to the West is now open.
    An escalator leads upward. Now it is working!
 
 > w
@@ -716,8 +683,7 @@ Now that the ventilation system has cleared the room, you can see exits going in
 
 > s
 [ Cajun Chicken House                                  Score: 45  Moves: 137 ]
-This is a fast-food restaurant specializing in spicy Cajun fried chicken.
-The exit is North.
+This is a fast-food restaurant specializing in spicy Cajun fried chicken. The exit is North.
    You see the tearful Cajun Fried Chicken Cook here.
 
 > give skillet to cook
@@ -730,10 +696,7 @@ Now that the ventilation system has cleared the room, you can see exits going in
 
 > w
 [ AT Room                                              Score: 65  Moves: 140 ]
-Now that you have finally made it to this room, you are a bit disappointed.
-This is the AT room, where the programmer worked. But the computer is gone
-now, and all that is left is a table with scattered disks of software.
-The only exit is East.
+Now that you have finally made it to this room, you are a bit disappointed. This is the AT room, where the programmer worked. But the computer is gone now, and all that is left is a table with scattered disks of software. The only exit is East.
    This is a debugger program, for removing "bugs" from computer programs.
 
 > get program
@@ -754,10 +717,7 @@ This darkened Burlesque theater is quite empty now. Everyone has run away (or wo
 
 > s
 [ Programmer's Den                                     Score: 65  Moves: 145 ]
-This is the Programmer's Den. The programmer is sitting at his desk,
-pulling his hair out.  He explains to you that you can't go any further in
-the game, because it is still full of bugs, and he can't fix them.  Doors
-are to the North and the South.
+This is the Programmer's Den. The programmer is sitting at his desk, pulling his hair out.  He explains to you that you can't go any further in the game, because it is still full of bugs, and he can't fix them.  Doors are to the North and the South.
    The door to the South is blocked by a Crashed Computer Program.
    You see the Author of this game, pulling his hair out.
 

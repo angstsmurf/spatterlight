@@ -350,8 +350,12 @@ gagt_display_auto (void)
               prior_hint = line->font_hint;
             }
  
-          /* Output the newline for the end of the paragraph. */
-          glk_put_char ('\n');
+          /*
+           * Output the newline for the end of the paragraph, unless the
+           * next paragraph follows it without a blank line.
+           */
+          if (!paragraph->runs_on)
+            glk_put_char ('\n');
         }
     }
 

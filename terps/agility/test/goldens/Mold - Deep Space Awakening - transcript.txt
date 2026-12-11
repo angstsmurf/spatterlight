@@ -40,23 +40,14 @@ You wake in the same deep sleep capsule that you went to sleep in, but nothing e
 p
 
 [ Sleep capsule                                           Score: 0  Moves: 0 ]
-    You are floating in an tiny enclosed space.  In the darkness you can
-just make out the shape of what you think is the main control board for
-the deep sleep capsules.  All the displays seem to be showing red flashing
-lights.  As you try to sit up you hit your head on the lid of the capsule.
-Obviously it did not open when you were revived as it should have.  You
-will have to open it manually.
+You are floating in an tiny enclosed space.  In the darkness you can just make out the shape of what you think is the main control board for the deep sleep capsules.  All the displays seem to be showing red flashing lights.  As you try to sit up you hit your head on the lid of the capsule. Obviously it did not open when you were revived as it should have.  You will have to open it manually.
      Under your right hand is the manual button that will open the capsule.
 
 > push button
 [ Control Room                                            Score: 0  Moves: 1 ]
 You hear a sharp click and the hiss of escaping air.  You think "that was a mistake.  There's a vacuum on the other side, that's why it did not open automatically".   But the hissing soon stops.   Calming down you realise that there must just have been a slight difference in air pressure between the capsule and the control room.   Breathing deeply you push yourself out of the capsule.
 
-    Slowly you tumble as you float in the control room.  It is very dark,
-even the emergency lighting seems to have failed.  All you can see are the
-few remaining readouts on the control boards, they all show red warning
-lights.  As you continue to tumble you see that most of the controls have
-been smashed and the circuit boards pulled out.
+Slowly you tumble as you float in the control room.  It is very dark, even the emergency lighting seems to have failed.  All you can see are the few remaining readouts on the control boards, they all show red warning lights.  As you continue to tumble you see that most of the controls have been smashed and the circuit boards pulled out.
      Floating in front of you is a dark snake like electrical cable.
      Floating beside you is a battered circuit board.
      Below you can just make out the shapes of the deep sleep capsules.
@@ -65,9 +56,7 @@ been smashed and the circuit boards pulled out.
 [ Control Room                                            Score: 0  Moves: 2 ]
 As you touch the cable you are relieved to discover that it is not live.  You pull the cable towards you.  At first the cable is slack, but soon it pulls taught and you start to move.  You pull yourself hand over hand along the cable until you reach a wall.
 
-    You hold onto the wall of the cabin beside a large hole, through which
-you can just make out the electronic remains of the ship's life support
-computer.
+You hold onto the wall of the cabin beside a large hole, through which you can just make out the electronic remains of the ship's life support computer.
      Looking around you see that you are beside the door to the control room.
 
 > open door
@@ -80,8 +69,7 @@ Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, bu
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-    In front of you is the open door to the control room.
-    On either side of you the link corridor curves away into the darkness.
+In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
      Floating in front of you, slowly turning, is the door's manual handle.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
@@ -145,8 +133,7 @@ You jump back down the main link corridor towards the door to the deep sleep con
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-    In front of you is the open door to the control room.
-    On either side of you the link corridor curves away into the darkness.
+In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
 
@@ -156,10 +143,7 @@ You are having great trouble breathing.  The air here is very thin. You take a d
 
 Looking down the corridor you judge the curve and jump.  You sail through the air, catch yourself on the side wall of the corridor and bring yourself to a stop.
 
-    You float in front of one of the bulkhead airlocks between the
-different sections of the ship.  It has a large number four painted on it
-in orange.  The air seems to be geting thinner in this section.  The
-longer you stay in the corridor the greater the difficulty you have in breathin
+You float in front of one of the bulkhead airlocks between the different sections of the ship.  It has a large number four painted on it in orange.  The air seems to be geting thinner in this section.  The longer you stay in the corridor the greater the difficulty you have in breathin
      In front of you is the closed door of bulkhead airlock number four.
 
 > open airlock_4 door
@@ -170,10 +154,7 @@ You push the open button on the airlock control panel and the airlock door slide
 [ Bulkhead Airlock 4                                     Score: 5  Moves: 14 ]
     You push yourself off the wall and float through the door.
 
-    You float in number four bulkhead airlock, which allows access
-between sections C and D.  The display above the control panel shows that
-the air pressure in section D is dangerously low, but that in section C it
-is normal.
+You float in number four bulkhead airlock, which allows access between sections C and D.  The display above the control panel shows that the air pressure in section D is dangerously low, but that in section C it is normal.
      To your left is the open door to section D.
      To your right is the closed door to section C.
 
@@ -189,8 +170,7 @@ is normal.
 [ Section C Link Corridor                                Score: 5  Moves: 17 ]
 As you go through the door you hear a loud buzzing sound from the door's control panel.  Followed by a shower of sparks spraying out into the airlock.  You pull yourself through just in time to avoid the door as it slams shut.
 
-    You float in the link corridor of section C.  It curves around to your
-right towards Bulkhead Airlock 3.
+You float in the link corridor of section C.  It curves around to your right towards Bulkhead Airlock 3.
      In front of you is the open door to the navigation control room.
      To your left is the closed door to bulkhead airlock 4.
 
@@ -201,8 +181,7 @@ Looking down the corridor you judge the curve and jump.  You sail through the ai
 Holding onto the wall of the link corridor you float beside the door into the cargo section.
 
     Ahead the link corridor curves away from you towards the next Bulkhead.
-    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
-Control Room.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation Control Room.
      To your right is the closed and locked door into the cargo section.
 
 > ahead
@@ -211,18 +190,14 @@ Looking down the corridor you judge the curve and jump.  You sail through the ai
 
 You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
 
-    Behind you the corridor curves away back towards the door into the
-Cargo Section.
+Behind you the corridor curves away back towards the door into the Cargo Section.
      In front of you is the open door to bulkhead airlock 3.
 
 > ahead
 [ Bulkhead Airlock 3                                     Score: 5  Moves: 20 ]
 Catching hold of the edge of the door you pull yourself into the airlock.
 
-    You float in number three bulkhead airlock, which allows access
-between sections B and C.  The display above the control panel and the
-panel itself have been smashed.  The doors to both sections B and C are
-open and their control panels have also been smashed.
+You float in number three bulkhead airlock, which allows access between sections B and C.  The display above the control panel and the panel itself have been smashed.  The doors to both sections B and C are open and their control panels have also been smashed.
      To your left is the open door to section C.
      To your right is the open door to section B.
 
@@ -230,11 +205,7 @@ open and their control panels have also been smashed.
 [ Section B Link Corridor                                Score: 5  Moves: 21 ]
     Catching hold of the door you pull yourself through.
 
-    You are in Section B floating in a very short section of corridor.
-The lights in this section of corridor have all been smashed.  The only
-light comes from the control panel of Bulkhead Airlock 2 that is directly
-in front of you and a dim light from the half open door into the main
-Control Room.
+You are in Section B floating in a very short section of corridor. The lights in this section of corridor have all been smashed.  The only light comes from the control panel of Bulkhead Airlock 2 that is directly in front of you and a dim light from the half open door into the main Control Room.
      To your left is the buckled, half open door into the control room.
      In front of you is the closed door to bulkhead airlock 2.
      Behind you is the open door to bulkhead airlock 3.
@@ -247,10 +218,7 @@ You push the open button on the airlock control panel and the airlock door slide
 [ Bulkhead Airlock 3                                     Score: 5  Moves: 23 ]
 Catching hold of the edge of the door you pull yourself into the airlock.
 
-    You float in number three bulkhead airlock, which allows access
-between sections B and C.  The display above the control panel and the
-panel itself have been smashed.  The doors to both sections B and C are
-open and their control panels have also been smashed.
+You float in number three bulkhead airlock, which allows access between sections B and C.  The display above the control panel and the panel itself have been smashed.  The doors to both sections B and C are open and their control panels have also been smashed.
      To your left is the open door to section C.
      To your right is the open door to section B.
 
@@ -260,8 +228,7 @@ open and their control panels have also been smashed.
 
 You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
 
-    Behind you the corridor curves away back towards the door into the
-Cargo Section.
+Behind you the corridor curves away back towards the door into the Cargo Section.
      In front of you is the open door to bulkhead airlock 3.
 
 > back
@@ -271,8 +238,7 @@ Looking down the corridor you judge the curve and jump.  You sail through the ai
 Holding onto the wall of the link corridor you float beside the door into the cargo section.
 
     Ahead the link corridor curves away from you towards the next Bulkhead.
-    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
-Control Room.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation Control Room.
      To your right is the closed and locked door into the cargo section.
 
 > open door with handle
@@ -299,8 +265,7 @@ You float in a small room with a long bank of control panels along one wall and 
 
 All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
 
-    Above you is the open door to engineering airlock 1.
-    Below you is the corridor that leads back towards cargo hold 3.
+Above you is the open door to engineering airlock 1. Below you is the corridor that leads back towards cargo hold 3.
      On the opposite wall from the controls is a locker.
 
 > open locker
@@ -461,8 +426,7 @@ As you continue along the tunnel the smell gets worse.   Until you come to a cha
 
 Trying to breath as shallowly as possible you float in the chamber. Keeping as far as possible from the orange globules and the dried out lumps of brown matter floating between the discarded, half eaten tins of food.
 
-    A large patch of orange mould is growing on a crate to your right.
-    Below you is the exit from the room.
+A large patch of orange mould is growing on a crate to your right. Below you is the exit from the room.
      Floating in the middle of the chamber is a crumpled pice of paper.
 
 > down
@@ -740,23 +704,14 @@ Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrecti
 [ Sleep capsule                                        Score: 180  Moves: 84 ]
 You emerge coughing from a cloud of dark green smoke.
 
-    You are floating in an tiny enclosed space.  In the darkness you can
-just make out the shape of what you think is the main control board for
-the deep sleep capsules.  All the displays seem to be showing red flashing
-lights.  As you try to sit up you hit your head on the lid of the capsule.
-Obviously it did not open when you were revived as it should have.  You
-will have to open it manually.
+You are floating in an tiny enclosed space.  In the darkness you can just make out the shape of what you think is the main control board for the deep sleep capsules.  All the displays seem to be showing red flashing lights.  As you try to sit up you hit your head on the lid of the capsule. Obviously it did not open when you were revived as it should have.  You will have to open it manually.
      Under your right hand is the manual button that will open the capsule.
 
 > push button
 [ Control Room                                         Score: 180  Moves: 85 ]
 You hear a sharp click and the hiss of escaping air.  You think "that was a mistake.  There's a vacuum on the other side, that's why it did not open automatically".   But the hissing soon stops.   Calming down you realise that there must just have been a slight difference in air pressure between the capsule and the control room.   Breathing deeply you push yourself out of the capsule.
 
-    Slowly you tumble as you float in the control room.  It is very dark,
-even the emergency lighting seems to have failed.  All you can see are the
-few remaining readouts on the control boards, they all show red warning
-lights.  As you continue to tumble you see that most of the controls have
-been smashed and the circuit boards pulled out.
+Slowly you tumble as you float in the control room.  It is very dark, even the emergency lighting seems to have failed.  All you can see are the few remaining readouts on the control boards, they all show red warning lights.  As you continue to tumble you see that most of the controls have been smashed and the circuit boards pulled out.
      Floating in front of you is a dark snake like electrical cable.
      Floating beside you is a battered circuit board.
      Below you can just make out the shapes of the deep sleep capsules.
@@ -765,9 +720,7 @@ been smashed and the circuit boards pulled out.
 [ Control Room                                         Score: 180  Moves: 86 ]
 As you touch the cable you are relieved to discover that it is not live.  You pull the cable towards you.  At first the cable is slack, but soon it pulls taught and you start to move.  You pull yourself hand over hand along the cable until you reach a wall.
 
-    You hold onto the wall of the cabin beside a large hole, through which
-you can just make out the electronic remains of the ship's life support
-computer.
+You hold onto the wall of the cabin beside a large hole, through which you can just make out the electronic remains of the ship's life support computer.
      Looking around you see that you are beside the door to the control room.
 
 > open door
@@ -776,8 +729,7 @@ Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, bu
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-    In front of you is the open door to the control room.
-    On either side of you the link corridor curves away into the darkness.
+In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
 
@@ -806,9 +758,7 @@ You are having great trouble breathing.  The air here is very thin. You take a d
 
     You push yourself off the wall and float through the door.
 
-    You float in number one bulkhead airlock, which allows access to
-sections A and D.  The display above the control panel shows that the air
-pressure in section D is dangerously low and that section A is in vacuum.
+You float in number one bulkhead airlock, which allows access to sections A and D.  The display above the control panel shows that the air pressure in section D is dangerously low and that section A is in vacuum.
      To your left is the closed door to section A.
      To your right is the open door to section D.
      In front of you are the airlock controls.
@@ -832,8 +782,7 @@ You hear the sound of a pump starting up and a hiss as the air is sucked out of 
     Pushing yourself from the opposite door you sail out of the airlock.
 
     This section of corridor has been completely destroyed by fire.
-    Behind you the link corridor stretches back towards the living
-quarters.
+    Behind you the link corridor stretches back towards the living quarters.
      In front of you is the open door to bulkhead airlock 1.
 
 > back
@@ -887,9 +836,7 @@ You push the open button on the airlock control panel and the airlock door slide
 [ Bulkhead Airlock 2                                  Score: 190  Moves: 102 ]
 Catching hold of the edge of the door you pull yourself into the airlock.
 
-    You float in number two bulkhead airlock, which allows access to
-sections A and B.  The display above the control panel shows that section
-A is in vacuum, but that the air pressure in section B is normal.
+You float in number two bulkhead airlock, which allows access to sections A and B.  The display above the control panel shows that section A is in vacuum, but that the air pressure in section B is normal.
      To your left is the open door to section B.
      To your right is the open door to section A.
      In front of you are the airlock controls.
@@ -900,11 +847,7 @@ A is in vacuum, but that the air pressure in section B is normal.
 [ Section B Link Corridor                             Score: 190  Moves: 103 ]
     Catching hold of the door you pull yourself through.
 
-    You are in Section B floating in a very short section of corridor.
-The lights in this section of corridor have all been smashed.  The only
-light comes from the control panel of Bulkhead Airlock 2 that is directly
-in front of you and a dim light from the half open door into the main
-Control Room.
+You are in Section B floating in a very short section of corridor. The lights in this section of corridor have all been smashed.  The only light comes from the control panel of Bulkhead Airlock 2 that is directly in front of you and a dim light from the half open door into the main Control Room.
      To your left is the buckled, half open door into the control room.
      In front of you is the open door to bulkhead airlock 2.
      Behind you is the open door to bulkhead airlock 3.
@@ -913,10 +856,7 @@ Control Room.
 [ Bulkhead Airlock 3                                  Score: 190  Moves: 104 ]
 Catching hold of the edge of the door you pull yourself into the airlock.
 
-    You float in number three bulkhead airlock, which allows access
-between sections B and C.  The display above the control panel and the
-panel itself have been smashed.  The doors to both sections B and C are
-open and their control panels have also been smashed.
+You float in number three bulkhead airlock, which allows access between sections B and C.  The display above the control panel and the panel itself have been smashed.  The doors to both sections B and C are open and their control panels have also been smashed.
      To your left is the open door to section C.
      To your right is the open door to section B.
 
@@ -926,8 +866,7 @@ open and their control panels have also been smashed.
 
 You float in front of the open door to Bulkhead Airlock 3.  The control panel looks undamaged.  But it is completely dead and does not respond when you touch the controls.
 
-    Behind you the corridor curves away back towards the door into the
-Cargo Section.
+Behind you the corridor curves away back towards the door into the Cargo Section.
      In front of you is the open door to bulkhead airlock 3.
 
 > back
@@ -937,8 +876,7 @@ Looking down the corridor you judge the curve and jump.  You sail through the ai
 Holding onto the wall of the link corridor you float beside the door into the cargo section.
 
     Ahead the link corridor curves away from you towards the next Bulkhead.
-    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation
-Control Room.
+    Behind you it goes back towards Bulkhead Airlock 4 and the Navigation Control Room.
      To your right is the open door into the cargo section.
 
 > right
@@ -961,8 +899,7 @@ You float in a small room with a long bank of control panels along one wall and 
 
 All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
 
-    Above you is the open door to engineering airlock 1.
-    Below you is the corridor that leads back towards cargo hold 3.
+Above you is the open door to engineering airlock 1. Below you is the corridor that leads back towards cargo hold 3.
      On the opposite wall from the controls is a locker.
 
 > up
@@ -1075,14 +1012,12 @@ The fuel tank towers above you against the interstellar night and its bulk stret
 
 Attached to the fuel tank with quite a number of cables is a prefab dome.
 
-    To your left and right a line of handholds runs parallel to the top of
-the fuel tank.
+To your left and right a line of handholds runs parallel to the top of the fuel tank.
      Above you is the entrance to the prefab dome.
 
 > up
 [ Escape Pod                                          Score: 235  Moves: 123 ]
-    You are floating inside a small prefab dome.
-    Below you is the door to the prefab dome.
+You are floating inside a small prefab dome. Below you is the door to the prefab dome.
      Crudely fixed to the wall beside the door is a red button.
      On the other side of the dome is a deep sleep capsule
 

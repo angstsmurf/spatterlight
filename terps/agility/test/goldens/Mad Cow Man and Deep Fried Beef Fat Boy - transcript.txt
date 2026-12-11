@@ -26,15 +26,9 @@ Man, what a hangover!
 [Press any key...]
 
 [ Shabby Flat                                             Score: 0  Moves: 0 ]
-This is your flat.  It contains such various and sundry items as
-week-old newspapers, offtrack betting slips, a pile of dirty laundry,
-one half bottle of ketchup (in refridgerator) and one broken reading
-lamp (Strangely enough, also in the refridgerator).  There is a bed next
-to the window and a television that only receives BBC2 and then only on
-Sundays.  All in all, a dreary mess. The door leads south.
+This is your flat.  It contains such various and sundry items as week-old newspapers, offtrack betting slips, a pile of dirty laundry, one half bottle of ketchup (in refridgerator) and one broken reading lamp (Strangely enough, also in the refridgerator).  There is a bed next to the window and a television that only receives BBC2 and then only on Sundays.  All in all, a dreary mess. The door leads south.
    There is an empty bottle of Ribena here, trying very hard to be not noticed.
-   There is a Tube schedule on the floor, nestled between disused pairs of
-undies.
+   There is a Tube schedule on the floor, nestled between disused pairs of undies.
 
 > s
 [ Outside the Shabby Flat                                 Score: 0  Moves: 1 ]
@@ -50,9 +44,7 @@ This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie,
 
 > w
 [ Booth                                                   Score: 0  Moves: 4 ]
-This booth is well worn from the buttocks of many a foolhardy soul.  The
-only thing special about it is the small lightbulb above it and a
-somewhat lingering smell of hamburgers.
+This booth is well worn from the buttocks of many a foolhardy soul.  The only thing special about it is the small lightbulb above it and a somewhat lingering smell of hamburgers.
    The table groans in protest beneath the weight of a large round of cheese.
 
 > get cheese
@@ -65,16 +57,7 @@ This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie,
 
 > e
 [ W.C.                                                    Score: 0  Moves: 7 ]
-Duffy's washroom is even more reviled than the contents of the various
-filled puff pasteries to be found in the roating dais next to the till.
-One entire corner seems to have had inflicted upon it a sort of
-fungus that Duffy once attempted to kill with battery acid and a sharp
-stick.  It survived and has spent most of it's time seething.  The bowl
-is encrusted with a different colored fungus that has been there at
-least since the Roman occupation.  The safest thing to use is the sink,
-and even then it usually sprays a litre of water onto your crotch.
-It's a loo.  It really stinks in here. You can return to the Duffy's to the
-west.
+Duffy's washroom is even more reviled than the contents of the various filled puff pasteries to be found in the roating dais next to the till. One entire corner seems to have had inflicted upon it a sort of fungus that Duffy once attempted to kill with battery acid and a sharp stick.  It survived and has spent most of it's time seething.  The bowl is encrusted with a different colored fungus that has been there at least since the Roman occupation.  The safest thing to use is the sink, and even then it usually sprays a litre of water onto your crotch. It's a loo.  It really stinks in here. You can return to the Duffy's to the west.
    There is a toilet plunger hiding behind the bog.
    On the wall is inscribed, "For a beefy time, call 155899817.
 

@@ -1218,7 +1218,8 @@ You are wandering around in an oozing swamp.  It's just like all the other oozin
 You are wandering around in an oozing swamp.  It's just like all the other oozing swamps you have been in, except there are some skinny trees here with a lot of shrubbery stuff at the top.  They aren't big enough for you to climb. There is an exit to the west.  You don't like it here.
 
    There is an alligator-looking thing here.
-   Daar is here, gathering information. The alligator seems to be getting angrier.
+   Daar is here, gathering information.
+The alligator seems to be getting angrier.
 
 > yell
 [ Swamp                                               Score: 230  Moves: 208 ]
@@ -1796,8 +1797,7 @@ You try to move the altar, and can't quite manage it by yourself.  Daar comes ov
 
 > d
 [ Stairs                                              Score: 255  Moves: 284 ]
-You are standing at the top of a long, straight stairway that seems to go
-downward indefinitely.
+You are standing at the top of a long, straight stairway that seems to go downward indefinitely.
    Daar is here, gathering information.
    Odie is here, patiently waiting for something exciting to happen.
    There is an invisible presence here.
@@ -2063,8 +2063,7 @@ You are on a long, straight stairway.  You can go either up or down.
 
 > u
 [ Stairs                                              Score: 265  Moves: 340 ]
-You are standing at the top of a long, straight stairway that seems to go
-downward indefinitely.
+You are standing at the top of a long, straight stairway that seems to go downward indefinitely.
    Daar is here, gathering information.
    Odie is here, patiently waiting for something exciting to happen.
    There is an invisible presence here.

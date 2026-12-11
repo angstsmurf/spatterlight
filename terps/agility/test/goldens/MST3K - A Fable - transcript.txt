@@ -252,10 +252,7 @@ You are now carrying the huge fish.
 
 > open fish
 [ the theatre                                            Score: 20  Moves: 3 ]
-The huge fish opens easily in your hands. Inside the fish there
-is a silver key.
-The huge fish is now open.
-Inside, you see the following:
+The huge fish opens easily in your hands. Inside the fish there is a silver key. The huge fish is now open. Inside, you see the following:
    Silver key
 
 > get key

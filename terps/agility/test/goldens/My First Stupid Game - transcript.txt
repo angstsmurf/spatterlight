@@ -36,9 +36,7 @@ You feel that if you don't piss soon, your bladder will explode.
 
 > w
 [ Blue Room                                               Score: 0  Moves: 3 ]
-You are in the Blue Room.  There are lots of blue things here.
-Someone has drawn graffiti on the walls with crayon.  There is a
-single exit to the east.
+You are in the Blue Room.  There are lots of blue things here. Someone has drawn graffiti on the walls with crayon.  There is a single exit to the east.
    There is a battery-operated flashlight here.
    There is a blue crayon here.
 You do a little dance, trying to restrain your urge to piss.
@@ -109,9 +107,7 @@ You really, really need to piss.
 
 > s
 [ Purple room                                            Score: 1  Moves: 17 ]
-You are in the purple room.  Everything in the room is purple, except
-for a white toilet standing in the center of the room.  There is a
-single exit to the north.
+You are in the purple room.  Everything in the room is purple, except for a white toilet standing in the center of the room.  There is a single exit to the north.
    There is a toilet here.
 
 > unlock toilet with key

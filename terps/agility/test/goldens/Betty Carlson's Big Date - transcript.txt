@@ -32,8 +32,7 @@ You are on the front porch of a white clapboard house.  The entrance to the hous
 
 > w
 [ Foyer                                                   Score: 0  Moves: 1 ]
-This is the foyer.  A windowseat and coat rack are built into the walls,
-which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+This is the foyer.  A windowseat and coat rack are built into the walls, which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
    There is a small hole in the windowseat.
 
 > w
@@ -46,8 +45,7 @@ You are in the dining room.  A pleasant fragrance seems to be coming from the ro
 
 > n
 [ Cedar closet                                            Score: 0  Moves: 4 ]
-This is a small cedar closet, barely large enough to stand up in.  The smell
-of the cedar is overpowering.
+This is a small cedar closet, barely large enough to stand up in.  The smell of the cedar is overpowering.
    There is a coat hanger here.
 
 > get hanger
@@ -81,8 +79,7 @@ You are in the dining room.  A pleasant fragrance seems to be coming from the ro
 
 > s
 [ Kitchen                                               Score: 10  Moves: 12 ]
-This is the kitchen.  Light is coming from a flourescent fixture on the
-ceiling.  Against the south wall is an icebox.
+This is the kitchen.  Light is coming from a flourescent fixture on the ceiling.  Against the south wall is an icebox.
    There is a glass of water here.
    There is food here.
    There is a bottle of cheap wine here.
@@ -106,8 +103,7 @@ This is a large living room.  Windows are at the south and north ends of the roo
 
 > s
 [ Foyer                                                 Score: 10  Moves: 17 ]
-This is the foyer.  A windowseat and coat rack are built into the walls,
-which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+This is the foyer.  A windowseat and coat rack are built into the walls, which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
    There is a small hole in the windowseat.
 
 > get key
@@ -153,8 +149,7 @@ You are in the dining room.  A pleasant fragrance seems to be coming from the ro
 
 > s
 [ Kitchen                                               Score: 30  Moves: 28 ]
-This is the kitchen.  Light is coming from a flourescent fixture on the
-ceiling.  Against the south wall is an icebox.
+This is the kitchen.  Light is coming from a flourescent fixture on the ceiling.  Against the south wall is an icebox.
    There is a glass of water here.
    There is food here.
    There is a bottle of cheap wine here.
@@ -173,8 +168,7 @@ This is the north basement, which is separated from the rest of the basement by 
 
 > s
 [ Southeast basement                                    Score: 30  Moves: 32 ]
-You are in the southeast basement.  The lone light bulb dimly illuminates
-dust kittens on the floor.
+You are in the southeast basement.  The lone light bulb dimly illuminates dust kittens on the floor.
    There is an old key here.
 
 > get key
@@ -192,9 +186,7 @@ The door is now open.
 
 > go door
 [ Under the porch                                       Score: 30  Moves: 36 ]
-You are underneath the front porch in a four-foot-high crawlspace.
-Scattered garbage indicates that this is where Derek has been spending his
-free time.
+You are underneath the front porch in a four-foot-high crawlspace. Scattered garbage indicates that this is where Derek has been spending his free time.
    There is a pile of smeary papers here.
 
 > get papers
@@ -225,9 +217,7 @@ You are in the laundry room.  Powdered Oxydol and dog hair is scattered over the
 
 > w
 [ Back porch                                            Score: 40  Moves: 43 ]
-You are on the back porch.  Once open to the elements, the porch is now covered
-with a corrigated metal roof.  A door leads into the house to the East.  The
-back yard is West.
+You are on the back porch.  Once open to the elements, the porch is now covered with a corrigated metal roof.  A door leads into the house to the East.  The back yard is West.
    There is an old tool chest here.
 
 > unlock chest
@@ -308,9 +298,7 @@ You are standing on a walkway in the back yard.  Weeds almost cover the path. To
 
 > e
 [ Back porch                                            Score: 80  Moves: 61 ]
-You are on the back porch.  Once open to the elements, the porch is now covered
-with a corrigated metal roof.  A door leads into the house to the East.  The
-back yard is West.
+You are on the back porch.  Once open to the elements, the porch is now covered with a corrigated metal roof.  A door leads into the house to the East.  The back yard is West.
    There is an old key here.
    There is a tube of glue here.
    There is a hook which was once a coat hanger.
@@ -323,8 +311,7 @@ You are in the laundry room.  Powdered Oxydol and dog hair is scattered over the
 
 > n
 [ Kitchen                                               Score: 80  Moves: 63 ]
-This is the kitchen.  Light is coming from a flourescent fixture on the
-ceiling.  Against the south wall is an icebox.
+This is the kitchen.  Light is coming from a flourescent fixture on the ceiling.  Against the south wall is an icebox.
    There is a glass of water here.
    There is food here.
    There is a bottle of cheap wine here.
@@ -339,8 +326,7 @@ This is a large living room.  Windows are at the south and north ends of the roo
 
 > s
 [ Foyer                                                 Score: 80  Moves: 66 ]
-This is the foyer.  A windowseat and coat rack are built into the walls,
-which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
+This is the foyer.  A windowseat and coat rack are built into the walls, which are paneled with inlayed oak.  Exits lead East and West.  Stairs go up.
    There is a small hole in the windowseat.
 
 > u
@@ -349,8 +335,7 @@ This is the upstairs hallway.  A large light fixture hangs suspended from the mi
 
 > e
 [ Rec room                                              Score: 80  Moves: 68 ]
-This is the recreation room.  A television is blaring with no one to watch.
-From the window in the east wall you can see the front porch roof.
+This is the recreation room.  A television is blaring with no one to watch. From the window in the east wall you can see the front porch roof.
    The TV has an unusually good picture.
 
 > open window
@@ -367,8 +352,7 @@ You drop the ladder.
 
 > climb ladder
 [ Roof                                                  Score: 80  Moves: 72 ]
-You are on the top roof of the house, a steep peak covered with asphalt
-shingles and bird droppings.  It is windy up here.
+You are on the top roof of the house, a steep peak covered with asphalt shingles and bird droppings.  It is windy up here.
    There is a TV antenna mounted on the peak of the roof.
 
 > examine antenna
@@ -381,14 +365,12 @@ You pick up the gold ring.
 
 > d
 [ Porch roof                                            Score: 90  Moves: 75 ]
-You are standing on the roof of the front porch.  You can see the peak of the
-courthouse in the distance.  The Rec room is to the West.
+You are standing on the roof of the front porch.  You can see the peak of the courthouse in the distance.  The Rec room is to the West.
    There is a long ladder resting against the wall.
 
 > w
 [ Rec room                                              Score: 90  Moves: 76 ]
-This is the recreation room.  A television is blaring with no one to watch.
-From the window in the east wall you can see the front porch roof.
+This is the recreation room.  A television is blaring with no one to watch. From the window in the east wall you can see the front porch roof.
    The TV now has a bad picture.
 
 > w
@@ -397,8 +379,7 @@ This is the upstairs hallway.  A large light fixture hangs suspended from the mi
 
 > n
 [ Upstairs bathroom                                     Score: 90  Moves: 78 ]
-You are in the upstairs bathroom.  From the window on the north wall you can
-see over the neighbor's house.  Exits lead South and West.
+You are in the upstairs bathroom.  From the window on the north wall you can see over the neighbor's house.  Exits lead South and West.
    There is a medicine cabinet on the south wall of the bathroom.
 
 > open cabinet
@@ -420,8 +401,7 @@ You are standing in the middle of Derek and Danny's bedroom.  This is a very mes
 
 > u
 [ Attic                                                Score: 100  Moves: 83 ]
-You are in the attic.  Signs of squirrels and rats may be seen on the floor.
-The stairs go down.
+You are in the attic.  Signs of squirrels and rats may be seen on the floor. The stairs go down.
    There is a Halloween costume here.
 
 > examine costume
@@ -442,20 +422,17 @@ This is the upstairs hallway.  A large light fixture hangs suspended from the mi
 
 > n
 [ Upstairs bathroom                                    Score: 120  Moves: 88 ]
-You are in the upstairs bathroom.  From the window on the north wall you can
-see over the neighbor's house.  Exits lead South and West.
+You are in the upstairs bathroom.  From the window on the north wall you can see over the neighbor's house.  Exits lead South and West.
    There is a medicine cabinet on the south wall of the bathroom.
 
 > w
 [ Betty's bedroom                                      Score: 120  Moves: 89 ]
-This is your bedroom!  You know your way around in here.  Exits go South and
-East.
+This is your bedroom!  You know your way around in here.  Exits go South and East.
    There is a message scrawled in lipstick on the rear wall.
 
 > s
 [ Closet                                               Score: 130  Moves: 90 ]
-You are in a small closet.  The only light in the room is from the doorway to
-the north.
+You are in a small closet.  The only light in the room is from the doorway to the north.
    There is a pair of red high-heeled shoes here.
 
 > get shoes
@@ -464,8 +441,7 @@ You pick up the high-heeled shoes.
 
 > n
 [ Betty's bedroom                                      Score: 130  Moves: 92 ]
-This is your bedroom!  You know your way around in here.  Exits go South and
-East.
+This is your bedroom!  You know your way around in here.  Exits go South and East.
    There is a message scrawled in lipstick on the rear wall.
 
 > read message

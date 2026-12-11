@@ -289,6 +289,7 @@ agt_newline (void)
   if (!BATCH_MODE)
     {
       gagt_lineref_t line;
+      int list_mark;
 
       /* Update the apparent (virtual) window x position. */
       curr_x = 0;
@@ -309,7 +310,9 @@ agt_newline (void)
       line->keeps_hyphen = FALSE;
 
       /* The interpreter flags the lines of its object lists. */
-      line->is_list_item = take_list_line ();
+      list_mark = take_list_line ();
+      line->is_list_item = (list_mark == LIST_ENTRY_START);
+      line->in_list = (list_mark != 0);
 
       /* For now, default the remaining page buffer fields for the line. */
       line->paragraph = NULL;

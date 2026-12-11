@@ -70,9 +70,7 @@ to kick the door open, leading to a dark room.
 g
 
 [ Dark Pit                                                Score: 0  Moves: 0 ]
-You are in a deep pit.  Climbing back up is simply impossible: the side of the
-pit is far too steep and is too slippery to grip.  Through a shattered wooden
-door, you can faintly make out an exit to the west.
+You are in a deep pit.  Climbing back up is simply impossible: the side of the pit is far too steep and is too slippery to grip.  Through a shattered wooden door, you can faintly make out an exit to the west.
    There is an iron crowbar here.
    There is a disposable atomic flashlight here.
 
@@ -90,9 +88,7 @@ The flashlight is now on.
 
 > w
 [ Storage Room                                            Score: 1  Moves: 4 ]
-You are in a small, dimly-lit room.  Empty shelves line the wall; this must
-have been a storage room of some sort.  A broken plastic door leads east, back
-to the pit you fell into.  Another open door leads west.
+You are in a small, dimly-lit room.  Empty shelves line the wall; this must have been a storage room of some sort.  A broken plastic door leads east, back to the pit you fell into.  Another open door leads west.
    There is a large wooden crate here.
    There is a small laser-powered handgun here.
    There is a grey wolf here, snarling and growling at you.
@@ -111,22 +107,18 @@ This is a large long corridor, leading north and south.  To the east, an open do
 
 > n
 [ N End of Corridor                                       Score: 1  Moves: 8 ]
-This is the north end of a long corridor.  An open doorway leads east; an arch
-leads north.  The flashlight flickers on and off, but finally stays on.
+This is the north end of a long corridor.  An open doorway leads east; an arch leads north.  The flashlight flickers on and off, but finally stays on.
    Over the arch is a sign.
 
 > n
 [ Entry Hall                                              Score: 1  Moves: 9 ]
-This is a small entry hall.  An arch leads south to a corridor; smaller arches
-lead east and west.  Another passage goes north.
+This is a small entry hall.  An arch leads south to a corridor; smaller arches lead east and west.  Another passage goes north.
    There is a metal desk near the door.
       There is a small drawer. (in the desk)
 
 > e
 [ Collapsed Room                                         Score: 3  Moves: 10 ]
-Something terrible has happened here, probably a cave-in.  The walls have
-collapsed, and all exits are blocked except the door to the west through which
-you entered.  Dirt and mud cover much of the floor.
+Something terrible has happened here, probably a cave-in.  The walls have collapsed, and all exits are blocked except the door to the west through which you entered.  Dirt and mud cover much of the floor.
    There is a small, square, electronic module here.
 
 > get module
@@ -135,8 +127,7 @@ You pick up the rt module.
 
 > w
 [ Entry Hall                                             Score: 3  Moves: 12 ]
-This is a small entry hall.  An arch leads south to a corridor; smaller arches
-lead east and west.  Another passage goes north.
+This is a small entry hall.  An arch leads south to a corridor; smaller arches lead east and west.  Another passage goes north.
    There is a metal desk near the door.
       There is a small drawer. (in the desk)
 
@@ -158,8 +149,7 @@ You pick up the plastic key.
 
 > s
 [ N End of Corridor                                      Score: 3  Moves: 16 ]
-This is the north end of a long corridor.  An open doorway leads east; an arch
-leads north.  The flashlight flickers on and off, but finally stays on.
+This is the north end of a long corridor.  An open doorway leads east; an arch leads north.  The flashlight flickers on and off, but finally stays on.
    Over the arch is a sign.
 
 > s
@@ -172,9 +162,7 @@ This is the south end of a long north-south corridor.  You see a large red trian
 
 > s
 [ Elevator                                               Score: 3  Moves: 19 ]
-This is an elevator car, with an electroluminescent control panel.  The
-turbo-thrusters hum quietly beneath your feet, ready to rush you to your
-destination.
+This is an elevator car, with an electroluminescent control panel.  The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
    There is a blue square visible on the control console.
 
 > push square
@@ -191,9 +179,7 @@ car is traveling.
    As suddenly as it started, the car brakes, cuts to the west, and stops.  To
 your surprise and confusion, the door opens behind you, to the south.
 
-This is an elevator car, with an electroluminescent control panel.  The
-turbo-thrusters hum quietly beneath your feet, ready to rush you to your
-destination.
+This is an elevator car, with an electroluminescent control panel.  The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
    There is a red triangle visible on the control console.
 
 > s

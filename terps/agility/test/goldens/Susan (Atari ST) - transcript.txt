@@ -37,9 +37,7 @@ approve modifications. So, on with the game. Enjoy!
 [Press any key...]
 
 [ Sidewalk                                                Score: 0  Moves: 0 ]
-This is the sidewalk in front of your girlfriend Susan's house, which
-is toward the east from here. To the south is the sidewalk in front of
-the city park.
+This is the sidewalk in front of your girlfriend Susan's house, which is toward the east from here. To the south is the sidewalk in front of the city park.
    A bronze plaque has an inscription on it.
 
 > s
@@ -64,14 +62,12 @@ This is the upstairs hall. The stairs go down, and to the south is your bedroom.
 
 > s
 [ Your Bedroom                                            Score: 0  Moves: 6 ]
-This is your bedroom. Unfortunately, it is much too messy to bring
-your girlfriend Susan here.  The door is to the north.
+This is your bedroom. Unfortunately, it is much too messy to bring your girlfriend Susan here.  The door is to the north.
    Your wooden dresser is against the wall.
 
 > open dresser
 [ Your Bedroom                                            Score: 0  Moves: 7 ]
-This is your bedroom. Unfortunately, it is much too messy to bring
-your girlfriend Susan here.  The door is to the north.
+This is your bedroom. Unfortunately, it is much too messy to bring your girlfriend Susan here.  The door is to the north.
    You see a flashlight you keep for emergencies.
    Your wooden dresser is open.
 
@@ -93,14 +89,12 @@ This is the living room of your house. The kitchen is to the north, while toward
 
 > n
 [ Kitchen                                                Score: 0  Moves: 12 ]
-This is the kitchen of your house. To the south is the living room.
-Your refrigerator and kitchen stove could use a good cleaning!
+This is the kitchen of your house. To the south is the living room. Your refrigerator and kitchen stove could use a good cleaning!
    You see your refrigerator.
 
 > open refrigerator
 [ Kitchen                                                Score: 0  Moves: 13 ]
-This is the kitchen of your house. To the south is the living room.
-Your refrigerator and kitchen stove could use a good cleaning!
+This is the kitchen of your house. To the south is the living room. Your refrigerator and kitchen stove could use a good cleaning!
    You see a large bottle of Cola.
    Your refrigerator is standing open.
 
@@ -126,14 +120,12 @@ This is the sidewalk in front of the City Park, which is east of here. The sidew
 
 > e
 [ City Park                                              Score: 0  Moves: 19 ]
-This is the city park, deserted at this time of night. To the west is
-the sidewalk.
+This is the city park, deserted at this time of night. To the west is the sidewalk.
    There is a closed dumpster here.
 
 > open dumpster
 [ City Park                                              Score: 0  Moves: 20 ]
-This is the city park, deserted at this time of night. To the west is
-the sidewalk.
+This is the city park, deserted at this time of night. To the west is the sidewalk.
    You see a rusty crowbar that someone discarded.
    There is an opened dumpster here.
 
@@ -186,10 +178,7 @@ Oh, oh! This construction site is a complete tangle of piles of lumber and build
 
 > d
 [ Under Lumber                                          Score: 10  Moves: 32 ]
-This is a little hollowed out place under the pile of lumber, where
-the construction workers sometimes go to eat their lunch (and be
-out of sight of the boss, if they are goofing off).
-You can leave here by going up.
+This is a little hollowed out place under the pile of lumber, where the construction workers sometimes go to eat their lunch (and be out of sight of the boss, if they are goofing off). You can leave here by going up.
    You see a $20 bill that someone dropped.
 
 > get bill
@@ -215,18 +204,14 @@ This is the sidewalk in front of the drugstore to your east. North of here, the 
 
 > e
 [ Drug Store                                            Score: 10  Moves: 38 ]
-This is your friendly neighborhood pharmacy, where you buy such
-necessities as toothpaste, aspirin, and, when you are lucky, rubbers.
-There is a clerk standing at the counter. The exit is toward the west.
+This is your friendly neighborhood pharmacy, where you buy such necessities as toothpaste, aspirin, and, when you are lucky, rubbers. There is a clerk standing at the counter. The exit is toward the west.
    The clerk is a 21 year old college girl who approves of your using rubbers.
 
 > buy condom
 [ Drug Store                                            Score: 20  Moves: 39 ]
 You purchase condoms with little embarassment, since you have bought rubbers from this clerk many times before. The clerk gives you a $10 in change for the $20 you found.
 
-This is your friendly neighborhood pharmacy, where you buy such
-necessities as toothpaste, aspirin, and, when you are lucky, rubbers.
-There is a clerk standing at the counter. The exit is toward the west.
+This is your friendly neighborhood pharmacy, where you buy such necessities as toothpaste, aspirin, and, when you are lucky, rubbers. There is a clerk standing at the counter. The exit is toward the west.
    The clerk is a 21 year old college girl who approves of your using rubbers.
 
 > w
@@ -256,16 +241,12 @@ Oh, oh! This construction site is a complete tangle of piles of lumber and build
 
 > d
 [ Sidewalk                                              Score: 20  Moves: 46 ]
-This is a sidewalk outside a pawn shop. The pawn shop appears to be
-closed.
+This is a sidewalk outside a pawn shop. The pawn shop appears to be closed.
    There is a doorbell.
 
 > push bell
 [ Pawnshop                                              Score: 20  Moves: 47 ]
-This is a typical pawnshop, with various items for sale, mostly items
-that either were stolen or lost and found by other than their owners.
-The proprietor is still here, although he had closed for the day.
-There are some gold lockets in the showcase.
+This is a typical pawnshop, with various items for sale, mostly items that either were stolen or lost and found by other than their owners. The proprietor is still here, although he had closed for the day. There are some gold lockets in the showcase.
    This is a small gold locket.
    This is a small gold locket.
    This is a small gold locket.
@@ -277,8 +258,7 @@ There are some gold lockets in the showcase.
 
 > w
 [ Sidewalk                                              Score: 40  Moves: 49 ]
-This is a sidewalk outside a pawn shop. The pawn shop appears to be
-closed.
+This is a sidewalk outside a pawn shop. The pawn shop appears to be closed.
    There is a doorbell.
 
 > u
@@ -311,29 +291,19 @@ This is the sidewalk in front of the City Park, which is east of here. The sidew
 
 > n
 [ Sidewalk                                              Score: 40  Moves: 57 ]
-This is the sidewalk in front of your girlfriend Susan's house, which
-is toward the east from here. To the south is the sidewalk in front of
-the city park.
+This is the sidewalk in front of your girlfriend Susan's house, which is toward the east from here. To the south is the sidewalk in front of the city park.
    A bronze plaque has an inscription on it.
 
 > e
 [ Susan's Front Room                                    Score: 40  Moves: 58 ]
-This is the front room of your girlfriend's house. Susan looks glad to
-see you, and you sure are glad to see her! She is wearing a
-see-through nightie that really turns you on! Now if you could only
-convince her to show you that nightie in bed ...
-The only obvious exit is the front door to the west.
+This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ... The only obvious exit is the front door to the west.
    Your sexy girlfriend Susan is here.
 
 > give cola
 [ Susan's Front Room                                    Score: 40  Moves: 59 ]
 You give her the cola. She gulps it down, and thanks you: "Ah, that really hit the spot!" She smiles at you, with that cute little upturned nose that you love so much.
 
-This is the front room of your girlfriend's house. Susan looks glad to
-see you, and you sure are glad to see her! She is wearing a
-see-through nightie that really turns you on! Now if you could only
-convince her to show you that nightie in bed ...
-The only obvious exit is the front door to the west.
+This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ... The only obvious exit is the front door to the west.
    Your sexy girlfriend Susan is here.
 
 > kiss susan

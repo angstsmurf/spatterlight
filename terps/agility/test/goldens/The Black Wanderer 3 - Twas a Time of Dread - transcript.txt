@@ -80,11 +80,7 @@ You pick up the wooden branch.
 [ TELGARATH WOOD                                          Score: 7  Moves: 5 ]
 As you move the log with the branch, a tarantula scurries out and disappears into the undergrowth. You can see a coin gleaming brightly beneath the log.
 
-Here is a dark wood, a lost and desolate place of tree and log. Telgarath,
-once so proud and majestic, now rotting and festering like some discarded
-relic. Ah! What has happened to the land? What evils gnaw away at these
-trees, causing them to crumble and die? Take care, traveller, all is not well
-in this realm. Overgrown trails lead west and south through the wood.
+Here is a dark wood, a lost and desolate place of tree and log. Telgarath, once so proud and majestic, now rotting and festering like some discarded relic. Ah! What has happened to the land? What evils gnaw away at these trees, causing them to crumble and die? Take care, traveller, all is not well in this realm. Overgrown trails lead west and south through the wood.
    The coin is here.
 
 > get coin
@@ -111,11 +107,7 @@ Here stands an ancient, stone wishing well, the brickwork crumbling to dust even
 [ THE WISHING WELL                                      Score: 12  Moves: 11 ]
 As you toss the coin into the well, a little hobgoblin appears, dancing about quite merrily. 'Ta, you are too kind,' he says. 'Here's three things to keep you warm. Take one only, the others are mine. But beware, soundly, I offer this advice!'
 
-Here stands an ancient, stone wishing well, the brickwork crumbling to
-dust even as you stare at it. By the look of the well it has been standing
-here for thousands of years, perhaps even dating back to the halcyon
-years of the land's youth when all was fresh and fair and untarnished by
-the evil of men. From the well, the only way lies to the north.
+Here stands an ancient, stone wishing well, the brickwork crumbling to dust even as you stare at it. By the look of the well it has been standing here for thousands of years, perhaps even dating back to the halcyon years of the land's youth when all was fresh and fair and untarnished by the evil of men. From the well, the only way lies to the north.
    Some gloves are here.
    The mufflers lie here.
    An old coat is before you.
@@ -153,10 +145,7 @@ No further passage can be found in these mountains but a strange dim light hover
 [ THE MYSTIC PEAKS                                      Score: 14  Moves: 19 ]
 As you push the boulder to one side, you discover an old, worn hunting horn lodged underneath it.
 
-No further passage can be found in these mountains but a strange dim light
-hovers overhead as you pick your way through screes and huge boulders.
-Nothing grows in this strangely silent place but the atmosphere seems laden
-with dread. You could cut it with a knife. The only path leads south again.
+No further passage can be found in these mountains but a strange dim light hovers overhead as you pick your way through screes and huge boulders. Nothing grows in this strangely silent place but the atmosphere seems laden with dread. You could cut it with a knife. The only path leads south again.
    The horn is lying in front of you.
 
 > get horn
@@ -179,10 +168,7 @@ The interior of the apothecary is dusty and unused. No medicines appear to remai
 [ THE APOTHECARY                                        Score: 16  Moves: 24 ]
 Within the cupboard you find an old potion bottle.
 
-The interior of the apothecary is dusty and unused. No medicines appear
-to remain on the dirty shelves and little else can be seen in the dingy room
-apart from a filthy, old cupboard lying in one corner. The way out lies to the
-south.
+The interior of the apothecary is dusty and unused. No medicines appear to remain on the dirty shelves and little else can be seen in the dingy room apart from a filthy, old cupboard lying in one corner. The way out lies to the south.
    The potion is here.
 
 > get potion
@@ -201,10 +187,7 @@ This tiny one-roomed house seems as deserted as the rest of the hamlet. One grim
 [ WITHIN THE HOUSE                                      Score: 18  Moves: 28 ]
 You manage to move the floorboard slightly and discover something lodged beneath it!
 
-This tiny one-roomed house seems as deserted as the rest of the hamlet. One
-grimy window allows only a sliver of light into the otherwise darkened room.
-There appears to be no furniture of any description, the bare floorboards
-telling their own sad story. The way out lies to the north.
+This tiny one-roomed house seems as deserted as the rest of the hamlet. One grimy window allows only a sliver of light into the otherwise darkened room. There appears to be no furniture of any description, the bare floorboards telling their own sad story. The way out lies to the north.
    The receiver is in front of you.
 
 > get receiver
@@ -231,20 +214,14 @@ The fridge is now open.
 [ WITHIN THE OLD SHED                                   Score: 18  Moves: 34 ]
 Within the fridge you find a large carcass.
 
-This shed seems to have been used as a slaughterhouse at some time or
-another. Dark bloodstains mark the floor and walls while a battered, old
-fridge sits rather ungainly against one crumbling wall. The way out lies to
-the west.
+This shed seems to have been used as a slaughterhouse at some time or another. Dark bloodstains mark the floor and walls while a battered, old fridge sits rather ungainly against one crumbling wall. The way out lies to the west.
    An old carcass lies here.
 
 > cut carcass
 [ WITHIN THE OLD SHED                                   Score: 22  Moves: 35 ]
 The carcass is very tough but you manage to slice a piece of meat off it.
 
-This shed seems to have been used as a slaughterhouse at some time or
-another. Dark bloodstains mark the floor and walls while a battered, old
-fridge sits rather ungainly against one crumbling wall. The way out lies to
-the west.
+This shed seems to have been used as a slaughterhouse at some time or another. Dark bloodstains mark the floor and walls while a battered, old fridge sits rather ungainly against one crumbling wall. The way out lies to the west.
    Some meat is before you.
    An old carcass lies here.
 
@@ -370,10 +347,7 @@ Little can be seen within this dank, dark cave which appears to have lain undist
 [ WITHIN THE CAVE                                       Score: 33  Moves: 57 ]
 Within the ashes you discover an old medallion. What a silly place for anyone to put it!
 
-Little can be seen within this dank, dark cave which appears to have lain
-undisturbed for long centuries past. The remains of an ancient fire lie upon
-the cave floor while the walls of the cave appear to be lined with scratch
-markings. The only pathway is to the north.
+Little can be seen within this dank, dark cave which appears to have lain undisturbed for long centuries past. The remains of an ancient fire lie upon the cave floor while the walls of the cave appear to be lined with scratch markings. The only pathway is to the north.
    The medallion is here.
 
 > get medallion
@@ -426,11 +400,7 @@ As though a demarcation line had been crossed, the Forgotten Hills end somewhat 
 
 > s
 [ MISTLANDS                                             Score: 38  Moves: 67 ]
-The mist and darkness here is truly oppressive and as you trudge wearily
-through these lands you can observe strange shadows flitting about here and
-there. A tiredness seems to be creeping over you as if these mists were
-sapping your very life energy...... Pathways lead north and south through the
-mist....
+The mist and darkness here is truly oppressive and as you trudge wearily through these lands you can observe strange shadows flitting about here and there. A tiredness seems to be creeping over you as if these mists were sapping your very life energy...... Pathways lead north and south through the mist....
    The Mysterious Shadows flit before you.
 
 > s
@@ -445,10 +415,7 @@ You stand on the edge of the Rabid Wastes, a desolate seashore that looks out ov
 [ THE RABID WASTES                                      Score: 43  Moves: 70 ]
 In the distance a braying of hounds can be heard. As you blow the horn, a distant cry is heard out to sea but your attention is now drawn to a pack of rabid dogs that surround you, their mighty jaws slavering for your blood!
 
-You stand on the edge of the Rabid Wastes, a desolate seashore that looks
-out over the sea towards a small island that lies many miles out in the damp
-mist. The waves pound mercilessly onto the ravaged shore, sending a stinging
-salt spray into your tired and weary eyes. A track leads off northward.
+You stand on the edge of the Rabid Wastes, a desolate seashore that looks out over the sea towards a small island that lies many miles out in the damp mist. The waves pound mercilessly onto the ravaged shore, sending a stinging salt spray into your tired and weary eyes. A track leads off northward.
    The Rabid Dogs growl menacingly before you.
 
 > throw meat
@@ -488,9 +455,7 @@ The giant bird Sebac arrives in answer to your call! You wait for an interminabl
 [ THE ISLAND OF WAVES                                   Score: 50  Moves: 77 ]
 Sebac rises majestically into the blue sky and carries you over the sea to the Island of Waves.
 
-Here on this beautiful island you can rest awhile from the evils that beset the
-mainland. The horror has not yet penetrated to this fair place and some still
-attractive shrubbery grows here and there. A small pathway winds west.
+Here on this beautiful island you can rest awhile from the evils that beset the mainland. The horror has not yet penetrated to this fair place and some still attractive shrubbery grows here and there. A small pathway winds west.
    The mighty Sebac spreads his wings.
 
 > w
@@ -504,9 +469,7 @@ The shrubbery would appear to be much thicker here and further passage seems imp
 [ THE ISLAND SHRUBBERY                                  Score: 52  Moves: 79 ]
 Within the shrubbery you find an old discarded snorkel.
 
-The shrubbery would appear to be much thicker here and further passage
-seems impossible. This tiny island appears to contain more greenery than
-in all the rest of the land. A pathway wends east.
+The shrubbery would appear to be much thicker here and further passage seems impossible. This tiny island appears to contain more greenery than in all the rest of the land. A pathway wends east.
    A small snorkel is here.
 
 > get snorkel
@@ -515,9 +478,7 @@ You pick up the small snorkel.
 
 > e
 [ THE ISLAND OF WAVES                                   Score: 52  Moves: 81 ]
-Here on this beautiful island you can rest awhile from the evils that beset the
-mainland. The horror has not yet penetrated to this fair place and some still
-attractive shrubbery grows here and there. A small pathway winds west.
+Here on this beautiful island you can rest awhile from the evils that beset the mainland. The horror has not yet penetrated to this fair place and some still attractive shrubbery grows here and there. A small pathway winds west.
    The mighty Sebac spreads his wings.
 
 > mount sebac
@@ -536,11 +497,7 @@ You find yourself struggling on a narrow pathway that leads over a high gorge. T
 
                        THE WORD THAT IS IN YOUR HEAD....
 
-The mist and darkness here is truly oppressive and as you trudge wearily
-through these lands you can observe strange shadows flitting about here and
-there. A tiredness seems to be creeping over you as if these mists were
-sapping your very life energy...... Pathways lead north and south through the
-mist....
+The mist and darkness here is truly oppressive and as you trudge wearily through these lands you can observe strange shadows flitting about here and there. A tiredness seems to be creeping over you as if these mists were sapping your very life energy...... Pathways lead north and south through the mist....
    The Mysterious Shadows flit before you.
 
 > n
@@ -574,11 +531,7 @@ You put on the snorkel.
 [ THE LOST LAND                                         Score: 54  Moves: 91 ]
 The swamp pulls you down below the surface but luckily you can still breathe through the snorkel and you manage to struggle safely through.
 
-You stand now, as though naked, in the Lost Land, the very portal to the
-domain of Legion. Strange etheric mists swirl about, cold and clammy to
-the skin. The land itself is devoid of features or even life. As you gaze about
-you can see in front of you the Empty Souls, massing to protect their evil
-masters. The only way lies south.
+You stand now, as though naked, in the Lost Land, the very portal to the domain of Legion. Strange etheric mists swirl about, cold and clammy to the skin. The land itself is devoid of features or even life. As you gaze about you can see in front of you the Empty Souls, massing to protect their evil masters. The only way lies south.
    The Empty Souls wander just in front of you.
 
 > s
@@ -621,8 +574,7 @@ You crouch down within the small earth hole barely able to move a muscle. The ea
 [ WITHIN THE EARTH HOLE                                 Score: 68  Moves: 98 ]
 Within the earth you find a small die. (You might say it is a good place to be buried!)
 
-You crouch down within the small earth hole barely able to move a muscle.
-The earth is hot, moist and very unpleasant to the touch.
+You crouch down within the small earth hole barely able to move a muscle. The earth is hot, moist and very unpleasant to the touch.
    A small die is here.
 
 > get die
@@ -747,9 +699,7 @@ You are surrounded on all sides by narrow iron bars beyond which lie all the ric
 [ SURROUNDED BY BARS                                   Score: 75  Moves: 123 ]
 Within the bars, you find some birdseed! Now ain't that weird!
 
-You are surrounded on all sides by narrow iron bars beyond which lie all the
-riches imaginable. A vast fortune lies just inches ahead of you but it might as
-well not be there. So near and yet so far. The only pathway lies south again.
+You are surrounded on all sides by narrow iron bars beyond which lie all the riches imaginable. A vast fortune lies just inches ahead of you but it might as well not be there. So near and yet so far. The only pathway lies south again.
    Some birdseed can be seen here.
 
 > get birdseed
@@ -777,10 +727,7 @@ Here the glimmering turns north and south as though the light was being cast thr
 
 > n
 [ THE SUSPENDED DOOR                                   Score: 75  Moves: 129 ]
-The way here comes to an abrupt halt. To the north, a door seems to be
-hanging suspended in the air as though unattached to anything significant.
-The door itself has no unusual markings upon it and you wonder if your
-very sanity is deserting you. The only other way lies to the south.
+The way here comes to an abrupt halt. To the north, a door seems to be hanging suspended in the air as though unattached to anything significant. The door itself has no unusual markings upon it and you wonder if your very sanity is deserting you. The only other way lies to the south.
    The tiny bird flies just out of reach.
 
 > feed bird
@@ -798,10 +745,7 @@ Here the glimmering turns north and south as though the light was being cast thr
 
 The bird flies past you, zooms around the Valkyrie and off again. The Valkyrie takes flight in pursuit!
 
-Here in the heart of all evil you come to a sudden halt. All around is just a
-blank nothingness - a festering empty space filled with the malevolence of
-evil and horror. Only the bravest heart dare tread these rancid halls. A
-wicked way lies north from here.
+Here in the heart of all evil you come to a sudden halt. All around is just a blank nothingness - a festering empty space filled with the malevolence of evil and horror. Only the bravest heart dare tread these rancid halls. A wicked way lies north from here.
    A small key is here.
 
 > get key
@@ -858,10 +802,7 @@ Before you is the evil lair of Legion! The smell in here is vile and noxious, ca
 [ THE LAIR OF LEGION                                   Score: 85  Moves: 143 ]
 Within some of the slime, you find a flute. Now who would put such a fine instrument there? This is surely a strange place.
 
-Before you is the evil lair of Legion! The smell in here is vile and noxious,
-causing you to retch and draw back in disgust. Evil slime drips obscenely
-from these walls that move off in many directions. Each way seems equally
-disgusting and dangerous.
+Before you is the evil lair of Legion! The smell in here is vile and noxious, causing you to retch and draw back in disgust. Evil slime drips obscenely from these walls that move off in many directions. Each way seems equally disgusting and dangerous.
    A flute is here.
 
 > get flute
@@ -937,11 +878,7 @@ Before you is a doorway without a door. Something calls quietly from within. A s
 
                        THE WORD THAT IS IN YOUR HEAD....
 
-And so at last have you arrived in the yawning nest of hell! A thousand mad
-eyes stare at you as if from the spawning pits of Badraghan. There before
-you is the multitude called Legion, the perpetrators of the evil infesting the
-land - your reason for being here! With horrified eyes you realise that the
-doorway behind you has vanished!
+And so at last have you arrived in the yawning nest of hell! A thousand mad eyes stare at you as if from the spawning pits of Badraghan. There before you is the multitude called Legion, the perpetrators of the evil infesting the land - your reason for being here! With horrified eyes you realise that the doorway behind you has vanished!
    The many of Legion are here.
 
 > speak begone

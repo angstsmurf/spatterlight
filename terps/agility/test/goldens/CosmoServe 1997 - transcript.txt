@@ -1371,6 +1371,7 @@ Directory of C:\DOWNLD
 ORFWRITE  EXE      347893     5-24-01
      OVRA  TXT      127457      9-7-01
     HOWTO  TXT        3876      9-7-01
+
      SWAT  COM      423830      9-7-01
    BIBLIO  TXT        4456      9-7-01
 
@@ -1598,11 +1599,7 @@ You pick up the cold pizza.
 
 > open envelope
 [ Outside Your House                                   Score: 290  Moves: 89 ]
-Finally the delivery boy finds what he is looking for and throws a box
-at the driveway by your feet. With a giggle of relief he jumps in his car and
-roars away, wafting you in a cloud of car exhaust and pepperoni fumes.
-You have opened the envelope.
-Inside, you see the following:
+Finally the delivery boy finds what he is looking for and throws a box at the driveway by your feet. With a giggle of relief he jumps in his car and roars away, wafting you in a cloud of car exhaust and pepperoni fumes. You have opened the envelope. Inside, you see the following:
    There is a Phillips screwdriver here.
 
 > open carton

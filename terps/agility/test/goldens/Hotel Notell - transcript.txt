@@ -31,9 +31,7 @@ What a way to start a day!
 s
 
 [ HOTEL ROOM 501                                          Score: 0  Moves: 0 ]
-You are in a bedroom (not your bedroom). There is a bed here next to a
-nightstand under a mirror. A closet is to the southeast. A hallway is to the
-east.
+You are in a bedroom (not your bedroom). There is a bed here next to a nightstand under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade bed here.
    There is a mirror here.
    There is a Nightstand here.
@@ -42,8 +40,7 @@ east.
 
 > se
 [ CLOSET                                                  Score: 5  Moves: 1 ]
-You are in a closet.  It is dark but you can make out the outline
-of hanging clothes.  A room is to the northwest.
+You are in a closet.  It is dark but you can make out the outline of hanging clothes.  A room is to the northwest.
    Pants, an ugly hawaiian shirt and a pair of sneakers are here.
 
 > get clothes
@@ -61,9 +58,7 @@ You are now wearing the man's clothes.
 [ HOTEL ROOM 501                                          Score: 5  Moves: 5 ]
 You really feel sick.
 
-You are in a bedroom (not your bedroom). There is a bed here next to a
-nightstand under a mirror. A closet is to the southeast. A hallway is to the
-east.
+You are in a bedroom (not your bedroom). There is a bed here next to a nightstand under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade bed here.
    There is a Nightstand here.
    A watch is here. ( on nightstand )
@@ -92,9 +87,7 @@ You are now carrying the pocket watch.
 
 > e
 [ 5TH FLOOR WEST HALLWAY                                Score: 10  Moves: 10 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > kick alarm
@@ -115,9 +108,7 @@ You are standing in a dirty elevator.  It looks like this might have been Mr. Ot
 [ HOTEL LOBBY                                           Score: 15  Moves: 14 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    A room key is here.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
@@ -153,18 +144,14 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 
 > w
 [ 5TH FLOOR WEST HALLWAY                                Score: 30  Moves: 21 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > unlock door
 [ HOTEL ROOM 501                                        Score: 30  Moves: 22 ]
 You unlock the door to Room 501 and walk in.
 
-You are in a bedroom (not your bedroom). There is a bed here next to a
-nightstand under a mirror. A closet is to the southeast. A hallway is to the
-east.
+You are in a bedroom (not your bedroom). There is a bed here next to a nightstand under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade bed here.
    There is a Nightstand here.
    There is a mirror here.
@@ -180,9 +167,7 @@ You hear a woman's voice recorded on a tape.  She says that she is sorry but she
 
 > e
 [ 5TH FLOOR WEST HALLWAY                                Score: 35  Moves: 24 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > e
@@ -209,9 +194,7 @@ You are standing in a dirty elevator.  It looks like this might have been Mr. Ot
 [ HOTEL LOBBY                                           Score: 38  Moves: 29 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    A prostitute stands in a corner of the hotel lobby.
@@ -223,12 +206,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > w
 [ ROSCOE'S TAVERN                                       Score: 38  Moves: 31 ]
-Roscoe's Tavern is a dive.  Roscoe, who is standing behind the bar reading
-the latest race results, is the proprietor.  He is a very big man smoking
-a cigar.  He does not look too friendly.  The bar is stocked with the
-cheapest liquor you have ever seen.  On the wall you notice some sort of
-advertising poster.  A locked door lies to the north.
-The exit is to the east.
+Roscoe's Tavern is a dive.  Roscoe, who is standing behind the bar reading the latest race results, is the proprietor.  He is a very big man smoking a cigar.  He does not look too friendly.  The bar is stocked with the cheapest liquor you have ever seen.  On the wall you notice some sort of advertising poster.  A locked door lies to the north. The exit is to the east.
    Fat Roscoe the bartender is here.
 
 > get bottle
@@ -249,10 +227,7 @@ You are standing on the sidewalk.  The sidewalk continues to the west.  To the e
 
 > e
 [ WEST END OF PARK                                      Score: 43  Moves: 36 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
    A man sits on the bench.
 
@@ -266,11 +241,7 @@ You are standing in the center of the City Park.  A path continues to the east a
 
 > s
 [ DIRTY BATHROOM                                        Score: 50  Moves: 39 ]
-This place is the pits! You have never seen anything like it. The floors are
-covered with some sort of slimy substance.  The walls are green (they are
-painted white under the green). The wall seems to be alive with small
-disgusting bugs! I wouldn't touch anything if I were you.  It looks like the
-park bums use this place to sleep.  The exit is to the north.
+This place is the pits! You have never seen anything like it. The floors are covered with some sort of slimy substance.  The walls are green (they are painted white under the green). The wall seems to be alive with small disgusting bugs! I wouldn't touch anything if I were you.  It looks like the park bums use this place to sleep.  The exit is to the north.
    There is a greasy sink here.
    There is an old toilet here.
 
@@ -297,10 +268,7 @@ You are standing in the center of the City Park.  A path continues to the east a
 
 > w
 [ WEST END OF PARK                                      Score: 62  Moves: 45 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
 
 > w
@@ -317,9 +285,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                           Score: 62  Moves: 49 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    A prostitute stands in a corner of the hotel lobby.
@@ -329,10 +295,7 @@ To the south is an open door leading to the street.
 [ ROOF                                                  Score: 67  Moves: 50 ]
 The prostitute takes your money and then leads you to the roof and lies back on the tarred roof with her dress up (mercifully) over her head.  You close your eyes, hold your nose and  "do it".  When you finish, she pats you on the rear and quickly leaves the hotel. In her haste, she drops the key to the roof. You notice her throw something small off the roof down to the alley behind the hotel.
 
-You are standing on the roof at the rear of the hotel.  To the east is
-a stairwell.  Looking around you can see the city in all its glory(?)
-Looking around you can see its a long way down, so be careful not to fall.
-By the way, you've always been afraid of heights.
+You are standing on the roof at the rear of the hotel.  To the east is a stairwell.  Looking around you can see the city in all its glory(?) Looking around you can see its a long way down, so be careful not to fall. By the way, you've always been afraid of heights.
    The roof key is here.
 
 > get key
@@ -353,13 +316,7 @@ OK.  You look over the edge of the building and notice a rusty old fire escape w
 
 > d
 [ BACK ALLEY                                            Score: 77  Moves: 55 ]
-This is the alley behind the hotel.  A garbage can is here.   Stray
-cats wander around along with God knows what else.  It stinks here and
-you can barely see.  The fire escape to the hotel roof is above you.
-To the north and south are the tall walls of buildings. To the east is
-an impassable pile of trash.  To the southwest a parked garbage truck
-stands blocking your way through a dark alley to the street.  A door is
-on the wall of the building to the north.
+This is the alley behind the hotel.  A garbage can is here.   Stray cats wander around along with God knows what else.  It stinks here and you can barely see.  The fire escape to the hotel roof is above you. To the north and south are the tall walls of buildings. To the east is an impassable pile of trash.  To the southwest a parked garbage truck stands blocking your way through a dark alley to the street.  A door is on the wall of the building to the north.
    There is a condom here.
    A filthy garbage can is here.
 
@@ -403,9 +360,7 @@ You are standing in a dirty elevator.  It looks like this might have been Mr. Ot
 [ HOTEL LOBBY                                           Score: 77  Moves: 64 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1089,10 +1044,7 @@ IT IS THE AFTERNOON.
 
 > e
 [ WEST END OF PARK                                     Score: 77  Moves: 201 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
 
 > e
@@ -1101,10 +1053,7 @@ You are standing in the center of the City Park.  A path continues to the east a
 
 > e
 [ EAST SIDE OF PARK                                    Score: 77  Moves: 203 ]
-You are standing on the east side of the City Park.  A statue of a man on a
-horse is here.  The figure is covered with pigeon droppings and graffiti.
-Dense shrubbery lies to the north of the statue.  A path continues through
-the park to the west and to the east.
+You are standing on the east side of the City Park.  A statue of a man on a horse is here.  The figure is covered with pigeon droppings and graffiti. Dense shrubbery lies to the north of the statue.  A path continues through the park to the west and to the east.
    A protester is here.
    Eve Miller is here.
    A crying baby is here.
@@ -1121,35 +1070,28 @@ You are alone at last in the park with Eve.  She says she can use a drink.
 
 > w
 [ CENTER OF PARK                                       Score: 87  Moves: 205 ]
-You are standing in the center of the City Park.  A path continues to the
-east and to the west.  To the south is a public restroom.
+You are standing in the center of the City Park.  A path continues to the east and to the west.  To the south is a public restroom.
    Eve Miller is here.
 
 > w
 [ WEST END OF PARK                                     Score: 87  Moves: 206 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
    Eve Miller is here.
 
 > w
 [ SIDEWALK                                             Score: 87  Moves: 207 ]
-You are standing on the sidewalk.  The sidewalk continues to the west.  To
-the east is the City Park.
+You are standing on the sidewalk.  The sidewalk continues to the west.  To the east is the City Park.
    Eve Miller is here.
 
 > w
 [ SIDEWALK                                             Score: 87  Moves: 208 ]
-You are standing on the sidewalk.  The sidewalk continues to the west and
-to the east.  A coffee shop lies to the north.
+You are standing on the sidewalk.  The sidewalk continues to the west and to the east.  A coffee shop lies to the north.
    Eve Miller is here.
 
 > n
 [ COFFEE SHOP                                          Score: 87  Moves: 209 ]
-The coffee shop is small and drab.  No one is in sight.  You notice a
-empty table against the wall.
+The coffee shop is small and drab.  No one is in sight.  You notice a empty table against the wall.
    Eve Miller is here.
 
 > sit table
@@ -1158,8 +1100,7 @@ The waiter walks slowly to your table and tells your that today's menu is very s
 
 You turn to Eve and ask her what she will have.  She says "I've been simply dying for a cup of coffee."
 
-You sit at the empty table in the coffee shop.
-The exit to the street is to the south.
+You sit at the empty table in the coffee shop. The exit to the street is to the south.
    Eve Miller is here.
    The waiter stands by your table.
 
@@ -1187,9 +1128,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                          Score: 97  Moves: 214 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1208,18 +1147,14 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 
 > w
 [ 5TH FLOOR WEST HALLWAY                               Score: 97  Moves: 217 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > unlock door
 [ HOTEL ROOM 501                                       Score: 97  Moves: 218 ]
 You unlock the door to Room 501 and walk in.
 
-You are in a bedroom (not your bedroom). There is a bed here next to a
-nightstand under a mirror. A closet is to the southeast. A hallway is to the
-east.
+You are in a bedroom (not your bedroom). There is a bed here next to a nightstand under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade bed here.
    There is a Nightstand here.
    There is a mirror here.
@@ -1434,9 +1369,7 @@ CLICK.
 
 > e
 [ 5TH FLOOR WEST HALLWAY                               Score: 97  Moves: 242 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > e
@@ -1453,9 +1386,7 @@ You are standing in a dirty elevator.  It looks like this might have been Mr. Ot
 [ HOTEL LOBBY                                          Score: 97  Moves: 245 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1746,11 +1677,7 @@ IT IS EVENING.
 
 > w
 [ ROSCOE'S TAVERN                                      Score: 97  Moves: 303 ]
-Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is
-busy serving drinks to the patrons, who are filling every available space.
-Music is playing loudly and smoke fills the air.  You look around and
-conclude that this crowd comes here often, as they all seem to know each
-other.  The exit is to the east.  A locked door lies to the north.
+Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is busy serving drinks to the patrons, who are filling every available space. Music is playing loudly and smoke fills the air.  You look around and conclude that this crowd comes here often, as they all seem to know each other.  The exit is to the east.  A locked door lies to the north.
    Fat Roscoe the bartender is here.
 
 > knock on door
@@ -1761,17 +1688,7 @@ none
 [ BACK ROOM                                           Score: 102  Moves: 304 ]
 You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
 
-The back room to Roscoe's bar looks like it is often used for illegal
-gambling.  It's really hopping in here tonight.  Several Blackjack tables
-are filled with players.  So many people are around the Crap Tables that you
-could not possibly squeeze in to play.  Everyone seems to ignore you as they
-intently concentrate on gambling. A Casino Attendant stands by one of the
-tables.  The way people are dressed in here you feel that they must be well-
-to-do.  The noise of this busy casino fills the room.  The bar is to the
-south.  There is an exit to the east.
-Over against the wall a single slot machine sits with no one playing
-it.  You figure that THIS crowd is not interested in playing that lowly
-little slot machine.
+The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east. Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
    A slot machine is here. ( against wall )
    The casino attendant stands alertly by.
 
@@ -1932,9 +1849,7 @@ OK
 [ NORTH END OF PARK                                   Score: 125  Moves: 317 ]
 You push past the bushes and find yourself in the city park.
 
-You are standing on the north side of the park.  To the north, past some
-shrubs, lies the street.  To the south in the distance you notice the
-park statue.
+You are standing on the north side of the park.  To the north, past some shrubs, lies the street.  To the south in the distance you notice the park statue.
    A camera is here.
 
 > get camera
@@ -1951,10 +1866,7 @@ You are standing in the center of the City Park.  A path continues to the east a
 
 > w
 [ WEST END OF PARK                                    Score: 125  Moves: 321 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
 
 > w
@@ -1971,9 +1883,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                         Score: 125  Moves: 325 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1998,19 +1908,14 @@ You are in a hallway.  The hallway continues to the east.  There is a locked doo
 [ ROOM 301                                            Score: 130  Moves: 329 ]
 Shortly after you knock on the door, it opens slightly and a man on the other side tells you it costs $100.00 for a membership.  The man takes your Hundred Dollar bill and escorts you into the room.
 
-Room 301 is filled with people talking and drinking.  If you had to guess from
-the way the men and women are attired, you would surmise that this is a very
-classy house of ill-repute catering to local businessmen.  An open doorway is
-to the east, leading you suppose to the bedrooms.  But with the size of this
-crowd, there is no way you can get to it.  The exit is to the north.
+Room 301 is filled with people talking and drinking.  If you had to guess from the way the men and women are attired, you would surmise that this is a very classy house of ill-repute catering to local businessmen.  An open doorway is to the east, leading you suppose to the bedrooms.  But with the size of this crowd, there is no way you can get to it.  The exit is to the north.
    A madame is here
 
 > get picture
 [ JAIL CELL                                           Score: 130  Moves: 330 ]
 Chief Neal notices your clumsy attempt to take his photograph.  After you press the button, he jumps up and tackles you, taking your camera in the process.  You then find yourself handcuffed and searched.  A call to the police station brings several police officers who promptly take you away and throw you into a cell.
 
-You are in a very dreary and bare jail cell.  The only things here are a
-wooden bench and a toilet.  The cell door is to the north.
+You are in a very dreary and bare jail cell.  The only things here are a wooden bench and a toilet.  The cell door is to the north.
    Your cellmate is here.
 
 > talk to cellmate
@@ -2045,9 +1950,7 @@ The cell door opens and the Sergeant, thinking you are Bojingles, escorts you ou
 
 As you wait by the Sergeant's desk he tells you that he will be back in a few minutes after he finishes some paperwork.  He then disappears into a back room. On his desk you notice a large brown bag.
 
-The police station is decorated in early civil service motif: grey metal
-desk, green painted walls, wanted posters, etc.  A locked cell lies to
-the south. The street lies to the north.
+The police station is decorated in early civil service motif: grey metal desk, green painted walls, wanted posters, etc.  A locked cell lies to the south. The street lies to the north.
    There is a paper bag here.
 
 > get bag
@@ -2095,10 +1998,7 @@ You are standing in the center of the City Park.  A path continues to the east a
 
 > w
 [ WEST END OF PARK                                    Score: 140  Moves: 345 ]
-You are standing in a rundown park in this part of the city.  This place will
-not win any awards for civic pride.  You do not in any way want to be here at
-night (it is dangerous enough during the day.)  A sidewalk winds its way to
-the west.  A path goes through the park to the east.
+You are standing in a rundown park in this part of the city.  This place will not win any awards for civic pride.  You do not in any way want to be here at night (it is dangerous enough during the day.)  A sidewalk winds its way to the west.  A path goes through the park to the east.
    A wooden bench is here.
 
 > w
@@ -2115,9 +2015,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                         Score: 140  Moves: 349 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -2136,18 +2034,14 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 
 > w
 [ 5TH FLOOR WEST HALLWAY                              Score: 140  Moves: 352 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > unlock door
 [ HOTEL ROOM 501                                      Score: 140  Moves: 353 ]
 You unlock the door to Room 501 and walk in.
 
-You are in a bedroom (not your bedroom). There is a bed here next to a
-nightstand under a mirror. A closet is to the southeast. A hallway is to the
-east.
+You are in a bedroom (not your bedroom). There is a bed here next to a nightstand under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade bed here.
    There is a Nightstand here.
    There is a mirror here.
@@ -2173,9 +2067,7 @@ You are now carrying the casino card.
 
 > e
 [ 5TH FLOOR WEST HALLWAY                              Score: 145  Moves: 357 ]
-You are in a hallway. The hallway continues to the east. Even though the
-light is on, it is rather dim in here.  The locked door to Room 501 is
-to the west.
+You are in a hallway. The hallway continues to the east. Even though the light is on, it is rather dim in here.  The locked door to Room 501 is to the west.
    There is a Fire Alarm box here.
 
 > e
@@ -2192,9 +2084,7 @@ You are standing in a dirty elevator.  It looks like this might have been Mr. Ot
 [ HOTEL LOBBY                                         Score: 145  Moves: 360 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator
-here.  Next to the elevator door is a button.
-To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -2205,11 +2095,7 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > w
 [ ROSCOE'S TAVERN                                     Score: 145  Moves: 362 ]
-Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is
-busy serving drinks to the patrons, who are filling every available space.
-Music is playing loudly and smoke fills the air.  You look around and
-conclude that this crowd comes here often, as they all seem to know each
-other.  The exit is to the east.  A locked door lies to the north.
+Roscoe's Tavern is a is really jumping tonight.  Roscoe the bartender is busy serving drinks to the patrons, who are filling every available space. Music is playing loudly and smoke fills the air.  You look around and conclude that this crowd comes here often, as they all seem to know each other.  The exit is to the east.  A locked door lies to the north.
    Fat Roscoe the bartender is here.
 
 > knock on door
@@ -2220,17 +2106,7 @@ none
 [ BACK ROOM                                           Score: 145  Moves: 363 ]
 You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
 
-The back room to Roscoe's bar looks like it is often used for illegal
-gambling.  It's really hopping in here tonight.  Several Blackjack tables
-are filled with players.  So many people are around the Crap Tables that you
-could not possibly squeeze in to play.  Everyone seems to ignore you as they
-intently concentrate on gambling. A Casino Attendant stands by one of the
-tables.  The way people are dressed in here you feel that they must be well-
-to-do.  The noise of this busy casino fills the room.  The bar is to the
-south.  There is an exit to the east.
-Over against the wall a single slot machine sits with no one playing
-it.  You figure that THIS crowd is not interested in playing that lowly
-little slot machine.
+The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east. Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
    A slot machine is here.
    The casino attendant stands alertly by.
 
@@ -2268,10 +2144,7 @@ You are standing in the waiting room outside Mayor Frumplesteen's office. The ro
 [ MAYOR'S OFFICE                                      Score: 155  Moves: 370 ]
 As you enter the room you see Mayor Frumplesteen pointing a gun at you!
 
-The Mayor's office is richly appointed.  There is a big desk here.  A coat
-rack is in the corner.  A big leather chair is next to the desk.  On the wall
-there is an ornamental sword and a beautiful painting.  The exit is to the
-east.  The mayor is standing behind his desk.
+The Mayor's office is richly appointed.  There is a big desk here.  A coat rack is in the corner.  A big leather chair is next to the desk.  On the wall there is an ornamental sword and a beautiful painting.  The exit is to the east.  The mayor is standing behind his desk.
    The Mayor's desk is here.
    A coatrack is here.
    There is an oil painting here. ( on the wall )
@@ -2287,10 +2160,7 @@ The Mayor walks over, looks at you and kicks your leg.  Satisfied that you are d
 
 After a few moments you stand up and drop the stained robe onto the floor. You look around and see that you are alone in the office.
 
-The Mayor's office is richly appointed.  There is a big desk here.  A coat
-rack is in the corner.  A big leather chair is next to the desk.  On the wall
-there is an ornamental sword and a beautiful painting.  The exit is to the
-east.
+The Mayor's office is richly appointed.  There is a big desk here.  A coat rack is in the corner.  A big leather chair is next to the desk.  On the wall there is an ornamental sword and a beautiful painting.  The exit is to the east.
    The Mayor's desk is here.
    A coatrack is here.
    There is an oil painting here.
@@ -2354,8 +2224,7 @@ You are standing on the sidewalk. It continues to the west and to the east. You 
 
 > e
 [ SIDEWALK                                            Score: 175  Moves: 384 ]
-You are standing on the sidewalk. It continues to the west.  However, it is
-blocked off to the east.  You are standing at the eastern border of the City.
+You are standing on the sidewalk. It continues to the west.  However, it is blocked off to the east.  You are standing at the eastern border of the City.
    Tom Carey is here.
    Eve Miller is here.
 

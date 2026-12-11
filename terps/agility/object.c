@@ -17,10 +17,11 @@
 
 
 static rbool list_line=0;  /* Set by print_obj; see take_list_line */
+static rbool in_list_entry=0;  /* print_obj is printing an entry */
 
-rbool take_list_line(void)
+int take_list_line(void)
 {
-  rbool r=list_line;
+  int r= list_line ? LIST_ENTRY_START : in_list_entry ? LIST_ENTRY_MORE : 0;
 
   list_line=0;
   return r;
@@ -1078,6 +1079,7 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
   else if (!invischeck(s)) {
     retval=1; /* We're actually going to print something */
     list_line=1;
+    in_list_entry=1;
     for(i=0;i<ind_lev;i++) writestr("   ");
     raw_lineout(s,sdesc_flag,MSG_DESC,NULL);
         /* Do $word$ formatting if sdesc */
@@ -1086,6 +1088,7 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
 	&& PURE_OBJ_DESC)
       sysmsg(220," (Providing light)");
     writeln("");
+    in_list_entry=0;
   }
   if (!sdesc_flag)
     rfree(s0);

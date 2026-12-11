@@ -31,8 +31,7 @@ CRUSADE ADVENTURE was first published in BASIC for Commodore and Apple computers
 [Press any key...]
 
 [ Thick woods                                             Score: 0  Moves: 0 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
@@ -43,16 +42,14 @@ You are in a dense part of the forest.
 
 > w
 [ Clearing                                                Score: 0  Moves: 2 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > climb cave
 [ By cave                                                 Score: 0  Moves: 3 ]
 You walk across the clearing and climb up to the mouth of the cave.
 
-You are by the entrance to a cave.  The opening looks dark and foreboding.
-There is a clearing to the east by the edge of the forest.
+You are by the entrance to a cave.  The opening looks dark and foreboding. There is a clearing to the east by the edge of the forest.
    There is an unlit torch nearby.
 
 > get torch
@@ -87,8 +84,7 @@ You are in a low passageway with tunnels exiting on all sides.
 
 > w
 [ Large cavern                                           Score: 0  Moves: 11 ]
-You are in a very large cavern with high sheer walls.  A passage leads off to
-the east.
+You are in a very large cavern with high sheer walls.  A passage leads off to the east.
    There is an opening in the wall -- high up near the roof of the cavern.
    There are some red pills nearby.
    The cavern walls are quite steep. You can't see any way to climb them.
@@ -115,8 +111,7 @@ You are by the entrance to a cave.  The opening looks dark and foreboding. There
 
 > e
 [ Clearing                                               Score: 0  Moves: 17 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > extinguish torch
@@ -125,8 +120,7 @@ OK...You EXTINGUISH the TORCH.
 
 > n
 [ Top of hill                                            Score: 0  Moves: 19 ]
-You are on the top of a small hill.  You can see the castle to the south
-beyond the woods.  There are also woods to the north.
+You are on the top of a small hill.  You can see the castle to the south beyond the woods.  There are also woods to the north.
    There is a long rope with a grappling hook on the end.
    There is a small sign here.
 
@@ -141,8 +135,7 @@ Bring all the Baron's treasures here and DROP them to win game!  (Be sure to res
 
 > s
 [ Thick woods                                            Score: 0  Moves: 22 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
@@ -161,15 +154,13 @@ You pick up the golden egg.
 
 > d
 [ Thick woods                                           Score: 25  Moves: 25 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
 [ Water's edge                                          Score: 25  Moves: 26 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    The Baron's castle looms ominously and forebodingly across the water.
    The drawbridge is up and there is no way across to the castle.
@@ -199,8 +190,7 @@ OK...You THROW the PILLS.
 [ In water                                              Score: 25  Moves: 32 ]
 You step gingerly into the water around the moat and wade into the center where the water is deep and murky.  The water smells quite foul and you see pieces of garbage from the castle floating around you.
 
-You are wadding in the murky water.  It is cold.  The castle is south and the
-woods are north.
+You are wadding in the murky water.  It is cold.  The castle is south and the woods are north.
    There is a school of very, very sleepy piranha here.
 
 > s
@@ -215,8 +205,7 @@ After a few unsuccessful tries, the grappling hook finally catches.  The rope ha
 [ Catwalk                                               Score: 25  Moves: 35 ]
 You climb hand over hand up the rope --to find .....
 
-You are on a catwalk near the west tower.  A flight of stairs leads up to the
-west tower.  An open doorway leads east to the main part of the castle.
+You are on a catwalk near the west tower.  A flight of stairs leads up to the west tower.  An open doorway leads east to the main part of the castle.
    You see a rope hanging down to the ground.
 
 > get rope
@@ -225,22 +214,18 @@ OK...You GET the ROPE.
 
 > e
 [ West hall                                             Score: 25  Moves: 37 ]
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                             Score: 25  Moves: 38 ]
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > u
 [ Private chambers                                      Score: 50  Moves: 39 ]
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    A bookcase filled with classics covers the wall.
    The Baron's silver suit of armor stands nearby.
    There is a an old brass key here.
@@ -259,15 +244,12 @@ An angry-looking guard suddenly enters the room.  He eyes you suspiciously and b
 
 The guard looks you over very carefully, but because you are wearing the Baron's armor, the guard mistakes you for the Baron.  "Sorry to disturb you, my Lord!", he says as he quickly leaves the room.
 
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > w
 [ West hall                                             Score: 35  Moves: 43 ]
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
@@ -281,8 +263,7 @@ You are in a small chamber in the west tower.  Stairs lead down to the catwalk. 
 
 > w
 [ Guard's quarters                                      Score: 35  Moves: 46 ]
-You are in the guard's quarters.  It looks like a pig sty -- it is so messy.
-The door is to the east.
+You are in the guard's quarters.  It looks like a pig sty -- it is so messy. The door is to the east.
    You see a large, sharp battle axe.
 
 > get axe
@@ -303,16 +284,13 @@ You are on a catwalk near the west tower.  A flight of stairs leads up to the we
 
 > e
 [ West hall                                             Score: 35  Moves: 50 ]
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                             Score: 35  Moves: 51 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    A thick rope holds the drawbridge up.
 
 > cut rope
@@ -332,20 +310,17 @@ You are in the stables.  It smells awful in here.
 [ Courtyard                                             Score: 35  Moves: 54 ]
 You see the Baron's best horse.  It looks quite mistreated.  You give it some oats and pat it affectionately.  As you move about the stable, the horse trots along beside you.  It looks like you have made a friend and it will follow you anywhere.
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
 
 > go drawbridge
 [ Water's edge                                          Score: 35  Moves: 55 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is an unlit torch nearby.
    There is a large sign here.
    There is a box of wooden matches.
@@ -356,8 +331,7 @@ to the north.  The castle is south across the water in the moat.
 
 > get torch
 [ Water's edge                                          Score: 50  Moves: 56 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is an unlit torch nearby.
    There is a large sign here.
    There is a box of wooden matches.
@@ -370,8 +344,7 @@ You pick up the unlit torch.
 
 > get matches
 [ Water's edge                                          Score: 50  Moves: 57 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a box of wooden matches.
    There is a large, brown knapsack here.
@@ -383,8 +356,7 @@ You pick up the wooden matches.
 
 > n
 [ Thick woods                                           Score: 35  Moves: 58 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -392,15 +364,13 @@ to the north.  The castle is south across the water in the moat.
    There is muddy water in the moat.
    You see the Baron's horse is grazing nearby.
 
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > w
 [ Dense forest                                          Score: 35  Moves: 59 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
@@ -414,22 +384,19 @@ You are in a dense part of the forest.
    The trees are quite thick here.
    You see the Baron's horse is grazing nearby.
 
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > light torch
 [ Clearing                                              Score: 50  Moves: 61 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 OK...You LIGHT the TORCH.
 
 > climb cave
 [ By cave                                               Score: 35  Moves: 62 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 You walk across the clearing and climb up to the mouth of the cave.
@@ -438,8 +405,7 @@ You are by the entrance to a cave.  The opening looks dark and foreboding. There
 
 > in
 [ Large cavern                                          Score: 35  Moves: 63 ]
-You are by the entrance to a cave.  The opening looks dark and foreboding.
-There is a clearing to the east by the edge of the forest.
+You are by the entrance to a cave.  The opening looks dark and foreboding. There is a clearing to the east by the edge of the forest.
    You see the Baron's horse is grazing nearby.
 
 You are in a large cavern within the cave.  Tunnels are everywhere.  It is very confusing and you are uncertain which way to go.
@@ -454,8 +420,7 @@ You are in a low passageway with tunnels exiting on all sides.
 
 > w
 [ Large cavern                                          Score: 35  Moves: 66 ]
-You are in a very large cavern with high sheer walls.  A passage leads off to
-the east.
+You are in a very large cavern with high sheer walls.  A passage leads off to the east.
    There is an opening in the wall -- high up near the roof of the cavern.
    The cavern walls are quite steep. You can't see any way to climb them.
 
@@ -467,9 +432,7 @@ After a few unsuccessful tries, the grappling hook finally catches.  The rope ha
 [ Small room                                            Score: 35  Moves: 68 ]
 You climb hand over hand up the rope --to find .....
 
-You are in a small room carved into the sheer wall.  The south part of the
-room is totally open and looks out on to the cavern floor far below.  Be
-careful not to go south!
+You are in a small room carved into the sheer wall.  The south part of the room is totally open and looks out on to the cavern floor far below.  Be careful not to go south!
    There is a closed oak door against the north wall.
    You see a rope hanging down to the ground.
    You see one of the Baron's guards.  He looks very angry.
@@ -488,14 +451,12 @@ You are in the east end of a large cavern.  There is a doorway to the south. You
 
 > n
 [ Cross roads                                           Score: 35  Moves: 71 ]
-You are at a wide spot in a long tunnel.  Openings lead north, south, and
-down.
+You are at a wide spot in a long tunnel.  Openings lead north, south, and down.
    There is a large sign mounted on the side of the tunnel.
 
 > d
 [ Stronghold                                            Score: 35  Moves: 72 ]
-You are in the Baron's secret stronghold.  A passage slopes up into the
-darkness.  Doorways lead south and east.
+You are in the Baron's secret stronghold.  A passage slopes up into the darkness.  Doorways lead south and east.
    You see a jewel-encrusted, golden treasure chest.
    There are cobwebs everywhere.
 
@@ -505,8 +466,7 @@ As you start to GET it, the CHEST begins to glow quite brightly with a bluish co
 
 > u
 [ Cross roads                                           Score: 35  Moves: 74 ]
-You are at a wide spot in a long tunnel.  Openings lead north, south, and
-down.
+You are at a wide spot in a long tunnel.  Openings lead north, south, and down.
    There is a large sign mounted on the side of the tunnel.
 
 > s
@@ -515,9 +475,7 @@ You are in the east end of a large cavern.  There is a doorway to the south. You
 
 > s
 [ Small room                                            Score: 35  Moves: 76 ]
-You are in a small room carved into the sheer wall.  The south part of the
-room is totally open and looks out on to the cavern floor far below.  Be
-careful not to go south!
+You are in a small room carved into the sheer wall.  The south part of the room is totally open and looks out on to the cavern floor far below.  Be careful not to go south!
    You see a rope hanging down to the ground.
    An open door is in the center of the north wall.
 
@@ -525,8 +483,7 @@ careful not to go south!
 [ Large cavern                                          Score: 35  Moves: 77 ]
 You quickly (but carefully) let yourself down the rope -- to find ...
 
-You are in a very large cavern with high sheer walls.  A passage leads off to
-the east.
+You are in a very large cavern with high sheer walls.  A passage leads off to the east.
    There is an opening in the wall -- high up near the roof of the cavern.
    You see a rope hanging down to the ground.
    The cavern walls are quite steep. You can't see any way to climb them.
@@ -545,37 +502,31 @@ You are in a large cavern within the cave.  Tunnels are everywhere.  It is very 
 
 > e
 [ By cave                                               Score: 50  Moves: 81 ]
-You are by the entrance to a cave.  The opening looks dark and foreboding.
-There is a clearing to the east by the edge of the forest.
+You are by the entrance to a cave.  The opening looks dark and foreboding. There is a clearing to the east by the edge of the forest.
    You see the Baron's horse is grazing nearby.
 
 > e
 [ Clearing                                              Score: 35  Moves: 82 ]
-You are by the entrance to a cave.  The opening looks dark and foreboding.
-There is a clearing to the east by the edge of the forest.
+You are by the entrance to a cave.  The opening looks dark and foreboding. There is a clearing to the east by the edge of the forest.
    You see the Baron's horse is grazing nearby.
 
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > extinguish torch
 [ Clearing                                              Score: 50  Moves: 83 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 OK...You EXTINGUISH the TORCH.
 
 > n
 [ Top of hill                                           Score: 35  Moves: 84 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 
-You are on the top of a small hill.  You can see the castle to the south
-beyond the woods.  There are also woods to the north.
+You are on the top of a small hill.  You can see the castle to the south beyond the woods.  There are also woods to the north.
    There is a small sign here.
 
 > drop egg
@@ -596,21 +547,18 @@ As you start to DROP it, the MATCHES begins to glow quite brightly with a bluish
 
 > s
 [ Thick woods                                           Score: 10  Moves: 89 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
 [ Water's edge                                          Score: 10  Moves: 90 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -619,8 +567,7 @@ to the north.  The castle is south across the water in the moat.
 
 > go drawbridge
 [ Courtyard                                             Score: 10  Moves: 91 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -629,33 +576,27 @@ to the north.  The castle is south across the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
 
 > u
 [ West hall                                             Score: 10  Moves: 92 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                             Score: 10  Moves: 93 ]
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > u
 [ Private chambers                                      Score: 25  Moves: 94 ]
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    A bookcase filled with classics covers the wall.
    There is a an old brass key here.
 
@@ -691,14 +632,10 @@ Do you mean the hint book or the rare book?
 [ Private chambers                                     Score: 70  Moves: 100 ]
 Something fell out.
 
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    The bookcase has been moved, revealing a secret passage.
    There is a large diamond.
-You glance at the table of contents, hoping to discover something.
-Unfortunately, CRUSADE (i.e., this game) is not included among the games for
-which the book provides hints.  Too bad!  You will just have to figure things
-out for yourself.
+You glance at the table of contents, hoping to discover something. Unfortunately, CRUSADE (i.e., this game) is not included among the games for which the book provides hints.  Too bad!  You will just have to figure things out for yourself.
 
 > get diamond
 [ Private chambers                                     Score: 70  Moves: 101 ]
@@ -710,8 +647,7 @@ You pick up the large diamond.
 
 > u
 [ Turret room                                          Score: 70  Moves: 102 ]
-You are in the turret room of the east tower.  A flight of stairs leads down
-to the Baron's private chambers.
+You are in the turret room of the east tower.  A flight of stairs leads down to the Baron's private chambers.
    You see a jewel-encrusted, golden treasure chest.
 
 > get chest
@@ -720,41 +656,34 @@ You pick up the treasure chest.
 
 > d
 [ Private chambers                                     Score: 70  Moves: 104 ]
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    The bookcase has been moved, revealing a secret passage.
 
 > d
 [ East hall                                            Score: 70  Moves: 105 ]
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > w
 [ West hall                                            Score: 70  Moves: 106 ]
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
 > d
 [ Courtyard                                            Score: 85  Moves: 107 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 
 > go drawbridge
 [ Water's edge                                         Score: 70  Moves: 108 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -763,8 +692,7 @@ to the north.  The castle is south across the water in the moat.
 
 > n
 [ Thick woods                                          Score: 70  Moves: 109 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -772,15 +700,13 @@ to the north.  The castle is south across the water in the moat.
    There is muddy water in the moat.
    You see the Baron's horse is grazing nearby.
 
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > w
 [ Dense forest                                         Score: 70  Moves: 110 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
@@ -794,19 +720,16 @@ You are in a dense part of the forest.
    The trees are quite thick here.
    You see the Baron's horse is grazing nearby.
 
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > n
 [ Top of hill                                          Score: 70  Moves: 112 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 
-You are on the top of a small hill.  You can see the castle to the south
-beyond the woods.  There are also woods to the north.
+You are on the top of a small hill.  You can see the castle to the south beyond the woods.  There are also woods to the north.
    There is a small sign here.
 
 > drop chest
@@ -831,21 +754,18 @@ As you start to DROP it, the BOOK begins to glow quite brightly with a bluish co
 
 > s
 [ Thick woods                                          Score: 10  Moves: 118 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
 [ Water's edge                                         Score: 10  Moves: 119 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -854,8 +774,7 @@ to the north.  The castle is south across the water in the moat.
 
 > go drawbridge
 [ Courtyard                                            Score: 10  Moves: 120 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -864,33 +783,27 @@ to the north.  The castle is south across the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
 
 > u
 [ West hall                                            Score: 10  Moves: 121 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
 > e
 [ East hall                                            Score: 10  Moves: 122 ]
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > u
 [ Private chambers                                     Score: 10  Moves: 123 ]
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    The bookcase has been moved, revealing a secret passage.
 
 > enter passage
@@ -924,14 +837,12 @@ The door slams shut and you are trapped like a rat in a cage!
 [ Twisting tunnel                                      Score: 60  Moves: 129 ]
 Saying the magic word causes you to be transported instantly to...
 
-You are in a twisting group of tunnels.  Openings lead off in several
-directions.
+You are in a twisting group of tunnels.  Openings lead off in several directions.
    There are cobwebs everywhere.
 
 > s
 [ Cell area                                            Score: 60  Moves: 130 ]
-You are in a long passageway near a row of cells.  The passageway continues
-north and south.  Stairs lead both up and down.
+You are in a long passageway near a row of cells.  The passageway continues north and south.  Stairs lead both up and down.
    A closed cell door is in the middle of the east wall.
 
 > z
@@ -963,8 +874,7 @@ You search the unconscious guard's tunic and discover a set of keys.
 [ Cell                                                 Score: 60  Moves: 136 ]
 Saying the magic word causes you to be transported instantly to...
 
-You are in a dingy dungeon cell.  There is straw on the floor.  The cell is
-cold and damp.  You are very depressed by just being here.
+You are in a dingy dungeon cell.  There is straw on the floor.  The cell is cold and damp.  You are very depressed by just being here.
    A closed oak door is at the west end of the cell.
    You see a horny toad hopping madly about.
 
@@ -978,8 +888,7 @@ You must really have a sick mind!  But -- your wish is my command and must be ob
 [ Cell area                                            Score: 60  Moves: 138 ]
 Saying the magic word causes you to be transported instantly to...
 
-You are in a long passageway near a row of cells.  The passageway continues
-north and south.  Stairs lead both up and down.
+You are in a long passageway near a row of cells.  The passageway continues north and south.  Stairs lead both up and down.
    An unconscious guard lies at your feet.
    A closed cell door is in the middle of the east wall.
 
@@ -987,8 +896,7 @@ north and south.  Stairs lead both up and down.
 [ Twisting tunnel                                      Score: 60  Moves: 139 ]
 The princess tags along behind you.
 
-You are in a twisting group of tunnels.  Openings lead off in several
-directions.
+You are in a twisting group of tunnels.  Openings lead off in several directions.
    There are cobwebs everywhere.
 
 > ivanhoe
@@ -1016,25 +924,21 @@ You are in a secret passageway.  There are exits to the east and to the west.
 [ Private chambers                                     Score: 60  Moves: 144 ]
 The princess tags along behind you.
 
-You are in the Baron's private chambers.  Stairs lead down to the great hall.
-Another set of stairs leads up to the east tower.
+You are in the Baron's private chambers.  Stairs lead down to the great hall. Another set of stairs leads up to the east tower.
    The bookcase has been moved, revealing a secret passage.
 
 > d
 [ East hall                                            Score: 60  Moves: 145 ]
 The princess tags along behind you.
 
-You are in the east end of the great hall.  Stairs lead up.  An open doorway
-lies to the north.  More of the great hall is to west.
+You are in the east end of the great hall.  Stairs lead up.  An open doorway lies to the north.  More of the great hall is to west.
    There is a beautiful antique harp in the corner.
 
 > w
 [ West hall                                            Score: 60  Moves: 146 ]
 The princess tags along behind you.
 
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
@@ -1042,21 +946,18 @@ east.
 [ Courtyard                                            Score: 75  Moves: 147 ]
 The princess tags along behind you.
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 
 > go drawbridge
 [ Water's edge                                         Score: 60  Moves: 148 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1065,8 +966,7 @@ to the north.  The castle is south across the water in the moat.
 
 > n
 [ Thick woods                                          Score: 60  Moves: 149 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1075,15 +975,13 @@ to the north.  The castle is south across the water in the moat.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > w
 [ Dense forest                                         Score: 60  Moves: 150 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
@@ -1096,22 +994,20 @@ You are in a dense part of the forest.
 [ Clearing                                             Score: 60  Moves: 151 ]
 You are in a dense part of the forest.
    The trees are quite thick here.
-   You see the Baron's horse is grazing nearby. The princess tags along behind you.
+   You see the Baron's horse is grazing nearby.
+The princess tags along behind you.
 
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > n
 [ Top of hill                                          Score: 60  Moves: 152 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are on the top of a small hill.  You can see the castle to the south
-beyond the woods.  There are also woods to the north.
+You are on the top of a small hill.  You can see the castle to the south beyond the woods.  There are also woods to the north.
    There is a small sign here.
 
 > drop bars
@@ -1126,22 +1022,19 @@ As you start to DROP it, the KEYS begins to glow quite brightly with a bluish co
 [ Thick woods                                          Score: 35  Moves: 155 ]
 The princess tags along behind you.
 
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
 [ Water's edge                                         Score: 35  Moves: 156 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1150,8 +1043,7 @@ to the north.  The castle is south across the water in the moat.
 
 > go drawbridge
 [ Courtyard                                            Score: 35  Moves: 157 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1160,21 +1052,17 @@ to the north.  The castle is south across the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
 
 > u
 [ West hall                                            Score: 35  Moves: 158 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
@@ -1182,8 +1070,7 @@ east.
 [ Passage                                              Score: 35  Moves: 159 ]
 As you push the fireplace, it pivots to revel a secret passage.  You slip into the passage and the wall closes behind you.
 
-You are in a secret passage behind the fireplace.  It is cold, dark and dingy.
-You can't help but shiver.
+You are in a secret passage behind the fireplace.  It is cold, dark and dingy. You can't help but shiver.
    There is a large button next to the movable wall.
 
 > d
@@ -1196,9 +1083,7 @@ You are in a low tunnel that slopes downward.  You see an strange light down at 
 [ Crypt                                                Score: 70  Moves: 161 ]
 The princess tags along behind you.
 
-You are in the Baron's family crypt.  The room is musty and smells moldy.  It
-is a creepy and evil place.  You can't help but shudder from fear.  A dark
-tunnel slopes upward from one end of the room.
+You are in the Baron's family crypt.  The room is musty and smells moldy.  It is a creepy and evil place.  You can't help but shudder from fear.  A dark tunnel slopes upward from one end of the room.
    You see a jeweled urn.
    A large closed coffin sits against one wall.
    There are quite a few moldy bones scattered on the floor.
@@ -1233,8 +1118,7 @@ The princess tags along behind you.
 The skull speaks:
 Beware the vampire!
 
-You are in an odd-shaped room with a strange smell.  It is dark and musty.
-There are openings to the west and to the south.
+You are in an odd-shaped room with a strange smell.  It is dark and musty. There are openings to the west and to the south.
    There is a large bag of precious rubies.
    There is a brass plaque mounted on the north wall of the room.
 
@@ -1242,8 +1126,7 @@ There are openings to the west and to the south.
 [ Odd room                                            Score: 165  Moves: 167 ]
 You hear the flapping of many wings.  Bats!!  A shiver of fear shocks your very being.
 
-You are in an odd-shaped room with a strange smell.  It is dark and musty.
-There are openings to the west and to the south.
+You are in an odd-shaped room with a strange smell.  It is dark and musty. There are openings to the west and to the south.
    Several giant vampire bats are flying about the room.
    There is a large bag of precious rubies.
    There is a brass plaque mounted on the north wall of the room.
@@ -1262,9 +1145,7 @@ The princess tags along behind you.
 The skull speaks:
 Beware the vampire!
 
-You are in the Baron's family crypt.  The room is musty and smells moldy.  It
-is a creepy and evil place.  You can't help but shudder from fear.  A dark
-tunnel slopes upward from one end of the room.
+You are in the Baron's family crypt.  The room is musty and smells moldy.  It is a creepy and evil place.  You can't help but shudder from fear.  A dark tunnel slopes upward from one end of the room.
    The open coffin reveals a set of stairs leading down.
    There are quite a few moldy bones scattered on the floor.
    There are cobwebs everywhere.
@@ -1281,17 +1162,14 @@ The princess tags along behind you.
 The skull speaks:
 THE BARON SUCKS EGGS!
 
-You are in a secret passage behind the fireplace.  It is cold, dark and dingy.
-You can't help but shiver.
+You are in a secret passage behind the fireplace.  It is cold, dark and dingy. You can't help but shiver.
    There is a large button next to the movable wall.
 
 > push button
 [ West hall                                            Score: 90  Moves: 172 ]
 As you push the button, the wall pivots and opens to reveal the great hall. You slip through into the room and stand next to the fireplace.
 
-You are in the west end of the great hall.  A door is open to the west.
-Stairs lead down to the castle courtyard.  More of the great hall lies to the
-east.
+You are in the west end of the great hall.  A door is open to the west. Stairs lead down to the castle courtyard.  More of the great hall lies to the east.
    A large fireplace covers one wall.  There is no fire, and it is chilly.
       There is an abundance of fire wood. (in the fireplace)
 
@@ -1299,21 +1177,18 @@ east.
 [ Courtyard                                           Score: 105  Moves: 173 ]
 The princess tags along behind you.
 
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 
 > go drawbridge
 [ Water's edge                                         Score: 90  Moves: 174 ]
-You are in the middle of the castle courtyard.  Stairs lead up to the great
-hall.  To the east there is an open doorway.  The stables are to the north.
+You are in the middle of the castle courtyard.  Stairs lead up to the great hall.  To the east there is an open doorway.  The stables are to the north.
    The drawbridge is down and crosses over the water in the moat.
    You see the Baron's horse is grazing nearby.
 You walk across the drawbridge and find .....
 
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1322,8 +1197,7 @@ to the north.  The castle is south across the water in the moat.
 
 > n
 [ Thick woods                                          Score: 90  Moves: 175 ]
-You are by the edge of the moat surrounding the Baron's castle.  The woods are
-to the north.  The castle is south across the water in the moat.
+You are by the edge of the moat surrounding the Baron's castle.  The woods are to the north.  The castle is south across the water in the moat.
    There is a large sign here.
    There is a large, brown knapsack here.
    The Baron's castle looms ominously and forebodingly across the water.
@@ -1332,15 +1206,13 @@ to the north.  The castle is south across the water in the moat.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
 
 > w
 [ Dense forest                                         Score: 90  Moves: 176 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The
-night air is chilly and you shiver from the cold.
+You are in the midst of a thick woods.  The ground is damp with dew.  The night air is chilly and you shiver from the cold.
    There are large trees all around you.
    You see a crumpled-up piece of paper with writing on it.
    You see the Baron's horse is grazing nearby.
@@ -1355,22 +1227,20 @@ You are in a dense part of the forest.
 [ Clearing                                             Score: 90  Moves: 177 ]
 You are in a dense part of the forest.
    The trees are quite thick here.
-   You see the Baron's horse is grazing nearby. The princess tags along behind you.
+   You see the Baron's horse is grazing nearby.
+The princess tags along behind you.
 
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
 
 > n
 [ Top of hill                                          Score: 90  Moves: 178 ]
-You are in a clearing by the side of a small hill.  There is a path to the
-north that meanders up the hill.  The woods are to the east.
+You are in a clearing by the side of a small hill.  There is a path to the north that meanders up the hill.  The woods are to the east.
    In the moonlight you just make out a small cave at the foot of the hill.
    You see the Baron's horse is grazing nearby.
 The princess tags along behind you.
 
-You are on the top of a small hill.  You can see the castle to the south
-beyond the woods.  There are also woods to the north.
+You are on the top of a small hill.  You can see the castle to the south beyond the woods.  There are also woods to the north.
    There is a small sign here.
 
 > drop urn

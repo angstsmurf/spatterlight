@@ -95,10 +95,7 @@ You pick up the white pistol.
 
 > s
 [ Dungeon Master's Office                                Score: 0  Moves: 12 ]
-This is the Dungeon Master's Office.  A huge, barred iron door to the
-southeast is ajar, where a dark staircase leads downward.  Whips, chains
-and manacles galore are set in racks against the walls, but none of them
-are usable.
+This is the Dungeon Master's Office.  A huge, barred iron door to the southeast is ajar, where a dark staircase leads downward.  Whips, chains and manacles galore are set in racks against the walls, but none of them are usable.
    In the middle of the room is the Dungeon Master's desk.
    Upon closer inspection, you find that the desk has one drawer.
 
@@ -154,10 +151,7 @@ You are in the Castle's courtyard.  There is a small door to the south.
 
 > s
 [ Dungeon Master's Office                                Score: 0  Moves: 24 ]
-This is the Dungeon Master's Office.  A huge, barred iron door to the
-southeast is ajar, where a dark staircase leads downward.  Whips, chains
-and manacles galore are set in racks against the walls, but none of them
-are usable.
+This is the Dungeon Master's Office.  A huge, barred iron door to the southeast is ajar, where a dark staircase leads downward.  Whips, chains and manacles galore are set in racks against the walls, but none of them are usable.
    In the middle of the room is the Dungeon Master's desk.
    Upon closer inspection, you find that the desk has one drawer.
 
@@ -167,8 +161,7 @@ The lamp is now lit.
 
 > d
 [ Dungeon                                                Score: 5  Moves: 26 ]
-This is the castle dungeon.  Light barely trickles in from a stairway to the
-northwest.  The dungeon continues to the north.
+This is the castle dungeon.  Light barely trickles in from a stairway to the northwest.  The dungeon continues to the north.
    There are many coins here!
    The evil Bogeyman is here!
 
@@ -182,8 +175,7 @@ You pick up the large sword.
 
 > n
 [ Dungeon                                               Score: 10  Moves: 29 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.
    There is a treasure chest here, filled with gold and jewels!
    There is a fierce troll here, moving toward you with a club!
 
@@ -197,8 +189,7 @@ You pick up the large sword.
 
 > n
 [ Dungeon                                                Score: 5  Moves: 32 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place, but certainly secure enough to hold the strongest enemies.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place, but certainly secure enough to hold the strongest enemies.
    There is a small pouch here with a sheaf of bills in it!
    There is a giant squid here, waving its tentacles toward you!
 
@@ -212,9 +203,7 @@ You pick up the brass rod.
 
 > n
 [ Dungeon                                                Score: 0  Moves: 35 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place.  There is an odd-looking hole, about a quarter of an
-inch in diameter, in the wall.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.  There is an odd-looking hole, about a quarter of an inch in diameter, in the wall.
    There is a magic sword here!
    There is a zombie here, who wanders listlessly in your direction!
 
@@ -228,8 +217,7 @@ You pick up the white pistol.
 
 > n
 [ Dungeon                                               Score: 40  Moves: 38 ]
-This is the north end of the dungeon.  The dungeon continues south from here.
-There is a huge mirror covering the west wall.
+This is the north end of the dungeon.  The dungeon continues south from here. There is a huge mirror covering the west wall.
    There is a huge ruby here!
    There is a skeleton here, with his two bony arms set to strangle you!
 
@@ -243,10 +231,7 @@ You pick up the wooden wand.
 
 > w
 [ Featureless Hall                                       Score: 5  Moves: 41 ]
-This is the north end of a long featureless hallway, which continues south.
-There is a huge mirror covering the east wall.  The north and west walls
-have pictures of an ancient city that looks like Damascus, with a fabulous
-temple to Rimmon in it.
+This is the north end of a long featureless hallway, which continues south. There is a huge mirror covering the east wall.  The north and west walls have pictures of an ancient city that looks like Damascus, with a fabulous temple to Rimmon in it.
    There is a gold statue here!
    There is a giant rat here, focusing its beady eyes on you!
 
@@ -302,8 +287,7 @@ You pick up the large sword.
 
 > s
 [ Featureless Hall                                       Score: 5  Moves: 53 ]
-You are at the south end of a long and very dark featureless hall.  There is
-an exit to the east.
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
    There is a pearl necklace here!
    The Great Black Pumpkin is here!
 
@@ -355,8 +339,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > w
 [ Featureless Hall                                       Score: 5  Moves: 63 ]
-You are at the south end of a long and very dark featureless hall.  There is
-an exit to the east.
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
    There is a pearl necklace here!
 
 > n
@@ -376,16 +359,12 @@ This room is part of a long featureless hall that runs north and south.
 
 > n
 [ Featureless Hall                                       Score: 5  Moves: 67 ]
-This is the north end of a long featureless hallway, which continues south.
-There is a huge mirror covering the east wall.  The north and west walls
-have pictures of an ancient city that looks like Damascus, with a fabulous
-temple to Rimmon in it.
+This is the north end of a long featureless hallway, which continues south. There is a huge mirror covering the east wall.  The north and west walls have pictures of an ancient city that looks like Damascus, with a fabulous temple to Rimmon in it.
    There is a gold statue here!
 
 > e
 [ Dungeon                                               Score: 40  Moves: 68 ]
-This is the north end of the dungeon.  The dungeon continues south from here.
-There is a huge mirror covering the west wall.
+This is the north end of the dungeon.  The dungeon continues south from here. There is a huge mirror covering the west wall.
    There is a huge ruby here!
 
 > get ruby
@@ -394,15 +373,12 @@ You pick up the huge ruby.
 
 > s
 [ Dungeon                                               Score: 40  Moves: 70 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place.  There is an odd-looking hole, about a quarter of an
-inch in diameter, in the wall.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.  There is an odd-looking hole, about a quarter of an inch in diameter, in the wall.
    There is a magic sword here!
 
 > s
 [ Dungeon                                               Score: 45  Moves: 71 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place, but certainly secure enough to hold the strongest enemies.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place, but certainly secure enough to hold the strongest enemies.
    There is a small pouch here with a sheaf of bills in it!
 
 > get pouch
@@ -411,8 +387,7 @@ You pick up the money pouch.
 
 > s
 [ Dungeon                                               Score: 55  Moves: 73 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.
    There is a treasure chest here, filled with gold and jewels!
 
 > get chest
@@ -421,8 +396,7 @@ You pick up the treasure chest.
 
 > s
 [ Dungeon                                               Score: 60  Moves: 75 ]
-This is the castle dungeon.  Light barely trickles in from a stairway to the
-northwest.  The dungeon continues to the north.
+This is the castle dungeon.  Light barely trickles in from a stairway to the northwest.  The dungeon continues to the north.
    There are many coins here!
 
 > get coins
@@ -431,10 +405,7 @@ You pick up the various coins.
 
 > nw
 [ Dungeon Master's Office                               Score: 60  Moves: 77 ]
-This is the Dungeon Master's Office.  A huge, barred iron door to the
-southeast is ajar, where a dark staircase leads downward.  Whips, chains
-and manacles galore are set in racks against the walls, but none of them
-are usable.
+This is the Dungeon Master's Office.  A huge, barred iron door to the southeast is ajar, where a dark staircase leads downward.  Whips, chains and manacles galore are set in racks against the walls, but none of them are usable.
    In the middle of the room is the Dungeon Master's desk.
    Upon closer inspection, you find that the desk has one drawer.
 
@@ -457,11 +428,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                         Score: 60  Moves: 81 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -494,8 +461,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > w
 [ Featureless Hall                                      Score: 65  Moves: 87 ]
-You are at the south end of a long and very dark featureless hall.  There is
-an exit to the east.
+You are at the south end of a long and very dark featureless hall.  There is an exit to the east.
    There is a pearl necklace here!
 
 > get necklace
@@ -513,11 +479,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > e
 [ Main Entrance                                         Score: 65  Moves: 90 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -553,10 +515,7 @@ You are in the Castle's courtyard.  There is a small door to the south.
 
 > s
 [ Dungeon Master's Office                               Score: 65  Moves: 95 ]
-This is the Dungeon Master's Office.  A huge, barred iron door to the
-southeast is ajar, where a dark staircase leads downward.  Whips, chains
-and manacles galore are set in racks against the walls, but none of them
-are usable.
+This is the Dungeon Master's Office.  A huge, barred iron door to the southeast is ajar, where a dark staircase leads downward.  Whips, chains and manacles galore are set in racks against the walls, but none of them are usable.
    In the middle of the room is the Dungeon Master's desk.
    Upon closer inspection, you find that the desk has one drawer.
 
@@ -574,9 +533,7 @@ You are in the dungeon, which continues to the north and south.  It is a dank, d
 
 > n
 [ Dungeon                                               Score: 65  Moves: 99 ]
-You are in the dungeon, which continues to the north and south.  It is a
-dank, dusty place.  There is an odd-looking hole, about a quarter of an
-inch in diameter, in the wall.
+You are in the dungeon, which continues to the north and south.  It is a dank, dusty place.  There is an odd-looking hole, about a quarter of an inch in diameter, in the wall.
    There is a magic sword here!
 
 > get magic sword
@@ -589,10 +546,7 @@ This is the north end of the dungeon.  The dungeon continues south from here. Th
 
 > w
 [ Featureless Hall                                     Score: 70  Moves: 102 ]
-This is the north end of a long featureless hallway, which continues south.
-There is a huge mirror covering the east wall.  The north and west walls
-have pictures of an ancient city that looks like Damascus, with a fabulous
-temple to Rimmon in it.
+This is the north end of a long featureless hallway, which continues south. There is a huge mirror covering the east wall.  The north and west walls have pictures of an ancient city that looks like Damascus, with a fabulous temple to Rimmon in it.
    There is a gold statue here!
 
 > s
@@ -625,11 +579,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > e
 [ Main Entrance                                        Score: 65  Moves: 108 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -676,11 +626,7 @@ You can't go that way.
 
 > s
 [ Main Entrance                                        Score: 60  Moves: 115 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -721,11 +667,7 @@ Out from the shadows, a beautiful woman in a tight black outfit jumps in front o
 
 > s
 [ Main Entrance                                        Score: 55  Moves: 122 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -757,19 +699,14 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There are d
 
 > e
 [ Playroom                                             Score: 55  Moves: 127 ]
-This is the playroom.  One wall of the room is literally covered with a pile
-of colorful toys and stuffed animals.  There is a staircase to the west and
-doorways to the east and south.
+This is the playroom.  One wall of the room is literally covered with a pile of colorful toys and stuffed animals.  There is a staircase to the west and doorways to the east and south.
    There is an amphisbaena here, coiled and ready to strike (from both ends)!
 
 > move toys
 [ Thief's Hideout                                      Score: 55  Moves: 128 ]
 As you move the toys, you discover a small hole in the north wall that is big enough for you to fit through.  You crawl through the hole...
 
-This is the Thief's Hideout.  There is a candle on a nearby dresser, and its
-light barely illuminates the room.  There are a number of metal objects,
-embedded in the walls, that look like Ninja stars.  There is a hole in the
-wall to the south.
+This is the Thief's Hideout.  There is a candle on a nearby dresser, and its light barely illuminates the room.  There are a number of metal objects, embedded in the walls, that look like Ninja stars.  There is a hole in the wall to the south.
    There is a bed here that seems too luxurious for this room!
    The Thief is here, calmly watching you and waiting for her chance to attack!
 
@@ -783,11 +720,7 @@ The Thief eyes you warily, not quite believing that you want to give her somethi
 [ Thief's Hideout                                     Score: 105  Moves: 130 ]
 As you recline on the bed, you notice that there is something hard under the covers!  Quickly you whip off the bedspread, and you see something fall to the floor.
 
-This is the Thief's Hideout.  There is a candle on a nearby dresser, and its
-light barely illuminates the room.  There are a number of metal objects,
-embedded in the walls, that look like Ninja stars.  There is a hole in the
-wall to the south. There is a bed here that seems too luxurious for this room,
-but the bedspread has been hastily removed from it and it looks pretty messy.
+This is the Thief's Hideout.  There is a candle on a nearby dresser, and its light barely illuminates the room.  There are a number of metal objects, embedded in the walls, that look like Ninja stars.  There is a hole in the wall to the south. There is a bed here that seems too luxurious for this room, but the bedspread has been hastily removed from it and it looks pretty messy.
    There are many coins here!
    There is a treasure chest here, filled with gold and jewels!
    There is a small pouch here with a sheaf of bills in it!
@@ -811,9 +744,7 @@ You pick up the huge moonstone.
 
 > s
 [ Playroom                                            Score: 105  Moves: 135 ]
-This is the playroom.  One wall of the room is literally covered with a pile
-of colorful toys and stuffed animals.  There is a staircase to the west and
-doorways to the east and south.
+This is the playroom.  One wall of the room is literally covered with a pile of colorful toys and stuffed animals.  There is a staircase to the west and doorways to the east and south.
    There is an amphisbaena here, coiled and ready to strike (from both ends)!
 
 > attack amphisbaena with magic sword
@@ -839,11 +770,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 105  Moves: 140 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -905,10 +832,7 @@ You pick up the emerald pendant.
 
 > n
 [ Featureless Hall                                    Score: 120  Moves: 152 ]
-This is the north end of a long featureless hallway, which continues south.
-There is a huge mirror covering the east wall.  The north and west walls
-have pictures of an ancient city that looks like Damascus, with a fabulous
-temple to Rimmon in it.
+This is the north end of a long featureless hallway, which continues south. There is a huge mirror covering the east wall.  The north and west walls have pictures of an ancient city that looks like Damascus, with a fabulous temple to Rimmon in it.
    There is a gold statue here!
 
 > get statue
@@ -943,11 +867,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > e
 [ Main Entrance                                       Score: 120  Moves: 159 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -1008,11 +928,7 @@ This is the west end of the Entry Chamber.  There is a painting of some unknown 
 
 > e
 [ Main Entrance                                       Score: 135  Moves: 169 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -1105,8 +1021,7 @@ You are in the Castle's courtyard.  There is an open gateway to the south.
 
 > s
 [ Stables                                             Score: 135  Moves: 184 ]
-These are the stables that used to house the knights' fine steeds.  You
-wander around for a while, but see nothing interesting.
+These are the stables that used to house the knights' fine steeds.  You wander around for a while, but see nothing interesting.
    There is an altar here dedicated to worship of the Nine-Headed Hydra.
 
 > pray to hydra
@@ -1146,9 +1061,7 @@ You are in a long, carpeted hallway running north and south.  There is a spiral 
 
 > w
 [ Armory                                              Score: 185  Moves: 191 ]
-This is the Armory.  The Castle's knights of old kept some of their weapons
-here.  You can see a large hall to the east.  There is a small storeroom to
-the north.  Another doorway leads northwest.
+This is the Armory.  The Castle's knights of old kept some of their weapons here.  You can see a large hall to the east.  There is a small storeroom to the north.  Another doorway leads northwest.
    There is a lance here with a red stain on it. (  beside the armor )
    There is a rusty suit of armor here.
    There is a large wooden wheel attached to the wall.
@@ -1159,9 +1072,7 @@ You pick up the bleeding lance.
 
 > n
 [ Storeroom                                           Score: 185  Moves: 193 ]
-You are in a small storeroom to the north of the Armory.  There are pieces of
-assorted combat implements here, such as broken swords, arrow heads, and parts
-of suits of armor.  None of them appear suitable for use by an adventurer.
+You are in a small storeroom to the north of the Armory.  There are pieces of assorted combat implements here, such as broken swords, arrow heads, and parts of suits of armor.  None of them appear suitable for use by an adventurer.
    There is a forge near the north wall that the smiths used to repair weapons.
    The ghostly Hecate is here, the snakes in her hair hissing at you!
 
@@ -1171,9 +1082,7 @@ As you hold the amulet tightly, it quivers a bit and then begins to shine with a
 
 > look
 [ Storeroom                                           Score: 185  Moves: 195 ]
-You are in a small storeroom to the north of the Armory.  There are pieces of
-assorted combat implements here, such as broken swords, arrow heads, and parts
-of suits of armor.  None of them appear suitable for use by an adventurer.
+You are in a small storeroom to the north of the Armory.  There are pieces of assorted combat implements here, such as broken swords, arrow heads, and parts of suits of armor.  None of them appear suitable for use by an adventurer.
    There is a forge near the north wall that the smiths used to repair weapons.
 
 > open forge
@@ -1193,9 +1102,7 @@ You pick up the cardboard matchbook.
 
 > s
 [ Armory                                              Score: 185  Moves: 199 ]
-This is the Armory.  The Castle's knights of old kept some of their weapons
-here.  You can see a large hall to the east.  There is a small storeroom to
-the north.  Another doorway leads northwest.
+This is the Armory.  The Castle's knights of old kept some of their weapons here.  You can see a large hall to the east.  There is a small storeroom to the north.  Another doorway leads northwest.
    There is a rusty suit of armor here.
    There is a large wooden wheel attached to the wall.
 
@@ -1205,8 +1112,7 @@ You are in a long, carpeted hallway running north and south.  There is a spiral 
 
 > s
 [ Audience Hall                                       Score: 185  Moves: 201 ]
-You are in the midst of a long, carpeted hallway running north and south.
-There is a spiral staircase to the north.  You can see a throne to the south.
+You are in the midst of a long, carpeted hallway running north and south. There is a spiral staircase to the north.  You can see a throne to the south.
    There is a Stymphalian bird here, with iron beak and claws!
 
 > attack bird with wand
@@ -1219,8 +1125,7 @@ You pick up the wooden wand.
 
 > s
 [ Audience Hall                                       Score: 185  Moves: 204 ]
-You are in the midst of a long, carpeted hallway running north and south.
-There is a spiral staircase to the north.  You can see a throne to the south.
+You are in the midst of a long, carpeted hallway running north and south. There is a spiral staircase to the north.  You can see a throne to the south.
    The Hound of the Baskervilles is here!
 
 > attack hound with wand
@@ -1229,10 +1134,7 @@ As you pull the trigger, a monstrous fireball leaps from the end of your wand an
 
 > s
 [ Throne Room                                         Score: 265  Moves: 206 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    The royal scepter is here!
    The Black Death is here, sickle in hand!
 
@@ -1256,15 +1158,13 @@ This is the King's study.  There is a comfortable chair here, but all the books 
 [ King's Treasure Room                                Score: 280  Moves: 211 ]
 Suddenly you see a misty, skeletal face not two feet in front of you. "Insolent mortal," Death intones, "know ye that there has been a mortal even more contemptible than yourself -- the King who by magic commanded me to guard his royal treasures.  But, although through no design of your own, your actions have freed me from the spell.  And the King, who is now with me, has no further need of his treasure."  You see what looks like a smile creep onto the skeletal mouth.  "So it is only fair that I tell you that the King's treasure room is nearby and can be entered with the King's magic.  His Majesty would NOT have wanted you to know that!  Har!  Har!" The ghostly image fades into nothingness. As you wave the scepter, the north wall opens.  As you walk through, the door swings shut behind you.
 
-This is the King's Treasure Room!  You rejoice at discovering it, but your
-blood runs cold when you realize that there are no exits from this room.
+This is the King's Treasure Room!  You rejoice at discovering it, but your blood runs cold when you realize that there are no exits from this room.
    There is a shiny silver platter here!
    There is a huge pearl here! (  on the platter )
 
 > look
 [ King's Treasure Room                                Score: 280  Moves: 212 ]
-This is the King's Treasure Room!  You rejoice at discovering it, but your
-blood runs cold when you realize that there are no exits from this room.
+This is the King's Treasure Room!  You rejoice at discovering it, but your blood runs cold when you realize that there are no exits from this room.
    There is a shiny silver platter here!
    There is a huge pearl here! (  on the platter )
 
@@ -1288,16 +1188,12 @@ This chamber is a robing room that the monarch used to dress before holding cour
 
 > sw
 [ Throne Room                                         Score: 280  Moves: 217 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    There is a small pine cone here.
 
 > w
 [ Anteroom                                            Score: 280  Moves: 218 ]
-This is an anteroom.  You see the throne room to the east and the dining hall
-to the north.  A small doorway leads west.
+This is an anteroom.  You see the throne room to the east and the dining hall to the north.  A small doorway leads west.
    The evil lord Kabandha is here, ready to devour you!
 
 > attack kabandha with rod
@@ -1310,8 +1206,7 @@ You pick up the brass rod.
 
 > n
 [ East End of Dining Hall                             Score: 280  Moves: 221 ]
-You are at the east end of the dining hall.  Part of the dining table is here,
-and it stretches out to the other end.  There is an anteroom to the south.
+You are at the east end of the dining hall.  Part of the dining table is here, and it stretches out to the other end.  There is an anteroom to the south.
    The east end of the dining table is here.
    There is a pair of ten-branched silver candlesticks here. (  on the table )
    The terrible Pazuzu is here, ready to do you in!
@@ -1330,9 +1225,7 @@ You have put the bleeding lance on the east end of the dining table.
 
 > w
 [ West End of Dining Hall                             Score: 230  Moves: 225 ]
-You are at the west end of the dining hall.  Part of the dining table is here,
-and it stretches out to the other end.  There is a door to the northwest to go
-to the kitchen.
+You are at the west end of the dining hall.  Part of the dining table is here, and it stretches out to the other end.  There is a door to the northwest to go to the kitchen.
    The west end of the dining table is here.
    There is a Kelpie here, whose form is changing before your eyes!
 
@@ -1350,10 +1243,7 @@ You have put the silver platter in the depression on the west end of the dining 
 
 > nw
 [ Kitchen                                             Score: 225  Moves: 229 ]
-You are in the Castle's kitchen.  Pots and pans are everywhere.  Some of the
-pots are vast cauldrons, obviously used to prepare meals for many, many
-people.  You can enter the dining hall through a door to the southwest.  There
-is a storeroom to the east.  There is a small table here.
+You are in the Castle's kitchen.  Pots and pans are everywhere.  Some of the pots are vast cauldrons, obviously used to prepare meals for many, many people.  You can enter the dining hall through a door to the southwest.  There is a storeroom to the east.  There is a small table here.
    There is a small, wide bowl here. (  on the table )
    There is a clay Golem here, moving toward you with outstretched arms!
 
@@ -1367,8 +1257,7 @@ You pick up the wooden wand.
 
 > e
 [ Storeroom                                           Score: 225  Moves: 232 ]
-This is a storeroom.  Cupboards around the room house stacks of dishes and
-glassware.
+This is a storeroom.  Cupboards around the room house stacks of dishes and glassware.
    There are five candles here. (  in a cupboard )
    There is a bottle of wine here.
    A barely visible Phantom is in the room!
@@ -1379,8 +1268,7 @@ As you hold the amulet tightly, it quivers a bit and then begins to shine with a
 
 > look
 [ Storeroom                                           Score: 225  Moves: 234 ]
-This is a storeroom.  Cupboards around the room house stacks of dishes and
-glassware.
+This is a storeroom.  Cupboards around the room house stacks of dishes and glassware.
    There are five candles here. (  in a cupboard )
    There is a bottle of wine here.
 
@@ -1394,10 +1282,7 @@ You pick up the california wine.
 
 > w
 [ Kitchen                                             Score: 225  Moves: 237 ]
-You are in the Castle's kitchen.  Pots and pans are everywhere.  Some of the
-pots are vast cauldrons, obviously used to prepare meals for many, many
-people.  You can enter the dining hall through a door to the southwest.  There
-is a storeroom to the east.  There is a small table here.
+You are in the Castle's kitchen.  Pots and pans are everywhere.  Some of the pots are vast cauldrons, obviously used to prepare meals for many, many people.  You can enter the dining hall through a door to the southwest.  There is a storeroom to the east.  There is a small table here.
    There is a small, wide bowl here. (  on the table )
 
 > get bowl
@@ -1406,9 +1291,7 @@ You pick up the wide bowl.
 
 > sw
 [ West End of Dining Hall                             Score: 230  Moves: 239 ]
-You are at the west end of the dining hall.  Part of the dining table is here,
-and it stretches out to the other end.  There is a door to the northwest to go
-to the kitchen.
+You are at the west end of the dining hall.  Part of the dining table is here, and it stretches out to the other end.  There is a door to the northwest to go to the kitchen.
    There is a shiny silver platter here!
    The west end of the dining table is here.
 
@@ -1422,9 +1305,7 @@ All of a sudden, you see a blinding light and hear a sound like choirs of angels
 
 Just as mysteriously as it began, the sound stops.  You notice that this room is much brighter now, and the reason is the wide bowl!  It is filling the dining room with light.
 
-You are at the west end of the dining hall.  Part of the dining table is here,
-and it stretches out to the other end.  There is a door to the northwest to go
-to the kitchen.
+You are at the west end of the dining hall.  Part of the dining table is here, and it stretches out to the other end.  There is a door to the northwest to go to the kitchen.
    There is a shiny silver platter here!
    The Holy Grail is here, giving forth a great light!
    The west end of the dining table is here.
@@ -1439,8 +1320,7 @@ You pick up the silver platter.
 
 > e
 [ East End of Dining Hall                             Score: 380  Moves: 244 ]
-You are at the east end of the dining hall.  Part of the dining table is here,
-and it stretches out to the other end.  There is an anteroom to the south.
+You are at the east end of the dining hall.  Part of the dining table is here, and it stretches out to the other end.  There is an anteroom to the south.
    There is a lance here with a red stain on it.
    The east end of the dining table is here.
    There is a pair of ten-branched silver candlesticks here. (  on the table )
@@ -1455,10 +1335,7 @@ This is an anteroom.  You see the throne room to the east and the dining hall to
 
 > e
 [ Throne Room                                         Score: 380  Moves: 247 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    There is a small pine cone here.
 
 > se
@@ -1475,8 +1352,7 @@ You are in a north-south hallway in the royal chambers.
 [ Dark Hallway                                        Score: 380  Moves: 250 ]
 Before you can do anything, the flying carpet zooms off the floor (with you on it) and takes you for a wild ride!  You zoom up, down, and in various other directions through different rooms of the Castle.  You have no idea where you are going, or have been, because you are hanging on for dear life! Finally the carpet deposits you on the ground and zooms away.
 
-You are in a dark hallway running to the north and south.  You see a light at
-the north end.
+You are in a dark hallway running to the north and south.  You see a light at the north end.
    Although you cannot see it, you can sense the presence of a Poltergeist here!
 
 > dispel poltergeist
@@ -1485,10 +1361,7 @@ As you hold the amulet tightly, it quivers a bit and then begins to shine with a
 
 > n
 [ Junction of Hallways                                Score: 380  Moves: 252 ]
-You are at a junction of two long hallways, one leading north to south and
-another one going west.  You can see light at the ends of the hallways toward
-the north and west.  You see an odd-looking hole, about a quarter of an inch
-in diameter, in the wall.
+You are at a junction of two long hallways, one leading north to south and another one going west.  You can see light at the ends of the hallways toward the north and west.  You see an odd-looking hole, about a quarter of an inch in diameter, in the wall.
    There is an altar here dedicated to worship of the Nine-Headed Hydra.
 
 > drop scepter
@@ -1561,8 +1434,7 @@ You pick up the bleeding lance.
 
 > n
 [ Dark Hallway                                        Score: 375  Moves: 265 ]
-You are at the north end of a dark hallway running south.  There are lighted
-chambers to the north and west.
+You are at the north end of a dark hallway running south.  There are lighted chambers to the north and west.
    The abominable snowman is here!
 
 > attack snowman with rod
@@ -1581,16 +1453,12 @@ There is a room to the west.  A dark hallway goes south.
 
 > w
 [ Playroom                                            Score: 375  Moves: 269 ]
-This is the playroom.  One wall of the room is literally covered with a pile
-of colorful toys and stuffed animals.  There is a staircase to the west and
-doorways to the east and south.
+This is the playroom.  One wall of the room is literally covered with a pile of colorful toys and stuffed animals.  There is a staircase to the west and doorways to the east and south.
    There is a magic sword here!
 
 > look
 [ Playroom                                            Score: 375  Moves: 270 ]
-This is the playroom.  One wall of the room is literally covered with a pile
-of colorful toys and stuffed animals.  There is a staircase to the west and
-doorways to the east and south.
+This is the playroom.  One wall of the room is literally covered with a pile of colorful toys and stuffed animals.  There is a staircase to the west and doorways to the east and south.
    There is a magic sword here!
 
 > get magic sword
@@ -1627,10 +1495,7 @@ You are in the midst of a long, carpeted hallway running north and south. There 
 
 > s
 [ Throne Room                                         Score: 225  Moves: 279 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    There is a small pine cone here.
 
 > se
@@ -1652,8 +1517,7 @@ You pick up the wooden wand.
 
 > n
 [ Royal Chambers                                      Score: 225  Moves: 284 ]
-You are in a north-south hallway in the royal chambers.  There is a small
-doorway to the east leading to a dark room.
+You are in a north-south hallway in the royal chambers.  There is a small doorway to the east leading to a dark room.
    A wailing, nearly transparent Banshee floats above the floor.
 
 > dispel banshee
@@ -1662,10 +1526,7 @@ As you hold the amulet tightly, it quivers a bit and then begins to shine with a
 
 > n
 [ Royal Bedchamber                                    Score: 255  Moves: 286 ]
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a large pillow here. (  on the bed )
    There is a small button on the west wall.
    There is a huge emerald here!
@@ -1681,10 +1542,7 @@ You pick up the large sword.
 
 > look
 [ Royal Bedchamber                                    Score: 255  Moves: 289 ]
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a large pillow here. (  on the bed )
    There is a small button on the west wall.
    There is a huge emerald here!
@@ -1722,10 +1580,7 @@ You pick up the royal robe.
 
 > w
 [ Royal Bedchamber                                    Score: 305  Moves: 297 ]
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a small button on the west wall.
 
 > s
@@ -1752,20 +1607,12 @@ You see exits from this room to the northeast and southeast.  You also see a doo
 [ Secret Chamber of Astoreth                          Score: 325  Moves: 302 ]
 As you invoke the name of the deity, a dense black mist forms around you.  As you gasp and choke for breath, the mist clears as you see your surroundings are completely different...
 
-You are in a secret chamber.  There are frescoes here representing a goddess
-with the head of a bull.  It can be none other than Astoreth, also known as
-Astarte, the Phoenician goddess of love, crescent-horned queen of heaven.  The
-frescoes show her maiden worshippers praying and singing to her at night.  The
-only exit from this room is to the southeast.
+You are in a secret chamber.  There are frescoes here representing a goddess with the head of a bull.  It can be none other than Astoreth, also known as Astarte, the Phoenician goddess of love, crescent-horned queen of heaven.  The frescoes show her maiden worshippers praying and singing to her at night.  The only exit from this room is to the southeast.
    There is a huge topaz here!
 
 > look
 [ Secret Chamber of Astoreth                          Score: 325  Moves: 303 ]
-You are in a secret chamber.  There are frescoes here representing a goddess
-with the head of a bull.  It can be none other than Astoreth, also known as
-Astarte, the Phoenician goddess of love, crescent-horned queen of heaven.  The
-frescoes show her maiden worshippers praying and singing to her at night.  The
-only exit from this room is to the southeast.
+You are in a secret chamber.  There are frescoes here representing a goddess with the head of a bull.  It can be none other than Astoreth, also known as Astarte, the Phoenician goddess of love, crescent-horned queen of heaven.  The frescoes show her maiden worshippers praying and singing to her at night.  The only exit from this room is to the southeast.
    There is a huge topaz here!
 
 > get topaz
@@ -1774,8 +1621,7 @@ You pick up the huge topaz.
 
 > se
 [ Dusty Passage                                       Score: 325  Moves: 305 ]
-You are at the end of a dusty passage going north.  There are lighted rooms
-to the south and southwest.
+You are at the end of a dusty passage going north.  There are lighted rooms to the south and southwest.
    There are evil goblins here, waiting to turn you into something!
 
 > attack goblins with crossbow
@@ -1788,9 +1634,7 @@ You are at the end of a dusty passage going north.  There are lighted rooms to t
 
 > s
 [ Base, Tower of Lilith                               Score: 325  Moves: 308 ]
-This is the base of the Tower of Lilith.  Magical inscriptions and pictures
-adorn the walls, but they are all written in a forgotten language that you
-cannot read.  A small hallway leads north, and a staircase leads upward.
+This is the base of the Tower of Lilith.  Magical inscriptions and pictures adorn the walls, but they are all written in a forgotten language that you cannot read.  A small hallway leads north, and a staircase leads upward.
    Cerberus, the three-headed hellhound, is here!
 
 > attack cerberus
@@ -1802,9 +1646,7 @@ You grab one of Cerberus's three heads and attempt to strangle it.  Cerberus rec
 [ Tower of Lilith                                     Score: 355  Moves: 310 ]
 This is the Tower of Lilith.  Out of the window you see a breathtaking panoramic view of the countryside.
 
-The inside, however, is much more interesting.  The walls of the tower are
-covered with frescoes and mystic inscriptions.  Here is one you can
-understand:  "The Thief's hideout is near the playroom."
+The inside, however, is much more interesting.  The walls of the tower are covered with frescoes and mystic inscriptions.  Here is one you can understand:  "The Thief's hideout is near the playroom."
    There is a huge sapphire here!
 
 > get sapphire
@@ -1821,16 +1663,14 @@ You are at the end of a dusty passage going north.  There are lighted rooms to t
 
 > n
 [ Dusty Passage                                       Score: 355  Moves: 314 ]
-You are in a dusty passage that continues to the north and south.  There is
-an odd-looking hole, about a quarter of an inch in diameter, in the wall.
+You are in a dusty passage that continues to the north and south.  There is an odd-looking hole, about a quarter of an inch in diameter, in the wall.
    There is a TRAP DOOR here!
 
 > n
 [ End of Hallway                                      Score: 355  Moves: 315 ]
 You are on a trap door!  But before the door can snap open, your amulet quivers, then shines with a brilliant light!  The trap door vanishes.
 
-This is the end of a hallway going west to east.  There is a staircase at the
-other end of the hallway.  A dark, dusty passageway leads south.
+This is the end of a hallway going west to east.  There is a staircase at the other end of the hallway.  A dark, dusty passageway leads south.
    The six-headed monster Scylla is here!
 
 > attack scylla with rod
@@ -1847,10 +1687,7 @@ You are in a magnificent domed rotunda at the junction of a hallway going west t
 
 The scene depicted in this rotunda is a weird procession.  At its head is a squire carrying a bleeding lance, followed by two more, each carrying a ten-branched candlestick.  After them is a damsel holding a wide bowl that gives off a great light, and the procession ends with another damsel holding a silver platter.
 
-As you puzzle over the scene for a while, you remember your reading of
-Arthurian legend.  The procession was the one seen by Sir Perceval, and the
-bowl is the Holy Grail.  After Sir Perceval saw the procession, Sir Gawain
-set on a quest to find the bleeding lance.
+As you puzzle over the scene for a while, you remember your reading of Arthurian legend.  The procession was the one seen by Sir Perceval, and the bowl is the Holy Grail.  After Sir Perceval saw the procession, Sir Gawain set on a quest to find the bleeding lance.
    There is an altar here dedicated to worship of the Nine-Headed Hydra.
 
 > w
@@ -1859,10 +1696,7 @@ A huge spiral staircase ends here, and seems to descend endlessly. There is a ha
 
 > s
 [ Base of Main Tower                                  Score: 355  Moves: 320 ]
-This is the base of the Main Tower, where a circular staircase extends upward
-out of sight.  It is at the center of the castle.  Ornate rotundas are to the
-northwest and northeast.  Dark passages lead to the southwest and southeast.
-You see a staircase to the north.
+This is the base of the Main Tower, where a circular staircase extends upward out of sight.  It is at the center of the castle.  Ornate rotundas are to the northwest and northeast.  Dark passages lead to the southwest and southeast. You see a staircase to the north.
    The great Leviathan is here, with fire spewing out of its nostrils!
 
 > attack leviathan with magic sword
@@ -1875,9 +1709,7 @@ You pick up the magic sword.
 
 > u
 [ Main Tower                                          Score: 355  Moves: 323 ]
-You are on a circular staircase in the Main Tower.  You can see the top far,
-far above ... and the ground far, far below.  You certainly would not want to
-lose your footing here!
+You are on a circular staircase in the Main Tower.  You can see the top far, far above ... and the ground far, far below.  You certainly would not want to lose your footing here!
    There is an evil ghost here!
 
 > dispel ghost
@@ -1886,15 +1718,7 @@ As you hold the amulet tightly, it quivers a bit and then begins to shine with a
 
 > u
 [ Main Tower                                          Score: 395  Moves: 325 ]
-You are at the top of the Main Tower.  Your view of the countryside and the
-other towers is unparalleled from anywhere else in the Castle.  You see the
-Castle's four other towers, the Null Towers to the northeast and southwest
-that do not have windows, and the Towers of Lilith and Merlin to the
-northwest and southeast that do.  To the west you see a somewhat lower bell
-tower.  Between you and the two northern towers you see the domes of the
-two rotundas.  To the south you see a small protrusion above the Tower
-Level that glows with an unearthly brilliance, but the light is cold and
-foreboding, as if coming from the depths of Hades.
+You are at the top of the Main Tower.  Your view of the countryside and the other towers is unparalleled from anywhere else in the Castle.  You see the Castle's four other towers, the Null Towers to the northeast and southwest that do not have windows, and the Towers of Lilith and Merlin to the northwest and southeast that do.  To the west you see a somewhat lower bell tower.  Between you and the two northern towers you see the domes of the two rotundas.  To the south you see a small protrusion above the Tower Level that glows with an unearthly brilliance, but the light is cold and foreboding, as if coming from the depths of Hades.
    There is a huge diamond here!
 
 > get diamond
@@ -1921,18 +1745,12 @@ On the roof of the rotunda, there is a very strange scene painted.  You see what
 
 > n
 [ Circe's Room                                        Score: 395  Moves: 331 ]
-This is Circe's apartment.  It is a quaint little place -- small, cozy, and
-out of the way.  There is a clear plastic coffee table here with some recent
-issues of "Cosmopolitan Sorceress" and "Warlock's Quarterly" on it.  Perhaps
-she is expecting guests.  A small hallway leads west.  An open door leads
-south.
+This is Circe's apartment.  It is a quaint little place -- small, cozy, and out of the way.  There is a clear plastic coffee table here with some recent issues of "Cosmopolitan Sorceress" and "Warlock's Quarterly" on it.  Perhaps she is expecting guests.  A small hallway leads west.  An open door leads south.
    The sorceress Circe is here!
 
 > w
 [ Base, Tower of Merlin                               Score: 395  Moves: 332 ]
-This is the base of the Tower of Merlin.  Magical inscriptions and pictures
-adorn the walls, but they are all written in a forgotten language that you
-cannot read.  A small hallway leads east, and a staircase leads upward.
+This is the base of the Tower of Merlin.  Magical inscriptions and pictures adorn the walls, but they are all written in a forgotten language that you cannot read.  A small hallway leads east, and a staircase leads upward.
    There is a basilisk here!  Careful!  Don't stare at it for too long!
 
 > show platter to basilisk
@@ -1943,10 +1761,7 @@ As you hold the silver platter up in front of your face, the basilisk, in puzzle
 [ Tower of Merlin                                     Score: 405  Moves: 334 ]
 This is the Tower of Merlin.  Out of the window you see a breathtaking panoramic view of the countryside.
 
-The inside, however, is much more interesting.  The walls of the tower are
-covered with frescoes and mystic inscriptions, including this one:
-"Praying to Satan with an Amulet will Change its Properties, but do not Pray
-to Satan with Holy Relics."
+The inside, however, is much more interesting.  The walls of the tower are covered with frescoes and mystic inscriptions, including this one: "Praying to Satan with an Amulet will Change its Properties, but do not Pray to Satan with Holy Relics."
    There is a huge amethyst here!
 
 > get amethyst
@@ -1959,11 +1774,7 @@ This is the base of the Tower of Merlin.  Magical inscriptions and pictures ador
 
 > e
 [ Circe's Room                                        Score: 405  Moves: 337 ]
-This is Circe's apartment.  It is a quaint little place -- small, cozy, and
-out of the way.  There is a clear plastic coffee table here with some recent
-issues of "Cosmopolitan Sorceress" and "Warlock's Quarterly" on it.  Perhaps
-she is expecting guests.  A small hallway leads west.  An open door leads
-south.
+This is Circe's apartment.  It is a quaint little place -- small, cozy, and out of the way.  There is a clear plastic coffee table here with some recent issues of "Cosmopolitan Sorceress" and "Warlock's Quarterly" on it.  Perhaps she is expecting guests.  A small hallway leads west.  An open door leads south.
    The sorceress Circe is here!
 
 > s
@@ -1982,10 +1793,7 @@ You are in a magnificent domed rotunda at the junction of a hallway going west t
 
 The scene depicted in this rotunda is a weird procession.  At its head is a squire carrying a bleeding lance, followed by two more, each carrying a ten-branched candlestick.  After them is a damsel holding a wide bowl that gives off a great light, and the procession ends with another damsel holding a silver platter.
 
-As you puzzle over the scene for a while, you remember your reading of
-Arthurian legend.  The procession was the one seen by Sir Perceval, and the
-bowl is the Holy Grail.  After Sir Perceval saw the procession, Sir Gawain
-set on a quest to find the bleeding lance.
+As you puzzle over the scene for a while, you remember your reading of Arthurian legend.  The procession was the one seen by Sir Perceval, and the bowl is the Holy Grail.  After Sir Perceval saw the procession, Sir Gawain set on a quest to find the bleeding lance.
    There is an altar here dedicated to worship of the Nine-Headed Hydra.
 
 > drop sapphire
@@ -2089,8 +1897,7 @@ A huge spiral staircase ends here, and seems to descend endlessly. There is a ha
 
 > d
 [ Staircase (Level III)                               Score: 550  Moves: 360 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There are
-doorways to the east, southwest, and south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
    There is a lance here with a red stain on it.
    The Holy Grail is here, giving forth a great light!
 
@@ -2104,9 +1911,7 @@ You are in a long, carpeted hallway running north and south.  There is a spiral 
 
 > w
 [ Armory                                              Score: 400  Moves: 363 ]
-This is the Armory.  The Castle's knights of old kept some of their weapons
-here.  You can see a large hall to the east.  There is a small storeroom to
-the north.  Another doorway leads northwest.
+This is the Armory.  The Castle's knights of old kept some of their weapons here.  You can see a large hall to the east.  There is a small storeroom to the north.  Another doorway leads northwest.
    There is a flying Persian rug here!
    There is a rusty suit of armor here.
    There is a large wooden wheel attached to the wall.
@@ -2178,30 +1983,24 @@ As you intone the name of the Prince of Darkness, a thick cloud of black smoke f
 
 > se
 [ Armory                                              Score: 400  Moves: 373 ]
-This is the Armory.  The Castle's knights of old kept some of their weapons
-here.  You can see a large hall to the east.  There is a small storeroom to
-the north.  Another doorway leads northwest.
+This is the Armory.  The Castle's knights of old kept some of their weapons here.  You can see a large hall to the east.  There is a small storeroom to the north.  Another doorway leads northwest.
    There is a rusty suit of armor here.
    There is a large wooden wheel attached to the wall.
    The lord Abaddon, King of the Demon Locusts, is here!
 
 > e
 [ Audience Hall                                       Score: 400  Moves: 374 ]
-You are in a long, carpeted hallway running north and south.  There is a
-spiral staircase to the north.  You can see a throne at the south end of this
-hallway.  There is a doorway to the west.
+You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
    The lord Abaddon, King of the Demon Locusts, is here!
 
 > n
 [ Staircase (Level II)                                Score: 400  Moves: 375 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is
-a doorway to the east.  A long hall goes south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
    The lord Abaddon, King of the Demon Locusts, is here!
 
 > u
 [ Staircase (Level III)                               Score: 550  Moves: 376 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There are
-doorways to the east, southwest, and south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
    There is a lance here with a red stain on it.
    The Holy Grail is here, giving forth a great light!
    The lord Abaddon, King of the Demon Locusts, is here!
@@ -2210,11 +2009,7 @@ doorways to the east, southwest, and south.
 [ Voodoo Room                                         Score: 405  Moves: 377 ]
 Demons are not known for being big on patience.  I would suggest that you figure out where you are going and get there quickly.
 
-This is the Voodoo Room.  Grotesque wooden masks richly decorated with
-feathers are hung on the walls.  You hear the muffled beating of drums.
-Several vertical poles are here, each of which has a small human-looking head
-on it.  You can see a staircase to the northeast and what seems to be
-candlelight coming from the north.  There is a doorway leading south.
+This is the Voodoo Room.  Grotesque wooden masks richly decorated with feathers are hung on the walls.  You hear the muffled beating of drums. Several vertical poles are here, each of which has a small human-looking head on it.  You can see a staircase to the northeast and what seems to be candlelight coming from the north.  There is a doorway leading south.
    There is a turquoise necklace here!
    There is a witch doctor here, practicing his voodoo arts!
    The lord Abaddon, King of the Demon Locusts, is here!
@@ -2227,11 +2022,7 @@ Somewhat alarmed at the sight of Abaddon's imposing presence, the Witch Doctor p
 
 "Mortal," Abaddon declares, "you are indeed fortunate that the Lord Satan chose Abaddon for this task!  That infidel very well could have defeated several of our lesser demons!  Know, mortal, that you have pleased the Prince of Darkness.  As his reward to you, he wants you to know that he, too, wishes the Hydra brought before him.  He has charged one of his most powerful demons, his standard-bearer Azazel, with that task.  He will command Azazel to appear before you if you obtain the red amulet of the Hydra, place it within the pentagram, and invoke the name of the Infernal Lord.  As for me, I bid you farewell, for my labor is done here."  With that, he disappears in a cloud of black smoke.
 
-This is the Voodoo Room.  Grotesque wooden masks richly decorated with
-feathers are hung on the walls.  You hear the muffled beating of drums.
-Several vertical poles are here, each of which has a small human-looking head
-on it.  You can see a staircase to the northeast and what seems to be
-candlelight coming from the north.  There is a doorway leading south.
+This is the Voodoo Room.  Grotesque wooden masks richly decorated with feathers are hung on the walls.  You hear the muffled beating of drums. Several vertical poles are here, each of which has a small human-looking head on it.  You can see a staircase to the northeast and what seems to be candlelight coming from the north.  There is a doorway leading south.
    There is a turquoise necklace here!
 
 > get turquoise necklace
@@ -2240,8 +2031,7 @@ You pick up the turquoise necklace.
 
 > ne
 [ Staircase (Level III)                               Score: 555  Moves: 380 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There are
-doorways to the east, southwest, and south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
    There is a lance here with a red stain on it.
    The Holy Grail is here, giving forth a great light!
 
@@ -2263,9 +2053,7 @@ You are in the Altar of Azazel.  It is a small chamber filled with candles and b
 
 > w
 [ Inner Chamber                                       Score: 555  Moves: 385 ]
-You are in the Inner Chamber of the Altar of Azazel.  No mortal man has seen
-this chamber and lived to tell the tale!  The altar is to the east.  There is
-a small opening in the northwest corner of the room.
+You are in the Inner Chamber of the Altar of Azazel.  No mortal man has seen this chamber and lived to tell the tale!  The altar is to the east.  There is a small opening in the northwest corner of the room.
    The mighty Azazel, the standard-bearer of the Great Satan, is here!
 
 > attack azazel with lance
@@ -2282,15 +2070,13 @@ You already have the lance.
 
 > nw
 [ Azazel's Treasure Chamber                           Score: 575  Moves: 388 ]
-You are in the Treasure Chamber of Azazel!  The lone exit is in the southwest
-corner of the room.
+You are in the Treasure Chamber of Azazel!  The lone exit is in the southwest corner of the room.
    There is a huge opal here!
    There is a blonde nymph here wearing a white robe.
 
 > look
 [ Azazel's Treasure Chamber                           Score: 575  Moves: 389 ]
-You are in the Treasure Chamber of Azazel!  The lone exit is in the southwest
-corner of the room.
+You are in the Treasure Chamber of Azazel!  The lone exit is in the southwest corner of the room.
    There is a huge opal here!
    There is a blonde nymph here wearing a white robe.
 
@@ -2310,41 +2096,27 @@ The nymph is soft and pliant as you shower her with kisses.  "Mm," she says as s
 
 > sw
 [ Inner Chamber                                       Score: 595  Moves: 393 ]
-You are in the Inner Chamber of the Altar of Azazel.  No mortal man has seen
-this chamber and lived to tell the tale!  The altar is to the east.  There is
-a small opening in the northwest corner of the room.
+You are in the Inner Chamber of the Altar of Azazel.  No mortal man has seen this chamber and lived to tell the tale!  The altar is to the east.  There is a small opening in the northwest corner of the room.
    There is a blonde nymph here wearing a white robe.
 
 > e
 [ Altar of Azazel                                     Score: 595  Moves: 394 ]
-You are in the Altar of Azazel.  It is a small chamber filled with candles and
-burning incense.  Frescoes on the walls depict various battles of the Legions
-of Hell against the Heavenly Host.  Prominent in these scenes is the tall,
-imposing figure of Azazel, the standard-bearer of the Forces of Darkness.  A
-small doorway to the west leads to a chamber with a darkness so unearthly that
-the light of the room's candles can illuminate only an inch into the room.  An
-open doorway leads south.
+You are in the Altar of Azazel.  It is a small chamber filled with candles and burning incense.  Frescoes on the walls depict various battles of the Legions of Hell against the Heavenly Host.  Prominent in these scenes is the tall, imposing figure of Azazel, the standard-bearer of the Forces of Darkness.  A small doorway to the west leads to a chamber with a darkness so unearthly that the light of the room's candles can illuminate only an inch into the room.  An open doorway leads south.
    There is a blonde nymph here wearing a white robe.
 
 > s
 [ Voodoo Room                                         Score: 595  Moves: 395 ]
-This is the Voodoo Room.  Grotesque wooden masks richly decorated with
-feathers are hung on the walls.  You hear the muffled beating of drums.
-Several vertical poles are here, each of which has a small human-looking head
-on it.  You can see a staircase to the northeast and what seems to be
-candlelight coming from the north.  There is a doorway leading south.
+This is the Voodoo Room.  Grotesque wooden masks richly decorated with feathers are hung on the walls.  You hear the muffled beating of drums. Several vertical poles are here, each of which has a small human-looking head on it.  You can see a staircase to the northeast and what seems to be candlelight coming from the north.  There is a doorway leading south.
    There is a blonde nymph here wearing a white robe.
 
 > ne
 [ Staircase (Level III)                               Score: 595  Moves: 396 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There are
-doorways to the east, southwest, and south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
    There is a blonde nymph here wearing a white robe.
 
 > d
 [ Staircase (Level II)                                Score: 595  Moves: 397 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is
-a doorway to the east.  A long hall goes south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
    There is a blonde nymph here wearing a white robe.
 
 > d
@@ -2360,9 +2132,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                           Score: 595  Moves: 399 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space.
-There is a huge gateway to the south.
-If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
    There is a blonde nymph here wearing a white robe.
 
 > n
@@ -2387,8 +2157,7 @@ You are at the north end of the Castle's courtyard.
 [ Across the Moat                                     Score: 605  Moves: 403 ]
 You cross over the drawbridge to the other side.
 
-You are on the other side of the moat from the Castle.  There is a vast
-countryside here.
+You are on the other side of the moat from the Castle.  There is a vast countryside here.
    You can see some water in the moat.
 
 > fill grail
@@ -2423,9 +2192,7 @@ You are in the Castle's courtyard.
 
 > s
 [ Courtyard                                           Score: 605  Moves: 409 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space.
-There is a huge gateway to the south.
-If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
    The Black Death is here, sickle in hand!
 
 > s
@@ -2441,11 +2208,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 605  Moves: 411 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a white pistol here.
    There is a diamond ring here!
    There are gold cups here!
@@ -2478,36 +2241,27 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > u
 [ Staircase (Level II)                                Score: 605  Moves: 415 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is
-a doorway to the east.  A long hall goes south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
    The Black Death is here, sickle in hand!
 
 > u
 [ Staircase (Level III)                               Score: 605  Moves: 416 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There are
-doorways to the east, southwest, and south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There are doorways to the east, southwest, and south.
    The Black Death is here, sickle in hand!
 
 > u
 [ Staircase (Tower Level)                             Score: 605  Moves: 417 ]
-A huge spiral staircase ends here, and seems to descend endlessly.
-There is a hallway to the north, there are rotundas to the east and west,
-and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
    The Black Death is here, sickle in hand!
 
 > s
 [ Base of Main Tower                                  Score: 605  Moves: 418 ]
-This is the base of the Main Tower, where a circular staircase extends upward
-out of sight.  It is at the center of the castle.  Ornate rotundas are to the
-northwest and northeast.  Dark passages lead to the southwest and southeast.
-You see a staircase to the north.
+This is the base of the Main Tower, where a circular staircase extends upward out of sight.  It is at the center of the castle.  Ornate rotundas are to the northwest and northeast.  Dark passages lead to the southwest and southeast. You see a staircase to the north.
    The Black Death is here, sickle in hand!
 
 > se
 [ Dark Hallway                                        Score: 605  Moves: 419 ]
-You are at the east end of a dark hallway going west.  You hear frightening
-noises coming from the west.  There is a lighted room to the south.  A lighted
-passage leads northwest.
+You are at the east end of a dark hallway going west.  You hear frightening noises coming from the west.  There is a lighted room to the south.  A lighted passage leads northwest.
    There is a red dragon here, bellowing with rage!
    The Black Death is here, sickle in hand!
 
@@ -2521,19 +2275,12 @@ You pick up the magic sword.
 
 > w
 [ Dark Hallway                                        Score: 605  Moves: 422 ]
-You are in a dark hallway running west to east.  There is a small opening
-to the south.  You hear frightening sounds coming from that opening!  You
-hear hissing, roaring, and sounds like thunder!  I would advise against
-going south, if you value your life...
+You are in a dark hallway running west to east.  There is a small opening to the south.  You hear frightening sounds coming from that opening!  You hear hissing, roaring, and sounds like thunder!  I would advise against going south, if you value your life...
    The Black Death is here, sickle in hand!
 
 > s
 [ Hydra's Lair                                        Score: 605  Moves: 423 ]
-This is the lair of the fierce Nine-Headed Hydra, the scourge of the Castle
-and of the countryside!  The whole room glows with an unearthly brilliance.
-You see a doorway to the north, and a staircase against the south wall going
-up.  You see several skeletons piled against the south wall, and you wonder
-if you are ever going to make it to the staircase.
+This is the lair of the fierce Nine-Headed Hydra, the scourge of the Castle and of the countryside!  The whole room glows with an unearthly brilliance. You see a doorway to the north, and a staircase against the south wall going up.  You see several skeletons piled against the south wall, and you wonder if you are ever going to make it to the staircase.
    The Black Death is here, sickle in hand!
    The first head of the Hydra snarls as it darts about, ready to strike!
    The second head of the Hydra sways hypnotically to and fro!
@@ -2639,15 +2386,7 @@ You drop the amulet.
 
 > u
 [ Snake's Treasure Room                               Score: 725  Moves: 443 ]
-This is the Treasure Room of the Snake God.  The room glows with an unearthly
-brilliance.  The room is furnished in lavish style, but there is a pile of
-skeletons in one corner.  You see some ancient writing on the wall, which
-says:  "Accursed be any human who defiles this sacred room."  As soon as you
-read it, you turn around, only to discover that the staircase has disappeared
-and that there are no exits to the room.  On a small table lie some assorted
-personal effects probably belonging to the priestess.  They are in obvious
-disarray.  Among them is a scrap of paper, probably written by the priestess,
-that says:  "Magic word:  SEND."
+This is the Treasure Room of the Snake God.  The room glows with an unearthly brilliance.  The room is furnished in lavish style, but there is a pile of skeletons in one corner.  You see some ancient writing on the wall, which says:  "Accursed be any human who defiles this sacred room."  As soon as you read it, you turn around, only to discover that the staircase has disappeared and that there are no exits to the room.  On a small table lie some assorted personal effects probably belonging to the priestess.  They are in obvious disarray.  Among them is a scrap of paper, probably written by the priestess, that says:  "Magic word:  SEND."
    There is a shiny silver platter here!
    The royal crown is here, with all eight of the crown jewels in place!
    There is a pearl necklace here!
@@ -2694,11 +2433,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 725  Moves: 452 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a white pistol here.
    There is a diamond ring here!
    There are gold cups here!
@@ -2780,11 +2515,7 @@ You are in a dark hallway running west to east.  There is a small opening to the
 
 > s
 [ Hydra's Lair                                        Score: 725  Moves: 469 ]
-This is the lair of the fierce Nine-Headed Hydra, the scourge of the Castle
-and of the countryside!  The whole room glows with an unearthly brilliance.
-You see a doorway to the north, and a staircase against the south wall going
-up.  You see several skeletons piled against the south wall, and you wonder
-if you are ever going to make it to the staircase.
+This is the lair of the fierce Nine-Headed Hydra, the scourge of the Castle and of the countryside!  The whole room glows with an unearthly brilliance. You see a doorway to the north, and a staircase against the south wall going up.  You see several skeletons piled against the south wall, and you wonder if you are ever going to make it to the staircase.
    There is a brass rod here, with an inscription on its side.
    There is a wooden wand here, with an inscription on its side.
    There is a large sword here.
@@ -2844,12 +2575,7 @@ On the roof of the rotunda, there is a very strange scene painted.  You see what
 
 > sw
 [ Belfry                                              Score: 725  Moves: 481 ]
-You are in the Belfry.  It is a large chamber with exits to the north and
-south.  There is a closet to the east.  You can see light at the end of a
-passage that goes northeast.  A cacophony of squeaking and fluttering sounds
-fills the room.  As you shine your light upwards, you see why.  A horde of
-vampire bats has occupied the bell tower!  A small ladder leads upward, but
-you dare not ascend with all of the bats there.
+You are in the Belfry.  It is a large chamber with exits to the north and south.  There is a closet to the east.  You can see light at the end of a passage that goes northeast.  A cacophony of squeaking and fluttering sounds fills the room.  As you shine your light upwards, you see why.  A horde of vampire bats has occupied the bell tower!  A small ladder leads upward, but you dare not ascend with all of the bats there.
    You see a thick rope coming from a hole in the wall.
    There is an evil vampire here, hungry for its next meal of blood!
 
@@ -2886,12 +2612,7 @@ You pick up the wooden broom.
 
 > w
 [ Belfry                                              Score: 730  Moves: 489 ]
-You are in the Belfry.  It is a large chamber with exits to the north and
-south.  There is a closet to the east.  You can see light at the end of a
-passage that goes northeast.  A cacophony of squeaking and fluttering sounds
-fills the room.  As you shine your light upwards, you see why.  A horde of
-vampire bats has occupied the bell tower!  A small ladder leads upward, but
-you dare not ascend with all of the bats there.
+You are in the Belfry.  It is a large chamber with exits to the north and south.  There is a closet to the east.  You can see light at the end of a passage that goes northeast.  A cacophony of squeaking and fluttering sounds fills the room.  As you shine your light upwards, you see why.  A horde of vampire bats has occupied the bell tower!  A small ladder leads upward, but you dare not ascend with all of the bats there.
    You see a thick rope coming from a hole in the wall.
 
 > pull rope
@@ -2906,11 +2627,7 @@ My heavens!  That was enough to wake the dead!  But even better, it was too much
 
 Quickly you scurry up the ladder...
 
-You are in the bell tower.  You see a huge bell about eight feet below you.
-It has just about stopped vibrating now, and the bats have begun to return.
-I would NOT recommend going down that ladder.  Maybe if you squeezed through
-the north window and climbed on the parapet, you might be able to make it
-to the rotunda.
+You are in the bell tower.  You see a huge bell about eight feet below you. It has just about stopped vibrating now, and the bats have begun to return. I would NOT recommend going down that ladder.  Maybe if you squeezed through the north window and climbed on the parapet, you might be able to make it to the rotunda.
    There is a small pot here, filled with miniature gold coins!
 
 > get pot
@@ -2927,8 +2644,7 @@ As you puzzle over the scene for a while, you remember your reading of Arthurian
 
 > n
 [ Green Room                                          Score: 740  Moves: 493 ]
-You are in the green room.  The carpet, and all of the furniture, are green.
-An arched doorway leads south.  A small door leads west.
+You are in the green room.  The carpet, and all of the furniture, are green. An arched doorway leads south.  A small door leads west.
    There are evil leprechauns here!
 
 > give pot to leprechauns
@@ -2957,10 +2673,7 @@ You are at the east end of a dark hallway going west.  You hear frightening nois
 
 > s
 [ Glowing Room                                        Score: 760  Moves: 498 ]
-You are in a small room.  The west wall glows with an unearthly but sinister
-brilliance.  You hear weird and frightening noises coming from that
-direction.  Dark passages lead north and northeast.  There is a huge mirror
-covering the east wall.
+You are in a small room.  The west wall glows with an unearthly but sinister brilliance.  You hear weird and frightening noises coming from that direction.  Dark passages lead north and northeast.  There is a huge mirror covering the east wall.
    There is a jade idol here!
    The dragon Python is here!
 
@@ -2978,9 +2691,7 @@ You pick up the jade idol.
 
 > e
 [ Glowing Room                                        Score: 775  Moves: 502 ]
-You are in a small room with no exits.  The east wall glows with an unearthly
-but sinister brilliance.  You hear weird and frightening noises coming from
-that direction.  There is a huge mirror covering the west wall.
+You are in a small room with no exits.  The east wall glows with an unearthly but sinister brilliance.  You hear weird and frightening noises coming from that direction.  There is a huge mirror covering the west wall.
    There is a silver coffer here!
 
 > get coffer
@@ -3013,9 +2724,7 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > e
 [ Art Chamber                                         Score: 790  Moves: 510 ]
-This is the art chamber, with several paintings here.  You look at the
-portraits and are suddenly taken aback when you see yourself!  But that is not
-a painting, it is a floor-to-ceiling mirror covering part of the east wall.
+This is the art chamber, with several paintings here.  You look at the portraits and are suddenly taken aback when you see yourself!  But that is not a painting, it is a floor-to-ceiling mirror covering part of the east wall.
    There is a valuable mural here!
    There is a red Manticore here, growling and shooting quills at you!
 
@@ -3029,9 +2738,7 @@ You pick up the large sword.
 
 > look
 [ Art Chamber                                         Score: 790  Moves: 513 ]
-This is the art chamber, with several paintings here.  You look at the
-portraits and are suddenly taken aback when you see yourself!  But that is not
-a painting, it is a floor-to-ceiling mirror covering part of the east wall.
+This is the art chamber, with several paintings here.  You look at the portraits and are suddenly taken aback when you see yourself!  But that is not a painting, it is a floor-to-ceiling mirror covering part of the east wall.
    There is a valuable mural here!
 
 > get mural
@@ -3053,11 +2760,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 790  Moves: 517 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a shiny silver platter here!
    The royal scepter is here!
    The royal crown is here, with all eight of the crown jewels in place!
@@ -3125,10 +2828,7 @@ You are in the midst of a long, carpeted hallway running north and south. There 
 
 > s
 [ Throne Room                                         Score: 790  Moves: 528 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    There is a small pine cone here.
 
 > se
@@ -3145,17 +2845,12 @@ You are in a north-south hallway in the royal chambers.  There is a small doorwa
 
 > n
 [ Royal Bedchamber                                    Score: 790  Moves: 532 ]
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a small button on the west wall.
 
 > ne
 [ Privy                                               Score: 790  Moves: 533 ]
-This is the privy.  (When you gotta go, you gotta go somewhere.)  There is a
-small hole in the ground, which you would not want to go through even if you
-could.  The exit is to the southwest.
+This is the privy.  (When you gotta go, you gotta go somewhere.)  There is a small hole in the ground, which you would not want to go through even if you could.  The exit is to the southwest.
    There is some strong medicine here in a tiny labeled bottle.
 
 > get medicine
@@ -3164,10 +2859,7 @@ You pick up the strong medicine.
 
 > sw
 [ Royal Bedchamber                                    Score: 790  Moves: 535 ]
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a small button on the west wall.
 
 > s
@@ -3192,12 +2884,7 @@ You see exits from this room to the northeast and southeast.  You also see a doo
 
 > n
 [ Mad Scientist's Lab                                 Score: 790  Moves: 540 ]
-This is the Mad Scientist's Laboratory.  There are beakers and vials
-everywhere with a variety of colored substances merrily bubbling in sundry
-experiments.  You hear a humming and cracking sound from a large machine at
-one end of the room, where a bright arc of electricity jumps between two
-electrodes.  There are chambers to the north and south.  A dark hallway leads
-east.
+This is the Mad Scientist's Laboratory.  There are beakers and vials everywhere with a variety of colored substances merrily bubbling in sundry experiments.  You hear a humming and cracking sound from a large machine at one end of the room, where a bright arc of electricity jumps between two electrodes.  There are chambers to the north and south.  A dark hallway leads east.
    There is a mad scientist here, cackling and running around the room!
 
 > give medicine to scientist
@@ -3208,11 +2895,7 @@ After studying the look of disbelief on your face, he looks at the medicine bott
 
 > n
 [ Alchemists' Study                                   Score: 800  Moves: 542 ]
-This is the room where the ancient alchemists kept their books of alchemy and
-magic.  Some of the books are still here, although the Mad Scientist added a
-number of books on organic chemistry, quantum physics, and other more modern
-sciences.  You leaf through some of the more modern books but find them just
-about as comprehensible as Egyptian hieroglyphics.
+This is the room where the ancient alchemists kept their books of alchemy and magic.  Some of the books are still here, although the Mad Scientist added a number of books on organic chemistry, quantum physics, and other more modern sciences.  You leaf through some of the more modern books but find them just about as comprehensible as Egyptian hieroglyphics.
    There is a brown book here.
    There is a gold brick here!
    There is a gnome here, threatening you with a sharp, nasty pickaxe!
@@ -3227,11 +2910,7 @@ You pick up the large sword.
 
 > look
 [ Alchemists' Study                                   Score: 800  Moves: 545 ]
-This is the room where the ancient alchemists kept their books of alchemy and
-magic.  Some of the books are still here, although the Mad Scientist added a
-number of books on organic chemistry, quantum physics, and other more modern
-sciences.  You leaf through some of the more modern books but find them just
-about as comprehensible as Egyptian hieroglyphics.
+This is the room where the ancient alchemists kept their books of alchemy and magic.  Some of the books are still here, although the Mad Scientist added a number of books on organic chemistry, quantum physics, and other more modern sciences.  You leaf through some of the more modern books but find them just about as comprehensible as Egyptian hieroglyphics.
    There is a brown book here.
    There is a gold brick here!
 
@@ -3241,12 +2920,7 @@ You pick up the gold brick.
 
 > s
 [ Mad Scientist's Lab                                 Score: 800  Moves: 547 ]
-This is the Mad Scientist's Laboratory.  There are beakers and vials
-everywhere with a variety of colored substances merrily bubbling in sundry
-experiments.  You hear a humming and cracking sound from a large machine at
-one end of the room, where a bright arc of electricity jumps between two
-electrodes.  There are chambers to the north and south.  A dark hallway leads
-east.
+This is the Mad Scientist's Laboratory.  There are beakers and vials everywhere with a variety of colored substances merrily bubbling in sundry experiments.  You hear a humming and cracking sound from a large machine at one end of the room, where a bright arc of electricity jumps between two electrodes.  There are chambers to the north and south.  A dark hallway leads east.
    There is a scientist here, calmly sitting still.
 
 > e
@@ -3255,8 +2929,7 @@ You are in a secret passage going west to east.  You see a light at the west end
 
 > e
 [ Secret Passage                                      Score: 820  Moves: 549 ]
-You are in a secret passage going west to east.  You see a light at the far
-west end.
+You are in a secret passage going west to east.  You see a light at the far west end.
    There is an exquisite Ming vase here!
    There is a giant here, coming toward you with his club!
 
@@ -3286,11 +2959,7 @@ You are at the north end of a dark hallway running south.  There are lighted cha
 
 > w
 [ Torture Chamber                                     Score: 835  Moves: 556 ]
-You are in the Torture Chamber.  You can see every imaginable instrument for
-inflicting torture here, including a rack, a set of thumbscrews, and a
-receptacle for water to be used in the Chinese water torture.  There are
-doorways to the north and south.  You see a small balcony to the west.  A dark
-passage leads east.
+You are in the Torture Chamber.  You can see every imaginable instrument for inflicting torture here, including a rack, a set of thumbscrews, and a receptacle for water to be used in the Chinese water torture.  There are doorways to the north and south.  You see a small balcony to the west.  A dark passage leads east.
    There is a fabulous jeweled scarab here!
    There is an evil witch here, cackling and waving her magic wand at you!
 
@@ -3306,9 +2975,7 @@ You pick up the jeweled scarab.
 
 > s
 [ Northeast Reading Room                              Score: 835  Moves: 559 ]
-You are in the northeast reading room of the Library.  There are several solid
-desks here.  The main doorway, to the southwest, goes to the library.  There
-are other doors going north and south.
+You are in the northeast reading room of the Library.  There are several solid desks here.  The main doorway, to the southwest, goes to the library.  There are other doors going north and south.
    There is an evil Mummy here!
 
 > attack mummy with pistol
@@ -3321,8 +2988,7 @@ You pick up the white pistol.
 
 > s
 [ Short Hallway                                       Score: 835  Moves: 562 ]
-You are in a short hallway going north and south.  A passage to the southwest
-leads to a small balcony.
+You are in a short hallway going north and south.  A passage to the southwest leads to a small balcony.
    There is a giant tarantula here, ready to pounce on you!
 
 > attack tarantula with wand
@@ -3335,9 +3001,7 @@ You pick up the wooden wand.
 
 > sw
 [ Small Balcony                                       Score: 860  Moves: 565 ]
-You are on a small balcony overlooking the Library, which you see to the
-north.  A passage to the northeast leads to a short hallway.  A mirror covers
-the south wall.
+You are on a small balcony overlooking the Library, which you see to the north.  A passage to the northeast leads to a short hallway.  A mirror covers the south wall.
    There is a velvet box here containing a diamond collection!
    There is a giant roc here!
 
@@ -3351,10 +3015,7 @@ You pick up the diamond collection.
 
 > s
 [ Northwest Reading Room                              Score: 860  Moves: 568 ]
-You are in the northwest reading room of the Library.  There are several
-comfortable chairs here, and a large mirror covers the south wall.  The
-Library is southeast.  You see another chamber to the southwest.  There is
-another room to the north, out of which you hear a faint drum beat.
+You are in the northwest reading room of the Library.  There are several comfortable chairs here, and a large mirror covers the south wall.  The Library is southeast.  You see another chamber to the southwest.  There is another room to the north, out of which you hear a faint drum beat.
    Frankenstein's Monster is here, ambling slowly toward you!
 
 > attack frankenstein with rod
@@ -3367,11 +3028,7 @@ You pick up the brass rod.
 
 > se
 [ Library                                             Score: 860  Moves: 571 ]
-You are in the Library.  It is an immense place, with hundreds of books, most
-of them about alchemy, sorcery, and the occult.  You see small balconies to
-the north and south overlooking the room about fifteen feet above.  There are
-reading rooms to the northwest, northeast, southwest, and southeast.  There is
-a dark closet to the west.
+You are in the Library.  It is an immense place, with hundreds of books, most of them about alchemy, sorcery, and the occult.  You see small balconies to the north and south overlooking the room about fifteen feet above.  There are reading rooms to the northwest, northeast, southwest, and southeast.  There is a dark closet to the west.
    There is a blue book here.
    There is a red book here.
    There is a black folder here.  (Please examine before opening.)
@@ -3388,8 +3045,7 @@ You pick up the wooden crossbow.
 
 > w
 [ Dark Storeroom                                      Score: 860  Moves: 574 ]
-You are in a dark storeroom.  It is cool but very dry.  There is a lighted
-room to the east.  The storeroom continues to the southwest.
+You are in a dark storeroom.  It is cool but very dry.  There is a lighted room to the east.  The storeroom continues to the southwest.
    There is a flying Turkish carpet here!
    There is a flying, feathered snake here!
 
@@ -3405,8 +3061,7 @@ You pick up the magic sword.
 
 > sw
 [ Dark Storeroom                                      Score: 880  Moves: 577 ]
-You are in a dark storeroom.  The air is very dry.  The only exit is to the
-northeast.
+You are in a dark storeroom.  The air is very dry.  The only exit is to the northeast.
    There is a delicately jeweled, Faberge' egg here!
    The Shaggy Beast of La Ferte'-Bernard is here!
 
@@ -3420,8 +3075,7 @@ You pick up the wooden crossbow.
 
 > look
 [ Dark Storeroom                                      Score: 880  Moves: 580 ]
-You are in a dark storeroom.  The air is very dry.  The only exit is to the
-northeast.
+You are in a dark storeroom.  The air is very dry.  The only exit is to the northeast.
    There is a delicately jeweled, Faberge' egg here!
 
 > get egg
@@ -3434,11 +3088,7 @@ You are in a dark storeroom.  It is cool but very dry.  There is a lighted room 
 
 > e
 [ Library                                             Score: 880  Moves: 583 ]
-You are in the Library.  It is an immense place, with hundreds of books, most
-of them about alchemy, sorcery, and the occult.  You see small balconies to
-the north and south overlooking the room about fifteen feet above.  There are
-reading rooms to the northwest, northeast, southwest, and southeast.  There is
-a dark closet to the west.
+You are in the Library.  It is an immense place, with hundreds of books, most of them about alchemy, sorcery, and the occult.  You see small balconies to the north and south overlooking the room about fifteen feet above.  There are reading rooms to the northwest, northeast, southwest, and southeast.  There is a dark closet to the west.
    There is a blue book here.
    There is a red book here.
    There is a black folder here.  (Please examine before opening.)
@@ -3471,11 +3121,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 880  Moves: 589 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a shiny silver platter here!
    The royal scepter is here!
    The royal crown is here, with all eight of the crown jewels in place!
@@ -3559,17 +3205,13 @@ Time passes...
 
 "That felt very nice," she says, as she changes back to looking like an old witch and picks up her broom.  "Okay.  Now let's show 'em no mercy."
 
-You are in the opulent Royal Bedchamber.  The room has been decorated with the
-finest silks and tapestries.  The royal bed is here.  It is a magnificent
-four-post bed, covered with the finest satin sheets.  A small door leads
-northeast.  There is a closet to the east.  A doorway leads south.
+You are in the opulent Royal Bedchamber.  The room has been decorated with the finest silks and tapestries.  The royal bed is here.  It is a magnificent four-post bed, covered with the finest satin sheets.  A small door leads northeast.  There is a closet to the east.  A doorway leads south.
    There is a small button on the west wall.
    There is a witch here, carrying her broom and her magic wand.
 
 > s
 [ Royal Chambers                                      Score: 900  Moves: 600 ]
-You are in a north-south hallway in the royal chambers.  There is a small
-doorway to the east leading to a dark room.
+You are in a north-south hallway in the royal chambers.  There is a small doorway to the east leading to a dark room.
    There is a witch here, carrying her broom and her magic wand.
 
 > s
@@ -3579,47 +3221,33 @@ You are in a north-south hallway in the royal chambers.
 
 > s
 [ Chamber of Moloch                                   Score: 900  Moves: 602 ]
-This chamber is a robing room that the monarch used to dress before holding
-court or receiving state guests.  The passage to the southwest leads to the
-throne room.  There is a hallway to the north, and a side doorway leading
-east.  The frescoes in this room show Moloch, the calf-headed god with arms
-outstretched to receive the children sacrificed to him.  The frescoes also
-show the ritual of sacrifice, with the children being burned and drums being
-beaten outside to drown out the cries of the sacrificial victims.
+This chamber is a robing room that the monarch used to dress before holding court or receiving state guests.  The passage to the southwest leads to the throne room.  There is a hallway to the north, and a side doorway leading east.  The frescoes in this room show Moloch, the calf-headed god with arms outstretched to receive the children sacrificed to him.  The frescoes also show the ritual of sacrifice, with the children being burned and drums being beaten outside to drown out the cries of the sacrificial victims.
    There is a witch here, carrying her broom and her magic wand.
 
 > sw
 [ Throne Room                                         Score: 900  Moves: 603 ]
-This is the Throne Room of the Castle.  It is at the end of a long audience
-hall that stretches to the north.  A doorway leads west to an anteroom.  A
-small passage, apparently going to the monarch's private quarters, exits from
-the southeast corner of the room.  The throne of the Castle is here.
+This is the Throne Room of the Castle.  It is at the end of a long audience hall that stretches to the north.  A doorway leads west to an anteroom.  A small passage, apparently going to the monarch's private quarters, exits from the southeast corner of the room.  The throne of the Castle is here.
    There is a small pine cone here.
    There is a witch here, carrying her broom and her magic wand.
 
 > n
 [ Audience Hall                                       Score: 900  Moves: 604 ]
-You are in the midst of a long, carpeted hallway running north and south.
-There is a spiral staircase to the north.  You can see a throne to the south.
+You are in the midst of a long, carpeted hallway running north and south. There is a spiral staircase to the north.  You can see a throne to the south.
    There is a witch here, carrying her broom and her magic wand.
 
 > n
 [ Audience Hall                                       Score: 900  Moves: 605 ]
-You are in the midst of a long, carpeted hallway running north and south.
-There is a spiral staircase to the north.  You can see a throne to the south.
+You are in the midst of a long, carpeted hallway running north and south. There is a spiral staircase to the north.  You can see a throne to the south.
    There is a witch here, carrying her broom and her magic wand.
 
 > n
 [ Audience Hall                                       Score: 900  Moves: 606 ]
-You are in a long, carpeted hallway running north and south.  There is a
-spiral staircase to the north.  You can see a throne at the south end of this
-hallway.  There is a doorway to the west.
+You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
    There is a witch here, carrying her broom and her magic wand.
 
 > n
 [ Staircase (Level II)                                Score: 900  Moves: 607 ]
-A huge spiral staircase here seems to ascend and descend endlessly.  There is
-a doorway to the east.  A long hall goes south.
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
    There is a witch here, carrying her broom and her magic wand.
 
 > d
@@ -3635,11 +3263,7 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > s
 [ Main Entrance                                       Score: 900  Moves: 609 ]
-This is the Main Entrance to the Castle.  It is at the center of an Entry
-Chamber that stretches off to the east and west.  There is a doorway to the
-north through which you can see stairs.  An enormous crystal chandelier
-hangs suspended above.  Against the south wall of the castle is a huge oaken
-door.  There is some writing on the south wall.
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
    There is a shiny silver platter here!
    The royal scepter is here!
    The royal crown is here, with all eight of the crown jewels in place!
@@ -3737,10 +3361,7 @@ All of a sudden, you see the walls of the room shake.  A deep, resonant voice bo
 
 Slowly, you turn to face the door.  With scepter still in hand, you hear yourself saying one word:  "Open."  A white-hot bolt of mystic energy jumps from the scepter, bathing the door in glowing radiance as it slowly creaks open.  You begin walking forward, through the door and onto the bridge that crosses the moat.  At the other end of the bridge is a winding path going toward the ocean.
 
-You are on a winding path walking away from the castle.  As you are walking
-south toward the ocean, you hear a loud thud in the distance.  You turn
-around, and you can see that the drawbridge at the north end of the courtyard
-has been lowered.  You can see through the castle to the meadow beyond.
+You are on a winding path walking away from the castle.  As you are walking south toward the ocean, you hear a loud thud in the distance.  You turn around, and you can see that the drawbridge at the north end of the courtyard has been lowered.  You can see through the castle to the meadow beyond.
    There is a small deer here, calmly nibbling on the grass.
 
 > s

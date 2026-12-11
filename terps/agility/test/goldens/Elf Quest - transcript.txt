@@ -39,9 +39,7 @@ HAVE HEARD HERE TODAY!
 [Press any key...]
 
 [ Outside Dwarf's Cave                                   Score: 40  Moves: 0 ]
-You are in a small room outside the Dwarf's cave.  You cannot go back, since th
-door south into his cave disappeared when you went into it.  To the North and
-East are passages.
+You are in a small room outside the Dwarf's cave.  You cannot go back, since th door south into his cave disappeared when you went into it.  To the North and East are passages.
    There is a box of wax candles here.  They provide light in dark rooms.
    There is a small dagger here.  It has an ornate handle with writing on it.
    "I am your slave. My name is Parr-Syr." says your guide.
@@ -58,8 +56,7 @@ You pick up the small dagger.
 
 > n
 [ Security Room III                                      Score: 85  Moves: 3 ]
-You find yourself in a security room.  There are passages to the North and West
-You see a pile of bones in the corner.  They seem to fade in and out of reality
+You find yourself in a security room.  There are passages to the North and West You see a pile of bones in the corner.  They seem to fade in and out of reality
    The Silver Key is Here!  It will open the door to the lookout.
    You Find a Hostile Ogre! Throw your dagger!
    "I am your slave. My name is Parr-Syr." says your guide.
@@ -78,9 +75,7 @@ You pick up the silver key.
 
 > s
 [ Outside Dwarf's Cave                                   Score: 75  Moves: 7 ]
-You are in a small room outside the Dwarf's cave.  You cannot go back, since th
-door south into his cave disappeared when you went into it.  To the North and
-East are passages.
+You are in a small room outside the Dwarf's cave.  You cannot go back, since th door south into his cave disappeared when you went into it.  To the North and East are passages.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > e
@@ -110,9 +105,7 @@ You are in an empty corridor, extending to the south and west.
 
 > s
 [ Security Room I                                       Score: 90  Moves: 13 ]
-You are in a security room, where Grindor holds prisoners.  You hope you do not
-become one of them...
-You could run to the south or the east.
+You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them... You could run to the south or the east.
    Oh Crud! Another Ogre!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -126,17 +119,14 @@ You pick up the small dagger.
 
 > s
 [ End of Corridor                                       Score: 75  Moves: 16 ]
-The Huge Silver doors at the end of the corridor send a chill up your spine.
-But!  You remember what Parr-Syr said:  The silver key will unlock them!  Turn
-the silver key!  There is an open passage to the north.
+The Huge Silver doors at the end of the corridor send a chill up your spine. But!  You remember what Parr-Syr said:  The silver key will unlock them!  Turn the silver key!  There is an open passage to the north.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn silver key
 [ Security Room VI                                      Score: 90  Moves: 17 ]
 You turn the key in the door's lock, and the huge doors open to reveal a beautiful hall -- probably once belonging to the dwarf-king, but now owned by Grindor, the Great Ogre.  You step inside, and the doors swing shut behind you.
 
-There is a locked door to the north.  The room is otherwise barren of anything
-except ugly stone walls.  There is a passage east.
+There is a locked door to the north.  The room is otherwise barren of anything except ugly stone walls.  There is a passage east.
    This is the Hugest OGRE YET!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -155,8 +145,7 @@ You are in (Guess!) another empty corridor, extending West and South.
 
 > s
 [ Dining Hall                                          Score: 100  Moves: 21 ]
-You are in the dining hall of the underground palace.  There are passages north
-and east...  You feel hungry!
+You are in the dining hall of the underground palace.  There are passages north and east...  You feel hungry!
    There is a huge table of food here.
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -166,9 +155,7 @@ You eat the table of food.
 
 > e
 [ Wash-Room                                            Score: 115  Moves: 23 ]
-You are in the main wash-room.  There is a primitive toilet under a tiny arrow-
-shaped window.  The arrow points north.  Near the toilet is a wash-basin made o
-grey stone and brass.
+You are in the main wash-room.  There is a primitive toilet under a tiny arrow-shaped window.  The arrow points north.  Near the toilet is a wash-basin made o grey stone and brass.
    There is a water basin here.
    There is a primitive toilet here.
    "I am your slave. My name is Parr-Syr." says your guide.
@@ -179,8 +166,7 @@ You drink the water basin.
 
 > n
 [ Fork in the Corridor                                  Score: 75  Moves: 25 ]
-Gee, a fork! Shall you go north or east?  There is a glow in the eastern leg of
-the corridor... I wonder what's in there???
+Gee, a fork! Shall you go north or east?  There is a glow in the eastern leg of the corridor... I wonder what's in there???
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > e
@@ -190,12 +176,7 @@ You are in another empty corridor, this time extending to the east and west.
 
 > e
 [ Lookout tower                                        Score: 115  Moves: 27 ]
-The lookout tower overlooks the quarry.  It is used by Grindor when he commands
-the dwarf-slaves.  You look down and see remnants of the day's work:  Pick-axes
-shovels, carts...  You wonder what they could be mining.  You see bright, crys-
-talline sparkles in some of the carts.  "Diamonds?" you think to yourself.  You
-have heard of the Great Gem of the Dwarf-land, but only in myths.  Could this b
-Grindor's reason for coming here?  The Great Gem?
+The lookout tower overlooks the quarry.  It is used by Grindor when he commands the dwarf-slaves.  You look down and see remnants of the day's work:  Pick-axes shovels, carts...  You wonder what they could be mining.  You see bright, crystalline sparkles in some of the carts.  "Diamonds?" you think to yourself.  You have heard of the Great Gem of the Dwarf-land, but only in myths.  Could this b Grindor's reason for coming here?  The Great Gem?
    The GOLDEN KEY is here!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -210,23 +191,19 @@ You are in another empty corridor, this time extending to the east and west.
 
 > w
 [ Fork in the Corridor                                 Score: 115  Moves: 30 ]
-Gee, a fork! Shall you go north or east?  There is a glow in the eastern leg of
-the corridor... I wonder what's in there???
+Gee, a fork! Shall you go north or east?  There is a glow in the eastern leg of the corridor... I wonder what's in there???
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > s
 [ Wash-Room                                            Score: 155  Moves: 31 ]
-You are in the main wash-room.  There is a primitive toilet under a tiny arrow-
-shaped window.  The arrow points north.  Near the toilet is a wash-basin made o
-grey stone and brass.
+You are in the main wash-room.  There is a primitive toilet under a tiny arrow-shaped window.  The arrow points north.  Near the toilet is a wash-basin made o grey stone and brass.
    There is a water basin here.
    There is a primitive toilet here.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > e
 [ Dining Hall                                          Score: 140  Moves: 32 ]
-You are in the dining hall of the underground palace.  There are passages north
-and east...  You feel hungry!
+You are in the dining hall of the underground palace.  There are passages north and east...  You feel hungry!
    There is a huge table of food here.
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -237,22 +214,17 @@ You are in (Guess!) another empty corridor, extending West and South.
 
 > w
 [ Security Room VI                                     Score: 115  Moves: 34 ]
-There is a locked door to the north.  The room is otherwise barren of anything
-except ugly stone walls.  There is a passage east.
+There is a locked door to the north.  The room is otherwise barren of anything except ugly stone walls.  There is a passage east.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn silver key
 [ End of Corridor                                      Score: 115  Moves: 35 ]
-The Huge Silver doors at the end of the corridor send a chill up your spine.
-But!  You remember what Parr-Syr said:  The silver key will unlock them!  Turn
-the silver key!  There is an open passage to the north.
+The Huge Silver doors at the end of the corridor send a chill up your spine. But!  You remember what Parr-Syr said:  The silver key will unlock them!  Turn the silver key!  There is an open passage to the north.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > n
 [ Security Room I                                      Score: 115  Moves: 36 ]
-You are in a security room, where Grindor holds prisoners.  You hope you do not
-become one of them...
-You could run to the south or the east.
+You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them... You could run to the south or the east.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > n
@@ -272,19 +244,14 @@ There is a huge stone stairway here.  There are passages to the north and south
 
 > u
 [ Stair Landing                                        Score: 115  Moves: 40 ]
-You huff and puff as you come to a stop at the top of the behemoth stairs. You
-look around and see stained-glass windows on one wall, and etched-glass OS/2 on
-another.  Someone must have spent a lot of time on the blank stone walls... the
-form pictures of the days of old, when the dwarves ruled the underground king-
-dom...  There is a locked golden door and a staircase leading downwards.
+You huff and puff as you come to a stop at the top of the behemoth stairs. You look around and see stained-glass windows on one wall, and etched-glass OS/2 on another.  Someone must have spent a lot of time on the blank stone walls... the form pictures of the days of old, when the dwarves ruled the underground kingdom...  There is a locked golden door and a staircase leading downwards.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn golden key
 [ Silver Hall                                          Score: 190  Moves: 41 ]
 You insert the Golden Key into the lock on the door... the key begins to glow! The doors vanish in a flash of light.  You walk inside and are amazed at the silver fabric, and the solid silver arches of this huge hall... It almost takes you back to the days of old, when the dwarves ruled as king in the underground palace, just to look at these magical sights...  With a FLASH! the doors slam shut an you are left in the dim silver hall, now with only the glow of your gol den key to guide you.
 
-With the doors shut, it is very hard to see anything, except the dimly lit ped-
-estal where the dragon's breath is kept.
+With the doors shut, it is very hard to see anything, except the dimly lit pedestal where the dragon's breath is kept.
    The Dragon's Breath is here! There is a tag on it...
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -294,11 +261,7 @@ You pick up the dragon's breath.
 
 > n
 [ Golden Hall                                          Score: 290  Moves: 43 ]
-The Golden Hall was once a lounge for the royalty of the ancient dwarves... It
-may be one of the few rooms that has not lost its genuine warm, friendly glow
-when Grindor Came.  Perhaps he never knew about it...  If only you could defeat
-him, the great kingdom oculd be restored!  It is a fitting place to keep the
-platinum key.  You can go south.
+The Golden Hall was once a lounge for the royalty of the ancient dwarves... It may be one of the few rooms that has not lost its genuine warm, friendly glow when Grindor Came.  Perhaps he never knew about it...  If only you could defeat him, the great kingdom oculd be restored!  It is a fitting place to keep the platinum key.  You can go south.
    THE PLATINUM KEY IS HERE! SNATCH IT!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -308,17 +271,12 @@ You pick up the platinum key.
 
 > s
 [ Silver Hall                                          Score: 290  Moves: 45 ]
-With the doors shut, it is very hard to see anything, except the dimly lit ped-
-estal where the dragon's breath is kept.
+With the doors shut, it is very hard to see anything, except the dimly lit pedestal where the dragon's breath is kept.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn golden key
 [ Stair Landing                                        Score: 290  Moves: 46 ]
-You huff and puff as you come to a stop at the top of the behemoth stairs. You
-look around and see stained-glass windows on one wall, and etched-glass OS/2 on
-another.  Someone must have spent a lot of time on the blank stone walls... the
-form pictures of the days of old, when the dwarves ruled the underground king-
-dom...  There is a locked golden door and a staircase leading downwards.
+You huff and puff as you come to a stop at the top of the behemoth stairs. You look around and see stained-glass windows on one wall, and etched-glass OS/2 on another.  Someone must have spent a lot of time on the blank stone walls... the form pictures of the days of old, when the dwarves ruled the underground kingdom...  There is a locked golden door and a staircase leading downwards.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > d
@@ -334,34 +292,24 @@ You are in an empty room, except for a river.
 
 > w
 [ Outside Dwarf's Cave                                 Score: 290  Moves: 49 ]
-You are in a small room outside the Dwarf's cave.  You cannot go back, since th
-door south into his cave disappeared when you went into it.  To the North and
-East are passages.
+You are in a small room outside the Dwarf's cave.  You cannot go back, since th door south into his cave disappeared when you went into it.  To the North and East are passages.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > n
 [ Security Room III                                    Score: 290  Moves: 50 ]
-You find yourself in a security room.  There are passages to the North and West
-You see a pile of bones in the corner.  They seem to fade in and out of reality
+You find yourself in a security room.  There are passages to the North and West You see a pile of bones in the corner.  They seem to fade in and out of reality
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > n
 [ Entrance Hall                                        Score: 320  Moves: 51 ]
-The tall archways of the entrance hall tower over you as you stare at the stron
-iron doors in front of you.  The village seems far away as you look at the ston
-ceiling and floor.  You wonder if the evil lurking behind those doors knows tha
-you are there...
-You see doorways to the south and east.
+The tall archways of the entrance hall tower over you as you stare at the stron iron doors in front of you.  The village seems far away as you look at the ston ceiling and floor.  You wonder if the evil lurking behind those doors knows tha you are there... You see doorways to the south and east.
    AHH! A Large OGRE!
    ACH! A Large Ogre! Kill it! Kill it!
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn platinum key
 [ Throne Room                                          Score: 490  Moves: 52 ]
-You have no time to look around... You must use your dragon's breath!
-Grindor gives you an evil glance.
-The platinum doors have disappeared.  There is a small shining door ahead of
-you.  It has the same keyhole as the Platinum Door did...
+You have no time to look around... You must use your dragon's breath! Grindor gives you an evil glance. The platinum doors have disappeared.  There is a small shining door ahead of you.  It has the same keyhole as the Platinum Door did...
    The Great Ogre, Grindor is Here!  SHOOT your DRAGON'S BREATH!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -373,9 +321,7 @@ You shoot the grindor; it vanishes in a cloud of red smoke.
 [ Crown Room                                          Score: 2290  Moves: 54 ]
 You run towards the gleaming door and turn the platinum key in its keyhole. You Run through and the door vanishes behind you.  You look around and find the ancient, magical crown.  You hear Grindor screaming in pain through the wall.
 
-The Crown Room Glows with light.  You feel joyful, like you would have long ago
-The room's radiance emminates from the Golden Crown on a pedestal nearby.  You
-could become king here!  You can save the dwarves!  Put on the Crown!
+The Crown Room Glows with light.  You feel joyful, like you would have long ago The room's radiance emminates from the Golden Crown on a pedestal nearby.  You could become king here!  You can save the dwarves!  Put on the Crown!
 YOUR QUEST IS COMPLETE!
    You see a magical Golden Crown!
    "I am your slave. My name is Parr-Syr." says your guide.

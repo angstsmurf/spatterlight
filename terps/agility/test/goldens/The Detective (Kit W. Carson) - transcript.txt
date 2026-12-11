@@ -31,12 +31,7 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 [Press any key...]
 
 [ Your office 204                                         Score: 5  Moves: 0 ]
-You are in your office. It isn't the best office you've ever seen.
-You haven't much for furniture.  Business has been slow.
-Besides your not the best investigator there ever was.  There is a
-coat tree in the corner, a plant stand by the window with a potted
-plant on it.  A nice office desk chair very well padded with a high
-back.  Your office door is to the west.
+You are in your office. It isn't the best office you've ever seen. You haven't much for furniture.  Business has been slow. Besides your not the best investigator there ever was.  There is a coat tree in the corner, a plant stand by the window with a potted plant on it.  A nice office desk chair very well padded with a high back.  Your office door is to the west.
    A long drawer is here(in front of desk)
    A file cabinet is here.
    A phone on the desk.
@@ -153,8 +148,7 @@ You PICK the LARGE LOCK, you hear a click.
  Handy little thing this lock pick.
  You open the door and enter the office.
 
-You are in office 202.  You can exit west to the hallway.
-The office is empty.  These guys are out of business.
+You are in office 202.  You can exit west to the hallway. The office is empty.  These guys are out of business.
    A candy bar is here.
    A small bar is here.
 
@@ -174,20 +168,12 @@ south.  You are in front of a solid oak office door.
 
 > north
 [ Hall 2nd floor north                                 Score: 220  Moves: 24 ]
-You are in the 2nd floor hall of your office building.
-Down the hall north from your office.  There is an office on the left.
-Office 201.  Elevator doors with a button beside them.
+You are in the 2nd floor hall of your office building. Down the hall north from your office.  There is an office on the left. Office 201.  Elevator doors with a button beside them.
    A button is here.
 
 > west
 [ Office 201                                           Score: 225  Moves: 25 ]
-You are in office 201.  The office of the Wilkes Gas Co.
-The place is a mess.  All the furniture is overturned, papers and
-other things spread over the floor.  It looks like a big fight went on here.
-There is some blood on the chair and on the desk.  But there doesn't seem
-to be anything to help you out here.  But as you look around you see
-one of the company's ledgers laying on the floor.
-You can exit east to the hallway.
+You are in office 201.  The office of the Wilkes Gas Co. The place is a mess.  All the furniture is overturned, papers and other things spread over the floor.  It looks like a big fight went on here. There is some blood on the chair and on the desk.  But there doesn't seem to be anything to help you out here.  But as you look around you see one of the company's ledgers laying on the floor. You can exit east to the hallway.
    A small closet is here.
    A ledger on the floor.
    A deck of cards.
@@ -208,9 +194,7 @@ You pick up the steel key.
 
 > east
 [ Hall 2nd floor north                                 Score: 245  Moves: 29 ]
-You are in the 2nd floor hall of your office building.
-Down the hall north from your office.  There is an office on the left.
-Office 201.  Elevator doors with a button beside them.
+You are in the 2nd floor hall of your office building. Down the hall north from your office.  There is an office on the left. Office 201.  Elevator doors with a button beside them.
    A button is here.
 
 > south
@@ -247,18 +231,14 @@ You PICK the LARGE LOCK, you hear a click.
  Handy little thing this lock pick.
  You open the door and enter the office.
 
-You are in office 203.  You can exit east to the hallway.
-There is nothing here of much interest to you.  Nice office.
-A little to clean to suit you.
+You are in office 203.  You can exit east to the hallway. There is nothing here of much interest to you.  Nice office. A little to clean to suit you.
    A man with a mean look is coming toward you.
 
 > punch man
 [ Office 203                                           Score: 255  Moves: 34 ]
 You PUNCH the MAN he lays on the floor.  As he falls somthing flies from his shirt pocket.  There is a little blood, but not much.  You havn't killed him but he won't be bothering you at least for the rest of the day.  You wonder what got into him.  There doesn't seem to be anything worth it in here.
 
-You are in office 203.  You can exit east to the hallway.
-There is nothing here of much interest to you.  Nice office.
-A little to clean to suit you.
+You are in office 203.  You can exit east to the hallway. There is nothing here of much interest to you.  Nice office. A little to clean to suit you.
    Man laying on the floor.
    A wrist watch is laying by the closet door.
 
@@ -291,10 +271,7 @@ You PICK the LARGE LOCK, you hear a click.
  Handy little thing this lock pick.
  You open the door and enter the office.
 
-You are in office 206.  You can exit west to the hallway.
-Looks like the typical tool company office.  A lot of tools and boxes
-setting around in various places.  A desk, chair and other office
-things are also here.
+You are in office 206.  You can exit west to the hallway. Looks like the typical tool company office.  A lot of tools and boxes setting around in various places.  A desk, chair and other office things are also here.
    A hammer(on the counter)
    A wrench(on the counter)
    A closet is here.
@@ -425,9 +402,7 @@ south.  You are in front of a solid oak office door.
 
 > north
 [ Hall 2nd floor north                                 Score: 321  Moves: 58 ]
-You are in the 2nd floor hall of your office building.
-Down the hall north from your office.  There is an office on the left.
-Office 201.  Elevator doors with a button beside them.
+You are in the 2nd floor hall of your office building. Down the hall north from your office.  There is an office on the left. Office 201.  Elevator doors with a button beside them.
    A button is here.
 
 > push button
@@ -478,18 +453,14 @@ You pick up the large clipboard.
 
 > west
 [ Office 101                                           Score: 426  Moves: 66 ]
-You are in office 101.  There is no furniture or other furnishings
-here.  After all the sign said vacancy.
-You can exit east to the hallway.
+You are in office 101.  There is no furniture or other furnishings here.  After all the sign said vacancy. You can exit east to the hallway.
    There is a large dog here.
 
 > shoot dog with .357 gun
 [ Office 101                                           Score: 426  Moves: 67 ]
 The shot hits the dog in the center of the chest.  He howls in pain, then drops to the floor.  He kicks a few times blood running from his wound, then lays still.
 
-You are in office 101.  There is no furniture or other furnishings
-here.  After all the sign said vacancy.
-You can exit east to the hallway.
+You are in office 101.  There is no furniture or other furnishings here.  After all the sign said vacancy. You can exit east to the hallway.
    A dead dog is in the corner.
 
 > east
@@ -791,20 +762,12 @@ Elevator doors with a button beside them.
 [ Hall 2nd floor north                                Score: 516  Moves: 106 ]
 You press the up button, enter the elevator.  The doors close. You press the up button. The elevator hums.  You can feel it moving. The doors open. You step from the elevator.
 
-You are in the 2nd floor hall of your office building.
-Down the hall north from your office.  There is an office on the left.
-Office 201.  Elevator doors with a button beside them.
+You are in the 2nd floor hall of your office building. Down the hall north from your office.  There is an office on the left. Office 201.  Elevator doors with a button beside them.
    A button is here.
 
 > west
 [ Office 201                                          Score: 516  Moves: 107 ]
-You are in office 201.  The office of the Wilkes Gas Co.
-The place is a mess.  All the furniture is overturned, papers and
-other things spread over the floor.  It looks like a big fight went on here.
-There is some blood on the chair and on the desk.  But there doesn't seem
-to be anything to help you out here.  But as you look around you see
-one of the company's ledgers laying on the floor.
-You can exit east to the hallway.
+You are in office 201.  The office of the Wilkes Gas Co. The place is a mess.  All the furniture is overturned, papers and other things spread over the floor.  It looks like a big fight went on here. There is some blood on the chair and on the desk.  But there doesn't seem to be anything to help you out here.  But as you look around you see one of the company's ledgers laying on the floor. You can exit east to the hallway.
    A small closet is here.
    A deck of cards.
 
@@ -824,13 +787,7 @@ You open the trunk with the bar.  You stagger back as the overpowering smell hit
 
 Man is this terrible!!
 
-You are in office 201.  The office of the Wilkes Gas Co.
-The place is a mess.  All the furniture is overturned, papers and
-other things spread over the floor.  It looks like a big fight went on here.
-There is some blood on the chair and on the desk.  But there doesn't seem
-to be anything to help you out here.  But as you look around you see
-one of the company's ledgers laying on the floor.
-You can exit east to the hallway.
+You are in office 201.  The office of the Wilkes Gas Co. The place is a mess.  All the furniture is overturned, papers and other things spread over the floor.  It looks like a big fight went on here. There is some blood on the chair and on the desk.  But there doesn't seem to be anything to help you out here.  But as you look around you see one of the company's ledgers laying on the floor. You can exit east to the hallway.
    A small closet is here.
       A trunk is here. (in the closet)
          A dead body is here. (in the trunk)
@@ -910,9 +867,7 @@ You pick up the card id.
 
 > east
 [ Hall 2nd floor north                                Score: 586  Moves: 126 ]
-You are in the 2nd floor hall of your office building.
-Down the hall north from your office.  There is an office on the left.
-Office 201.  Elevator doors with a button beside them.
+You are in the 2nd floor hall of your office building. Down the hall north from your office.  There is an office on the left. Office 201.  Elevator doors with a button beside them.
    A button is here.
 
 > push button
@@ -1064,8 +1019,7 @@ There is a sign in the bar door window.
 
 > east
 [ ALLEY                                               Score: 611  Moves: 139 ]
-You are in the alley behind Amy's bar.  The alley goes south.
-The sidewalk is to the north.
+You are in the alley behind Amy's bar.  The alley goes south. The sidewalk is to the north.
    A cat
    Amy, is here.  Behind the bar.
 
@@ -1087,8 +1041,7 @@ You are in an alley.
 
 > south
 [ Alley                                               Score: 641  Moves: 143 ]
-You are at the end of the alley.  There is a locked door here.  I'm
-afraid this is a dead end.
+You are at the end of the alley.  There is a locked door here.  I'm afraid this is a dead end.
    A mugger with a club is here.
    Amy, is here.  Behind the bar.
 
@@ -1096,8 +1049,7 @@ afraid this is a dead end.
 [ Alley                                               Score: 631  Moves: 144 ]
 You aim the gun right between the muggers eyes and tell him to stop. He hesitates for a second, then jumps for you.  You pull the trigger. The bullet enters his head just above eye level.  The mugger is thrown back by the impact.  He is dead instantly.
 
-You are at the end of the alley.  There is a locked door here.  I'm
-afraid this is a dead end.
+You are at the end of the alley.  There is a locked door here.  I'm afraid this is a dead end.
    Amy, is here.  Behind the bar.
    A dead mugger is laying on the ground.
 
@@ -1119,8 +1071,7 @@ You are in an alley.
 
 > north
 [ ALLEY                                               Score: 631  Moves: 148 ]
-You are in the alley behind Amy's bar.  The alley goes south.
-The sidewalk is to the north.
+You are in the alley behind Amy's bar.  The alley goes south. The sidewalk is to the north.
    A cat
    Amy, is here.  Behind the bar.
 
@@ -1145,21 +1096,17 @@ There is a sign in the bar door window.
 
 > west
 [ Sidewalk                                            Score: 636  Moves: 150 ]
-You are on the sidewalk across the street from your office building.
-The street goes north.
+You are on the sidewalk across the street from your office building. The street goes north.
    Amy, is here.  Behind the bar.
 
 > north
 [ Street                                              Score: 641  Moves: 151 ]
-You are on the street one block from your office building.
-The street goes north and south.
+You are on the street one block from your office building. The street goes north and south.
    Amy, is here.  Behind the bar.
 
 > north
 [ Street                                              Score: 646  Moves: 152 ]
-You are on the street.  It is a cross street.
-The streets goes north, south, east and west.
-Be careful crossing.
+You are on the street.  It is a cross street. The streets goes north, south, east and west. Be careful crossing.
    Amy, is here.  Behind the bar.
 
 > east
@@ -1169,9 +1116,7 @@ You are on a street.  Looks like a nice quiet street.
 
 > north
 [ Street                                              Score: 666  Moves: 154 ]
-You are on a street looks like a bad place. What are you doing in
-a place like this.  Run down hotels and bars are on both sides.
-Very few people on the street most of them are in the bars.
+You are on a street looks like a bad place. What are you doing in a place like this.  Run down hotels and bars are on both sides. Very few people on the street most of them are in the bars.
    A mean looking mugger is blocking your way.
    Amy, is here.  Behind the bar.
 
@@ -1179,16 +1124,13 @@ Very few people on the street most of them are in the bars.
 [ Street                                              Score: 656  Moves: 155 ]
 As the mugger starts for you bring the gun up and pull the trigger. He is hit square in the chest.  The bullet knocks him to the ground. He won't be mugging anyone else, ever.
 
-You are on a street looks like a bad place. What are you doing in
-a place like this.  Run down hotels and bars are on both sides.
-Very few people on the street most of them are in the bars.
+You are on a street looks like a bad place. What are you doing in a place like this.  Run down hotels and bars are on both sides. Very few people on the street most of them are in the bars.
    Amy, is here.  Behind the bar.
    A dead mugger is laying by a doorway.
 
 > west
 [ Street                                              Score: 661  Moves: 156 ]
-You are on a street looks like a bad place.
-The streets go west and  east.
+You are on a street looks like a bad place. The streets go west and  east.
    An old bag lady is rolling her cart down the street.
    A bum is standing by a doorway.
    A prostitute walking up the street.
@@ -1196,64 +1138,52 @@ The streets go west and  east.
 
 > west
 [ Street                                              Score: 666  Moves: 157 ]
-You are on a street looks like a bad place.  It is a T street.
-The streets go west,  east and south.
+You are on a street looks like a bad place.  It is a T street. The streets go west,  east and south.
    Amy, is here.  Behind the bar.
 
 > west
 [ Street                                              Score: 671  Moves: 158 ]
-You are on a street.  Looks like a nice quiet street.  The houses
-look a little run down.
+You are on a street.  Looks like a nice quiet street.  The houses look a little run down.
    A little boy riding his bike.
    Amy, is here.  Behind the bar.
    A small dog is in here running after the boy.
 
 > west
 [ Street                                              Score: 676  Moves: 159 ]
-You are walking in a new subdivision.  Looks like it took some money
-to build these houses.
+You are walking in a new subdivision.  Looks like it took some money to build these houses.
    A little girl is here playing hop scotch.
    Amy, is here.  Behind the bar.
    A small dog is in here running after the girl.
 
 > south
 [ Street                                              Score: 681  Moves: 160 ]
-You are on a street.  Looks like a nice quiet street.  Trees line the
-street.  Well kept older homes with well shaded yards are on both
-sides.
+You are on a street.  Looks like a nice quiet street.  Trees line the street.  Well kept older homes with well shaded yards are on both sides.
    A kitten setting on the steps by a front door.
    Amy, is here.  Behind the bar.
 
 > east
 [ Street                                              Score: 681  Moves: 161 ]
-You are on the street.  It is a cross street.
-The streets goes north, south, east and west.
-Be careful crossing.
+You are on the street.  It is a cross street. The streets goes north, south, east and west. Be careful crossing.
    Amy, is here.  Behind the bar.
 
 > north
 [ Street                                              Score: 686  Moves: 162 ]
-You are on the street aways from your office building.
-The street goes north and south.
+You are on the street aways from your office building. The street goes north and south.
    Amy, is here.  Behind the bar.
 
 > south
 [ Street                                              Score: 686  Moves: 163 ]
-You are on the street.  It is a cross street.
-The streets goes north, south, east and west.
-Be careful crossing.
+You are on the street.  It is a cross street. The streets goes north, south, east and west. Be careful crossing.
    Amy, is here.  Behind the bar.
 
 > south
 [ Street                                              Score: 686  Moves: 164 ]
-You are on the street one block from your office building.
-The street goes north and south.
+You are on the street one block from your office building. The street goes north and south.
    Amy, is here.  Behind the bar.
 
 > south
 [ Sidewalk                                            Score: 686  Moves: 165 ]
-You are on the sidewalk across the street from your office building.
-The street goes north.
+You are on the sidewalk across the street from your office building. The street goes north.
    Amy, is here.  Behind the bar.
 
 > east
@@ -1293,8 +1223,7 @@ There is a sign in the bar door window.
 [ Police car                                          Score: 696  Moves: 168 ]
 You tell the operator 279-5972.
 
-You are in a police car.  Police Detective Sergeant George Washburn is
-is behind the wheel.
+You are in a police car.  Police Detective Sergeant George Washburn is is behind the wheel.
    The Detective Sergeant holds out his hand for the evidence.
    Amy, is here.  Behind the bar.
 
@@ -1302,10 +1231,7 @@ is behind the wheel.
 [ Police car                                          Score: 796  Moves: 168 ]
 You PUT the LETTER in the Detective's hand. He slaps you on the back for a job well done.
 
-You tell the police about all the evidence you have and where to find
-it.  They thank you for your help.  You feel very good about yourself.
-Who said you were not a good detective.  To bad you didn't get any money
-for this job.  Your phone is still disconnected.
+You tell the police about all the evidence you have and where to find it.  They thank you for your help.  You feel very good about yourself. Who said you were not a good detective.  To bad you didn't get any money for this job.  Your phone is still disconnected.
    Amy, is here.  Behind the bar.
 
 ***** You have won! *****

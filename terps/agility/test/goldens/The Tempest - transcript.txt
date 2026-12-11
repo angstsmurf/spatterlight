@@ -44,12 +44,7 @@ Choose <A>GiliTy Information or <other> to start the game
 [Press any key...]
 
 [ Ship's Cabin                                           Score: 15  Moves: 0 ]
-You are in a ship's cabin.  All the fittings are made of polished oak and
-polished brass.  However, you have little desire to appreciate your
-surrounds, as the whole room is swinging violently from side to side.
-The lantern on the ceiling is in danger of being smashed as it plummets
-back and forth.  Everything loose is skittering from one end of the room
-to the other.
+You are in a ship's cabin.  All the fittings are made of polished oak and polished brass.  However, you have little desire to appreciate your surrounds, as the whole room is swinging violently from side to side. The lantern on the ceiling is in danger of being smashed as it plummets back and forth.  Everything loose is skittering from one end of the room to the other.
    You see a small wooden keg.
    A heavy wooden door is to the east.
    There is a window paned with glass.
@@ -94,10 +89,7 @@ It is hard to balance because of the violent movement of the ship.
 
 > n
 [ Armory                                                 Score: 90  Moves: 9 ]
-This appears to be the ship's armoury.  All kinds of weapons and
-armour have come off their shelves and are smashing about with the
-fierce movement of the ship.  There are a few items that you can reach
-safely.
+This appears to be the ship's armoury.  All kinds of weapons and armour have come off their shelves and are smashing about with the fierce movement of the ship.  There are a few items that you can reach safely.
    There's a heavy jacket made of chain mail.
    You see a long two-handed sword.
    You see a rusty old dagger.
@@ -223,33 +215,25 @@ This is a spit of sand which stretches out into the ocean a few hundred yards.  
 [ Spit of Sand                                          Score: 60  Moves: 30 ]
 Out of the corner of your eye, you catch a sudden movement.
 
-This is a spit of sand which stretches out into the ocean a few hundred
-yards.  It is littered with flotsam and jetsam from the sea, which seems
-as though it is always caught here before reaching the beach to the south.
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
    A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
 
 > l
 [l -> look]
 [ Spit of Sand                                          Score: 60  Moves: 31 ]
-This is a spit of sand which stretches out into the ocean a few hundred
-yards.  It is littered with flotsam and jetsam from the sea, which seems
-as though it is always caught here before reaching the beach to the south.
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
    A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
 
 > l
 [l -> look]
 [ Spit of Sand                                          Score: 60  Moves: 32 ]
-This is a spit of sand which stretches out into the ocean a few hundred
-yards.  It is littered with flotsam and jetsam from the sea, which seems
-as though it is always caught here before reaching the beach to the south.
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
    A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
 
 > l
 [l -> look]
 [ Spit of Sand                                          Score: 60  Moves: 33 ]
-This is a spit of sand which stretches out into the ocean a few hundred
-yards.  It is littered with flotsam and jetsam from the sea, which seems
-as though it is always caught here before reaching the beach to the south.
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
    A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
 
 > tell girl
@@ -278,9 +262,7 @@ To the south is what appears to be dense jungle.
 [ East of Beach                                        Score: 100  Moves: 38 ]
 This is the east end of the beach.
 
-The jungle is to your south, and seems to be thinning out here.
-What appears to be a path, or a trail made by animals, is to your
-south east.
+The jungle is to your south, and seems to be thinning out here. What appears to be a path, or a trail made by animals, is to your south east.
    There is the sound of strange music, and you half-glimpse a flying figure.
 
 > se
@@ -298,8 +280,7 @@ You sweep the sword through the air, and with one mighty stroke, you chop off th
 
 > w
 [ Open Clearing                                        Score: 100  Moves: 41 ]
-This is a clearing in the jungle.  There are trails to the east, south-east
-and to the north-west.
+This is a clearing in the jungle.  There are trails to the east, south-east and to the north-west.
    In the centre of the clearing are the remains of a recent campfire.
       Burnt bones, which appear suspiciously human. (in the fire)
    There is the sound of strange music, and you half-glimpse a flying figure.
@@ -324,8 +305,7 @@ The banks to the north-east and south appear climable.
 [ Tangle of Vines                                      Score: 110  Moves: 45 ]
 You are in the midst of a dense tangle of vines, looping backwards and forward across your vision in every direction.
 
-Although it is very difficult to move at all, it appears easier to the
-north west and south west.
+Although it is very difficult to move at all, it appears easier to the north west and south west.
    There are vines everywhere!
 
 > cut vines with sword
@@ -356,9 +336,7 @@ To the south is what appears to be dense jungle.
 [ Spit of Sand                                         Score: 110  Moves: 51 ]
 Out of the corner of your eye, you catch a sudden movement.
 
-This is a spit of sand which stretches out into the ocean a few hundred
-yards.  It is littered with flotsam and jetsam from the sea, which seems
-as though it is always caught here before reaching the beach to the south.
+This is a spit of sand which stretches out into the ocean a few hundred yards.  It is littered with flotsam and jetsam from the sea, which seems as though it is always caught here before reaching the beach to the south.
    There is a thick, water-logged plank here.
 
 > drop sword
@@ -393,8 +371,7 @@ You perhaps could climb up, or there seems to be a slope to the west.
 
 > w
 [ Open Clearing                                         Score: 95  Moves: 57 ]
-This is a clearing in the jungle.  There are trails to the east, south-east
-and to the north-west.
+This is a clearing in the jungle.  There are trails to the east, south-east and to the north-west.
    In the centre of the clearing are the remains of a recent campfire.
       Burnt bones, which appear suspiciously human. (in the fire)
 
@@ -412,8 +389,7 @@ Although it is very difficult to move at all, it appears easier to the north wes
 
 > sw
 [ Small Green Clearing                                  Score: 95  Moves: 60 ]
-You are standing at the northern edge of what appears to be a small green
-clearing.  To your north-east is a trail through dense vines.
+You are standing at the northern edge of what appears to be a small green clearing.  To your north-east is a trail through dense vines.
    A wide patch of smooth green grass.
 
 > put contraption in quicksand
@@ -443,9 +419,7 @@ The figure replies only with a song:
 
 > u
 [ Halfway up cliff                                     Score: 175  Moves: 64 ]
-You are half-way up a cliff-face.  However, it doesn't look like you
-can get any further up: the face is sheer, and there don't seem to be
-any handholds above here.  The only way out is to go down again.
+You are half-way up a cliff-face.  However, it doesn't look like you can get any further up: the face is sheer, and there don't seem to be any handholds above here.  The only way out is to go down again.
    You see a pair of black leather gloves. ( on a ledge )
    There is the sound of strange music, and you half-glimpse a flying figure.
 
@@ -461,8 +435,7 @@ You put on the gloves.
 [ South of Quicksand                                   Score: 175  Moves: 67 ]
 You are standing at the south edge of a patch of quicksand.  Across the quicksand is a contraption of wood, which acts as a bridge across the muck.
 
-Near you is a steep cliff. In the cliff face, to your east, is a dark
-opening.
+Near you is a steep cliff. In the cliff face, to your east, is a dark opening.
    There is the sound of strange music, and you half-glimpse a flying figure.
 
 > e
@@ -489,9 +462,7 @@ Up a narrow path to the east you can see what seems to be man-made steps cut int
 
 > e
 [ Ledge Outside Cell                                   Score: 175  Moves: 73 ]
-You are standing on a narrow ledge cut into the rock face.  Down below,
-the beach is a thin gleam of yellow against the blue of the sea.  You are
-so high you feel dizzy and confused as you labour to breathe.
+You are standing on a narrow ledge cut into the rock face.  Down below, the beach is a thin gleam of yellow against the blue of the sea.  You are so high you feel dizzy and confused as you labour to breathe.
    There is a heavy wooden door here, set in the sheer rock.
 
 > examine door
@@ -512,9 +483,7 @@ The door swings open...
 
 > e
 [ Prospero's Cell                                      Score: 175  Moves: 76 ]
-You are inside Prospero's Cell.  There is the very smell of magic in the
-air.  The walls are lined with exotic paintings, tapestries and bookshelves,
-on which are crammed hundreds of ancient books.
+You are inside Prospero's Cell.  There is the very smell of magic in the air.  The walls are lined with exotic paintings, tapestries and bookshelves, on which are crammed hundreds of ancient books.
    There is a large desk here, made from solid ebony, as black as pitch.
    You see a tall lectern, suitable for holding large books.
    There is a huge leather-bound book. ( on the lectern )
@@ -540,9 +509,7 @@ As you lift the tapestry, you see that it hides a secret doorway to your north. 
 
 > n
 [ A Secret Room                                        Score: 200  Moves: 81 ]
-By the soft light of the crystal globe, you can see that this appears to be
-Prospero's alchemical laboratory.  There is a strange tangy, burnt smell in
-the air, and a feeling of closeness.
+By the soft light of the crystal globe, you can see that this appears to be Prospero's alchemical laboratory.  There is a strange tangy, burnt smell in the air, and a feeling of closeness.
    A stained table stands in the centre of the room.
    A large glass retort is joined to other flasks and tubes. ( on the table )
    You see a device for burning oil in a narrow flame. ( under the apparatus )
@@ -609,9 +576,7 @@ You open the middle drawer.
 
 > s
 [ Prospero's Cell                                      Score: 290  Moves: 95 ]
-You are inside Prospero's Cell.  There is the very smell of magic in the
-air.  The walls are lined with exotic paintings, tapestries and bookshelves,
-on which are crammed hundreds of ancient books.
+You are inside Prospero's Cell.  There is the very smell of magic in the air.  The walls are lined with exotic paintings, tapestries and bookshelves, on which are crammed hundreds of ancient books.
    There is a large desk here, made from solid ebony, as black as pitch.
    You see a tall lectern, suitable for holding large books.
    There is a huge leather-bound book. ( on the lectern )
@@ -923,9 +888,7 @@ It appears that you could go in most directions from here.
 
 > w
 [ Chap. 9: To Instill Love in a                       Score: 480  Moves: 134 ]
-Here you see a shifting crowd of the faces of women, many of staggering
-beauty.  You see Helen of Troy, Cleopatra, Nefertiti and many more, all
-merely for an instant.  Every face is full of ardent passion and longing.
+Here you see a shifting crowd of the faces of women, many of staggering beauty.  You see Helen of Troy, Cleopatra, Nefertiti and many more, all merely for an instant.  Every face is full of ardent passion and longing.
    There is a pulsating red object here.
 
 > get object
@@ -946,18 +909,14 @@ Up above your head, there is a small patch of light, with distorted colours runn
 
 > u
 [ Prospero's Cell                                     Score: 480  Moves: 138 ]
-You are inside Prospero's Cell.  There is the very smell of magic in the
-air.  The walls are lined with exotic paintings, tapestries and bookshelves,
-on which are crammed hundreds of ancient books.
+You are inside Prospero's Cell.  There is the very smell of magic in the air.  The walls are lined with exotic paintings, tapestries and bookshelves, on which are crammed hundreds of ancient books.
    There is a large desk here, made from solid ebony, as black as pitch.
    You see a tall lectern, suitable for holding large books.
    There is a huge leather-bound book here.
 
 > w
 [ Ledge Outside Cell                                  Score: 480  Moves: 139 ]
-You are standing on a narrow ledge cut into the rock face.  Down below,
-the beach is a thin gleam of yellow against the blue of the sea.  You are
-so high you feel dizzy and confused as you labour to breathe.
+You are standing on a narrow ledge cut into the rock face.  Down below, the beach is a thin gleam of yellow against the blue of the sea.  You are so high you feel dizzy and confused as you labour to breathe.
    There is a heavy wooden door here, set in the sheer rock.
 
 > d
@@ -978,8 +937,7 @@ You are on the very peak of the mountain, wheezing and gasping for air. The view
 [ Field of Flowers                                    Score: 500  Moves: 143 ]
 You are on an alpine plateau, out of sight of the sea. The air is very thin and cold. Above you is the mountain peak. To the south a narrow scramble leads around the side of the mountain.
 
-The plateau is carpeted with a profusion of wild flowers whose colours range
-through every hue in the spectrum.
+The plateau is carpeted with a profusion of wild flowers whose colours range through every hue in the spectrum.
    You see a bunch of striking dark-red blooms.
 
 > throw object at flowers
@@ -1022,8 +980,7 @@ Near you is a steep cliff. In the cliff face, to your east, is a dark opening.
 
 > n
 [ Small Green Clearing                                Score: 480  Moves: 151 ]
-You are standing at the northern edge of what appears to be a small green
-clearing.  To your north-east is a trail through dense vines.
+You are standing at the northern edge of what appears to be a small green clearing.  To your north-east is a trail through dense vines.
    Beneath the grass is a bog of quicksand!
       A makeshift contraption tied together with vines. (in the quicksand)
    A beautiful girl is hiding here.  As she sees you, she dodges out of sight.
@@ -1036,9 +993,7 @@ Although it is very difficult to move at all, it appears easier to the north wes
 
 > nw
 [ West Stream                                         Score: 480  Moves: 153 ]
-You are in the midst of a stream of fresh water, with steep banks.
-It looks like you could wade to the east, but to the west is a steep
-waterfall.  You might be able to climb the banks to the north-east.
+You are in the midst of a stream of fresh water, with steep banks. It looks like you could wade to the east, but to the west is a steep waterfall.  You might be able to climb the banks to the north-east.
    There is the sound of strange music, and you half-glimpse a flying figure.
 
 > z

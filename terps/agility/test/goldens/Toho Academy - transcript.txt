@@ -47,15 +47,11 @@ getting light outside.
 [ Suzuko's room                                          Score: 0    7:02 am ]
 
 Suzuko's room
-With a sorely pounding head, you manage to force your eyes open. At
-least you did manage to find a bed of sorts before collapsing; right now
-you are lying on a thin red Futon, on the floor of a narrow room lit by
-a single window.
+With a sorely pounding head, you manage to force your eyes open. At least you did manage to find a bed of sorts before collapsing; right now you are lying on a thin red Futon, on the floor of a narrow room lit by a single window.
    There is a small bookcase fixed to the wall.
    There is a well-worn multi-lingual dictionary here. ( on the bookcase )
    A plain locker.
-  The red futon is still warm, and seems to have no other scents than
-  your own on it (You breathe a sigh of relief.)
+The red futon is still warm, and seems to have no other scents than your own on it (You breathe a sigh of relief.)
    A thick green cotton-padded mattress. ( on the floor. )
    A half-length mirror. ( on door )
    A window looking Westwards.
@@ -72,8 +68,7 @@ A set of uniform clothing is freshly folded.
 Examining the uniform, you notice it does have some small pockets.
   A small case was carefully hidden under Suzuko's personal clothing.
    A standard electronic databook. ( in the locker. )
-  Rummaging in the clothing, you find a small square of plastic, covered
-  in hologram logos. It is a credit card of standard design.
+Rummaging in the clothing, you find a small square of plastic, covered in hologram logos. It is a credit card of standard design.
 
 > get uniform
 [ Suzuko's room                                          Score: 4    2:36 pm ]
@@ -113,9 +108,7 @@ This is the outer end of the corridor. South are a pair of glass doors leading o
 [ SE corner room                                         Score: 6    2:39 pm ]
 
 SE corner room
-It looks like nobody is using this room. There are faint traces on the
-walls and floor of a particularly messy end-of-term party. One of the
-windows has just been fixed.
+It looks like nobody is using this room. There are faint traces on the walls and floor of a particularly messy end-of-term party. One of the windows has just been fixed.
    A small toolkit ( in the corner. )
 
   Illustrations:   inactive databook  credit card
@@ -143,10 +136,7 @@ You are in the middle of a corridor. To the South you see a pair of doors leadin
 [ The ground-floor kitchen.                              Score: 6    2:42 pm ]
 
 The ground-floor kitchen.
-As you enter, there is a quiet bubbling from a large urn.
-Perhaps some of that hot tea might do you some good. If only
-you'd had a pint of it rather than the last bottle of Saki last
-night...."
+As you enter, there is a quiet bubbling from a large urn. Perhaps some of that hot tea might do you some good. If only you'd had a pint of it rather than the last bottle of Saki last night...."
    A small white refrigerator.
 
   Illustrations:   inactive databook  credit card
@@ -155,9 +145,7 @@ night...."
 The resident's fridge is now open.
 Inside, you see the following:
    A covered dish of last nights curry.
-   In a hermetically sealed bag, is a fruit about the size of a small
-   melon, but studded with blunt spikes like a mace-head. You wonder
-   why it's sealed in like that....
+In a hermetically sealed bag, is a fruit about the size of a small melon, but studded with blunt spikes like a mace-head. You wonder why it's sealed in like that....
 
 > eat curry
 Yow ! The curry is red-hot ! Suddenly you get the impression that K.Leclerc must be one of the human Manga subspecies without noses. But after awhile, you feel stronger for it.
@@ -186,14 +174,9 @@ You are at the end of a carpeted corridor. Stairs lead upwards, while to the Sou
 [ The ground-floor Bathroom.                            Score: 11    2:47 pm ]
 
 The ground-floor Bathroom.
-A room which shows more evidence of hard use than hard cleaning.
-There is water on the floor, and the sinks and showers look as if
-they were used and left in a hurry. A medicine cabinet is on the
-wall, and some shower cubicles are behind you.
+A room which shows more evidence of hard use than hard cleaning. There is water on the floor, and the sinks and showers look as if they were used and left in a hurry. A medicine cabinet is on the wall, and some shower cubicles are behind you.
    A mirror-fronted cabinet is in front of you.
-  A towel is draped over the radiator here. It looks fairly
-  ordinary, apart from heavily reinforced seams - and one corner that
-  seems to have been dipped in some sort of nourishing soup.
+A towel is draped over the radiator here. It looks fairly ordinary, apart from heavily reinforced seams - and one corner that seems to have been dipped in some sort of nourishing soup.
 
   Illustrations:   inactive databook  credit card  medicine cabinet
 
@@ -272,8 +255,7 @@ You are at the end of a tiled corridor with some steps leading downwards. To the
 [ Upstairs bathroom                                     Score: 26    3:00 pm ]
 
 Upstairs bathroom
-You enter another bathroom. Testing the taps, you discover there is
-running water still.
+You enter another bathroom. Testing the taps, you discover there is running water still.
    A first-aid kit ( on the wall. )
    A standard pan-species "loo".
 
@@ -313,15 +295,9 @@ You are now carrying the red extinguisher.
 [ Kazuko's room                                         Score: 36    3:08 pm ]
 
 Kazuko's room
-This room has been "Modified" a bit ! The floor is covered in some
-slippery black plastic that gives under your paws like a water-bed, while
-above you the ceiling is lined with mirror tiles. Here too are signs of a
-hasty departure; books and clothing are scattered on the floor, and a
-secure-looking wardrobe is left unlocked. There is a pleasant scent
-in the air.
+This room has been "Modified" a bit ! The floor is covered in some slippery black plastic that gives under your paws like a water-bed, while above you the ceiling is lined with mirror tiles. Here too are signs of a hasty departure; books and clothing are scattered on the floor, and a secure-looking wardrobe is left unlocked. There is a pleasant scent in the air.
    A tall wardrobe, not standard equipment.
-It looks as if the early alarm this morning disturbed something; not ALL
-of the clothing on the floor is built to fit females......
+It looks as if the early alarm this morning disturbed something; not ALL of the clothing on the floor is built to fit females......
 
   Illustrations:   inactive databook  credit card  first-aid kit
 
@@ -356,9 +332,7 @@ It looks a nice sunny morning outside. Very quiet, though.
 [ Shiitake's room                                       Score: 56    3:12 pm ]
 
 Shiitake's room
-You are in a student's room. The walls are bare and austere, except
-for a large poster and a bookcase. On the floor is a thin mattress,
-hastily vacated.
+You are in a student's room. The walls are bare and austere, except for a large poster and a bookcase. On the floor is a thin mattress, hastily vacated.
    A stirringly militaristic poster fixed to the wall. ( on the wall )
    A hard, under-stuffed cotton mattress. Hastily vacated. ( on the floor. )
    A hardcopy Newspaper ( on a table. )
@@ -421,10 +395,7 @@ This is the outer end of the corridor. South are a pair of glass doors leading o
 [ Porch                                                 Score: 56    3:16 pm ]
 
 Porch
-You are standing in a porch outside the dormitory . To the North you
-can see a corridor leading away inside the building. To the NW, the
-path leads towards a wide road leading through the main Academy
-complex. Southwards the road winds out of sight along the beach.
+You are standing in a porch outside the dormitory . To the North you can see a corridor leading away inside the building. To the NW, the path leads towards a wide road leading through the main Academy complex. Southwards the road winds out of sight along the beach.
    A bulletin board with several notices ( in a plexiglass case )
 
   Illustrations:   inactive databook  credit card  first-aid kit
@@ -433,10 +404,7 @@ complex. Southwards the road winds out of sight along the beach.
 [ The road towards the town.                            Score: 56    3:16 pm ]
 
 The road towards the town.
-You are on the road running along the beach. To the West you can see
-the waters of the lagoon: to the North the road leads past a two-
-storey building with glass doors. Southwards there are buildings in
-the far distance.
+You are on the road running along the beach. To the West you can see the waters of the lagoon: to the North the road leads past a two-storey building with glass doors. Southwards there are buildings in the far distance.
    A multi-lingual signpost.
 
   Illustrations:   inactive databook  credit card  first-aid kit
@@ -462,9 +430,7 @@ You are standing in the town square. There are buildings all around you except t
 Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
 
 The J.D.S.F. Headquarters.
-This is the (small) office of the Japanese Self-Defence Force on the
-island. You see a desk and some posters on the wall. To the South is a
-heavy steel door marked "armoury".
+This is the (small) office of the Japanese Self-Defence Force on the island. You see a desk and some posters on the wall. To the South is a heavy steel door marked "armoury".
    An office desk piled with papers.
    Various recruiting posters ( on the wall. )
    A worried-looking officer of the Japanese Self-Defence Force.
@@ -481,8 +447,7 @@ The officer looks very pleased to see you. 'You'd better take some weapons - it'
 ''Oh, and a few words of advice', the officer calls out after you. 'You'll need all the armour you can find out there. The main spots we're defending are the airfield, and the river bridge. ''
 
 The JSDF armoury
-The room is mostly lined with empty racks - it looks like almost
-everything is out being used right now.
+The room is mostly lined with empty racks - it looks like almost everything is out being used right now.
    A baby-blue machine pistol ( on the racks )
    A standard military helmet ( on the floor. )
    A big phosphorus grenade ( under a bench )
@@ -507,9 +472,7 @@ You are now wearing the titanium helmet.
 [ The J.D.S.F. Headquarters.                            Score: 76   12:28 am ]
 
 The J.D.S.F. Headquarters.
-This is the (small) office of the Japanese Self-Defence Force on the
-island. You see a desk and some posters on the wall. To the South is a
-heavy steel door marked "armoury".
+This is the (small) office of the Japanese Self-Defence Force on the island. You see a desk and some posters on the wall. To the South is a heavy steel door marked "armoury".
    An office desk piled with papers.
    Various recruiting posters ( on the wall. )
    A worried-looking officer of the Japanese Self-Defence Force.
@@ -528,10 +491,7 @@ You are standing in the town square. There are buildings all around you except t
 [ Russian supermarket                                   Score: 76   12:32 am ]
 
 Russian supermarket
-The world's cheapest supermarket chain ! This is a "Gulag Extramart",
-well known for low prices and low .... well, almost everything else,
-actually. There are hundreds of metres of gleaming shelves.... and in
-this branch, there is actually something on them !
+The world's cheapest supermarket chain ! This is a "Gulag Extramart", well known for low prices and low .... well, almost everything else, actually. There are hundreds of metres of gleaming shelves.... and in this branch, there is actually something on them !
    A hard loaf of black bread ( on the 54th shelf )
    A catering-sized tin of cabbage (red, of course). ( on the 117th shelf. )
 
@@ -564,10 +524,7 @@ You are on the long road between Toho Academy and the town. To the South, you se
 [ The road towards the town.                            Score: 76   12:40 am ]
 
 The road towards the town.
-You are on the road running along the beach. To the West you can see
-the waters of the lagoon: to the North the road leads past a two-
-storey building with glass doors. Southwards there are buildings in
-the far distance.
+You are on the road running along the beach. To the West you can see the waters of the lagoon: to the North the road leads past a two-storey building with glass doors. Southwards there are buildings in the far distance.
    A multi-lingual signpost.
 
   Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
@@ -576,10 +533,7 @@ the far distance.
 [ Porch                                                 Score: 76   12:11 am ]
 
 Porch
-You are standing in a porch outside the dormitory . To the North you
-can see a corridor leading away inside the building. To the NW, the
-path leads towards a wide road leading through the main Academy
-complex. Southwards the road winds out of sight along the beach.
+You are standing in a porch outside the dormitory . To the North you can see a corridor leading away inside the building. To the NW, the path leads towards a wide road leading through the main Academy complex. Southwards the road winds out of sight along the beach.
    A bulletin board with several notices ( in a plexiglass case )
 
   Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
@@ -605,10 +559,7 @@ The sturdy buildings of the Academy surround you, scarred with generations of as
 [ Naval Engineering pens                                Score: 76   12:16 am ]
 
 Naval Engineering pens
-Inside the vaulted concrete structure you see a large room with a
-complex of heavy engineering equipment. To the West, there is a
-shallow dry dock bordered to its North and South by narrow
-walkways.
+Inside the vaulted concrete structure you see a large room with a complex of heavy engineering equipment. To the West, there is a shallow dry dock bordered to its North and South by narrow walkways.
    A big hydraulic Jack ( in the corner )
 
   Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
@@ -633,10 +584,7 @@ you wouldn't last a minute there today.' It dives back underwater.
 [ Naval Engineering pens                                Score: 96   12:20 am ]
 
 Naval Engineering pens
-Inside the vaulted concrete structure you see a large room with a
-complex of heavy engineering equipment. To the West, there is a
-shallow dry dock bordered to its North and South by narrow
-walkways.
+Inside the vaulted concrete structure you see a large room with a complex of heavy engineering equipment. To the West, there is a shallow dry dock bordered to its North and South by narrow walkways.
    A big hydraulic Jack ( in the corner )
    A flying Chaos servitor
 
@@ -646,11 +594,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 [ Toho-San Street S                                     Score: 96   12:22 am ]
 
 Toho-San Street S
-The sturdy buildings of the Academy surround you, scarred with
-generations of assaults (by things with huge claws, by the signs).
-To your East you see a white building with steel shutters pulled
-tight over the windows, and to the NW there is a featureless grey
-concrete pyramid.
+The sturdy buildings of the Academy surround you, scarred with generations of assaults (by things with huge claws, by the signs). To your East you see a white building with steel shutters pulled tight over the windows, and to the NW there is a featureless grey concrete pyramid.
    A flying Chaos servitor
 
 Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
@@ -659,10 +603,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 [ Toho-San Street C                                     Score: 96   12:26 am ]
 
 Toho-San Street C
-The buildings open out with large gaps where weathered ruins tell of
-earlier structures that something "happened to". Fine coral sand blows
-in the wind from the lagoon. To the East is a battered wooden building.
-You can barely make out "In...ive Hi..ry De...ent" over the door.
+The buildings open out with large gaps where weathered ruins tell of earlier structures that something "happened to". Fine coral sand blows in the wind from the lagoon. To the East is a battered wooden building. You can barely make out "In...ive Hi..ry De...ent" over the door.
    A flying Chaos servitor
 
 Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
@@ -671,11 +612,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 [ Toho-San Street N                                     Score: 96   12:30 am ]
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep
-ravine that comes out of the central hills to the East. To the North
-is a bridge; to the North-East is a low concrete structure with a
-heavy metal door. To the West is a plain building with a red cross
-over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
    A flying Chaos servitor
 
 Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
@@ -716,11 +653,7 @@ You are now wearing the three-d glasses.
 [ Toho-San Street N                                    Score: 106   12:31 am ]
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep
-ravine that comes out of the central hills to the East. To the North
-is a bridge; to the North-East is a low concrete structure with a
-heavy metal door. To the West is a plain building with a red cross
-over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
    A flying Chaos servitor
 
 Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chaos servitor
@@ -729,10 +662,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 [ Hospital Reception                                   Score: 107   12:35 am ]
 
 Hospital Reception
-This is a waiting room. At one end is a medical computer, quietly
-beeping away as it runs its own system diagnostics to pass the time.
-From the amount of activity, you suspect it's running an Artificial
-Hypochondria program....
+This is a waiting room. At one end is a medical computer, quietly beeping away as it runs its own system diagnostics to pass the time. From the amount of activity, you suspect it's running an Artificial Hypochondria program....
    A benchtop Cray 50-50 Computer ( on the wall )
    A free advice pamphlet ( on the desk. )
    A flying Chaos servitor
@@ -751,11 +681,7 @@ A friendly figure approaches. She appears to be one of the much-despised Genemel
 [ Toho-San Street N                                    Score: 137   12:41 am ]
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep
-ravine that comes out of the central hills to the East. To the North
-is a bridge; to the North-East is a low concrete structure with a
-heavy metal door. To the West is a plain building with a red cross
-over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
    Broohilda Marn
    A flying Chaos servitor
 
@@ -781,11 +707,7 @@ You are now carrying the riot shield.
 ''I didn't manage to get any breakfast,' Broohilda mentions shyly 'Do you think we could try and find some ?''
 
 Toho-San Street N
-As you stand here, you can see that the Academy is divided by a deep
-ravine that comes out of the central hills to the East. To the North
-is a bridge; to the North-East is a low concrete structure with a
-heavy metal door. To the West is a plain building with a red cross
-over the door, and East is a glass cube labelled "Mathematics Dept."
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
    Broohilda Marn
    A flying Chaos servitor
 
@@ -795,11 +717,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit swee
 [ Remains of bridge                                    Score: 142   12:47 am ]
 
 Remains of bridge
-From the distance you couldn't see that the central span of the bridge
-ends in a ragged hole ! All around is the remains of a hard-fought
-battle; ammunition cases and scorch marks show where this crossing was
-held for awhile. Across the gap you can see the main Academy
-buildings, while by the ravine is a hastily sandbagged bunker.
+From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -809,9 +727,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit swee
 [ Abandoned bunker                                     Score: 147   12:49 am ]
 
 Abandoned bunker
-This is a concrete pit looking out over the bridge and the swirling
-waters of the ravine. The upper works are temporary sandbags - as if
-the place needs constant (occasional) use over the years.
+This is a concrete pit looking out over the bridge and the swirling waters of the ravine. The upper works are temporary sandbags - as if the place needs constant (occasional) use over the years.
    A roughly finished wooden crate ( in the corner. )
    A kevlar armoured jacket ( on a hook. )
    Broohilda Marn
@@ -840,11 +756,7 @@ You are now wearing the armoured jacket.
 [ Remains of bridge                                    Score: 147   12:56 am ]
 
 Remains of bridge
-From the distance you couldn't see that the central span of the bridge
-ends in a ragged hole ! All around is the remains of a hard-fought
-battle; ammunition cases and scorch marks show where this crossing was
-held for awhile. Across the gap you can see the main Academy
-buildings, while by the ravine is a hastily sandbagged bunker.
+From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -854,9 +766,7 @@ Illustrations:   inactive databook  credit card  auto pistol  replica panzerfaus
 [ The river !                                          Score: 147    1:01 am ]
 
 The river !
-As you try and get down from the bridge, you slip and go tumbling
-into the ravine ! The swift current sweeps you away downstream
-several hundred metres, until the ravine opens out by the beach.
+As you try and get down from the bridge, you slip and go tumbling into the ravine ! The swift current sweeps you away downstream several hundred metres, until the ravine opens out by the beach.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -872,9 +782,7 @@ The same thing hits Broohilda, standing at your side.... she
 collapses, but slowly gets to her feet, trying to staunch her wound.
 
 River bank
-There is a low bank of shingle cast up where the river comes
-out of a sharply cut ravine inland. West is a beach where the
-river spills out into the Lagoon.
+There is a low bank of shingle cast up where the river comes out of a sharply cut ravine inland. West is a beach where the river spills out into the Lagoon.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -996,10 +904,7 @@ How are you going to do that, when you're not wet ?
 [ Beach North of river                                 Score: 185    2:20 am ]
 
 Beach North of river
-You stand on the bank of a rushing torrent to the South. It doesn't
-look very inviting - and neither does the churned waters to the West !
-Northwards the beach continues, trapped by unbroken backs of tall
-buildings. Eastwards is a shingle bank on the river itself.
+You stand on the bank of a rushing torrent to the South. It doesn't look very inviting - and neither does the churned waters to the West ! Northwards the beach continues, trapped by unbroken backs of tall buildings. Eastwards is a shingle bank on the river itself.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -1009,10 +914,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 [ Beach behind Academy                                 Score: 185    2:24 am ]
 
 Beach behind Academy
-You stand on a narrow sand beach North of a river mouth. To the West
-are the waters of the lagoon, while to the East is a blank wall of one
-of the Academy buildings. To the North you see the sand spit continue
-into the distance, after passing a break in the buildings.
+You stand on a narrow sand beach North of a river mouth. To the West are the waters of the lagoon, while to the East is a blank wall of one of the Academy buildings. To the North you see the sand spit continue into the distance, after passing a break in the buildings.
    A pretty sea shell ( in the sand )
    Broohilda Marn
    A flying Chaos servitor
@@ -1024,10 +926,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 As you look up, you see a huge explosion blossom where an aircraft has opened up on one of the flying monsters. Unfortunately, red-hot shrapnel now rains down on you !
 
 Beach behind Academy N
-The beach to the North is separated from the Academy by an arm of the
-lagoon, turning it into a long sand spit. You can see some sort of
-movement at the far end. There is a break in the buildings here, and
-you see a flight of steps leading up through an archway.
+The beach to the North is separated from the Academy by an arm of the lagoon, turning it into a long sand spit. You can see some sort of movement at the far end. There is a break in the buildings here, and you see a flight of steps leading up through an archway.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -1037,13 +936,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 [ Sand spit S                                          Score: 185    2:32 am ]
 
 Sand spit S
-The sand spit is bordered to the East and West by the waters of the
-lagoon. To the South, you see a break in the buildings, and to the
-North there is a disturbance of some kind. You can hear distant noises
-of what sounds like battle.
-A set of small tracks coming from the North end here - where a small
-tank-like robot is stuck in a patch of soft sand. One red light glows
-tiredly on the control panel.
+The sand spit is bordered to the East and West by the waters of the lagoon. To the South, you see a break in the buildings, and to the North there is a disturbance of some kind. You can hear distant noises of what sounds like battle. A set of small tracks coming from the North end here - where a small tank-like robot is stuck in a patch of soft sand. One red light glows tiredly on the control panel.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -1058,10 +951,7 @@ With a loud sucking noise, it comes out. Extremely messy. There is a green and b
 As you move off, you stagger slightly under the weight of your load.
 
 Beach behind Academy N
-The beach to the North is separated from the Academy by an arm of the
-lagoon, turning it into a long sand spit. You can see some sort of
-movement at the far end. There is a break in the buildings here, and
-you see a flight of steps leading up through an archway.
+The beach to the North is separated from the Academy by an arm of the lagoon, turning it into a long sand spit. You can see some sort of movement at the far end. There is a break in the buildings here, and you see a flight of steps leading up through an archway.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1072,8 +962,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 [ Stairs to main Academy                               Score: 210    2:34 am ]
 
 Stairs to main Academy
-The stairs lead from the beach towards the main Northern block of
-the Academy buildings.
+The stairs lead from the beach towards the main Northern block of the Academy buildings.
    A large and heavy sledgehammer ( next to the boar )
    A small tracked robot
    Broohilda Marn
@@ -1090,10 +979,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 [ Crossroads                                           Score: 210    2:44 am ]
 
 Crossroads
-A major crossroad is here, with the main N-S street cut by a smaller
-one. Off to the North, what looks like a living ball of flame touches
-down as you watch.
-A battered road sign creaks in the wind.
+A major crossroad is here, with the main N-S street cut by a smaller one. Off to the North, what looks like a living ball of flame touches down as you watch. A battered road sign creaks in the wind.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1104,11 +990,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehamme
 [ Toho-San Street S                                    Score: 210    2:47 am ]
 
 Toho-San Street S
-On each side of you buildings soar four storeys high. To the South
-you see the shattered bridge, and the other buildings across the
-ravine. East is a shuttered building labelled "Domestic Crafts",
-while West is a long low building with windows near the roof. It
-looks like a gym.
+On each side of you buildings soar four storeys high. To the South you see the shattered bridge, and the other buildings across the ravine. East is a shuttered building labelled "Domestic Crafts", while West is a long low building with windows near the roof. It looks like a gym.
    A small tracked robot
    Broohilda Marn
    A horde of small blue creatures
@@ -1129,10 +1011,7 @@ You are now carrying the huge sledgehammer.
 [ Domestic Science Department.                         Score: 215    2:54 am ]
 
 Domestic Science Department.
-Here is where the students of Toho come to learn the almost lost arts
-of producing edible food without a Cuisine-O-Matic Mk. 77 Autochef
-robot. Your stomach growls; it seems a long time since you ate anything
-but soybean or Spam substitutes.....
+Here is where the students of Toho come to learn the almost lost arts of producing edible food without a Cuisine-O-Matic Mk. 77 Autochef robot. Your stomach growls; it seems a long time since you ate anything but soybean or Spam substitutes.....
    A closed green cupboard ( on the wall. )
    White heat-resistant gloves ( by the cookers )
    A small tracked robot
@@ -1166,11 +1045,7 @@ You are now carrying the fresh lunchpack.
 [ Toho-San Street S                                    Score: 225    3:00 am ]
 
 Toho-San Street S
-On each side of you buildings soar four storeys high. To the South
-you see the shattered bridge, and the other buildings across the
-ravine. East is a shuttered building labelled "Domestic Crafts",
-while West is a long low building with windows near the roof. It
-looks like a gym.
+On each side of you buildings soar four storeys high. To the South you see the shattered bridge, and the other buildings across the ravine. East is a shuttered building labelled "Domestic Crafts", while West is a long low building with windows near the roof. It looks like a gym.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1181,10 +1056,7 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  huge sledgehamme
 [ Crossroads                                           Score: 225    3:03 am ]
 
 Crossroads
-The main street of the Academy runs roughly N-S paralell to the
-beach. To the East, a narrow alley winds between buildings into the
-hills of the interior. Southwards, you can see the pillars of the
-bridge over the river.
+The main street of the Academy runs roughly N-S paralell to the beach. To the East, a narrow alley winds between buildings into the hills of the interior. Southwards, you can see the pillars of the bridge over the river.
    A battered road sign ( on the southeast side )
    A small tracked robot
    Broohilda Marn
@@ -1228,10 +1100,7 @@ You drop the working databook.
 [ The road to the hills                                Score: 163    3:20 am ]
 
 The road to the hills
-There is a narrow track that leaves the Academy and winds into the
-hills; far above you can see it cutting through the bamboo groves.
-It looks as if it is much older than the other roads you've seen, and
-vanishes from view in a flight of steps going uphill.
+There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves. It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1242,10 +1111,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 [ Steps on hillside                                    Score: 163    3:23 am ]
 
 Steps on hillside
-The long flight of steps wins up the hillside. You look out on the
-Academy buildings below, and the furious battle raging on the North
-end of the island. The track carries on Eastwards, and a narrow path
-leads off into the woods North-Eastwards.
+The long flight of steps wins up the hillside. You look out on the Academy buildings below, and the furious battle raging on the North end of the island. The track carries on Eastwards, and a narrow path leads off into the woods North-Eastwards.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1257,8 +1123,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 With a grating sound, the little robot's tracks slip for an instant as it follows you.
 
 Hillside track facing South
-The track climbs up the South side of the island for a few hundred
-metres, and begins to turn Northeast.
+The track climbs up the South side of the island for a few hundred metres, and begins to turn Northeast.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1269,10 +1134,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 [ Hillside track                                       Score: 163    3:25 am ]
 
 Hillside track
-You are high on the hill now, looking over to the town and harbour in
-the distance. Stairs lead upwards to the hilltop, and there is a
-clearing off the path to the East. The Academy is now more than a
-kilometer to the SW of you.
+You are high on the hill now, looking over to the town and harbour in the distance. Stairs lead upwards to the hilltop, and there is a clearing off the path to the East. The Academy is now more than a kilometer to the SW of you.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1283,15 +1145,12 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 [ Forest Clearing                                      Score: 163    3:28 am ]
 
 Forest Clearing
-There is an almost circular clearing off to the side of the path, where
-the bamboo has been cut back some months ago. In the centre of the
-clearing is the remains of a bonfire, with some scattered bones.
+There is an almost circular clearing off to the side of the path, where the bamboo has been cut back some months ago. In the centre of the clearing is the remains of a bonfire, with some scattered bones.
    The sprouting stalks of young bamboo. ( around the edge )
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
-A wild bear is in the clearing. It leaves off eating bamboo and comes
-towards you, snuffling loudly.
+A wild bear is in the clearing. It leaves off eating bamboo and comes towards you, snuffling loudly.
 
 Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos servitor
 
@@ -1309,10 +1168,7 @@ He seems to recognise a fellow vegetarian. It snuffles you all over, scenting fo
 [ Hillside track                                       Score: 198    3:37 am ]
 
 Hillside track
-You are high on the hill now, looking over to the town and harbour in
-the distance. Stairs lead upwards to the hilltop, and there is a
-clearing off the path to the East. The Academy is now more than a
-kilometer to the SW of you.
+You are high on the hill now, looking over to the town and harbour in the distance. Stairs lead upwards to the hilltop, and there is a clearing off the path to the East. The Academy is now more than a kilometer to the SW of you.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1324,8 +1180,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 [ Hillside track facing South                          Score: 198    3:40 am ]
 
 Hillside track facing South
-The track climbs up the South side of the island for a few hundred
-metres, and begins to turn Northeast.
+The track climbs up the South side of the island for a few hundred metres, and begins to turn Northeast.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1337,10 +1192,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 [ Steps on hillside                                    Score: 198    3:40 am ]
 
 Steps on hillside
-The long flight of steps wins up the hillside. You look out on the
-Academy buildings below, and the furious battle raging on the North
-end of the island. The track carries on Eastwards, and a narrow path
-leads off into the woods North-Eastwards.
+The long flight of steps wins up the hillside. You look out on the Academy buildings below, and the furious battle raging on the North end of the island. The track carries on Eastwards, and a narrow path leads off into the woods North-Eastwards.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1353,10 +1205,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 The robot takes the wrong turn for a few metres, before rediscovering where you've gone to.
 
 The road to the hills
-There is a narrow track that leaves the Academy and winds into the
-hills; far above you can see it cutting through the bamboo groves.
-It looks as if it is much older than the other roads you've seen, and
-vanishes from view in a flight of steps going uphill.
+There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves. It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1369,10 +1218,7 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 With a grating sound, the little robot's tracks slip for an instant as it follows you.
 
 Crossroads
-The main street of the Academy runs roughly N-S paralell to the
-beach. To the East, a narrow alley winds between buildings into the
-hills of the interior. Southwards, you can see the pillars of the
-bridge over the river.
+The main street of the Academy runs roughly N-S paralell to the beach. To the East, a narrow alley winds between buildings into the hills of the interior. Southwards, you can see the pillars of the bridge over the river.
    A small toolkit
    A red fire extinguisher
    A baby-blue machine pistol
@@ -1428,9 +1274,7 @@ You are now carrying the working databook.
 [ Zero-san Street s.                                   Score: 255    4:14 am ]
 
 Zero-san Street s.
-The street runs Northwards. To the East, there are shuttered shops,
-while to the West is one of the academy buildings ... it looks like
-somebody had a desperate attempt to spell "Archaelogy".
+The street runs Northwards. To the East, there are shuttered shops, while to the West is one of the academy buildings ... it looks like somebody had a desperate attempt to spell "Archaelogy".
    A small tracked robot
    Broohilda Marn
    A flaming alien space monster
@@ -1453,11 +1297,7 @@ The servitor extends part of its hyperspatial warp, and deflects some of the dam
 [ Arcaneology Dept.                                    Score: 261    4:22 am ]
 
 Arcaneology Dept.
-The Arcaneology Department. This is one of the Academy's more
-(in)famous areas, where they study some of the planet's more Senior
-Entities. According to the various posters and books lying around,
-a lot of the coursework is in the form of field trips and personal
-interviews....
+The Arcaneology Department. This is one of the Academy's more (in)famous areas, where they study some of the planet's more Senior Entities. According to the various posters and books lying around, a lot of the coursework is in the form of field trips and personal interviews....
    An informational poster ( on the wall )
    A pendant talisman of grey stone ( on the desk )
    A small tracked robot
@@ -1478,9 +1318,7 @@ You are now wearing the grey talisman.
 [ Zero-san Street s.                                   Score: 261    4:25 am ]
 
 Zero-san Street s.
-The street runs Northwards. To the East, there are shuttered shops,
-while to the West is one of the academy buildings ... it looks like
-somebody had a desperate attempt to spell "Archaelogy".
+The street runs Northwards. To the East, there are shuttered shops, while to the West is one of the academy buildings ... it looks like somebody had a desperate attempt to spell "Archaelogy".
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1493,11 +1331,7 @@ Illustrations:   credit card  auto pistol  working databook  first-aid kit armou
 As you move off, you stagger slightly under the weight of your load.
 
 Sports Shop
-The island's only sports shop. There are only posters up advertising
-the wonderful goods that will be arriving next week.... it seems the
-stock arrives on the same plane as the rest of the students. There is
-a counter with various odds and ends left behind: you see a Torch, a
-Compass and a Skijacket on sale.
+The island's only sports shop. There are only posters up advertising the wonderful goods that will be arriving next week.... it seems the stock arrives on the same plane as the rest of the students. There is a counter with various odds and ends left behind: you see a Torch, a Compass and a Skijacket on sale.
    A small tracked robot
    Broohilda Marn
    The Sports Shopkeeper
@@ -1533,9 +1367,7 @@ You strap the Card securely onto the robot's cargo deck.
 [ Zero-san Street s.                                   Score: 276    4:31 am ]
 
 Zero-san Street s.
-The street runs Northwards. To the East, there are shuttered shops,
-while to the West is one of the academy buildings ... it looks like
-somebody had a desperate attempt to spell "Archaelogy".
+The street runs Northwards. To the East, there are shuttered shops, while to the West is one of the academy buildings ... it looks like somebody had a desperate attempt to spell "Archaelogy".
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1550,9 +1382,7 @@ Broohilda tugs at your sleeve. 'I think we ought to get to the hangars as soon a
 The bear gives a low growl as it catches an unfamiliar scent.
 
 Zero-San Street C.
-You can see the Northern end of the Academy from here. To the East
-are more shops, while to the West is a commercial building labelled
-"PacZone Travel Centre."
+You can see the Northern end of the Academy from here. To the East are more shops, while to the West is a commercial building labelled "PacZone Travel Centre."
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1564,10 +1394,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Zero-San Street N.                                   Score: 276    4:34 am ]
 
 Zero-San Street N.
-The street stretches North to South. To the West is a building
-looking vaguely like a temple, and to the East a large industrial
-complex sprawls, with old-fashioned cranes and chimneys.
-To the North, the buildings open out to a wide open area.
+The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1579,9 +1406,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Historical Engineering                               Score: 276    4:35 am ]
 
 Historical Engineering
-This is a huge lattice-roofed building, crowded with old-fashioned
-assembly jigs. You can't see a robot in the whole place ! Various
-vehicles are being assembled here. There is a small door to the East.
+This is a huge lattice-roofed building, crowded with old-fashioned assembly jigs. You can't see a robot in the whole place ! Various vehicles are being assembled here. There is a small door to the East.
    A half-finished classic tank ( on assembly jigs )
    A small tracked robot
    Broohilda Marn
@@ -1594,9 +1419,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Contemporary repair shop                             Score: 281    4:37 am ]
 
 Contemporary repair shop
-This is more like it ! You realise this must be where the aircraft
-you have seen overhead get repaired and rebuilt. There are some
-decent modern pieces of kit here.
+This is more like it ! You realise this must be where the aircraft you have seen overhead get repaired and rebuilt. There are some decent modern pieces of kit here.
    A black fire extinguisher ( on the floor. )
    A small tracked robot
    Broohilda Marn
@@ -1612,9 +1435,7 @@ You are now carrying the black extinguisher.
 [ Historical Engineering                               Score: 281    4:37 am ]
 
 Historical Engineering
-This is a huge lattice-roofed building, crowded with old-fashioned
-assembly jigs. You can't see a robot in the whole place ! Various
-vehicles are being assembled here. There is a small door to the East.
+This is a huge lattice-roofed building, crowded with old-fashioned assembly jigs. You can't see a robot in the whole place ! Various vehicles are being assembled here. There is a small door to the East.
    A half-finished classic tank ( on assembly jigs )
    A small tracked robot
    Broohilda Marn
@@ -1628,10 +1449,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
 
 Zero-San Street N.
-The street stretches North to South. To the West is a building
-looking vaguely like a temple, and to the East a large industrial
-complex sprawls, with old-fashioned cranes and chimneys.
-To the North, the buildings open out to a wide open area.
+The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1643,10 +1461,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Zero-San Street end.                                 Score: 281    4:43 am ]
 
 Zero-San Street end.
-The road opens out to a wide expanse to the North; through the smoke you
-can see an airfield, where various huge shapes are stomping around. To
-the West is a large building in corporate colours, while to the East is
-the rubble of a demolished building.
+The road opens out to a wide expanse to the North; through the smoke you can see an airfield, where various huge shapes are stomping around. To the West is a large building in corporate colours, while to the East is the rubble of a demolished building.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1658,15 +1473,13 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Smashed building                                     Score: 281    4:43 am ]
 
 Smashed building
-You can't see what this building was yesterday - something seems
-to have hit it RATHER hard.
+You can't see what this building was yesterday - something seems to have hit it RATHER hard.
    An aircraft, its shape wreathed in flame ! ( crashed into building. )
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
    A friendly Wild Bear
-The smell of spilled fuel suddenly turns to the scent of burning from
-all around the crash site. Oh, oh....
+The smell of spilled fuel suddenly turns to the scent of burning from all around the crash site. Oh, oh....
 
 Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket grey talisman  active robot  sweet broohilda  chaos servitor
 
@@ -1685,10 +1498,7 @@ The gas gradually disperses, and you can breathe again. As you move, you discove
 OWWWWWW ! That Hurt........
 
 Zero-San Street end.
-The road opens out to a wide expanse to the North; through the smoke you
-can see an airfield, where various huge shapes are stomping around. To
-the West is a large building in corporate colours, while to the East is
-the rubble of a demolished building.
+The road opens out to a wide expanse to the North; through the smoke you can see an airfield, where various huge shapes are stomping around. To the West is a large building in corporate colours, while to the East is the rubble of a demolished building.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1701,8 +1511,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 The robot beeps randomly at you.
 
 E.side of runway
-The main runway is half obscured by smoke ahead of you. Bursts of
-cannon shells rip at random out of the distance !
+The main runway is half obscured by smoke ahead of you. Bursts of cannon shells rip at random out of the distance !
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1727,10 +1536,7 @@ You aim the pistol at the insect and pull the trigger.  It's a direct hit!  The 
 As you move off, you stagger slightly under the weight of your load.
 
 S.E. verge of runway
-The edge of the runway is beneath your paws. To the North, you can
-see maybe two kilometers of concrete being desperately fought over by
-large, agile monsters and heavily armed defenders. It is wide open
-land without a scrap of cover.
+The edge of the runway is beneath your paws. To the North, you can see maybe two kilometers of concrete being desperately fought over by large, agile monsters and heavily armed defenders. It is wide open land without a scrap of cover.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1742,10 +1548,7 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ S.E. verge of runway                                 Score: 301    4:56 am ]
 
 S.E. verge of runway
-The edge of the runway is beneath your paws. To the North, you can
-see maybe two kilometers of concrete being desperately fought over by
-large, agile monsters and heavily armed defenders. It is wide open
-land without a scrap of cover.
+The edge of the runway is beneath your paws. To the North, you can see maybe two kilometers of concrete being desperately fought over by large, agile monsters and heavily armed defenders. It is wide open land without a scrap of cover.
    An antique Panzerfaust
    A small tracked robot
    Broohilda Marn
@@ -1760,10 +1563,7 @@ You are now carrying the replica panzerfaust.
 [ S.E. runway concrete                                 Score: 301    5:01 am ]
 
 S.E. runway concrete
-This is the end of the runway, which runs SW - NE. Smoke and flame
-obscure parts of the area, but to the NE you see a pool of fuming
-liquid spreading across the runway. East is the grass verge of the
-strip.
+This is the end of the runway, which runs SW - NE. Smoke and flame obscure parts of the area, but to the NE you see a pool of fuming liquid spreading across the runway. East is the grass verge of the strip.
    A small tracked robot
    Broohilda Marn
    A colossal mutant beetle
@@ -1797,10 +1597,7 @@ As a large lizard flies overhead, the bear snarls up at it. You get the idea he'
 With a great rushing of wings, some huge flying beast hurtles across the sky above you - hotly pursued by the kind of aircraft you've only seen in history vids ......
 
 S.E. runway concrete
-This is the end of the runway, which runs SW - NE. Smoke and flame
-obscure parts of the area, but to the NE you see a pool of fuming
-liquid spreading across the runway. East is the grass verge of the
-strip.
+This is the end of the runway, which runs SW - NE. Smoke and flame obscure parts of the area, but to the NE you see a pool of fuming liquid spreading across the runway. East is the grass verge of the strip.
    A large and heavy sledgehammer
    An empty launch tube
    A small tracked robot
@@ -1817,10 +1614,7 @@ You are now carrying the huge sledgehammer.
 [ SE grass verge                                       Score: 306    5:19 am ]
 
 SE grass verge
-You stand on a grass verge at the SE corner of the airfield. To the
-NW you can see the grass at the edge of the concrete starting to burn
-as the spilled liquid touches it. The verge continues Northwards, while
-off to the East is a mysterious rift in the ground.
+You stand on a grass verge at the SE corner of the airfield. To the NW you can see the grass at the edge of the concrete starting to burn as the spilled liquid touches it. The verge continues Northwards, while off to the East is a mysterious rift in the ground.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1833,8 +1627,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 With a great rushing of wings, some huge flying beast hurtles across the sky above you - hotly pursued by the kind of aircraft you've only seen in history vids ......
 
 South C. grass verge
-The grass verge runs N-S between the runway and the secure perimeter
-fence.
+The grass verge runs N-S between the runway and the secure perimeter fence.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1847,10 +1640,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
 
 Central Grass verge
-The verge ends where the fence closes on the runway. To the North,
-you can see the airfield buildings some distance away through the
-smoke: there is clear runway to the West. Above you, Insects and
-reptiles dive and wheel between the lines of flak.
+The verge ends where the fence closes on the runway. To the North, you can see the airfield buildings some distance away through the smoke: there is clear runway to the West. Above you, Insects and reptiles dive and wheel between the lines of flak.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1862,11 +1652,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Runway Central                                       Score: 306    5:26 am ]
 
 Runway Central
-You stand in the middle of the runway. To the NE is the centre of
-resistance on the island; it is absolutely SWARMING with monsters !
-As you watch, some way to the North, a huge lizard overshoots its
-breath weapon, and sears the runway. The concrete glows brightly.
-To the South is a slick of fuming liquid.
+You stand in the middle of the runway. To the NE is the centre of resistance on the island; it is absolutely SWARMING with monsters ! As you watch, some way to the North, a huge lizard overshoots its breath weapon, and sears the runway. The concrete glows brightly. To the South is a slick of fuming liquid.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1879,9 +1665,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
 
 Runway Central North
-You stand in the middle of the runway, in sight of the main buildings
-(and everyone for miles). To the North the concrete glows brightly.
-To the Northwest is a smoking crater.
+You stand in the middle of the runway, in sight of the main buildings (and everyone for miles). To the North the concrete glows brightly. To the Northwest is a smoking crater.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1894,9 +1678,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel.
 
 Crater rim
-The grass is torn apart in a huge crater, twelve metres across by
-five deep. At the bottom is a deeper hole, as if it had cut into a
-tunnel system below.
+The grass is torn apart in a huge crater, twelve metres across by five deep. At the bottom is a deeper hole, as if it had cut into a tunnel system below.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1908,10 +1690,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Auxiliary runway                                     Score: 306    5:28 am ]
 
 Auxiliary runway
-You stand on the auxiliary runway, that runs NW-SE. To the North
-you can see a furious barrage as something VERY large and scaly
-fights its way towards the hangars. At your feet is an open manhole
-(morphhole ?), its cover blown away by the blast.
+You stand on the auxiliary runway, that runs NW-SE. To the North you can see a furious barrage as something VERY large and scaly fights its way towards the hangars. At your feet is an open manhole (morphhole ?), its cover blown away by the blast.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1937,10 +1716,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Northern end of drain                                Score: 306    5:31 am ]
 
 Northern end of drain
-The drain opens out inside the defences of the airfield - you've
-made it ! To the North-West the concrete follows a road to the beach;
-something VERY large is moving offshore. To the East is the first of
-a row of hangars.
+The drain opens out inside the defences of the airfield - you've made it ! To the North-West the concrete follows a road to the beach; something VERY large is moving offshore. To the East is the first of a row of hangars.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1955,10 +1731,7 @@ Broohilda scans the way ahead cautiously.
 As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
 
 Concrete ramp to beach
-The ramp leads down to the beach from the hangars; you realise this
-is how they pull the seaplanes up for servicing. Catching a glimpse
-of the beach, you see that some large craft is there right now... it
-looks rather like a flying boat.
+The ramp leads down to the beach from the hangars; you realise this is how they pull the seaplanes up for servicing. Catching a glimpse of the beach, you see that some large craft is there right now... it looks rather like a flying boat.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1970,9 +1743,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ N. coast beach                                       Score: 306    5:33 am ]
 
 N. coast beach
-You have arrived at the beach. The water to the North almost seems to
-boil with life - you get the impression that something unpleasant is
-liable to be emerging before too long.......
+You have arrived at the beach. The water to the North almost seems to boil with life - you get the impression that something unpleasant is liable to be emerging before too long.......
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2029,10 +1800,7 @@ As you move, the centaur follows you. But he is strangely silent.
 Broohilda scans the way ahead cautiously.
 
 N. coast beach
-You are on the Northern corner of the island. The bay runs roughly E-W,
-ending in steep cliffs at each side. To the West, you can see a plume of
-smoke rising from behind a dune; to the East is a large craft beached on
-the sand. Its markings are certainly not Japanese.
+You are on the Northern corner of the island. The bay runs roughly E-W, ending in steep cliffs at each side. To the West, you can see a plume of smoke rising from behind a dune; to the East is a large craft beached on the sand. Its markings are certainly not Japanese.
    A small tracked robot
    Broohilda Marn
    A centaur in field mecha, well bandaged.
@@ -2048,9 +1816,7 @@ Broohilda tugs at your sleeve. 'I think we ought to get to the hangars as soon a
 You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
 
 East edge of bay
-The beach has visitors. Drawn up to the North is a large ground-effect
-transport in military colours. Further East is more beach, with a
-scurry of activity taking place around a small vehicle.
+The beach has visitors. Drawn up to the North is a large ground-effect transport in military colours. Further East is more beach, with a scurry of activity taking place around a small vehicle.
    A small tracked robot
    Broohilda Marn
    A centaur in field mecha, well bandaged.
@@ -2063,9 +1829,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Beached transport                                    Score: 346   12:11 am ]
 
 Beached transport
-The cargo bay of the transport is huge and echoing - as if it was
-built for people much larger than you. Looking at the inhabitants, you
-can see that it certainly was !
+The cargo bay of the transport is huge and echoing - as if it was built for people much larger than you. Looking at the inhabitants, you can see that it certainly was !
    A small tracked robot
    Broohilda Marn
    A centaur in field mecha, well bandaged.
@@ -2081,9 +1845,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 The commander is delighted to see you and his comrade alive ! He congratulates you in broken Japanese, and explains that not all his crew are full sapients. The centaur you rescued whinnies affectionately and returns to his herd in the transport.
 
 East edge of bay
-The beach has visitors. Drawn up to the North is a large ground-effect
-transport in military colours. Further East is more beach, with a
-scurry of activity taking place around a small vehicle.
+The beach has visitors. Drawn up to the North is a large ground-effect transport in military colours. Further East is more beach, with a scurry of activity taking place around a small vehicle.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2096,10 +1858,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 ''I'll be glad when we're out of this,' Broohilda says 'I've never been to a Survivor's Party - but Suki says they're great.''
 
 N. coast beach
-You are on the Northern corner of the island. The bay runs roughly E-W,
-ending in steep cliffs at each side. To the West, you can see a plume of
-smoke rising from behind a dune; to the East is a large craft beached on
-the sand. Its markings are certainly not Japanese.
+You are on the Northern corner of the island. The bay runs roughly E-W, ending in steep cliffs at each side. To the West, you can see a plume of smoke rising from behind a dune; to the East is a large craft beached on the sand. Its markings are certainly not Japanese.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2114,10 +1873,7 @@ The robot's lights flash off and on for no obvious reason.
 From the North, a distant thunder of high explosives shakes the air.
 
 Concrete ramp to beach
-The ramp leads down to the beach from the hangars; you realise this
-is how they pull the seaplanes up for servicing. Catching a glimpse
-of the beach, you see that some large craft is there right now... it
-looks rather like a flying boat.
+The ramp leads down to the beach from the hangars; you realise this is how they pull the seaplanes up for servicing. Catching a glimpse of the beach, you see that some large craft is there right now... it looks rather like a flying boat.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2132,10 +1888,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 The bear gives a low growl as it catches an unfamiliar scent.
 
 Northern end of drain
-The drain opens out inside the defences of the airfield - you've
-made it ! To the North-West the concrete follows a road to the beach;
-something VERY large is moving offshore. To the East is the first of
-a row of hangars.
+The drain opens out inside the defences of the airfield - you've made it ! To the North-West the concrete follows a road to the beach; something VERY large is moving offshore. To the East is the first of a row of hangars.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2155,11 +1908,7 @@ You strap the Talisman securely onto the robot's cargo deck.
 [ Hangar defences                                      Score: 370   12:23 am ]
 
 Hangar defences
-You stand behind the sandbagged defences of the hangar complex. The
-noise is deafening as about a dozen autocannon try and keep the
-runway clear for the defending aircraft ! To the East you see a small
-aircraft on the pad. To the West is a storm drain opening out to the
-harbour.
+You stand behind the sandbagged defences of the hangar complex. The noise is deafening as about a dozen autocannon try and keep the runway clear for the defending aircraft ! To the East you see a small aircraft on the pad. To the West is a storm drain opening out to the harbour.
    A small tracked robot
    Broohilda Marn
    A hard-pressed defending team
@@ -2172,9 +1921,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Hangar forecourt                                     Score: 370   12:25 am ]
 
 Hangar forecourt
-A wide apron of concrete stands in front of the hangars, marred with
-tyre marks and long scorched streaks. There is a fuel bowser there,
-and a hose emerging from one end.
+A wide apron of concrete stands in front of the hangars, marred with tyre marks and long scorched streaks. There is a fuel bowser there, and a hose emerging from one end.
    A replica Me. 163 "Komet" ( on the pad )
       A squareFuelPort ( on the left side )
       A roundFuelPort ( on the right side )
@@ -2253,11 +2000,7 @@ You are now carrying the working databook.
 [ Hangar                                               Score: 390   12:41 am ]
 
 Hangar
-The hangar is a vast arched structure of reinforced concrete. All the
-aircraft seem to be busy elsewhere right now (idly, you wonder why...)
-There are various tools, fuel drums and ammunition crates piled around
-the corners of the huge structure. At the North end is a heavily
-sealed steel door, marked "Key Holders Only: Operations Room".
+The hangar is a vast arched structure of reinforced concrete. All the aircraft seem to be busy elsewhere right now (idly, you wonder why...) There are various tools, fuel drums and ammunition crates piled around the corners of the huge structure. At the North end is a heavily sealed steel door, marked "Key Holders Only: Operations Room".
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -2269,11 +2012,7 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 [ Hangar                                               Score: 406   12:41 am ]
 
 Hangar
-The hangar is a vast arched structure of reinforced concrete. All the
-aircraft seem to be busy elsewhere right now (idly, you wonder why...)
-There are various tools, fuel drums and ammunition crates piled around
-the corners of the huge structure. At the North end is a heavily
-sealed steel door, marked "Key Holders Only: Operations Room".
+The hangar is a vast arched structure of reinforced concrete. All the aircraft seem to be busy elsewhere right now (idly, you wonder why...) There are various tools, fuel drums and ammunition crates piled around the corners of the huge structure. At the North end is a heavily sealed steel door, marked "Key Holders Only: Operations Room".
    A pendant talisman of grey stone
    A small tracked robot
    Broohilda Marn
@@ -2294,12 +2033,7 @@ You are now wearing the grey talisman.
 As you push the key in the door, it swings open on huge hydraulic rams. Inside, you see a crowded room - most of them you recognise from last night. A ragged cheer goes up as they cluster round a display screen. "That's the last of them ! " somebody shouts. Then they see you standing there.
 
 Operations room (at last)
-"You did it !" You recognise your new roomate, Suzuko Hoki. She is a
-red-brown vixen, currently dressed in flying kit "And in time to see
-the last of the Neighbours driven off - what a party we'll have
-tonight ! ". After a few hours cleaning up, you return with them to
-find the dorm intact - and you have survived your first day at TOHO
-ACADEMY.  ( But see what awaits tomorrow.......)
+"You did it !" You recognise your new roomate, Suzuko Hoki. She is a red-brown vixen, currently dressed in flying kit "And in time to see the last of the Neighbours driven off - what a party we'll have tonight ! ". After a few hours cleaning up, you return with them to find the dorm intact - and you have survived your first day at TOHO ACADEMY.  ( But see what awaits tomorrow.......)
    A small tracked robot
    Broohilda Marn
    A friendly Psychic kitten

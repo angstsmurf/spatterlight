@@ -30,16 +30,12 @@ Having reclined liesurely on his plush velvet sofa and chatted comfortably for a
 [Press any key...]
 
 [ Area Flung                                              Score: 0  Moves: 0 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > e
 [ Dismal Cottage                                          Score: 0  Moves: 1 ]
-The cottage's interior is rather nice, actually.  A heavy marble table sits
-among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded
-ceiling is garnished with a crystal chandelier.
+The cottage's interior is rather nice, actually.  A heavy marble table sits among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded ceiling is garnished with a crystal chandelier.
    There is a setting of beautiful silverware here.
    There is a dusty plate here.
    There is a big cup here.
@@ -59,16 +55,12 @@ You pick up the big cup.
 
 > w
 [ Area Flung                                              Score: 0  Moves: 5 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
 [ Greenhouse                                              Score: 0  Moves: 6 ]
-The greenhouse contains a variety of exotic plants, tropical greenery, and two
-exits.  In the middle of some purple-black shrubs sits the only empty plot,
-beside which is growing a banana tree.
+The greenhouse contains a variety of exotic plants, tropical greenery, and two exits.  In the middle of some purple-black shrubs sits the only empty plot, beside which is growing a banana tree.
    There is a thin flat reed here.
 
 > get reed
@@ -81,10 +73,7 @@ You now have the banana.
 
 > e
 [ Pleasant Meadow                                         Score: 0  Moves: 9 ]
-This is the beginning of a pleasant meadow.  Tall grass is swept with soft
-zephyrs, whistling through the elegant yews which surround you.  There is a
-particularly large oak on your right.  A glass structure glints in the sun to
-the west.
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft zephyrs, whistling through the elegant yews which surround you.  There is a particularly large oak on your right.  A glass structure glints in the sun to the west.
    Sitting on a nearby tree stump is a gruff-looking dwarf.
 
 > give silverware to dwarf
@@ -113,16 +102,12 @@ The greenhouse contains a variety of exotic plants, tropical greenery, and two e
 
 > n
 [ Area Flung                                            Score: 10  Moves: 15 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > e
 [ Dismal Cottage                                        Score: 10  Moves: 16 ]
-The cottage's interior is rather nice, actually.  A heavy marble table sits
-among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded
-ceiling is garnished with a crystal chandelier.
+The cottage's interior is rather nice, actually.  A heavy marble table sits among ruby tiles, gold trimming lines ornate pillars, and the sapphire studded ceiling is garnished with a crystal chandelier.
    A wooden cabinet is fixed to the wall.
 
 > unlock cabinet
@@ -151,22 +136,17 @@ You pick up the polished plate.
 
 > w
 [ Area Flung                                            Score: 20  Moves: 22 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > w
 [ Statue Room                                           Score: 20  Moves: 23 ]
-This grey area is filled with stone sculptures of all types of creatures.  Upon
-closer examination you note they are extraordinarily well carved.  A strange
-feeling you usually don't get in museums comes over you.
+This grey area is filled with stone sculptures of all types of creatures.  Upon closer examination you note they are extraordinarily well carved.  A strange feeling you usually don't get in museums comes over you.
    A label is taped over the west exit.
 
 > w
 [ Sphinx Room                                           Score: 20  Moves: 24 ]
-The room you've just entered is totally bare of all furniture.  It is colored
-grey, and it is filled with dust.
+The room you've just entered is totally bare of all furniture.  It is colored grey, and it is filled with dust.
    Facing you is a deadly stone guardian sphinx.
 
 > w
@@ -177,8 +157,7 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > w
 [ Guarded Cell                                          Score: 25  Moves: 26 ]
-This is a small cell whose walls are composed of a massive inter-twining of
-trailing vines which convene above you in a big tangle of leaves and ivy.
+This is a small cell whose walls are composed of a massive inter-twining of trailing vines which convene above you in a big tangle of leaves and ivy.
    There are a few white beans here.
    There are a few green beans here.
    There are a few blue beans here.
@@ -193,16 +172,12 @@ The room you've just entered is totally bare of all furniture.  It is colored gr
 
 > e
 [ Statue Room                                           Score: 25  Moves: 29 ]
-This grey area is filled with stone sculptures of all types of creatures.  Upon
-closer examination you note they are extraordinarily well carved.  A strange
-feeling you usually don't get in museums comes over you.
+This grey area is filled with stone sculptures of all types of creatures.  Upon closer examination you note they are extraordinarily well carved.  A strange feeling you usually don't get in museums comes over you.
    A label is taped over the west exit.
 
 > e
 [ Area Flung                                            Score: 25  Moves: 30 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > s
@@ -220,16 +195,12 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > e
 [ Pleasant Meadow                                       Score: 35  Moves: 33 ]
-This is the beginning of a pleasant meadow.  Tall grass is swept with soft
-zephyrs, whistling through the elegant yews which surround you.  There is a
-particularly large oak on your right.  A glass structure glints in the sun to
-the west.
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft zephyrs, whistling through the elegant yews which surround you.  There is a particularly large oak on your right.  A glass structure glints in the sun to the west.
    Lying on it's side amidst the tall grass is a huge oak.
 
 > e
 [ End of Meadow                                         Score: 35  Moves: 34 ]
-You have reached the end of the pleasant meadow.  The grass over here is
-curiously singed at the bottom.  There is a large wooden sign here.
+You have reached the end of the pleasant meadow.  The grass over here is curiously singed at the bottom.  There is a large wooden sign here.
    There is a hot springs here.  It is bubbling violently and giving off steam.
 
 > plant beans
@@ -247,17 +218,12 @@ The cup is now filled with water.
 
 > w
 [ Pleasant Meadow                                       Score: 45  Moves: 37 ]
-This is the beginning of a pleasant meadow.  Tall grass is swept with soft
-zephyrs, whistling through the elegant yews which surround you.  There is a
-particularly large oak on your right.  A glass structure glints in the sun to
-the west.
+This is the beginning of a pleasant meadow.  Tall grass is swept with soft zephyrs, whistling through the elegant yews which surround you.  There is a particularly large oak on your right.  A glass structure glints in the sun to the west.
    Lying on it's side amidst the tall grass is a huge oak.
 
 > w
 [ Greenhouse                                            Score: 45  Moves: 38 ]
-The greenhouse contains a variety of exotic plants, tropical greenery, and two
-exits.  In the middle of some purple-black shrubs sits the only empty plot,
-beside which is growing a banana tree.
+The greenhouse contains a variety of exotic plants, tropical greenery, and two exits.  In the middle of some purple-black shrubs sits the only empty plot, beside which is growing a banana tree.
    There is a four-foot-high plant occupying the plot.
 
 > water plant
@@ -266,8 +232,7 @@ The plant shudders visibly, then all of a sudden shoots up in a long, green stre
 
 > climb beanstalk
 [ Above the Greenhouse                                  Score: 45  Moves: 40 ]
-You are about one quarter up the tall beanstalk, and 200 feet above the
-greenhouse.
+You are about one quarter up the tall beanstalk, and 200 feet above the greenhouse.
    There is a large leaf here which looks quite takeable.
 
 > get leaf
@@ -276,8 +241,7 @@ You pick up the large leaf.
 
 > climb beanstalk
 [ On Cloud                                              Score: 45  Moves: 42 ]
-This is where the tall beanstalk thins out and vanishes altogether.  You are
-resting on a fluffy white cloud.  It is rather silent up here.
+This is where the tall beanstalk thins out and vanishes altogether.  You are resting on a fluffy white cloud.  It is rather silent up here.
    There is a golden banana here, glistening in the light.
 
 > get banana
@@ -293,9 +257,7 @@ You are about one quarter up the tall beanstalk, and 200 feet above the greenhou
 
 > d
 [ Greenhouse                                            Score: 45  Moves: 45 ]
-The greenhouse contains a variety of exotic plants, tropical greenery, and two
-exits.  In the middle of some purple-black shrubs sits the only empty plot,
-beside which is growing a banana tree.
+The greenhouse contains a variety of exotic plants, tropical greenery, and two exits.  In the middle of some purple-black shrubs sits the only empty plot, beside which is growing a banana tree.
    A tall, healthy, and bright green beanstalk stretches high into the heavens.
 
 > roll leaf
@@ -306,9 +268,7 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > n
 [ Area Flung                                            Score: 50  Moves: 47 ]
-This cool grassy area is where Zinnes flung you.  Apparently you are somewhere
-near Blackwing's Pit.  To the south a glass structure glints in the sun, and a
-dismal cottage lies to the east.
+This cool grassy area is where Zinnes flung you.  Apparently you are somewhere near Blackwing's Pit.  To the south a glass structure glints in the sun, and a dismal cottage lies to the east.
    You see a crumpled-up piece of paper with writing on it.
 
 > n
@@ -330,9 +290,7 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > n
 [ Grand Hallway                                         Score: 55  Moves: 51 ]
-You are standing in the grand hallway of the Pit.  Faint light comes from an
-opening above you.  Large open doorways beckon from three sides.  A fireplace
-burns behind you.
+You are standing in the grand hallway of the Pit.  Faint light comes from an opening above you.  Large open doorways beckon from three sides.  A fireplace burns behind you.
    There is a peculiarly shaped threaded object here.
 
 > get object
@@ -347,9 +305,7 @@ Congratulations!  Your cleverness has been rewarded with some more points.
 
 > w
 [ Taxedermist Shop                                      Score: 60  Moves: 54 ]
-This appears to be a taxedermist display area.  Stuffed creatures abound
-everywhere with plaques marking them below.  The flourescent bulbs above you
-are shattered.
+This appears to be a taxedermist display area.  Stuffed creatures abound everywhere with plaques marking them below.  The flourescent bulbs above you are shattered.
    Oddly enough, there is a bird here who is very much alive.  It is sleeping.
 
 > get bird
@@ -362,8 +318,7 @@ You are standing in the grand hallway of the Pit.  Faint light comes from an ope
 
 > e
 [ Hex Room                                              Score: 60  Moves: 57 ]
-This room is shaped like a hexagon.  It is colored red, the overhead lights are
-shattered, and the floor has a colorful mosiac.
+This room is shaped like a hexagon.  It is colored red, the overhead lights are shattered, and the floor has a colorful mosiac.
    There is a long piece of wood here. It looks like a handle of some sort.
 
 > get handle
@@ -376,11 +331,8 @@ You are standing in the grand hallway of the Pit.  Faint light comes from an ope
 
 > n
 [ Dining Room                                           Score: 60  Moves: 60 ]
-An oval table and satin seats mark this room as the dining room.  The exits to
-the east and west are labeled, respectively, living room and den.  A closed
-doorway to the north is also present.  A brass ring is attached to the wall.
-   There is a ball of string here.  The string has an almost leathery feel to
-it.
+An oval table and satin seats mark this room as the dining room.  The exits to the east and west are labeled, respectively, living room and den.  A closed doorway to the north is also present.  A brass ring is attached to the wall.
+There is a ball of string here.  The string has an almost leathery feel to it.
 
 > make whip
 [ Dining Room                                           Score: 65  Moves: 61 ]
@@ -404,11 +356,8 @@ You are behind the den of lions.  Whatever they were placed there to guard must 
 
 > s
 [ Den (of Lions)                                        Score: 80  Moves: 65 ]
-This is obviously the den.  I say obvious because the family of ferocious-
-looking lions who are glaring at you for disturbing them are presently
-occupying the room.  Behind them to the north is an open doorway.
-   A pack of lions are flattened against the wall, staring at you with much
-fear.
+This is obviously the den.  I say obvious because the family of ferocious-looking lions who are glaring at you for disturbing them are presently occupying the room.  Behind them to the north is an open doorway.
+A pack of lions are flattened against the wall, staring at you with much fear.
 
 > e
 [ Dining Room                                           Score: 80  Moves: 66 ]
@@ -416,10 +365,7 @@ An oval table and satin seats mark this room as the dining room.  The exits to t
 
 > e
 [ Living Room                                           Score: 80  Moves: 67 ]
-This is the living room.  It is rather strange, since everything here seems to
-be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and
-the air conditioner is coughing from your torch's smoke.  There is a door to
-the north.
+This is the living room.  It is rather strange, since everything here seems to be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and the air conditioner is coughing from your torch's smoke.  There is a door to the north.
    On the floor there is a magic horn.
 
 > put reed in horn
@@ -442,10 +388,7 @@ Done.
 
 > s
 [ Living Room                                           Score: 90  Moves: 72 ]
-This is the living room.  It is rather strange, since everything here seems to
-be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and
-the air conditioner is coughing from your torch's smoke.  There is a door to
-the north.
+This is the living room.  It is rather strange, since everything here seems to be alive.  The chairs are singing, the lamp fixture is sweeping the carpet, and the air conditioner is coughing from your torch's smoke.  There is a door to the north.
    On the floor there is a magic horn.
    There is a door here.
 

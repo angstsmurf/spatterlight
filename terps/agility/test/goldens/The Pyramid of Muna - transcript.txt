@@ -118,10 +118,7 @@ He has promised to take you to the ruin, for a price.  Are you ready?
 g
 
 [ Hotel Room                                             Score: 15  Moves: 0 ]
-  You look around the room and see the same things you have seen every time
-you have looked at it: a simple, inexpensive Mexican hotel room.  A few of
-your things are in the room with you.  You remember that when you leave you
-must ask the first person you see about the bus to Muna.
+You look around the room and see the same things you have seen every time you have looked at it: a simple, inexpensive Mexican hotel room.  A few of your things are in the room with you.  You remember that when you leave you must ask the first person you see about the bus to Muna.
      Your leather wallet is here.
      Your trusty flashlight is here.
      There is an obviously ancient stone star here.
@@ -156,9 +153,7 @@ You are on the street in front of the Hotel when the bus to Muna pulls up and st
 
 > board bus
 [ Bus to Muna                                            Score: 15  Moves: 4 ]
-   Well, you have made it onto the bus.  You step up next to the driver and
-he looks at you expectantly.  Every one else on the bus is looking at you
-as well.
+Well, you have made it onto the bus.  You step up next to the driver and he looks at you expectantly.  Every one else on the bus is looking at you as well.
      The bus driver at the wheel is a no-nonsense but friendly looking fellow.
 
 > give coins to driver
@@ -173,13 +168,7 @@ You are in the town square of Muna.  The town extends out from the square in all
 
 > east
 [ Rain Forest Trail                                      Score: 25  Moves: 7 ]
-   You are on a primitive trail in the rain forest.  To the west is the town
-of Muna.  To the east is the pyramid.  The trail is canopied with high
-branches and is about 10 miles long.  It is quite easy to follow on the Muna
-end, but it becomes nearly nonexistent on the end near the pyramid.  It
-doesn't seem like it would be a good idea to stray from the trail.  The tall
-trees make it difficult to determine the position of the sun to get your
-bearings.  The dense vegetation all looks about the same.
+You are on a primitive trail in the rain forest.  To the west is the town of Muna.  To the east is the pyramid.  The trail is canopied with high branches and is about 10 miles long.  It is quite easy to follow on the Muna end, but it becomes nearly nonexistent on the end near the pyramid.  It doesn't seem like it would be a good idea to stray from the trail.  The tall trees make it difficult to determine the position of the sun to get your bearings.  The dense vegetation all looks about the same.
      The old chicelero, Jose, is here.
 
 > east
@@ -188,10 +177,7 @@ Jose: "I have brought you to the pyramid as promised.  As you can see, there has
 
 As you look east, you are facing the west side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
 
-   To the north and south you see nothing but rain forest.  Going northeast
-will take you to the north side of the pyramid.  Going southeast will take
-you to the south side of the pyramid.  The trail back to Muna is to the
-west.
+To the north and south you see nothing but rain forest.  Going northeast will take you to the north side of the pyramid.  Going southeast will take you to the south side of the pyramid.  The trail back to Muna is to the west.
      With close inspection a rough place can be seen in the middle of the wall.
      There is moss and lichen covering the wall of the pyramid.
      The old chicelero, Jose, is here.
@@ -241,9 +227,7 @@ As you study the carved image of the face of a man you begin to develop a deep s
 [ East Side of Pyramid                                  Score: 45  Moves: 16 ]
 As you look to the west, you are facing the east side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
 
-   To the north, east, and south you see nothing but rain forest.  Going
-northwest will take you to the north side of the pyramid.  Going southwest
-will take you to the south side of the pyramid.
+To the north, east, and south you see nothing but rain forest.  Going northwest will take you to the north side of the pyramid.  Going southwest will take you to the south side of the pyramid.
      With close inspection an irregular spot can be seen on the wall.
      There is moss and lichen covering the wall of the pyramid.
      There are lines in the wall that might indicate a door here.
@@ -261,9 +245,7 @@ As you study the chiseled image of the eagle, a sense of Courage comes to you.  
 [ South Side of Pyramid                                 Score: 55  Moves: 19 ]
 You are on the south side of the pyramid.  As you stand facing north, you see the south wall of the pyramid in front of you.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much at first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
 
-   Looking south, east, and west all you see is rainforest.  Going northeast
-will take you to the east side of the pyramid.  Going northwest will take
-you to the west side of the pyramid
+Looking south, east, and west all you see is rainforest.  Going northeast will take you to the east side of the pyramid.  Going northwest will take you to the west side of the pyramid
      With close inspection an irregular place can be seen on the wall.
      There is moss and lichen covering the wall of the pyramid.
 
@@ -279,9 +261,7 @@ As you study the hewn image of the lion, you have a sense of fire and the electr
 [ East Side of Pyramid                                  Score: 65  Moves: 22 ]
 As you look to the west, you are facing the east side of what appears to be a large pyramid.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
 
-   To the north, east, and south you see nothing but rain forest.  Going
-northwest will take you to the north side of the pyramid.  Going southwest
-will take you to the south side of the pyramid.
+To the north, east, and south you see nothing but rain forest.  Going northwest will take you to the north side of the pyramid.  Going southwest will take you to the south side of the pyramid.
      With close inspection an irregular spot can be seen on the wall.
         The chiseled image of an eagle is now visible where the moss was. (in
 the spot)
@@ -293,9 +273,7 @@ the spot)
 You press the stone star into the star-shaped recess.  At first nothing seems to happen.  You step back and watch amazed as the crack that outlined the door begins to change.  The door begins to open.  It is made of a single huge stone about twenty feet tall, eight feet wide, and four feet thick.  It must weigh tons.  It pivots on a horizontal axis running through it's center, halfway up its face.  The top of the monolith recedes into the wall of the pyramid and the bottom swings up and out.  This action is virtually silent considering the huge mass of stone that is moving.  The huge block comes to rest in a horizontal position leaving an opening eight feet square at ground level and another similar opening above the horizontal slab.  You peer inside but the light only penetrates the darkness for a short distance revealing only smooth stone walls about the same distance apart as the width of the doorway.  You suddenly remember the stone star in the recess.  You might need it later. You place the star in the recess.
 
     To your west the door to the pyramid is standing open.
-    To the north, east, and south you see nothing but rain forest.  Going
-northwest will take you to the north side of the pyramid.  Going southwest
-will take you to the south side of the pyramid.
+    To the north, east, and south you see nothing but rain forest.  Going northwest will take you to the north side of the pyramid.  Going southwest will take you to the south side of the pyramid.
      There is a star-shaped recess just to the right of the door.
         There is an obviously ancient stone star here. (in the recess)
 
@@ -305,11 +283,7 @@ You pick up the stone star.
 
 > west
 [ Entrance Chamber                                      Score: 75  Moves: 25 ]
-  You are in the entrance chamber of the pyramid.  The door to the outside
-is open at this time.  Looking to the east you can see the rain forest
-outside.  Looking to the west you can barely see the passage that goes on
-into the depths of the pyramid.  The walls of the chamber are twenty feet
-tall and made of stone.  There are no distinguishable markings on them.
+You are in the entrance chamber of the pyramid.  The door to the outside is open at this time.  Looking to the east you can see the rain forest outside.  Looking to the west you can barely see the passage that goes on into the depths of the pyramid.  The walls of the chamber are twenty feet tall and made of stone.  There are no distinguishable markings on them.
      There is a star-shaped recess just to the right of the door.
 
 > light flashlight
@@ -322,9 +296,7 @@ You are in a short passage that runs in an east-west direction. Both east and we
 
 > west
 [ Instruction Chamber                                   Score: 75  Moves: 28 ]
-    You are in a square chamber about twenty feet across.  The walls of the
-chamber are of stone and are featureless.  There are four exits from the
-room: north, south, east, and west.  They all seem to open into passages.
+You are in a square chamber about twenty feet across.  The walls of the chamber are of stone and are featureless.  There are four exits from the room: north, south, east, and west.  They all seem to open into passages.
      There is a large chair made of stone in the center of the chamber.
      You feel a presence in the room and notice a figure looking at you.
 
@@ -357,9 +329,7 @@ You are in a relatively long passage.  It curves so you can't see both ends at t
 
 > west
 [ Chamber with the Large Gem                           Score: 100  Moves: 31 ]
-    You are in a square chamber about twenty feet across.  The walls of the
-chamber are of stone and are featureless.  There are three exits from the
-room: west, south, and east.  They all seem to open into passages.
+You are in a square chamber about twenty feet across.  The walls of the chamber are of stone and are featureless.  There are three exits from the room: west, south, and east.  They all seem to open into passages.
      There is a pedestal standing in the center of the chamber.
      There is a very large green gem here. ( on the pedestal )
 
@@ -374,8 +344,7 @@ You pick up the large emerald.
 
 > south
 [ Short North-South Passage                             Score: 95  Moves: 34 ]
-  You are in a short passage that runs in a north-south direction.
-Running along each wall you see a narrow band of carvings.
+You are in a short passage that runs in a north-south direction. Running along each wall you see a narrow band of carvings.
      There is a narrow band of carvings on both walls of the passage.
 
 > rub carvings
@@ -410,9 +379,7 @@ You are in a short passage that runs in an east-west direction. Both east and we
 
 > west
 [ Chamber with the Stone Box                           Score: 115  Moves: 38 ]
-    You are in a square chamber about twenty feet across.  The walls of the
-chamber are of stone and are featureless.  There are three exits from the
-room: north, south, and east.  They all seem to open into passages.
+You are in a square chamber about twenty feet across.  The walls of the chamber are of stone and are featureless.  There are three exits from the room: north, south, and east.  They all seem to open into passages.
      There is a carved stone box in the center of the room.
 
 > open box
@@ -459,13 +426,7 @@ You are in a chamber shaped like half a sphere.  The ceiling vaults high over yo
 [ Lower Level Central Chamber                          Score: 155  Moves: 46 ]
 You PUT the stone square into the square recess in the surface of the circular platform on which you are standing.  After a brief moment the platform begins to slowly sink.  You watch as it continues to go down: you are soon in a vertical tube surrounded by a smooth circular stone wall. The beam of your flashlight traces your downward progress on the wall and you estimate that you have passed through 30 feet of solid rock when you see space appear at the bottom of the tube.  Soon you see that you are on the top of a column of rock way above the floor.  You think to yourself, "This thing should have a handrail around it.  If I fell off, it's an awful long way down to the stone floor at this point.  Whoever built this thing could really get into some trouble with OSHA."  The column keeps descending until it again looks like a raised platform about four inches off the floor. You place the square in the recess.
 
-  You are in the middle of an eight walled chamber with a high vaulted
-ceiling.  The walls are of stone: the workmanship, like that in the rest of
-the pyramid, is exceptional.  There are four stone doors that appear to
-exit the room: one to the north, one to the south, one to the east and one
-to the west.  The doors are all closed at this time.  There is a circular
-hole in the ceiling of the room that apears to be the same diameter as the
-circular platform situated directly below it on the floor of the chamber.
+You are in the middle of an eight walled chamber with a high vaulted ceiling.  The walls are of stone: the workmanship, like that in the rest of the pyramid, is exceptional.  There are four stone doors that appear to exit the room: one to the north, one to the south, one to the east and one to the west.  The doors are all closed at this time.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform situated directly below it on the floor of the chamber.
      There is a circular platform in the center of the chamber.
         There is a circular recess here. (in the platform)
         There is a square recess here. (in the platform)
@@ -478,11 +439,7 @@ You pick up the stone square.
 
 > north
 [ Standing by the North Door                           Score: 155  Moves: 48 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by a closed door to the
-north of you.  To the south is a raised platform in the middle of the
-chamber.  There are three other doors to the chamber which are all closed
-at this time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a closed door to the north of you.  To the south is a raised platform in the middle of the chamber.  There are three other doors to the chamber which are all closed at this time.
      There is a door made of polished white marble in the wall.
 
 > ra
@@ -493,11 +450,7 @@ You are in an eight walled chamber with a high vaulted ceiling.  The walls of th
 
 > north
 [ Entrance Chamber: Domain of Ra                       Score: 165  Moves: 50 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about ten feet from the floor.  There is a white marble door to
-the south which is open.  There is also an open doorway to the north.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a white marble door to the south which is open.  There is also an open doorway to the north.
      There is a door made of polished white marble in the wall.
 
 > extinguish flashlight
@@ -512,9 +465,7 @@ All around you, you see sky; you feel the gentle movement of air.  To the south 
 
 > north
 [ Presence of Aquarius                                 Score: 165  Moves: 53 ]
-  The wall with the open door to the south seems quite distant now.  To the
-east and west all you see is sky, and for that matter above and below you.
-Your attention is drawn directly ahead of you to the north.
+The wall with the open door to the south seems quite distant now.  To the east and west all you see is sky, and for that matter above and below you. Your attention is drawn directly ahead of you to the north.
      There is a large man sitting in a huge chair north of you.
 
 > talk to man
@@ -540,11 +491,7 @@ All around you, you see sky; you feel the gentle movement of air.  To the south 
 
 > south
 [ Entrance Chamber: Domain of Ra                       Score: 195  Moves: 57 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about ten feet from the floor.  There is a white marble door to
-the south, which is closed.  There is also an open doorway to the north.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a white marble door to the south, which is closed.  There is also an open doorway to the north.
      There is a door made of polished white marble in the wall.
 
 > push door
@@ -559,20 +506,12 @@ The flashlight is now lit.
 
 > south
 [ Standing by the North Door                           Score: 195  Moves: 60 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by an open door which is
-to the north of you.  To the south is a raised platform in the middle of
-the chamber.  There are three other doors in the chamber which are all
-closed at this time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door which is to the north of you.  To the south is a raised platform in the middle of the chamber.  There are three other doors in the chamber which are all closed at this time.
      There is a door made of polished white marble in the wall.
 
 > southwest
 [ Standing by the West Door                            Score: 195  Moves: 61 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by a closed door to the
-west of you.  To the east is a raised platform in the middle of the chamber.
-There are three other doors to the chamber which are all closed at this
-time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a closed door to the west of you.  To the east is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
      There is a door made of polished red jasper in the wall.
 
 > mu
@@ -583,11 +522,7 @@ You are in an eight walled chamber with a high vaulted ceiling.  The walls of th
 
 > west
 [ Entrance Chamber: Domain of Mu                       Score: 205  Moves: 63 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about 10 feet from the floor.  There is a door made of red jasper
-which is open to the east.  There is also an open doorway to the west.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of red jasper which is open to the east.  There is also an open doorway to the west.
      There is a door made of polished red jasper in the wall.
 
 > west
@@ -598,10 +533,7 @@ You are now on the top of a low hill.  The sun is shining brightly and the gentl
 [ Grassy Meadow                                        Score: 205  Moves: 65 ]
 You stroll down the gentle slope of the low hill toward the grassy meadow. It is a beautiful day here, wherever here is.  As you approach the meadow you notice a dark form which looks like a large animal that you weren't aware of when looking down from the hilltop before.
 
-  You are in the middle of a grassy meadow.  There is a low hill with a
-stone wall on top of it to the east.  To the northwest is a river that cuts
-through the meadow.  To the south is a steep forested hillside.  Otherwise,
-the meadow is bounded by thick willows.
+You are in the middle of a grassy meadow.  There is a low hill with a stone wall on top of it to the east.  To the northwest is a river that cuts through the meadow.  To the south is a steep forested hillside.  Otherwise, the meadow is bounded by thick willows.
      There is a small hole in the hillside at the south edge of the meadow.
      Running down the center of the valley is a swift river.
      You are sharing the meadow with a rather imposing bull
@@ -625,14 +557,7 @@ Taurus turns from you and walks toward the river.  He strides right into the wat
 [ Open Chamber of Cave                                 Score: 225  Moves: 67 ]
 You crouch down and crawl through the small opening, pushing your pack in front of you.  About ten feet in you realize it is getting much darker and not getting any larger.  Suddenly it opens up.  You emerge from the hole and shine the beam of the flashlight around you.
 
-You are in an open chamber in a limestone cave.  There are stalactites,
-stalagmites, and various other cave formations all around the walls of the
-chamber.  You hear the sound of dripping water and see several pools around
-the perimeter of the room with water dripping into them from the formations
-above.  In the center of the room are a stalactite growing down from the
-ceiling and a flat-topped stalagmite directly below it.  You only see one
-exit from the room: a small hole in the north wall with light from the
-outside coming in through it.
+You are in an open chamber in a limestone cave.  There are stalactites, stalagmites, and various other cave formations all around the walls of the chamber.  You hear the sound of dripping water and see several pools around the perimeter of the room with water dripping into them from the formations above.  In the center of the room are a stalactite growing down from the ceiling and a flat-topped stalagmite directly below it.  You only see one exit from the room: a small hole in the north wall with light from the outside coming in through it.
      There is a red crystal sphere here.
      In the center of the open cave chamber is a flat-topped stalagmite.
 
@@ -644,10 +569,7 @@ You pick up the red sphere.
 [ Grassy Meadow                                        Score: 225  Moves: 69 ]
 As you enter the meadow you look across the river and see the bull contentedly grazing.  He looks up at you and returns to eating.
 
-  You are in the middle of a grassy meadow.  There is a low hill with a
-stone wall on top of it to the east.  To the northwest is a river that cuts
-through the meadow.  To the south is a steep forested hillside.  Otherwise,
-the meadow is bounded by thick willows.
+You are in the middle of a grassy meadow.  There is a low hill with a stone wall on top of it to the east.  To the northwest is a river that cuts through the meadow.  To the south is a steep forested hillside.  Otherwise, the meadow is bounded by thick willows.
      There is a small hole in the hillside at the south edge of the meadow.
      Running down the center of the valley is a swift river.
 
@@ -657,11 +579,7 @@ You are now on the top of a low hill.  The sun is shining brightly and the gentl
 
 > east
 [ Entrance Chamber: Domain of Mu                       Score: 225  Moves: 71 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about ten feet from the floor.  There is a red jasper door to
-the east, which is closed.  There is also an open doorway to the west.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a red jasper door to the east, which is closed.  There is also an open doorway to the west.
      There is a door made of polished red jasper in the wall.
 
 > push door
@@ -672,20 +590,12 @@ The stone chamber that you are in is much like the other chambers that you have 
 
 > east
 [ Standing by the West Door                            Score: 225  Moves: 73 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by a an open door to the
-west of you.  To the east is a raised platform in the middle of the chamber.
-There are three other doors to the chamber which are all closed at this
-time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a an open door to the west of you.  To the east is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
      There is a door made of polished red jasper in the wall.
 
 > southeast
 [ Standing by the South Door                           Score: 225  Moves: 74 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by a closed door to the
-south of you.  To the north is a raised platform in the middle of the
-chamber.  there are three other doors to the chamber which are all closed
-at this time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a closed door to the south of you.  To the north is a raised platform in the middle of the chamber.  there are three other doors to the chamber which are all closed at this time.
      There is a door made of polished blue chrysocolla in the wall.
 
 > ta
@@ -696,12 +606,7 @@ You are in an eight walled chamber with a high vaulted ceiling.  The walls of th
 
 > south
 [ Entrance Chamber: Domain of Ta                       Score: 235  Moves: 76 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about 10 feet from the floor.  There is a door made of blue
-chrysocolla to the north , which is open.  There is also an open doorway to
-the south.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of blue chrysocolla to the north , which is open.  There is also an open doorway to the south.
      There is a door made of polished blue chrysocolla in the wall.
 
 > south
@@ -712,25 +617,14 @@ You look ahead to the south in the direction of the light ribbon to see where yo
 
 You walk along the ribbon to the SOUTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  It appears that all around you is empty space.  There is no sky or ground,
-only a darkness.  All objects that you see are illuminated from all sides,
-as if the light source is coming from all directions.  There are no shadows.
-You are standing on what appears to be the intersection of two ribbons of
-light.  A ribbon of light extends to the north to an open doorway in a stone
-wall that seems to hang in space.  To the east a ribbon of light leads to a
-golden disk that seems to hang in space.  It appears as if there is a figure
-of some sort on the disk, but it is too far away to be sure.  To the south
-the ribbon of light leads to the intersection of three light columns that
-seem to streach out to infinity.  Another ribbon of light leads to the west
-but appears to fade away.
+It appears that all around you is empty space.  There is no sky or ground, only a darkness.  All objects that you see are illuminated from all sides, as if the light source is coming from all directions.  There are no shadows. You are standing on what appears to be the intersection of two ribbons of light.  A ribbon of light extends to the north to an open doorway in a stone wall that seems to hang in space.  To the east a ribbon of light leads to a golden disk that seems to hang in space.  It appears as if there is a figure of some sort on the disk, but it is too far away to be sure.  To the south the ribbon of light leads to the intersection of three light columns that seem to streach out to infinity.  Another ribbon of light leads to the west but appears to fade away.
      There are light ribbons here
 
 > east
 [ Golden Disk                                          Score: 235  Moves: 78 ]
 You walk along the ribbon to the EAST.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  You are standing on a golden disk suspended in space with nothing around
-it.  A ribbon of light leads off to the west.
+You are standing on a golden disk suspended in space with nothing around it.  A ribbon of light leads off to the west.
      The golden disk upon which you are standing is highly polished.
      There is a regal lion here on the golden disk with you.
 
@@ -758,27 +652,14 @@ He looks you right in the eyes.  Your gaze is locked to his: you cannot look any
 [ Intersection: Light Ribbons                          Score: 235  Moves: 80 ]
 You walk along the ribbon to the WEST.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  It appears that all around you is empty space.  There is no sky or ground,
-only a darkness.  All objects that you see are illuminated from all sides,
-as if the light source is coming from all directions.  There are no shadows.
-You are standing on what appears to be the intersection of two ribbons of
-light.  A ribbon of light extends to the north to an open doorway in a stone
-wall that seems to hang in space.  To the east a ribbon of light leads to a
-golden disk that seems to hang in space.  It appears as if there is a figure
-of some sort on the disk, but it is too far away to be sure.  To the south
-the ribbon of light leads to the intersection of three light columns that
-seem to streach out to infinity.  Another ribbon of light leads to the west
-but appears to fade away.
+It appears that all around you is empty space.  There is no sky or ground, only a darkness.  All objects that you see are illuminated from all sides, as if the light source is coming from all directions.  There are no shadows. You are standing on what appears to be the intersection of two ribbons of light.  A ribbon of light extends to the north to an open doorway in a stone wall that seems to hang in space.  To the east a ribbon of light leads to a golden disk that seems to hang in space.  It appears as if there is a figure of some sort on the disk, but it is too far away to be sure.  To the south the ribbon of light leads to the intersection of three light columns that seem to streach out to infinity.  Another ribbon of light leads to the west but appears to fade away.
      There are light ribbons here
 
 > south
 [ Columns of Light                                     Score: 255  Moves: 81 ]
 You walk along the ribbon to the SOUTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  You are standing at the south end of the light ribbon that extends north
-through the intersection of light ribbons on to the open doorway in the
-stone wall.  Before you at this end of the ribbon is the junction of three
-columns of light.
+You are standing at the south end of the light ribbon that extends north through the intersection of light ribbons on to the open doorway in the stone wall.  Before you at this end of the ribbon is the junction of three columns of light.
      Three columns of light intersect here.
         There is a blue crystal sphere here. (in the columns)
 
@@ -790,28 +671,14 @@ You very carefully move your hand up to the columns of light.  Cautiously, you p
 [ Intersection: Light Ribbons                          Score: 255  Moves: 83 ]
 You walk along the ribbon to the NORTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  It appears that all around you is empty space.  There is no sky or ground,
-only a darkness.  All objects that you see are illuminated from all sides,
-as if the light source is coming from all directions.  There are no shadows.
-You are standing on what appears to be the intersection of two ribbons of
-light.  A ribbon of light extends to the north to an open doorway in a stone
-wall that seems to hang in space.  To the east a ribbon of light leads to a
-golden disk that seems to hang in space.  It appears as if there is a figure
-of some sort on the disk, but it is too far away to be sure.  To the south
-the ribbon of light leads to the intersection of three light columns that
-seem to streach out to infinity.  Another ribbon of light leads to the west
-but appears to fade away.
+It appears that all around you is empty space.  There is no sky or ground, only a darkness.  All objects that you see are illuminated from all sides, as if the light source is coming from all directions.  There are no shadows. You are standing on what appears to be the intersection of two ribbons of light.  A ribbon of light extends to the north to an open doorway in a stone wall that seems to hang in space.  To the east a ribbon of light leads to a golden disk that seems to hang in space.  It appears as if there is a figure of some sort on the disk, but it is too far away to be sure.  To the south the ribbon of light leads to the intersection of three light columns that seem to streach out to infinity.  Another ribbon of light leads to the west but appears to fade away.
      There are light ribbons here
 
 > north
 [ Entrance Chamber: Domain of Ta                       Score: 255  Moves: 84 ]
 You walk along the ribbon to the NORTH.  You stay in the middle away from the edge as you aren't sure what would happen if you strayed off the ribbon.
 
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about ten feet from the floor.  There is a blue chrysocolla door
-to the north, which is closed.  There is also an open doorway to the south.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a blue chrysocolla door to the north, which is closed.  There is also an open doorway to the south.
      There is a door made of polished blue chrysocolla in the wall.
 
 > push door
@@ -822,20 +689,12 @@ The stone chamber that you are in is much like the other chambers that you have 
 
 > north
 [ Standing by the South Door                           Score: 255  Moves: 86 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by an open door to the
-south of you.  To the north is a raised platform in the middle of the
-chamber.  there are three other doors to the chamber which are all closed
-at this time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door to the south of you.  To the north is a raised platform in the middle of the chamber.  there are three other doors to the chamber which are all closed at this time.
      There is a door made of polished blue chrysocolla in the wall.
 
 > northeast
 [ Standing by the East Door                            Score: 255  Moves: 87 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by a closed door to the
-east of you.  To the west is a raised platform in the middle of the chamber.
-There are three other doors to the chamber which are all closed at this
-time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by a closed door to the east of you.  To the west is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
      There is a door made of polished yellow jasper in the wall.
 
 > la
@@ -846,24 +705,14 @@ You are in an eight walled chamber with a high vaulted ceiling.  The walls of th
 
 > east
 [ Entrance Chamber: Domain of La                       Score: 265  Moves: 89 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about 10 feet from the floor.  There is a door made of yellow
-jasper to the west, which is open.  There is also an open doorway to
-the east.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about 10 feet from the floor.  There is a door made of yellow jasper to the west, which is open.  There is also an open doorway to the east.
      There is a door made of polished yellow jasper in the wall.
 
 > east
 [ Domain of La                                         Score: 265  Moves: 90 ]
 You walk through the doorway and out under an open sky.  Continuing east a short distance you stop at the top of a low bluff next to a cypress tree. An eagle is circling high in the air.  You pause near the tree to watch the eagle as it begins to descend.  Moments later he lands in the tree and looks right at you.
 
-  You are standing on a low bluff just above a long sandy beach.  As well
-as the low coastal shrubery and grass, there are scattered cypress trees
-along the bluff.  Behind you to the west is a stone wall with an open
-doorway in it.  The beach stretches as far as you can see to the north and
-south.  To the east is a great sea and the horizon.  You imagine that one
-could see beautiful sunrises from this bluff.
+You are standing on a low bluff just above a long sandy beach.  As well as the low coastal shrubery and grass, there are scattered cypress trees along the bluff.  Behind you to the west is a stone wall with an open doorway in it.  The beach stretches as far as you can see to the north and south.  To the east is a great sea and the horizon.  You imagine that one could see beautiful sunrises from this bluff.
      There is a wind sculptured cypress tree next to you on the bluff.
      There is a great sea here, stretching to the east as far as one can see.
      There is a magnificent eagle here.
@@ -886,14 +735,7 @@ scorpio
 [ Under Water: In the Sea                              Score: 295  Moves: 92 ]
 Resolutely, you wade out into the sea; the gentle breakers rolling by you a bit higher each time.  Involuntarily you take a deep breath just before your head goes under water.  With a few more steps you are completely submerged, and to your surprise you find no need to breathe.  Enjoying this new experience, you continue to walk deeper into the water.  The water is increadibly clear and your visibility must be at least a couple hundred feet.
 
-  You are on the sea floor in about twenty feet of water.  Surprisingly you
-are quite comfortable: for some unknown reason you have no need to breathe.
-You find that you may either walk along the floor of the sea or you may swim
-along to your objective.  The beach is to the west.  Directly in front of
-you is a coral reef.  There are beautiful tropical fish swimming all around
-you.  What a fascinating place.  You could stay here for hours exploring.
-You suddenly remember that you have a goal to accomplish and begin to look
-around.
+You are on the sea floor in about twenty feet of water.  Surprisingly you are quite comfortable: for some unknown reason you have no need to breathe. You find that you may either walk along the floor of the sea or you may swim along to your objective.  The beach is to the west.  Directly in front of you is a coral reef.  There are beautiful tropical fish swimming all around you.  What a fascinating place.  You could stay here for hours exploring. You suddenly remember that you have a goal to accomplish and begin to look around.
      There is a shallow grotto in the side of the coral reef here.
         There is a yellow crystal sphere here. (in the grotto)
      There is a spunky crab busily running around the sea floor here.
@@ -906,22 +748,13 @@ You pick up the yellow sphere.
 [ Domain of La                                         Score: 295  Moves: 94 ]
 Thoroughly enjoying yourself, you begin to walk up the gentle sandy incline to the beach.  The colorful tropical fish swim along next to you and don't seem to mind your company at all.  Soon, your head breaks out of the water and suddenly you find you need to breath again.  For fun you catch a ride on a wave and body surf it in until you are in six inches of water. You then walk on up to the top of the bluff, completely refreshed.
 
-  You are standing on a low bluff just above a long sandy beach.  As well
-as the low coastal shrubery and grass, there are scattered cypress trees
-along the bluff.  Behind you to the west is a stone wall with an open
-doorway in it.  The beach stretches as far as you can see to the north and
-south.  To the east is a great sea and the horizon.  You imagine that one
-could see beautiful sunrises from this bluff.
+You are standing on a low bluff just above a long sandy beach.  As well as the low coastal shrubery and grass, there are scattered cypress trees along the bluff.  Behind you to the west is a stone wall with an open doorway in it.  The beach stretches as far as you can see to the north and south.  To the east is a great sea and the horizon.  You imagine that one could see beautiful sunrises from this bluff.
      There is a wind sculptured cypress tree next to you on the bluff.
      There is a great sea here, stretching to the east as far as one can see.
 
 > west
 [ Entrance Chamber: Domain of La                       Score: 295  Moves: 95 ]
-  The stone chamber that you are in is much like the other chambers that you
-have seen, except that it is well lighted and having your flashlight on is
-unnecessary.  It is square; about fifteen feet from side to side and the
-ceiling is about ten feet from the floor.  There is a yellow jasper door
-to the west, which is closed.  There is also an open doorway to the east.
+The stone chamber that you are in is much like the other chambers that you have seen, except that it is well lighted and having your flashlight on is unnecessary.  It is square; about fifteen feet from side to side and the ceiling is about ten feet from the floor.  There is a yellow jasper door to the west, which is closed.  There is also an open doorway to the east.
      There is a door made of polished yellow jasper in the wall.
 
 > push door
@@ -932,22 +765,12 @@ The stone chamber that you are in is much like the other chambers that you have 
 
 > west
 [ Standing by the East Door                            Score: 295  Moves: 97 ]
-  You are in an eight walled chamber with a high vaulted ceiling.  The
-walls of the chamber are stone.  You are standing by an open door to the
-east of you.  To the west is a raised platform in the middle of the chamber.
-There are three other doors to the chamber which are all closed at this
-time.
+You are in an eight walled chamber with a high vaulted ceiling.  The walls of the chamber are stone.  You are standing by an open door to the east of you.  To the west is a raised platform in the middle of the chamber. There are three other doors to the chamber which are all closed at this time.
      There is a door made of polished yellow jasper in the wall.
 
 > west
 [ Lower Level Central Chamber                          Score: 295  Moves: 98 ]
-  You are in the middle of an eight walled chamber with a high vaulted
-ceiling.  The walls are of stone: the workmanship, like that in the rest of
-the pyramid, is exceptional.  There are four stone doors that appear to
-exit the room: one to the north, one to the south, one to the east and one
-to the west.  The doors are all closed at this time.  There is a circular
-hole in the ceiling of the room that apears to be the same diameter as the
-circular platform situated directly below it on the floor of the chamber.
+You are in the middle of an eight walled chamber with a high vaulted ceiling.  The walls are of stone: the workmanship, like that in the rest of the pyramid, is exceptional.  There are four stone doors that appear to exit the room: one to the north, one to the south, one to the east and one to the west.  The doors are all closed at this time.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform situated directly below it on the floor of the chamber.
      There is a circular platform in the center of the chamber.
         There is a circular recess here. (in the platform)
         There is a square recess here. (in the platform)
@@ -970,15 +793,12 @@ the recess)
 
 > north
 [ Short North-South Passage                           Score: 280  Moves: 101 ]
-  You are in a short passage that runs in a north-south direction.
-Running along each wall you see a narrow band of carvings.
+You are in a short passage that runs in a north-south direction. Running along each wall you see a narrow band of carvings.
      There is a narrow band of carvings on both walls of the passage.
 
 > north
 [ Chamber with the Large Gem                          Score: 295  Moves: 102 ]
-    You are in a square chamber about twenty feet across.  The walls of the
-chamber are of stone and are featureless.  There are three exits from the
-room: west, south, and east.  They all seem to open into passages.
+You are in a square chamber about twenty feet across.  The walls of the chamber are of stone and are featureless.  There are three exits from the room: west, south, and east.  They all seem to open into passages.
      There is a pedestal standing in the center of the chamber.
      There is a very large green gem here. (on the pedestal)
 
@@ -988,8 +808,7 @@ You pick up the large emerald.
 
 > south
 [ Short North-South Passage                           Score: 295  Moves: 104 ]
-  You are in a short passage that runs in a north-south direction.
-Running along each wall you see a narrow band of carvings.
+You are in a short passage that runs in a north-south direction. Running along each wall you see a narrow band of carvings.
      There is a narrow band of carvings on both walls of the passage.
 
 > south
@@ -1042,10 +861,7 @@ You look around the chamber once again, as if for reassurance that the pyramid i
 
 The room is lighted by a uniform glow that casts no shadows as your flashlight does: its source you cannot discern.
 
-  The top of the stone column upon which you are seated feels solid and
-cool to your touch.  The walls and dome shaped ceiling are of stone: like
-all the other chambers in the pyramid except those which appeared not to be
-in the pyramid at all.
+The top of the stone column upon which you are seated feels solid and cool to your touch.  The walls and dome shaped ceiling are of stone: like all the other chambers in the pyramid except those which appeared not to be in the pyramid at all.
      There is a circular platform in the center of the chamber.
         There is a circular recess here. (in the platform)
            There is a stone circle here that is about 6 inches in diameter. (in

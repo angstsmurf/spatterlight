@@ -54,8 +54,7 @@ You pick up the shiny gun.
 
 > n
 [ INSIDE SHACK                                            Score: 0  Moves: 5 ]
-The one room shack is small and uncomfortable.
-There is a trap door leading downwards.
+The one room shack is small and uncomfortable. There is a trap door leading downwards.
    You see an iron horseshoe.
 
 > get horseshoe
@@ -82,8 +81,7 @@ You see three tunnels leading North, South, and West.
 
 > s
 [ TORTURE CHAMBER                                       Score: 10  Moves: 11 ]
-The torture chamber is filled with dead bodies.
-The exit is to the North.
+The torture chamber is filled with dead bodies. The exit is to the North.
    You see an old flask of whiskey.
    You see a messed up crazy beast.
 
@@ -98,8 +96,7 @@ You see three tunnels leading North, South, and West.
 > w
 [ LABORATORY                                            Score: 10  Moves: 14 ]
 You are in a fairly big lab.
-Exits are North, South, and East.
-There are a bunch of contraptions on a table.
+Exits are North, South, and East. There are a bunch of contraptions on a table.
    You see a crowbar.
 
 > get crowbar
@@ -108,8 +105,7 @@ You pick up the steel crowbar.
 
 > n
 [ WALK IN CLOSET                                        Score: 15  Moves: 16 ]
-You are in a large sized walk in closet.
-The exit is to the South.
+You are in a large sized walk in closet. The exit is to the South.
    You see a flashlight up on the top shelf.
 
 > get flashlight
@@ -133,8 +129,7 @@ It is dark. You can't see anything.
 
 > w
 [ INDOOR FOREST                                         Score: 15  Moves: 21 ]
-This is the most unusual room you have ever seen.
-There is are exits to the West and East.
+This is the most unusual room you have ever seen. There is are exits to the West and East.
    On one of the trees you see a piece of paper.
 
 > get paper
@@ -143,8 +138,7 @@ You can't pick the paper up.
 
 > w
 [ STUDY                                                 Score: 15  Moves: 23 ]
-You notice a desk in the corner of the study.
-The exit is to the East.
+You notice a desk in the corner of the study. The exit is to the East.
    You see a jar full of salt.
 
 > get salt
@@ -194,8 +188,7 @@ You see the sewage pipe that you came out of, above you. You can't reach it beca
 
 > n
 [ FRONT HALL                                            Score: 25  Moves: 33 ]
-The front hall is spacious and fancy looking.
-Exits are to the South, East, West.
+The front hall is spacious and fancy looking. Exits are to the South, East, West.
    You see a big butler coming towards you.
 
 > attack butler with dirt
@@ -204,14 +197,12 @@ You kill the butler; he vanishes in a cloud of red smoke.
 
 > e
 [ MAID'S QUARTERS                                       Score: 30  Moves: 35 ]
-This room has the appearance of regular servant's quarters.
-The exit is to the West.
+This room has the appearance of regular servant's quarters. The exit is to the West.
    The maid tells you that your creator is being held on the second floor.
 
 > w
 [ FRONT HALL                                            Score: 30  Moves: 36 ]
-The front hall is spacious and fancy looking.
-Exits are to the South, East, West.
+The front hall is spacious and fancy looking. Exits are to the South, East, West.
    You see brown dirt.
 
 > w
@@ -221,8 +212,7 @@ which are to the North and East.
 
 > n
 [ DINING ROOM                                           Score: 30  Moves: 38 ]
-There are exits to the South, North, and East.
-There is a big table in the middle of the room.
+There are exits to the South, North, and East. There is a big table in the middle of the room.
    You see a cup of juice.
 
 > get juice
@@ -231,8 +221,7 @@ You pick up the fruit juice.
 
 > e
 [ KITCHEN                                               Score: 35  Moves: 40 ]
-The kitchen is full of cooking utensils.
-The exits are to the West and North.
+The kitchen is full of cooking utensils. The exits are to the West and North.
    You see a pan.
 
 > get pan
@@ -245,8 +234,7 @@ There are exits to the South, North, and East. There is a big table in the middl
 
 > n
 [ ART GALLERY                                           Score: 35  Moves: 43 ]
-You see many oddly attractive paintings on the walls.
-Exits are to the North and South.
+You see many oddly attractive paintings on the walls. Exits are to the North and South.
    You see an insane artist running towards you.
 
 > attack artist with pan

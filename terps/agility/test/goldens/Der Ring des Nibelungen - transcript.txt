@@ -29,9 +29,7 @@ You are standing in a wide clearing in a dense forest, wondering how you got her
 
 > s
 [ Forest Path                                             Score: 0  Moves: 1 ]
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
    There are some small rocks here, lying around the clearing.
    There is a crazed Opera Guild Volunteer here.
@@ -62,9 +60,7 @@ You pick up the special coupon.
 
 > w
 [ Back Porch                                             Score: 10  Moves: 7 ]
-You're in a small stone cubicle, about the size of your average
-shower stall. To the east, there is an exit, through a thick
-stand of trees.
+You're in a small stone cubicle, about the size of your average shower stall. To the east, there is an exit, through a thick stand of trees.
    There is a large skeleton key here. ( hanging on the perch )
    There is a cockatoo perched here, smiling.
 
@@ -74,9 +70,7 @@ You pick up the skeleton key.
 
 > e
 [ Forest Path                                            Score: 10  Moves: 9 ]
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
 
 > s
@@ -85,10 +79,7 @@ The terrain is getting rocky; as evidence, you're now standing on a wide shelf o
 
 > se
 [ Rock Shelf                                            Score: 10  Moves: 11 ]
-You emerge onto a small, nearly round shelf of rock; on all sides
-except the north, it drops down to the river, far below. The exit
-is to the northeast, back up the path. "What a view!" you think,
-nearly falling off the edge like a damn fool.
+You emerge onto a small, nearly round shelf of rock; on all sides except the north, it drops down to the river, far below. The exit is to the northeast, back up the path. "What a view!" you think, nearly falling off the edge like a damn fool.
    In the north face, you can see an iron door.
 
 > unlock door with key
@@ -112,9 +103,7 @@ The terrain is getting rocky; as evidence, you're now standing on a wide shelf o
 
 > n
 [ Forest Path                                           Score: 10  Moves: 16 ]
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
 
 > n
@@ -131,18 +120,13 @@ It is dark. You can't see anything.
 
 > n
 [ Mimas' Cave                                           Score: 10  Moves: 20 ]
-This is a vast cave, the roof lost in shadow. Water drips down
-the side, and a natural spring rises from the floor near the
-center of the room. Metalwork, some half-finished, clutters the
-floor. There appears to be an opening in the eastern wall, and a
-tunnel in the southern wall from which you entered.
+This is a vast cave, the roof lost in shadow. Water drips down the side, and a natural spring rises from the floor near the center of the room. Metalwork, some half-finished, clutters the floor. There appears to be an opening in the eastern wall, and a tunnel in the southern wall from which you entered.
    There is a forge here, with a fire burning inside.
    Mimas the dwarf is here, cursing.
 
 > e
 [ Storage Area                                          Score: 10  Moves: 21 ]
-This is a small pocket off of the main cave, packed with junk,
-dwarf-style.
+This is a small pocket off of the main cave, packed with junk, dwarf-style.
    There is a wooden box here.
    An old, rusted railroad spike lies here.
    An iron horseshoe is here. ( hanging on the wall )
@@ -159,11 +143,7 @@ You pick up the metal pieces.
 
 > w
 [ Mimas' Cave                                           Score: 10  Moves: 24 ]
-This is a vast cave, the roof lost in shadow. Water drips down
-the side, and a natural spring rises from the floor near the
-center of the room. Metalwork, some half-finished, clutters the
-floor. There appears to be an opening in the eastern wall, and a
-tunnel in the southern wall from which you entered.
+This is a vast cave, the roof lost in shadow. Water drips down the side, and a natural spring rises from the floor near the center of the room. Metalwork, some half-finished, clutters the floor. There appears to be an opening in the eastern wall, and a tunnel in the southern wall from which you entered.
    There is a forge here, with a fire burning inside.
    Mimas the dwarf is here, cursing.
 
@@ -210,9 +190,7 @@ You are standing in a wide clearing in a dense forest, wondering how you got her
 
 > s
 [ Forest Path                                           Score: 35  Moves: 33 ]
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
 
 > s
@@ -240,8 +218,7 @@ As you drink the blood, the tingling sensation disappears. Then it occurs to you
 
 > n
 [ Hidden Room                                           Score: 70  Moves: 38 ]
-It looks like the dwarves missed this place, in their frantic
-grab at Fafner's treasure. Lucky you.
+It looks like the dwarves missed this place, in their frantic grab at Fafner's treasure. Lucky you.
    There is a magic helmet here.
 
 > get helmet
@@ -267,16 +244,12 @@ Gradually, their speech fades in the distance.
 [Press any key...]
 
 [ Forest Path                                           Score: 70  Moves: 42 ]
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
 
 > w
 [ Back Porch                                            Score: 70  Moves: 43 ]
-You're in a small stone cubicle, about the size of your average
-shower stall. To the east, there is an exit, through a thick
-stand of trees.
+You're in a small stone cubicle, about the size of your average shower stall. To the east, there is an exit, through a thick stand of trees.
    There is a cockatoo perched here, smiling.
 
 > down
@@ -291,23 +264,14 @@ You're standing in a large stone hall with a high (for dwarves) ceiling, and row
 
 > s
 [ Dwarf Throne Room, South End                          Score: 95  Moves: 46 ]
-This is the south end of a long stone hallway. Before you stands
-a throne, or what you expect must be a throne in dwarf scale.
-A few torches glow dimly on the wall. Faintly, so faint that it's
-more of a feeling than a sensory preception, you hear a ringing
-sound. Doesn't seem to be anything interesting here --- might as
-well leave.
+This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale. A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
    A dwarf-king's empty throne is here.
 
 > push throne
 [ Sweat Shop                                           Score: 105  Moves: 47 ]
 As you tip back the throne, a stone trap door is revealed. Gripping the iron ring, you pull --- and it opens! Hot damn! You hear the sound of hammers, far below. Casting common sense to the seven winds, you descend the precipitous iron spiral staircase with its classic Victorian railing (dwarf kings are nothing if not stylish), and emerge onto a vast work floor.
 
-This is a huge room with hundreds of forges and anvils, with a
-matching number of dwarves chained to them. It's really quite
-loud. Near the center of the room is a little three-walled work
-area, containing a few nice looking office pieces. The iron
-staircase, leading back up to the throne room, is the only exit.
+This is a huge room with hundreds of forges and anvils, with a matching number of dwarves chained to them. It's really quite loud. Near the center of the room is a little three-walled work area, containing a few nice looking office pieces. The iron staircase, leading back up to the throne room, is the only exit.
    There's an albino chimpanzee here, gnashing his little teeth.
 
 > open matchbox
@@ -324,9 +288,7 @@ As you strike the match, it bursts into flames, crackling in a lively and reassu
 [ Sweat Shop                                           Score: 130  Moves: 50 ]
 As the program bursts into flames, you can see the poor chimp's eyes literally burn with pain. Screaming, he scrambles blindly away, finally reaching a tiny exit hole, and disappears. The dwarves, unmoved, continue their work.
 
-This is a huge room with hundreds of forges, anvils, and poor
-little slave dwarves chained to them. An iron-railed staircase
-leads upwards, to the throne room.
+This is a huge room with hundreds of forges, anvils, and poor little slave dwarves chained to them. An iron-railed staircase leads upwards, to the throne room.
    There's a really nice rolltop desk here.
    You see a tiny red button. ( on the desk )
    You see a tiny green button. ( on the desk )
@@ -363,12 +325,7 @@ You pick up the letter opener.
 
 > u
 [ Dwarf Throne Room, South End                         Score: 230  Moves: 56 ]
-This is the south end of a long stone hallway. Before you stands
-a throne, or what you expect must be a throne in dwarf scale.
-A few torches glow dimly on the wall. Faintly, so faint that it's
-more of a feeling than a sensory preception, you hear a ringing
-sound. Doesn't seem to be anything interesting here --- might as
-well leave.
+This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale. A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
    A dwarf-king's empty throne is here.
 
 > n
@@ -383,9 +340,7 @@ You appear to be in a cavern underground, equipped as a large, if simple, living
 [ Forest Path                                          Score: 230  Moves: 59 ]
 You hear a "whoosh" (or some such sound), and your friend the cockatoo appears. Frankly, not even the computer can explain what happens then, except to say that ....
 
-You stand in a tiny clearing of sorts in a dense forest; tall
-trees all but block the sunlight. The path goes north and south;
-from the west, you hear something rustling.
+You stand in a tiny clearing of sorts in a dense forest; tall trees all but block the sunlight. The path goes north and south; from the west, you hear something rustling.
    There is a red canvas bag here, nailed to a tree.
 
 > n
@@ -469,11 +424,7 @@ You stand near the top of a massive mountain in a deep bowl formed by surroundin
 
 > u
 [ Entryway                                             Score: 315  Moves: 72 ]
-You arrive at a small, flat rock, precariously perched on the
-mountaintop and surrounded by an iron railing. Directly in front
-of you is a glass door, which occasionally reflects the
-intermittent sunlight bleeding through the dark, swift clouds.
-Through the glass door, you see a simple hallway.
+You arrive at a small, flat rock, precariously perched on the mountaintop and surrounded by an iron railing. Directly in front of you is a glass door, which occasionally reflects the intermittent sunlight bleeding through the dark, swift clouds. Through the glass door, you see a simple hallway.
    There is a carven wooden sign over the door.
    Brunnhilde, the maiden warrior goddess, follows you.
    There's an usher here, looking calm and controlled.

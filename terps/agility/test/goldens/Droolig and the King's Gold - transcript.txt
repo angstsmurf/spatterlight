@@ -299,7 +299,8 @@ The hut is a small wooden affair. In disrepair, but has the look of onw which is
 [ Inside Hut                                             Score: 0  Moves: 49 ]
 Upon entering the hut you notice an awful stench, the place is covered in rubbish and all manner of dirty plates and pans.
 
-The evil Droolig the Dwarf is staring at you The droolig seems to be getting angrier.
+   The evil Droolig the Dwarf is staring at you
+The droolig seems to be getting angrier.
 
 > kill droolig with sword
 [ Inside Hut                                             Score: 0  Moves: 50 ]

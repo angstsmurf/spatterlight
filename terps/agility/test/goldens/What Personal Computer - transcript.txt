@@ -27,9 +27,7 @@ Ah, the joys of computer journalism.  Jet-setting around the world, huge amounts
 r
 
 [ Study                                                  Score: 10  Moves: 0 ]
-You are in your study.  Everywhere piles of papers and
-programs fill the floor.  Somewhere among all the chaos is
-your desk.  The hallway lies to the South.
+You are in your study.  Everywhere piles of papers and programs fill the floor.  Somewhere among all the chaos is your desk.  The hallway lies to the South.
    There is a letter from your bank ( on the desk )
    There is a press release ( on the desk )
    There is a grey telephone ( on the desk )
@@ -60,10 +58,7 @@ You pick up the press release.
 
 > s
 [ Hallway                                                Score: 10  Moves: 4 ]
-This is the hallway of your flat.  The carpet needs cleaning
-but apart from that you notice nothing of interest.  The
-hall continues to the East, your study is to the North and
-the bedroom lies to the South.
+This is the hallway of your flat.  The carpet needs cleaning but apart from that you notice nothing of interest.  The hall continues to the East, your study is to the North and the bedroom lies to the South.
    there is a shoe for your right foot here
 
 > get shoe
@@ -74,10 +69,7 @@ You pick up the right shoe.
 [ Bedroom                                                Score: 10  Moves: 6 ]
 The phone is ringing.
 
-As you step into the bedroom the chaos almost overcomes you.
-Nothing strange in that.  Tidiness is for wimps... or at least
-people with time to attend to everyday tasks.  The only exit is
-a door to the hallway in the North.
+As you step into the bedroom the chaos almost overcomes you. Nothing strange in that.  Tidiness is for wimps... or at least people with time to attend to everyday tasks.  The only exit is a door to the hallway in the North.
    You can see your bed
    You can see your blue jacket here ( on the bed )
 
@@ -115,9 +107,7 @@ This is the hallway of your flat.  The carpet needs cleaning but apart from that
 [ Study                                                 Score: 20  Moves: 12 ]
 The phone is ringing.
 
-You are in your study.  Everywhere piles of papers and
-programs fill the floor.  Somewhere among all the chaos is
-your desk.  The hallway lies to the South.
+You are in your study.  Everywhere piles of papers and programs fill the floor.  Somewhere among all the chaos is your desk.  The hallway lies to the South.
    There is a grey telephone ( on the desk )
    There is a Desktop PC ( on the desk )
 
@@ -133,11 +123,7 @@ This is the hallway of your flat.  The carpet needs cleaning but apart from that
 
 > e
 [ Hallway                                               Score: 30  Moves: 15 ]
-The carpet doesn't get any cleaner at this end of the hall.
-The front door is to the East.  Next to it is a small shelf.
-The hallway continues West while the front door of the flat is
-to the East.  There's a door to your kitchen to the South and
-the bathroom is to the North.
+The carpet doesn't get any cleaner at this end of the hall. The front door is to the East.  Next to it is a small shelf. The hallway continues West while the front door of the flat is to the East.  There's a door to your kitchen to the South and the bathroom is to the North.
    Here is a house key for your front door ( on the shelf )
 
 > get key
@@ -146,10 +132,7 @@ You pick up the house key.
 
 > s
 [ Kitchen                                               Score: 30  Moves: 17 ]
-Piles of greasy plates. rotting bread by the toaster,
-takeaway containers in the bin... Ah, yes, this must be the
-kitchen!  The only way out of this health hazard is the door
-to the North.
+Piles of greasy plates. rotting bread by the toaster, takeaway containers in the bin... Ah, yes, this must be the kitchen!  The only way out of this health hazard is the door to the North.
    There is a kitchen stepladder
 
 > get stepladder
@@ -170,10 +153,7 @@ You drop the stepladder.
 
 > u
 [ Bathroom Ceiling                                      Score: 40  Moves: 22 ]
-Up here near the ceiling the disrepair becomes more obvious.  Mildew
-is growing around the edges of the polystyrene tiles and there's a
-nasty looking loose wire in the light socket.  You rock slightly on
-the ladder... better act fast.
+Up here near the ceiling the disrepair becomes more obvious.  Mildew is growing around the edges of the polystyrene tiles and there's a nasty looking loose wire in the light socket.  You rock slightly on the ladder... better act fast.
    There is a ceiling tile ( hanging from the ceil)
 
 > pull tile
@@ -188,19 +168,12 @@ As you pull the tile the ladder rocks and the tile cracks but the glue still hol
 [ Bathroom                                              Score: 40  Moves: 25 ]
 The ladder teeters dangerously.  Like everything else in the flat it's falling to bits.  With a terrible crack it deposits you to the floor.  Luckily you suffer only minor bruises and pick yourself up.
 
-The green tiles and matching basin, tub and toilet indicate
-that the bathroom was decorated during your avocado phase.  And
-the dripping tap, peeling paper and sagging ceiling tiles remind
-you why you gave up d.i.y.!  To the South lies the hallway while
-the stepladder allows you to go Up.
+The green tiles and matching basin, tub and toilet indicate that the bathroom was decorated during your avocado phase.  And the dripping tap, peeling paper and sagging ceiling tiles remind you why you gave up d.i.y.!  To the South lies the hallway while the stepladder allows you to go Up.
    There is a kitchen stepladder
 
 > u
 [ Bathroom Ceiling                                      Score: 40  Moves: 26 ]
-Up here near the ceiling the disrepair becomes more obvious.  Mildew
-is growing around the edges of the polystyrene tiles and there's a
-nasty looking loose wire in the light socket.  You rock slightly on
-the ladder... better act fast.
+Up here near the ceiling the disrepair becomes more obvious.  Mildew is growing around the edges of the polystyrene tiles and there's a nasty looking loose wire in the light socket.  You rock slightly on the ladder... better act fast.
    There is a ceiling tile ( hanging from the ceil)
 
 > pull tile
@@ -209,11 +182,7 @@ The tile breaks away into two six inch square pieces which you get.
 
 > d
 [ Bathroom                                              Score: 50  Moves: 28 ]
-The green tiles and matching basin, tub and toilet indicate
-that the bathroom was decorated during your avocado phase.  And
-the dripping tap, peeling paper and sagging ceiling tiles remind
-you why you gave up d.i.y.!  To the South lies the hallway while
-the stepladder allows you to go Up.
+The green tiles and matching basin, tub and toilet indicate that the bathroom was decorated during your avocado phase.  And the dripping tap, peeling paper and sagging ceiling tiles remind you why you gave up d.i.y.!  To the South lies the hallway while the stepladder allows you to go Up.
    There is a kitchen stepladder
 
 > s
@@ -222,10 +191,7 @@ The carpet doesn't get any cleaner at this end of the hall. The front door is to
 
 > e
 [ Garden                                                Score: 50  Moves: 30 ]
-A discarded crisp packet appears to grow from the twisted and
-sooty stem of a rose bush.  Such are the joys of living on a main
-road.  You can continue onto the street in the East or return to
-your front door to the West.
+A discarded crisp packet appears to grow from the twisted and sooty stem of a rose bush.  Such are the joys of living on a main road.  You can continue onto the street in the East or return to your front door to the West.
    There is a privet hedge separating the garden from the street
 
 > examine hedge
@@ -242,10 +208,7 @@ How you've come to love this patch of pavement outside your door.  A good thing 
 
 > e
 [ Roadway                                               Score: 60  Moves: 34 ]
-This is the space where you'd expect to find your car.
-Unfortunately you had to sell it last month to pay
-your tax bill (see, we said times were hard!).  A harsh wind
-blows litter along the gutter.  The pavement is to the West.
+This is the space where you'd expect to find your car. Unfortunately you had to sell it last month to pay your tax bill (see, we said times were hard!).  A harsh wind blows litter along the gutter.  The pavement is to the West.
    There is a key for a sardine can ( in the gutter )
 
 > get sardine key
@@ -266,12 +229,7 @@ You sometimes wonder how a suburban high street can contain so many pointless sh
 
 > w
 [ Bank Lobby                                            Score: 60  Moves: 39 ]
-The lobby of the bank is quiet and dimly lit.  A large display of
-posters and leaflets explains how keen its caring manager is to lend
-you thousands of pounds at only ten percent above the normal
-interest rate... that is if you already have several thousand pounds
-doing nothing in one of his accounts.  You, needless to say, do not!
-To the West are the cashiers while the High Street lies to the East.
+The lobby of the bank is quiet and dimly lit.  A large display of posters and leaflets explains how keen its caring manager is to lend you thousands of pounds at only ten percent above the normal interest rate... that is if you already have several thousand pounds doing nothing in one of his accounts.  You, needless to say, do not! To the West are the cashiers while the High Street lies to the East.
    There is a leaflet about bank services here ( on the display )
 
 > get leaflet
@@ -280,9 +238,7 @@ You pick up the bank leaflet.
 
 > w
 [ Bank Cashiers                                         Score: 60  Moves: 41 ]
-Tough glass windows separate you from the cashiers.  Considering
-how much you're paying in interest every month it's probably to
-stop them robbing you of more.  The lobby and exit are to the East.
+Tough glass windows separate you from the cashiers.  Considering how much you're paying in interest every month it's probably to stop them robbing you of more.  The lobby and exit are to the East.
    There is a pen here ( on a chain )
    There is a bank cashier
 
@@ -300,24 +256,14 @@ You sometimes wonder how a suburban high street can contain so many pointless sh
 
 > s
 [ High Street                                           Score: 70  Moves: 45 ]
-The High Street becomes slightly run down at this end of town.
-The odd wino mumbles to himself as he passes by.  Just another
-example of a caring society re-integrating its mentally ill into
-the community!  The posher end of the High Street is to the North
-while to the South the shops come to an end.  To the West is a
-betting office.
+The High Street becomes slightly run down at this end of town. The odd wino mumbles to himself as he passes by.  Just another example of a caring society re-integrating its mentally ill into the community!  The posher end of the High Street is to the North while to the South the shops come to an end.  To the West is a betting office.
    An aged beggar shuffles along beside you
 
 > w
 [ Betting Office                                        Score: 70  Moves: 46 ]
 The beggar pleads: "Could you help us out with twenty pence?"
 
-Once your eyes penetrate the smoke you recognise the luxurious
-surroundings of the bookies.  Cigarette ends are ground into
-the carpet among discarded betting slips. Banks of televisions
-relay the odds to the waiting punters.  The walls are lined with
-racing papers.  To the West is the counter while the door to the
-High Street lies to the East.
+Once your eyes penetrate the smoke you recognise the luxurious surroundings of the bookies.  Cigarette ends are ground into the carpet among discarded betting slips. Banks of televisions relay the odds to the waiting punters.  The walls are lined with racing papers.  To the West is the counter while the door to the High Street lies to the East.
    There is a racing paper stapled to the wall
    There is a shabby looking punter here
    An aged beggar shuffles along beside you
@@ -326,10 +272,7 @@ High Street lies to the East.
 [ Betting Office                                        Score: 70  Moves: 47 ]
 The beggar pleads: "Could you help us out with twenty pence?"
 
-The air is slightly clearer by the counter of the betting office.
-A bored looking clerk is reading another searing example of
-investigative journalism in that uncompromising publication Hello!
-The rest of the shop and the exit lie to the East.
+The air is slightly clearer by the counter of the betting office. A bored looking clerk is reading another searing example of investigative journalism in that uncompromising publication Hello! The rest of the shop and the exit lie to the East.
    There is a betting slip ( on the counter )
    There is a betting office clerk here
    An aged beggar shuffles along beside you
@@ -367,12 +310,7 @@ First, outsider Getalonglad at 3/1. Second, the favourite, Serendipity at 2/1 on
 [ Betting Office                                        Score: 80  Moves: 52 ]
 The beggar speaks: "Have you got any change?" The beggar pleads: "Could you help us out with twenty pence?"
 
-Once your eyes penetrate the smoke you recognise the luxurious
-surroundings of the bookies.  Cigarette ends are ground into
-the carpet among discarded betting slips. Banks of televisions
-relay the odds to the waiting punters.  The walls are lined with
-racing papers.  To the West is the counter while the door to the
-High Street lies to the East.
+Once your eyes penetrate the smoke you recognise the luxurious surroundings of the bookies.  Cigarette ends are ground into the carpet among discarded betting slips. Banks of televisions relay the odds to the waiting punters.  The walls are lined with racing papers.  To the West is the counter while the door to the High Street lies to the East.
    There is a racing paper stapled to the wall
    There is a shabby looking punter here
    An aged beggar shuffles along beside you
@@ -381,12 +319,7 @@ High Street lies to the East.
 [ High Street                                           Score: 80  Moves: 53 ]
 The beggar speaks: "Have you got any change?" The beggar speaks: "Have you got any change?"
 
-The High Street becomes slightly run down at this end of town.
-The odd wino mumbles to himself as he passes by.  Just another
-example of a caring society re-integrating its mentally ill into
-the community!  The posher end of the High Street is to the North
-while to the South the shops come to an end.  To the West is a
-betting office.
+The High Street becomes slightly run down at this end of town. The odd wino mumbles to himself as he passes by.  Just another example of a caring society re-integrating its mentally ill into the community!  The posher end of the High Street is to the North while to the South the shops come to an end.  To the West is a betting office.
    An aged beggar shuffles along beside you
 
 > give money to beggar
@@ -402,12 +335,7 @@ The last few shops of the High Street dwindle away to be replaced by Victorian h
 
 > w
 [ Tube Ticket Hall                                      Score: 90  Moves: 56 ]
-The tube ticket hall was probably once a gem of art deco
-architecture but today it's just a run-down mess.  The two ticket
-windows are shut; a sign explains it's due to staff shortages.
-However a hi-tech ticket machine takes up most of the room
-beside them.  The street lies to the East and there's an
-escalator Down to the platform.
+The tube ticket hall was probably once a gem of art deco architecture but today it's just a run-down mess.  The two ticket windows are shut; a sign explains it's due to staff shortages. However a hi-tech ticket machine takes up most of the room beside them.  The street lies to the East and there's an escalator Down to the platform.
    There is a ticket machine ( on the wall )
 
 > buy ticket
@@ -420,11 +348,7 @@ You stand on the escalator for a while until you realise you don't seem to be go
 
 > d
 [ Tube Platform                                         Score: 90  Moves: 59 ]
-The long, empty platform stretches away to either side.  On one
-wall there's a chocolate machine and next to it a space where a
-rubbish bin should be fitted and a pile of litter.  Above your head
-is a dot matrix train indicator.  To the South is the track.
-An escalator leads Up to the ticket hall.
+The long, empty platform stretches away to either side.  On one wall there's a chocolate machine and next to it a space where a rubbish bin should be fitted and a pile of litter.  Above your head is a dot matrix train indicator.  To the South is the track. An escalator leads Up to the ticket hall.
    There is a sweets vending machine ( on the wall )
 
 > buy sweets
@@ -457,9 +381,7 @@ You pick up the sweet packet.
 
 > s
 [ Central Line Carriage                                Score: 100  Moves: 64 ]
-Surprisingly for this time of day the tube carriage is almost empty
-and you slump into a seat.  Above the seats opposite are a map and
-panels of advertisements.
+Surprisingly for this time of day the tube carriage is almost empty and you slump into a seat.  Above the seats opposite are a map and panels of advertisements.
    The guard's lunch box is here ( on the seat )
    There is a tube map ( above the seats )
    There are tube advertisements ( above the seats )
@@ -471,10 +393,7 @@ The guard sits in his seat as the train thunders along the tunnel. As you unfurl
 
 > open box
 [ Central Line Carriage                                Score: 100  Moves: 66 ]
-The guard sits in his seat as the train thunders along the tunnel.
-The guard sits in his seat as the train thunders along the tunnel.
-You have opened the box.
-Inside, you see the following:
+The guard sits in his seat as the train thunders along the tunnel. The guard sits in his seat as the train thunders along the tunnel. You have opened the box. Inside, you see the following:
    The guard's sandwich
 
 > get sandwich
@@ -533,8 +452,7 @@ Distant sounds of commuters echo as the endless tube station corridors wind off 
 
 > e
 [ Tube Tunnel                                          Score: 110  Moves: 78 ]
-Distant sounds of commuters echo as the endless tube station corridors
-wind off North, South, East and West.
+Distant sounds of commuters echo as the endless tube station corridors wind off North, South, East and West.
    There is a red herring here
 
 > get herring
@@ -557,10 +475,7 @@ You stand on the Northbound Platform of the Jubilee line.  At last you've reache
 [ Jubilee Line Carriage                                Score: 110  Moves: 83 ]
 The doors close and the train starts.
 
-Unlike the previous train, this one is crowded.  Bored business people
-and mother's with irritable children all pretend not to look at each
-other.  How can so many people be packed into such a small place and
-still not communicated with each other?
+Unlike the previous train, this one is crowded.  Bored business people and mother's with irritable children all pretend not to look at each other.  How can so many people be packed into such a small place and still not communicated with each other?
    There is a repulsive drunk slouched in a seat
 
 > sit
@@ -594,12 +509,7 @@ You can remember the days when there were real, life ticket collectors at tube s
 [ High Street                                          Score: 120  Moves: 89 ]
 The barrier swallows your ticket and allows you through.
 
-Unlike your own little patch of turf... err, concrete, this are of
-the capital has be prettily gentrified.  Small groups of shops and
-the odd office development are to the East while to West there's a
-convenient dead end that prevents the game designer from having to
-include the whole of the London A to Z.  To the South are the
-tube ticket barriers.
+Unlike your own little patch of turf... err, concrete, this are of the capital has be prettily gentrified.  Small groups of shops and the odd office development are to the East while to West there's a convenient dead end that prevents the game designer from having to include the whole of the London A to Z.  To the South are the tube ticket barriers.
    There is an empty dustbin ( on the pavement )
 
 > get dustbin
@@ -612,12 +522,7 @@ Now you look more carefully the gentrified High Street isn't that much better th
 
 > n
 [ Record Shop                                          Score: 120  Moves: 92 ]
-As you open the door to the trendy record shop your ears are assailed
-by what sounds like a three year old trying to put an LP onto a record
-deck... until you realise it's actually the latest in scratching.  The
-is full of CDs because vinyl and even cassettes are just too antiquated
-for today's listener.  The street lies to the South and there's a
-door behind the counter to the North.
+As you open the door to the trendy record shop your ears are assailed by what sounds like a three year old trying to put an LP onto a record deck... until you realise it's actually the latest in scratching.  The is full of CDs because vinyl and even cassettes are just too antiquated for today's listener.  The street lies to the South and there's a door behind the counter to the North.
    There are racks of trendy CDs ( on the racks )
    The trendy salesman stands behind the counter
 
@@ -625,10 +530,7 @@ door behind the counter to the North.
 [ Record Shop Store Room                               Score: 130  Moves: 93 ]
 "Excuse me," the salesman trills, "Is that a new fashion or are you dressed like a computer journalist for a bet." The trendy salesman takes one look at the dustbin you're dragging after you and having decided that it's not the latest fashion accessory says, "Of course, it's rubbish day.  There's a pile of junk for you to shift in the back room."  He waves you through to the North.
 
-The store room is full of old records and tapes by artistes nobody
-never played... such as Bad Finger, The Rubettes and Kylie and
-Jason (if only!).  Any minute you expect to run into Tony Blackburn.
-The exit is to the South.
+The store room is full of old records and tapes by artistes nobody never played... such as Bad Finger, The Rubettes and Kylie and Jason (if only!).  Any minute you expect to run into Tony Blackburn. The exit is to the South.
    There is a Supertramp tape ( in the rubbish pile )
 
 > get tape
@@ -637,12 +539,7 @@ You pick up the supertramp tape.
 
 > s
 [ Record Shop                                          Score: 130  Moves: 95 ]
-As you open the door to the trendy record shop your ears are assailed
-by what sounds like a three year old trying to put an LP onto a record
-deck... until you realise it's actually the latest in scratching.  The
-is full of CDs because vinyl and even cassettes are just too antiquated
-for today's listener.  The street lies to the South and there's a
-door behind the counter to the North.
+As you open the door to the trendy record shop your ears are assailed by what sounds like a three year old trying to put an LP onto a record deck... until you realise it's actually the latest in scratching.  The is full of CDs because vinyl and even cassettes are just too antiquated for today's listener.  The street lies to the South and there's a door behind the counter to the North.
    There are racks of trendy CDs ( on the racks )
    The trendy salesman stands behind the counter
 
@@ -658,12 +555,7 @@ You drop the dustbin.
 
 > s
 [ Antique Shop                                         Score: 130  Moves: 98 ]
-The 'Olde Curiositie' shop is so dark and dusty you think it must
-have been there since Dickens was a lad... that is until you notice
-the spray can of Instant Cobweb.  You also notice that the prices are
-slightly more than in Dicken's day; in fact they're outrageous.
-At least there appears to be nobody around to hassle you while you
-do your business or exit to the North.
+The 'Olde Curiositie' shop is so dark and dusty you think it must have been there since Dickens was a lad... that is until you notice the spray can of Instant Cobweb.  You also notice that the prices are slightly more than in Dicken's day; in fact they're outrageous. At least there appears to be nobody around to hassle you while you do your business or exit to the North.
    There is an antique compass ( in the window )
 
 > open compass
@@ -685,11 +577,7 @@ You pick up the west pearl.
 
 > n
 [ High Street                                         Score: 140  Moves: 102 ]
-Now you look more carefully the gentrified High Street isn't that much
-better than your own.  It's just that they have a Jacket Potato You Adore
-while you endure a Spud You Like.  To the North is the black and gold
-fascia of a trendy record shop while an antique shop is to your South.
-The High Street continues to East while the station is to the West.
+Now you look more carefully the gentrified High Street isn't that much better than your own.  It's just that they have a Jacket Potato You Adore while you endure a Spud You Like.  To the North is the black and gold fascia of a trendy record shop while an antique shop is to your South. The High Street continues to East while the station is to the West.
    There is an empty dustbin
 
 > e
@@ -698,12 +586,7 @@ As the High Street comes to an end there is a an office building, to the North. 
 
 > s
 [ Ben's Bargain Emporium                              Score: 140  Moves: 104 ]
-As the sign outside proclaims: 'We don't sell any old crap!'  No,
-Ben specialises in new crap.  He has Middle Aged Mutant Hero Turtle
-T-shirts.  He has Channel Number 5 ('as worn by Chunnel workers').
-He has job lots of every kind at prices just too good to resist!
-It really is an Aladdin's cave... but only if Aladdin is addicted
-to cheap Far Eastern rip-offs.  The door is to the North.
+As the sign outside proclaims: 'We don't sell any old crap!'  No, Ben specialises in new crap.  He has Middle Aged Mutant Hero Turtle T-shirts.  He has Channel Number 5 ('as worn by Chunnel workers'). He has job lots of every kind at prices just too good to resist! It really is an Aladdin's cave... but only if Aladdin is addicted to cheap Far Eastern rip-offs.  The door is to the North.
    There is a sardine tin ( on the shelf )
    The shop owner, 'Bargains' Ben, pounds the floor determinedly
 
@@ -731,28 +614,14 @@ The lobby to the office building is sparsely decorated with a lift to North.  Th
 
 > n
 [ Express Lift                                        Score: 140  Moves: 110 ]
-The lift is shiny and stainless steel and inevitably contains a
-selection of graffiti.  You sometimes wonder if there are specially
-trained squads of elevator defacers sent out to provide reading
-between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts
-all over London if he was alive today?  Why are you standing there
-pondering such pointless thoughts?
-There is a control panel with operating instructions on the wall.
-The doors are to the South.
+The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts? There is a control panel with operating instructions on the wall. The doors are to the South.
    There is a control panel ( on the wall )
 
 > press 3
 [ Express Lift                                        Score: 140  Moves: 111 ]
 The doors glide shut and with a brief start the lift shudders into action.  As they pass the second floor they temporarily stop, then move on again.  The doors glide open again to reveal your destination.
 
-The lift is shiny and stainless steel and inevitably contains a
-selection of graffiti.  You sometimes wonder if there are specially
-trained squads of elevator defacers sent out to provide reading
-between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts
-all over London if he was alive today?  Why are you standing there
-pondering such pointless thoughts?
-There is a control panel with operating instructions on the wall.
-The doors are to the South.
+The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts? There is a control panel with operating instructions on the wall. The doors are to the South.
    There is a control button ( on the wall )
 
 > s
@@ -763,10 +632,7 @@ You're in a corridor outside the lift on the top floor of the software company. 
 [ Software Company Reception                          Score: 140  Moves: 113 ]
 As you march into the reception you can see that a visitor is the last thing the receptionist wanted.  With ann icy sneer she announces, "If you're with the Jehovah's Witnesses you're out of luck.  We only worship mammon."  You try to explain that you're a computer journalist but her withering expression indicates you'd have done better trying to talk about religion with her.
 
-Your feet sink into the thick pile of the reception area carpet.  By the
-time you reach the receptionist's desk you're almost exhausted.  Behind
-her, to the East, lies a shut door to the offices.  To the North is a door
-marked 'Toilet'.  The exit lies to the West.
+Your feet sink into the thick pile of the reception area carpet.  By the time you reach the receptionist's desk you're almost exhausted.  Behind her, to the East, lies a shut door to the offices.  To the North is a door marked 'Toilet'.  The exit lies to the West.
    There is a grey leather sofa
    There is a supercilious receptionist
 
@@ -797,12 +663,7 @@ As you drink the lager a tipsy warm glow spreads through your body.
 [ Software Company Toilet                             Score: 135  Moves: 119 ]
 The lager's tipsy warm glow is followed by an associated feeling in the region of your bladder. At this stage of the game I shall take over and spare you the embarrassment of seeking synonyms for utilising the urinal!  You relieve yourself and as your eyeballs stop swimming, wash your hands. Then you look round for something to dry them on...
 
-The company toilet is very stylish, all gleaming porcelain and
-chrome with shiny black tiles.  Subdued lighting adds a discrete
-atmosphere and gentle melodies drift from concealed speakers...
-Handel's Water Music, natch.  It seems far too classy a place for mere
-bodily functions!  The exit is to the South and there's a frosted
-glass window in the wall opposite.
+The company toilet is very stylish, all gleaming porcelain and chrome with shiny black tiles.  Subdued lighting adds a discrete atmosphere and gentle melodies drift from concealed speakers... Handel's Water Music, natch.  It seems far too classy a place for mere bodily functions!  The exit is to the South and there's a frosted glass window in the wall opposite.
    There is a toilet bowl ( in the cubicle )
    There is a roller towel ( on the wall )
 
@@ -818,14 +679,7 @@ You pick up the pocket computer.
 [ The Programmer's Cell                               Score: 160  Moves: 122 ]
 You make a massive pull and with a whirr of gears the roller towel comes free.  Your foot slips on the glossy black tiles and you skid backwards towards the window.  With a mighty crash you smash through the glass and fall towards the ground.  Fortunately your senses are still deadened by the lager and instinctively you keep hold of the towel.  As it reaches its end you swing in towards the building and crash through a second floor window!
 
-You always wondered where little computer programs came from.  Now you
-know.  This is the cell in which the programmer is chained to his desk
-working a 25 hour day (okay, so there's a fault with his PC's internal
-clock... that's what comes of buying high tech gear from Ben's Bargains).
-The room is dank, dirty and dusty.  However you can make out a desk
-surrounded by a sea of fast food cartons on which sits a PC.  Around
-it are piled manuals, notes and disks.  There is an exit to the South but
-something - probably this message - tells you it doesn't lead very far.
+You always wondered where little computer programs came from.  Now you know.  This is the cell in which the programmer is chained to his desk working a 25 hour day (okay, so there's a fault with his PC's internal clock... that's what comes of buying high tech gear from Ben's Bargains). The room is dank, dirty and dusty.  However you can make out a desk surrounded by a sea of fast food cartons on which sits a PC.  Around it are piled manuals, notes and disks.  There is an exit to the South but something - probably this message - tells you it doesn't lead very far.
    There is a desktop PC ( on the desk )
    There is a personal stereo ( on the desk )
    There is an exhausted programmer here
@@ -856,9 +710,7 @@ His culinary needs attended to the programmer surveys the tape. "Oh, wow, my all
 
 > s
 [ Software Company Corridor                           Score: 170  Moves: 129 ]
-The corridor outside the programmer's dungeon continues to the West and
-there's a door marked 'Fire Door' to the East.  You can return to the
-programmer's room in the North.
+The corridor outside the programmer's dungeon continues to the West and there's a door marked 'Fire Door' to the East.  You can return to the programmer's room in the North.
    There is an electronic lock ( on the wall by the fi)
 
 > insert silver paper into lock
@@ -875,17 +727,7 @@ There is a taxi rank at this end of the High Street and you know you must be nea
 
 > e
 [ Taxi                                                Score: 180  Moves: 133 ]
-You sit back into the taxi's seat.  The glass window between you
-and the driver is open just enough for him to chat with you.  You
-give him your instructions: "What Personal Computer? and step on
-it."  He takes a copy of the magazine from his pocket and looks
-sad.  "Seems a pity as it's such a good magazine but you're the
-boss."  Then he steps on it.  Counting slowly to ten you repeat
-your instruction.  "Sorry," he laughs in his jocular London cabbie
-fashion.  "See what you mean, guv."  Fortunately What Personal
-Computer? is part of every cabbie's 'knowledge' and at a breath-
-taking three miles an hour you pull out into a solid line of static
-traffic.  Something tells you this could take some time!
+You sit back into the taxi's seat.  The glass window between you and the driver is open just enough for him to chat with you.  You give him your instructions: "What Personal Computer? and step on it."  He takes a copy of the magazine from his pocket and looks sad.  "Seems a pity as it's such a good magazine but you're the boss."  Then he steps on it.  Counting slowly to ten you repeat your instruction.  "Sorry," he laughs in his jocular London cabbie fashion.  "See what you mean, guv."  Fortunately What Personal Computer? is part of every cabbie's 'knowledge' and at a breathtaking three miles an hour you pull out into a solid line of static traffic.  Something tells you this could take some time!
    A cheery cabbie sits in the driver's seat
 
 > write review

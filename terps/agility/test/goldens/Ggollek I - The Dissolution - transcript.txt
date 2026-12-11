@@ -432,10 +432,7 @@ Inside Cave
 [ In Cave, On Edge of Chasm                             Score: 40  Moves: 51 ]
 
 In Cave, On Edge of Chasm
- You are on the top edge of a bottomless chasm, which lies to the east.
-Many feet above you is a ledge jutting out from the northern wall.  The
-ceiling of the chamber can barely been seen due to its height.  A crawlhole
-leads west.
+ You are on the top edge of a bottomless chasm, which lies to the east. Many feet above you is a ledge jutting out from the northern wall.  The ceiling of the chamber can barely been seen due to its height.  A crawlhole leads west.
    There is a long pole balanced precariously on the ledge above you.
 
   Illustrations:   smooth rock  silver dagger
@@ -484,9 +481,7 @@ South Shore, Underground Lake
 [ On Rocks, Above Lake                                  Score: 50  Moves: 58 ]
 
 On Rocks, Above Lake
- You are on a rock formation that extends a few feet out, over the lake to
-the north.  Spray from the moving waters occasionally hits the rock, causing
-a chilling mist to fill the area.  There is a beach to the west.
+ You are on a rock formation that extends a few feet out, over the lake to the north.  Spray from the moving waters occasionally hits the rock, causing a chilling mist to fill the area.  There is a beach to the west.
    There is a rotted log here.
 
   Illustrations:   silver dagger
@@ -511,10 +506,7 @@ South Shore, Underground Lake
 [ In an Underground Pool                                Score: 50  Moves: 62 ]
 
 In an Underground Pool
- You are standing, knee-deep, in a small pool created by an underground
-lake to the north.  Strong currents tug at your legs, making it difficult
-to stand.  Jagged rocks poke through the water, creating another hazard.
-Dry land is to the northeast.
+ You are standing, knee-deep, in a small pool created by an underground lake to the north.  Strong currents tug at your legs, making it difficult to stand.  Jagged rocks poke through the water, creating another hazard. Dry land is to the northeast.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -524,10 +516,7 @@ Dry land is to the northeast.
 Using the pole to guide you, you cross the river in the boat.
 
 North Shore of Lake
- This is the north shore of a deep, cold undergroud lake.  Water laps
-restlessly at your feet.  A passageway has been cut into the rock walls to
-the west.  To the north, a chamber is filled with bright, yellow
-illumination.
+ This is the north shore of a deep, cold undergroud lake.  Water laps restlessly at your feet.  A passageway has been cut into the rock walls to the west.  To the north, a chamber is filled with bright, yellow illumination.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -570,10 +559,7 @@ Gritting your teeth, you attempt the delicate operation.  After a few moments, y
 [ North Shore of Lake                                   Score: 60  Moves: 71 ]
 
 North Shore of Lake
- This is the north shore of a deep, cold undergroud lake.  Water laps
-restlessly at your feet.  A passageway has been cut into the rock walls to
-the west.  To the north, a chamber is filled with bright, yellow
-illumination.
+ This is the north shore of a deep, cold undergroud lake.  Water laps restlessly at your feet.  A passageway has been cut into the rock walls to the west.  To the north, a chamber is filled with bright, yellow illumination.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -596,10 +582,7 @@ After long moments of rubbing your tortured eyes, you once again look around, an
 [ North Shore of Lake                                   Score: 70  Moves: 74 ]
 
 North Shore of Lake
- This is the north shore of a deep, cold undergroud lake.  Water laps
-restlessly at your feet.  A passageway has been cut into the rock walls to
-the west.  To the north, a chamber is filled with bright, yellow
-illumination.
+ This is the north shore of a deep, cold undergroud lake.  Water laps restlessly at your feet.  A passageway has been cut into the rock walls to the west.  To the north, a chamber is filled with bright, yellow illumination.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -609,10 +592,7 @@ illumination.
 Using the pole to guide you, you cross the river in the boat.
 
 In an Underground Pool
- You are standing, knee-deep, in a small pool created by an underground
-lake to the north.  Strong currents tug at your legs, making it difficult
-to stand.  Jagged rocks poke through the water, creating another hazard.
-Dry land is to the northeast.
+ You are standing, knee-deep, in a small pool created by an underground lake to the north.  Strong currents tug at your legs, making it difficult to stand.  Jagged rocks poke through the water, creating another hazard. Dry land is to the northeast.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -654,11 +634,7 @@ Passageway, In Cave
 [ Magical Chamber, In Cave                              Score: 70  Moves: 80 ]
 
 Magical Chamber, In Cave
- While this small chamber inside the cave looks uninteresting, the air
-around you fairly crackles with potent magical energies that make the small
-hairs on your body stand on end, and your mouth dry as a stone.  A passage
-leads south, while small spaces adjunct to the room are to the north and
-east.
+ While this small chamber inside the cave looks uninteresting, the air around you fairly crackles with potent magical energies that make the small hairs on your body stand on end, and your mouth dry as a stone.  A passage leads south, while small spaces adjunct to the room are to the north and east.
    Something, an insubstantial spirit (?), wanders the room here.
 
   Illustrations:   silver dagger  insubstantial spirit
@@ -683,9 +659,7 @@ What is left is the ghost of a woman, a woman you swear you've seen before. She 
 [ Chamber, In Cave                                      Score: 80  Moves: 83 ]
 
 Chamber, In Cave
- You're in a small, cramped chamber.  The chamber's walls are very rough,
-indicating that this space was not cut from the cave, but already existed
-naturally.  The man-made excavations are to the south.
+ You're in a small, cramped chamber.  The chamber's walls are very rough, indicating that this space was not cut from the cave, but already existed naturally.  The man-made excavations are to the south.
    A pair of wax wings is here.
 
   Illustrations:   silver dagger
@@ -738,10 +712,7 @@ South Shore, Underground Lake
 [ In an Underground Pool                                Score: 80  Moves: 90 ]
 
 In an Underground Pool
- You are standing, knee-deep, in a small pool created by an underground
-lake to the north.  Strong currents tug at your legs, making it difficult
-to stand.  Jagged rocks poke through the water, creating another hazard.
-Dry land is to the northeast.
+ You are standing, knee-deep, in a small pool created by an underground lake to the north.  Strong currents tug at your legs, making it difficult to stand.  Jagged rocks poke through the water, creating another hazard. Dry land is to the northeast.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger
@@ -751,10 +722,7 @@ Dry land is to the northeast.
 Using the pole to guide you, you cross the river in the boat.
 
 North Shore of Lake
- This is the north shore of a deep, cold undergroud lake.  Water laps
-restlessly at your feet.  A passageway has been cut into the rock walls to
-the west.  To the north, a chamber is filled with bright, yellow
-illumination.
+ This is the north shore of a deep, cold undergroud lake.  Water laps restlessly at your feet.  A passageway has been cut into the rock walls to the west.  To the north, a chamber is filled with bright, yellow illumination.
    There is a small rowboat here, bobbing in the river.
 
   Illustrations:   silver dagger

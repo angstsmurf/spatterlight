@@ -88,10 +88,7 @@ You pick apart the little bundle of fluff and a small black thing falls to the f
 [ Ruined Cell                                            Score: 33  Moves: 4 ]
 You poke a hole in the soil and drop the tiny seed in. The air seems to tingle with some kind of energy, then, to your amazement...
 
-You stand in what's left of the tiny cell...
-The vine's sudden burst of growth has brought down the north wall.
-Huge stones are scattered everywhere. The bright light pouring
-into the broken chamber hurts your eyes.
+You stand in what's left of the tiny cell... The vine's sudden burst of growth has brought down the north wall. Huge stones are scattered everywhere. The bright light pouring into the broken chamber hurts your eyes.
    The seed has grown to a saxifrage plant.
    There is an injured mouse here.
 
@@ -145,8 +142,7 @@ You pick up the ceremonial shoes.
 [ The pinnacle.                                         Score: 33  Moves: 13 ]
 Without your shoes you discover that you can quite easily scale the impossible looking cliff. You clambor up, clinging confidently as a monkey, and in a short time, you pull yourself over the last of the precipice and stand atop the tower. Then you make the mistake of glancing down, and you realize you will never be able to get down. Just then a shadow passes before the sun.
 
-The world is laid out before you... the vastness of the desert on all
-sides of you... the mountains to the east. Is that the ocean to the north?
+The world is laid out before you... the vastness of the desert on all sides of you... the mountains to the east. Is that the ocean to the north?
    There is a huge nest here.
 
 > z
@@ -188,10 +184,7 @@ You find you are light enough to SWIM now.
 [ Coral courtyard.                                      Score: 33  Moves: 20 ]
 You take a deep breath and duck underneath the water.
 
-You have sunk to the bottom, and you look about you in wonder.
-You are in the courtyard of a castle made of coral. The huge door
-of the castle stands imposingly shut to the north. There is a
-sunken ship to your south.
+You have sunk to the bottom, and you look about you in wonder. You are in the courtyard of a castle made of coral. The huge door of the castle stands imposingly shut to the north. There is a sunken ship to your south.
    There is a pair of ceremonial shoes here.
    There is a brass compass here.
 
@@ -207,8 +200,7 @@ You pick up the brass compass.
 
 > s
 [ Livery                                                Score: 33  Moves: 23 ]
-The master of this place has ingeniously converted a sunken ship
-to a stable. There are stalls, and bales of seaweed everywhere.
+The master of this place has ingeniously converted a sunken ship to a stable. There are stalls, and bales of seaweed everywhere.
    There is a dappled seahorse here.
 
 > ride seahorse
@@ -299,16 +291,12 @@ You study the compass and get your bearings.
 [ Salt Flat                                             Score: 33  Moves: 40 ]
 After deliberating, you decide to go N.
 
-This is a particularly barren stretch. The heat of the sun here is
-like an oven. In some directions you see treacherous sinkholes and
-sand traps.
+This is a particularly barren stretch. The heat of the sun here is like an oven. In some directions you see treacherous sinkholes and sand traps.
    You see a distant speck.
 
 > sw
 [ Table land                                            Score: 33  Moves: 41 ]
-The desert here is varied. The sand is of many colors and more
-compacted. There are table mesas dotting the landscape--steep, flat
-topped mountains that prevent you from going in certain directions.
+The desert here is varied. The sand is of many colors and more compacted. There are table mesas dotting the landscape--steep, flat topped mountains that prevent you from going in certain directions.
    There is a wild camel here.
 
 > practice flute
@@ -423,10 +411,7 @@ From your hovering carpet, you view your surroundings.
 
 You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the SAND.
 
-You are on a trackless desert wasteland. The relentless sun is
-beating down on an endless expanse of white sand. It would be easy
-to get lost here, and easy to die... not pleasant thoughts. You can
-go in nearly any direction unless it is blocked by steep dunes.
+You are on a trackless desert wasteland. The relentless sun is beating down on an endless expanse of white sand. It would be easy to get lost here, and easy to die... not pleasant thoughts. You can go in nearly any direction unless it is blocked by steep dunes.
    There is a white stone here.
    There is a silver flute here.
    There is a tiny bottle here.
@@ -451,10 +436,7 @@ From your hovering carpet, you view your surroundings.
 
 You instruct the rug as to your destination, and it rises with stomach wrenching suddenness. The landscape falls away below, till you see the whole sweep of the kingdom, desert mountains and sea. In a twinkling, you find you have arrived at your destination. The rug slows down and cruises slowly about six feet above the SUNDIAL.
 
-You are at thee highest prospect in Dhardad. From this lofty
-tower you can see the rooves of the palace, the greenery of its
-courtyards, and then, beyond the palace wall to the east, the
-crude buildings of lower Dardhad.
+You are at thee highest prospect in Dhardad. From this lofty tower you can see the rooves of the palace, the greenery of its courtyards, and then, beyond the palace wall to the east, the crude buildings of lower Dardhad.
    There is a persian carpet here.
    There is a broken sundial here.
    You have a camel at your service.
@@ -467,9 +449,7 @@ The rug sinks to the ground and you step off The carpet immediately rolls itself
 
 > d
 [ The spiral stairway.                                  Score: 73  Moves: 65 ]
-You are on a set of spiral steps. They climb up into light, and extend
-a short way's down into darkness. To your south is a dimly lit stone
-passageway.
+You are on a set of spiral steps. They climb up into light, and extend a short way's down into darkness. To your south is a dimly lit stone passageway.
    You have a camel at your service.
 
 > d
@@ -502,10 +482,7 @@ You kick at the door with your heavy shoes, and the ancient metal crumbles away 
 
 > e
 [ Time capsule chamber.                                 Score: 73  Moves: 73 ]
-You have crawled into a very cramped space, the time capsule of
-a long dead prince. It contains none of the expected riches.
-You can still smell the old air, unchanged for who knows how
-long... but now new air floods the chamber.
+You have crawled into a very cramped space, the time capsule of a long dead prince. It contains none of the expected riches. You can still smell the old air, unchanged for who knows how long... but now new air floods the chamber.
    There is an ancient book here.
    You have a camel at your service.
 
@@ -526,9 +503,7 @@ This is a very tiny space at the bottom end of the steps.
 
 > u
 [ The spiral stairway.                                  Score: 73  Moves: 77 ]
-You are on a set of spiral steps. They climb up into light, and extend
-a short way's down into darkness. To your south is a dimly lit stone
-passageway.
+You are on a set of spiral steps. They climb up into light, and extend a short way's down into darkness. To your south is a dimly lit stone passageway.
    You have a camel at your service.
 
 > extinguish match
@@ -537,10 +512,7 @@ All right, you EXTINGUISH the MATCH.
 
 > s
 [ Meeting of hallways.                                  Score: 73  Moves: 79 ]
-You've come to a junction. A hallway extends to the south. There is a
-low arch to the north. Your cell is west of here. A sign says it on
-the wall spells it all out. "North to minaret/South to guards quarters/
-West to deep detention." Not a difficult choice, perhaps.
+You've come to a junction. A hallway extends to the south. There is a low arch to the north. Your cell is west of here. A sign says it on the wall spells it all out. "North to minaret/South to guards quarters/ West to deep detention." Not a difficult choice, perhaps.
    There is a loose brick here.
    You have a camel at your service.
 
@@ -554,31 +526,19 @@ You are in a narrow passageway behind the dungeon wall. You know from the diagra
 
 > n
 [ Bottom of the shaft.                                  Score: 73  Moves: 81 ]
-According to Habib's book, this shaft is the bottom of a dumb-waiter
-that once served the entire palace, but was already long unused in
-his day. A rope dangles down from the darkness above. To get out
-of the palace, it's south you'll want to go. If you want to get in
-deeper... upward ho!
+According to Habib's book, this shaft is the bottom of a dumb-waiter that once served the entire palace, but was already long unused in his day. A rope dangles down from the darkness above. To get out of the palace, it's south you'll want to go. If you want to get in deeper... upward ho!
    You have a camel at your service.
 
 > u
 [ Top of shaft.                                         Score: 73  Moves: 82 ]
-This is the top of the dumbwaiter shaft. You could go back down,
-or through the hinged flap into the royal banquet hall.
-From the silence, you sense there is noone presently in the hall.
-There is a little crawlway to the north.
+This is the top of the dumbwaiter shaft. You could go back down, or through the hinged flap into the royal banquet hall. From the silence, you sense there is noone presently in the hall. There is a little crawlway to the north.
    You have a camel at your service.
 
 > s
 [ Banquet Hall.                                         Score: 73  Moves: 83 ]
 You think to examine the book, and find its pages are all blank.
 
-All is quiet in the royal banquet hall... once the scene of festivity
-during the reign of Habib the Good, it has not been used in a terribly
-long time. Gone are the great tables, the comfortable chairs, the
-wonderful tapestries. Who knows what the Angry King has done with
-these things. The great oaken door to the main hall is locked. The
-only way out is by turning the painting.
+All is quiet in the royal banquet hall... once the scene of festivity during the reign of Habib the Good, it has not been used in a terribly long time. Gone are the great tables, the comfortable chairs, the wonderful tapestries. Who knows what the Angry King has done with these things. The great oaken door to the main hall is locked. The only way out is by turning the painting.
    There is a royal portrait on the wall.
    You have a camel at your service.
 
@@ -586,19 +546,12 @@ only way out is by turning the painting.
 [ Another secret passageway.                            Score: 73  Moves: 84 ]
 You turn the painting a bit and you hear the tumblers of a hidden mechanism. A whole section of wall slides open and you step through quickly. The sliding panel hisses shut behind you.
 
-You are in another of the secret passageways, this one between
-the walls of the main floor of the palace. To the north is a
-curtain that hides the secret passage from casual eyes in the royal
-bedroom. From the south, light filters into the room from a tiny
-open window.
+You are in another of the secret passageways, this one between the walls of the main floor of the palace. To the north is a curtain that hides the secret passage from casual eyes in the royal bedroom. From the south, light filters into the room from a tiny open window.
    You have a camel at your service.
 
 > n
 [ Royal bed chamber.                                    Score: 73  Moves: 85 ]
-These are the bedchambers of the king. You expect more lavish
-furnishings than this. All there is is a narrow bed. The window has
-been bricked over, and the door out to the main hall is locked from
-the outside. The way out is through the curtain on the south wall.
+These are the bedchambers of the king. You expect more lavish furnishings than this. All there is is a narrow bed. The window has been bricked over, and the door out to the main hall is locked from the outside. The way out is through the curtain on the south wall.
    There is a dressing mirror here.
    You have a camel at your service.
    There is a person entranced before the mirror.
@@ -613,26 +566,17 @@ You pick up the brass compass.
 
 > s
 [ Another secret passageway.                            Score: 73  Moves: 88 ]
-You are in another of the secret passageways, this one between
-the walls of the main floor of the palace. To the north is a
-curtain that hides the secret passage from casual eyes in the royal
-bedroom. From the south, light filters into the room from a tiny
-open window.
+You are in another of the secret passageways, this one between the walls of the main floor of the palace. To the north is a curtain that hides the secret passage from casual eyes in the royal bedroom. From the south, light filters into the room from a tiny open window.
    You have a camel at your service.
 
 > s
 [ Slanting roof.                                        Score: 73  Moves: 89 ]
-You have climbed out the tiny window onto a sharply slanting roof.
-You find yourself sliding, falling, and though you try to gain
-some hold, you continue to fall. You tumble off the edge of the
-roof and land in some shrubbery.
+You have climbed out the tiny window onto a sharply slanting roof. You find yourself sliding, falling, and though you try to gain some hold, you continue to fall. You tumble off the edge of the roof and land in some shrubbery.
    You have a camel at your service.
 
 > look
 [ The courtyard.                                        Score: 73  Moves: 90 ]
-This place could make a man quite indolent. Why go anywhere, why
-do anything, when there are all these dates to eat, and this
-lush, cool, fragrant shade, and the quiet in the city's heart?
+This place could make a man quite indolent. Why go anywhere, why do anything, when there are all these dates to eat, and this lush, cool, fragrant shade, and the quiet in the city's heart?
    There is an opulent tree here.
    There is an eroded stone birdbath here.
       There is rain water. (in the birdbath)
@@ -648,10 +592,7 @@ You are on a tiny island of sand with the raging sea on all sides.
 
 > u
 [ The beacon.                                           Score: 73  Moves: 92 ]
-This is the top of the lighthouse tower. While you climbed the
-long spiraling stair, night seems to have fallen. There are dark
-clouds over the ocean, and unspeakable forms haunting the sky.
-Just the sort of night when a lighthouse beacon would come in handy.
+This is the top of the lighthouse tower. While you climbed the long spiraling stair, night seems to have fallen. There are dark clouds over the ocean, and unspeakable forms haunting the sky. Just the sort of night when a lighthouse beacon would come in handy.
    There is an impressive electrical switch here.
    There is a huge parabolic reflector here.
    There is a little pile here.
@@ -673,9 +614,7 @@ You blow gently into the cupped palm of your hand. You feel the warmth of your b
 [ The courtyard.                                        Score: 73  Moves: 96 ]
 By feel, because you dare not open your eyes... you lift the flame up before the reflector. Instantly, its light, already so strong, is amplified ten thousand fold. You are bathed in light. The old man falls to his knees and covers his eyes. The radiance spreads out into the night of chaos beyond the lighthouse panes. Over the ocean the great clouds cease to roil and spew their savage bolts. They lift, revealing that it is still daytime. On the newly tranquil horizon, you see a sail boat turn toward land, its sails filling with wind. And over the chaos to the west, a great calmness settles. You look down at the beach below, and the last image of the dream is of a young woman on the shore turning toward you, and a blue flower in her hair, rising like a butterfly, fluttering toward you on the freshets of consciousness that scatter the dream to mist.
 
-This place could make a man quite indolent. Why go anywhere, why
-do anything, when there are all these dates to eat, and this
-lush, cool, fragrant shade, and the quiet in the city's heart?
+This place could make a man quite indolent. Why go anywhere, why do anything, when there are all these dates to eat, and this lush, cool, fragrant shade, and the quiet in the city's heart?
    There is an opulent tree here.
    There is an eroded stone birdbath here.
       There is rain water. (in the birdbath)
@@ -685,11 +624,7 @@ lush, cool, fragrant shade, and the quiet in the city's heart?
 [ Street of fine wares.                                 Score: 73  Moves: 97 ]
 You hop the fence and make your way out of the dense inner city. Negotiating the mazelike alleyways and streets you find you have been able to memorize the torturous route between the courtyard and the Street of Fine Wares...
 
-You are in a distinctly a better part of town. The houses are quite
-fancy, all with huge imposing columns and oak doors. There is
-a some kind of shop to the south of you, and to the east you see
-an open lot, full of camels. To the northwest are the close and
-twisting streets of the ancient inner city.
+You are in a distinctly a better part of town. The houses are quite fancy, all with huge imposing columns and oak doors. There is a some kind of shop to the south of you, and to the east you see an open lot, full of camels. To the northwest are the close and twisting streets of the ancient inner city.
    You have a camel at your service.
    There is a gangly mendicant here.
 
@@ -697,11 +632,7 @@ twisting streets of the ancient inner city.
 [ Street of fine wares.                                 Score: 73  Moves: 98 ]
 Your attention is drawn to the gangly beggar who is doing some sort of magic trick for a small circle of unlookers. There seems to be a flame in his open palm. He is deep inconcentration with his eyes shut. In the small circle around him, amazement holds sway. Then the trick is over... and the crowd dispersed. They seem to have given him nothing for his trick.
 
-You are in a distinctly a better part of town. The houses are quite
-fancy, all with huge imposing columns and oak doors. There is
-a some kind of shop to the south of you, and to the east you see
-an open lot, full of camels. To the northwest are the close and
-twisting streets of the ancient inner city.
+You are in a distinctly a better part of town. The houses are quite fancy, all with huge imposing columns and oak doors. There is a some kind of shop to the south of you, and to the east you see an open lot, full of camels. To the northwest are the close and twisting streets of the ancient inner city.
    You have a camel at your service.
    There is a gangly mendicant here.
 

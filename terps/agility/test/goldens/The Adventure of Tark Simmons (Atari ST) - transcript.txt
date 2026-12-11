@@ -27,12 +27,7 @@ And with that she fades away.
 [Press any key...]
 
 [ Tark's Bedroom                                         Score: 20  Moves: 0 ]
-This seems to be your bedroom in your quarters at the Keep; there is a bed
-for you and JenLee, your normal and assorted possessions, and a door to the
-south.  On the other hand, it seems that you can almost see through most of
-the objects about you, if you concentrate, and the walls of the room seem to
-be leaking a tenuous electric blue light, as if punctured by a thousand tiny
-pinpricks.
+This seems to be your bedroom in your quarters at the Keep; there is a bed for you and JenLee, your normal and assorted possessions, and a door to the south.  On the other hand, it seems that you can almost see through most of the objects about you, if you concentrate, and the walls of the room seem to be leaking a tenuous electric blue light, as if punctured by a thousand tiny pinpricks.
    JenLee is sleeping here, her hand resting loosely on the hilt of her sword.
    A heavy silver cross, attached to a chain, is lying here.
    There is a Heal manacord here.
@@ -61,20 +56,7 @@ You pick up the paladin's sword.
 
 > s
 [ Entry Chamber                                          Score: 20  Moves: 6 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > drop heal manacord
@@ -83,18 +65,7 @@ You drop the manacord.
 
 > s
 [ Oliephant's Nest                                       Score: 20  Moves: 8 ]
-You are in the midst of a massive pile of rubble and furniture, slightly
-tamped down or hollowed out near its center.  The ceiling, far above you, has
-been breached, and the room is illuminated by prickly, disturbing blue light.
-Everything around you is smeared with an thick, sticky substance, and this
-seems to have reduced the metal and stone to a spongy, organic consistency.
-The sweet smell is strong, overpowering, you gag as it burns the back of your
-throat.  Suddenly you recognize the odor, masked before only by its
-intensity; it is the scent of an oliephant!  Simultaneously your eyes adjust
-to the scale of the scene around you, and you realize that you are standing
-in the middle of a huge oliephant's nest, far dwarfing the one on the -4th
-level of Gora's castle.  There's no clear path out of the room, though trails
-and passageways through the rubble lead off in all directions.
+You are in the midst of a massive pile of rubble and furniture, slightly tamped down or hollowed out near its center.  The ceiling, far above you, has been breached, and the room is illuminated by prickly, disturbing blue light. Everything around you is smeared with an thick, sticky substance, and this seems to have reduced the metal and stone to a spongy, organic consistency. The sweet smell is strong, overpowering, you gag as it burns the back of your throat.  Suddenly you recognize the odor, masked before only by its intensity; it is the scent of an oliephant!  Simultaneously your eyes adjust to the scale of the scene around you, and you realize that you are standing in the middle of a huge oliephant's nest, far dwarfing the one on the -4th level of Gora's castle.  There's no clear path out of the room, though trails and passageways through the rubble lead off in all directions.
    There is a Summon manacord here. ( under some slime )
    An incredibly ornate and complicated metal key is lying here.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -115,10 +86,7 @@ You pick up the ornate key.
 [ Sloping Fissure                                       Score: 30  Moves: 11 ]
 The burning, acidic stink of the oliephant's nest fills your mouth and lungs. It is so poisonously noxious that you take damage simply from breathing it.
 
-This is a sloping fissure in the wall, not a worked and finished passageway,
-though at some point a sconce was pegged into the wall, and currently a small
-pool of oil burning there gives of a faint, thin light.  The fissure, choked
-with rubble, continues off up and east as well as down and west.
+This is a sloping fissure in the wall, not a worked and finished passageway, though at some point a sconce was pegged into the wall, and currently a small pool of oil burning there gives of a faint, thin light.  The fissure, choked with rubble, continues off up and east as well as down and west.
    There is a Light manacord here. ( under the magin )
    A dead magin is lying here, pallid and still.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -129,15 +97,7 @@ You pick up the light manacord.
 
 > w
 [ Dungeon Cell                                          Score: 30  Moves: 13 ]
-You are in a dank dungeon cell, only four feet by four feet, without even
-enough room to lay down in.  The floor is littered with rotted straw and
-rushes, a noxious and none too deep hole at one corner serves as the privy,
-and a pool of black oil burns in a niche in one wall, giving off a thick,
-choking smoke.  Two walls are equipped with arm and leg irons.  There is a
-crude stone door to the south, and to the northeast a narrow break in the
-wall slopes up.  The break is clearly not natural; it looks to have been
-formed by a earthquake or similar cataclysm after this cell was originally
-built.
+You are in a dank dungeon cell, only four feet by four feet, without even enough room to lay down in.  The floor is littered with rotted straw and rushes, a noxious and none too deep hole at one corner serves as the privy, and a pool of black oil burns in a niche in one wall, giving off a thick, choking smoke.  Two walls are equipped with arm and leg irons.  There is a crude stone door to the south, and to the northeast a narrow break in the wall slopes up.  The break is clearly not natural; it looks to have been formed by a earthquake or similar cataclysm after this cell was originally built.
    Your paladin JenLee is standing here, looking alert and ready.
    There is a prisoner here, held captive by arm manacles affixed to the wall.
 
@@ -145,29 +105,12 @@ built.
 [ Dank Hallway, North End                               Score: 30  Moves: 14 ]
 The prisoner musters his reserves of dignity and calmly requests that you free him.  "My lady!  You are not one of the Demon's minions, and so you must be his enemy, as am I.  I can help you against him, if only you release me from this durance vile."
 
-This is the north end of a classic dungeon hallway; dank, dreary, dimly lit
-by torch stubs flickering halfheartedly in wall sconces.  The walls and floor
-are faintly wet with condensation, the ceiling is low and uneven, and the sum
-effect is oppressive and unpleasant.  A narrow stairway leads up, there is
-more of the hallway to the south, and to the north there is crude stone door.
+This is the north end of a classic dungeon hallway; dank, dreary, dimly lit by torch stubs flickering halfheartedly in wall sconces.  The walls and floor are faintly wet with condensation, the ceiling is low and uneven, and the sum effect is oppressive and unpleasant.  A narrow stairway leads up, there is more of the hallway to the south, and to the north there is crude stone door.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > u
 [ Entry Chamber                                         Score: 40  Moves: 15 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
 
@@ -185,9 +128,7 @@ You pick up the magic lantern.
 
 > w
 [ Mop Closet                                            Score: 20  Moves: 19 ]
-You are in a small mop closet, a rather mundane sort of place for the
-exciting, glamorous astral plane.  In the walls you can hear astral mice
-chittering, clearly irritated by your intrusion.
+You are in a small mop closet, a rather mundane sort of place for the exciting, glamorous astral plane.  In the walls you can hear astral mice chittering, clearly irritated by your intrusion.
    There is a leaky wooden bucket here. ( on a shelf )
    A beat-up scrub brush has been discarded here. ( next to the bucket )
    Your paladin JenLee is standing here, looking alert and ready.
@@ -198,33 +139,14 @@ You pick up the scrub brush.
 
 > e
 [ Entry Chamber                                         Score: 40  Moves: 21 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > e
 [ Bathroom                                              Score: 20  Moves: 22 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    Your paladin JenLee is standing here, looking alert and ready.
 
@@ -238,13 +160,7 @@ You drop the manacord.
 
 > look
 [ Bathroom                                              Score: 20  Moves: 25 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -254,13 +170,7 @@ west, back to the entry chamber.
 [ Bathroom                                              Score: 20  Moves: 26 ]
 With a faint "bamf", a magin pops suddenly into the room.  It quickly realizes that you have no manacords, and so it teleports away again, clearly disappointed.
 
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -268,13 +178,7 @@ west, back to the entry chamber.
 
 > look
 [ Bathroom                                              Score: 20  Moves: 27 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -282,13 +186,7 @@ west, back to the entry chamber.
 
 > look
 [ Bathroom                                              Score: 20  Moves: 28 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -296,13 +194,7 @@ west, back to the entry chamber.
 
 > look
 [ Bathroom                                              Score: 20  Moves: 29 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -310,13 +202,7 @@ west, back to the entry chamber.
 
 > look
 [ Bathroom                                              Score: 20  Moves: 30 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -326,13 +212,7 @@ west, back to the entry chamber.
 [ Bathroom                                              Score: 20  Moves: 31 ]
 With a faint "bamf", a magin pops suddenly into the room.  It quickly realizes that you have no manacords, and so it teleports away again, clearly disappointed.
 
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here. ( in the fountain )
    There is a Bless manacord here.
    There is a Light manacord here.
@@ -352,20 +232,7 @@ You pick up the spring water.
 
 > w
 [ Entry Chamber                                         Score: 40  Moves: 35 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -374,20 +241,7 @@ coming from that general direction.
 [ Entry Chamber                                         Score: 40  Moves: 36 ]
 Suddenly, and without ceremony, the light in your magic lantern extinguishes, and the lantern itself fades into insubstantiality a moment later.
 
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -402,26 +256,12 @@ You pick up the magic lantern.
 
 > u
 [ Deserted Hallway, North                               Score: 20  Moves: 39 ]
-This is the north end of a deserted hallway.  There are carpet runners on the
-stone floor which once secured a rug, various empty picture and tapestry
-frames on the walls, and the ceiling is high and level, giving the hall a
-residential look.  Light is provided by flickering torches, burned almost to
-a nub, placed at scattered points along the wall.  There is a door to the
-east, a wide winding staircase that leads down, and there is more of the hall
-to the south.
+This is the north end of a deserted hallway.  There are carpet runners on the stone floor which once secured a rug, various empty picture and tapestry frames on the walls, and the ceiling is high and level, giving the hall a residential look.  Light is provided by flickering torches, burned almost to a nub, placed at scattered points along the wall.  There is a door to the east, a wide winding staircase that leads down, and there is more of the hall to the south.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > e
 [ Ruined Chapel                                         Score: 20  Moves: 40 ]
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    This is a crystal potion bottle, with a stopper. ( under some debris )
    You see a desecrated True Church altar, covered with blasphemous graffiti.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -436,15 +276,7 @@ You drop the manacord.
 
 > look
 [ Ruined Chapel                                         Score: 20  Moves: 43 ]
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    This is a crystal potion bottle, with a stopper. ( under some debris )
    You see a desecrated True Church altar, covered with blasphemous graffiti.
    There is a Bless manacord here.
@@ -455,15 +287,7 @@ blasphemous graffiti.
 [ Ruined Chapel                                         Score: 20  Moves: 44 ]
 With a faint "bamf", a magin pops suddenly into the room.  It quickly realizes that you have no manacords, and so it teleports away again, clearly disappointed.
 
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    This is a crystal potion bottle, with a stopper. ( under some debris )
    You see a desecrated True Church altar, covered with blasphemous graffiti.
    There is a Bless manacord here.
@@ -504,51 +328,19 @@ As you complete the spell of Blessing, your hands begin to glow white and blue. 
 
 > w
 [ Deserted Hallway, North                               Score: 20  Moves: 53 ]
-This is the north end of a deserted hallway.  There are carpet runners on the
-stone floor which once secured a rug, various empty picture and tapestry
-frames on the walls, and the ceiling is high and level, giving the hall a
-residential look.  Light is provided by flickering torches, burned almost to
-a nub, placed at scattered points along the wall.  There is a door to the
-east, a wide winding staircase that leads down, and there is more of the hall
-to the south.
+This is the north end of a deserted hallway.  There are carpet runners on the stone floor which once secured a rug, various empty picture and tapestry frames on the walls, and the ceiling is high and level, giving the hall a residential look.  Light is provided by flickering torches, burned almost to a nub, placed at scattered points along the wall.  There is a door to the east, a wide winding staircase that leads down, and there is more of the hall to the south.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > d
 [ Entry Chamber                                         Score: 40  Moves: 54 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > look
 [ Entry Chamber                                         Score: 40  Moves: 55 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -565,13 +357,7 @@ You pick up the magic lantern.
 
 > e
 [ Bathroom                                              Score: 20  Moves: 58 ]
-This room looks to have once been a finely appointed bathroom, but it has
-decayed through years of neglect.  The fixtures have been stripped (though
-the fragments of metal that remain suggest they were made of gold), the
-ceramic sink has been ripped from the wall and shattered, and the iron tub is
-rusted and dented.  In the east wall there is a niche sheltering a shallow
-depression which is clearly fed by a stone spring.  The only exit is to the
-west, back to the entry chamber.
+This room looks to have once been a finely appointed bathroom, but it has decayed through years of neglect.  The fixtures have been stripped (though the fragments of metal that remain suggest they were made of gold), the ceramic sink has been ripped from the wall and shattered, and the iron tub is rusted and dented.  In the east wall there is a niche sheltering a shallow depression which is clearly fed by a stone spring.  The only exit is to the west, back to the entry chamber.
    There is some fresh, clear spring water here.
    Your paladin JenLee is standing here, looking alert and ready.
 
@@ -581,46 +367,19 @@ You pick up the spring water.
 
 > w
 [ Entry Chamber                                         Score: 40  Moves: 60 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > u
 [ Deserted Hallway, North                               Score: 20  Moves: 61 ]
-This is the north end of a deserted hallway.  There are carpet runners on the
-stone floor which once secured a rug, various empty picture and tapestry
-frames on the walls, and the ceiling is high and level, giving the hall a
-residential look.  Light is provided by flickering torches, burned almost to
-a nub, placed at scattered points along the wall.  There is a door to the
-east, a wide winding staircase that leads down, and there is more of the hall
-to the south.
+This is the north end of a deserted hallway.  There are carpet runners on the stone floor which once secured a rug, various empty picture and tapestry frames on the walls, and the ceiling is high and level, giving the hall a residential look.  Light is provided by flickering torches, burned almost to a nub, placed at scattered points along the wall.  There is a door to the east, a wide winding staircase that leads down, and there is more of the hall to the south.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > e
 [ Ruined Chapel                                         Score: 20  Moves: 62 ]
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    A paladin's long sword is lying here.
    There is an altar of the First Church here, gleaming with subdued sanctity.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -631,19 +390,7 @@ As you complete the spell of Blessing, your hands begin to glow white and blue. 
 
 > s
 [ Library                                               Score: 20  Moves: 64 ]
-You have entered a vandalized library, and are shuffling ankle deep in the
-debris of hundreds of books which have been ripped to pieces, their pages
-shredded, scattered, and urinated upon.  A stuffed leather chair has been
-hacked apart by an impatient axe (a dwarf's work, judging from the angle of
-the cuts) and a long oak table reduced to kinding.  The only point of order
-in the room is a locked cabinet, made of steel and finely trimmed in gold.
-The front of the cabinet is a transparent magical field, as hard as diamond
-to the touch, which reveals a few books and a manacord still in good
-condition within.  There are doors to the north and east, a narrow winding
-staircase leading down, and on the south wall there is a full length mirror
-which shows, not a reflection of the library, but an open, grassy field
-overlooking a valley.  You can feel a slight breeze through the mirror, and
-so understand it to be an eldritch portal of some kind.
+You have entered a vandalized library, and are shuffling ankle deep in the debris of hundreds of books which have been ripped to pieces, their pages shredded, scattered, and urinated upon.  A stuffed leather chair has been hacked apart by an impatient axe (a dwarf's work, judging from the angle of the cuts) and a long oak table reduced to kinding.  The only point of order in the room is a locked cabinet, made of steel and finely trimmed in gold. The front of the cabinet is a transparent magical field, as hard as diamond to the touch, which reveals a few books and a manacord still in good condition within.  There are doors to the north and east, a narrow winding staircase leading down, and on the south wall there is a full length mirror which shows, not a reflection of the library, but an open, grassy field overlooking a valley.  You can feel a slight breeze through the mirror, and so understand it to be an eldritch portal of some kind.
    A steel bookshelf with odd transparent panels stands against the wall.
    Your paladin JenLee is standing here, looking alert and ready.
    A hideous ghost is looming here, in a definitely hostile fashion.
@@ -654,70 +401,31 @@ Summoning your Sponsors, you concentrate your will and focus Their influence int
 
 > n
 [ Ruined Chapel                                         Score: 20  Moves: 66 ]
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    A paladin's long sword is lying here.
    There is an altar of the First Church here, gleaming with subdued sanctity.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > w
 [ Deserted Hallway, North                               Score: 20  Moves: 67 ]
-This is the north end of a deserted hallway.  There are carpet runners on the
-stone floor which once secured a rug, various empty picture and tapestry
-frames on the walls, and the ceiling is high and level, giving the hall a
-residential look.  Light is provided by flickering torches, burned almost to
-a nub, placed at scattered points along the wall.  There is a door to the
-east, a wide winding staircase that leads down, and there is more of the hall
-to the south.
+This is the north end of a deserted hallway.  There are carpet runners on the stone floor which once secured a rug, various empty picture and tapestry frames on the walls, and the ceiling is high and level, giving the hall a residential look.  Light is provided by flickering torches, burned almost to a nub, placed at scattered points along the wall.  There is a door to the east, a wide winding staircase that leads down, and there is more of the hall to the south.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > d
 [ Entry Chamber                                         Score: 40  Moves: 68 ]
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > d
 [ Dank Hallway, North End                               Score: 20  Moves: 69 ]
-This is the north end of a classic dungeon hallway; dank, dreary, dimly lit
-by torch stubs flickering halfheartedly in wall sconces.  The walls and floor
-are faintly wet with condensation, the ceiling is low and uneven, and the sum
-effect is oppressive and unpleasant.  A narrow stairway leads up, there is
-more of the hallway to the south, and to the north there is crude stone door.
+This is the north end of a classic dungeon hallway; dank, dreary, dimly lit by torch stubs flickering halfheartedly in wall sconces.  The walls and floor are faintly wet with condensation, the ceiling is low and uneven, and the sum effect is oppressive and unpleasant.  A narrow stairway leads up, there is more of the hallway to the south, and to the north there is crude stone door.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > n
 [ Dungeon Cell                                          Score: 20  Moves: 70 ]
-You are in a dank dungeon cell, only four feet by four feet, without even
-enough room to lay down in.  The floor is littered with rotted straw and
-rushes, a noxious and none too deep hole at one corner serves as the privy,
-and a pool of black oil burns in a niche in one wall, giving off a thick,
-choking smoke.  Two walls are equipped with arm and leg irons.  There is a
-crude stone door to the south, and to the northeast a narrow break in the
-wall slopes up.  The break is clearly not natural; it looks to have been
-formed by a earthquake or similar cataclysm after this cell was originally
-built.
+You are in a dank dungeon cell, only four feet by four feet, without even enough room to lay down in.  The floor is littered with rotted straw and rushes, a noxious and none too deep hole at one corner serves as the privy, and a pool of black oil burns in a niche in one wall, giving off a thick, choking smoke.  Two walls are equipped with arm and leg irons.  There is a crude stone door to the south, and to the northeast a narrow break in the wall slopes up.  The break is clearly not natural; it looks to have been formed by a earthquake or similar cataclysm after this cell was originally built.
    Your paladin JenLee is standing here, looking alert and ready.
    There is a prisoner here, held captive by arm manacles affixed to the wall.
 
@@ -754,11 +462,7 @@ The shoes look like standard leather boots from the top, but from the side you c
 
 > s
 [ Dank Hallway, North End                               Score: 20  Moves: 77 ]
-This is the north end of a classic dungeon hallway; dank, dreary, dimly lit
-by torch stubs flickering halfheartedly in wall sconces.  The walls and floor
-are faintly wet with condensation, the ceiling is low and uneven, and the sum
-effect is oppressive and unpleasant.  A narrow stairway leads up, there is
-more of the hallway to the south, and to the north there is crude stone door.
+This is the north end of a classic dungeon hallway; dank, dreary, dimly lit by torch stubs flickering halfheartedly in wall sconces.  The walls and floor are faintly wet with condensation, the ceiling is low and uneven, and the sum effect is oppressive and unpleasant.  A narrow stairway leads up, there is more of the hallway to the south, and to the north there is crude stone door.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > conjure lantern
@@ -771,30 +475,14 @@ You pick up the magic lantern.
 
 > s
 [ Dank Hallway, South                                   Score: 20  Moves: 80 ]
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > use ornate key
 [ Derro Lair                                            Score: 20  Moves: 81 ]
 You carefully fit the key into the ornate lock and turn it.  It moves slowly and gradually, you have the impression of many complicated tumblers carefully moving into position.  There's an audible click as the door unlocks, and then the key begins turning in the opposite direction, as the door promptly begins to relock itself.  You re-pocket the key and then pull the door open and hurry through, before the lock can re-engage.
 
-This is a triangular, arrowhead shaped room, with the long tip pointing
-north.  The jagged, disturbing wall sculpture and painting immediately inform
-you that you have entered a derro's lair.  It is well kept and clean, and
-contains a wooden table, a chair, and three tall, suspiciously fatty candles,
-one in each corner, which provide an eerie, flickering light.  There is a
-stone door to the south, another to west, and the door to dank hallway is to
-the east.  The west door is covered with an artful abstract mosaic which
-proves, on closer inspection, to have been formed from crushed and dyed
-fragments of bone.
+This is a triangular, arrowhead shaped room, with the long tip pointing north.  The jagged, disturbing wall sculpture and painting immediately inform you that you have entered a derro's lair.  It is well kept and clean, and contains a wooden table, a chair, and three tall, suspiciously fatty candles, one in each corner, which provide an eerie, flickering light.  There is a stone door to the south, another to west, and the door to dank hallway is to the east.  The west door is covered with an artful abstract mosaic which proves, on closer inspection, to have been formed from crushed and dyed fragments of bone.
    A tiny gold key is here. ( on the table )
    Your paladin JenLee is standing here, looking alert and ready.
    There is a wicked looking derro here, conjuring some sort of spell.
@@ -809,19 +497,7 @@ You pick up the gold key.
 
 > w
 [ Cannibal's Hut                                        Score: 20  Moves: 84 ]
-The walls of this room are entirely covered with bones, mostly legs and arms,
-to the point where the underlying stone is almost completely covered, all of
-which gives the impression of the interior of a Baba Yaga hut made from bone.
-What isn't bone is skin; there are a couple of pieces stretched here and
-there, covered with meticulous drawings that turn out to be directions for
-the proper carving of humans.  There is also a dizzying profusion of shelves,
-cabinets, ledges and shelves, all covered by countless gadgets and
-knick-knacks made of bone and skin, such as candle holders formed from the
-skulls of small animals, scrolls of vellum, a set of quills apparently made
-from finger bones, and so on.  The purpose of most of the objects is not
-entirely decipherable, but all were made with obvious skill and care.  A
-through search of the room would take days.  The only obvious exit is to the
-east, back to the derro lair.
+The walls of this room are entirely covered with bones, mostly legs and arms, to the point where the underlying stone is almost completely covered, all of which gives the impression of the interior of a Baba Yaga hut made from bone. What isn't bone is skin; there are a couple of pieces stretched here and there, covered with meticulous drawings that turn out to be directions for the proper carving of humans.  There is also a dizzying profusion of shelves, cabinets, ledges and shelves, all covered by countless gadgets and knick-knacks made of bone and skin, such as candle holders formed from the skulls of small animals, scrolls of vellum, a set of quills apparently made from finger bones, and so on.  The purpose of most of the objects is not entirely decipherable, but all were made with obvious skill and care.  A through search of the room would take days.  The only obvious exit is to the east, back to the derro lair.
    Your paladin JenLee is standing here, looking alert and ready.
    There is a hungry cannibal here, speculatively pinching your thigh.
 
@@ -835,42 +511,18 @@ You pick up the bone scissors.
 
 > e
 [ Derro Lair                                            Score: 20  Moves: 87 ]
-This is a triangular, arrowhead shaped room, with the long tip pointing
-north.  The jagged, disturbing wall sculpture and painting immediately inform
-you that you have entered a derro's lair.  It is well kept and clean, and
-contains a wooden table, a chair, and three tall, suspiciously fatty candles,
-one in each corner, which provide an eerie, flickering light.  There is a
-stone door to the south, another to west, and the door to dank hallway is to
-the east.  The west door is covered with an artful abstract mosaic which
-proves, on closer inspection, to have been formed from crushed and dyed
-fragments of bone.
+This is a triangular, arrowhead shaped room, with the long tip pointing north.  The jagged, disturbing wall sculpture and painting immediately inform you that you have entered a derro's lair.  It is well kept and clean, and contains a wooden table, a chair, and three tall, suspiciously fatty candles, one in each corner, which provide an eerie, flickering light.  There is a stone door to the south, another to west, and the door to dank hallway is to the east.  The west door is covered with an artful abstract mosaic which proves, on closer inspection, to have been formed from crushed and dyed fragments of bone.
    There is a small pool of sticky red blood here.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > e
 [ Dank Hallway, South                                   Score: 20  Moves: 88 ]
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > e
 [ Mage's Lab                                            Score: 20  Moves: 89 ]
-You are standing amongst the ruined remains of a magic lab.  There are heaps
-and piles of twisted lab equipment and long-decayed animal corpses, shards
-from shattered glassware glitter underneath your feet, and the air holds a
-delicate, heady scent of spices, incense, and other, less easily identified,
-components.  There are doors to the west and east, a tightly winding narrow
-staircase heads down, and another leads up.  To the south there is an open
-archway left by a wooden door which was ripped to splinters, its pieces cast
-to the side of the door.  Thick dust covers everything, though it is
-disturbed in a wide trail which leads between the south and east doors.
+You are standing amongst the ruined remains of a magic lab.  There are heaps and piles of twisted lab equipment and long-decayed animal corpses, shards from shattered glassware glitter underneath your feet, and the air holds a delicate, heady scent of spices, incense, and other, less easily identified, components.  There are doors to the west and east, a tightly winding narrow staircase heads down, and another leads up.  To the south there is an open archway left by a wooden door which was ripped to splinters, its pieces cast to the side of the door.  Thick dust covers everything, though it is disturbed in a wide trail which leads between the south and east doors.
    Your paladin JenLee is standing here, looking alert and ready.
 
 > conjure lantern
@@ -883,14 +535,7 @@ You already have the lantern.
 
 > s
 [ Supply Room                                           Score: 20  Moves: 92 ]
-From it's relatively small size and the splintered remnants of shelves pegged
-into the wall, you'd guess this was once a walk-in closet, a supply room for
-the mage lab.  Anything useful that might have been in this room, however,
-must have been pulverized long ago by the cataclysm which has raged here.
-There are deep furrows on the ground, huge gouges and dents in the walls,
-stones ranging from the tiny to the man-sized lay in a jumbled confusion, and
-the whole is covered with a scattered crust of fresh earth.  The only exit is
-through the doorway to north, through which you entered.
+From it's relatively small size and the splintered remnants of shelves pegged into the wall, you'd guess this was once a walk-in closet, a supply room for the mage lab.  Anything useful that might have been in this room, however, must have been pulverized long ago by the cataclysm which has raged here. There are deep furrows on the ground, huge gouges and dents in the walls, stones ranging from the tiny to the man-sized lay in a jumbled confusion, and the whole is covered with a scattered crust of fresh earth.  The only exit is through the doorway to north, through which you entered.
    There is a folded packet labeled "dried ichor" lying here.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
@@ -901,39 +546,19 @@ You pick up the dried ichor.
 
 > n
 [ Mage's Lab                                            Score: 20  Moves: 94 ]
-You are standing amongst the ruined remains of a magic lab.  There are heaps
-and piles of twisted lab equipment and long-decayed animal corpses, shards
-from shattered glassware glitter underneath your feet, and the air holds a
-delicate, heady scent of spices, incense, and other, less easily identified,
-components.  There are doors to the west and east, a tightly winding narrow
-staircase heads down, and another leads up.  To the south there is an open
-archway left by a wooden door which was ripped to splinters, its pieces cast
-to the side of the door.  Thick dust covers everything, though it is
-disturbed in a wide trail which leads between the south and east doors.
+You are standing amongst the ruined remains of a magic lab.  There are heaps and piles of twisted lab equipment and long-decayed animal corpses, shards from shattered glassware glitter underneath your feet, and the air holds a delicate, heady scent of spices, incense, and other, less easily identified, components.  There are doors to the west and east, a tightly winding narrow staircase heads down, and another leads up.  To the south there is an open archway left by a wooden door which was ripped to splinters, its pieces cast to the side of the door.  Thick dust covers everything, though it is disturbed in a wide trail which leads between the south and east doors.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
 > w
 [ Dank Hallway, South                                   Score: 20  Moves: 95 ]
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
 > n
 [ Dank Hallway, North End                               Score: 20  Moves: 96 ]
-This is the north end of a classic dungeon hallway; dank, dreary, dimly lit
-by torch stubs flickering halfheartedly in wall sconces.  The walls and floor
-are faintly wet with condensation, the ceiling is low and uneven, and the sum
-effect is oppressive and unpleasant.  A narrow stairway leads up, there is
-more of the hallway to the south, and to the north there is crude stone door.
+This is the north end of a classic dungeon hallway; dank, dreary, dimly lit by torch stubs flickering halfheartedly in wall sconces.  The walls and floor are faintly wet with condensation, the ceiling is low and uneven, and the sum effect is oppressive and unpleasant.  A narrow stairway leads up, there is more of the hallway to the south, and to the north there is crude stone door.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -941,20 +566,7 @@ more of the hallway to the south, and to the north there is crude stone door.
 [ Entry Chamber                                         Score: 40  Moves: 97 ]
 Suddenly, and without ceremony, the light in your magic lantern extinguishes, and the lantern itself fades into insubstantiality a moment later.
 
-You are in the entry hall of what appears to be a castle of extensive size,
-though it seems clear from the dust on the furnishings and its general state
-of disrepair that is has been long abandoned.  The previous owners were rich
-indeed, however, for looking down you note that the rug which runs wall to
-wall is actually a skull spider tapestry, apparently created to order, as it
-fits perfectly.  There is an imposing door to the north, and two smaller
-doors to the east and west.  A wide, grand, winding staircase heads up, while
-a narrower one leads down.  To the south is a complete shambles.  Reasoning
-from the usual plan for castles, the ballroom, dining room and such not
-should have been to the south.  However, some long past cataclysm has
-entirely caved in the south end of this entry hall, and, you would suspect,
-points behind.  You do see a narrow, winding path south into the rubble,
-however, though you also note a sickly sweet smell, not quite recognizable,
-coming from that general direction.
+You are in the entry hall of what appears to be a castle of extensive size, though it seems clear from the dust on the furnishings and its general state of disrepair that is has been long abandoned.  The previous owners were rich indeed, however, for looking down you note that the rug which runs wall to wall is actually a skull spider tapestry, apparently created to order, as it fits perfectly.  There is an imposing door to the north, and two smaller doors to the east and west.  A wide, grand, winding staircase heads up, while a narrower one leads down.  To the south is a complete shambles.  Reasoning from the usual plan for castles, the ballroom, dining room and such not should have been to the south.  However, some long past cataclysm has entirely caved in the south end of this entry hall, and, you would suspect, points behind.  You do see a narrow, winding path south into the rubble, however, though you also note a sickly sweet smell, not quite recognizable, coming from that general direction.
    There is a Heal manacord here.
    There is a Summon manacord here.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -978,25 +590,13 @@ You pick up the magic lantern.
 
 > d
 [ Dank Hallway, North End                              Score: 40  Moves: 102 ]
-This is the north end of a classic dungeon hallway; dank, dreary, dimly lit
-by torch stubs flickering halfheartedly in wall sconces.  The walls and floor
-are faintly wet with condensation, the ceiling is low and uneven, and the sum
-effect is oppressive and unpleasant.  A narrow stairway leads up, there is
-more of the hallway to the south, and to the north there is crude stone door.
+This is the north end of a classic dungeon hallway; dank, dreary, dimly lit by torch stubs flickering halfheartedly in wall sconces.  The walls and floor are faintly wet with condensation, the ceiling is low and uneven, and the sum effect is oppressive and unpleasant.  A narrow stairway leads up, there is more of the hallway to the south, and to the north there is crude stone door.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
 > s
 [ Dank Hallway, South                                  Score: 40  Moves: 103 ]
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -1018,15 +618,7 @@ You drop the manacord.
 
 > look
 [ Dank Hallway, South                                  Score: 40  Moves: 108 ]
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    There is a Heal manacord here.
    There is a Bless manacord here.
    There is a Summon manacord here.
@@ -1038,15 +630,7 @@ of course, is the north end of the hallway.
 [ Dank Hallway, South                                  Score: 40  Moves: 109 ]
 With a faint "bamf", a magin pops suddenly into the room.  It quickly realizes that you have no manacords, and so it teleports away again, clearly disappointed.
 
-This is the south end of the dank dungeon hallway, and generally it more or
-less resembles the north end.  There is, perhaps, a slightly higher
-concentration of rat dung, and the patches of wall fungus are a tad more
-artful, but these are minor differences.  There is a well-made, tightly
-fitted door to the east.  To the west, a crude stone door seems to have been
-completely over-hauled and rebuilt.  The door is painted with disturbing
-jagged patterns in black and white, and is clearly locked, with a
-complicated, ornate keyhole replacing the standard latch.  And to the north,
-of course, is the north end of the hallway.
+This is the south end of the dank dungeon hallway, and generally it more or less resembles the north end.  There is, perhaps, a slightly higher concentration of rat dung, and the patches of wall fungus are a tad more artful, but these are minor differences.  There is a well-made, tightly fitted door to the east.  To the west, a crude stone door seems to have been completely over-hauled and rebuilt.  The door is painted with disturbing jagged patterns in black and white, and is clearly locked, with a complicated, ornate keyhole replacing the standard latch.  And to the north, of course, is the north end of the hallway.
    There is a Heal manacord here.
    There is a Bless manacord here.
    There is a Summon manacord here.
@@ -1072,33 +656,13 @@ You pick up the heal manacord.
 
 > e
 [ Mage's Lab                                           Score: 40  Moves: 114 ]
-You are standing amongst the ruined remains of a magic lab.  There are heaps
-and piles of twisted lab equipment and long-decayed animal corpses, shards
-from shattered glassware glitter underneath your feet, and the air holds a
-delicate, heady scent of spices, incense, and other, less easily identified,
-components.  There are doors to the west and east, a tightly winding narrow
-staircase heads down, and another leads up.  To the south there is an open
-archway left by a wooden door which was ripped to splinters, its pieces cast
-to the side of the door.  Thick dust covers everything, though it is
-disturbed in a wide trail which leads between the south and east doors.
+You are standing amongst the ruined remains of a magic lab.  There are heaps and piles of twisted lab equipment and long-decayed animal corpses, shards from shattered glassware glitter underneath your feet, and the air holds a delicate, heady scent of spices, incense, and other, less easily identified, components.  There are doors to the west and east, a tightly winding narrow staircase heads down, and another leads up.  To the south there is an open archway left by a wooden door which was ripped to splinters, its pieces cast to the side of the door.  Thick dust covers everything, though it is disturbed in a wide trail which leads between the south and east doors.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
 > u
 [ Library                                              Score: 40  Moves: 115 ]
-You have entered a vandalized library, and are shuffling ankle deep in the
-debris of hundreds of books which have been ripped to pieces, their pages
-shredded, scattered, and urinated upon.  A stuffed leather chair has been
-hacked apart by an impatient axe (a dwarf's work, judging from the angle of
-the cuts) and a long oak table reduced to kinding.  The only point of order
-in the room is a locked cabinet, made of steel and finely trimmed in gold.
-The front of the cabinet is a transparent magical field, as hard as diamond
-to the touch, which reveals a few books and a manacord still in good
-condition within.  There are doors to the north and east, a narrow winding
-staircase leading down, and on the south wall there is a full length mirror
-which shows, not a reflection of the library, but an open, grassy field
-overlooking a valley.  You can feel a slight breeze through the mirror, and
-so understand it to be an eldritch portal of some kind.
+You have entered a vandalized library, and are shuffling ankle deep in the debris of hundreds of books which have been ripped to pieces, their pages shredded, scattered, and urinated upon.  A stuffed leather chair has been hacked apart by an impatient axe (a dwarf's work, judging from the angle of the cuts) and a long oak table reduced to kinding.  The only point of order in the room is a locked cabinet, made of steel and finely trimmed in gold. The front of the cabinet is a transparent magical field, as hard as diamond to the touch, which reveals a few books and a manacord still in good condition within.  There are doors to the north and east, a narrow winding staircase leading down, and on the south wall there is a full length mirror which shows, not a reflection of the library, but an open, grassy field overlooking a valley.  You can feel a slight breeze through the mirror, and so understand it to be an eldritch portal of some kind.
    A steel bookshelf with odd transparent panels stands against the wall.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
@@ -1162,19 +726,7 @@ You drop the manacord.
 [ Library                                              Score: 50  Moves: 128 ]
 With a faint "bamf", a magin pops suddenly into the room.  It quickly realizes that you have no manacords, and so it teleports away again, clearly disappointed.
 
-You have entered a vandalized library, and are shuffling ankle deep in the
-debris of hundreds of books which have been ripped to pieces, their pages
-shredded, scattered, and urinated upon.  A stuffed leather chair has been
-hacked apart by an impatient axe (a dwarf's work, judging from the angle of
-the cuts) and a long oak table reduced to kinding.  The only point of order
-in the room is a locked cabinet, made of steel and finely trimmed in gold.
-The front of the cabinet is a transparent magical field, as hard as diamond
-to the touch, which reveals a few books and a manacord still in good
-condition within.  There are doors to the north and east, a narrow winding
-staircase leading down, and on the south wall there is a full length mirror
-which shows, not a reflection of the library, but an open, grassy field
-overlooking a valley.  You can feel a slight breeze through the mirror, and
-so understand it to be an eldritch portal of some kind.
+You have entered a vandalized library, and are shuffling ankle deep in the debris of hundreds of books which have been ripped to pieces, their pages shredded, scattered, and urinated upon.  A stuffed leather chair has been hacked apart by an impatient axe (a dwarf's work, judging from the angle of the cuts) and a long oak table reduced to kinding.  The only point of order in the room is a locked cabinet, made of steel and finely trimmed in gold. The front of the cabinet is a transparent magical field, as hard as diamond to the touch, which reveals a few books and a manacord still in good condition within.  There are doors to the north and east, a narrow winding staircase leading down, and on the south wall there is a full length mirror which shows, not a reflection of the library, but an open, grassy field overlooking a valley.  You can feel a slight breeze through the mirror, and so understand it to be an eldritch portal of some kind.
    There is a Heal manacord here.
    There is a Bless manacord here.
    There is a Charm manacord here.
@@ -1222,15 +774,7 @@ The inscriptions generally express one or another mawkish romantic sentiment. Th
 
 > n
 [ Ruined Chapel                                        Score: 50  Moves: 136 ]
-This room, which has doors to the west and south, is the ruined wreck of a
-True Church chapel.  Everything which could be stolen or broken has been;
-there are slashed portraits of saints on the walls, countless shards of
-broken holy water vials, the twisted remains of metal and wooden religious
-symbols, various soiled swatches of ceremonial garments, and a large bare
-spot on the floor where it seems clear a rug once lay.  The only thing
-remaining is a great iron block of an altar, too ponderous to move and too
-solid to dent, and even that has been covered with paint and obscene,
-blasphemous graffiti.
+This room, which has doors to the west and south, is the ruined wreck of a True Church chapel.  Everything which could be stolen or broken has been; there are slashed portraits of saints on the walls, countless shards of broken holy water vials, the twisted remains of metal and wooden religious symbols, various soiled swatches of ceremonial garments, and a large bare spot on the floor where it seems clear a rug once lay.  The only thing remaining is a great iron block of an altar, too ponderous to move and too solid to dent, and even that has been covered with paint and obscene, blasphemous graffiti.
    A paladin's long sword is lying here.
    There is an altar of the First Church here, gleaming with subdued sanctity.
    Your paladin JenLee is standing here, looking alert and ready.
@@ -1266,15 +810,7 @@ It is dark. You can't see anything.
 
 > s
 [ Grue Valley, North Bank                              Score: 50  Moves: 142 ]
-You are standing on the grassy, flower covered north bank of a deep valley.
-Behind you, to the north, a magic portal hangs in mid air, its far terminus
-shrouded in darkness.  In the distance to the south, you see the far bank of
-the valley, and just beyond it is a cliff face into which is cut an enormous
-door.  Between you and the south bank is a deep valley.  On closer
-inspection, it seems to be the site of an ugly and intensive war, as you can
-see horrific fanged and clawed abominations stalking each other, killing
-mercilessly whenever an advantage can be gained, sometime piling up on some
-injured victim in an ugly blood lust reminiscent of feeding sharks.
+You are standing on the grassy, flower covered north bank of a deep valley. Behind you, to the north, a magic portal hangs in mid air, its far terminus shrouded in darkness.  In the distance to the south, you see the far bank of the valley, and just beyond it is a cliff face into which is cut an enormous door.  Between you and the south bank is a deep valley.  On closer inspection, it seems to be the site of an ugly and intensive war, as you can see horrific fanged and clawed abominations stalking each other, killing mercilessly whenever an advantage can be gained, sometime piling up on some injured victim in an ugly blood lust reminiscent of feeding sharks.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -1286,18 +822,7 @@ In a sudden frenzy, the air about you begins to blow and boil, whipping your hai
 [ Grue Valley, South Bank                              Score: 50  Moves: 144 ]
 Sensing your intent, Jeff transforms himself completely into a whirlpool of air and transports you, undisturbed and calm at its eye, to the south bank of the valley of the grue.
 
-You are standing on the grassy, flower covered south bank of a deep valley.
-Behind you, to the south, there is a cliff face with an enormous door.  On
-closer inspection, you can see that the door is has been carefully and
-completely scribed with a glyph whose malice and evil is palpable.  To the
-east and west, everything suddenly disappears, as if an artist had erased
-part of the scene and then paused.  In the distance to the north, you see the
-far bank of the valley, and just beyond it is an odd, man-sized break in the
-air's continuity.  Between you and the north bank is a deep valley.  On
-closer inspection, it seems to be the site of an ugly and intensive war, as
-you can see horrific fanged and clawed abominations stalking each other,
-killing mercilessly whenever an advantage can be gained, sometime piling up
-on some injured victim in an ugly blood lust reminiscent of feeding sharks.
+You are standing on the grassy, flower covered south bank of a deep valley. Behind you, to the south, there is a cliff face with an enormous door.  On closer inspection, you can see that the door is has been carefully and completely scribed with a glyph whose malice and evil is palpable.  To the east and west, everything suddenly disappears, as if an artist had erased part of the scene and then paused.  In the distance to the north, you see the far bank of the valley, and just beyond it is an odd, man-sized break in the air's continuity.  Between you and the north bank is a deep valley.  On closer inspection, it seems to be the site of an ugly and intensive war, as you can see horrific fanged and clawed abominations stalking each other, killing mercilessly whenever an advantage can be gained, sometime piling up on some injured victim in an ugly blood lust reminiscent of feeding sharks.
    There is a magical glyph here, radiating evil menace. ( on the door )
    Your paladin JenLee is standing here, looking alert and ready.
    Jeff the Genii is floating here, watching you in a friendly fashion.
@@ -1317,10 +842,7 @@ With a rueful smile, Jeff begins to fade away, as the duration of his summoning 
 
 You have entered the chamber of the Demon of Dark Desire.  It is sparsely furnished, with walls and floor inlaid in black tile, and a subtly incorrect representation of the night sky laid out in the ceiling, using what appear to be thumb sized diamonds to represent the stars.  A single shelf, made of ironwood died black, runs across the west and south walls.  On that shelf, on a bed of black velvet, are an assortment of crystal decanters, each in the startlingly realistic semblance of a man or woman.  You see each of the primary races (human, elf, dwarf and hobbit) represented, along with many others not immediately recognizable.  Each decanter is empty, and their plugs or tops are laid carelessly next to them, in obvious contrast to the careful arrangement of the decanters themselves in various artful poses or tableau.
 
-There is an exit to north which leads to the south bank of Grue Valley.  To
-the east there is a round passageway, rimmed with a black metal which absorbs
-almost all light.  The passageway itself is faintly lit by occasional sparks
-of electric blue light.
+There is an exit to north which leads to the south bank of Grue Valley.  To the east there is a round passageway, rimmed with a black metal which absorbs almost all light.  The passageway itself is faintly lit by occasional sparks of electric blue light.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -1344,12 +866,7 @@ neanderthal
 [ Ritual Room                                          Score: 50  Moves: 148 ]
 With that, the streaky light barrier on the east archway fizzles, sparks, and then fades away entirely.  You hurry through, before the ward can reform itself.
 
-You are in the ritual room of the Demon of Dark Desire.  The walls are
-currently draped in grey velvet, and a pattern, drawn in chalk on the floor,
-has been partially traced by what seems to be a thin rope made of human
-flesh.  In the center of the pattern is a metal stand.  The only other
-fixture in the room is a chest high shelf on the wall near the passageway to
-the west, which is the only exit.
+You are in the ritual room of the Demon of Dark Desire.  The walls are currently draped in grey velvet, and a pattern, drawn in chalk on the floor, has been partially traced by what seems to be a thin rope made of human flesh.  In the center of the pattern is a metal stand.  The only other fixture in the room is a chest high shelf on the wall near the passageway to the west, which is the only exit.
    There is a 1' cubic cage here, made of paper covered with minute writing.
    There is a clearly magical gem and chain amulet here. ( on the shelf )
    Your paladin JenLee is standing here, looking alert and ready.
@@ -1378,27 +895,13 @@ You pick up the astral amulet.
 [ Demon Chamber                                        Score: 50  Moves: 153 ]
 You have entered the chamber of the Demon of Dark Desire.  It is sparsely furnished, with walls and floor inlaid in black tile, and a subtly incorrect representation of the night sky laid out in the ceiling, using what appear to be thumb sized diamonds to represent the stars.  A single shelf, made of ironwood died black, runs across the west and south walls.  On that shelf, on a bed of black velvet, are an assortment of crystal decanters, each in the startlingly realistic semblance of a man or woman.  You see each of the primary races (human, elf, dwarf and hobbit) represented, along with many others not immediately recognizable.  Each decanter is empty, and their plugs or tops are laid carelessly next to them, in obvious contrast to the careful arrangement of the decanters themselves in various artful poses or tableau.
 
-There is an exit to north which leads to the south bank of Grue Valley.  To
-the east there is a round passageway, rimmed with a black metal which absorbs
-almost all light.  The passageway itself is faintly lit by occasional sparks
-of electric blue light.
+There is an exit to north which leads to the south bank of Grue Valley.  To the east there is a round passageway, rimmed with a black metal which absorbs almost all light.  The passageway itself is faintly lit by occasional sparks of electric blue light.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
 > n
 [ Grue Valley, South Bank                              Score: 50  Moves: 154 ]
-You are standing on the grassy, flower covered south bank of a deep valley.
-Behind you, to the south, there is a cliff face with an enormous door.  On
-closer inspection, you can see that the door is has been carefully and
-completely scribed with a glyph whose malice and evil is palpable.  To the
-east and west, everything suddenly disappears, as if an artist had erased
-part of the scene and then paused.  In the distance to the north, you see the
-far bank of the valley, and just beyond it is an odd, man-sized break in the
-air's continuity.  Between you and the north bank is a deep valley.  On
-closer inspection, it seems to be the site of an ugly and intensive war, as
-you can see horrific fanged and clawed abominations stalking each other,
-killing mercilessly whenever an advantage can be gained, sometime piling up
-on some injured victim in an ugly blood lust reminiscent of feeding sharks.
+You are standing on the grassy, flower covered south bank of a deep valley. Behind you, to the south, there is a cliff face with an enormous door.  On closer inspection, you can see that the door is has been carefully and completely scribed with a glyph whose malice and evil is palpable.  To the east and west, everything suddenly disappears, as if an artist had erased part of the scene and then paused.  In the distance to the north, you see the far bank of the valley, and just beyond it is an odd, man-sized break in the air's continuity.  Between you and the north bank is a deep valley.  On closer inspection, it seems to be the site of an ugly and intensive war, as you can see horrific fanged and clawed abominations stalking each other, killing mercilessly whenever an advantage can be gained, sometime piling up on some injured victim in an ugly blood lust reminiscent of feeding sharks.
    There is a magical glyph here, radiating evil menace. ( on the door )
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
@@ -1409,12 +912,7 @@ You have visited 20 locations (out of 35 in the game)
 
 > e
 [ Astral Plane                                         Score: 50  Moves: 155 ]
-You find yourself abruptly surrounded by empty air, shot through with
-sparkles of a delicate, robin's egg blue.  The effect is vertiginous, and you
-find your stomach protesting as you attempt to develop some means of
-consistent orientation.  Off in the distance, in a direction we may as well
-call "down", you think you spy a wooden door, floating incongruously
-unanchored in the ether.
+You find yourself abruptly surrounded by empty air, shot through with sparkles of a delicate, robin's egg blue.  The effect is vertiginous, and you find your stomach protesting as you attempt to develop some means of consistent orientation.  Off in the distance, in a direction we may as well call "down", you think you spy a wooden door, floating incongruously unanchored in the ether.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -1423,12 +921,7 @@ unanchored in the ether.
 [ Astral Plane                                          Score: 0  Moves: 155 ]
 With a soft trill of delighted freedom, the immaculate dove, the Soul Song, launches itself from your shoulder into the Astral Plane.  You watch it fly, and as it goes it seems to grow, and stretch, and grow, and stretch, until it as huge as the observable universe and as thin as gossamer.  Eventually it seems to dissipate altogether, spreading itself through the Astral Plane, the place of dreams and hopes.  Looking down, you see yourself beginning to dissolve as well.  You soon will wake in your own bed, the events of this night a confused and unrecollectable jumble --- but still, throughout the rest of your life, especially when things seem darkest and most bleak, a dove's liquid liquid trilling will come to you and speak of hope, and you will be comforted. Your spirituality level is 95 out of a possible 100. JenLee's spirituality level is 100 out of a possible 100.
 
-You find yourself abruptly surrounded by empty air, shot through with
-sparkles of a delicate, robin's egg blue.  The effect is vertiginous, and you
-find your stomach protesting as you attempt to develop some means of
-consistent orientation.  Off in the distance, in a direction we may as well
-call "down", you think you spy a wooden door, floating incongruously
-unanchored in the ether.
+You find yourself abruptly surrounded by empty air, shot through with sparkles of a delicate, robin's egg blue.  The effect is vertiginous, and you find your stomach protesting as you attempt to develop some means of consistent orientation.  Off in the distance, in a direction we may as well call "down", you think you spy a wooden door, floating incongruously unanchored in the ether.
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 

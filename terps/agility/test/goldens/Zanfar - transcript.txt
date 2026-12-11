@@ -28,26 +28,12 @@ The ground here is covered in weeds and ivy, and as you cautiously push aside so
 [Press any key...]
 
 [ Gravelled Patch                                         Score: 0  Moves: 0 ]
-The circular area sparsely covered with gravel is the same, but you now
-see an enormous gateway looming to the South, and the unkempt grounds of
-a large estate visible beyond them.  The gates are locked, predictably,
-with an ancient padlock and a few coils of equally ancient chain.  There
-is no way through or under the gates, and they are unclimbable. Turning
-away in disappointment you see a thick hedge of brambles on either side
-of the gates, and you start poking and prodding hopefully, trying not to
-get too scratched in the process.  Eureka!  You discover a barely
-discernible tunnel in the spiky thorns, probably made by some animal,
-which you might just be able to squeeze through.  You grit your teeth,
-lower your head, and walk tentatively forwards in an undignified crouch.
+The circular area sparsely covered with gravel is the same, but you now see an enormous gateway looming to the South, and the unkempt grounds of a large estate visible beyond them.  The gates are locked, predictably, with an ancient padlock and a few coils of equally ancient chain.  There is no way through or under the gates, and they are unclimbable. Turning away in disappointment you see a thick hedge of brambles on either side of the gates, and you start poking and prodding hopefully, trying not to get too scratched in the process.  Eureka!  You discover a barely discernible tunnel in the spiky thorns, probably made by some animal, which you might just be able to squeeze through.  You grit your teeth, lower your head, and walk tentatively forwards in an undignified crouch.
        There is a brass plaque here
 
 > se
 [ Overgrown Garden                                        Score: 5  Moves: 1 ]
-This looks like the back garden of a ruined manor, whose thick stone
-walls lie to the South. To the North is a thick hedge of brambles, and
-you realize that the small tunnel you forced your way through is entirely
-invisible from here. It looks as though you won't be able to return that
-way.
+This looks like the back garden of a ruined manor, whose thick stone walls lie to the South. To the North is a thick hedge of brambles, and you realize that the small tunnel you forced your way through is entirely invisible from here. It looks as though you won't be able to return that way.
      You see a serviceable rucksack made of tan canvas.
 
 > get rucksack
@@ -64,8 +50,7 @@ Old moss-covered logs are stacked in a neat pile on the ground, all chopped to r
 
 > ne
 [ Behind Woodpile                                         Score: 5  Moves: 5 ]
-Pushing your way through knee-high weeds and brambles you discover a
-tiny paved area behind the moss-covered logs.
+Pushing your way through knee-high weeds and brambles you discover a tiny paved area behind the moss-covered logs.
        You see a blunt axe
 
 > get axe
@@ -78,8 +63,7 @@ Old moss-covered logs are stacked in a neat pile on the ground, all chopped to r
 
 > e
 [ Back Yard                                               Score: 5  Moves: 8 ]
-The back yard contains a few piles of old and unidentifiable rubbish,
-which lean drunkenly in various stages of decomposition.
+The back yard contains a few piles of old and unidentifiable rubbish, which lean drunkenly in various stages of decomposition.
        You see a short length of bent wire here.
 
 > get wire
@@ -88,10 +72,7 @@ You pick up the bent wire.
 
 > e
 [ Weedpatch                                              Score: 5  Moves: 10 ]
-You are standing in a clump of tall weeds, which look (and feel)
-suspiciously like nettles. You walk about carefully, trying to avoid
-contact with the most lethal-looking weeds. Ivy grows over everything,
-and huge patches of dandelion and clover look quite attractive.
+You are standing in a clump of tall weeds, which look (and feel) suspiciously like nettles. You walk about carefully, trying to avoid contact with the most lethal-looking weeds. Ivy grows over everything, and huge patches of dandelion and clover look quite attractive.
        You see some smelly garlic here
      There is a Hungry Rabbit here! He hops about, looking for juicy weeds.
 
@@ -109,12 +90,7 @@ You climb up to a comfortable fork in the trunk of the oak, and pause to look at
 
 > u
 [ Tree Top                                              Score: 20  Moves: 14 ]
-You are now up in the highest branches, swaying precariously and feeling
-slightly sea-sick. However, the view more than makes up for the nausea
-you experience, and you gaze about with interest at the panorama spread
-below. The sea below the cliffs to the East sparkles in the sunlight, and
-the white sand of the beach looks like a strip of cottonwool from your
-vantage point high in the tree.
+You are now up in the highest branches, swaying precariously and feeling slightly sea-sick. However, the view more than makes up for the nausea you experience, and you gaze about with interest at the panorama spread below. The sea below the cliffs to the East sparkles in the sunlight, and the white sand of the beach looks like a strip of cottonwool from your vantage point high in the tree.
        You see a bird's nest
      There is an emerald Earthworm ( inside the nest )
 
@@ -149,11 +125,7 @@ Standing on the pure white sand of this little beach you look Eastwards out to s
 
 > n
 [ Sand Dunes                                            Score: 20  Moves: 22 ]
-You scramble over the smaller boulders, and squeeze between the larger
-ones, and finally come to a remote corner of the beach. The dunes are
-covered with a reed-like seagrass, which waves gently in the stiff
-breeze blowing in from the sea. The forest is to the North, and sheer
-cliffs to the West.
+You scramble over the smaller boulders, and squeeze between the larger ones, and finally come to a remote corner of the beach. The dunes are covered with a reed-like seagrass, which waves gently in the stiff breeze blowing in from the sea. The forest is to the North, and sheer cliffs to the West.
        You see a rubber ball here
 
 > get ball
@@ -174,10 +146,7 @@ In  shallow  water (in  the boat). You gingerly pick up a pair of oars lying in 
 
 > e
 [ Deep Water                                            Score: 20  Moves: 27 ]
-In deep water (in the boat). You row East, away from the beach, and pause
-for a while to catch you breath. The water here is amazingly clear - a
-lovely shade of aquamarine - and you can see small fish darting around
-beneath the surface.
+In deep water (in the boat). You row East, away from the beach, and pause for a while to catch you breath. The water here is amazingly clear - a lovely shade of aquamarine - and you can see small fish darting around beneath the surface.
        You see a plastic lunchbox
 
 > open lunchbox
@@ -196,8 +165,7 @@ You pick up the pearl platypus.
 
 > u
 [ Rocky Summit                                          Score: 40  Moves: 31 ]
-You climb nimbly to the top of the rock. There is a narrow crevice which
-runs horizontally through the flat surface of the summit.
+You climb nimbly to the top of the rock. There is a narrow crevice which runs horizontally through the flat surface of the summit.
      There is an aluminium zygal ( in the crevice )
 
 > get zygal
@@ -210,10 +178,7 @@ You pick up the aluminium zygal.
 
 > sw
 [ Deep Water                                            Score: 40  Moves: 34 ]
-In deep water (in the boat). You row East, away from the beach, and pause
-for a while to catch you breath. The water here is amazingly clear - a
-lovely shade of aquamarine - and you can see small fish darting around
-beneath the surface.
+In deep water (in the boat). You row East, away from the beach, and pause for a while to catch you breath. The water here is amazingly clear - a lovely shade of aquamarine - and you can see small fish darting around beneath the surface.
        You see a plastic lunchbox
 
 > w
@@ -246,10 +211,7 @@ Standing under the many shady trees in this part of the forest, you feel a mood 
 
 > w
 [ Weedpatch                                             Score: 40  Moves: 42 ]
-You are standing in a clump of tall weeds, which look (and feel)
-suspiciously like nettles. You walk about carefully, trying to avoid
-contact with the most lethal-looking weeds. Ivy grows over everything,
-and huge patches of dandelion and clover look quite attractive.
+You are standing in a clump of tall weeds, which look (and feel) suspiciously like nettles. You walk about carefully, trying to avoid contact with the most lethal-looking weeds. Ivy grows over everything, and huge patches of dandelion and clover look quite attractive.
        You see some smelly garlic here
      There is a Hungry Rabbit here! He hops about, looking for juicy weeds.
 
@@ -263,16 +225,12 @@ The scullery has quarry tiles on the floor, and there seems to be a large variet
 
 > w
 [ Spacious Kitchen                                      Score: 40  Moves: 45 ]
-A huge coal-burning stove takes up half the Southern wall, and a scrubbed
-wooden table stands in the centre of the kitchen. Utensils, pots, pans and
-other kitchen knick-knacks hang from hooks in the wall. A thick layer of
-dust covers everything.
+A huge coal-burning stove takes up half the Southern wall, and a scrubbed wooden table stands in the centre of the kitchen. Utensils, pots, pans and other kitchen knick-knacks hang from hooks in the wall. A thick layer of dust covers everything.
        There is a spacious kitchen cupboard here.
 
 > w
 [ Kitchen Entrance                                      Score: 40  Moves: 46 ]
-The entrance serves as a storage area for the overflow of kitchen equipment.
-Shelves line the walls, and tea-chests are stacked neatly in a corner.
+The entrance serves as a storage area for the overflow of kitchen equipment. Shelves line the walls, and tea-chests are stacked neatly in a corner.
       An old tin trunk has been pushed into a dark corner of the Kitchen.
 
 > unlock trunk with wire
@@ -308,11 +266,7 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > n
 [ Dining Room                                           Score: 55  Moves: 54 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a massive oak sideboard
 
 > unlock sideboard with wire
@@ -339,12 +293,7 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > s
 [ Library                                               Score: 70  Moves: 60 ]
-The library houses an extensive collection of books. Bookshelves line the
-walls from floor to ceiling, and valuable books have been put under glass
-on display tables, open at certain pages so that visitors can admire and
-examine them. Special lighting has been installed in the ceiling to ensure
-that enough light would be available for reading, and large armchairs
-are dotted about in no particular order.
+The library houses an extensive collection of books. Bookshelves line the walls from floor to ceiling, and valuable books have been put under glass on display tables, open at certain pages so that visitors can admire and examine them. Special lighting has been installed in the ceiling to ensure that enough light would be available for reading, and large armchairs are dotted about in no particular order.
        You can see a dusty grimoire here
 
 > unlock grimoire with zygal
@@ -357,6 +306,7 @@ You have opened the grimoire.
 Inside, you see the following:
        An ancient spellbook is here
       You see a jasper Jaguar here
+
        You see a metal doorkey
 
 > get spellbook
@@ -400,18 +350,12 @@ A large frieze of rabbits, ducks and puppies decorates two walls - this is quite
 
 > n
 [ Master Bedroom                                       Score: 115  Moves: 72 ]
-Floral drapes obscure the North window, wallpaper peels away from the
-walls, and there is strong evidence of rising damp in the North wall.
-Everything smells of mildew, and it's a miracle the Persian rugs are
-still intact. A walk-in wardrobe runs the entire length of the West
-wall.
+Floral drapes obscure the North window, wallpaper peels away from the walls, and there is strong evidence of rising damp in the North wall. Everything smells of mildew, and it's a miracle the Persian rugs are still intact. A walk-in wardrobe runs the entire length of the West wall.
      There is an emperor-sized bed here, on castors.
 
 > in
 [ In Wardrobe                                          Score: 115  Moves: 73 ]
-In the cramped confines of the wardrobe you see that only a few items
-remain, including a drab old grey woollen dressing gown. Everything
-reeks of mothballs, and you begin to sneeze.
+In the cramped confines of the wardrobe you see that only a few items remain, including a drab old grey woollen dressing gown. Everything reeks of mothballs, and you begin to sneeze.
        You see a glorious evening jacket
 
 > open jacket
@@ -426,11 +370,7 @@ You pick up the crystal chameleon.
 
 > e
 [ Master Bedroom                                       Score: 130  Moves: 76 ]
-Floral drapes obscure the North window, wallpaper peels away from the
-walls, and there is strong evidence of rising damp in the North wall.
-Everything smells of mildew, and it's a miracle the Persian rugs are
-still intact. A walk-in wardrobe runs the entire length of the West
-wall.
+Floral drapes obscure the North window, wallpaper peels away from the walls, and there is strong evidence of rising damp in the North wall. Everything smells of mildew, and it's a miracle the Persian rugs are still intact. A walk-in wardrobe runs the entire length of the West wall.
      There is an emperor-sized bed here, on castors.
 
 > d
@@ -459,13 +399,7 @@ You are at the bottom of a steep flight of wooden steps, standing on a dirt floo
 
 > u
 [ Inside Rotunda                                       Score: 130  Moves: 83 ]
-Light filters dimly through the broken planks covering the doorway to
-the East. This was probably a storage area for unused garden furniture
-during the Winter months. Old deckchairs with rotting canvas sprawl
-against a wall, and a garden bench, some flower-pots and other relics
-of years gone by have been randomly dragged into the rotunda. There is
-a trapdoor in the rough wooden flooring, which reveals steep steps
-disappearing at a perilous angle into blackness.
+Light filters dimly through the broken planks covering the doorway to the East. This was probably a storage area for unused garden furniture during the Winter months. Old deckchairs with rotting canvas sprawl against a wall, and a garden bench, some flower-pots and other relics of years gone by have been randomly dragged into the rotunda. There is a trapdoor in the rough wooden flooring, which reveals steep steps disappearing at a perilous angle into blackness.
        There is an old-fashioned metal locker here.
 
 > unlock locker with doorkey
@@ -518,10 +452,7 @@ You are clinging for dear life to the ornamental ironwork that circles the domed
 
 > u
 [ Top of Roof                                          Score: 150  Moves: 95 ]
-Using the lacy ironwork to help you climb the steep slope of the roof,
-you manage to reach the topmost point of the dome. You sit down carefully
-next to the weathercock, both of you gazing over the vista spread out
-below.
+Using the lacy ironwork to help you climb the steep slope of the roof, you manage to reach the topmost point of the dome. You sit down carefully next to the weathercock, both of you gazing over the vista spread out below.
        You see an ordinary matchbox
 
 > open matchbox
@@ -556,13 +487,7 @@ This is the very heart of the maze! A large grassy area nestles between the towe
 
 > in
 [ Inside Rotunda                                      Score: 165  Moves: 103 ]
-Light filters dimly through the broken planks covering the doorway to
-the East. This was probably a storage area for unused garden furniture
-during the Winter months. Old deckchairs with rotting canvas sprawl
-against a wall, and a garden bench, some flower-pots and other relics
-of years gone by have been randomly dragged into the rotunda. There is
-a trapdoor in the rough wooden flooring, which reveals steep steps
-disappearing at a perilous angle into blackness.
+Light filters dimly through the broken planks covering the doorway to the East. This was probably a storage area for unused garden furniture during the Winter months. Old deckchairs with rotting canvas sprawl against a wall, and a garden bench, some flower-pots and other relics of years gone by have been randomly dragged into the rotunda. There is a trapdoor in the rough wooden flooring, which reveals steep steps disappearing at a perilous angle into blackness.
        You see a metal doorkey
        There is an old-fashioned metal locker here.
 
@@ -592,11 +517,7 @@ You are on a steep flight of stone steps, cut into a rock wall and descending at
 
 > u
 [ Master Bedroom                                      Score: 165  Moves: 110 ]
-Floral drapes obscure the North window, wallpaper peels away from the
-walls, and there is strong evidence of rising damp in the North wall.
-Everything smells of mildew, and it's a miracle the Persian rugs are
-still intact. A walk-in wardrobe runs the entire length of the West
-wall.
+Floral drapes obscure the North window, wallpaper peels away from the walls, and there is strong evidence of rising damp in the North wall. Everything smells of mildew, and it's a miracle the Persian rugs are still intact. A walk-in wardrobe runs the entire length of the West wall.
      There is an emperor-sized bed here, on castors.
 
 > s
@@ -617,21 +538,13 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > s
 [ Library                                             Score: 165  Moves: 115 ]
-The library houses an extensive collection of books. Bookshelves line the
-walls from floor to ceiling, and valuable books have been put under glass
-on display tables, open at certain pages so that visitors can admire and
-examine them. Special lighting has been installed in the ceiling to ensure
-that enough light would be available for reading, and large armchairs
-are dotted about in no particular order.
+The library houses an extensive collection of books. Bookshelves line the walls from floor to ceiling, and valuable books have been put under glass on display tables, open at certain pages so that visitors can admire and examine them. Special lighting has been installed in the ceiling to ensure that enough light would be available for reading, and large armchairs are dotted about in no particular order.
      There is an aluminium zygal
        You can see a dusty grimoire here
 
 > e
 [ Study                                               Score: 165  Moves: 116 ]
-This is really an extension of the library to the West, and is furnished
-in the same vein, with bookcases, shelving and display tables. There is
-something decidedly peculiar about the North wall, and as you look, it
-seems to shimmer with a strange force.
+This is really an extension of the library to the West, and is furnished in the same vein, with bookcases, shelving and display tables. There is something decidedly peculiar about the North wall, and as you look, it seems to shimmer with a strange force.
       There is a Baroque Harpsichord here which looks a valuable antique.
      There is an old-fashioned writing desk here.
 
@@ -677,12 +590,7 @@ You pick up the tufflon keycard.
 
 > w
 [ Library                                             Score: 180  Moves: 125 ]
-The library houses an extensive collection of books. Bookshelves line the
-walls from floor to ceiling, and valuable books have been put under glass
-on display tables, open at certain pages so that visitors can admire and
-examine them. Special lighting has been installed in the ceiling to ensure
-that enough light would be available for reading, and large armchairs
-are dotted about in no particular order.
+The library houses an extensive collection of books. Bookshelves line the walls from floor to ceiling, and valuable books have been put under glass on display tables, open at certain pages so that visitors can admire and examine them. Special lighting has been installed in the ceiling to ensure that enough light would be available for reading, and large armchairs are dotted about in no particular order.
      There is an aluminium zygal
        You can see a dusty grimoire here
 
@@ -692,11 +600,7 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > n
 [ Dining Room                                         Score: 180  Moves: 127 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
@@ -710,21 +614,12 @@ It is dark. You can't see anything.
 
 > e
 [ Trophy Room                                         Score: 180  Moves: 130 ]
-This is where the previous owners must have stored all their trophies -
-cups won for various sporting activities, ribbons, crystal bowls, and
-engraved plaques. Nothing remains now except the empty cases and
-cabinets, and a red rosette on the floor. A low table and some mismatched
-chairs with stuffing oozing out are the only furniture.
+This is where the previous owners must have stored all their trophies - cups won for various sporting activities, ribbons, crystal bowls, and engraved plaques. Nothing remains now except the empty cases and cabinets, and a red rosette on the floor. A low table and some mismatched chairs with stuffing oozing out are the only furniture.
        A beechwood display cabinet is prominently placed.
 
 > s
 [ Reading Room                                        Score: 180  Moves: 131 ]
-Some comfortable chairs, a table and a desk give this room a cosy feel.
-Newspapers yellowed with age lie strewn on the carpet, and a few books
-are piled on a table. A large globe of the world stands in splendid
-isolation in the centre of the room, and reading lamps as well as
-standard lamps provide more than adequate illumination.  There is a small
-fireplace in the South wall, with a polished wood surround and mantel.
+Some comfortable chairs, a table and a desk give this room a cosy feel. Newspapers yellowed with age lie strewn on the carpet, and a few books are piled on a table. A large globe of the world stands in splendid isolation in the centre of the room, and reading lamps as well as standard lamps provide more than adequate illumination.  There is a small fireplace in the South wall, with a polished wood surround and mantel.
        A cordless lamp is here
 
 > get lamp
@@ -737,11 +632,7 @@ The lamp is now on.
 
 > n
 [ Trophy Room                                         Score: 180  Moves: 134 ]
-This is where the previous owners must have stored all their trophies -
-cups won for various sporting activities, ribbons, crystal bowls, and
-engraved plaques. Nothing remains now except the empty cases and
-cabinets, and a red rosette on the floor. A low table and some mismatched
-chairs with stuffing oozing out are the only furniture.
+This is where the previous owners must have stored all their trophies - cups won for various sporting activities, ribbons, crystal bowls, and engraved plaques. Nothing remains now except the empty cases and cabinets, and a red rosette on the floor. A low table and some mismatched chairs with stuffing oozing out are the only furniture.
        A beechwood display cabinet is prominently placed.
 
 > w
@@ -750,22 +641,14 @@ This central Hall connects the West side of the manor to the East side. Your foo
 
 > w
 [ Vast Ballroom                                       Score: 180  Moves: 136 ]
-Your entire house could probably fit into this room! It runs from West to
-East, and as you walk about you can still feel the remains of French
-polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl
-around in sweeping circles for a moment. A cracked mirror along the South
-wall reflects everything behind you, making the ballroom feel even larger
-than it is.
+Your entire house could probably fit into this room! It runs from West to East, and as you walk about you can still feel the remains of French polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl around in sweeping circles for a moment. A cracked mirror along the South wall reflects everything behind you, making the ballroom feel even larger than it is.
      A gigantic mirror is attached to the South wall.
 
 > push mirror
 [ Secret Chamber                                      Score: 195  Moves: 137 ]
 You hesitantly reach out a finger to touch the crack in the mirror. A feeling  of  dizziness  overwhelms you for a second or two, the mirror sways and shimmers before your eyes, and the scene reflected in the mirror seems to be dissolving. You blink a few times, then open your eyes and look around.
 
-This room has been sturdily constructed, obviously to keep precious objects
-safe. The floor, ceiling and walls have all been built from heavy stone
-blocks, with a few air-vents in the cornices so any occupants could not
-suffocate.
+This room has been sturdily constructed, obviously to keep precious objects safe. The floor, ceiling and walls have all been built from heavy stone blocks, with a few air-vents in the cornices so any occupants could not suffocate.
        You see a shimmering stone wall to the South
      A titanium safe is deeply embedded in the West wall.
 
@@ -787,10 +670,7 @@ You pick up the diamond dinosaur.
 [ Study                                               Score: 215  Moves: 141 ]
 You give the stone wall a firm push, and discover that your hands seem to slide into the wall itself. Puzzled, you withdraw your hands and try again, and this time you step forwards as you push and find your whole body passing through the wall to the other side, as though the wall were made of a semi-liquid substance like jelly.
 
-This is really an extension of the library to the West, and is furnished
-in the same vein, with bookcases, shelving and display tables. There is
-something decidedly peculiar about the North wall, and as you look, it
-seems to shimmer with a strange force.
+This is really an extension of the library to the West, and is furnished in the same vein, with bookcases, shelving and display tables. There is something decidedly peculiar about the North wall, and as you look, it seems to shimmer with a strange force.
       There is a Baroque Harpsichord here which looks a valuable antique.
      There is an old-fashioned writing desk here.
 
@@ -804,12 +684,7 @@ You drop the keycard.
 
 > w
 [ Library                                             Score: 215  Moves: 144 ]
-The library houses an extensive collection of books. Bookshelves line the
-walls from floor to ceiling, and valuable books have been put under glass
-on display tables, open at certain pages so that visitors can admire and
-examine them. Special lighting has been installed in the ceiling to ensure
-that enough light would be available for reading, and large armchairs
-are dotted about in no particular order.
+The library houses an extensive collection of books. Bookshelves line the walls from floor to ceiling, and valuable books have been put under glass on display tables, open at certain pages so that visitors can admire and examine them. Special lighting has been installed in the ceiling to ensure that enough light would be available for reading, and large armchairs are dotted about in no particular order.
      There is an aluminium zygal
        You can see a dusty grimoire here
 
@@ -819,22 +694,13 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > n
 [ Dining Room                                         Score: 215  Moves: 146 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
 > e
 [ Vast Ballroom                                       Score: 215  Moves: 147 ]
-Your entire house could probably fit into this room! It runs from West to
-East, and as you walk about you can still feel the remains of French
-polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl
-around in sweeping circles for a moment. A cracked mirror along the South
-wall reflects everything behind you, making the ballroom feel even larger
-than it is.
+Your entire house could probably fit into this room! It runs from West to East, and as you walk about you can still feel the remains of French polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl around in sweeping circles for a moment. A cracked mirror along the South wall reflects everything behind you, making the ballroom feel even larger than it is.
      A gigantic mirror is attached to the South wall.
 
 > e
@@ -847,10 +713,7 @@ It is impossible to tell what this room was used for, as it is almost empty now.
 
 > s
 [ Marble Staircase                                    Score: 215  Moves: 150 ]
-You find yourself on a grand central staircase, curving down to the North
-and continuing up to the South. The steps are made from white Italian
-marble, and brass railings support a sweep of polished oak to form an
-elegant banister.
+You find yourself on a grand central staircase, curving down to the North and continuing up to the South. The steps are made from white Italian marble, and brass railings support a sweep of polished oak to form an elegant banister.
      You see a red fire extinguisher ( hanging on the wall )
      There is a bunch of keys ( on the stairs )
      You see an Enraged Wizard! He seems furious about something.
@@ -873,12 +736,7 @@ The marble staircase changes to rough granite here, continuing upwards and turni
 
 > w
 [ Stately Bedroom                                     Score: 215  Moves: 155 ]
-This bedroom has a lofty ceiling, and apart from the usual items of
-bedroom furniture, a chandelier with crystals the size of hen's eggs
-hangs from a black iron chain attached to a circular rose design in the
-centre of the ceiling. A Persian carpet of intricate design and exquisite
-workmanship covers the floor, and the huge bed has a feather mattress,
-covered with a faded brocade bedspread.
+This bedroom has a lofty ceiling, and apart from the usual items of bedroom furniture, a chandelier with crystals the size of hen's eggs hangs from a black iron chain attached to a circular rose design in the centre of the ceiling. A Persian carpet of intricate design and exquisite workmanship covers the floor, and the huge bed has a feather mattress, covered with a faded brocade bedspread.
        There is a wicker basket here
 
 > unlock basket with keys
@@ -902,11 +760,7 @@ You pick up the sapphire scorpion.
 
 > w
 [ Private Balcony                                     Score: 235  Moves: 160 ]
-You step out to the second-floor balcony overlooking the front garden.
-From here you can see the pool and a section of the tall tower to the
-East. The front lawns slope down to the railings at the South edge of the
-property, broken only by the double gates at the entrance to the
-driveway.
+You step out to the second-floor balcony overlooking the front garden. From here you can see the pool and a section of the tall tower to the East. The front lawns slope down to the railings at the South edge of the property, broken only by the double gates at the entrance to the driveway.
         A ginger cat is sitting here, purring quietly.
 
 > get cat
@@ -915,12 +769,7 @@ You pick up the ginger cat.
 
 > e
 [ Stately Bedroom                                     Score: 235  Moves: 162 ]
-This bedroom has a lofty ceiling, and apart from the usual items of
-bedroom furniture, a chandelier with crystals the size of hen's eggs
-hangs from a black iron chain attached to a circular rose design in the
-centre of the ceiling. A Persian carpet of intricate design and exquisite
-workmanship covers the floor, and the huge bed has a feather mattress,
-covered with a faded brocade bedspread.
+This bedroom has a lofty ceiling, and apart from the usual items of bedroom furniture, a chandelier with crystals the size of hen's eggs hangs from a black iron chain attached to a circular rose design in the centre of the ceiling. A Persian carpet of intricate design and exquisite workmanship covers the floor, and the huge bed has a feather mattress, covered with a faded brocade bedspread.
        There is a wicker basket here
 
 > e
@@ -933,11 +782,7 @@ The antique plumbing in this bathroom makes you glad you're living in the Nineti
 
 > e
 [ Splendid Bedroom                                    Score: 235  Moves: 165 ]
-An impressive four-poster bed draped in blue velvet curtains stands on a
-raised dais in the room. A window in the South wall is curtained with the
-same fabric, giving the room a luxurious appearance. Frills, bows and
-sashes adorn all the drapes, lightening the generally gloomy overall
-effect.
+An impressive four-poster bed draped in blue velvet curtains stands on a raised dais in the room. A window in the South wall is curtained with the same fabric, giving the room a luxurious appearance. Frills, bows and sashes adorn all the drapes, lightening the generally gloomy overall effect.
        You see a large wooden crate behind the bed.
 
 > unlock crate with axe
@@ -968,10 +813,7 @@ The marble staircase changes to rough granite here, continuing upwards and turni
 
 > d
 [ Marble Staircase                                    Score: 250  Moves: 172 ]
-You find yourself on a grand central staircase, curving down to the North
-and continuing up to the South. The steps are made from white Italian
-marble, and brass railings support a sweep of polished oak to form an
-elegant banister.
+You find yourself on a grand central staircase, curving down to the North and continuing up to the South. The steps are made from white Italian marble, and brass railings support a sweep of polished oak to form an elegant banister.
        You see a copper coin here
 
 > d
@@ -984,21 +826,12 @@ This central Hall connects the West side of the manor to the East side. Your foo
 
 > w
 [ Vast Ballroom                                       Score: 250  Moves: 175 ]
-Your entire house could probably fit into this room! It runs from West to
-East, and as you walk about you can still feel the remains of French
-polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl
-around in sweeping circles for a moment. A cracked mirror along the South
-wall reflects everything behind you, making the ballroom feel even larger
-than it is.
+Your entire house could probably fit into this room! It runs from West to East, and as you walk about you can still feel the remains of French polish underfoot. You hum snatches of "The Blue Danube Waltz" and twirl around in sweeping circles for a moment. A cracked mirror along the South wall reflects everything behind you, making the ballroom feel even larger than it is.
      A gigantic mirror is attached to the South wall.
 
 > w
 [ Dining Room                                         Score: 250  Moves: 176 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
@@ -1016,9 +849,7 @@ This staircase is made from plain, unadorned wood, and has obviously been built 
 
 > u
 [ Dusty Room                                          Score: 250  Moves: 180 ]
-You walk slowly through the empty room, which is devoid of any furniture.
-Your footsteps echo eerily in the silence, and you hear faint scrabbling
-sounds behind the wooden panelling of the walls. Rats perhaps?
+You walk slowly through the empty room, which is devoid of any furniture. Your footsteps echo eerily in the silence, and you hear faint scrabbling sounds behind the wooden panelling of the walls. Rats perhaps?
        A wooden teachest stands in a dusty corner of the room.
 
 > unlock teachest with keys
@@ -1105,11 +936,7 @@ You find yourself in a small corner room of the manor, panelled in dark wood, an
 
 > s
 [ Dining Room                                         Score: 265  Moves: 201 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
@@ -1143,9 +970,7 @@ You dive athletically into the pool and swim about in tight circles for a while.
 
 > d
 [ Pool Bottom                                         Score: 285  Moves: 209 ]
-You dive down to get a closer look at the pebbles, and see some quite
-magnificent-looking specimens that would surely enhance your rock
-collection at home.
+You dive down to get a closer look at the pebbles, and see some quite magnificent-looking specimens that would surely enhance your rock collection at home.
       You see a turquoise Turtle, head poking out from its blue shell
        You see a small metal chest, surprisingly free from rust.
        There is a small orange pebble
@@ -1182,10 +1007,7 @@ You've stumbled across a beautiful pool, made from local stone and fed with fres
 
 > u
 [ Under willow                                        Score: 300  Moves: 217 ]
-From this shady spot under the spreading willow branches you can see the
-pool and the spring which fills it through a gently swaying curtain of
-green leaves. The willow trunk is gnarled and twisted, and there is a
-small cleft between two branches.
+From this shady spot under the spreading willow branches you can see the pool and the spring which fills it through a gently swaying curtain of green leaves. The willow trunk is gnarled and twisted, and there is a small cleft between two branches.
        There is a coolbox here
 
 > open coolbox
@@ -1212,10 +1034,7 @@ An enormous mound of debris entirely fills this area South of the manor. You exa
 
 > u
 [ Debris Summit                                       Score: 300  Moves: 223 ]
-You scramble nimbly to the top of the debris pile, and survey all the
-bits and pieces of building paraphernalia and rubbish - offcuts of great
-wooden beams, broken pieces of masonry, discarded bricks, and a few
-pieces of rusting metal fragments.
+You scramble nimbly to the top of the debris pile, and survey all the bits and pieces of building paraphernalia and rubbish - offcuts of great wooden beams, broken pieces of masonry, discarded bricks, and a few pieces of rusting metal fragments.
        You see a battered teapot
 
 > open teapot
@@ -1242,9 +1061,7 @@ A strange stone archway, leading nowhere, stands on a low grassy mound in the ce
 
 > u
 [ Hidden Nook                                         Score: 315  Moves: 229 ]
-A small space inside the massive stone arch. The yellowish stones
-surrounding you are dry and powdery to the touch, and you shiver as a
-cool breeze swirls through the arch into the nook where you are crouched.
+A small space inside the massive stone arch. The yellowish stones surrounding you are dry and powdery to the touch, and you shiver as a cool breeze swirls through the arch into the nook where you are crouched.
        You see a large jar, made from thick pottery
 
 > open jar
@@ -1275,10 +1092,7 @@ This cove is sheltered from the wind by the cliffs to the West and a headland to
 
 > n
 [ Fisherman's Shack                                   Score: 315  Moves: 236 ]
-Standing inside the one-roomed shack you realize how exposed to the
-weather it is. The roof has mostly collapsed, leaving only a small area
-in one corner covered. A wooden table, now scratched and wobbly, stands
-in the centre of the shack, and four double bunks line the stone walls.
+Standing inside the one-roomed shack you realize how exposed to the weather it is. The roof has mostly collapsed, leaving only a small area in one corner covered. A wooden table, now scratched and wobbly, stands in the centre of the shack, and four double bunks line the stone walls.
        There is an ancient mariner's seachest here
 
 > unlock seachest with keys
@@ -1341,22 +1155,14 @@ You have reached the SW corner of the old estate. A tall hedge forms the Western
 
 > n
 [ Verandah                                            Score: 330  Moves: 251 ]
-The path around the manor ends abruptly at the front verandah. Nothing
-much remains of it, except the old wooden flooring and some
-ornately-carved wooden posts supporting the verandah roof. To the West is
-a tall hedge, forming an effective barrier, although there might be a
-narrow gap where the hedge meets a wall of the manor at right angles.
+The path around the manor ends abruptly at the front verandah. Nothing much remains of it, except the old wooden flooring and some ornately-carved wooden posts supporting the verandah roof. To the West is a tall hedge, forming an effective barrier, although there might be a narrow gap where the hedge meets a wall of the manor at right angles.
      There is a loose floorboard protruding above the verandah floor.
 
 > pull floorboard
 [ Cramped Space                                       Score: 330  Moves: 252 ]
 As you grasp the end of the floorboard and tug you hear the sound of rusty nails tearing out of the underlying beams. Soon you've opened a gap in the flooring wide enough to slide into, and you land with a soft thud on the dusty floor of a hidey-hole under the verandah.
 
-This is a small tunnel-like space beneath the verandah floor. It has a
-peculiar musty smell, and runs the full length of the verandah. Making
-your way along in a peculiar hunched position to avoid banging your head
-on the floorboards above, you can vaguely see a narrow passage to the
-North.
+This is a small tunnel-like space beneath the verandah floor. It has a peculiar musty smell, and runs the full length of the verandah. Making your way along in a peculiar hunched position to avoid banging your head on the floorboards above, you can vaguely see a narrow passage to the North.
      Here is a Grotesque Snail, waving its antennae around as it senses you.
 
 > attack snail with crystals
@@ -1365,9 +1171,7 @@ You kill the snail; it vanishes in a cloud of red smoke.
 
 > n
 [ Musty Space                                         Score: 345  Moves: 254 ]
-An equally cramped musty space, running under the stone foundations of
-the manor itself. The air is stale and stuffy - you wouldn't want to
-stay here for long.
+An equally cramped musty space, running under the stone foundations of the manor itself. The air is stale and stuffy - you wouldn't want to stay here for long.
        You see an ebony Elephant
 
 > get elephant
@@ -1376,20 +1180,12 @@ You pick up the ebony elephant.
 
 > s
 [ Cramped Space                                       Score: 345  Moves: 256 ]
-This is a small tunnel-like space beneath the verandah floor. It has a
-peculiar musty smell, and runs the full length of the verandah. Making
-your way along in a peculiar hunched position to avoid banging your head
-on the floorboards above, you can vaguely see a narrow passage to the
-North.
+This is a small tunnel-like space beneath the verandah floor. It has a peculiar musty smell, and runs the full length of the verandah. Making your way along in a peculiar hunched position to avoid banging your head on the floorboards above, you can vaguely see a narrow passage to the North.
        You see a heap of white crystals
 
 > u
 [ Verandah                                            Score: 345  Moves: 257 ]
-The path around the manor ends abruptly at the front verandah. Nothing
-much remains of it, except the old wooden flooring and some
-ornately-carved wooden posts supporting the verandah roof. To the West is
-a tall hedge, forming an effective barrier, although there might be a
-narrow gap where the hedge meets a wall of the manor at right angles.
+The path around the manor ends abruptly at the front verandah. Nothing much remains of it, except the old wooden flooring and some ornately-carved wooden posts supporting the verandah roof. To the West is a tall hedge, forming an effective barrier, although there might be a narrow gap where the hedge meets a wall of the manor at right angles.
      There is a loose floorboard protruding above the verandah floor.
 
 > e
@@ -1414,17 +1210,13 @@ You walk swiftly through this narrow hallway on the West side of the manor. The 
 
 > n
 [ Kitchen Entrance                                    Score: 345  Moves: 263 ]
-The entrance serves as a storage area for the overflow of kitchen equipment.
-Shelves line the walls, and tea-chests are stacked neatly in a corner.
+The entrance serves as a storage area for the overflow of kitchen equipment. Shelves line the walls, and tea-chests are stacked neatly in a corner.
       An old tin trunk has been pushed into a dark corner of the Kitchen.
           There is a heavy sledgehammer here (in the trunk)
 
 > e
 [ Spacious Kitchen                                    Score: 345  Moves: 264 ]
-A huge coal-burning stove takes up half the Southern wall, and a scrubbed
-wooden table stands in the centre of the kitchen. Utensils, pots, pans and
-other kitchen knick-knacks hang from hooks in the wall. A thick layer of
-dust covers everything.
+A huge coal-burning stove takes up half the Southern wall, and a scrubbed wooden table stands in the centre of the kitchen. Utensils, pots, pans and other kitchen knick-knacks hang from hooks in the wall. A thick layer of dust covers everything.
        There is a spacious kitchen cupboard here.
 
 > unlock cupboard with keyring
@@ -1472,10 +1264,7 @@ The chalky track is broad, and curves around a slight hill as it winds its way t
 
 > s
 [ Old Stables                                         Score: 360  Moves: 275 ]
-These are the derelict stables, now empty. A faint smell of hay and
-leather lingers in the air, and light falls in shafts through several
-holes in the roof. Some old-fashioned bridles dangle forlornly from
-wooden pegs, and a battered saddle is propped against a bale of hay.
+These are the derelict stables, now empty. A faint smell of hay and leather lingers in the air, and light falls in shafts through several holes in the roof. Some old-fashioned bridles dangle forlornly from wooden pegs, and a battered saddle is propped against a bale of hay.
        You see a metal feedbin in a corner of the old Stables
 
 > unlock feedbin with keyring
@@ -1512,9 +1301,7 @@ Your progress Southwards is brought to an abrupt halt by the manor wall, which t
 
 > d
 [ Large Burrow                                        Score: 375  Moves: 283 ]
-It seems you've discovered the home of some EXTREMELY large animal. A
-collection of smallish bones lies heaped in a corner, and twigs, leaves
-and branches form a rough "nest".
+It seems you've discovered the home of some EXTREMELY large animal. A collection of smallish bones lies heaped in a corner, and twigs, leaves and branches form a rough "nest".
        There is a small leather pouch here
 
 > open pouch
@@ -1557,10 +1344,7 @@ The back yard contains a few piles of old and unidentifiable rubbish, which lean
 
 > e
 [ Weedpatch                                           Score: 390  Moves: 293 ]
-You are standing in a clump of tall weeds, which look (and feel)
-suspiciously like nettles. You walk about carefully, trying to avoid
-contact with the most lethal-looking weeds. Ivy grows over everything,
-and huge patches of dandelion and clover look quite attractive.
+You are standing in a clump of tall weeds, which look (and feel) suspiciously like nettles. You walk about carefully, trying to avoid contact with the most lethal-looking weeds. Ivy grows over everything, and huge patches of dandelion and clover look quite attractive.
        You see some smelly garlic here
      There is a Hungry Rabbit here! He hops about, looking for juicy weeds.
 
@@ -1582,11 +1366,7 @@ A variety of plants and miniature trees grow in this warm corner of the manor. Y
 
 > s
 [ Trophy Room                                         Score: 390  Moves: 298 ]
-This is where the previous owners must have stored all their trophies -
-cups won for various sporting activities, ribbons, crystal bowls, and
-engraved plaques. Nothing remains now except the empty cases and
-cabinets, and a red rosette on the floor. A low table and some mismatched
-chairs with stuffing oozing out are the only furniture.
+This is where the previous owners must have stored all their trophies - cups won for various sporting activities, ribbons, crystal bowls, and engraved plaques. Nothing remains now except the empty cases and cabinets, and a red rosette on the floor. A low table and some mismatched chairs with stuffing oozing out are the only furniture.
        A beechwood display cabinet is prominently placed.
 
 > unlock cabinet with keyring
@@ -1609,12 +1389,7 @@ A variety of plants and miniature trees grow in this warm corner of the manor. Y
 
 > e
 [ Music Room                                          Score: 405  Moves: 303 ]
-The music room is tucked away near the NE corner of the house, presumably
-so as not to disturb any of the other residents or their guests. A large
-stained-glass window set high in the North wall lets in plenty of light,
-which is refracted into all the colours of the rainbow. Some of the smaller
-types of instrument are on a table, and a few of the larger variety stand
-shrouded in dustcovers and sheets. Stone steps go down to the South.
+The music room is tucked away near the NE corner of the house, presumably so as not to disturb any of the other residents or their guests. A large stained-glass window set high in the North wall lets in plenty of light, which is refracted into all the colours of the rainbow. Some of the smaller types of instrument are on a table, and a few of the larger variety stand shrouded in dustcovers and sheets. Stone steps go down to the South.
        There is a huge Pipe Organ here.
      You see a Junkfood Junkie. He appears dangerously nervous and on edge.
 
@@ -1628,11 +1403,7 @@ There is an earthy, mushroomy smell here in the dank cellar, and no light enters
 
 > s
 [ South Cellar                                        Score: 405  Moves: 306 ]
-The South Cellar is bitterly cold, and you hop around from foot to foot
-in an effort to keep warm. The first thing you see is a massive coffin
-pushed into a corner of the cellar, almost hidden in the shadows of the
-East and South walls. The black coffin has been so heavily lacquered that
-you can almost see your own face reflected on the surface of the lid.
+The South Cellar is bitterly cold, and you hop around from foot to foot in an effort to keep warm. The first thing you see is a massive coffin pushed into a corner of the cellar, almost hidden in the shadows of the East and South walls. The black coffin has been so heavily lacquered that you can almost see your own face reflected on the surface of the lid.
       You see a heavy coffin lid, which seals the coffin snugly.
       There is a short note ( stuck on the lid )
 
@@ -1650,10 +1421,7 @@ You pick up the coarse granules.
 [ Enormous Coffin                                     Score: 420  Moves: 309 ]
 You struggle and strain to slide the lid off the coffin, and suddenly it moves a bit, allowing you to peer inside the coffin. You can't see a thing. Shoving at the lid again you create a gap wide enough to wriggle through, and, taking a deep breath, you slide down into the coffin and land very gently on something soft.......
 
-The coffin is musty, and seems to contain a bed of black soil.
-"Manufactured in Transylvania" is stamped discreetly on the upper edge,
-and the whole interior is tastefully lined with cream-coloured satin,
-comfortably padded and quilted.
+The coffin is musty, and seems to contain a bed of black soil. "Manufactured in Transylvania" is stamped discreetly on the upper edge, and the whole interior is tastefully lined with cream-coloured satin, comfortably padded and quilted.
        There is a polished topaz Tiger here
      You see a Sophisticated Vampire! You've woken him from a nap!
 
@@ -1667,11 +1435,7 @@ You pick up the topaz tiger.
 
 > u
 [ South Cellar                                        Score: 420  Moves: 312 ]
-The South Cellar is bitterly cold, and you hop around from foot to foot
-in an effort to keep warm. The first thing you see is a massive coffin
-pushed into a corner of the cellar, almost hidden in the shadows of the
-East and South walls. The black coffin has been so heavily lacquered that
-you can almost see your own face reflected on the surface of the lid.
+The South Cellar is bitterly cold, and you hop around from foot to foot in an effort to keep warm. The first thing you see is a massive coffin pushed into a corner of the cellar, almost hidden in the shadows of the East and South walls. The black coffin has been so heavily lacquered that you can almost see your own face reflected on the surface of the lid.
       You see a heavy coffin lid, which seals the coffin snugly.
       There is a short note ( stuck on the lid )
 
@@ -1681,12 +1445,7 @@ There is an earthy, mushroomy smell here in the dank cellar, and no light enters
 
 > u
 [ Music Room                                          Score: 420  Moves: 314 ]
-The music room is tucked away near the NE corner of the house, presumably
-so as not to disturb any of the other residents or their guests. A large
-stained-glass window set high in the North wall lets in plenty of light,
-which is refracted into all the colours of the rainbow. Some of the smaller
-types of instrument are on a table, and a few of the larger variety stand
-shrouded in dustcovers and sheets. Stone steps go down to the South.
+The music room is tucked away near the NE corner of the house, presumably so as not to disturb any of the other residents or their guests. A large stained-glass window set high in the North wall lets in plenty of light, which is refracted into all the colours of the rainbow. Some of the smaller types of instrument are on a table, and a few of the larger variety stand shrouded in dustcovers and sheets. Stone steps go down to the South.
        You see a heap of green things here
        There is a huge Pipe Organ here.
 
@@ -1694,13 +1453,7 @@ shrouded in dustcovers and sheets. Stone steps go down to the South.
 [ Hidden Chamber                                      Score: 420  Moves: 315 ]
 Slightly overawed by the sheer size of this instrument, you stand in front of the yellowed keyboard and begin playing your favourite party piece - the first two bars from "The Warsaw Concerto". Almost immediately the room around you blurs for a few moments, and, disconcerted, you shift your attention from the keyboard to your surroundings.
 
-You seem to be in a hidden room high up in the North Tower of the manor.
-The room is small and circular with a wooden floor, and you can see a
-wooden staircase leading down through a hole in the floor, flanked by a
-rotten wooden handrail. An old spinet has been pushed against the wall,
-just below a jagged hole in the tower roof where a large piece of slate
-is missing. Rain falling through the hole has ruined the old spinet, and
-the floor looks in poor condition too.
+You seem to be in a hidden room high up in the North Tower of the manor. The room is small and circular with a wooden floor, and you can see a wooden staircase leading down through a hole in the floor, flanked by a rotten wooden handrail. An old spinet has been pushed against the wall, just below a jagged hole in the tower roof where a large piece of slate is missing. Rain falling through the hole has ruined the old spinet, and the floor looks in poor condition too.
        There is an old cardboard shoebox here.
 
 > drop bottle
@@ -1735,11 +1488,7 @@ You have climbed to the top of the chimney, and you peer down, hoping to spot so
 
 > d
 [ Inside Chimney                                      Score: 435  Moves: 323 ]
-Apart from being dark and sooty, the chimney is very wide, and you are
-able to climb down easily as the interior of the chimney has been roughly
-constructed, with protruding bricks and small ledges providing plenty of
-footholds. You notice the chimney widens out even more near the bottom,
-and you will have to jump down from here.
+Apart from being dark and sooty, the chimney is very wide, and you are able to climb down easily as the interior of the chimney has been roughly constructed, with protruding bricks and small ledges providing plenty of footholds. You notice the chimney widens out even more near the bottom, and you will have to jump down from here.
       You see an aquamarine Antelope, glittering in the light
 
 > get antelope
@@ -1752,11 +1501,7 @@ Oak and teak display cabinets with a glossy veneer house a collection of objects
 
 > n
 [ Dining Room                                         Score: 435  Moves: 326 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
@@ -1774,16 +1519,12 @@ This staircase is made from plain, unadorned wood, and has obviously been built 
 
 > u
 [ Dusty Room                                          Score: 435  Moves: 330 ]
-You walk slowly through the empty room, which is devoid of any furniture.
-Your footsteps echo eerily in the silence, and you hear faint scrabbling
-sounds behind the wooden panelling of the walls. Rats perhaps?
+You walk slowly through the empty room, which is devoid of any furniture. Your footsteps echo eerily in the silence, and you hear faint scrabbling sounds behind the wooden panelling of the walls. Rats perhaps?
        A wooden teachest stands in a dusty corner of the room.
 
 > u
 [ Forgotten Attic                                     Score: 435  Moves: 331 ]
-Junk and bric-a-brac from a bygone era litter the dusty room, piled from
-floor to ceiling. Obviously no attempt has been made in decades to sort
-the contents or tidy up.
+Junk and bric-a-brac from a bygone era litter the dusty room, piled from floor to ceiling. Obviously no attempt has been made in decades to sort the contents or tidy up.
      There is a Humongeous Bat here, with a definite attitude problem.
 
 > attack bat with pellets
@@ -1792,9 +1533,7 @@ You kill the bat; it vanishes in a cloud of red smoke.
 
 > w
 [ Neat Attic                                          Score: 435  Moves: 333 ]
-This tidy little area is a complete contrast to the rest of the attic.
-Everything is stacked in neat piles, and someone has swept and cleaned
-with great enthusiasm, judging by the dust-free surfaces of objects.
+This tidy little area is a complete contrast to the rest of the attic. Everything is stacked in neat piles, and someone has swept and cleaned with great enthusiasm, judging by the dust-free surfaces of objects.
      An ancient Hover vacuum cleaner is lying on the floor.
 
 > open vacuum
@@ -1810,9 +1549,7 @@ You pick up the marble mouse.
 
 > e
 [ Forgotten Attic                                     Score: 450  Moves: 336 ]
-Junk and bric-a-brac from a bygone era litter the dusty room, piled from
-floor to ceiling. Obviously no attempt has been made in decades to sort
-the contents or tidy up.
+Junk and bric-a-brac from a bygone era litter the dusty room, piled from floor to ceiling. Obviously no attempt has been made in decades to sort the contents or tidy up.
        Some speckled pellets are lying here.
 
 > drop lamp
@@ -1821,9 +1558,7 @@ You drop the lamp.
 
 > d
 [ Dusty Room                                          Score: 450  Moves: 338 ]
-You walk slowly through the empty room, which is devoid of any furniture.
-Your footsteps echo eerily in the silence, and you hear faint scrabbling
-sounds behind the wooden panelling of the walls. Rats perhaps?
+You walk slowly through the empty room, which is devoid of any furniture. Your footsteps echo eerily in the silence, and you hear faint scrabbling sounds behind the wooden panelling of the walls. Rats perhaps?
        A wooden teachest stands in a dusty corner of the room.
 
 > d
@@ -1840,11 +1575,7 @@ It is dark. You can't see anything.
 
 > s
 [ Dining Room                                         Score: 450  Moves: 342 ]
-The dining room is a vast affair. Plaster cherubs peer down at you from the
-lofty ceiling, and garlands of roses stand out from the mahogany panelling
-above the mantel. Murals depicting idyllic country scenes have been
-painstakingly drawn on the West wall, and several paintings - mostly of
-people dressed in old-fashioned clothes - hang in ornate frames.
+The dining room is a vast affair. Plaster cherubs peer down at you from the lofty ceiling, and garlands of roses stand out from the mahogany panelling above the mantel. Murals depicting idyllic country scenes have been painstakingly drawn on the West wall, and several paintings - mostly of people dressed in old-fashioned clothes - hang in ornate frames.
        You see a short length of bent wire here.
        You see a massive oak sideboard
 
@@ -1866,17 +1597,13 @@ You walk swiftly through this narrow hallway on the West side of the manor. The 
 
 > n
 [ Kitchen Entrance                                    Score: 450  Moves: 347 ]
-The entrance serves as a storage area for the overflow of kitchen equipment.
-Shelves line the walls, and tea-chests are stacked neatly in a corner.
+The entrance serves as a storage area for the overflow of kitchen equipment. Shelves line the walls, and tea-chests are stacked neatly in a corner.
       An old tin trunk has been pushed into a dark corner of the Kitchen.
           There is a heavy sledgehammer here (in the trunk)
 
 > e
 [ Spacious Kitchen                                    Score: 450  Moves: 348 ]
-A huge coal-burning stove takes up half the Southern wall, and a scrubbed
-wooden table stands in the centre of the kitchen. Utensils, pots, pans and
-other kitchen knick-knacks hang from hooks in the wall. A thick layer of
-dust covers everything.
+A huge coal-burning stove takes up half the Southern wall, and a scrubbed wooden table stands in the centre of the kitchen. Utensils, pots, pans and other kitchen knick-knacks hang from hooks in the wall. A thick layer of dust covers everything.
        There is a spacious kitchen cupboard here.
           You see a zinc diskspell (in the cupboard)
 
@@ -1890,10 +1617,7 @@ The back yard contains a few piles of old and unidentifiable rubbish, which lean
 
 > e
 [ Weedpatch                                           Score: 450  Moves: 351 ]
-You are standing in a clump of tall weeds, which look (and feel)
-suspiciously like nettles. You walk about carefully, trying to avoid
-contact with the most lethal-looking weeds. Ivy grows over everything,
-and huge patches of dandelion and clover look quite attractive.
+You are standing in a clump of tall weeds, which look (and feel) suspiciously like nettles. You walk about carefully, trying to avoid contact with the most lethal-looking weeds. Ivy grows over everything, and huge patches of dandelion and clover look quite attractive.
        You see some smelly garlic here
      There is a Hungry Rabbit here! He hops about, looking for juicy weeds.
 
@@ -1923,10 +1647,7 @@ The beach curves in a half-moon shape to the foot of steep cliffs to the South, 
 
 > w
 [ Damp Cave                                           Score: 450  Moves: 358 ]
-This is a small cavern inside the cliff. Damp tendrils of seaweed cover
-the sandy floor, and tiny pools have formed on some of the rock ledges.
-This small cave formed by the sea narrows gradually until the rocky
-ceiling almost touches the floor at the farthest end of the cave.
+This is a small cavern inside the cliff. Damp tendrils of seaweed cover the sandy floor, and tiny pools have formed on some of the rock ledges. This small cave formed by the sea narrows gradually until the rocky ceiling almost touches the floor at the farthest end of the cave.
       You see an ornate musicbox, with a small handle on one side.
        You see a delicate brass handle
 
@@ -1954,10 +1675,7 @@ In  shallow  water (in  the boat). You gingerly pick up a pair of oars lying in 
 
 > e
 [ Deep Water                                          Score: 465  Moves: 364 ]
-In deep water (in the boat). You row East, away from the beach, and pause
-for a while to catch you breath. The water here is amazingly clear - a
-lovely shade of aquamarine - and you can see small fish darting around
-beneath the surface.
+In deep water (in the boat). You row East, away from the beach, and pause for a while to catch you breath. The water here is amazingly clear - a lovely shade of aquamarine - and you can see small fish darting around beneath the surface.
        You see a plastic lunchbox
 
 > ne
@@ -1970,9 +1688,7 @@ beneath the surface.
 
 > s
 [ Rocky Island                                        Score: 465  Moves: 367 ]
-(Outside the boat). You pull the boat to the edge of the rocks fringing
-the small island, and gaze at the lighthouse towering above. You can see
-the open door of the lighthouse and a small fishing boat.
+(Outside the boat). You pull the boat to the edge of the rocks fringing the small island, and gaze at the lighthouse towering above. You can see the open door of the lighthouse and a small fishing boat.
      There is a Diabolical Dragon here!
 
 > attack dragon with extinguisher
@@ -1981,18 +1697,14 @@ You kill the dragon; it vanishes in a cloud of red smoke.
 
 > e
 [ Abandoned Lighthouse                                Score: 465  Moves: 369 ]
-Standing inside the old lighthouse, you are surprised by the sharp
-curvature of the walls, and the steep incline of the rickety wooden
-stairs which climb up to the top of the lighthouse.
+Standing inside the old lighthouse, you are surprised by the sharp curvature of the walls, and the steep incline of the rickety wooden stairs which climb up to the top of the lighthouse.
        There is a French Harmonium here
 
 > play harmonium
 [ Gravel Track                                        Score: 480  Moves: 370 ]
 After a moment's contemplation, you decide "Three Blind Mice" might be appropriate to play. Carefully touching the keyboard you begin a stirring rendition of the tune. As you watch your nimble fingers flying over the keys, you sense a swimming sensation in the atmosphere around you, and glance up to focus your eyes on the room.
 
-You find yourself on a narrow gravel track which leads South to the
-gravel patch. To one side of the track you see your little yellow car,
-parked under some oak trees at the track's edge.
+You find yourself on a narrow gravel track which leads South to the gravel patch. To one side of the track you see your little yellow car, parked under some oak trees at the track's edge.
        There is a carved wooden box here
      There is a Mad Magician here, glaring at you.
 
@@ -2021,17 +1733,7 @@ You pick up the miniature housekey.
 
 > s
 [ Gravelled Patch                                     Score: 495  Moves: 376 ]
-The circular area sparsely covered with gravel is the same, but you now
-see an enormous gateway looming to the South, and the unkempt grounds of
-a large estate visible beyond them.  The gates are locked, predictably,
-with an ancient padlock and a few coils of equally ancient chain.  There
-is no way through or under the gates, and they are unclimbable. Turning
-away in disappointment you see a thick hedge of brambles on either side
-of the gates, and you start poking and prodding hopefully, trying not to
-get too scratched in the process.  Eureka!  You discover a barely
-discernible tunnel in the spiky thorns, probably made by some animal,
-which you might just be able to squeeze through.  You grit your teeth,
-lower your head, and walk tentatively forwards in an undignified crouch.
+The circular area sparsely covered with gravel is the same, but you now see an enormous gateway looming to the South, and the unkempt grounds of a large estate visible beyond them.  The gates are locked, predictably, with an ancient padlock and a few coils of equally ancient chain.  There is no way through or under the gates, and they are unclimbable. Turning away in disappointment you see a thick hedge of brambles on either side of the gates, and you start poking and prodding hopefully, trying not to get too scratched in the process.  Eureka!  You discover a barely discernible tunnel in the spiky thorns, probably made by some animal, which you might just be able to squeeze through.  You grit your teeth, lower your head, and walk tentatively forwards in an undignified crouch.
        There is a brass plaque here
 
 > se
@@ -2048,10 +1750,7 @@ The back yard contains a few piles of old and unidentifiable rubbish, which lean
 
 > e
 [ Weedpatch                                           Score: 495  Moves: 380 ]
-You are standing in a clump of tall weeds, which look (and feel)
-suspiciously like nettles. You walk about carefully, trying to avoid
-contact with the most lethal-looking weeds. Ivy grows over everything,
-and huge patches of dandelion and clover look quite attractive.
+You are standing in a clump of tall weeds, which look (and feel) suspiciously like nettles. You walk about carefully, trying to avoid contact with the most lethal-looking weeds. Ivy grows over everything, and huge patches of dandelion and clover look quite attractive.
        You see some smelly garlic here
      There is a Hungry Rabbit here! He hops about, looking for juicy weeds.
 
@@ -2085,10 +1784,7 @@ In  shallow  water (in  the boat). You gingerly pick up a pair of oars lying in 
 
 > e
 [ Deep Water                                          Score: 495  Moves: 388 ]
-In deep water (in the boat). You row East, away from the beach, and pause
-for a while to catch you breath. The water here is amazingly clear - a
-lovely shade of aquamarine - and you can see small fish darting around
-beneath the surface.
+In deep water (in the boat). You row East, away from the beach, and pause for a while to catch you breath. The water here is amazingly clear - a lovely shade of aquamarine - and you can see small fish darting around beneath the surface.
        You see a plastic lunchbox
 
 > ne
@@ -2101,25 +1797,17 @@ beneath the surface.
 
 > s
 [ Rocky Island                                        Score: 495  Moves: 391 ]
-(Outside the boat). You pull the boat to the edge of the rocks fringing
-the small island, and gaze at the lighthouse towering above. You can see
-the open door of the lighthouse and a small fishing boat.
+(Outside the boat). You pull the boat to the edge of the rocks fringing the small island, and gaze at the lighthouse towering above. You can see the open door of the lighthouse and a small fishing boat.
      You see a red fire extinguisher
 
 > e
 [ Abandoned Lighthouse                                Score: 495  Moves: 392 ]
-Standing inside the old lighthouse, you are surprised by the sharp
-curvature of the walls, and the steep incline of the rickety wooden
-stairs which climb up to the top of the lighthouse.
+Standing inside the old lighthouse, you are surprised by the sharp curvature of the walls, and the steep incline of the rickety wooden stairs which climb up to the top of the lighthouse.
        There is a French Harmonium here
 
 > u
 [ Round Room                                          Score: 500  Moves: 393 ]
-This might have been the sleeping-quarters and kitchen for the
-lighthouse- keeper a long time ago, but the room is empty now, and the
-flight of iron stairs which once led to a metal catwalk further up has
-rotted away, leaving only gaping metal crossbars which make the topmost
-area inaccessible.
+This might have been the sleeping-quarters and kitchen for the lighthouse- keeper a long time ago, but the room is empty now, and the flight of iron stairs which once led to a metal catwalk further up has rotted away, leaving only gaping metal crossbars which make the topmost area inaccessible.
        You see a dolls' house
 
 > unlock house with housekey
@@ -2138,31 +1826,19 @@ You pick up the porphyry porpoise.
 
 > d
 [ Abandoned Lighthouse                                Score: 515  Moves: 397 ]
-Standing inside the old lighthouse, you are surprised by the sharp
-curvature of the walls, and the steep incline of the rickety wooden
-stairs which climb up to the top of the lighthouse.
+Standing inside the old lighthouse, you are surprised by the sharp curvature of the walls, and the steep incline of the rickety wooden stairs which climb up to the top of the lighthouse.
        There is a French Harmonium here
 
 > play harmonium
 [ Gravel Track                                        Score: 515  Moves: 398 ]
 After a moment's contemplation, you decide "Three Blind Mice" might be appropriate to play. Carefully touching the keyboard you begin a stirring rendition of the tune. As you watch your nimble fingers flying over the keys, you sense a swimming sensation in the atmosphere around you, and glance up to focus your eyes on the room.
 
-You find yourself on a narrow gravel track which leads South to the
-gravel patch. To one side of the track you see your little yellow car,
-parked under some oak trees at the track's edge.
+You find yourself on a narrow gravel track which leads South to the gravel patch. To one side of the track you see your little yellow car, parked under some oak trees at the track's edge.
        You see a cardboard disc
 
 > in
 [ In Car                                              Score: 525  Moves: 399 ]
-You clamber into the driver's seat, and the first thing to catch your eye
-is the scribbled memo you wrote yourself - "N.B. Don't strain back again.
-Make frequent trips to car to pack stuff in it." As you settle yourself
-comfortably behind the steering-wheel you pat the dashboard
-affectionately, and listen to the sound of springs creaking under the
-accumulated weight of all the goodies you stuffed into the boot....and on
-the back seat....and under the front seats....and on the roof-rack. You
-fiddle around with the temperamental ignition, while taking a last look
-about you at "Zanfar".
+You clamber into the driver's seat, and the first thing to catch your eye is the scribbled memo you wrote yourself - "N.B. Don't strain back again. Make frequent trips to car to pack stuff in it." As you settle yourself comfortably behind the steering-wheel you pat the dashboard affectionately, and listen to the sound of springs creaking under the accumulated weight of all the goodies you stuffed into the boot....and on the back seat....and under the front seats....and on the roof-rack. You fiddle around with the temperamental ignition, while taking a last look about you at "Zanfar".
      Your carkeys are dangling ( in the ignition )
 
 > turn carkeys

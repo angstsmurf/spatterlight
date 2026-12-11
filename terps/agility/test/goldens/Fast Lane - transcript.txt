@@ -24,17 +24,14 @@ You are in your bedroom after having woken from a deep sleep.  The sun is stream
 [Press any key...]
 
 [ BEDROOM                                                 Score: 0  Moves: 0 ]
-You are in a bedroom of a house (your bedroom, to be exact, of your
-house). There is a bed here next to a dresser under a mirror. A closet
-is to the southeast. A hallway is to the east.
+You are in a bedroom of a house (your bedroom, to be exact, of your house). There is a bed here next to a dresser under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade lumpy bed here.
    There is a mirror here.
    There is a dresser here.
 
 > se
 [ CLOSET                                                 Score: 10  Moves: 1 ]
-You are in a closet.  It is dark but you can make out the outline
-of your vast wardrobe. Your room is to the northwest
+You are in a closet.  It is dark but you can make out the outline of your vast wardrobe. Your room is to the northwest
    There is a classy leather driving jacket here.
       There is a zippered pocket here. (in the jacket)
    There is a pair of sneakers here.
@@ -49,9 +46,7 @@ You put on the jacket.
 
 > nw
 [ BEDROOM                                                Score: 10  Moves: 4 ]
-You are in a bedroom of a house (your bedroom, to be exact, of your
-house). There is a bed here next to a dresser under a mirror. A closet
-is to the southeast. A hallway is to the east.
+You are in a bedroom of a house (your bedroom, to be exact, of your house). There is a bed here next to a dresser under a mirror. A closet is to the southeast. A hallway is to the east.
    There is an unmade lumpy bed here.
    There is a mirror here.
    There is a dresser here.
@@ -84,8 +79,7 @@ As you look up, the stairs leading to the attic drop down suddenly. You are star
 
 > n
 [ KITCHEN                                               Score: 20  Moves: 11 ]
-You are in the kitchen. There are the usual things found in a kitchen.  There
-are things to eat here.
+You are in the kitchen. There are the usual things found in a kitchen.  There are things to eat here.
    There is a kitchen counter here.
    There is a refrigerator here.
    There is a paper bag here. ( on the counter )
@@ -129,16 +123,12 @@ You pick up the can opener.
 
 > s
 [ HALLWAY                                               Score: 33  Moves: 20 ]
-You are in a hallway leading to the livingroom. Your bedroom is to the west.
-The livingroom is to the east. The kitchen is to the north. Even though the
-light is on, it is rather dim in here because the ceiling is made partially
-of dark wood and doesn't reflect the light very well.
+You are in a hallway leading to the livingroom. Your bedroom is to the west. The livingroom is to the east. The kitchen is to the north. Even though the light is on, it is rather dim in here because the ceiling is made partially of dark wood and doesn't reflect the light very well.
    The attic stairs are here.
 
 > e
 [ LIVINGROOM                                            Score: 33  Moves: 21 ]
-You are in the livingroom of your house. A hallway is to the west. There is
-a stairway down.
+You are in the livingroom of your house. A hallway is to the west. There is a stairway down.
    There are some sloppy homework papers here.
    There is a brown couch here.
    There is an old pink telephone here.
@@ -182,14 +172,12 @@ You pick up the garage key.
 
 > d
 [ VESTIBULE                                             Score: 40  Moves: 28 ]
-You are in a vestibule leading to the garage. There is a stairway up. A door
-leading into the garage is to the west. The den is to the north.
+You are in a vestibule leading to the garage. There is a stairway up. A door leading into the garage is to the west. The den is to the north.
    The door to the garage is locked.
 
 > n
 [ DEN                                                   Score: 40  Moves: 29 ]
-You are in the den.  There are den furnishings here. There is a fireplace here.
-There is a big cat here. The vestibule lies to the south.
+You are in the den.  There are den furnishings here. There is a fireplace here. There is a big cat here. The vestibule lies to the south.
    There is a fireplace here.
    There is a huge cat here.
 
@@ -199,8 +187,7 @@ The cat takes the food you gave it and contently eats it in a corner!
 
 > s
 [ VESTIBULE                                             Score: 45  Moves: 31 ]
-You are in a vestibule leading to the garage. There is a stairway up. A door
-leading into the garage is to the west. The den is to the north.
+You are in a vestibule leading to the garage. There is a stairway up. A door leading into the garage is to the west. The den is to the north.
    The door to the garage is locked.
 
 > unlock door
@@ -209,10 +196,7 @@ The garage door is now unlocked and open. The key broke in the lock, but you don
 
 > w
 [ GARAGE, EAST SIDE                                     Score: 50  Moves: 33 ]
-You are on the east side of your garage. A door to the first floor of your
-house lies to the east.  In the west side of your garage is
-space for another car.  To the south lies the driveway.  To get into the
-car that is parked here just type ENTER.  To get out of the car type EXIT.
+You are on the east side of your garage. A door to the first floor of your house lies to the east.  In the west side of your garage is space for another car.  To the south lies the driveway.  To get into the car that is parked here just type ENTER.  To get out of the car type EXIT.
    The door to the vestibule is unlocked
    There is a Yugo here.
 
@@ -228,8 +212,7 @@ As you open the hood of the Yugo, you see two loose wires.  Maybe you should con
 
 > look at wires
 [ GARAGE, EAST SIDE                                     Score: 52  Moves: 36 ]
-There is a loose wire on the engine.  Maybe if you connect it the engine will
-start!
+There is a loose wire on the engine.  Maybe if you connect it the engine will start!
       Your wallet is here. You thought it was lost. (in the engine)
 
 > get wallet
@@ -275,34 +258,26 @@ You pick up the old gloves.
 
 > exit
 [ GARAGE, EAST SIDE                                     Score: 54  Moves: 43 ]
-You are on the east side of your garage. A door to the first floor of your
-house lies to the east.  In the west side of your garage is
-space for another car.  To the south lies the driveway.  To get into the
-car that is parked here just type ENTER.  To get out of the car type EXIT.
+You are on the east side of your garage. A door to the first floor of your house lies to the east.  In the west side of your garage is space for another car.  To the south lies the driveway.  To get into the car that is parked here just type ENTER.  To get out of the car type EXIT.
    The door to the vestibule is unlocked
    The Yugo's engine is visible here.
    There is a Yugo here.
 
 > e
 [ VESTIBULE                                             Score: 54  Moves: 44 ]
-You are in a vestibule leading to the garage. There is a stairway up. A door
-leading into the garage is to the west. The den is to the north.
+You are in a vestibule leading to the garage. There is a stairway up. A door leading into the garage is to the west. The den is to the north.
    The door to the garage is unlocked.
 
 > u
 [ LIVINGROOM                                            Score: 54  Moves: 45 ]
-You are in the livingroom of your house. A hallway is to the west. There is
-a stairway down.
+You are in the livingroom of your house. A hallway is to the west. There is a stairway down.
    There is a brown couch here.
    There is an old pink telephone here.
    Your mother is here and she looks pleased with you now!
 
 > w
 [ HALLWAY                                               Score: 54  Moves: 46 ]
-You are in a hallway leading to the livingroom. Your bedroom is to the west.
-The livingroom is to the east. The kitchen is to the north. Even though the
-light is on, it is rather dim in here because the ceiling is made partially
-of dark wood and doesn't reflect the light very well.
+You are in a hallway leading to the livingroom. Your bedroom is to the west. The livingroom is to the east. The kitchen is to the north. Even though the light is on, it is rather dim in here because the ceiling is made partially of dark wood and doesn't reflect the light very well.
    The attic stairs are here.
 
 > turn on flashlight
@@ -317,8 +292,7 @@ This is the attic of your house.  It is very dark. Stairs lead down to the floor
 [ ATTIC                                                 Score: 54  Moves: 49 ]
 Your flashlight illuminates the abundance of pink fiberglass insulation that keeps your house warm in the winter and cool in the summer. Looking around, you see nothing else.
 
-This is the attic of your house.  It is very dark. Stairs lead down to the
-floor below.
+This is the attic of your house.  It is very dark. Stairs lead down to the floor below.
    Pink fiberglass insulation is here.
 
 > move insulation
@@ -335,32 +309,24 @@ You pick up the birth certificate.
 
 > d
 [ HALLWAY                                               Score: 58  Moves: 53 ]
-You are in a hallway leading to the livingroom. Your bedroom is to the west.
-The livingroom is to the east. The kitchen is to the north. Even though the
-light is on, it is rather dim in here because the ceiling is made partially
-of dark wood and doesn't reflect the light very well.
+You are in a hallway leading to the livingroom. Your bedroom is to the west. The livingroom is to the east. The kitchen is to the north. Even though the light is on, it is rather dim in here because the ceiling is made partially of dark wood and doesn't reflect the light very well.
    The attic stairs are here.
 
 > e
 [ LIVINGROOM                                            Score: 58  Moves: 54 ]
-You are in the livingroom of your house. A hallway is to the west. There is
-a stairway down.
+You are in the livingroom of your house. A hallway is to the west. There is a stairway down.
    There is a brown couch here.
    There is an old pink telephone here.
    Your mother is here and she looks pleased with you now!
 
 > d
 [ VESTIBULE                                             Score: 58  Moves: 55 ]
-You are in a vestibule leading to the garage. There is a stairway up. A door
-leading into the garage is to the west. The den is to the north.
+You are in a vestibule leading to the garage. There is a stairway up. A door leading into the garage is to the west. The den is to the north.
    The door to the garage is unlocked.
 
 > w
 [ GARAGE, EAST SIDE                                     Score: 58  Moves: 56 ]
-You are on the east side of your garage. A door to the first floor of your
-house lies to the east.  In the west side of your garage is
-space for another car.  To the south lies the driveway.  To get into the
-car that is parked here just type ENTER.  To get out of the car type EXIT.
+You are on the east side of your garage. A door to the first floor of your house lies to the east.  In the west side of your garage is space for another car.  To the south lies the driveway.  To get into the car that is parked here just type ENTER.  To get out of the car type EXIT.
    The door to the vestibule is unlocked
    The Yugo's engine is visible here.
    There is a Yugo here.
@@ -375,8 +341,7 @@ You are standing on the side of your house.  Everything is very peaceful here; i
 
 > e
 [ BACK OF HOUSE                                         Score: 58  Moves: 59 ]
-You are standing at the back of your house. It is very shady here. You
-rarely come to this side of the house. To the west is the side of the house.
+You are standing at the back of your house. It is very shady here. You rarely come to this side of the house. To the west is the side of the house.
    Your sister is here!
 
 > talk to sister
@@ -385,9 +350,7 @@ Your sister says "I want to play a game."
 
 > w
 [ SIDE OF HOUSE                                         Score: 58  Moves: 61 ]
-You are standing on the side of your house.  Everything is very peaceful here;
-it is a beautiful day. To the southeast is the front of the house and to the
-east is the back of the house.
+You are standing on the side of your house.  Everything is very peaceful here; it is a beautiful day. To the southeast is the front of the house and to the east is the back of the house.
    Your sister is here!
 
 > look
@@ -403,9 +366,7 @@ The troll grabs the apple and quickly consumes it. It's eyes roll upward and it 
 
 > u
 [ SIDE OF HOUSE                                         Score: 63  Moves: 64 ]
-You are standing on the side of your house.  Everything is very peaceful here;
-it is a beautiful day. To the southeast is the front of the house and to the
-east is the back of the house.
+You are standing on the side of your house.  Everything is very peaceful here; it is a beautiful day. To the southeast is the front of the house and to the east is the back of the house.
    Your sister is here!
 
 > give gum to sister
@@ -418,20 +379,14 @@ You are on the south side, outside your house. To the north is your garage. To t
 
 > n
 [ GARAGE, EAST SIDE                                     Score: 68  Moves: 67 ]
-You are on the east side of your garage. A door to the first floor of your
-house lies to the east.  In the west side of your garage is
-space for another car.  To the south lies the driveway.  To get into the
-car that is parked here just type ENTER.  To get out of the car type EXIT.
+You are on the east side of your garage. A door to the first floor of your house lies to the east.  In the west side of your garage is space for another car.  To the south lies the driveway.  To get into the car that is parked here just type ENTER.  To get out of the car type EXIT.
    The door to the vestibule is unlocked
    The Yugo's engine is visible here.
    There is a Yugo here.
 
 > w
 [ GARAGE, WEST SIDE                                     Score: 68  Moves: 68 ]
-This is the west side of your garage.  To the east is the side of the garage
-where your father parks his Yugo.  To the south is the driveway leading to
-the street.  To get into the car parked here just type ENTER.  To get out of
-it just type EXIT.
+This is the west side of your garage.  To the east is the side of the garage where your father parks his Yugo.  To the south is the driveway leading to the street.  To get into the car parked here just type ENTER.  To get out of it just type EXIT.
    Your Corvette is parked here.
 
 > enter
@@ -492,19 +447,14 @@ You pick up the corvette key.
 
 > exit
 [ GARAGE AND GAS STATION                                Score: 79  Moves: 82 ]
-This is your local garage and gas station.  They sell gas here and they
-also fix cars. This place looks like a real dump.  You cringe at the thought
-of bringing your car here for ANY reason. To the south is a telephone booth.
-To the northeast is a dark alley.
+This is your local garage and gas station.  They sell gas here and they also fix cars. This place looks like a real dump.  You cringe at the thought of bringing your car here for ANY reason. To the south is a telephone booth. To the northeast is a dark alley.
    Your Corvette is parked here.
    There is a gas pump here.
    There is a garage attendant here.
 
 > s
 [ TELEPHONE BOOTH                                       Score: 79  Moves: 83 ]
-You are inside a dirty telephone booth.  The smell in here is unbearable.
-The telephone appears to be intact. There is no telephone book here.
-To the north is the front of the garage.
+You are inside a dirty telephone booth.  The smell in here is unbearable. The telephone appears to be intact. There is no telephone book here. To the north is the front of the garage.
    There is a telephone here.
 
 > use phone
@@ -523,10 +473,7 @@ CLICK.
 
 > n
 [ GARAGE AND GAS STATION                                Score: 82  Moves: 85 ]
-This is your local garage and gas station.  They sell gas here and they
-also fix cars. This place looks like a real dump.  You cringe at the thought
-of bringing your car here for ANY reason. To the south is a telephone booth.
-To the northeast is a dark alley.
+This is your local garage and gas station.  They sell gas here and they also fix cars. This place looks like a real dump.  You cringe at the thought of bringing your car here for ANY reason. To the south is a telephone booth. To the northeast is a dark alley.
    Your Corvette is parked here.
    There is a gas pump here.
    There is a garage attendant here.
@@ -537,11 +484,7 @@ On the side of the garage is a dark alley.  It makes you think of the stories yo
 
 > w
 [ DIRTY BATHROOM                                        Score: 82  Moves: 87 ]
-This place is the pits! You have never seen anything like it. The floors are
-covered with some sort of slimy substance.  The walls are green (they are
-painted white under the green). The wall seems to be alive with small
-disgusting insects! I wouldn't touch anything if I were you.
-The exit is to the east.
+This place is the pits! You have never seen anything like it. The floors are covered with some sort of slimy substance.  The walls are green (they are painted white under the green). The wall seems to be alive with small disgusting insects! I wouldn't touch anything if I were you. The exit is to the east.
    There is a greasy sink here.
    There is an old Toilet here.
 
@@ -568,10 +511,7 @@ On the side of the garage is a dark alley.  It makes you think of the stories yo
 
 > sw
 [ GARAGE AND GAS STATION                                Score: 92  Moves: 93 ]
-This is your local garage and gas station.  They sell gas here and they
-also fix cars. This place looks like a real dump.  You cringe at the thought
-of bringing your car here for ANY reason. To the south is a telephone booth.
-To the northeast is a dark alley.
+This is your local garage and gas station.  They sell gas here and they also fix cars. This place looks like a real dump.  You cringe at the thought of bringing your car here for ANY reason. To the south is a telephone booth. To the northeast is a dark alley.
    Your Corvette is parked here.
    There is a gas pump here.
    There is a garage attendant here.
@@ -629,9 +569,7 @@ You pick up the corvette key.
 
 > exit
 [ SIDE OF THE ROAD                                    Score: 104  Moves: 103 ]
-You are standing on the side of your corvette after having been stopped for
-speeding by a State Trooper. He doesn't look too pleased and you don't look
-too happy. At this rate, you'll never get to the car show.
+You are standing on the side of your corvette after having been stopped for speeding by a State Trooper. He doesn't look too pleased and you don't look too happy. At this rate, you'll never get to the car show.
    Your Corvette is parked here.
    The State Trooper is standing here.
 
@@ -717,9 +655,7 @@ As you open the cell door, the beautiful guard escorts you in to see the Desk Se
 
 How, indeed!
 
-The Desk Sergeant's room is decorated in early civil service motif: grey metal
-desk, green painted walls, wanted posters, etc. The desk sergeant only seems
-interested in when his tour of duty ends.
+The Desk Sergeant's room is decorated in early civil service motif: grey metal desk, green painted walls, wanted posters, etc. The desk sergeant only seems interested in when his tour of duty ends.
    There is a metal desk here.
    A plain metal table is here.
    There is a computerized device here.
@@ -853,18 +789,13 @@ You pick up the corvette key.
 
 > exit
 [ PARKING LOT OF THE RACETRACK                        Score: 139  Moves: 139 ]
-The parking lot of the racetrack is loaded with beautiful cars! Your car
-has a shot at the prize! Your Corvette is parked just outside the door
-into the racetrack office which is to your north.
+The parking lot of the racetrack is loaded with beautiful cars! Your car has a shot at the prize! Your Corvette is parked just outside the door into the racetrack office which is to your north.
    Your Corvette is parked here.
    Jill, the beautiful jail guard is here.
 
 > n
 [ ENTRY TABLE IN THE OFFICE                           Score: 139  Moves: 140 ]
-The racetrack office is a large, bare room with an table set up to register
-entrants for the car show.  To the south is the parking lot of the racetrack.
-To the North, behind the table, is a door marked "Private".  There is a exit
-to the east and one to the west.
+The racetrack office is a large, bare room with an table set up to register entrants for the car show.  To the south is the parking lot of the racetrack. To the North, behind the table, is a door marked "Private".  There is a exit to the east and one to the west.
    A plain metal registration table is here.
    The registration decal is here. ( on the table )
    There is a show poster here ( on the wall )
@@ -886,9 +817,7 @@ You pick up the registration decal.
 
 > s
 [ PARKING LOT OF THE RACETRACK                        Score: 144  Moves: 144 ]
-The parking lot of the racetrack is loaded with beautiful cars! Your car
-has a shot at the prize! Your Corvette is parked just outside the door
-into the racetrack office which is to your north.
+The parking lot of the racetrack is loaded with beautiful cars! Your car has a shot at the prize! Your Corvette is parked just outside the door into the racetrack office which is to your north.
    Your Corvette is parked here.
    Jill, the beautiful jail guard is here.
 
@@ -936,10 +865,7 @@ You pick up the blue pass.
 
 > n
 [ ENTRY TABLE IN THE OFFICE                           Score: 160  Moves: 154 ]
-The racetrack office is a large, bare room with an table set up to register
-entrants for the car show.  To the south is the parking lot of the racetrack.
-To the North, behind the table, is a door marked "Private".  There is a exit
-to the east and one to the west.
+The racetrack office is a large, bare room with an table set up to register entrants for the car show.  To the south is the parking lot of the racetrack. To the North, behind the table, is a door marked "Private".  There is a exit to the east and one to the west.
    A plain metal registration table is here.
    There is a show poster here ( on the wall )
    There is a locked door here marked "Private" ( behind the table )
@@ -952,8 +878,7 @@ The clerk smiles and says, "Why didn't you show me this before."  She validates 
 
 > e
 [ BLUE ROOM                                           Score: 167  Moves: 156 ]
-This is a room with its walls painted blue.  Many entrants are milling about
-here. There is an exit to the west and one to the north
+This is a room with its walls painted blue.  Many entrants are milling about here. There is an exit to the west and one to the north
    There is a roll of soldering metal here.
    Jill, the beautiful jail guard is here.
 
@@ -963,8 +888,7 @@ You pick up the soldering metal.
 
 > n
 [ GREEN ROOM                                          Score: 168  Moves: 158 ]
-This is a room with its walls painted green.  Many entrants are milling about
-here.  There are exits to the east, north and south.
+This is a room with its walls painted green.  Many entrants are milling about here.  There are exits to the east, north and south.
    There is a circuit board here
    Jill, the beautiful jail guard is here.
 
@@ -974,9 +898,7 @@ You pick up the circuit board.
 
 > e
 [ STORAGE ROOM                                        Score: 169  Moves: 160 ]
-This is a room obviously used to store racetrack supplies of all sorts.
-There is nothing here of any interest to you.
-Exits are to the east, north and south.
+This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you. Exits are to the east, north and south.
    There is a tiny speaker here.
    Jill, the beautiful jail guard is here.
 
@@ -986,8 +908,7 @@ You pick up the tiny speaker.
 
 > n
 [ DESERTED OFFICE                                     Score: 170  Moves: 162 ]
-This is apparently an office that is currently not being used by anyone.
-You see exits to the east and to the south.
+This is apparently an office that is currently not being used by anyone. You see exits to the east and to the south.
    There is a nine volt battery here
    Jill, the beautiful jail guard is here.
 
@@ -1006,24 +927,18 @@ OK
 
 > s
 [ STORAGE ROOM                                        Score: 174  Moves: 166 ]
-This is a room obviously used to store racetrack supplies of all sorts.
-There is nothing here of any interest to you.
-Exits are to the east, north and south.
+This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you. Exits are to the east, north and south.
    Jill, the beautiful jail guard is here.
 
 > s
 [ TROPHY ROOM                                         Score: 174  Moves: 167 ]
-This is the room where they keep the prizes before they are awarded.
-Exits are to the east and to the north.
+This is the room where they keep the prizes before they are awarded. Exits are to the east and to the north.
    The First Place Trophy is here.
    Jill, the beautiful jail guard is here.
 
 > e
 [ ENTRY TABLE IN THE OFFICE                           Score: 174  Moves: 168 ]
-The racetrack office is a large, bare room with an table set up to register
-entrants for the car show.  To the south is the parking lot of the racetrack.
-To the North, behind the table, is a door marked "Private".  There is a exit
-to the east and one to the west.
+The racetrack office is a large, bare room with an table set up to register entrants for the car show.  To the south is the parking lot of the racetrack. To the North, behind the table, is a door marked "Private".  There is a exit to the east and one to the west.
    A plain metal registration table is here.
    There is a show poster here ( on the wall )
    There is a locked door here marked "Private" ( behind the table )
@@ -1042,21 +957,17 @@ You return the tool to the clerk and thank her for its use.
 
 > e
 [ BLUE ROOM                                           Score: 184  Moves: 171 ]
-This is a room with its walls painted blue.  Many entrants are milling about
-here. There is an exit to the west and one to the north
+This is a room with its walls painted blue.  Many entrants are milling about here. There is an exit to the west and one to the north
    Jill, the beautiful jail guard is here.
 
 > n
 [ GREEN ROOM                                          Score: 184  Moves: 172 ]
-This is a room with its walls painted green.  Many entrants are milling about
-here.  There are exits to the east, north and south.
+This is a room with its walls painted green.  Many entrants are milling about here.  There are exits to the east, north and south.
    Jill, the beautiful jail guard is here.
 
 > n
 [ ORANGE ROOM                                         Score: 184  Moves: 173 ]
-This is a room with its walls painted orange.  Like many other rooms in this
-modern raceway, it serves some unknown purpose.  You notice that there are
-exits to the west and south.
+This is a room with its walls painted orange.  Like many other rooms in this modern raceway, it serves some unknown purpose.  You notice that there are exits to the west and south.
    Jill, the beautiful jail guard is here.
    The official looks very official.
 
@@ -1066,19 +977,12 @@ The official takes your pass and tells you to immediately go to the room overloo
 
 > w
 [ HALLWAY                                             Score: 186  Moves: 175 ]
-This is a deserted hallway between rooms.  You feel like a rat in a maze as
-you explore the many rooms of this vast racing complex.
-You see an exit to the east, west and to the north.
+This is a deserted hallway between rooms.  You feel like a rat in a maze as you explore the many rooms of this vast racing complex. You see an exit to the east, west and to the north.
    Jill, the beautiful jail guard is here.
 
 > n
 [ GLASS ENCLOSED ROOM                                 Score: 186  Moves: 176 ]
-You are amazed at the luxurious beauty of this room!  It is filled with
-expensive furnishings and it has beautiful floor to ceiling  windows
-overlooking the main judging area of the track.  As you look down through
-the glass, you notice that cars are being brought into the finalists
-area for judging.
-To the south is hallway.  There are exits to the southeast and southwest.
+You are amazed at the luxurious beauty of this room!  It is filled with expensive furnishings and it has beautiful floor to ceiling  windows overlooking the main judging area of the track.  As you look down through the glass, you notice that cars are being brought into the finalists area for judging. To the south is hallway.  There are exits to the southeast and southwest.
    Jill, the beautiful jail guard is here.
 
 > wait
@@ -1093,9 +997,7 @@ Time passes...
 [ FINAL JUDGING AREA                                  Score: 188  Moves: 179 ]
 The official who told you to wait here returns and, you follow him back to the registration desk area.  He takes a key and opens the door marked "Private" and brings you into the judging area you were observing from the fancy waiting room.  The official leaves you in the judging area.
 
-You are standing in a vast hall filled with beautiful cars and countless
-people.  This the judging area where the finals are held!  You can barely
-hear above the noise.
+You are standing in a vast hall filled with beautiful cars and countless people.  This the judging area where the finals are held!  You can barely hear above the noise.
    There is a telephone here.
    Your Corvette is parked here.
    Jill, the beautiful jail guard is here.

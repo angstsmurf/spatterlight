@@ -196,9 +196,7 @@ You pick up the silver key.
 
 > s
 [ Family Room                                           Score: 20  Moves: 32 ]
-  This is the perfect room for relaxing in with one's nearest and dearest.
-  It has a boldly striped carpet in all the colours of the rainbow, and is
-  comfortably furnished.
+This is the perfect room for relaxing in with one's nearest and dearest. It has a boldly striped carpet in all the colours of the rainbow, and is comfortably furnished.
    You see a fat candle (  on a table )
 
 > get candle
@@ -263,11 +261,7 @@ You are in a large and beautiful garden. You can hear water running to the south
 
 > n
 [ Secluded Corner                                       Score: 20  Moves: 46 ]
-  This area is very quiet except for the sounds of birdsong coming from the
-  surrounding trees. Everything looks overgrown and neglected, and the
-  grass has not been cut for a long time. Trees and shrubs grow in
-  profusion here, and a faint path through the grass running from north to
-  south is joined by an even fainter path from the west.
+This area is very quiet except for the sounds of birdsong coming from the surrounding trees. Everything looks overgrown and neglected, and the grass has not been cut for a long time. Trees and shrubs grow in profusion here, and a faint path through the grass running from north to south is joined by an even fainter path from the west.
    You see the entrance to a small burrow in a grassy mound.
 
 > w
@@ -318,11 +312,7 @@ You are on a short sandy track leading towards the stables, which are partially 
 
 > e
 [ Secluded Corner                                       Score: 20  Moves: 57 ]
-  This area is very quiet except for the sounds of birdsong coming from the
-  surrounding trees. Everything looks overgrown and neglected, and the
-  grass has not been cut for a long time. Trees and shrubs grow in
-  profusion here, and a faint path through the grass running from north to
-  south is joined by an even fainter path from the west.
+This area is very quiet except for the sounds of birdsong coming from the surrounding trees. Everything looks overgrown and neglected, and the grass has not been cut for a long time. Trees and shrubs grow in profusion here, and a faint path through the grass running from north to south is joined by an even fainter path from the west.
    You see the entrance to a small burrow in a grassy mound.
 
 > n
@@ -349,11 +339,7 @@ How neatly the grass has been trimmed here - obviously croquet is a favourite ho
 
 > s
 [ Secluded Corner                                       Score: 20  Moves: 63 ]
-  This area is very quiet except for the sounds of birdsong coming from the
-  surrounding trees. Everything looks overgrown and neglected, and the
-  grass has not been cut for a long time. Trees and shrubs grow in
-  profusion here, and a faint path through the grass running from north to
-  south is joined by an even fainter path from the west.
+This area is very quiet except for the sounds of birdsong coming from the surrounding trees. Everything looks overgrown and neglected, and the grass has not been cut for a long time. Trees and shrubs grow in profusion here, and a faint path through the grass running from north to south is joined by an even fainter path from the west.
    You see the entrance to a small burrow in a grassy mound.
 
 > s
@@ -457,10 +443,7 @@ You are in a cramped cellar under the north end of the hall. Light filters weakl
 [ North Hall                                            Score: 32  Moves: 84 ]
   You climb up the ladder to the room above.
 
-  You are at the north end of the hall of the mansion. The front door
-  leads outside to the porch, and the hall continues south. Another
-  doorway leads west. A strange little lever protrudes from the east wall,
-  and a chandelier hangs from the high ceiling.
+You are at the north end of the hall of the mansion. The front door leads outside to the porch, and the hall continues south. Another doorway leads west. A strange little lever protrudes from the east wall, and a chandelier hangs from the high ceiling.
    There is an opening in the floor close to your feet.
 
 > s
@@ -516,11 +499,7 @@ You are in a large and beautiful garden. You can hear water running to the south
 
 > n
 [ Secluded Corner                                       Score: 23  Moves: 95 ]
-  This area is very quiet except for the sounds of birdsong coming from the
-  surrounding trees. Everything looks overgrown and neglected, and the
-  grass has not been cut for a long time. Trees and shrubs grow in
-  profusion here, and a faint path through the grass running from north to
-  south is joined by an even fainter path from the west.
+This area is very quiet except for the sounds of birdsong coming from the surrounding trees. Everything looks overgrown and neglected, and the grass has not been cut for a long time. Trees and shrubs grow in profusion here, and a faint path through the grass running from north to south is joined by an even fainter path from the west.
    You see the entrance to a large burrow in the hill.
 
 > enter burrow
@@ -531,8 +510,7 @@ This is a small burrow, tunnelled into the side of the mound. It has been made b
 
 > n
 [ Burrow End                                            Score: 23  Moves: 97 ]
-  The burrow here widens out into a circular shape, and you feel warm
-  and comfortable.
+The burrow here widens out into a circular shape, and you feel warm and comfortable.
    A brown wombat is curled up on a bed of leaves and grass.
 
 > tell wombat
@@ -548,8 +526,7 @@ wilhelmina
 [ Burrow End                                            Score: 34  Moves: 99 ]
   The wombat drops something on the floor of the burrow.
 
-  The burrow here widens out into a circular shape, and you feel warm
-  and comfortable.
+The burrow here widens out into a circular shape, and you feel warm and comfortable.
    A brown wombat is curled up on a bed of leaves and grass.
    You see three gold coins
 
@@ -566,11 +543,7 @@ This is a small burrow, tunnelled into the side of the mound. It has been made b
   You scuttle out of the burrow, and <<<<P-O-O-O-F>>>> - you appear to
   be back to your old self again.
 
-  This area is very quiet except for the sounds of birdsong coming from the
-  surrounding trees. Everything looks overgrown and neglected, and the
-  grass has not been cut for a long time. Trees and shrubs grow in
-  profusion here, and a faint path through the grass running from north to
-  south is joined by an even fainter path from the west.
+This area is very quiet except for the sounds of birdsong coming from the surrounding trees. Everything looks overgrown and neglected, and the grass has not been cut for a long time. Trees and shrubs grow in profusion here, and a faint path through the grass running from north to south is joined by an even fainter path from the west.
    You see the entrance to a small burrow in a grassy mound.
 
 > s
@@ -579,9 +552,7 @@ You are in a large and beautiful garden. You can hear water running to the south
 
 > sw
 [ By Garden Pond                                       Score: 46  Moves: 104 ]
-  This end of the garden is almost surrounded by a hedge. There is a large
-  pond here, with a fountain in the centre, and some fish swimming about in
-  the water.
+This end of the garden is almost surrounded by a hedge. There is a large pond here, with a fountain in the centre, and some fish swimming about in the water.
    You see a battered matchbox
       You see plenty of matches (in the matchbox)
    You see an ancient sword
@@ -709,11 +680,7 @@ This walled courtyard is the outdoor area of a restaurant to the east, which is 
 
 > s
 [ Shaded Courtyard                                     Score: 48  Moves: 129 ]
-  A large tree grows at the centre of this courtyard, covering the whole
-  area with welcome shade. A grapevine grows over the stone walls, and a
-  gate to the west is locked, as is a door to the south. Tables and chairs
-  are randomly placed on the flagstone floor, and at first glance the
-  courtyard appears deserted.
+A large tree grows at the centre of this courtyard, covering the whole area with welcome shade. A grapevine grows over the stone walls, and a gate to the west is locked, as is a door to the south. Tables and chairs are randomly placed on the flagstone floor, and at first glance the courtyard appears deserted.
    You see someone sitting at a table.
 
 > give blood to stranger
@@ -793,10 +760,7 @@ You are sitting in a fork up in the tree. The huge trunk splits in two here, for
 [ Top of Tree                                          Score: 46  Moves: 146 ]
   You climb up through the leafy branches of the old beech tree.
 
-  You are at the very top of the beech tree. You can see a deep chasm to
-  the west, and green valleys with some cottages nestling on their flanks
-  to the south. Further south the path turns into a road, which leads
-  towards a large town.
+You are at the very top of the beech tree. You can see a deep chasm to the west, and green valleys with some cottages nestling on their flanks to the south. Further south the path turns into a road, which leads towards a large town.
    You see a jewel case wedged tightly between two branches.
 
 > unlock case with brass key
@@ -833,10 +797,7 @@ You pick up the long vine.
 [ Western Edge of Chasm                                Score: 71  Moves: 154 ]
   Hanging onto the vine, you swing across the chasm to the other side.
 
-  You are standing on the edge of a cliff, with a river running far below
-  in a deep chasm. A large beech tree grows on the other side of the chasm,
-  and a path continues northwards down a small hill. A faint track is barely
-  discernible to the southwest.
+You are standing on the edge of a cliff, with a river running far below in a deep chasm. A large beech tree grows on the other side of the chasm, and a path continues northwards down a small hill. A faint track is barely discernible to the southwest.
    You see an ancient sword
    There is a gigantic fire-breathing Dragon here.
    You see a croquet mallet
@@ -887,9 +848,7 @@ The winding track ends in this tiny meadow in the centre of a small valley encir
 [ Grassy Meadow                                        Score: 75  Moves: 164 ]
 Working quickly with the scythe you cut into a patch of long grass at the centre of the meadow. Underneath you find something that was hidden from view by the long grass.
 
-  The winding track ends in this tiny meadow in the centre of a small
-  valley encircled by mountains. The grass is lush and green, brushing
-  against your knees as you walk.
+The winding track ends in this tiny meadow in the centre of a small valley encircled by mountains. The grass is lush and green, brushing against your knees as you walk.
    You see a tattered leaflet
 
 > get leaflet
@@ -940,10 +899,7 @@ Here at the bottom of the hill the path flattens out to the north, and rises gen
 
 > n
 [ Entrance To Hedge Maze                               Score: 75  Moves: 173 ]
-  There is a thick hedge here blocking your travel northeast and north,
-  but there is a small gap in the hedge directly east, and a narrow path
-  continues to the northwest. A rocky ridge with many scattered boulders
-  slopes up sharply to the west.
+There is a thick hedge here blocking your travel northeast and north, but there is a small gap in the hedge directly east, and a narrow path continues to the northwest. A rocky ridge with many scattered boulders slopes up sharply to the west.
    A wizened old Hag blocks any progress to the northwest.
 
 > give rose to hag
@@ -952,11 +908,7 @@ You offer the Hag the rose you picked at the ruined cottage, and her eyes light 
 
 > nw
 [ At Stone Wall                                        Score: 83  Moves: 175 ]
-  You are in a small sandy area where a few stunted trees struggle for
-  survival. To the west a stony track passes through an open gate. A high
-  wall built from massive stone blocks curves in front of you to the north,
-  and the tall hedge is still in evidence to the east. A ridge of fallen
-  boulders lies to the south, and a track passes through to the southeast.
+You are in a small sandy area where a few stunted trees struggle for survival. To the west a stony track passes through an open gate. A high wall built from massive stone blocks curves in front of you to the north, and the tall hedge is still in evidence to the east. A ridge of fallen boulders lies to the south, and a track passes through to the southeast.
    A heavy wooden door is set into the wall.
 
 > w
@@ -965,14 +917,7 @@ An empty field of flattened wheat stubble stretches in all directions, bounded b
 
 > s
 [ At Strange Boulders                                  Score: 83  Moves: 177 ]
-  This is a cleared area between a rocky cliff to the west and a tall
-  ridge of fallen boulders to the east. A mountain range rises sharply
-  to the south, forming a natural barrier in that direction. The ground
-  here is sandy, and massive rocks lie scattered about, as though
-  dropped randomly by a giant hand. They have been eroded by the wind
-  and rain into fantastic shapes, and there are so many that you have to
-  stoop and twist to walk between them. A trail of footprints is clearly
-  visible in the slightly damp earth.
+This is a cleared area between a rocky cliff to the west and a tall ridge of fallen boulders to the east. A mountain range rises sharply to the south, forming a natural barrier in that direction. The ground here is sandy, and massive rocks lie scattered about, as though dropped randomly by a giant hand. They have been eroded by the wind and rain into fantastic shapes, and there are so many that you have to stoop and twist to walk between them. A trail of footprints is clearly visible in the slightly damp earth.
    You see a dusty rolled carpet.
 
 > get carpet
@@ -1013,8 +958,7 @@ You are sitting on a magic Persian carpet in the centre of a magnificent herb ga
 
 > leave
 [ In Herb Garden                                       Score: 89  Moves: 185 ]
-  You are standing in an English country garden near a small shed. Herbs
-  grow all around you, and the air is fragrant with their smell.
+You are standing in an English country garden near a small shed. Herbs grow all around you, and the air is fragrant with their smell.
    There is a beautiful Persian carpet lying on the ground.
 
 > cut herbs
@@ -1031,9 +975,7 @@ You put on the glove.
 
 > n
 [ In Garden Shed                                       Score: 89  Moves: 189 ]
-  You are in a small ramshackle garden shed. The unpainted wooden structure
-  is so weather-beaten that the walls are a uniform grey, and hardly
-  resemble wood at all.
+You are in a small ramshackle garden shed. The unpainted wooden structure is so weather-beaten that the walls are a uniform grey, and hardly resemble wood at all.
    You see a garden trowel ( on the floor )
 
 > get trowel
@@ -1042,8 +984,7 @@ You pick up the garden trowel.
 
 > s
 [ In Herb Garden                                       Score: 89  Moves: 191 ]
-  You are standing in an English country garden near a small shed. Herbs
-  grow all around you, and the air is fragrant with their smell.
+You are standing in an English country garden near a small shed. Herbs grow all around you, and the air is fragrant with their smell.
    There is a beautiful Persian carpet lying on the ground.
 
 > sit on carpet
@@ -1070,10 +1011,7 @@ You are sitting on a magic Persian carpet, which has landed on the steep side of
 
 > leave
 [ On Volcano                                          Score: 112  Moves: 196 ]
-  You are standing on the side of an active volcano. A small amount of lava
-  bubbles slowly from the crater rim above, and flows down the side of the
-  volcano. From where you stand you can feel the tremendous heat coming
-  from the glowing lava.
+You are standing on the side of an active volcano. A small amount of lava bubbles slowly from the crater rim above, and flows down the side of the volcano. From where you stand you can feel the tremendous heat coming from the glowing lava.
    You see a huge diamond ( on the ground )
    There is a beautiful Persian carpet lying on the ground.
 
@@ -1137,10 +1075,7 @@ You are sitting on a magic Persian carpet, in a tiny clearing in the dense jungl
 
 > leave
 [ By Carpet In Jungle                                 Score: 129  Moves: 207 ]
-  You are surrounded by lush vegetation which is dense and almost
-  impenetrable. It is extremely hot and humid here, and there seems to be
-  no way out except via the trusty magic carpet. There is a strange plant
-  growing here.
+You are surrounded by lush vegetation which is dense and almost impenetrable. It is extremely hot and humid here, and there seems to be no way out except via the trusty magic carpet. There is a strange plant growing here.
    You see the rare Devilblood plant growing here.
    There is a beautiful Persian carpet lying on the ground.
 
@@ -1168,10 +1103,7 @@ You are sitting on a magic Persian carpet on the beach of a tiny island. Small w
 
 > leave
 [ Small Island                                        Score: 129  Moves: 212 ]
-  You are standing on the white beach of a small island. The sun shines
-  brightly and the aquamarine sea rolls up in lazy waves which break on
-  the shoreline. Seaweed and bits of debris have washed up on the beach
-  above the high-tide line.
+You are standing on the white beach of a small island. The sun shines brightly and the aquamarine sea rolls up in lazy waves which break on the shoreline. Seaweed and bits of debris have washed up on the beach above the high-tide line.
    There is a beautiful Persian carpet lying on the ground.
 
 > kick seaweed
@@ -1202,10 +1134,7 @@ You are sitting on a magic Persian carpet. There is snow all around and it is fr
 
 > leave
 [ At North Pole                                       Score: 129  Moves: 218 ]
-  Snow and ice cover the ground in every direction. It is freezing here,
-  and your breath comes out in cloudy wisps as it hits the chilled air.
-  There is a chalet in the distance, but the snow looks thick, deep and
-  dangerous.
+Snow and ice cover the ground in every direction. It is freezing here, and your breath comes out in cloudy wisps as it hits the chilled air. There is a chalet in the distance, but the snow looks thick, deep and dangerous.
    There is a beautiful Persian carpet lying on the ground.
    There is something here concealed under the snow.
 
@@ -1257,14 +1186,7 @@ You drop the sprig.
 
 > leave
 [ At Strange Boulders                                 Score: 129  Moves: 228 ]
-  This is a cleared area between a rocky cliff to the west and a tall
-  ridge of fallen boulders to the east. A mountain range rises sharply
-  to the south, forming a natural barrier in that direction. The ground
-  here is sandy, and massive rocks lie scattered about, as though
-  dropped randomly by a giant hand. They have been eroded by the wind
-  and rain into fantastic shapes, and there are so many that you have to
-  stoop and twist to walk between them. A trail of footprints is clearly
-  visible in the slightly damp earth.
+This is a cleared area between a rocky cliff to the west and a tall ridge of fallen boulders to the east. A mountain range rises sharply to the south, forming a natural barrier in that direction. The ground here is sandy, and massive rocks lie scattered about, as though dropped randomly by a giant hand. They have been eroded by the wind and rain into fantastic shapes, and there are so many that you have to stoop and twist to walk between them. A trail of footprints is clearly visible in the slightly damp earth.
    A beautiful carpet is lying on the ground.
 
 > follow footprints
@@ -1287,14 +1209,7 @@ You pick up the gold earring.
 
 > w
 [ At Strange Boulders                                 Score: 133  Moves: 233 ]
-  This is a cleared area between a rocky cliff to the west and a tall
-  ridge of fallen boulders to the east. A mountain range rises sharply
-  to the south, forming a natural barrier in that direction. The ground
-  here is sandy, and massive rocks lie scattered about, as though
-  dropped randomly by a giant hand. They have been eroded by the wind
-  and rain into fantastic shapes, and there are so many that you have to
-  stoop and twist to walk between them. A trail of footprints is clearly
-  visible in the slightly damp earth.
+This is a cleared area between a rocky cliff to the west and a tall ridge of fallen boulders to the east. A mountain range rises sharply to the south, forming a natural barrier in that direction. The ground here is sandy, and massive rocks lie scattered about, as though dropped randomly by a giant hand. They have been eroded by the wind and rain into fantastic shapes, and there are so many that you have to stoop and twist to walk between them. A trail of footprints is clearly visible in the slightly damp earth.
    A beautiful carpet is lying on the ground.
 
 > sit on carpet
@@ -1379,9 +1294,7 @@ Swimming underwater about 7 feet below the surface of the pool. You can make out
 
 > d
 [ Pool Bottom                                          Score: 71  Moves: 247 ]
-  You have reached the bottom of the pool, about 15 feet below the
-  surface. Large rocks and pebbles lie strewn about, tumbled to smooth
-  round shapes by the relentless force of the river.
+You have reached the bottom of the pool, about 15 feet below the surface. Large rocks and pebbles lie strewn about, tumbled to smooth round shapes by the relentless force of the river.
    A rusted metal box is here
 
 > get box
@@ -1404,11 +1317,7 @@ You are in a cold pool close to the base of a cliff, where the water pours down 
   That's better! Feeling drier and warmer, you decide to continue with
   your adventure.
 
-  To the east the river tumbles over the edge of a cliff in a small but
-  spectacular waterfall, and drops into a deep rock pool filled with cold
-  champagne-coloured water. There is no obvious way past the waterfall,
-  but huge moss-covered rocks to the northeast might provide a way out of
-  the gorge.
+To the east the river tumbles over the edge of a cliff in a small but spectacular waterfall, and drops into a deep rock pool filled with cold champagne-coloured water. There is no obvious way past the waterfall, but huge moss-covered rocks to the northeast might provide a way out of the gorge.
    You see a huge diamond
    You see a child's brightly-coloured book.
    You see a battered matchbox
@@ -1540,9 +1449,7 @@ You are in a dark and gloomy forest, which has an unpleasant feel about it. The 
 
 > se
 [ In Gloomy Forest                                    Score: 176  Moves: 272 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. The trees are twisted and misshapen, and the air here is damp and
-  unnaturally cold.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. The trees are twisted and misshapen, and the air here is damp and unnaturally cold.
    There is a metal trunk here.
 
 > break padlock with mallet
@@ -1569,9 +1476,7 @@ You are in a dark and gloomy forest, which has an unpleasant feel about it. The 
 
 > w
 [ In Gloomy Forest                                    Score: 187  Moves: 278 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    A large moss-covered boulder lies directly in your path.
 
 > wave sceptre
@@ -1631,9 +1536,7 @@ You pick up the silver key.
 [ In Gloomy Forest                                    Score: 192  Moves: 288 ]
   You light the candle with the match, which then burns out.
 
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    You see a huge diamond
    You see a child's brightly-coloured book.
    You see a small brass key
@@ -1685,9 +1588,7 @@ You drop the key.
 [ In Gloomy Forest                                    Score: 197  Moves: 295 ]
 Keeping your head low, you drop to the ground and squirm through the narrow opening on your stomach, using knees and elbows to move yourself forwards.
 
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    You see a huge diamond
    You see a child's brightly-coloured book.
    You see a battered matchbox
@@ -1744,37 +1645,27 @@ You put on the cloak.
 
 > look
 [ In Gloomy Forest                                    Score: 197  Moves: 300 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    Two sections of a boulder have rolled away from the cliff face.
 
 > look
 [ In Gloomy Forest                                    Score: 197  Moves: 301 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    Two sections of a boulder have rolled away from the cliff face.
 
 > look
 [ In Gloomy Forest                                    Score: 197  Moves: 302 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    Two sections of a boulder have rolled away from the cliff face.
 
 > look
 [ In Gloomy Forest                                    Score: 197  Moves: 303 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    Two sections of a boulder have rolled away from the cliff face.
 
 > look
 [ In Gloomy Forest                                    Score: 197  Moves: 304 ]
-  You are in a dark and gloomy forest, which has an unpleasant feel about
-  it. A sheer limestone cliff rises abruptly to the north, towering high
-  above you and blocking any further progress in that direction.
+You are in a dark and gloomy forest, which has an unpleasant feel about it. A sheer limestone cliff rises abruptly to the north, towering high above you and blocking any further progress in that direction.
    Two sections of a boulder have rolled away from the cliff face.
 
 > e
@@ -1789,9 +1680,7 @@ You are in a dark and gloomy forest, which has an unpleasant feel about it. The 
 
 > s
 [ In Gloomy Forest                                    Score: 197  Moves: 307 ]
-  You are in a dark and gloomy forest, surrounded by trees. The atmosphere
-  here makes you feel apprehensive, and a shiver of foreboding runs down
-  your spine.
+You are in a dark and gloomy forest, surrounded by trees. The atmosphere here makes you feel apprehensive, and a shiver of foreboding runs down your spine.
    You see a sprig of Devilblood
 
 > get sprig
@@ -1808,19 +1697,14 @@ You are standing on a small wooden bridge which spans a stream. You peer over th
 
 > s
 [ Close To Cottage                                    Score: 197  Moves: 311 ]
-  You are standing outside a small cottage in the middle of the forest. The
-  front door is slightly ajar and light spills out from the doorway.
+You are standing outside a small cottage in the middle of the forest. The front door is slightly ajar and light spills out from the doorway.
    A black serpent lies coiled in the middle of the path.
 
 > s
 [ Spell Room                                          Score: 197  Moves: 312 ]
 As you move towards the open door the serpent hisses a warning, then strikes. Fortunately the cloak you are wearing is excellent protection against its vicious fangs, and you pass unharmed into the cottage.
 
-  A bubbling cauldron hangs over a large open fire near the centre of the
-  room. Glancing quickly around you notice that every available shelf is
-  crammed with spells, magic potions and tattered scrolls. An antique desk
-  dominates the cramped room, it's surface also cluttered with various
-  scrolls and pieces of parchment.
+A bubbling cauldron hangs over a large open fire near the centre of the room. Glancing quickly around you notice that every available shelf is crammed with spells, magic potions and tattered scrolls. An antique desk dominates the cramped room, it's surface also cluttered with various scrolls and pieces of parchment.
    There is a leather-bound volume ( on the desk )
 
 > open book
@@ -1860,12 +1744,7 @@ The small kitchen is decorated in typical "cottage" style, very twee and pretent
 [ Cottage Kitchen                                     Score: 212  Moves: 318 ]
 You hold the orb and the sprig of herb above your head, and utter the magic word. The Witch cowers in a corner of the room, watching you malevolently. She screams "You'll never find the princess. Never... never...never...", then she slowly and silently fades away. Something drops to the floor with a clunk as the last bits of her torso disappear into thin air.
 
-  The small kitchen is decorated in typical "cottage" style, very twee and
-  pretentious. Fake oak beams pretend to support the ceiling, and a
-  laminated table stands on wobbly legs in the centre of the room. Drawers
-  are filled with the usual clutter, and strange jars and bottles are
-  carelessly scattered on wide benches. A large wooden barrel stands in a
-  shadowed corner.
+The small kitchen is decorated in typical "cottage" style, very twee and pretentious. Fake oak beams pretend to support the ceiling, and a laminated table stands on wobbly legs in the centre of the room. Drawers are filled with the usual clutter, and strange jars and bottles are carelessly scattered on wide benches. A large wooden barrel stands in a shadowed corner.
    An iron key lies on the ground.
 
 > get iron key
@@ -1882,9 +1761,7 @@ You pick up the unicorn horn.
 
 > s
 [ Cottage Lounge                                      Score: 225  Moves: 322 ]
-  The dominant colour here is black and......black. The lounge contains
-  only a few chairs and a sofa, and some objects are displayed at the far
-  side of the room.
+The dominant colour here is black and......black. The lounge contains only a few chairs and a sofa, and some objects are displayed at the far side of the room.
    There is a music box here ( on a table )
 
 > get music box
@@ -1904,11 +1781,7 @@ You pick up the music box.
 
 > nw
 [ Spell Room                                          Score: 230  Moves: 325 ]
-  A bubbling cauldron hangs over a large open fire near the centre of the
-  room. Glancing quickly around you notice that every available shelf is
-  crammed with spells, magic potions and tattered scrolls. An antique desk
-  dominates the cramped room, it's surface also cluttered with various
-  scrolls and pieces of parchment.
+A bubbling cauldron hangs over a large open fire near the centre of the room. Glancing quickly around you notice that every available shelf is crammed with spells, magic potions and tattered scrolls. An antique desk dominates the cramped room, it's surface also cluttered with various scrolls and pieces of parchment.
    There is a leather-bound volume ( on the desk )
 
 > w
@@ -1948,11 +1821,7 @@ There is a thick hedge here blocking your travel northeast and north, but there 
 
 > nw
 [ At Stone Wall                                       Score: 240  Moves: 333 ]
-  You are in a small sandy area where a few stunted trees struggle for
-  survival. To the west a stony track passes through an open gate. A high
-  wall built from massive stone blocks curves in front of you to the north,
-  and the tall hedge is still in evidence to the east. A ridge of fallen
-  boulders lies to the south, and a track passes through to the southeast.
+You are in a small sandy area where a few stunted trees struggle for survival. To the west a stony track passes through an open gate. A high wall built from massive stone blocks curves in front of you to the north, and the tall hedge is still in evidence to the east. A ridge of fallen boulders lies to the south, and a track passes through to the southeast.
    A heavy wooden door is set into the wall.
 
 > unlock door
@@ -1989,20 +1858,13 @@ Gertrude accepts the ring, and puts it on her finger. She hugs you briefly, then
 
 > s
 [ At Stone Wall                                       Score: 285  Moves: 341 ]
-  You are in a small sandy area where a few stunted trees struggle for
-  survival. To the west a stony track passes through an open gate. A high
-  wall built from massive stone blocks curves in front of you to the north,
-  and the tall hedge is still in evidence to the east. A ridge of fallen
-  boulders lies to the south, and a track passes through to the southeast.
+You are in a small sandy area where a few stunted trees struggle for survival. To the west a stony track passes through an open gate. A high wall built from massive stone blocks curves in front of you to the north, and the tall hedge is still in evidence to the east. A ridge of fallen boulders lies to the south, and a track passes through to the southeast.
    There is an open archway in the stone wall.
    Princess Gertrude is here, wearing an engagement ring.
 
 > se
 [ Entrance To Hedge Maze                              Score: 285  Moves: 342 ]
-  There is a thick hedge here blocking your travel northeast and north,
-  but there is a small gap in the hedge directly east, and a narrow path
-  continues to the northwest. A rocky ridge with many scattered boulders
-  slopes up sharply to the west.
+There is a thick hedge here blocking your travel northeast and north, but there is a small gap in the hedge directly east, and a narrow path continues to the northwest. A rocky ridge with many scattered boulders slopes up sharply to the west.
    Princess Gertrude is here, wearing an engagement ring.
 
 > e
@@ -2017,11 +1879,7 @@ You are lost in a maze of tall green hedges.
 
 > se
 [ Open Area                                           Score: 285  Moves: 345 ]
-  You are in a large open area surrounded by a thick hedge on all sides.
-  This could be the centre of the maze, and there appears to be no way out.
-  The hedge seems to be closing in on you, as though the open area was
-  gradually getting smaller. The gap where you entered has vanished
-  completely.
+You are in a large open area surrounded by a thick hedge on all sides. This could be the centre of the maze, and there appears to be no way out. The hedge seems to be closing in on you, as though the open area was gradually getting smaller. The gap where you entered has vanished completely.
    Princess Gertrude is here, wearing an engagement ring.
 
 > nilbogboh

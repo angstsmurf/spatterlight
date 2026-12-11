@@ -54,11 +54,7 @@ z
 [ Inside the Truck                                        Score: 0  Moves: 2 ]
 
 Inside the Truck
-You are now inside the transport service kindly run by your friend Dave. It
-has a bench seat with a towel draped around it. There's a thirty-year-old
-radio in one corner blaring Aussie folk music, and a steering wheel that
-looks more like something Dave picked up at a sailors' second-hand auction.
-The digital odometer Pogie gave you last September blinks away merrily.
+You are now inside the transport service kindly run by your friend Dave. It has a bench seat with a towel draped around it. There's a thirty-year-old radio in one corner blaring Aussie folk music, and a steering wheel that looks more like something Dave picked up at a sailors' second-hand auction. The digital odometer Pogie gave you last September blinks away merrily.
    Dave, your roadie, sits in the front seat humming "Highway Star".
 
 > z
@@ -187,11 +183,7 @@ The door seems to have been blown off by a small explosion, and is balanced awkw
 [ Men's Room                                             Score: 0  Moves: 22 ]
 
 Men's Room
-Formerly called a gymnasium, a work-out hang-out, and a 'let's kick the
-hell outta them puny wimps posse HQ', the Men's Room is (as its name
-suggests) only for real males. There are dumbbells all over the room,
-a huge set of weights, and the only thing that isn't related to anabolic
-steroids around here is a computer that keeps watch over you, imperceptibly.
+Formerly called a gymnasium, a work-out hang-out, and a 'let's kick the hell outta them puny wimps posse HQ', the Men's Room is (as its name suggests) only for real males. There are dumbbells all over the room, a huge set of weights, and the only thing that isn't related to anabolic steroids around here is a computer that keeps watch over you, imperceptibly.
    A pair of shielded MonoSpecs lies here.
 
 > get specs
@@ -222,10 +214,7 @@ You put on the specs.
 [ Dark Passage                                           Score: 0  Moves: 28 ]
 
 Dark Passage
-This dark passage is lit only by the small fluorescent sign on the north wall,
-near which is a room whose door has been ripped off its hinges, and lies on
-the floor. It ends in a blind alley to the east, which you cannot explore
-simply because there's nothing to explore there.
+This dark passage is lit only by the small fluorescent sign on the north wall, near which is a room whose door has been ripped off its hinges, and lies on the floor. It ends in a blind alley to the east, which you cannot explore simply because there's nothing to explore there.
    A birefringent scroll, glowing in about 256 colours, lies here.
 
 > get scroll
@@ -381,13 +370,7 @@ Time passes...
 That crash - and the squeals you now hear - are really getting to you. What on earth could the cubs be up to? You rush out of the front door, and find yourself......
 
 On The Front Lawn
-Your front lawn is so neat that no one seriously believes you have anything
-to do with it. The surprising thing is that you do. You were given the
-official post of lawn-mower by your wife when you first moved in, and are
-almost possessive about this grass - you won't even let your kids play over
-here. Unfortunately, they know you're an old softy, and don't take you
-seriously one bit. They even spray graffiti on the old oak tree your
-predecessor planted here.
+Your front lawn is so neat that no one seriously believes you have anything to do with it. The surprising thing is that you do. You were given the official post of lawn-mower by your wife when you first moved in, and are almost possessive about this grass - you won't even let your kids play over here. Unfortunately, they know you're an old softy, and don't take you seriously one bit. They even spray graffiti on the old oak tree your predecessor planted here.
    The twisted wrecks of two pedal-cars lie on the grass, defacing it.
    Your nephew Craig, brandishing a water pistol, runs around you.
    Craig's cousin, Junior, is hiding behind the tree and grouching.
@@ -495,9 +478,7 @@ This is a large corridor, and your footsteps echo eerily behind you as you wande
 [ Throne Room                                            Score: 0  Moves: 67 ]
 
 Throne Room
-You are now in what seems to be a room where the Emperor himself once
-sat - at least, that's what you judge by the throne in the centre of
-the hall, which is somewhat the worse for wear.
+You are now in what seems to be a room where the Emperor himself once sat - at least, that's what you judge by the throne in the centre of the hall, which is somewhat the worse for wear.
    Hanging above the throne are a rusty pickaxe and shovel.
 
 > get shovel
@@ -587,12 +568,7 @@ This beach was probably a flourishing resort about four hours ago, to judge by t
 [ On A Tropic Sea-Sand                                   Score: 0  Moves: 80 ]
 
 On A Tropic Sea-Sand
-This spot is so unbearably romantic that if you were a wandering ministrel
-instead of a rough-and-tough, no-nonsense cowboy, you would feel an
-irresistible urge to start composing love poems over here. ("Love poems"
-are a good source of recyclable paper.) But, since you're not that kind,
-your eyes remain riveted on two things: the loose sand at your feet, and
-the trail leading northeast.
+This spot is so unbearably romantic that if you were a wandering ministrel instead of a rough-and-tough, no-nonsense cowboy, you would feel an irresistible urge to start composing love poems over here. ("Love poems" are a good source of recyclable paper.) But, since you're not that kind, your eyes remain riveted on two things: the loose sand at your feet, and the trail leading northeast.
    A channelled whelk lies on the sand here.
 
 > dig sand
@@ -614,11 +590,7 @@ time to goof off here.
 Bedtime, you think to yourself. Time to go and bring Craig back inside before his dear mother - and your beloved wife - starts giving you both the third degree. Ah, well....
 
 Backyard
-You are standing in your own backyard, which - now that it's been
-cleaned for the umpteenth time - looks rather respectable. Dr.Jekyll's
-recent reverses (including an all-time low debut of #199 on the Cardboard
-charts for 'Day of the Jekyll', your last album) means that you can't
-afford a garage, so there's only one exit: east to the house.
+You are standing in your own backyard, which - now that it's been cleaned for the umpteenth time - looks rather respectable. Dr.Jekyll's recent reverses (including an all-time low debut of #199 on the Cardboard charts for 'Day of the Jekyll', your last album) means that you can't afford a garage, so there's only one exit: east to the house.
    Your adorable cub, Craig, is sitting here.
 
 > talk to craig
@@ -673,10 +645,7 @@ Didn't know you could fly, did you? Well, anyway, you go soaring up, up and away
 Everything fades to black. You can feel the IF interpreter slowly disconnecting itself from the game's code. You scream, shout, swear, but are finally sucked into.....
 
 Land Of The Living
-This is a perfectly ordinary drawing-room, except for the fact that there
-are no exits, no objects to interact with, and no air-conditioning either
-(the latter is, truly, a crime against mimesis - and hidrosis as well.)
-You can't help but feel that something has gone wrong with the game.
+This is a perfectly ordinary drawing-room, except for the fact that there are no exits, no objects to interact with, and no air-conditioning either (the latter is, truly, a crime against mimesis - and hidrosis as well.) You can't help but feel that something has gone wrong with the game.
    Quentin.D.Thompson, reclining in an armchair, studies you.
 
 > talk to quentin
@@ -763,10 +732,7 @@ You are now inside a glass dome, which is probably the secret H.Q. of the Interp
 [ Secretary's Room                                       Score: 0  Moves: 93 ]
 
 Secretary's Room
-A small antechamber, in which old Weller's secretary filters about 1,000
-beat-walkers per minute and lets the one or two really important people
-get through. There are no obvious exits except the one to your south, back
-to the dome. There is also no furniture, except one table.
+A small antechamber, in which old Weller's secretary filters about 1,000 beat-walkers per minute and lets the one or two really important people get through. There are no obvious exits except the one to your south, back to the dome. There is also no furniture, except one table.
    Jarm Thompson, Weller's humourless secretary, stares at you.
 
 > talk to jarm

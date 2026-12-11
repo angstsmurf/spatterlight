@@ -33,8 +33,7 @@ Oh, and one more thing. Here's a few basic clues: examine everything you find, r
 
 [ Small Room                                              Score: 0  Moves: 0 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large arched door set into the wall. It's closed.
 
 > east
@@ -50,8 +49,7 @@ This room is set up as some kind of inventors' workshop. There are a number of b
 > south
 [ Storeroom                                               Score: 0  Moves: 3 ]
 Storeroom
-I'm sure you're familiar with storerooms and what they're for, so I won't go
-into great detail (they're self-explanatory, really). The exit's to the north.
+I'm sure you're familiar with storerooms and what they're for, so I won't go into great detail (they're self-explanatory, really). The exit's to the north.
    There are a few rows of wooden shelving attached to the south wall.
       There is a portable hole here. (in the shelves)
 
@@ -73,10 +71,7 @@ The portable hole connects to the next room with a barely audible "pop".
 You climb through the portable hole.
 
 Antechamber
-This room is the reception area for a large hall. Marks on the walls indicate
-where posters once hung, advertising functions in the hall, but they have long
-since been stripped down. You can hear a strange muffled noise here. There is a
-doorway to the north, leading into the hall, and another to the west.
+This room is the reception area for a large hall. Marks on the walls indicate where posters once hung, advertising functions in the hall, but they have long since been stripped down. You can hear a strange muffled noise here. There is a doorway to the north, leading into the hall, and another to the west.
    The portable hole to the south will allow you to climb into the next room.
    There is a very large stool sitting here.
 
@@ -92,11 +87,7 @@ This is the south end of a large, empty stone hall with a rather high roof. Ther
 > north
 [ Hall, North End                                        Score: 3  Moves: 10 ]
 Hall, North End
-You are standing at the northern end of a large, high-roofed stone hall. It's
-unfurnished and appears to have been used in the past for some kind of dancing,
-judging by the scuff-marks on the floor. Something to the north catches your
-eye, but when you turn to look, there's nothing there. The hall continues to
-the south, and there's also a doorway marked "Cloakroom" to the west.
+You are standing at the northern end of a large, high-roofed stone hall. It's unfurnished and appears to have been used in the past for some kind of dancing, judging by the scuff-marks on the floor. Something to the north catches your eye, but when you turn to look, there's nothing there. The hall continues to the south, and there's also a doorway marked "Cloakroom" to the west.
    There is a pair of beautiful ruby slippers here.
 
 > take slippers
@@ -106,11 +97,7 @@ Taken.
 > west
 [ Cloakroom                                              Score: 6  Moves: 12 ]
 Cloakroom
-Much like a storeroom, the cloakroom is self explanatory. It's a place where
-people put cloaks. This one was used by those who came to the hall, probably
-the dancers. There must have been some massive crowds in this place; there's
-enough space in here to put away the cloaks of an entire army. To the east is
-a small doorway, leading back into the hall.
+Much like a storeroom, the cloakroom is self explanatory. It's a place where people put cloaks. This one was used by those who came to the hall, probably the dancers. There must have been some massive crowds in this place; there's enough space in here to put away the cloaks of an entire army. To the east is a small doorway, leading back into the hall.
    There is a long, green cloak here.
 
 > take all
@@ -126,14 +113,7 @@ With a soft "pop", the portable hole creates an exit in the wall.
 You climb through the portable hole.
 
 Temple
-Huge stone pillars are spaced evenly around the room to support the very high
-roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare
-back at you malevolently as you look at them. Against the north wall there is a
-large, high-backed seat, also carved out of stone. Presumably a person of great
-power would sit in this seat, and all the other, less powerful people would
-come and pray to him or her. Those days are long since past, however, and
-no-one has used this temple in quite some time. To the south and west there are
-small, darkened doorways between the pillars.
+Huge stone pillars are spaced evenly around the room to support the very high roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare back at you malevolently as you look at them. Against the north wall there is a large, high-backed seat, also carved out of stone. Presumably a person of great power would sit in this seat, and all the other, less powerful people would come and pray to him or her. Those days are long since past, however, and no-one has used this temple in quite some time. To the south and west there are small, darkened doorways between the pillars.
    You can climb through the portable hole to the east, into the next room.
 
 > take hole
@@ -143,8 +123,7 @@ As you remove the hole, the exit it had created in the wall vanishes.
 > west
 [ High Passageway                                        Score: 9  Moves: 17 ]
 High Passageway
-You are in a high-roofed passage, with heavy stone blocks making up the walls.
-From here you can go east or west.
+You are in a high-roofed passage, with heavy stone blocks making up the walls. From here you can go east or west.
    There is a wooden pail here.
 
 > take pail
@@ -159,17 +138,13 @@ Huge stone pillars are spaced evenly around the room to support the very high ro
 > south
 [ Forest                                                 Score: 9  Moves: 20 ]
 Forest
-This area looks just like an old English forest. In fact, given the abilities
-of those testing you, it probably IS an old English forest. Small trails twist
-off between the trees to the north, south, east, and west.
+This area looks just like an old English forest. In fact, given the abilities of those testing you, it probably IS an old English forest. Small trails twist off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > west
 [ Dim Room                                              Score: 12  Moves: 21 ]
 Dim Room
-The lighting in this room is poor, hence the title. It's difficult to see in
-here, with large dark areas and huge shadows cast from the adjoining rooms.
-Straining your eyes in the gloom, you make out exits to the east and south.
+The lighting in this room is poor, hence the title. It's difficult to see in here, with large dark areas and huge shadows cast from the adjoining rooms. Straining your eyes in the gloom, you make out exits to the east and south.
    There is a magic crank here.
 
 > take crank
@@ -190,8 +165,7 @@ An exit to the next room is opened with a soft "pop".
 You climb through the portable hole.
 
 Turnstile
-This is more of a passageway than a room. It curves from the south and goes to
-the west. Alternatively, it could curve from the west and go to the south.
+This is more of a passageway than a room. It curves from the south and goes to the west. Alternatively, it could curve from the west and go to the south.
    Barring the western exit is a shiny metal turnstile.
    You can climb through the portable hole attached to the north wall.
 
@@ -207,18 +181,13 @@ Built into the south wall here is a small metal chute of the kind used for deliv
 > east
 [ Plain Room                                            Score: 15  Moves: 28 ]
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is an opal ring here.
 
 > north
 [ Small Room                                            Score: 12  Moves: 29 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large arched door set into the wall. It's closed.
 
 > put crank in slot
@@ -228,14 +197,7 @@ You slide the crank into the slot next to the door and it begins to turn, all by
 > north
 [ Large Room                                             Score: 9  Moves: 31 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > east
@@ -246,10 +208,7 @@ In the middle of the room is a gigantic plant, a kind of exotic Venus Flytrap, I
 > east
 [ Antechamber                                            Score: 9  Moves: 33 ]
 Antechamber
-This room is the reception area for a large hall. Marks on the walls indicate
-where posters once hung, advertising functions in the hall, but they have long
-since been stripped down. You can hear a strange muffled noise here. There is a
-doorway to the north, leading into the hall, and another to the west.
+This room is the reception area for a large hall. Marks on the walls indicate where posters once hung, advertising functions in the hall, but they have long since been stripped down. You can hear a strange muffled noise here. There is a doorway to the north, leading into the hall, and another to the west.
    There is a very large stool sitting here.
 
 > put hole on east wall
@@ -261,12 +220,7 @@ With a soft "pop", the portable hole creates an exit in the wall.
 You climb through the portable hole.
 
 Waterfall Room
-Greenery abounds; so much so that if it weren't for the roof you could be
-forgiven for thinking you were outdoors. There are plants all around and lush
-grass underfoot. The source of all this growth is the waterfall issuing from
-the south wall. It splashes into a large pool, making a great deal of noise,
-and drains away through a tiny opening to the east. The plants give the air
-here a fresh, clean smell.
+Greenery abounds; so much so that if it weren't for the roof you could be forgiven for thinking you were outdoors. There are plants all around and lush grass underfoot. The source of all this growth is the waterfall issuing from the south wall. It splashes into a large pool, making a great deal of noise, and drains away through a tiny opening to the east. The plants give the air here a fresh, clean smell.
    To the west is a portable hole. You can climb through into the next room.
 
 > swim
@@ -274,8 +228,7 @@ here a fresh, clean smell.
 You leave your belongings near the edge of the pool, to avoid ruining anything, and jump into the pool.
 
 In The Waterfall
-You are currently swimming in the pool under the waterfall. It's cool and
-refreshing with the water splashing pleasantly over your face.
+You are currently swimming in the pool under the waterfall. It's cool and refreshing with the water splashing pleasantly over your face.
    There is a large sapphire here.
 
 > take sapphire
@@ -287,12 +240,7 @@ Taken.
 You get out of the pool and dry yourself off.
 
 Waterfall Room
-Greenery abounds; so much so that if it weren't for the roof you could be
-forgiven for thinking you were outdoors. There are plants all around and lush
-grass underfoot. The source of all this growth is the waterfall issuing from
-the south wall. It splashes into a large pool, making a great deal of noise,
-and drains away through a tiny opening to the east. The plants give the air
-here a fresh, clean smell.
+Greenery abounds; so much so that if it weren't for the roof you could be forgiven for thinking you were outdoors. There are plants all around and lush grass underfoot. The source of all this growth is the waterfall issuing from the south wall. It splashes into a large pool, making a great deal of noise, and drains away through a tiny opening to the east. The plants give the air here a fresh, clean smell.
    To the west is a portable hole. You can climb through into the next room.
    There is a pair of beautiful ruby slippers here.
    There is a long, green cloak here.
@@ -311,10 +259,7 @@ You fill the pail from the waterfall.
 You climb through the portable hole.
 
 Antechamber
-This room is the reception area for a large hall. Marks on the walls indicate
-where posters once hung, advertising functions in the hall, but they have long
-since been stripped down. You can hear a strange muffled noise here. There is a
-doorway to the north, leading into the hall, and another to the west.
+This room is the reception area for a large hall. Marks on the walls indicate where posters once hung, advertising functions in the hall, but they have long since been stripped down. You can hear a strange muffled noise here. There is a doorway to the north, leading into the hall, and another to the west.
    You can climb through the portable hole to the east, into the next room.
    There is a very large stool sitting here.
 
@@ -334,21 +279,13 @@ In the middle of the room is a gigantic plant, a kind of exotic Venus Flytrap, I
 > west
 [ Large Room                                            Score: 15  Moves: 45 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
 [ Small Room                                            Score: 18  Moves: 46 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
 
@@ -369,10 +306,7 @@ You stretch up and apply the portable hole to the ceiling. It makes a sound like
 You climb through the portable hole.
 
 Heaven
-You're currently in Heaven. Well, just outside it really. There is fluffy white
-cloud all around, and you have a pleasant feeling of weightlessness. The Pearly
-Gates are to the north, glowing with a soft white light. There's a general
-feeling of peace and happiness in the air, along with some nice harp music.
+You're currently in Heaven. Well, just outside it really. There is fluffy white cloud all around, and you have a pleasant feeling of weightlessness. The Pearly Gates are to the north, glowing with a soft white light. There's a general feeling of peace and happiness in the air, along with some nice harp music.
    Attached to a cloud floating nearby is a portable hole, leading down.
    There is a lightsabre here.
 
@@ -383,8 +317,7 @@ Taken.
 > hole
 [ Small Room                                            Score: 21  Moves: 52 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    A portable hole is stuck to the roof, creating an exit there.
    There is a magic crank here.
@@ -421,10 +354,7 @@ Pay attention! The room continues to grow smoothly in size (or are you shrinking
 You're now an inch tall.
 
 Inch Tall: Laboratory
-This room as become extremely large, relatively speaking. The legs of what
-used to be small benches appear as huge, rough wooden pillars, and the machine
-that got you into this mess now looks like a thirty-five storey piece of modern
-sculpture. To the south and west are openings, which you assume to be doorways.
+This room as become extremely large, relatively speaking. The legs of what used to be small benches appear as huge, rough wooden pillars, and the machine that got you into this mess now looks like a thirty-five storey piece of modern sculpture. To the south and west are openings, which you assume to be doorways.
    There is a sixty foot high pair of shoes here.
    There is a long, twelve foot high metal cylinder here.
    There is a gigantic expanse of coarse green cloth here.
@@ -440,9 +370,7 @@ This is a large room, open to the east and west. Normally it would be a perfectl
 > west
 [ Inch Tall: Small Room                                  Score: 0  Moves: 60 ]
 Inch Tall: Small Room
-It may have been small before you shrank, but now you could hang-glide in here
-without difficulty. There's very little here worthy of note. There are
-relatively small rectangular gaps in the walls to the south and east.
+It may have been small before you shrank, but now you could hang-glide in here without difficulty. There's very little here worthy of note. There are relatively small rectangular gaps in the walls to the south and east.
    To the north there is an enormous arch-shaped gap in the wall.
    There is a huge magic hand crank here.
    An enormous stool of very coarse wood towers over you.
@@ -465,13 +393,7 @@ The first thing to catch your attention here is the huge silver figure to the we
 > west
 [ Inch Tall: Treasure Room                               Score: 0  Moves: 64 ]
 Inch Tall: Treasure Room
-The floor is covered with expensive rugs and the walls are decorated with
-beautiful tapestries. At least, that's what you assume they are; the rugs are
-as large as the average Olympic stadium, and the size of any given tapestry
-boggles the mind. There is a big blue button about halfway up one wall, with
-six-foot tall letters above it that read "Guardsman Time Delay". A large
-rectangular hole in the east wall forms an exit, with a Silver Guardsman posted
-outside. Of course, that doesn't present a problem for you.
+The floor is covered with expensive rugs and the walls are decorated with beautiful tapestries. At least, that's what you assume they are; the rugs are as large as the average Olympic stadium, and the size of any given tapestry boggles the mind. There is a big blue button about halfway up one wall, with six-foot tall letters above it that read "Guardsman Time Delay". A large rectangular hole in the east wall forms an exit, with a Silver Guardsman posted outside. Of course, that doesn't present a problem for you.
    Hanging in the middle of the room is a huge, ten yard wide, golden disk.
 
 > wait
@@ -493,11 +415,7 @@ Without warning, you begin to get taller again. The room seems to be shrinking s
 You're no longer an inch tall.
 
 Treasure Room
-The room is lavishly decorated, with beautiful rugs covering the floor and
-colourful tapestries all around. There are no shadows to spoil the atmosphere
-here, as there is some kind of natural radiance coming from the ceiling. On one
-wall is a blue button clearly marked "Guardsman Time Delay". There's a doorway
-to the east, with a Silver Guardsman posted outside.
+The room is lavishly decorated, with beautiful rugs covering the floor and colourful tapestries all around. There are no shadows to spoil the atmosphere here, as there is some kind of natural radiance coming from the ceiling. On one wall is a blue button clearly marked "Guardsman Time Delay". There's a doorway to the east, with a Silver Guardsman posted outside.
    Dangling in the middle of the room is a golden amulet.
 
 > take amulet
@@ -523,14 +441,7 @@ Now this game has everything, INCLUDING the kitchen sink. It's against the south
 > east
 [ Large Room                                             Score: 3  Moves: 73 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
@@ -540,8 +451,7 @@ Suddenly a four foot egg with arms and legs rushes into the room. It's dressed i
 > south
 [ Small Room                                             Score: 6  Moves: 75 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -549,11 +459,7 @@ this room lies in its exits. There are doorways to the south and east.
 > south
 [ Plain Room                                             Score: 6  Moves: 76 ]
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is an opal ring here.
 
 > west
@@ -564,11 +470,7 @@ Built into the south wall here is a small metal chute of the kind used for deliv
 > west
 [ Gallery                                                Score: 3  Moves: 78 ]
 Gallery
-This room was obviously an art gallery at some time in the past. There are
-not-so-faded patches on the walls to show where paintings were once hung, and
-slight dents in the floor to indicate the previous positions of pedestals for
-displaying figurines and vases and the like. Now, though, the room is bare,
-stripped of almost all its treasures. There is a doorway to the east.
+This room was obviously an art gallery at some time in the past. There are not-so-faded patches on the walls to show where paintings were once hung, and slight dents in the floor to indicate the previous positions of pedestals for displaying figurines and vases and the like. Now, though, the room is bare, stripped of almost all its treasures. There is a doorway to the east.
    Hanging on the south wall is the only surviving painting.
 
 > step into picture
@@ -625,12 +527,7 @@ Just as you're leaving, the Scarecrow jumps down from his pole and shouts,
 get some brains? Isn't that how it goes? Hey, wait up!" He runs after you.
 
 The Yellow Brick Road
-Here, the road passes through the woods. It's cool and shady, with a pleasant
-fragrance in the air. The path is forced to twist in and out, yet it remains
-smooth and unbroken. Through occasional gaps in the trees you can see the
-shining, emerald-coloured city, closer and more beautiful than ever. Standing
-completely immobile amongst the trees is a slightly corroded man made entirely
-out of tin. He's carrying a large axe, and there's a can of oil at his feet.
+Here, the road passes through the woods. It's cool and shady, with a pleasant fragrance in the air. The path is forced to twist in and out, yet it remains smooth and unbroken. Through occasional gaps in the trees you can see the shining, emerald-coloured city, closer and more beautiful than ever. Standing completely immobile amongst the trees is a slightly corroded man made entirely out of tin. He's carrying a large axe, and there's a can of oil at his feet.
    The Scarecrow is here, smiling inanely.
 
 > follow
@@ -641,13 +538,7 @@ to ask for a heart." He picks up his oil can and follows you through the trees.
 Great. Another loony tune added to your entourage.
 
 The Yellow Brick
-On this stretch of the Yellow Brick Road, the view is filled by the Emerald
-City. It glints and sparkles in the sunlight, casting a beautiful soft green
-light out across the countryside. Marring an otherwise perfect scene is a grey
-stone castle far off to the west, shrouded in despair. Just looking at it gives
-you the screaming heebie-jeebies. Oh, there's also a rather large lion, with a
-lovely pink ribbon tied carefully in its mane, cowering wholeheartedly a short
-distance away.
+On this stretch of the Yellow Brick Road, the view is filled by the Emerald City. It glints and sparkles in the sunlight, casting a beautiful soft green light out across the countryside. Marring an otherwise perfect scene is a grey stone castle far off to the west, shrouded in despair. Just looking at it gives you the screaming heebie-jeebies. Oh, there's also a rather large lion, with a lovely pink ribbon tied carefully in its mane, cowering wholeheartedly a short distance away.
    The Scarecrow is here, smiling inanely.
    The Tinman is here too.
 
@@ -658,13 +549,7 @@ As you walk off, the Cowardly Lion stumbles meekly after you, mumbling something
 You are thrust through the only window of the tower. The monkey who carried you all this way gives you a wink and flaps off.
 
 The Wicked Witch's Castle
-This is the summer residence of the Wicked Witch of the West. You're here.
-It's a nasty place. Need I say more? There don't seem to be any doors leading
-out of this room; in fact the only opening at all is the narrow window through
-which you were so unceremoniously deposited, and it's about twelve storeys up.
-The room is cluttered with all the miscellaneous arcana that you'd usually
-associate with evil practitioners of magic from the western quarter of
-non-existent, storybook lands.
+This is the summer residence of the Wicked Witch of the West. You're here. It's a nasty place. Need I say more? There don't seem to be any doors leading out of this room; in fact the only opening at all is the narrow window through which you were so unceremoniously deposited, and it's about twelve storeys up. The room is cluttered with all the miscellaneous arcana that you'd usually associate with evil practitioners of magic from the western quarter of non-existent, storybook lands.
    The Wicked Witch of the West looks at you and cackles evilly.
 
 > wait
@@ -722,18 +607,13 @@ It is replaced by another room which becomes increasingly solid until the
 Witch's depressing home is gone altogether.
 
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is an opal ring here.
 
 > north
 [ Small Room                                            Score: 6  Moves: 104 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -746,12 +626,7 @@ You are currently in a low passage running east-west. The walls are made of heav
 > east
 [ Laboratory                                           Score: 21  Moves: 106 ]
 Laboratory
-This room is set up as some kind of inventors' workshop. There are a number of
-benches around the room with various small pieces of electronic equipment on
-them, but they're insignificant. The room is dominated by an ungainly machine
-against the east wall; a modified robotic arm, with leads and cables snaking
-everywhere, and a pointy, laser-like object on the end. There's a doorway to
-the west, and a smaller exit marked "Storeroom" to the south.
+This room is set up as some kind of inventors' workshop. There are a number of benches around the room with various small pieces of electronic equipment on them, but they're insignificant. The room is dominated by an ungainly machine against the east wall; a modified robotic arm, with leads and cables snaking everywhere, and a pointy, laser-like object on the end. There's a doorway to the west, and a smaller exit marked "Storeroom" to the south.
    There is a pair of beautiful ruby slippers here.
    There is a lightsabre here.
    There is a long, green cloak here.
@@ -777,8 +652,7 @@ You are currently in a low passage running east-west. The walls are made of heav
 > west
 [ Small Room                                           Score: 24  Moves: 109 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -786,11 +660,7 @@ this room lies in its exits. There are doorways to the south and east.
 > south
 [ Plain Room                                           Score: 24  Moves: 110 ]
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is an opal ring here.
 
 > drop hole
@@ -805,11 +675,7 @@ Built into the south wall here is a small metal chute of the kind used for deliv
 > west
 [ Gallery                                              Score: 21  Moves: 113 ]
 Gallery
-This room was obviously an art gallery at some time in the past. There are
-not-so-faded patches on the walls to show where paintings were once hung, and
-slight dents in the floor to indicate the previous positions of pedestals for
-displaying figurines and vases and the like. Now, though, the room is bare,
-stripped of almost all its treasures. There is a doorway to the east.
+This room was obviously an art gallery at some time in the past. There are not-so-faded patches on the walls to show where paintings were once hung, and slight dents in the floor to indicate the previous positions of pedestals for displaying figurines and vases and the like. Now, though, the room is bare, stripped of almost all its treasures. There is a doorway to the east.
    Hanging on the south wall is the only surviving painting.
 
 > step into painting
@@ -856,10 +722,7 @@ On this stretch of the Yellow Brick Road, the view is filled by the Emerald City
 > follow
 [ The Edge Of The Emerald City                         Score: 24  Moves: 122 ]
 The Edge Of The Emerald City
-You are now standing on the outskirts of the Emerald City you have come so far
-to find. There's a beautiful green light sparkling all around you. The Yellow
-Brick Road winds on its merry way, further into the centre of the city, where
-large, emerald-coloured buildings can be seen.
+You are now standing on the outskirts of the Emerald City you have come so far to find. There's a beautiful green light sparkling all around you. The Yellow Brick Road winds on its merry way, further into the centre of the city, where large, emerald-coloured buildings can be seen.
    There is a large emerald here.
 
 > take emerald
@@ -880,13 +743,7 @@ Eventually you arrive at the castle, where you are taken to the top of the
 tower, as before, and dropped in the window.
 
 The Wicked Witch's Castle
-This is the summer residence of the Wicked Witch of the West. You're here.
-It's a nasty place. Need I say more? There don't seem to be any doors leading
-out of this room; in fact the only opening at all is the narrow window through
-which you were so unceremoniously deposited, and it's about twelve storeys up.
-The room is cluttered with all the miscellaneous arcana that you'd usually
-associate with evil practitioners of magic from the western quarter of
-non-existent, storybook lands.
+This is the summer residence of the Wicked Witch of the West. You're here. It's a nasty place. Need I say more? There don't seem to be any doors leading out of this room; in fact the only opening at all is the narrow window through which you were so unceremoniously deposited, and it's about twelve storeys up. The room is cluttered with all the miscellaneous arcana that you'd usually associate with evil practitioners of magic from the western quarter of non-existent, storybook lands.
    The Wicked Witch of the West looks at you and cackles evilly.
 
 > throw water on witch
@@ -931,9 +788,7 @@ You are in the yard of a small farmhouse. To the east is a big red barn, while t
 > east
 [ Inside A Barn In Kansas                              Score: 27  Moves: 132 ]
 Inside A Barn In Kansas
-This is the interior of the big red barn. It smells very musty and disused.
-There's nothing exciting to be seen here, just the usual old-red-barn-in-
-the-country stuff. The only exit is through the barn door to the west.
+This is the interior of the big red barn. It smells very musty and disused. There's nothing exciting to be seen here, just the usual old-red-barn-in-the-country stuff. The only exit is through the barn door to the west.
    There is a small coin here.
 
 > take coin
@@ -953,10 +808,7 @@ You are standing in the hall of the farmhouse. It's well lit with a bright, chee
 > west
 [ In A Living Room In Kansas                           Score: 27  Moves: 136 ]
 In A Living Room In Kansas
-Strangely, the living room is quite bare. There are none of the usual rugs and
-lamps and so forth that living rooms usually have. It's almost as if someone
-knew the tornado was coming, and moved everything out ahead of time. A doorway
-to the east leads back to the hall.
+Strangely, the living room is quite bare. There are none of the usual rugs and lamps and so forth that living rooms usually have. It's almost as if someone knew the tornado was coming, and moved everything out ahead of time. A doorway to the east leads back to the hall.
    There is a large painting here.
 
 > step into painting
@@ -964,18 +816,13 @@ to the east leads back to the hall.
 You step into the painting, passing through the surface of the canvas as if it were fluid, and find yourself in the middle of the scene it depicted.
 
 Forest
-This area looks just like an old English forest. In fact, given the abilities
-of those testing you, it probably IS an old English forest. Small trails twist
-off between the trees to the north, south, east, and west.
+This area looks just like an old English forest. In fact, given the abilities of those testing you, it probably IS an old English forest. Small trails twist off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > east
 [ Statue Room                                          Score: 30  Moves: 138 ]
 Statue Room
-A bronze statue of a man on horseback is displayed against the north wall. It
-shows the horse rearing up on its hind legs in an aggressive pose, while the
-man, apparently a royal personage, has a sword drawn above his head. The statue
-is likely a war memorial of some kind. There are exits to the south and west.
+A bronze statue of a man on horseback is displayed against the north wall. It shows the horse rearing up on its hind legs in an aggressive pose, while the man, apparently a royal personage, has a sword drawn above his head. The statue is likely a war memorial of some kind. There are exits to the south and west.
    There is a thin leaflet lying here.
 
 > order 2471
@@ -1001,29 +848,19 @@ Taken.
 > west
 [ Forest                                                Score: 3  Moves: 142 ]
 Forest
-This area looks just like an old English forest. In fact, given the abilities
-of those testing you, it probably IS an old English forest. Small trails twist
-off between the trees to the north, south, east, and west.
+This area looks just like an old English forest. In fact, given the abilities of those testing you, it probably IS an old English forest. Small trails twist off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > south
 [ Large Room                                            Score: 3  Moves: 143 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
 [ Small Room                                            Score: 6  Moves: 144 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -1031,11 +868,7 @@ this room lies in its exits. There are doorways to the south and east.
 > south
 [ Plain Room                                            Score: 6  Moves: 145 ]
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is an opal ring here.
    There is a portable hole here.
 
@@ -1052,14 +885,7 @@ You place the portable hole carefully on the ground, and hear a "pop" as it conn
 You climb through the portable hole.
 
 Hell
-You are currently in Hell, and as you might expect, the landscape is quite
-desolate. Huge flames spout from cracks in the ground, casting a horrible red
-light across the land, while jagged rocks and twisted trees add to your
-feelings of doom and gloom about this place. You catch the occasional glimpse
-of tiny red imps with wicked-looking pitchforks, darting here and there, and
-spying on you from behind the rocks, but they always duck out of sight before
-you can get a good look at them. There's a faint trail leading off to the
-south, winding between the trees and rocks.
+You are currently in Hell, and as you might expect, the landscape is quite desolate. Huge flames spout from cracks in the ground, casting a horrible red light across the land, while jagged rocks and twisted trees add to your feelings of doom and gloom about this place. You catch the occasional glimpse of tiny red imps with wicked-looking pitchforks, darting here and there, and spying on you from behind the rocks, but they always duck out of sight before you can get a good look at them. There's a faint trail leading off to the south, winding between the trees and rocks.
    A portable hole is hanging in mid air, about five feet off the ground.
 
 > south
@@ -1070,12 +896,7 @@ The devastated landscape extends all around you. A path weaves in and out of spu
 > south
 [ Another Part Of Hell                                  Score: 6  Moves: 150 ]
 Another Part Of Hell
-The trail fades away, leaving you no option but to go north again. The view is
-just as bleak and uninteresting here as it is everywhere else in this place.
-There are a few of the little red imps ducking in and out of the rocks and
-trees, watching you curiously. Whenever you look at them directly, though, they
-vanish instantly. You begin to wonder whether they truly exist at all, or if
-you're just imagining them.
+The trail fades away, leaving you no option but to go north again. The view is just as bleak and uninteresting here as it is everywhere else in this place. There are a few of the little red imps ducking in and out of the rocks and trees, watching you curiously. Whenever you look at them directly, though, they vanish instantly. You begin to wonder whether they truly exist at all, or if you're just imagining them.
    There is a large ruby here.
 
 > take ruby
@@ -1094,9 +915,7 @@ This is a flat place with no trees and only a few rocks, which is probably about
 
 > open h sibbur
 [ A Clearing In Hell                                   Score: 33  Moves: 154 ]
-The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see
-what you've found.
-Inside, you see the following:
+The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see what you've found. Inside, you see the following:
    There is a golden amulet lying here.
    There is a pair of beautiful ruby slippers here.
    There is a lightsabre here.
@@ -1119,24 +938,13 @@ The devastated landscape extends all around you. A path weaves in and out of spu
 > north
 [ Hell                                                 Score: 33  Moves: 157 ]
 Hell
-You are currently in Hell, and as you might expect, the landscape is quite
-desolate. Huge flames spout from cracks in the ground, casting a horrible red
-light across the land, while jagged rocks and twisted trees add to your
-feelings of doom and gloom about this place. You catch the occasional glimpse
-of tiny red imps with wicked-looking pitchforks, darting here and there, and
-spying on you from behind the rocks, but they always duck out of sight before
-you can get a good look at them. There's a faint trail leading off to the
-south, winding between the trees and rocks.
+You are currently in Hell, and as you might expect, the landscape is quite desolate. Huge flames spout from cracks in the ground, casting a horrible red light across the land, while jagged rocks and twisted trees add to your feelings of doom and gloom about this place. You catch the occasional glimpse of tiny red imps with wicked-looking pitchforks, darting here and there, and spying on you from behind the rocks, but they always duck out of sight before you can get a good look at them. There's a faint trail leading off to the south, winding between the trees and rocks.
    A portable hole is hanging in mid air, about five feet off the ground.
 
 > hole
 [ Plain Room                                           Score: 36  Moves: 158 ]
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There's a portable hole stuck to the floor, allowing you to go down.
    There is an opal ring here.
 
@@ -1164,14 +972,7 @@ Huge stone pillars are spaced evenly around the room to support the very high ro
 With every muscle straining, you manage to move the seat a short way to the side, scratching the floor as you do. Behind the seat is a large opening, leading north. (By the way, your arms hurt.)
 
 Temple
-Huge stone pillars are spaced evenly around the room to support the very high
-roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare
-back at you malevolently as you look at them. Against the north wall there is a
-large, high-backed seat, also carved out of stone. Presumably a person of great
-power would sit in this seat, and all the other, less powerful people would
-come and pray to him or her. Those days are long since past, however, and
-no-one has used this temple in quite some time. To the south and west there are
-small, darkened doorways between the pillars.
+Huge stone pillars are spaced evenly around the room to support the very high roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare back at you malevolently as you look at them. Against the north wall there is a large, high-backed seat, also carved out of stone. Presumably a person of great power would sit in this seat, and all the other, less powerful people would come and pray to him or her. Those days are long since past, however, and no-one has used this temple in quite some time. To the south and west there are small, darkened doorways between the pillars.
    There's also an opening in the north wall, now that you've moved the seat.
 
 > north
@@ -1184,9 +985,7 @@ As you might expect, there is a great deal of dust here. The room is large, high
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Sealed Room
-This is a roughly box-shaped space, carved out the rock. It is totally sealed
-off from the rest of the world. Luckily (!) there is a natural glow from the
-walls, providing just enough light to see by. There are no exits.
+This is a roughly box-shaped space, carved out the rock. It is totally sealed off from the rest of the world. Luckily (!) there is a natural glow from the walls, providing just enough light to see by. There are no exits.
    There is a white sphere dangling from the roof by a string of some kind.
    There is a lightsabre here.
    There is a small pot of purple goo here.
@@ -1225,14 +1024,7 @@ As you might expect, there is a great deal of dust here. The room is large, high
 > south
 [ Temple                                                Score: 3  Moves: 173 ]
 Temple
-Huge stone pillars are spaced evenly around the room to support the very high
-roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare
-back at you malevolently as you look at them. Against the north wall there is a
-large, high-backed seat, also carved out of stone. Presumably a person of great
-power would sit in this seat, and all the other, less powerful people would
-come and pray to him or her. Those days are long since past, however, and
-no-one has used this temple in quite some time. To the south and west there are
-small, darkened doorways between the pillars.
+Huge stone pillars are spaced evenly around the room to support the very high roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare back at you malevolently as you look at them. Against the north wall there is a large, high-backed seat, also carved out of stone. Presumably a person of great power would sit in this seat, and all the other, less powerful people would come and pray to him or her. Those days are long since past, however, and no-one has used this temple in quite some time. To the south and west there are small, darkened doorways between the pillars.
    There's also an opening in the north wall, now that you've moved the seat.
 
 > push switch
@@ -1240,11 +1032,7 @@ small, darkened doorways between the pillars.
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is a golden amulet lying here.
    There is a pair of beautiful ruby slippers here.
    There is a lightsabre here, with a glowing blue blade.
@@ -1269,8 +1057,7 @@ ruby slippers: taken. (on) lightsabre: taken. white sphere: taken. green cloak: 
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -1278,14 +1065,7 @@ this room lies in its exits. There are doorways to the south and east.
 > north
 [ Large Room                                           Score: 36  Moves: 177 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > west
@@ -1307,9 +1087,7 @@ This particular room has a very austere feel about it, like a bank or a museum, 
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Mosaic Room
-The floor here is distinctive; a colourful mosaic pattern made up of thousands
-of tiny ceramic tiles, meticulously fitted together by hand (or possibly even
-several) to give a perfectly smooth surface. The doorway is to the south.
+The floor here is distinctive; a colourful mosaic pattern made up of thousands of tiny ceramic tiles, meticulously fitted together by hand (or possibly even several) to give a perfectly smooth surface. The doorway is to the south.
    On the floor is a huge stone cube, with an ornate mirror on the east face.
 
 > wait
@@ -1345,10 +1123,7 @@ The sapphire is now in the sphere.
 The white sphere suddenly gives off an incredibly bright flash of light. The black void surrounding and restraining you is unable to stand up to the intensity of the magical burst, and instantly evaporates. With nothing to support you any longer, you fall to the floor of your former prison with a thud and an interesting "ooff" noise.
 
 Inside The Containment Cube
-This room's title pretty much says it all. Smooth stone walls surround you,
-but the east wall has a shimmering patch, presumably the back of the mirror
-that sucked you in here in the first place. So, you can go east if you want
-to. There really isn't much else to do here.
+This room's title pretty much says it all. Smooth stone walls surround you, but the east wall has a shimmering patch, presumably the back of the mirror that sucked you in here in the first place. So, you can go east if you want to. There really isn't much else to do here.
    There is a pair of eyeglasses here.
 
 > take glasses
@@ -1360,9 +1135,7 @@ Taken.
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Mosaic Room
-The floor here is distinctive; a colourful mosaic pattern made up of thousands
-of tiny ceramic tiles, meticulously fitted together by hand (or possibly even
-several) to give a perfectly smooth surface. The doorway is to the south.
+The floor here is distinctive; a colourful mosaic pattern made up of thousands of tiny ceramic tiles, meticulously fitted together by hand (or possibly even several) to give a perfectly smooth surface. The doorway is to the south.
    On the floor is a huge stone cube, with an ornate mirror on the east face.
 
 > south
@@ -1384,21 +1157,13 @@ Now this game has everything, INCLUDING the kitchen sink. It's against the south
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
 [ Small Room                                           Score: 33  Moves: 195 ]
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a magic crank here.
    There is a very large stool sitting here.
@@ -1412,11 +1177,7 @@ Taken.
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Plain Room
-This, as it's title would tend to suggest, is a plain room. There's nothing
-more to say, really. It's just.... plain. The walls are plain, the ceiling is
-plain. The floor's a little dusty, but it's very plain dust. The only feature
-that makes this room at all bearable is that you can leave it to the north,
-east, and west.
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
    There is a wooden pail here.
    There is a portable hole here.
 
@@ -1452,22 +1213,14 @@ portable hole: taken.
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a very large stool sitting here.
 
 > north
 [ Large Room                                           Score: 36  Moves: 205 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > west
@@ -1495,14 +1248,7 @@ As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 You climb through the portable hole.
 
 Railway Station
-This is the platform of a suburban railway station. The rails are to the west,
-three feet lower than the level of the platform. There is a bench of the
-extremely uncomfortable type that Railway Authorities around the world seem to
-delight in providing, fixed to the platform to prevent it being stolen, I
-suppose. As if anyone would bother. To the north and south, the platform is
-abruptly cut off by stone walls, while to the east is a doorway labelled
-"Exit". The rails lie to the west, as I said, but there's also a large sign
-ordering you to stay away, it might be dangerous.
+This is the platform of a suburban railway station. The rails are to the west, three feet lower than the level of the platform. There is a bench of the extremely uncomfortable type that Railway Authorities around the world seem to delight in providing, fixed to the platform to prevent it being stolen, I suppose. As if anyone would bother. To the north and south, the platform is abruptly cut off by stone walls, while to the east is a doorway labelled "Exit". The rails lie to the west, as I said, but there's also a large sign ordering you to stay away, it might be dangerous.
    You can climb through the portable hole attached to the north wall.
    There is a piece of paper here.
 
@@ -1519,8 +1265,7 @@ Taken.
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Turnstile
-This is more of a passageway than a room. It curves from the south and goes to
-the west. Alternatively, it could curve from the west and go to the south.
+This is more of a passageway than a room. It curves from the south and goes to the west. Alternatively, it could curve from the west and go to the south.
    Barring the western exit is a shiny metal turnstile.
 
 > south
@@ -1542,22 +1287,14 @@ This, as it's title would tend to suggest, is a plain room. There's nothing more
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Small Room
-You are in a small room with a low roof. The real distinguishing feature of
-this room lies in its exits. There are doorways to the south and east.
+You are in a small room with a low roof. The real distinguishing feature of this room lies in its exits. There are doorways to the south and east.
    To the north there's a large archway in the wall there, allowing passage.
    There is a very large stool sitting here.
 
 > north
 [ Large Room                                           Score: 39  Moves: 216 ]
 Large Room
-This is a cavernous room with an enormously high ceiling. It is stupendously
-large. The walls are smooth and white, as is the floor. It's hard to tell with
-the roof; at that distance it could be blue with pink stripes and you still
-wouldn't be able to make it out clearly. You could build a tennis court in here
-without difficulty, with enough room left over for an Olympic swimming pool
-(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
-rink over THERE). When you get bored with this prodigious size, there are
-doorways leading to the north, east, and west.
+This is a cavernous room with an enormously high ceiling. It is stupendously large. The walls are smooth and white, as is the floor. It's hard to tell with the roof; at that distance it could be blue with pink stripes and you still wouldn't be able to make it out clearly. You could build a tennis court in here without difficulty, with enough room left over for an Olympic swimming pool (and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating rink over THERE). When you get bored with this prodigious size, there are doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > east
@@ -1589,11 +1326,7 @@ This is the south end of a large, empty stone hall with a rather high roof. Ther
 As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Hall, North End
-You are standing at the northern end of a large, high-roofed stone hall. It's
-unfurnished and appears to have been used in the past for some kind of dancing,
-judging by the scuff-marks on the floor. Something to the north catches your
-eye, but when you turn to look, there's nothing there. The hall continues to
-the south, and there's also a doorway marked "Cloakroom" to the west.
+You are standing at the northern end of a large, high-roofed stone hall. It's unfurnished and appears to have been used in the past for some kind of dancing, judging by the scuff-marks on the floor. Something to the north catches your eye, but when you turn to look, there's nothing there. The hall continues to the south, and there's also a doorway marked "Cloakroom" to the west.
    Looking through the glasses, you can see a small golden door to the north.
 
 > wear glasses

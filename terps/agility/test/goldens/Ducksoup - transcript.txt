@@ -38,11 +38,7 @@ g
 
 [ Garage                                                  Score: 0  Moves: 0 ]
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -63,9 +59,7 @@ You are in a dimly lit hallway.
 [ Office                                                  Score: 0  Moves: 3 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
 
@@ -114,9 +108,7 @@ You slip into your office.
 
 Well, what do you know, it looks like U P S was here and left your Pooper Scooper that you ordered a year ago. Good thing Pansy was up on the roof-- the U P S person would have been her lunch for today.
 
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    There is a pooper scooper here.
    The front door leads to the hallway.
    A sofa sits against the north wall.
@@ -186,9 +178,7 @@ An open doorway leads east.
 [ Office                                                Score: 35  Moves: 19 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
      Pansy trails along with you.
@@ -255,11 +245,7 @@ You are in a dimly lit hallway.
 You stride down the carpeted stairs to the garage.
 
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -267,9 +253,7 @@ To the north is the alley.
 [ Driver's cockpit                                      Score: 80  Moves: 26 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -302,20 +286,14 @@ As you turn the dial something falls out from under the dashboard. You reach dow
 [ Store                                                Score: 105  Moves: 31 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
 
 > look
 [ Store                                                Score: 105  Moves: 32 ]
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -358,9 +336,7 @@ Reginald gets bored with the novelty section and goes out in front of the store 
 
 Auntie jambs both of her full shopping carts in front of you.
 
-The store clerks are hurrying to get everyone
-out before the store closes.
-The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -371,9 +347,7 @@ A tall skinny lady walks over to Auntie and says,
 "Oh, just fine, and Reginald is doing what he does best. Aggravate."
 The lady slowly edges her full shopping cart in front of you.
 
-The store clerks are hurrying to get everyone
-out before the store closes.
-The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -382,9 +356,7 @@ The exit to the store is south.
 A voice booms over the public address system,
  "Three's a crowd! All checkers up front please. Thank you."
 
-The store clerks are hurrying to get everyone
-out before the store closes.
-The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -393,9 +365,7 @@ The exit to the store is south.
 The checker at checkout 3 waves her hand at you,
  "Yoo..Hoo.. Oh, mister, over here."
 
-The store clerks are hurrying to get everyone
-out before the store closes.
-The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -438,10 +408,7 @@ dummy you forgot your silly duck."
 
 The store manager follows you outside and erases the printing on the window, then prints something else. He quickly rushes back in the store.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -464,9 +431,7 @@ To the north is the entrance to the store.
 [ Driver's cockpit                                     Score: 130  Moves: 45 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -479,11 +444,7 @@ Glove-soft leather is the ultimate touch.
 You drive directly to the GARAGE, grab your car key, open the car door and hop out.
 
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -540,11 +501,7 @@ You are in a narrow alley just outside your garage. Off to the east is an open d
 > s
 [ Garage                                               Score: 155  Moves: 55 ]
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -552,9 +509,7 @@ To the north is the alley.
 [ Driver's cockpit                                     Score: 155  Moves: 56 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -566,16 +521,14 @@ Glove-soft leather is the ultimate touch.
 [ Cottage                                              Score: 155  Moves: 57 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
 
 > look
 [ Cottage                                              Score: 155  Moves: 58 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -589,8 +542,7 @@ Miss Flood bolts out of the cottage.
 
 > look
 [ Cottage                                              Score: 155  Moves: 60 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -620,8 +572,7 @@ She turns around and you watch her go into her cottage.
 
 > look
 [ Cottage                                              Score: 180  Moves: 62 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -630,9 +581,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
 [ Driver's cockpit                                     Score: 180  Moves: 63 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -647,24 +596,21 @@ Winchester Blvd. and turn your wheels sharply to the left just missing an open m
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
 
 > look
 [ Vasona Park                                          Score: 180  Moves: 65 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
 
 > n
 [ Aggregate walkway                                    Score: 180  Moves: 66 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    There is an oak tree here.
 
@@ -678,8 +624,7 @@ You jump up a couple of feet and on your way back down you glance in the hole bu
 
 > look
 [ Aggregate walkway                                    Score: 190  Moves: 69 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
@@ -733,16 +678,14 @@ A gully runs down to the west.
 [ Aggregate walkway                                    Score: 200  Moves: 76 ]
 You open the gate and walk in.
 
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
 
 > s
 [ Vasona Park                                          Score: 200  Moves: 77 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -751,9 +694,7 @@ An aggregate walkway leads to the north.
 [ Driver's cockpit                                     Score: 200  Moves: 78 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -765,10 +706,7 @@ Glove-soft leather is the ultimate touch.
 [ Store                                                Score: 200  Moves: 79 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -782,10 +720,7 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > look
@@ -796,29 +731,20 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > n
 [ Waiting room                                         Score: 200  Moves: 82 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
 
 > look
 [ Waiting room                                         Score: 200  Moves: 83 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
 
@@ -837,10 +763,7 @@ cane. "Now cut that out!" Pop says as he dashes back to his chair.
 > look
 [ Waiting room                                         Score: 225  Moves: 85 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
 
@@ -859,10 +782,7 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > look
@@ -873,18 +793,12 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > e
 [ Store                                                Score: 250  Moves: 89 ]
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -894,9 +808,7 @@ To the north is the entrance to the store.
 [ Driver's cockpit                                     Score: 250  Moves: 90 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -908,8 +820,7 @@ Glove-soft leather is the ultimate touch.
 [ Cottage                                              Score: 250  Moves: 91 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -923,8 +834,7 @@ Miss Flood comes out of her cottage.
 
 > look
 [ Cottage                                              Score: 260  Moves: 93 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -944,8 +854,7 @@ You watch her walk back into her cottage.
 
 > look
 [ Cottage                                              Score: 285  Moves: 95 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -954,9 +863,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
 [ Driver's cockpit                                     Score: 285  Moves: 96 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -971,8 +878,7 @@ Winchester Blvd. and turn your wheels sharply to the left just missing an open m
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -985,15 +891,13 @@ The loudspeaker squawks out, "Good afternoon folks. Welcome to the annual Vasona
 
  Okay. One....Two....Three.GO!"
 
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
 
 > look
 [ Creek                                                Score: 285  Moves: 99 ]
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
 
@@ -1052,30 +956,26 @@ You brush the squirrel off with your hand and it scurries away.
 You jog back to the creek.
 A well traveled path leads to the north.
 
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
 
 > look
 [ Creek                                               Score: 310  Moves: 106 ]
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
 
 > w
 [ Vasona Park                                         Score: 310  Moves: 107 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
 
 > n
 [ Aggregate walkway                                   Score: 310  Moves: 108 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
@@ -1089,16 +989,14 @@ You jump up and stick your hand in the hole, yanking your hand back sharply befo
 
 > look
 [ Aggregate walkway                                   Score: 335  Moves: 110 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
 
 > s
 [ Vasona Park                                         Score: 335  Moves: 111 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -1107,9 +1005,7 @@ An aggregate walkway leads to the north.
 [ Driver's cockpit                                    Score: 335  Moves: 112 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1137,16 +1033,14 @@ She raps her purse across your head a few times and you see something fall out o
 
 "Now Burke, get out of here and find my Dumplings." You watch her walk back into her cottage.
 
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
 
 > look
 [ Cottage                                             Score: 335  Moves: 114 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -1155,9 +1049,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
 [ Driver's cockpit                                    Score: 335  Moves: 115 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1169,10 +1061,7 @@ Glove-soft leather is the ultimate touch.
 [ Store                                               Score: 335  Moves: 116 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1186,19 +1075,13 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > n
 [ Waiting room                                        Score: 335  Moves: 118 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
 
@@ -1227,10 +1110,7 @@ they could be the food."
 the waiting room.
 
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
 
@@ -1253,18 +1133,12 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
 
 > e
 [ Store                                               Score: 385  Moves: 124 ]
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1274,9 +1148,7 @@ To the north is the entrance to the store.
 [ Driver's cockpit                                    Score: 385  Moves: 125 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1289,11 +1161,7 @@ Glove-soft leather is the ultimate touch.
 You drive directly to the GARAGE, grab your car key, open the car door and hop out.
 
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -1310,18 +1178,14 @@ You are in a dimly lit hallway.
 [ Office                                              Score: 385  Moves: 128 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
 
 > look
 [ Office                                              Score: 385  Moves: 129 ]
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
@@ -1334,9 +1198,7 @@ decide she's ready.
 
 > look
 [ Office                                              Score: 410  Moves: 131 ]
-I guess the room measures about 12 by 12, walls painted navajo white.
-Astroturf for carpeting - dog durable - cheap. The way I like it.
-An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
@@ -1357,11 +1219,7 @@ You are in a dimly lit hallway.
 You stride down the carpeted stairs to the garage.
 
 You are in the garage.
-The garage is actually the first floor of the building, with
-a sliding door opening into a narrow alley. The best part of
-it is that you can get to it from inside the building, so you
-can drive the car into the garage and then just disappear.
-To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -1369,9 +1227,7 @@ To the north is the alley.
 [ Driver's cockpit                                    Score: 410  Moves: 134 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1390,16 +1246,14 @@ Winchester Blvd. and turn your wheels sharply to the left just missing an open m
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
 
 > n
 [ Aggregate walkway                                   Score: 410  Moves: 137 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
@@ -1430,8 +1284,7 @@ You lower the trap into the drain and hold on to the end.
 [ Aggregate walkway                                   Score: 410  Moves: 141 ]
 You open the gate and walk in.
 
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
@@ -1439,8 +1292,7 @@ To the south is where you parked your car.
 
 > s
 [ Vasona Park                                         Score: 410  Moves: 142 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -1450,9 +1302,7 @@ An aggregate walkway leads to the north.
 [ Driver's cockpit                                    Score: 410  Moves: 143 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1464,10 +1314,7 @@ Glove-soft leather is the ultimate touch.
 [ Store                                               Score: 410  Moves: 144 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1486,9 +1333,7 @@ You give him a fiver and hand end of chain to him.
 [ Driver's cockpit                                    Score: 420  Moves: 146 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1502,16 +1347,14 @@ Winchester Blvd. and turn your wheels sharply to the left just missing an open m
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
 
 > n
 [ Aggregate walkway                                   Score: 420  Moves: 148 ]
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
@@ -1562,16 +1405,14 @@ A gully runs down to the west.
 [ Aggregate walkway                                   Score: 445  Moves: 155 ]
 You open the gate and walk in.
 
-You are on walking on a aggregate sidewalk.
-To the south is where you parked your car.
+You are on walking on a aggregate sidewalk. To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
 
 > s
 [ Vasona Park                                         Score: 445  Moves: 156 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -1580,9 +1421,7 @@ An aggregate walkway leads to the north.
 [ Driver's cockpit                                    Score: 445  Moves: 157 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1593,8 +1432,7 @@ Glove-soft leather is the ultimate touch.
 [ Cottage                                             Score: 445  Moves: 158 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -1615,8 +1453,7 @@ Oh my goodness, i'm so excited. Please let me see it."
 
 > look
 [ Cottage                                             Score: 455  Moves: 160 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -1629,8 +1466,7 @@ You give the clump of debris to Flood.
 
 > look
 [ Cottage                                             Score: 480  Moves: 162 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -1643,9 +1479,7 @@ Flood opens the door and puts the clump of debris in the cottage. "Burke we won'
 
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1657,10 +1491,7 @@ Glove-soft leather is the ultimate touch.
 [ Store                                               Score: 480  Moves: 164 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1669,8 +1500,7 @@ To the north is the entrance to the store.
 
 > e
 [ Behind store                                        Score: 480  Moves: 165 ]
-You are behind the store. Trucks are lined up at the
-loading dock waiting for their supplies to be unloaded.
+You are behind the store. Trucks are lined up at the loading dock waiting for their supplies to be unloaded.
    There is a closed dumpster here.
      Flood follows along with you.
 
@@ -1684,18 +1514,14 @@ Flood rushes over to the dumpster, "Here Burke, let me help you." Flood holds th
 
 > look
 [ Behind store                                        Score: 505  Moves: 168 ]
-You are behind the store. Trucks are lined up at the
-loading dock waiting for their supplies to be unloaded.
+You are behind the store. Trucks are lined up at the loading dock waiting for their supplies to be unloaded.
    There is a closed dumpster here.
      Flood follows along with you.
       (Clickty clack--clickty clack.)
 
 > w
 [ Store                                               Score: 505  Moves: 169 ]
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1711,10 +1537,7 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
      Flood follows along with you.
       (Clickty clack--clickty clack.)
@@ -1722,10 +1545,7 @@ To the east is the store.
 > n
 [ Waiting room                                        Score: 505  Moves: 171 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
      Flood follows along with you.
@@ -1747,10 +1567,7 @@ You pick up the metal bucket.
 > look
 [ Waiting room                                        Score: 530  Moves: 174 ]
 You are in the waiting room.
-I guess the room measures about 30x30, white walls and black
-and white checkerboard tile floor. All the people are milling
-around with their animals. It seems each person is holding a
-red ticket.
+I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
    There is a chair here.
    Poplolly is sitting behind his desk.
      Flood follows along with you.
@@ -1763,19 +1580,13 @@ You are in front of an old brick building. The tarnished brassplate on the build
                TRAINER EXTRAODINARE
                    nedly oaks
 
-As you stand here reading the sign you notice some people and
-animals coming south from the building. It seems each animal is
-wearing a diamond studded collar and each person has a silver leash.
-To the east is the store.
+As you stand here reading the sign you notice some people and animals coming south from the building. It seems each animal is wearing a diamond studded collar and each person has a silver leash. To the east is the store.
    There is a tall brick building here.
      Flood follows along with you.
 
 > e
 [ Store                                               Score: 530  Moves: 176 ]
-You are on standing in front of a supermarket
-twiddling your thumbs contemplating what to do next.
-Hamilton Avenue continues to the east and west.
-To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1786,9 +1597,7 @@ To the north is the entrance to the store.
 [ Driver's cockpit                                    Score: 530  Moves: 177 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1800,8 +1609,7 @@ Glove-soft leather is the ultimate touch.
 [ Vasona Park                                         Score: 530  Moves: 178 ]
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -1813,8 +1621,7 @@ You hike it over to the duck races.
 
 A well traveled path leads to the north.
 
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
      Flood follows along with you.
@@ -1825,16 +1632,14 @@ You fill the BUCKET with water.
 
 > look
 [ Creek                                               Score: 540  Moves: 181 ]
-The creek comes boiling down from the south and roars to the north.
-The park is to the west.
+The creek comes boiling down from the south and roars to the north. The park is to the west.
    There is a roaring creek here.
    You see a crowd of people lined along the creek holding their duckys.
      Flood follows along with you.
 
 > w
 [ Vasona Park                                         Score: 540  Moves: 182 ]
-You are at Vasona Park leaning against a large sign.
-An aggregate walkway leads to the north.
+You are at Vasona Park leaning against a large sign. An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
@@ -1844,9 +1649,7 @@ An aggregate walkway leads to the north.
 [ Driver's cockpit                                    Score: 540  Moves: 183 ]
 You jump in the driver's cockpit and start the engine.
 
-This is where you perform, accompanied by
-an advanced technology concert sound system.
-Glove-soft leather is the ultimate touch.
+This is where you perform, accompanied by an advanced technology concert sound system. Glove-soft leather is the ultimate touch.
    You are sitting confortably in the car seat.
    There is a car stereo here.
    On the stereo is a knob.
@@ -1863,8 +1666,7 @@ with the clump of depris and throws it on the ground in front
 of you.
  "Oh Burke, hurry up and do something!"
 
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.
@@ -1873,8 +1675,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
 
 > look
 [ Cottage                                             Score: 540  Moves: 185 ]
-You are standing on El Camino Real in front of a little white cottage.
-The cottage seems out of place sandwiched between two skyscrapers.
+You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
    There is a cottage here.
    There is a door here.

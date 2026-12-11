@@ -27,10 +27,7 @@ The game was written using Adventure Game Toolkit from Softworks. It must be run
 e
 
 [ Your Office                                             Score: 0  Moves: 0 ]
-This is your office in the world headquarters of Appalachia Networked,
-Ltd., the famous computer game company. Open doors lead North and East.
-There is a large and very messy desk here, with the computer on which
-you write game software for Appalachia Networked.
+This is your office in the world headquarters of Appalachia Networked, Ltd., the famous computer game company. Open doors lead North and East. There is a large and very messy desk here, with the computer on which you write game software for Appalachia Networked.
    Your large and very messy desk is here.
    Your battered old 100 MHz 80586 PC is here (on the table).
 
@@ -44,9 +41,7 @@ This is the warehouse of Appalachia Networked, where game disks are stored prior
 
 > s
 [ Between Shelves                                         Score: 5  Moves: 3 ]
-This is the shelf area of the Appalachia Networked warehouse. There
-are very few games on the shelves, due to extremely large sales
-lately.  The entrance to the warehouse is north of here.
+This is the shelf area of the Appalachia Networked warehouse. There are very few games on the shelves, due to extremely large sales lately.  The entrance to the warehouse is north of here.
    There is a "Plaid-Shirt Patrick" Game here. ( on the shelf )
 
 > get game
@@ -63,10 +58,7 @@ This is the office of your co-workers, Marie and Sheila, "The Two Girls From the
 
 > w
 [ Your Office                                             Score: 5  Moves: 7 ]
-This is your office in the world headquarters of Appalachia Networked,
-Ltd., the famous computer game company. Open doors lead North and East.
-There is a large and very messy desk here, with the computer on which
-you write game software for Appalachia Networked.
+This is your office in the world headquarters of Appalachia Networked, Ltd., the famous computer game company. Open doors lead North and East. There is a large and very messy desk here, with the computer on which you write game software for Appalachia Networked.
    Your large and very messy desk is here.
    Your battered old 100 MHz 80586 PC is here (on the table).
 
@@ -85,9 +77,7 @@ As you sit down and start to work with the computer, the idea of a computer game
 
 > s
 [ Meadow                                                Score: 10  Moves: 11 ]
-You find yourself in a pleasant, rolling meadow, with paths leading off toward
-a pond to the southwest and toward the east. To the north, you see your
-computer.
+You find yourself in a pleasant, rolling meadow, with paths leading off toward a pond to the southwest and toward the east. To the north, you see your computer.
    You see Varzella the Bad, an irate game player, driving a herd of cattle.
 
 > give game to varzella
@@ -100,8 +90,7 @@ You are floating on the surface of a small pond. The meadow is to your NorthEast
 
 > dive
 [ Bottom of the Pond                                    Score: 15  Moves: 14 ]
-You have reached the muddy bottom of the small pond. The only way to go
-from here is back up.
+You have reached the muddy bottom of the small pond. The only way to go from here is back up.
    There is an old bottle (tightly stoppered).
 
 > get bottle
@@ -152,8 +141,7 @@ You pick up the mortgage wrench.
 
 > se
 [ Outside the disk drive                                Score: 30  Moves: 25 ]
-Oddly, you find yourself standing outside a large disk drive. There is a path
-to the northwest.
+Oddly, you find yourself standing outside a large disk drive. There is a path to the northwest.
    You see a disk drive door here.
    You see a hint book for "G-String Gertrude" here.
 
@@ -167,9 +155,7 @@ With the disk drive door open, you see a passageway west into the disk drive thr
 
 > w
 [ Inside the disk drive                                 Score: 60  Moves: 28 ]
-You are inside the largest disk drive you have ever seen! This drive would
-definitely *not* fit in a half-height drive bay!  The door to the drive is
-to the east.
+You are inside the largest disk drive you have ever seen! This drive would definitely *not* fit in a half-height drive bay!  The door to the drive is to the east.
    There is a disk with a new computer game "Zorba Null", written for the ENIAC.
 
 > get zorba
@@ -178,8 +164,7 @@ You pick up the new zorba.
 
 > e
 [ Outside the disk drive                                Score: 60  Moves: 30 ]
-Oddly, you find yourself standing outside a large disk drive. There is a path
-to the northwest.
+Oddly, you find yourself standing outside a large disk drive. There is a path to the northwest.
    You see a disk drive door here.
 
 > nw
@@ -192,8 +177,7 @@ You succeeded in jumping across the ravine. But the other side is uphill and too
 
 > e
 [ Dizzy's Den                                           Score: 60  Moves: 33 ]
-This cave is the lair of Mr. Dizzy, a large, brown-haired troll who
-loves to devour game writers. Be careful! Exits lead West and Northwest.
+This cave is the lair of Mr. Dizzy, a large, brown-haired troll who loves to devour game writers. Be careful! Exits lead West and Northwest.
    You see a large, brown-haired troll. The troll is drooling! Be careful!
 
 > give book to dizzy
@@ -220,18 +204,14 @@ As you sit down and start to work with the computer, the idea of a computer game
 [ Your Office                                           Score: 90  Moves: 39 ]
 As you return to your computer with the new game "Zorba Null" firmly in hand, the game world of the computer begins to fade, and you find yourself back in your office.
 
-This is your office in the world headquarters of Appalachia Networked,
-Ltd., the famous computer game company. Open doors lead North and East.
-There is a large and very messy desk here, with the computer on which
-you write game software for Appalachia Networked.
+This is your office in the world headquarters of Appalachia Networked, Ltd., the famous computer game company. Open doors lead North and East. There is a large and very messy desk here, with the computer on which you write game software for Appalachia Networked.
    Your large and very messy desk is here.
    Your battered old 100 MHz 80586 PC is here (on the table).
    There is a large red switch
 
 > n
 [ Hallway                                               Score: 90  Moves: 40 ]
-This hallway extends from the door to your office to the south, toward
-the front entrance to Appalachia Networked, toward the east.
+This hallway extends from the door to your office to the south, toward the front entrance to Appalachia Networked, toward the east.
    You see Robert Bills, the mean tempered co-owner of Appalachia Networked.
    You see Kenia Bills, the (usually) friendly co-owner of Appalachia Networked.
 

@@ -130,11 +130,7 @@ You pick up the small ankh.
 
 > n
 [ THE HAMLET OF INGLE FOOT                               Score: 8  Moves: 20 ]
-Standing within the courtyard of the tiny hamlet of Ingle Foot, not much of
-interest can be seen. Heat radiates from the blacksmith's forge to the west
-while the only other dwelling is locked tight. Who can live there, you
-wonder? The only apparent way out of the hamlet is via the road to the
-south that brought you here in the first place.
+Standing within the courtyard of the tiny hamlet of Ingle Foot, not much of interest can be seen. Heat radiates from the blacksmith's forge to the west while the only other dwelling is locked tight. Who can live there, you wonder? The only apparent way out of the hamlet is via the road to the south that brought you here in the first place.
    The Archer of the Wood is here before you.
 
 > give arrow to archer
@@ -147,12 +143,7 @@ You put on the shirt.
 
 > w
 [ WITHIN THE SMITHY                                     Score: 10  Moves: 23 ]
-Within the blacksmith's forge you find that the heat is quite intense. It is
-emanating from the blazing fire, its flames licking higher and higher. It is
-rather dark and brooding within the otherwise empty forge. A smell of
-burning is in the air and you are careful not to draw too much of the
-cloying smoke into your lungs.
-The exit from the forge lies to the east.
+Within the blacksmith's forge you find that the heat is quite intense. It is emanating from the blazing fire, its flames licking higher and higher. It is rather dark and brooding within the otherwise empty forge. A smell of burning is in the air and you are careful not to draw too much of the cloying smoke into your lungs. The exit from the forge lies to the east.
    The mallet lies before you.
 
 > examine fire
@@ -233,12 +224,7 @@ Here where the path turns east and south, a small silver tree seems to stand lik
 
 > e
 [ IN THE MIDDLE OF THE WOOD                             Score: 21  Moves: 43 ]
-You stand in the very centre of the dark wood where the silence seems more
-oppressive than before. As you stare into the gloom, a figure before you
-seems to weave in and out of existence. He seems rather lacking in substance
-but you are still afraid. He is like nothing you have ever seen before. The
-safest course of action would be to take the path to the west and quickly
-leave this place.
+You stand in the very centre of the dark wood where the silence seems more oppressive than before. As you stare into the gloom, a figure before you seems to weave in and out of existence. He seems rather lacking in substance but you are still afraid. He is like nothing you have ever seen before. The safest course of action would be to take the path to the west and quickly leave this place.
    The Oaken Shroud stands before you.
 
 > speak shroud
@@ -267,10 +253,7 @@ The Meleki Trail runs from the east toward the Basin Hills in the west. This wid
 
 > w
 [ ON THE MELEKI TRAIL                                   Score: 23  Moves: 50 ]
-The trail seems to lose its way here as it continues westward into the low,
-rolling hill country of the Basin. Long years have passed since this trail was
-used by the traders and travelling folk. The only way seems to be along
-this road which meanders in a generally east to west direction.
+The trail seems to lose its way here as it continues westward into the low, rolling hill country of the Basin. Long years have passed since this trail was used by the traders and travelling folk. The only way seems to be along this road which meanders in a generally east to west direction.
    Balmazar the Wise is before you.
 
 > give shirt to balmazar
@@ -327,10 +310,7 @@ The Meleki Trail runs from the east toward the Basin Hills in the west. This wid
 
 > w
 [ ON THE MELEKI TRAIL                                   Score: 34  Moves: 64 ]
-The trail seems to lose its way here as it continues westward into the low,
-rolling hill country of the Basin. Long years have passed since this trail was
-used by the traders and travelling folk. The only way seems to be along
-this road which meanders in a generally east to west direction.
+The trail seems to lose its way here as it continues westward into the low, rolling hill country of the Basin. Long years have passed since this trail was used by the traders and travelling folk. The only way seems to be along this road which meanders in a generally east to west direction.
    Balmazar the Wise is before you.
 
 > w
@@ -339,10 +319,7 @@ The Meleki runs out here as it cuts into the foothills but a pathway of sorts me
 
 > w
 [ THE HOLLOWS                                           Score: 34  Moves: 66 ]
-The Hollows is an eerie and silent place and nothing grows in the damp
-earth. It is as though God had forgotten about this place, so desolate is
-the countryside. As you attempt to see all there is to see in this place,
-you observe that the only path out of here lies to the east.
+The Hollows is an eerie and silent place and nothing grows in the damp earth. It is as though God had forgotten about this place, so desolate is the countryside. As you attempt to see all there is to see in this place, you observe that the only path out of here lies to the east.
    Corgalis the Demonseed stands menacingly before you.
 
 > throw powder
@@ -363,10 +340,7 @@ The Meleki runs out here as it cuts into the foothills but a pathway of sorts me
 
 > e
 [ ON THE MELEKI TRAIL                                   Score: 41  Moves: 71 ]
-The trail seems to lose its way here as it continues westward into the low,
-rolling hill country of the Basin. Long years have passed since this trail was
-used by the traders and travelling folk. The only way seems to be along
-this road which meanders in a generally east to west direction.
+The trail seems to lose its way here as it continues westward into the low, rolling hill country of the Basin. Long years have passed since this trail was used by the traders and travelling folk. The only way seems to be along this road which meanders in a generally east to west direction.
    Balmazar the Wise is before you.
 
 > e
@@ -503,11 +477,7 @@ The spinner has shown you the safe way to go. At long last you are free of the s
 [Press any key...]
 
 [ THE CITADEL OF GOR                                   Score: 66  Moves: 101 ]
-You stand at the entrance to the dark Citadel of Gor. Great magic fills
-this place and you are completely unaware of how you managed to
-arrive at the impressive portal that stands before you. Some strange
-force must have brought you here and that same force now prevents
-you from moving away again.
+You stand at the entrance to the dark Citadel of Gor. Great magic fills this place and you are completely unaware of how you managed to arrive at the impressive portal that stands before you. Some strange force must have brought you here and that same force now prevents you from moving away again.
    The Hosts of Gor bar your way.
 
 > examine wall
@@ -528,11 +498,7 @@ You scramble over the portal and drop safely down to the courtyard below.
 [Press any key...]
 
 [ WITHIN THE CITADEL                                   Score: 80  Moves: 105 ]
-You stand just inside the ancient Citadel of Gor, a dark and brooding place
-of great evil. Only one way leads off from here to the east to where you can
-sense great danger and a dread presence of great malevolence. A heady
-aroma seems to emanate from that direction causing a fuzzing of your very
-senses.
+You stand just inside the ancient Citadel of Gor, a dark and brooding place of great evil. Only one way leads off from here to the east to where you can sense great danger and a dread presence of great malevolence. A heady aroma seems to emanate from that direction causing a fuzzing of your very senses.
    The Spider Army scurry about just ahead.
 
 > fix web

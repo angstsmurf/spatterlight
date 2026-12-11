@@ -224,8 +224,7 @@ It follows you around like a puppy dog!
 [ Bathroom                                               Score: 0  Moves: 16 ]
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -233,9 +232,7 @@ this place has seen better days. There is a door to the east.
 [ Bathtub                                                Score: 0  Moves: 17 ]
 
 Bathtub
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.
    There is a faucet here.
    There is a matted hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here, following you about.
@@ -247,8 +244,7 @@ You turn the faucet on, but nothing happens at first.  Then you hear a loud ratt
 Suddenly an ominous hiss of steam gushes out of the pipes, followed by a spray of scalding water!  You quickly turn the faucet off and retreat to a safe distance.
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -272,8 +268,7 @@ At the sound of your voice, the door gives a sudden quiver and springs open!
 [ Hallway                                                Score: 5  Moves: 22 ]
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -318,8 +313,7 @@ da
 The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction. With a 'POOF', you find yourself back in the hallway, but you now have the flashlight firmly in your grasp.
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -365,8 +359,7 @@ You plug the flashlight in and recharge it.
 [ Closet                                                Score: 15  Moves: 32 ]
 
 Closet
-You are standing in a small, walk-in closet.  There are clothes hanging
-everywhere. You can exit to the south.
+You are standing in a small, walk-in closet.  There are clothes hanging everywhere. You can exit to the south.
    There is a wooden dresser here, piled with odds and ends.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -380,8 +373,7 @@ Inside, you see the following:
 [ Closet                                                Score: 15  Moves: 34 ]
 
 Closet
-You are standing in a small, walk-in closet.  There are clothes hanging
-everywhere. You can exit to the south.
+You are standing in a small, walk-in closet.  There are clothes hanging everywhere. You can exit to the south.
    There is a wooden dresser here, piled with odds and ends.
       There is a tattered umbrella here.
    There is a rather scruffy-looking pigeon here, following you about.
@@ -420,8 +412,7 @@ You are in a large, nicely-furnished living room. As in the bedroom, there are n
 [ Fireplace                                             Score: 15  Moves: 38 ]
 
 Fireplace
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  up
@@ -493,8 +484,7 @@ You can hardly breathe in here.  Your claustrophobia seems to be getting the bet
 The faithful pigeon is still here, waiting for you.  It coos happily to see you again.
 
 Fireplace
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  east
@@ -525,9 +515,7 @@ This is an entryway of some kind with exits in all directions.
 [ Closet                                                Score: 15  Moves: 52 ]
 
 Closet
-This is a small coat closet that has been converted to a kitchenette.  There
-are all manner of appliances here, most of which could use a good cleaning.
-You can exit to the west.
+This is a small coat closet that has been converted to a kitchenette.  There are all manner of appliances here, most of which could use a good cleaning. You can exit to the west.
    There is a sharp knife here.
    There is a small Japanese refrigerator here.
    There is a rather scruffy-looking pigeon here, following you about.
@@ -546,9 +534,7 @@ Inside, you see the following:
 [ Closet                                                Score: 15  Moves: 55 ]
 
 Closet
-This is a small coat closet that has been converted to a kitchenette.  There
-are all manner of appliances here, most of which could use a good cleaning.
-You can exit to the west.
+This is a small coat closet that has been converted to a kitchenette.  There are all manner of appliances here, most of which could use a good cleaning. You can exit to the west.
    There is a small Japanese refrigerator here.
       There is a congealed mass of hot and sour soup here.
    There is a rather scruffy-looking pigeon here, following you about.
@@ -577,8 +563,7 @@ You turn the light off.
 [ Bathroom                                              Score: 15  Moves: 60 ]
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -590,9 +575,7 @@ It is difficult to examine the tub from here. Perhaps you should climb into it.
 [ Bathtub                                               Score: 15  Moves: 62 ]
 
 Bathtub
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.
    There is a faucet here.
    There is a matted hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here, following you about.
@@ -613,9 +596,7 @@ You turn the faucet on, but nothing happens at first. Then with a loud THUMP, so
 [ Bathtub                                               Score: 20  Moves: 66 ]
 
 Bathtub
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.
    There is a faucet here.
    There is a brass key here.
    There is a matted hairball here.  It seems to have a life of its own.
@@ -633,8 +614,7 @@ This is a skeleton key made of sturdy brass. It looks pretty much like any other
 [ Bathroom                                              Score: 20  Moves: 69 ]
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -650,8 +630,7 @@ This is an entryway of some kind with exits in all directions.
 [ Hallway                                               Score: 20  Moves: 71 ]
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -667,34 +646,28 @@ You turn the light on.
 [ Stairwell                                             Score: 20  Moves: 74 ]
 
 Stairwell
-This is a large stairwell with steps leading down.
-There is a hallway to the west.
+This is a large stairwell with steps leading down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  down
 [ Stairwell                                             Score: 20  Moves: 75 ]
 
 Stairwell
-This is a large stairwell with steps leading up and down.
-There is a hallway to the west.
+This is a large stairwell with steps leading up and down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  west
 [ Hallway                                               Score: 20  Moves: 76 ]
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  north
 [ Cozy Room                                             Score: 20  Moves: 77 ]
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  turn off light
@@ -705,9 +678,7 @@ You turn the light off.
 [ Bedroom                                               Score: 20  Moves: 79 ]
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a dying plant here.
    There is a dead flower here. ( on the plant )
    There is a rather scruffy-looking pigeon here, following you about.
@@ -720,10 +691,7 @@ This pathetic, withered peony bears the unmistakable scars of chronic hunger and
 [ Cozy Room                                             Score: 20  Moves: 81 ]
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  east
@@ -748,19 +716,14 @@ You hold the glass under the drip until it is full.
 [ Cozy Room                                             Score: 20  Moves: 85 ]
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  west
 [ Bedroom                                               Score: 20  Moves: 86 ]
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a dying plant here.
    There is a dead flower here. ( on the plant )
    There is a rather scruffy-looking pigeon here, following you about.
@@ -773,9 +736,7 @@ You pour the water on the peony.  Suddenly, the plant begins to shudder and shak
 [ Bedroom                                               Score: 25  Moves: 88 ]
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a happy, thriving plant here.
    There is a fragrant flower here. ( on the plant )
    There is a rather scruffy-looking pigeon here, following you about.
@@ -788,10 +749,7 @@ You are now carrying the fragrant flower.
 [ Cozy Room                                             Score: 25  Moves: 90 ]
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  east
@@ -811,18 +769,14 @@ You hold the glass under the drip until it is full.
 [ Cozy Room                                             Score: 25  Moves: 93 ]
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-music coming from the stereo, no one seems to be at home.  There are
-doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is music coming from the stereo, no one seems to be at home.  There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  south
 [ Hallway                                               Score: 25  Moves: 94 ]
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  east
@@ -837,8 +791,7 @@ You turn the light on.
 [ Lobby                                                 Score: 25  Moves: 97 ]
 
 Lobby
-This is the lobby of Apley Court.  There is a large stairway leading up,
-a smaller one leading down, and a locked door to the south.
+This is the lobby of Apley Court.  There is a large stairway leading up, a smaller one leading down, and a locked door to the south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  down
@@ -984,8 +937,7 @@ This seems to be a treasure map of some kind! Perhaps you can READ it.
 [ Basement                                             Score: 35  Moves: 114 ]
 
 Basement
-This is a dark, eerie basement. There is a closed door to the north and a
-forbidding opening to the south.
+This is a dark, eerie basement. There is a closed door to the north and a forbidding opening to the south.
    There is a rather scruffy-looking pigeon here, following you about.
 
  What Now?  examine door
@@ -1009,8 +961,7 @@ You turn the light off.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a storage locker here, against the south wall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -1036,9 +987,7 @@ You are now carrying the sharp knife.
 [ Dining Hall                                          Score: 35  Moves: 123 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a rather scruffy-looking pigeon here, following you about.
 
@@ -1063,9 +1012,7 @@ A security guard suddenly enters the room.  He eyes you suspiciously and asks to
 [ Dining Hall                                          Score: 35  Moves: 127 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a rather scruffy-looking pigeon here, following you about.
    There is a security guard here. He looks agitated.
@@ -1304,8 +1251,7 @@ There is a sharp CLICK, and something slides out of the dial!
 [ Dudley Garden                                        Score: 45  Moves: 167 ]
 
 Dudley Garden
-This is a small, enclosed garden.  There is a wooden bench here
-and a broken sundial.  The exit is southeast.
+This is a small, enclosed garden.  There is a wooden bench here and a broken sundial.  The exit is southeast.
    There is an ID Card here.
 
   Illustrations:   broken sundial
@@ -1386,10 +1332,7 @@ The exit to Harvard Yard is north.
 
 Lecture Hall B
 
-This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a
-tweedy professor at the lectern, explaining Hellenic warrior culture to a
-rapt audience of large young men with no necks. You vaguely recall hearing of
-a no-brainer course called Heroes for Zeros and deduce that this must be it.
+This is a crowded lecture hall.  Sshhh!  A class is in progress.  There is a tweedy professor at the lectern, explaining Hellenic warrior culture to a rapt audience of large young men with no necks. You vaguely recall hearing of a no-brainer course called Heroes for Zeros and deduce that this must be it.
    There is a total zero here.
 
  What Now?  take zero
@@ -1412,8 +1355,7 @@ The exit to Harvard Yard is north.
 [ Computer Room                                        Score: 45  Moves: 182 ]
 
 Computer Room
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
  What Now?  examine computer
@@ -1548,8 +1490,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                                Score: 45  Moves: 201 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
       There is a crystal decanter here.
@@ -1578,9 +1519,7 @@ You are now carrying the black light.
 [ Dining Hall                                          Score: 45  Moves: 205 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What Now?  east
@@ -1635,9 +1574,7 @@ This is a large (16 oz), undercooked lump of sirloin steak. You can't imagine wh
 [ Dining Hall                                          Score: 55  Moves: 213 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What Now?  touch statue
@@ -1648,8 +1585,7 @@ Paul Hanson, Co-Master of Dudley House, enters the room and nods to you.
 [ Lobby                                                Score: 55  Moves: 215 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
       There is a crystal decanter here.
@@ -1671,9 +1607,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 3, and the doors slide open. You step out.
 
 Mezzanine
-You are on the mezzanine.  From here you can look down on the dining hall
-to the north, where you see a security guard making his rounds. There is
-an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
    On the south wall is a shield containing the Dudley House coat-of-arms.
 
   Illustrations:   dudley shield
@@ -1683,9 +1617,7 @@ an elevator button on the east wall and an open door to the west.
 Paul Hanson, Co-Master of Dudley House, enters the room and nods to you.
 
 Junior Common Room
-You are in a spacious, sunny area filled with plants and clustered with chairs
-and tables.  Here and there, people are reading or napping in the sun.  There
-is an exit to the east.
+You are in a spacious, sunny area filled with plants and clustered with chairs and tables.  Here and there, people are reading or napping in the sun.  There is an exit to the east.
    Against the north wall is a fine old grand piano.
 
  What Now?  examine piano
@@ -1700,9 +1632,7 @@ You quickly dash off a bit of music from memory, and blush at the enthusiastic r
 [ Mezzanine                                            Score: 55  Moves: 221 ]
 
 Mezzanine
-You are on the mezzanine.  From here you can look down on the dining hall
-to the north, where you see a security guard making his rounds. There is
-an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
    On the south wall is a shield containing the Dudley House coat-of-arms.
 
   Illustrations:   dudley shield
@@ -1725,9 +1655,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 [ Lounge                                               Score: 55  Moves: 224 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
  What Now?  north
@@ -1756,9 +1684,7 @@ This is a plain steel key.  You have no idea what it might unlock.
 [ Lounge                                               Score: 60  Moves: 228 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
  What Now?  southeast
@@ -1771,8 +1697,7 @@ As you begin to enter the Senior Tutor's office, one of the students yells at yo
 [ Game Room                                            Score: 60  Moves: 230 ]
 
 Game Room
-You are in the game room.  There are a few people here, watching TV and
-relaxing.  You can exit to the east.
+You are in the game room.  There are a few people here, watching TV and relaxing.  You can exit to the east.
    There is a librarian here, shooting pool. He glares in your direction.
 
  What Now?  examine librarian
@@ -1787,9 +1712,7 @@ e
 The only exit is east, so you wander back to the lounge.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
  What Now?  examine door
@@ -1817,9 +1740,7 @@ This is one of those machines that dispenses conundrums.  You must have seen the
 [ Lounge                                               Score: 60  Moves: 237 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  z
@@ -1833,10 +1754,7 @@ Time passes...
 [ Master's Office                                      Score: 60  Moves: 239 ]
 
 Master's Office
-You are in the Master's office.  The room is spacious and cheerful, with
-numerous plants and a nice view of the yard.  Out the window you can see
-a woman in black flapping a small piece of newspaper at anyone who comes
-near her. You can exit to the northeast.
+You are in the Master's office.  The room is spacious and cheerful, with numerous plants and a nice view of the yard.  Out the window you can see a woman in black flapping a small piece of newspaper at anyone who comes near her. You can exit to the northeast.
    There is a large, ornate desk here.
 
  What Now?  open desk with brass key
@@ -1869,9 +1787,7 @@ You drop the brass key.
 [ Lounge                                               Score: 60  Moves: 245 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  northwest
@@ -1904,9 +1820,7 @@ QUESTION:  What do Michael Jackson and Bill Buckner have in common? ANSWER: They
 [ Lounge                                               Score: 60  Moves: 251 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  z
@@ -1970,8 +1884,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
       There is a crystal decanter here.
@@ -1985,9 +1898,7 @@ and west, and there is an elevator button against the east wall.
 [ Dining Hall                                          Score: 65  Moves: 262 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What Now?  touch statue
@@ -2055,8 +1966,7 @@ You are in a long, dark corridor with a stairway at the end.  There are doors al
 [ Animal House                                         Score: 65  Moves: 274 ]
 
 Animal House
-Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by
-loud music and cheap beer.
+Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by loud music and cheap beer.
    There is a hard-core party animal here, holding something.
 
  What Now?  examine party animal
@@ -2165,8 +2075,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                                Score: 70  Moves: 288 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
       There is a crystal decanter here.
@@ -2488,9 +2397,7 @@ You are standing on a quiet residential street.  A nearby sign tells you that th
 [ Corn Patch                                           Score: 80  Moves: 339 ]
 
 Corn Patch
-This is a small patch of corn that someone has tended lovingly.  There are
-no houses adjacent, so the gardener has taken the obvious precaution against
-marauding birds:
+This is a small patch of corn that someone has tended lovingly.  There are no houses adjacent, so the gardener has taken the obvious precaution against marauding birds:
    There is a tired-looking scarecrow here.
 
  What Now?  examine scarecrow
@@ -2565,9 +2472,7 @@ You are standing on a busy residential corner.  The traffic roars by, creating a
 [ Room 404                                             Score: 90  Moves: 351 ]
 
 Room 404
-This room is in total disarray.  The wiring hasn't been completed, the windows
-aren't fully installed, only two walls are plastered, and the carpeting is
-still in rolls.
+This room is in total disarray.  The wiring hasn't been completed, the windows aren't fully installed, only two walls are plastered, and the carpeting is still in rolls.
    There is a busy workman here, laying carpet.
 
  What Now?  examine workman
@@ -2775,8 +2680,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                                Score: 90  Moves: 381 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -2788,9 +2692,7 @@ and west, and there is an elevator button against the east wall.
 [ Dining Hall                                          Score: 90  Moves: 382 ]
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a secret stairway here. ( behind the statue )
 
@@ -2848,9 +2750,7 @@ You hand the corn to one student, and he quickly prepares it. After toasting you
 The dinner conversation turns quickly to the Olympics, and the recent gold medal in swimming won by one of the residents.  Later, someone tells you about Damon Paine, who dropped by for Thanksgiving dinner and stayed for twelve years.  You promise to leave right after the meal, which seems to make everyone happier, and one by one they drift away, leaving you alone amid the dirty dishes and debris.
 
 Dining Room
-You see a sign through an open window, which informs you that you are in the
-"CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the
-moment, there is a table piled high with the remains of a recent meal.
+You see a sign through an open window, which informs you that you are in the "CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the moment, there is a table piled high with the remains of a recent meal.
    There is a swimmer's nose plug here. ( amid the debris )
    There is a tassel here. ( amid the debris )
 
@@ -3605,8 +3505,7 @@ The exit to Harvard Yard is north.
 [ Computer Room                                       Score: 105  Moves: 517 ]
 
 Computer Room
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
  What Now?  insert mouse
@@ -3656,8 +3555,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                               Score: 105  Moves: 524 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -3723,8 +3621,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -3773,8 +3670,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                               Score: 115  Moves: 538 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -3801,9 +3697,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 [ Lounge                                              Score: 115  Moves: 541 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  southeast
@@ -3834,9 +3728,7 @@ You tell John that you're not really sure what you're doing here.  He nods and r
 "Go to University Hall and get a study card," he says. "It has to be turned in today at Mem Hall."  You find yourself ushered out the door.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  east
@@ -3857,8 +3749,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -3958,8 +3849,7 @@ A queer old Dean walks up to you and stares at you intently.
 Harvard Yard
 You are standing in front of the statue of John Harvard.  The pigeons fly off at your approach, but there are flocks of tourists everywhere.
 
-There are paths leading in many directions.  Harvard Square is to the east,
-and University Hall lies to the west.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
    There is a queer old Dean standing here.
 
   Illustrations:   john statue
@@ -4081,8 +3971,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                               Score: 130  Moves: 576 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -4117,9 +4006,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 [ Lounge                                              Score: 130  Moves: 581 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  southeast
@@ -4146,9 +4033,7 @@ John glances at the object in your hand and gives a puzzled blink.
 He waves you out of his office with an admonition to bring him a REAL card next time.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  east
@@ -4169,8 +4054,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -4228,8 +4112,7 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
 [ Lobby                                               Score: 130  Moves: 592 ]
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -4258,9 +4141,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
 [ Lounge                                              Score: 130  Moves: 595 ]
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  southeast
@@ -4295,9 +4176,7 @@ You dip the feather into the bottle of ink.
 John smiles at your ingenuity and then takes the quill and signs your study card with a flourish.  He hands you the card and the quill and then sees you to the door.  As you leave, he takes the appointment slip:  "You won't be needing this anymore.  Now take your card to Mem Hall before you forget."
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor. There are large doors to the north, east, west, southwest,
-and southeast.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor. There are large doors to the north, east, west, southwest, and southeast.
    There is a small door to the northwest.
 
  What Now?  east
@@ -4318,8 +4197,7 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 After a moment, an indicator light winks on next to Floor 2, and the doors slide open. You step out.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south,
-and west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a small steel key here.
    There is a storage locker here, against the south wall.
       There is a slip of paper here.
@@ -4417,9 +4295,7 @@ You are standing on a busy residential corner.  The traffic roars by, creating a
 [ Room 404                                            Score: 150  Moves: 615 ]
 
 Room 404
-This room is in total disarray.  The wiring hasn't been completed, the windows
-aren't fully installed, only two walls are plastered, and the carpeting is
-still in rolls.
+This room is in total disarray.  The wiring hasn't been completed, the windows aren't fully installed, only two walls are plastered, and the carpeting is still in rolls.
    There is an idle workman here, waiting for tacks.
 
  What Now?  give tacks to workman
@@ -4592,8 +4468,7 @@ Suddenly you sit upright as you remember something! This is graduation day! You 
 You shower in record time and pull on your clothes.  Your roommate has already left, wearing a rented cap and gown.  You look around for yours.
 
 Bedroom
-You are in a large carpeted bedroom lined with bookshelves.  There is a door
-to the east.
+You are in a large carpeted bedroom lined with bookshelves.  There is a door to the east.
    There is a tassel here.
    There is a dirty mortarboard here.
    There is a large pink package here.
@@ -4622,9 +4497,7 @@ Inside, you see the following:
 
  What Now?  examine it
 [ Bedroom                                             Score: 161  Moves: 637 ]
-This is a large pink package bound with strong twine. The box is closed tight,
-but you just may be able to open it.
-Which contains:
+This is a large pink package bound with strong twine. The box is closed tight, but you just may be able to open it. Which contains:
    There is a black gown here.
 
  What Now?  examine gown

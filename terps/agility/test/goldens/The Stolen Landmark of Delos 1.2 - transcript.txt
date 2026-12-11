@@ -72,8 +72,7 @@ Choose <A>GiliTy Information or <other> to start the game
 
 < Shadowvillage >
   Can go: W, S, N
-  This is a tiny village at the foot of the mesa. West is a steep trail
-up to the mesa. South, a large monastery.
+  This is a tiny village at the foot of the mesa. West is a steep trail up to the mesa. South, a large monastery.
   The village is covered with fog.
    Villagers shuffle through the mud, blank-eyed, mumbling.
 
@@ -82,8 +81,7 @@ up to the mesa. South, a large monastery.
 
 < Monastery >
   Obvious exits: N, S, W
-  This is a large gothic-style monastery -- much too large for the tiny
-village. On every roof-peak and door is the sign of the ankh.
+  This is a large gothic-style monastery -- much too large for the tiny village. On every roof-peak and door is the sign of the ankh.
    The place seems temporarily deserted.
    A young black-robed scholar is here.
 
@@ -107,8 +105,7 @@ Immediately a glowing green line forms on the floor, leading from the scroll to 
 
 < Librarium >
   You are in the Librarium.
-  One door is accessible: tall, arched, and labeled in Olde Englishe
-letters: EXIT.
+  One door is accessible: tall, arched, and labeled in Olde Englishe letters: EXIT.
    Teetering, overloaded bookshelves crowd close on every side.
    The book-box glows faintly magical green.
    A young black-robed scholar is here.
@@ -155,12 +152,8 @@ Jonathan leads you from the large, open cave into a narrow, unused cavern passag
 
 < hideout >
   Obvious exits: NE, SW
-  Southwest from the entrance cave, hidden among many narrow twisty mazy
-passages, this is a small cave with a waterfall at the low end. One straight
-passage, along a natural fault in the rock, leads on southwest from here.
-  The upper, dry end of the cave has been comfortably 'furnished' with
-discarded meditation cushions, books, food, etc -- obviously a well-cared-for
-and much-used 'hideout'.
+  Southwest from the entrance cave, hidden among many narrow twisty mazy passages, this is a small cave with a waterfall at the low end. One straight passage, along a natural fault in the rock, leads on southwest from here.
+  The upper, dry end of the cave has been comfortably 'furnished' with discarded meditation cushions, books, food, etc -- obviously a well-cared-for and much-used 'hideout'.
    A very faint, slow, rhythmic noise can be heard here.
    Jonathan is here, looking thoughtful.
 
@@ -191,9 +184,7 @@ You hear no sound from Jonathan. Only, coming from the north at that lower level
 
 < below sinkhole >
   Obvious exits: NW, E, SE, ( UP, S )
-  This is an intersection of tunnels freshly-dug through wet mud.
-Above is a sink-hole which has just collapsed from a rock-fault passage;
-unfortunately unreachable.
+  This is an intersection of tunnels freshly-dug through wet mud. Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
        BOOM-BOOM-BOOM-BOOOOOOOM-BOOOOOOOM-BOOOOOOOM-BOOM-BOOM-BOOM!
    Jonathan is lying unconscious -- at least, you HOPE he's just unconscious.
 
@@ -206,8 +197,7 @@ unfortunately unreachable.
 
 < boom tunnel >
   Obvious exits: SE, NW, E
-  This is a tunnel freshly dug through wet mud, running NW-SE. There is
-one branch running E.
+  This is a tunnel freshly dug through wet mud, running NW-SE. There is one branch running E.
         BOOM-BOOM-BOOM-BOOOOOOOM-BOOOOOOOM-BOOOOOOOM-BOOM-BOOM-BOOM!
    Jonathan is here, looking thoughtful.
 
@@ -219,10 +209,7 @@ Acrid smoke wafts up from below, stinging your eyes. "Boom, boom?" says a female
 
 < girl's cell >
   Obvious exit: W
-  This is a branch from the long NW-SE mud tunnel. It branches East, then
-abruptly turns downward in a muddy slippery slope. At the bottom it dead-ends
-against a gray stone wall. The slope is so steep that no one could climb back
-up without help.
+  This is a branch from the long NW-SE mud tunnel. It branches East, then abruptly turns downward in a muddy slippery slope. At the bottom it dead-ends against a gray stone wall. The slope is so steep that no one could climb back up without help.
   It effectively forms a prison cell!
    A stack of muddy brass explosive shells is here.
    Jonathan is here, looking thoughtful.
@@ -291,8 +278,7 @@ Enter a number: 1
 
 < boom tunnel >
   Obvious exits: SE, NW, E
-  This is a tunnel freshly dug through wet mud, running NW-SE. There is
-one branch running E.
+  This is a tunnel freshly dug through wet mud, running NW-SE. There is one branch running E.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
 
@@ -301,9 +287,7 @@ one branch running E.
 
 < below sinkhole >
   Obvious exits: NW, E, SE, ( UP, S )
-  This is an intersection of tunnels freshly-dug through wet mud.
-Above is a sink-hole which has just collapsed from a rock-fault passage;
-unfortunately unreachable.
+  This is an intersection of tunnels freshly-dug through wet mud. Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
 
@@ -312,8 +296,7 @@ unfortunately unreachable.
 
 < large irregular cavern >
   Obvious exits: SW, S, NE, N, W
-  This is a large, irregular-shaped mud cavern. The floor shows tracks
-of heavy recent usage and some odd prints.
+  This is a large, irregular-shaped mud cavern. The floor shows tracks of heavy recent usage and some odd prints.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
 
@@ -330,9 +313,7 @@ of heavy recent usage and some odd prints.
   SW, this tunnel opens into the large irregularly-shaped mud cavern.
   About 50 feet NE of the cavern, a branch leads W.
   After another 50 feet, a branch leads NW.
-  Near the south opening is the remains of a mud-slide: a hump of mud on
-the floor, and a very new, still dripping, dome-shaped cavity in the
-ceiling which permits climbing over the hump.
+  Near the south opening is the remains of a mud-slide: a hump of mud on the floor, and a very new, still dripping, dome-shaped cavity in the ceiling which permits climbing over the hump.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
 
@@ -341,9 +322,7 @@ ceiling which permits climbing over the hump.
 
 < mole's lair >
   Obvious exits: SW, NW
-  This is a bend in the long mud tunnel. One end goes SW, back to the
-large irregular cavern, the other goes NW. A rock grotto makes a dry
-space here, which a giant mole has been sleeping in.
+  This is a bend in the long mud tunnel. One end goes SW, back to the large irregular cavern, the other goes NW. A rock grotto makes a dry space here, which a giant mole has been sleeping in.
    A giant mole blocks the way northwest. He appears sleepy.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -365,9 +344,7 @@ A dull-colored beam of common daylight shoots from the phaser to surround the gi
   SW, this tunnel opens into the large irregularly-shaped mud cavern.
   About 50 feet NE of the cavern, a branch leads W.
   After another 50 feet, a branch leads NW.
-  Near the south opening is the remains of a mud-slide: a hump of mud on
-the floor, and a very new, still dripping, dome-shaped cavity in the
-ceiling which permits climbing over the hump.
+  Near the south opening is the remains of a mud-slide: a hump of mud on the floor, and a very new, still dripping, dome-shaped cavity in the ceiling which permits climbing over the hump.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -377,8 +354,7 @@ ceiling which permits climbing over the hump.
 
 < large irregular cavern >
   Obvious exits: SW, S, NE, N, W
-  This is a large, irregular-shaped mud cavern. The floor shows tracks
-of heavy recent usage and some odd prints.
+  This is a large, irregular-shaped mud cavern. The floor shows tracks of heavy recent usage and some odd prints.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -388,11 +364,8 @@ of heavy recent usage and some odd prints.
 
 < oak door >
   Obvious exits: S, W
-  This is a short, freshly-dug tunnel running N-S. The south end opens
-into a large irregularly-shaped mud cavern. This end was recently caved
-in but has just been cleared by a jolt which settled the collapsed mud.
-  The north end dead-ends in a small round area with one straight stone
-wall on the west side -- made of skillfully-hewn gray granite blocks.
+  This is a short, freshly-dug tunnel running N-S. The south end opens into a large irregularly-shaped mud cavern. This end was recently caved in but has just been cleared by a jolt which settled the collapsed mud.
+  The north end dead-ends in a small round area with one straight stone wall on the west side -- made of skillfully-hewn gray granite blocks.
    A heavy, well-carved oaken door stands ajar in the west wall.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
@@ -403,8 +376,7 @@ wall on the west side -- made of skillfully-hewn gray granite blocks.
 
 < coffin room >
   Obvious exits: E, N
-  This is a large rectangular room with walls, floor, and ceiling made
-of gray stone blocks.
+  This is a large rectangular room with walls, floor, and ceiling made of gray stone blocks.
    A row of upright coffins stands against the south wall.
    At the SW corner is an ankh-shaped object.
    A very small mole is here -- timid and ready to hide.
@@ -442,9 +414,7 @@ Behind you, you hear the BOOMB ... BOOMB .... BOOOMB ... BOOMBBOOMBBOOMBBOOOOMB 
 
 < grotto room >
   Obvious exits: S, N
-  This empty room is lit by a faint, pale golden glow coming from a grotto
-in the south wall. Like all the rooms here, the walls are leaky and wet,
-the air humid.
+  This empty room is lit by a faint, pale golden glow coming from a grotto in the south wall. Like all the rooms here, the walls are leaky and wet, the air humid.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -482,8 +452,7 @@ You are now carrying the healthy plant.
 
 < coffin room >
   Obvious exits: E, N
-  This is a large rectangular room with walls, floor, and ceiling made
-of gray stone blocks.
+  This is a large rectangular room with walls, floor, and ceiling made of gray stone blocks.
    A row of upright coffins stands against the south wall.
    The room is black and greasy with the remains of exploded mummies.
    A small statue is here, shaped like an ankh.
@@ -500,9 +469,7 @@ You are now carrying the ankh-like statue.
 
 < grotto room >
   Obvious exits: S, N
-  This empty room is lit by a faint, pale golden glow coming from a grotto
-in the south wall. Like all the rooms here, the walls are leaky and wet,
-the air humid.
+  This empty room is lit by a faint, pale golden glow coming from a grotto in the south wall. Like all the rooms here, the walls are leaky and wet, the air humid.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -512,8 +479,7 @@ the air humid.
 
 < skeleton room >
   Obvious exits: N, S
-  This is a dimly-lit gray granite room with two doors: one in the south wall,
-one in the north wall.
+  This is a dimly-lit gray granite room with two doors: one in the south wall, one in the north wall.
    Many skeletons are advancing toward you menacingly.
   Behind the skeletons there is a rolled-up scroll.
    A very small mole is here -- timid and ready to hide.
@@ -559,9 +525,7 @@ Jonathan casts his Detect Evil spell in the direction of the skeletons. "No." He
 
 < 4 door room >
   Obvious exits: N, S, E, W
-  This is a square room with one door in each wall. It is decorated with
-massive whole logs as rafters and pillars. They are polished and carved
-with pleasing geometrical designs.
+  This is a square room with one door in each wall. It is decorated with massive whole logs as rafters and pillars. They are polished and carved with pleasing geometrical designs.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -571,9 +535,7 @@ with pleasing geometrical designs.
 
 < pentagram room >
   Obvious exit: E
-  This is a rectangular room with the long sides running E-W. It is
-panelled all over with beautiful wood carved in pleasing medallion
-designs, even the ceiling and floor.
+  This is a rectangular room with the long sides running E-W. It is panelled all over with beautiful wood carved in pleasing medallion designs, even the ceiling and floor.
    At the NW corner, a large pentagram has been hastily drawn on the floor.
    "W-W-WU-WOOF-WOOFWOOFWOOF!" A little dog yaps fiercely from the pentagram!
    A very small mole is here -- timid and ready to hide.
@@ -591,9 +553,7 @@ Wagging his whole body, the little dog bounds out of the pentagram and runs to J
 
 < 4 door room >
   Obvious exits: N, S, E, W
-  This is a square room with one door in each wall. It is decorated with
-massive whole logs as rafters and pillars. They are polished and carved
-with pleasing geometrical designs.
+  This is a square room with one door in each wall. It is decorated with massive whole logs as rafters and pillars. They are polished and carved with pleasing geometrical designs.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -604,10 +564,8 @@ with pleasing geometrical designs.
 
 < empty room >
   Obvious exits: N, S
-  This is a square room with one door in the north wall and one in the
-south wall.
-  Like the adjoining room, it is decorated with logs carved with pleasing
-designs.
+  This is a square room with one door in the north wall and one in the south wall.
+  Like the adjoining room, it is decorated with logs carved with pleasing designs.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
@@ -618,8 +576,7 @@ designs.
 
 < empty mount room >
   Obvious exits: NW, NE, S
-  This is a large wedge-shaped room with the long wall on the south side
-and the short wall on the north side.
+  This is a large wedge-shaped room with the long wall on the south side and the short wall on the north side.
    In the center of the south wall is the remains of a generator mount.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
@@ -631,8 +588,7 @@ and the short wall on the north side.
 
 < niche room >
   Obvious exits: SW, NW
-  This is a large wedge-shaped room with the long wall on the east side
-and the short wall on the west side.
+  This is a large wedge-shaped room with the long wall on the east side and the short wall on the west side.
    One tall niche in the east wall is full of green light.
    One tall niche  in the east wall is full of gentle golden light.
    One tall niche on the east wall is full of white light.
@@ -682,10 +638,7 @@ From the NW wall of the room behind you, you hear a sort of chime or musical cli
 
 < airlock >
   Obvious exits: NW, SE
-  This is a very small empty room lined with techno material. It has one
-tight-fitting, techno-metal door in the NW, with a large square keyhole. The
-SE door is a normal heavy wooden door (with many chains on the other side),
-but lined with techno material on this side.
+  This is a very small empty room lined with techno material. It has one tight-fitting, techno-metal door in the NW, with a large square keyhole. The SE door is a normal heavy wooden door (with many chains on the other side), but lined with techno material on this side.
    An inscription has been etched into the NW door in techno letters.
    A very small mole is here -- timid and ready to hide.
    Jonathan is here, looking thoughtful.
@@ -706,11 +659,8 @@ You are now carrying the ankh-like statue.
 
 < control room >
   Obvious exits: SE, SW
-  This is a large room full of flourescent light, potted plants, no
-roof leaks, and warm dry air!!!! There is also a counter set with steaming
-bitter beveredge and sweet pastries.
-  A central table has several bowls mounted on it, each about 18-inches
-diameter.
+  This is a large room full of flourescent light, potted plants, no roof leaks, and warm dry air!!!! There is also a counter set with steaming bitter beveredge and sweet pastries.
+  A central table has several bowls mounted on it, each about 18-inches diameter.
    A twisted, contorted corpse is here.
    A broken cup is here.
    Against the south wall is a very large, warm, humming device.

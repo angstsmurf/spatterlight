@@ -40,8 +40,7 @@ c
 [ Clearing                                                Score: 0  Moves: 0 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -50,9 +49,7 @@ you hear voices quarreling childishly.
 You climb up the tree.
 
 Top of Tree
-A breath-taking view of this part of Squynchia can be seen from up here.
-Encampments of ogres and orcs can be seen everywhere.  A splendid castle
-with flags bearing Squeeb's royal emblem can be seen to the east.
+A breath-taking view of this part of Squynchia can be seen from up here. Encampments of ogres and orcs can be seen everywhere.  A splendid castle with flags bearing Squeeb's royal emblem can be seen to the east.
    You are perched on the top-most branches very precariousily.
    There is a large, gnarled staff here.
 
@@ -65,8 +62,7 @@ You are now carrying the gnarled staff.
 You manage to make it to the ground safely.
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -74,9 +70,7 @@ you hear voices quarreling childishly.
 [ Squynchian Home                                         Score: 0  Moves: 4 ]
 
 Squynchian Home
-This is a sparsely furnished Squynchian home with exits to the north,west and
-east.  An elderly Squynch bounceswings through the entrance and drops down in
-front of you.  It mutters something about unexpected visitors and exits.
+This is a sparsely furnished Squynchian home with exits to the north,west and east.  An elderly Squynch bounceswings through the entrance and drops down in front of you.  It mutters something about unexpected visitors and exits.
    There is a wax candle here.
    A worn-out doormat lies here.
 
@@ -111,16 +105,14 @@ This is a sparsely furnished Squynchian home with exits to the north,west and ea
 [ Front of Well                                          Score: 0  Moves: 12 ]
 
 Front of Well
-You are standing in front of an old well.  There are exits to the south, where
-a house can be seen, and downwards into the wells interior.
+You are standing in front of an old well.  There are exits to the south, where a house can be seen, and downwards into the wells interior.
    There is a crumbling well made of stone blocks here.
 
 > d
 [ Well                                                   Score: 0  Moves: 13 ]
 
 Well
-You are in the bottom of a well made of stone blocks.  The only apparent exit
-is upwards.
+You are in the bottom of a well made of stone blocks.  The only apparent exit is upwards.
    A thin layer of ice covers the entire bottom of the well.
    An indistinguishable object is covered by the ice.
    There is a loose block is off to one side.
@@ -168,8 +160,7 @@ You are now carrying the wooden pail.
 [ Well                                                  Score: 55  Moves: 22 ]
 
 Well
-You are in the bottom of a well made of stone blocks.  The only apparent exit
-is upwards.
+You are in the bottom of a well made of stone blocks.  The only apparent exit is upwards.
    There is a dark, metal pipe here.  It smells of smoke.
    There is a loose block is off to one side.
    An old, rotting trapdoor lies at the bottom of the well.
@@ -196,8 +187,7 @@ Done.
 [ Front of Well                                         Score: 55  Moves: 27 ]
 
 Front of Well
-You are standing in front of an old well.  There are exits to the south, where
-a house can be seen, and downwards into the wells interior.
+You are standing in front of an old well.  There are exits to the south, where a house can be seen, and downwards into the wells interior.
    There is a crumbling well made of stone blocks here.
 
 > s
@@ -210,8 +200,7 @@ This is a sparsely furnished Squynchian home with exits to the north,west and ea
 [ Clearing                                              Score: 55  Moves: 29 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -238,9 +227,7 @@ A slow quiet rumble slowly crescendos to an ear-splitting roar of an avalanche o
 [ Pirate Cove                                           Score: 55  Moves: 34 ]
 
 Pirate Cove
-This is a strange cove, with swirling mists clinging to your ankles.  The
-ground is strewn with rubble.  A dark exit leads to the east, and there is an
-exit to the south.
+This is a strange cove, with swirling mists clinging to your ankles.  The ground is strewn with rubble.  A dark exit leads to the east, and there is an exit to the south.
    An unusual silver coin lies here amidst the rubble.
    There is a large flag flying the insignia of a skull and crossbones.
 
@@ -248,9 +235,7 @@ exit to the south.
 [ Gloom                                                 Score: 55  Moves: 35 ]
 
 Gloom
-A heavy and thick gloom resides in this room, rendering your vision almost
-useless.  You grope aimlessly for the entrance, and manage to knock something
-over.
+A heavy and thick gloom resides in this room, rendering your vision almost useless.  You grope aimlessly for the entrance, and manage to knock something over.
    There is an ancient revolver here.
 
 > get gun
@@ -269,9 +254,7 @@ Taken.
 [ Pirate Cove                                           Score: 55  Moves: 38 ]
 
 Pirate Cove
-This is a strange cove, with swirling mists clinging to your ankles.  The
-ground is strewn with rubble.  A dark exit leads to the east, and there is an
-exit to the south.
+This is a strange cove, with swirling mists clinging to your ankles.  The ground is strewn with rubble.  A dark exit leads to the east, and there is an exit to the south.
    An unusual silver coin lies here amidst the rubble.
    There is a large flag flying the insignia of a skull and crossbones.
 
@@ -285,8 +268,7 @@ The trees thin out here to reveal a cove, shrouded in a fine mist.
 [ Clearing                                              Score: 55  Moves: 40 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -294,9 +276,7 @@ you hear voices quarreling childishly.
 [ Front of Castle                                       Score: 55  Moves: 41 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
    A heavily muscled orc is scowling at you.  "What've y'got bud?", it grunts.
 
@@ -318,26 +298,21 @@ An orc followed you in, carefully scrutinizing your load.  Upon sighting the gol
 [ Front of Castle                                       Score: 85  Moves: 45 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > e
 [ Drawbridge                                            Score: 85  Moves: 46 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > e
 [ Waiting Room                                          Score: 85  Moves: 47 ]
 
 Waiting Room
-This appears to be the royal waiting room of the castle.  Benches line the
-wall with strange curvy partitions.  Hooks can be seen for hats, but none for
-any clothes.  Odd.  There is an exit to the north, west, and east.
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
    In the corner, you see a crumpled candy wrapper with writing on it.
    There is a small lunchbox here.
 
@@ -375,9 +350,7 @@ This is the west end of the royal hallway.  Polished marble floors stretch acros
 [ Waiting Room                                          Score: 85  Moves: 53 ]
 
 Waiting Room
-This appears to be the royal waiting room of the castle.  Benches line the
-wall with strange curvy partitions.  Hooks can be seen for hats, but none for
-any clothes.  Odd.  There is an exit to the north, west, and east.
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
    In the corner, you see a crumpled candy wrapper with writing on it.
    There is a small lunchbox here.
 
@@ -385,17 +358,14 @@ any clothes.  Odd.  There is an exit to the north, west, and east.
 [ Drawbridge                                            Score: 85  Moves: 54 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > w
 [ Front of Castle                                       Score: 85  Moves: 55 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > n
@@ -408,8 +378,7 @@ You are standing in front of a moat lying to the east.  The rear of a cove of so
 [ On Top of Cove                                        Score: 85  Moves: 57 ]
 
 On Top of Cove
-You are standing on top of a cove of some sort.  An incredibly horrid,
-mind-curdling stench hits you with a blast, as you search for its source.
+You are standing on top of a cove of some sort.  An incredibly horrid, mind-curdling stench hits you with a blast, as you search for its source.
    There is a shiny vial here.  You detect some lettering inscribed on it.
    A filthy, reeking, hermit resides here, shooing at you nastily.
 
@@ -431,17 +400,14 @@ You are standing in front of a moat lying to the east.  The rear of a cove of so
 [ Front of Castle                                      Score: 100  Moves: 61 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > e
 [ Drawbridge                                           Score: 100  Moves: 62 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > fill pail
@@ -452,9 +418,7 @@ Done.
 [ Waiting Room                                         Score: 100  Moves: 64 ]
 
 Waiting Room
-This appears to be the royal waiting room of the castle.  Benches line the
-wall with strange curvy partitions.  Hooks can be seen for hats, but none for
-any clothes.  Odd.  There is an exit to the north, west, and east.
+This appears to be the royal waiting room of the castle.  Benches line the wall with strange curvy partitions.  Hooks can be seen for hats, but none for any clothes.  Odd.  There is an exit to the north, west, and east.
    In the corner, you see a crumpled candy wrapper with writing on it.
    There is a small lunchbox here.
 
@@ -516,25 +480,21 @@ This appears to be the royal waiting room of the castle.  Benches line the wall 
 [ Drawbridge                                           Score: 100  Moves: 76 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > w
 [ Front of Castle                                      Score: 100  Moves: 77 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > w
 [ Clearing                                             Score: 100  Moves: 78 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -548,9 +508,7 @@ The trees thin out here to reveal a cove, shrouded in a fine mist.
 [ Pirate Cove                                          Score: 100  Moves: 80 ]
 
 Pirate Cove
-This is a strange cove, with swirling mists clinging to your ankles.  The
-ground is strewn with rubble.  A dark exit leads to the east, and there is an
-exit to the south.
+This is a strange cove, with swirling mists clinging to your ankles.  The ground is strewn with rubble.  A dark exit leads to the east, and there is an exit to the south.
    An unusual silver coin lies here amidst the rubble.
    There is a large flag flying the insignia of a skull and crossbones.
 
@@ -572,8 +530,7 @@ The trees thin out here to reveal a cove, shrouded in a fine mist.
 [ Clearing                                             Score: 100  Moves: 84 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -581,17 +538,14 @@ you hear voices quarreling childishly.
 [ Front of Castle                                      Score: 100  Moves: 85 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > e
 [ Drawbridge                                           Score: 100  Moves: 86 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > e
@@ -654,9 +608,7 @@ This is the front of the royal crown room.  There is an exit to the south.
 [ Crown Room                                           Score: 100  Moves: 94 ]
 
 Crown Room
-This is the royal crown room in Squeeb's palace.  It is splendidly furnished,
-and looks exactly like any other crown room you've seen before.  The only exit
-is to the west.
+This is the royal crown room in Squeeb's palace.  It is splendidly furnished, and looks exactly like any other crown room you've seen before.  The only exit is to the west.
    There is a tall, thin crown carved of pure diamond here.
 
 > get crown
@@ -682,25 +634,21 @@ This appears to be the royal waiting room of the castle.  Benches line the wall 
 [ Drawbridge                                           Score: 100  Moves: 98 ]
 
 Drawbridge
-You are now on the drawbridge in front of Squeeb's castle which lies to the
-east.  There is another exit to the west.
+You are now on the drawbridge in front of Squeeb's castle which lies to the east.  There is another exit to the west.
    A moat, on either side of you, flows beneath the drawbridge.
 
 > w
 [ Front of Castle                                      Score: 100  Moves: 99 ]
 
 Front of Castle
-A magnificent castle looms above you, gleaming brightly.  A moat surrounds it,
-making entrance impossible without a drawbridge.  A clearing can be seen to
-the west.
+A magnificent castle looms above you, gleaming brightly.  A moat surrounds it, making entrance impossible without a drawbridge.  A clearing can be seen to the west.
    Fortunately, the drawbridge is presently down now.
 
 > w
 [ Clearing                                            Score: 100  Moves: 100 ]
 
 Clearing
-This is a pleasant clearing with exits in several directions.  From the south
-you hear voices quarreling childishly.
+This is a pleasant clearing with exits in several directions.  From the south you hear voices quarreling childishly.
    A large tree looms above you here.
    You see an old, weathered piece of paper.
 
@@ -708,8 +656,7 @@ you hear voices quarreling childishly.
 [ Front of Cave                                       Score: 100  Moves: 101 ]
 
 Front of Cave
-There is a large cave with two open gates in front of you, and you detect a
-flash of red from within.  There is a clearing to the north.
+There is a large cave with two open gates in front of you, and you detect a flash of red from within.  There is a clearing to the north.
    Two ogres are quarreling in the entrance of the cave.
 
 > give coin to ogres
@@ -720,8 +667,7 @@ Greedily, and with yelps of delight and glee, B'gig and B'gog both quibble over 
 [ Cave                                                Score: 100  Moves: 103 ]
 
 Cave
-This is a large cave with two large gates on the western wall.  The only way
-out is through the gates.
+This is a large cave with two large gates on the western wall.  The only way out is through the gates.
    A glass case encasing the Ruby is placed on a silver pedestal.
    Two iron rings protrude from the center of each gate.
    Two heavy gates stand at the western entrance of the cave.

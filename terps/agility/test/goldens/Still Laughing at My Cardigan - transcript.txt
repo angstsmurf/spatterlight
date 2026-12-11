@@ -69,10 +69,7 @@ The door to the cottage is open, and a tidy gravelled path runs from the front d
 
 > n
 [ INSIDE COTTAGE                                         Score: 1  Moves: 10 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -118,18 +115,13 @@ You pick up the white chesspiece.
 
 > e
 [ INSIDE COTTAGE                                         Score: 3  Moves: 21 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
 > e
 [ COTTAGE KITCHEN                                        Score: 3  Moves: 22 ]
-The kitchen is similar to most you've seen, with all the usual cupboards,
-counters, fixtures and fittings. A large white refrigerator stands below a
-row of cabinets attached to the wall at about eye-level.
+The kitchen is similar to most you've seen, with all the usual cupboards, counters, fixtures and fittings. A large white refrigerator stands below a row of cabinets attached to the wall at about eye-level.
    There is a kettle sitting on the bench.
    There is a china teapot here.
 
@@ -145,10 +137,7 @@ You pick up the cold beer.
 
 > w
 [ INSIDE COTTAGE                                         Score: 3  Moves: 25 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -170,8 +159,7 @@ The street runs from north to south through the little village of Nether Puddlet
 
 > e
 [ RUINED COTTAGE                                         Score: 3  Moves: 30 ]
-The tiny cottage is in a shocking state of disrepair. You can hardly see
-anything in the gloom, but you are aware of a shadowy corner to the east.
+The tiny cottage is in a shocking state of disrepair. You can hardly see anything in the gloom, but you are aware of a shadowy corner to the east.
    You see a scruffy tramp sprawled on the ground.
 
 > give beer to tramp
@@ -197,9 +185,7 @@ The street runs from north to south through the little village of Nether Puddlet
 
 > w
 [ PRETTY PARK                                            Score: 4  Moves: 36 ]
-This small area of parkland off the central village street provides a restful
-haven for those wanting a bit of peace and quiet. A wide park bench has been
-placed beneath a shady tree.
+This small area of parkland off the central village street provides a restful haven for those wanting a bit of peace and quiet. A wide park bench has been placed beneath a shady tree.
    A chessplayer sits in front of a chessboard.
 
 > give chesspiece to chessplayer
@@ -215,9 +201,7 @@ You sit on the bench and search about beneath it. Ah, you find something, which 
 [ PRETTY PARK                                            Score: 6  Moves: 39 ]
 Ducking under the drooping branches you grasp the trunk of the willow and shake it firmly a few times. There's a clattering noise as something is dislodged and tumbles through the branches to land near your feet.
 
-This small area of parkland off the central village street provides a restful
-haven for those wanting a bit of peace and quiet. A wide park bench has been
-placed beneath a shady tree.
+This small area of parkland off the central village street provides a restful haven for those wanting a bit of peace and quiet. A wide park bench has been placed beneath a shady tree.
    There is a strange device here
 
 > get device
@@ -242,10 +226,7 @@ The door to the cottage is open, and a tidy gravelled path runs from the front d
 
 > n
 [ INSIDE COTTAGE                                         Score: 6  Moves: 45 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -269,10 +250,7 @@ You pick up the pale wood.
 
 > e
 [ INSIDE COTTAGE                                         Score: 6  Moves: 50 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -336,8 +314,7 @@ The road continues in a north-south direction, while to the southwest you can se
 
 > se
 [ GRASSY MEADOW                                          Score: 8  Moves: 65 ]
-Narrow paths lead west and northwest out of this small green meadow, ablaze
-with flowers at this time of the year.
+Narrow paths lead west and northwest out of this small green meadow, ablaze with flowers at this time of the year.
    There is a bad-tempered dog lying here.
    A female hiker is sitting here on the grass.
 
@@ -367,11 +344,7 @@ The central shopping area of Nether Puddleton, the village where your grandparen
 
 > sw
 [ PICNIC AREA                                           Score: 11  Moves: 72 ]
-The road from the northeast ends here in the gravelled parking-lot of a
-sheltered picnic area, which spreads up both sides of a scenic little valley.
-This spot is much-favoured by the locals for picnic lunches and overnight
-camping. Wooden tables and benches are scattered about while several tall
-trees provide shade from the sun.
+The road from the northeast ends here in the gravelled parking-lot of a sheltered picnic area, which spreads up both sides of a scenic little valley. This spot is much-favoured by the locals for picnic lunches and overnight camping. Wooden tables and benches are scattered about while several tall trees provide shade from the sun.
    A female hiker is sitting here on the grass.
 
 > give brooch to hiker
@@ -433,8 +406,7 @@ This is the back yard at the rear of a block of flats. Huge metal rubbish bins a
 [ DINGY YARD                                            Score: 14  Moves: 86 ]
 Grasping one of the heavy bins by its edge, you swivel it around and tilt it sideways, until you manage to move it a few inches away from the other bins. Something which was wedged between the bins flops to the ground at your feet.
 
-This is the back yard at the rear of a block of flats. Huge metal rubbish
-bins are crammed to overflowing, and the whole area has a neglected air.
+This is the back yard at the rear of a block of flats. Huge metal rubbish bins are crammed to overflowing, and the whole area has a neglected air.
    There is a newspaper here
 
 > get newspaper
@@ -475,10 +447,7 @@ The door to the cottage is open, and a tidy gravelled path runs from the front d
 
 > n
 [ INSIDE COTTAGE                                        Score: 15  Moves: 96 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
    Your grandpa wanders about the living-room.
 
@@ -510,10 +479,7 @@ Your Grandpa looks pleased. He tucks the pen away in his jacket pocket.
 [ INSIDE COTTAGE                                       Score: 21  Moves: 103 ]
 "Well done, lad!" Your grandad claps you on the shoulder, gruffly wishes you happy birthday, and passes you something which flutters to the floor. Then he retreats upstairs to his study to work out his crossword in peace and quiet.
 
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    There's a ten-pound note here
    Your granny is sitting in the armchair.
 
@@ -523,9 +489,7 @@ You pick up the paper money.
 
 > e
 [ COTTAGE KITCHEN                                      Score: 21  Moves: 105 ]
-The kitchen is similar to most you've seen, with all the usual cupboards,
-counters, fixtures and fittings. A large white refrigerator stands below a
-row of cabinets attached to the wall at about eye-level.
+The kitchen is similar to most you've seen, with all the usual cupboards, counters, fixtures and fittings. A large white refrigerator stands below a row of cabinets attached to the wall at about eye-level.
    There is a kettle sitting on the bench.
    There is a china teapot here.
 
@@ -545,10 +509,7 @@ You pick up the hot tea.
 
 > w
 [ INSIDE COTTAGE                                       Score: 22  Moves: 109 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
 
 > give tea to granny
@@ -589,16 +550,12 @@ The central shopping area of Nether Puddleton, the village where your grandparen
 
 > e
 [ LOCAL BAKERY                                         Score: 24  Moves: 119 ]
-The bakery is a warm, cozy place, almost empty of people at this time of day.
-A glass-topped counter crammed with delicious goodies lies to the east, as
-does the cash register.
+The bakery is a warm, cozy place, almost empty of people at this time of day. A glass-topped counter crammed with delicious goodies lies to the east, as does the cash register.
    Young Neville is here.
 
 > e
 [ AT COUNTER                                           Score: 24  Moves: 120 ]
-You are standing at the counter, close to a small doorway which looks
-like the back entrance to the bakery. There's a plate of cream buns on
-display here.
+You are standing at the counter, close to a small doorway which looks like the back entrance to the bakery. There's a plate of cream buns on display here.
    A cashier stands behind the counter.
 
 > buy bun
@@ -607,9 +564,7 @@ The salesgirl grudgingly accepts your 10p coin and hands you a bun.
 
 > w
 [ LOCAL BAKERY                                         Score: 25  Moves: 122 ]
-The bakery is a warm, cozy place, almost empty of people at this time of day.
-A glass-topped counter crammed with delicious goodies lies to the east, as
-does the cash register.
+The bakery is a warm, cozy place, almost empty of people at this time of day. A glass-topped counter crammed with delicious goodies lies to the east, as does the cash register.
    Young Neville is here.
 
 > give bun to neville
@@ -618,9 +573,7 @@ You hand the bun to Neville. His eyes widen with pleasure, and he thanks you pro
 
 > e
 [ AT COUNTER                                           Score: 26  Moves: 124 ]
-You are standing at the counter, close to a small doorway which looks
-like the back entrance to the bakery. There's a plate of cream buns on
-display here.
+You are standing at the counter, close to a small doorway which looks like the back entrance to the bakery. There's a plate of cream buns on display here.
    A cashier stands behind the counter.
 
 > teabreak
@@ -629,9 +582,7 @@ You shout "TEABREAK!!!!" The cashier looks up, slams the till shut, and saunters
 
 > s
 [ DINGY ALLEY                                          Score: 27  Moves: 126 ]
-The dingy alley at the rear of the bakery has only one exit - back through
-the emergency door. You can't help noticing a large, gleaming object hovering
-above the roof of the building opposite; apparently waiting for something...
+The dingy alley at the rear of the bakery has only one exit - back through the emergency door. You can't help noticing a large, gleaming object hovering above the roof of the building opposite; apparently waiting for something...
    Ford Perfect stands here, looking anxiously at the sky.
    Arthur Dental-Floss is also here.
 
@@ -669,10 +620,7 @@ The door to the cottage is open, and a tidy gravelled path runs from the front d
 
 > n
 [ INSIDE COTTAGE                                       Score: 28  Moves: 135 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in the armchair.
 
 > give wool to granny
@@ -683,10 +631,7 @@ She nods her head in approval, and tucks it away in the holdall.
 [ INSIDE COTTAGE                                       Score: 29  Moves: 137 ]
 "Ahhh! Thank you - it looks as though I have everything I need for a long, all-night knitting session. Settle down for the night, Nigel, and I'll see you in the morning." With that, your gran settles herself comfortably in the old armchair, and you faintly hear her muttering "one purl, one plain..."
 
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in her favourite chair.
 
 > w
@@ -699,10 +644,7 @@ After foraging through the fridge for some supper, you brush your teeth, change 
 
 > e
 [ INSIDE COTTAGE                                       Score: 30  Moves: 140 ]
-The living-room is cosy and comfortable, with floral wallpaper, chintz
-cottagey furniture and thick wool carpets. A large tapestry holdall rests on
-the floor, close to one of two armchairs. You can go east to the kitchen, or
-south to the garden.
+The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey furniture and thick wool carpets. A large tapestry holdall rests on the floor, close to one of two armchairs. You can go east to the kitchen, or south to the garden.
    Your granny is sitting in her favourite chair.
 
 > tell granny
@@ -758,11 +700,7 @@ Grasping the device tightly, you wave it haphazardly back and forth, listening t
 [ CONTROL ROOM                                         Score: 33  Moves: 152 ]
 A group of aliens arrives to greet you, politely informing you that you are free to return home if you can find some transport. They reclaim their signalling device and depart, after stating that you are welcome to roam around the mothership and explore for a while.
 
-This is the heart of the mothership, where all the ship's operations are
-co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle
-about busily at the various controls. One control panel is much smaller
-than the rest, situated inconspicuously in a corner of the larger room. The
-only exit is down, to the level below.
+This is the heart of the mothership, where all the ship's operations are co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle about busily at the various controls. One control panel is much smaller than the rest, situated inconspicuously in a corner of the larger room. The only exit is down, to the level below.
    There's a narrow slot on the control panel.
 
 > d
@@ -957,10 +895,7 @@ The corridor appears better lit the further along it you walk. As you glance abo
 
 > w
 [ HOLODECK #2                                          Score: 39  Moves: 198 ]
-You have arrived in a holodeck, the current virtual scene is a French Cafe.
-There are numerous people sitting at tables sipping coffee and chattering
-away animatedly in French, with the odd smattering of an English accent here
-and there in the crowd. A smoothly-polished wine bar is on the far side.
+You have arrived in a holodeck, the current virtual scene is a French Cafe. There are numerous people sitting at tables sipping coffee and chattering away animatedly in French, with the odd smattering of an English accent here and there in the crowd. A smoothly-polished wine bar is on the far side.
    You see a corkscrew here
    A tall barman is standing behind the bar.
 
@@ -986,10 +921,7 @@ The gangway extends to the east and west, and is lit by an eerie blue glow which
 
 > n
 [ START OF FOREST TRAIL                                Score: 39  Moves: 204 ]
-You find yourself at the start of a forest trail, with a narrow grass path
-continuing northwards, while southwards is the door through which you entered
-this world. All around you trees loom overhead, their shadows falling in
-great patches across the sunlit path.
+You find yourself at the start of a forest trail, with a narrow grass path continuing northwards, while southwards is the door through which you entered this world. All around you trees loom overhead, their shadows falling in great patches across the sunlit path.
    An elegant woman waits in the shadow of the trees.
 
 > tell frenchwoman
@@ -1014,10 +946,7 @@ The corridor appears better lit the further along it you walk. As you glance abo
 
 > w
 [ HOLODECK #2                                          Score: 39  Moves: 210 ]
-You have arrived in a holodeck, the current virtual scene is a French Cafe.
-There are numerous people sitting at tables sipping coffee and chattering
-away animatedly in French, with the odd smattering of an English accent here
-and there in the crowd. A smoothly-polished wine bar is on the far side.
+You have arrived in a holodeck, the current virtual scene is a French Cafe. There are numerous people sitting at tables sipping coffee and chattering away animatedly in French, with the odd smattering of an English accent here and there in the crowd. A smoothly-polished wine bar is on the far side.
    You see a corkscrew here
    A tall barman is standing behind the bar.
 
@@ -1063,9 +992,7 @@ A rough track divides here to the south and northeast, meandering off in both di
 
 > ne
 [ QUIET GLADE                                          Score: 42  Moves: 221 ]
-It is quiet and secluded here in this picturesque little glade where two
-paths from the south converge. Birds twitter softly in the trees, and there's
-a feeling of tranquillity all around.
+It is quiet and secluded here in this picturesque little glade where two paths from the south converge. Birds twitter softly in the trees, and there's a feeling of tranquillity all around.
    An elegant woman waits in the shadow of the trees.
    Jack is here.
 
@@ -1083,9 +1010,7 @@ Moss grows in thick profusion on either side of the shady track. The ground feel
 
 > e
 [ GRASSY HILL                                          Score: 42  Moves: 225 ]
-You stand on the top of a grassy hill, rearing up out of the surrounding
-forest. Large moss-covered boulders lie tumbled in great heaps on the ground.
-A narrow track leads back down the hill.
+You stand on the top of a grassy hill, rearing up out of the surrounding forest. Large moss-covered boulders lie tumbled in great heaps on the ground. A narrow track leads back down the hill.
    A rounded boulder lies on the top of the hill.
 
 > lever rock
@@ -1144,10 +1069,7 @@ This banquet hall must have once rung to the sounds of feasting, drinking and me
 
 > w
 [ ROYAL BEDROOM                                        Score: 44  Moves: 239 ]
-This chilly bedroom is heavily decorated with gold and silver trimmings, but
-one item of furniture seems strangely out of place - the bed. It is plain and
-simple, designed from local forest oak. A wave of freezing cold air wafts in
-from the south.
+This chilly bedroom is heavily decorated with gold and silver trimmings, but one item of furniture seems strangely out of place - the bed. It is plain and simple, designed from local forest oak. A wave of freezing cold air wafts in from the south.
    A surly-looking guard slouches against the wall.
    A princess is sitting on the bed.
 
@@ -1259,10 +1181,7 @@ This banquet hall must have once rung to the sounds of feasting, drinking and me
 
 > w
 [ ROYAL BEDROOM                                        Score: 49  Moves: 263 ]
-This chilly bedroom is heavily decorated with gold and silver trimmings, but
-one item of furniture seems strangely out of place - the bed. It is plain and
-simple, designed from local forest oak. A wave of freezing cold air wafts in
-from the south.
+This chilly bedroom is heavily decorated with gold and silver trimmings, but one item of furniture seems strangely out of place - the bed. It is plain and simple, designed from local forest oak. A wave of freezing cold air wafts in from the south.
    A princess is sitting on the bed.
    A guard lies unconscious on the floor.
 
@@ -1274,18 +1193,13 @@ The princess gratefully accepts the delicious loaf and immediately begins nibbli
 [ ROYAL BEDROOM                                        Score: 50  Moves: 265 ]
 The Princess pauses for a moment, then says she has something in return for your kindness. She feels carefully under the bedclothes, hauls something out, and presents it to you with a smile. Then, stifling a huge yawn, she snuggles down beneath the sleeping bag and rug, falling asleep almost immediately.
 
-This chilly bedroom is heavily decorated with gold and silver trimmings, but
-one item of furniture seems strangely out of place - the bed. It is plain and
-simple, designed from local forest oak. A wave of freezing cold air wafts in
-from the south.
+This chilly bedroom is heavily decorated with gold and silver trimmings, but one item of furniture seems strangely out of place - the bed. It is plain and simple, designed from local forest oak. A wave of freezing cold air wafts in from the south.
    A Princess is sleeping in the bed.
    A guard lies unconscious on the floor.
 
 > s
 [ COLD ROOM                                            Score: 50  Moves: 266 ]
-Good grief! It's unbelievably cold in here, freezing cold, in fact. This room
-must be artificially refrigerated, you think to yourself, as an icy draught
-swirls about your ankles.
+Good grief! It's unbelievably cold in here, freezing cold, in fact. This room must be artificially refrigerated, you think to yourself, as an icy draught swirls about your ankles.
    There is a solid block of ice in a corner of the room.
 
 > chop iceblock
@@ -1370,10 +1284,7 @@ You pick up the security card.
 
 > w
 [ HOLD                                                 Score: 52  Moves: 286 ]
-This is the spaceship's hold, a large storage area for food, weapons and
-maintenance equipment. Scattered about are several crates which have been
-ripped open, their contents spilling out on the floor. The only exit from the
-hold is via the door you entered to the east.
+This is the spaceship's hold, a large storage area for food, weapons and maintenance equipment. Scattered about are several crates which have been ripped open, their contents spilling out on the floor. The only exit from the hold is via the door you entered to the east.
    A dishevelled traveller is sitting on the pile of crates.
 
 > tell traveller
@@ -1390,11 +1301,7 @@ You have arrived at a four-way junction - north, east, west or up to the control
 
 > u
 [ CONTROL ROOM                                         Score: 52  Moves: 290 ]
-This is the heart of the mothership, where all the ship's operations are
-co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle
-about busily at the various controls. One control panel is much smaller
-than the rest, situated inconspicuously in a corner of the larger room. The
-only exit is down, to the level below.
+This is the heart of the mothership, where all the ship's operations are co-ordinated and supervised. Small green aliens in spiffy spacesuits scuttle about busily at the various controls. One control panel is much smaller than the rest, situated inconspicuously in a corner of the larger room. The only exit is down, to the level below.
    There's a narrow slot on the control panel.
 
 > put disk in slot
@@ -1439,9 +1346,7 @@ Moss grows in thick profusion on either side of the shady track. The ground feel
 
 > e
 [ GRASSY HILL                                          Score: 53  Moves: 301 ]
-You stand on the top of a grassy hill, rearing up out of the surrounding
-forest. Large moss-covered boulders lie tumbled in great heaps on the ground.
-A narrow track leads back down the hill.
+You stand on the top of a grassy hill, rearing up out of the surrounding forest. Large moss-covered boulders lie tumbled in great heaps on the ground. A narrow track leads back down the hill.
    A dark hole is visible, leading down between the boulders.
 
 > d
@@ -1452,11 +1357,7 @@ Awkwardly you scramble and slide your way into the hole. As you hang suspended b
 [Press any key...]
 
 [ UNERGROUND CHAMBER                                   Score: 54  Moves: 302 ]
-Standing in a large dome-shaped underground chamber, you feel dwarfed by the
-odd craft that stands in front of you. Dim light reflects off its strange
-black-mirrored surface, in which you notice the faint outline of a door set
-into the side of the craft which faces you. There's an open archway to the
-west, through which you see a shimmering curtain of light.
+Standing in a large dome-shaped underground chamber, you feel dwarfed by the odd craft that stands in front of you. Dim light reflects off its strange black-mirrored surface, in which you notice the faint outline of a door set into the side of the craft which faces you. There's an open archway to the west, through which you see a shimmering curtain of light.
    There is a small brass key here
    You see a tattered book
    Yuck!! An alien finger!!

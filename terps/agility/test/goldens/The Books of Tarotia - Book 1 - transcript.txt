@@ -31,11 +31,7 @@ INTRO
 [Press any key...]
 
 [ Plateau                                                 Score: 0  Moves: 0 ]
-This is the peak of a high plateau, overlooking the great land of Tarotia!
-Just below the edge of the cliff, a small forest can be seen. An occasional
-peep of a bird rings out. This is a truly breath taking view! The sun is
-directly overhead, and beating down on your neck. Behind you is the mighty
-ocean of Tarotia.
+This is the peak of a high plateau, overlooking the great land of Tarotia! Just below the edge of the cliff, a small forest can be seen. An occasional peep of a bird rings out. This is a truly breath taking view! The sun is directly overhead, and beating down on your neck. Behind you is the mighty ocean of Tarotia.
    A crumbled piece of parchment lies at your feet.
 
 > read parchment
@@ -80,9 +76,7 @@ You pick up the crumbled parchment.
 
 > s
 [ Ocean Shore                                             Score: 0  Moves: 3 ]
-This is a sandy shore. The large ocean to the south runs against the endless
-shores to your west and east. A few small rocks lie on the ground, and an
-occasional piece of driftwood litters the beach.
+This is a sandy shore. The large ocean to the south runs against the endless shores to your west and east. A few small rocks lie on the ground, and an occasional piece of driftwood litters the beach.
    A closed clamshell lies on the beach.
 
 > get clamshell
@@ -103,18 +97,14 @@ This is the center of the small forest. To the north, there seems to be a cleari
 
 > ne
 [ Forest                                                  Score: 0  Moves: 8 ]
-This is the northeastern corner of the forest. There appears to be a small
-clearing to your west.
+This is the northeastern corner of the forest. There appears to be a small clearing to your west.
    A mighty oak tree stands before you.
 
 > climb tree
 [ Tree top                                                Score: 0  Moves: 9 ]
 You wrap your arms around the sturdy tree, and climb up, branch by branch, until you finally reach the top.
 
-You are in the top of the massive tree. From here, you can see many things.
-To the north, is a large castle, with a tiny village in front of it. There are
-many peasants and merchants running around in the village streets. Just below
-you is a forest, and to the south there is a high plateau.
+You are in the top of the massive tree. From here, you can see many things. To the north, is a large castle, with a tiny village in front of it. There are many peasants and merchants running around in the village streets. Just below you is a forest, and to the south there is a high plateau.
    A small bird's next is snug between two branches.
       A little red bird is sleeping. (in the nest)
 
@@ -124,8 +114,7 @@ Making sure you are balanced, you suddenly spring toward the small bird. It sens
 
 > d
 [ Forest                                                 Score: 0  Moves: 11 ]
-This is the northeastern corner of the forest. There appears to be a small
-clearing to your west.
+This is the northeastern corner of the forest. There appears to be a small clearing to your west.
    A mighty oak tree stands before you.
 
 > w
@@ -136,8 +125,7 @@ This is a small clearing. To your north lies a village, and a small cave seems t
 
 > w
 [ Cave                                                   Score: 0  Moves: 13 ]
-This is a small cave, and also the home of an old hermit. He has many items
-lying on the floor.
+This is a small cave, and also the home of an old hermit. He has many items lying on the floor.
    A heavy, iron cauldron is in the middle of the cave.
       A foul-smelling brew is cooking. (in the cauldron)
    A tall, wooden cabinet is pushed against the far wall.
@@ -168,16 +156,13 @@ This is the town square. A beautiful courtyard is to your west, while a small ap
 
 > w
 [ Temple courtyard                                       Score: 5  Moves: 19 ]
-This is a beautiful courtyard. To the west is the temple. Many small hedges
-litter the beautifully cut grass, and a few small statues stand in corners of
-the lawn.
+This is a beautiful courtyard. To the west is the temple. Many small hedges litter the beautifully cut grass, and a few small statues stand in corners of the lawn.
    A large, marble fountain stands in the courtyard.
    A dirty beggar is leaning against the fountain.
 
 > w
 [ Temple                                                 Score: 5  Moves: 20 ]
-This is the building of the temple. It is as beautiful inside as the courtyard
-was outside. Many pews are lined up, with many peasants sitting on them.
+This is the building of the temple. It is as beautiful inside as the courtyard was outside. Many pews are lined up, with many peasants sitting on them.
    You see a small metal switch on the wall.
    A silver cup is standing on an altar.
    A solem priest is standing by the altar.
@@ -192,9 +177,7 @@ You pick up the silver cup.
 
 > e
 [ Temple courtyard                                       Score: 5  Moves: 23 ]
-This is a beautiful courtyard. To the west is the temple. Many small hedges
-litter the beautifully cut grass, and a few small statues stand in corners of
-the lawn.
+This is a beautiful courtyard. To the west is the temple. Many small hedges litter the beautifully cut grass, and a few small statues stand in corners of the lawn.
    A large, marble fountain stands in the courtyard
    A dirty beggar is leaning against the fountain.
 
@@ -228,9 +211,7 @@ This is the courtyard inside the castle walls. It is breath-taking. Many exotic 
 
 > e
 [ Courtyard                                             Score: 15  Moves: 30 ]
-This is the eastern side of the large courtyard. A small gravle path leads
-through the many bushes, and some small fountains spray refreshing mist in
-your face.
+This is the eastern side of the large courtyard. A small gravle path leads through the many bushes, and some small fountains spray refreshing mist in your face.
    A marble statue stands in the middle of the path.
 
 > get shield
@@ -243,9 +224,7 @@ This is the courtyard inside the castle walls. It is breath-taking. Many exotic 
 
 > w
 [ Courtyard                                             Score: 25  Moves: 33 ]
-This is the western side of the castle courtyard. A small gravel path directs
-you through the many exotic plants, and the sound of the fountain water
-hitting the pool of the fountain is relaxing.
+This is the western side of the castle courtyard. A small gravel path directs you through the many exotic plants, and the sound of the fountain water hitting the pool of the fountain is relaxing.
    A marble statue stands in the middle of the path.
 
 > get brush
@@ -308,8 +287,7 @@ This is the bottom of a huge stairwell leading to the second floor of the castle
 
 > u
 [ stairwell                                             Score: 40  Moves: 48 ]
-You are currently standing on the middle of the stairwell. It continues up to
-the second floor, as well as down to the first floor.
+You are currently standing on the middle of the stairwell. It continues up to the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
 
 > get step
@@ -330,8 +308,7 @@ This is the top of the stairwell. It leads down to the first floor.
 
 > w
 [ Upstairs hall                                         Score: 45  Moves: 53 ]
-This is a long hall running east and west. A doorway leads north to another
-room.
+This is a long hall running east and west. A doorway leads north to another room.
    A painting hangs on the wall.
 
 > enter painting
@@ -342,8 +319,7 @@ This is an underground cavern, lit by many burning fires. An archway to the nort
 
 > n
 [ Treasure Room                                         Score: 55  Moves: 55 ]
-This is a treasure room. Hordes of gold coins, rings, jewels, necklaces, and
-other priceless items cover the room. Only two items catch your interest.
+This is a treasure room. Hordes of gold coins, rings, jewels, necklaces, and other priceless items cover the room. Only two items catch your interest.
    A golden hammer catches your eye.
    A fancy chalice lies among the treasure.
 
@@ -357,22 +333,17 @@ You pick up the fancy chalice.
 
 > out
 [ Upstairs hall                                         Score: 55  Moves: 58 ]
-This is a long hall running east and west. A doorway leads north to another
-room.
+This is a long hall running east and west. A doorway leads north to another room.
    A painting hangs on the wall.
 
 > w
 [ Upstairs hall                                         Score: 55  Moves: 59 ]
-This is the western end of the long, upstairs hall. Another doorway leads
-north to a kitchen.
+This is the western end of the long, upstairs hall. Another doorway leads north to a kitchen.
    A painting hangs on the wall.
 
 > n
 [ Kitchen                                               Score: 55  Moves: 60 ]
-This is the royal kitchen. It is very big, and has a large oven against the
-far wall. Many cabinets contain various cooking tools, but none strike your
-interest. A large, wooden table stands in the middle of the room, used by the
-cooks to prepare the various foods.
+This is the royal kitchen. It is very big, and has a large oven against the far wall. Many cabinets contain various cooking tools, but none strike your interest. A large, wooden table stands in the middle of the room, used by the cooks to prepare the various foods.
    A loaf of bread is lying on the table.
 
 > get bread
@@ -381,17 +352,14 @@ You pick up the a loaf of bread.
 
 > s
 [ Upstairs hall                                         Score: 55  Moves: 62 ]
-This is the western end of the long, upstairs hall. Another doorway leads
-north to a kitchen.
+This is the western end of the long, upstairs hall. Another doorway leads north to a kitchen.
    A painting hangs on the wall.
 
 > enter painting
 [ Barren field                                          Score: 60  Moves: 63 ]
 You place your right foot into the painting, followed by your left. Then a vaccum sucks the rest of your body through, and the pressure is too great for you to stop.
 
-This is a large, barren field.  Tall weeds block off most of your view, but
-you can see your immediate area. The plains appear endless in all directions,
-but the weeds seem to be impassable.
+This is a large, barren field.  Tall weeds block off most of your view, but you can see your immediate area. The plains appear endless in all directions, but the weeds seem to be impassable.
    A little girl is standing here, and appears lost.
 
 > feed bread to girl
@@ -402,23 +370,19 @@ You hand the loaf of bread to the young girl, and she eagerly shoves it down her
 
 > out
 [ Upstairs hall                                         Score: 65  Moves: 65 ]
-This is the western end of the long, upstairs hall. Another doorway leads
-north to a kitchen.
+This is the western end of the long, upstairs hall. Another doorway leads north to a kitchen.
    A painting hangs on the wall.
    The little girl follows you into the room.
 
 > e
 [ Upstairs hall                                         Score: 65  Moves: 66 ]
-This is a long hall running east and west. A doorway leads north to another
-room.
+This is a long hall running east and west. A doorway leads north to another room.
    A painting hangs on the wall.
    The little girl follows you into the room.
 
 > n
 [ Gallery                                               Score: 65  Moves: 67 ]
-This is a private art gallery.  Many portraits hang on the wall, none that are
-worth looking at. A eisle stands in the center of the room, with a blank
-canvas.
+This is a private art gallery.  Many portraits hang on the wall, none that are worth looking at. A eisle stands in the center of the room, with a blank canvas.
    A blank canvas is sitting on the eisle.
    The little girl follows you into the room.
 
@@ -430,8 +394,7 @@ As soon as the portrait is complete, the brush vanishes!
 
 > s
 [ Upstairs hall                                         Score: 65  Moves: 69 ]
-This is a long hall running east and west. A doorway leads north to another
-room.
+This is a long hall running east and west. A doorway leads north to another room.
    A painting hangs on the wall.
    The little girl follows you into the room.
 
@@ -454,8 +417,7 @@ The lightning bolt then hits the painting, shattering it.
 
 > n
 [ Study                                                 Score: 70  Moves: 73 ]
-This is a study.  There is a large table pushed against the eastern side of
-the room. On the western wall is a small bookcase, with a few books.
+This is a study.  There is a large table pushed against the eastern side of the room. On the western wall is a small bookcase, with a few books.
    A leather-bound book catches your eye.
    The little girl follows you into the room.
 
@@ -477,8 +439,7 @@ Then suddenly the western wall splits in two and moves apart, forming a passage 
 
 > w
 [ Forgotten Library                                     Score: 75  Moves: 76 ]
-This is a forgotten library.  Dust covers everything, and there are many
-cobwebbs hanging from the ceiling. The place give you an erie feeling.
+This is a forgotten library.  Dust covers everything, and there are many cobwebbs hanging from the ceiling. The place give you an erie feeling.
    A book of faerie lore lies here.
    A dusty grail lies next to a book.
    The little girl follows you into the room.
@@ -489,8 +450,7 @@ You pick up the dusty grail.
 
 > e
 [ Study                                                 Score: 75  Moves: 78 ]
-This is a study.  There is a large table pushed against the eastern side of
-the room. On the western wall is a small bookcase, with a few books.
+This is a study.  There is a large table pushed against the eastern side of the room. On the western wall is a small bookcase, with a few books.
    A leather-bound book catches your eye.
    The little girl follows you into the room.
 
@@ -506,31 +466,23 @@ This is the top of the stairwell. It leads down to the first floor.
 
 > d
 [ stairwell                                             Score: 75  Moves: 81 ]
-You are currently standing on the middle of the stairwell. It continues up to
-the second floor, as well as down to the first floor.
+You are currently standing on the middle of the stairwell. It continues up to the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
    The little girl follows you into the room.
 
 > d
 [ Bottom of Stairwell                                   Score: 75  Moves: 82 ]
-This is the bottom of a huge stairwell leading to the second floor of the
-castle. The steps are made of wood, and are very steep.
+This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
    The little girl follows you into the room.
 
 > n
 [ Archway                                               Score: 75  Moves: 83 ]
-You are standing under a large archway. To the north is the royal throne room,
-and a large stairwell is to your south. Two small hallways are to your east
-and west.
+You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
    The little girl follows you into the room.
 
 > n
 [ Throne room                                           Score: 75  Moves: 84 ]
-This is the throne room for the King and Queen of Cups. The two marbel thrones
-are at the far end of the room, and the King and Queen sit at them. Many
-guards stand here, protecting their rulers. A royal jester is here, and also a
-servant. They all pace around the room, doing their duties. A large mural is
-painted on the wall, deplicting the family crest of the Royal family.
+This is the throne room for the King and Queen of Cups. The two marbel thrones are at the far end of the room, and the King and Queen sit at them. Many guards stand here, protecting their rulers. A royal jester is here, and also a servant. They all pace around the room, doing their duties. A large mural is painted on the wall, deplicting the family crest of the Royal family.
    The King sits on his throne.
    The Queen sits beside the king on her throne.
    The little girl follows you into the room.
@@ -564,9 +516,7 @@ This is the middle of the eastern corridor. A doorway leads east, while the hall
 
 > e
 [ East Wing                                             Score: 80  Moves: 89 ]
-This is the eastern wing of the castle. It apparently hasn't been used for a
-while, and soot covers the walls. It appears like a fire took its toll on this
-room.
+This is the eastern wing of the castle. It apparently hasn't been used for a while, and soot covers the walls. It appears like a fire took its toll on this room.
    A warning sign has been posted on the wall.
    An unsafe staircase leads up into darkness.
 
@@ -592,8 +542,7 @@ You pick up the red potion.
 [ East Tower                                            Score: 85  Moves: 92 ]
 You decide to climb the unsteardy staircase, and it creaks all the way up. Finally, after many teedious steps, you arrive at the top of the tower.
 
-This is the ruined tower that was destroyed in the fire. It has a staircase
-leading back down, but it may not support the trip.
+This is the ruined tower that was destroyed in the fire. It has a staircase leading back down, but it may not support the trip.
    A skeleton lies on the ground.
    A charred chalice is being held. (by the skeleton)
 
@@ -615,9 +564,7 @@ The servant looks at you with a look of panic.
 
 > d
 [ East Wing                                             Score: 95  Moves: 96 ]
-This is the eastern wing of the castle. It apparently hasn't been used for a
-while, and soot covers the walls. It appears like a fire took its toll on this
-room.
+This is the eastern wing of the castle. It apparently hasn't been used for a while, and soot covers the walls. It appears like a fire took its toll on this room.
    A crumbled piece of parchment lies at your feet.
    A small, glass cup is here.
    A magical shield is here.
@@ -666,9 +613,7 @@ This is the mighty gate of the castle. A large wall, with guards posted every te
 
 > s
 [ Town Square                                          Score: 95  Moves: 103 ]
-This is the town square. A beautiful courtyard is to your west, while a small
-apothocary is to your east. You are also standing before a large castle, and
-its gate is to your north.
+This is the town square. A beautiful courtyard is to your west, while a small apothocary is to your east. You are also standing before a large castle, and its gate is to your north.
    A broken clamshell is lying on the street.
       A perfect pearl is shining in the sun. (in the clamshell)
 
@@ -678,10 +623,7 @@ You pick up the perfect pearl.
 
 > e
 [ Apothocary                                           Score: 95  Moves: 105 ]
-This is the apothocary of the village. Many small vials, flasks, and jars hold
-various potions and herbs. On the tables near the rear of the shop are some
-experiments currently being conducted. The smell of acid is very strong, and
-burns your nostrils.
+This is the apothocary of the village. Many small vials, flasks, and jars hold various potions and herbs. On the tables near the rear of the shop are some experiments currently being conducted. The smell of acid is very strong, and burns your nostrils.
    The alchemist's notebook sits on a table.
    A mysterious alchemist studies his experiments.
 
@@ -693,9 +635,7 @@ And with that he takes the pearl and hands you some magical herbs from behind th
 
 > w
 [ Town Square                                          Score: 95  Moves: 107 ]
-This is the town square. A beautiful courtyard is to your west, while a small
-apothocary is to your east. You are also standing before a large castle, and
-its gate is to your north.
+This is the town square. A beautiful courtyard is to your west, while a small apothocary is to your east. You are also standing before a large castle, and its gate is to your north.
    A broken clamshell is lying on the street.
 
 > s
@@ -704,9 +644,7 @@ This is the town common of the tiny village. The path runs north into the heart 
 
 > e
 [ Blacksmith's Shoppe                                  Score: 95  Moves: 109 ]
-This is a small blacksmith's shoppe. There is an anvil in the center of the
-room and many scraps of metal litter the floor. A large furnace stands against
-the far wall.
+This is a small blacksmith's shoppe. There is an anvil in the center of the room and many scraps of metal litter the floor. A large furnace stands against the far wall.
    A glistening sword lies on display.
    A small metal ring is lying in the corner of the shop.
    A swarthy blacksmith is banging on the anvil.
@@ -730,8 +668,7 @@ This is the town common of the tiny village. The path runs north into the heart 
 
 > w
 [ Antique Shoppe                                      Score: 105  Moves: 113 ]
-This is a small shoppe put aside for old and valuable items. Many impressive
-things litter the counter, but nothing catches your eye.
+This is a small shoppe put aside for old and valuable items. Many impressive things litter the counter, but nothing catches your eye.
    An old woman hobbles around her shop.
 
 > give herbs to woman
@@ -757,8 +694,7 @@ This is a small clearing. To your north lies a village, and a small cave seems t
 
 > w
 [ Cave                                                Score: 105  Moves: 118 ]
-This is a small cave, and also the home of an old hermit. He has many items
-lying on the floor.
+This is a small cave, and also the home of an old hermit. He has many items lying on the floor.
    A heavy, iron cauldron is in the middle of the cave.
    A tall, wooden cabinet is pushed against the far wall.
    A small note has been stuck against the wall of the cave.
@@ -925,81 +861,60 @@ You are walking along a small, dirt path, leading into a village.
 
 > n
 [ Town Common                                         Score: 105  Moves: 151 ]
-This is the town common of the tiny village. The path runs north into the
-heart of the village, near the castle. To the south is a forest. To the west,
-there seems to be an antique shoppe, although you can't tell what it is. A
-small blacksmith's shoppe stands to the east.
+This is the town common of the tiny village. The path runs north into the heart of the village, near the castle. To the south is a forest. To the west, there seems to be an antique shoppe, although you can't tell what it is. A small blacksmith's shoppe stands to the east.
    A small faerie hovers near the ring.
 
 > n
 [ Town Square                                         Score: 105  Moves: 152 ]
-This is the town square. A beautiful courtyard is to your west, while a small
-apothocary is to your east. You are also standing before a large castle, and
-its gate is to your north.
+This is the town square. A beautiful courtyard is to your west, while a small apothocary is to your east. You are also standing before a large castle, and its gate is to your north.
    A broken clamshell is lying on the street.
    A small faerie hovers near the ring.
 
 > n
 [ Castle gates                                        Score: 105  Moves: 153 ]
-This is the mighty gate of the castle. A large wall, with guards posted every
-ten feet stands next to the gate. A small slot has been cut into the door,
-apparently so people could talk without having to open the doors to the public
-Many people are lingering around the castle gate, as well as some lobbyists.
-The mean faces on the guards remind you not to try and jump the wall.
+This is the mighty gate of the castle. A large wall, with guards posted every ten feet stands next to the gate. A small slot has been cut into the door, apparently so people could talk without having to open the doors to the public Many people are lingering around the castle gate, as well as some lobbyists. The mean faces on the guards remind you not to try and jump the wall.
    A small faerie hovers near the ring.
 
 > n
 [ Castle Courtyard                                    Score: 105  Moves: 154 ]
-This is the courtyard inside the castle walls. It is breath-taking. Many
-exotic plants cover the inside, along with some fountains and a few statues.
-To your north the castle keep doors are open, allowing an occasional breeze to
-enter. A small, gravel path leads west and east, to the other parts of the
-courtyard.
+This is the courtyard inside the castle walls. It is breath-taking. Many exotic plants cover the inside, along with some fountains and a few statues. To your north the castle keep doors are open, allowing an occasional breeze to enter. A small, gravel path leads west and east, to the other parts of the courtyard.
    A small faerie hovers near the ring.
 
 > n
 [ Foyer                                               Score: 105  Moves: 155 ]
-This is the castle foyer. The northern wall is a large mirror, and doorways
-lead to the west and east. Other than that, the room is bare.
+This is the castle foyer. The northern wall is a large mirror, and doorways lead to the west and east. Other than that, the room is bare.
    A small faerie hovers near the ring.
 
 > e
 [ East Hall                                           Score: 105  Moves: 156 ]
-This is the southern end of the eastern hallway. To the north the hall turns
-right, and also continues north.
+This is the southern end of the eastern hallway. To the north the hall turns right, and also continues north.
    A small faerie hovers near the ring.
 
 > n
 [ East Hall                                           Score: 105  Moves: 157 ]
-This is the middle of the eastern corridor. A doorway leads east, while the
-hall runs north and south.
+This is the middle of the eastern corridor. A doorway leads east, while the hall runs north and south.
    A small faerie hovers near the ring.
 
 > n
 [ East Hall                                           Score: 105  Moves: 158 ]
-This is the northern end of the eastern corridor. Here it joins with another
-hall running west.
+This is the northern end of the eastern corridor. Here it joins with another hall running west.
    A small faerie hovers near the ring.
 
 > w
 [ Archway                                             Score: 105  Moves: 159 ]
-You are standing under a large archway. To the north is the royal throne room,
-and a large stairwell is to your south. Two small hallways are to your east
-and west.
+You are standing under a large archway. To the north is the royal throne room, and a large stairwell is to your south. Two small hallways are to your east and west.
    A small faerie hovers near the ring.
 
 > s
 [ Bottom of Stairwell                                 Score: 105  Moves: 160 ]
-This is the bottom of a huge stairwell leading to the second floor of the
-castle. The steps are made of wood, and are very steep.
+This is the bottom of a huge stairwell leading to the second floor of the castle. The steps are made of wood, and are very steep.
    A small faerie hovers near the ring.
 
 > u
 [ stairwell                                           Score: 105  Moves: 161 ]
 Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
 
-You are currently standing on the middle of the stairwell. It continues up to
-the second floor, as well as down to the first floor.
+You are currently standing on the middle of the stairwell. It continues up to the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
    A small faerie hovers near the ring.
 
@@ -1015,8 +930,7 @@ This is the long, upstairs hall. A passage leads north to a small study.
 
 > e
 [ Upstairs hall                                       Score: 105  Moves: 164 ]
-This is the eastern end of the upstairs hallway. A doorway leads north to a
-dining room.
+This is the eastern end of the upstairs hallway. A doorway leads north to a dining room.
    A painting hangs on the wall.
    A small faerie hovers near the ring.
 
@@ -1041,8 +955,7 @@ He hands you a small, brass chalice.
 
 > out
 [ Upstairs hall                                       Score: 140  Moves: 167 ]
-This is the eastern end of the upstairs hallway. A doorway leads north to a
-dining room.
+This is the eastern end of the upstairs hallway. A doorway leads north to a dining room.
    A painting hangs on the wall.
 
 > w
@@ -1055,8 +968,7 @@ This is the top of the stairwell. It leads down to the first floor.
 
 > d
 [ stairwell                                           Score: 140  Moves: 170 ]
-You are currently standing on the middle of the stairwell. It continues up to
-the second floor, as well as down to the first floor.
+You are currently standing on the middle of the stairwell. It continues up to the second floor, as well as down to the first floor.
    The steps creak noisily as you walk upon them.
 
 > d
@@ -1069,11 +981,7 @@ You are standing under a large archway. To the north is the royal throne room, a
 
 > n
 [ Throne room                                         Score: 140  Moves: 173 ]
-This is the throne room for the King and Queen of Cups. The two marbel thrones
-are at the far end of the room, and the King and Queen sit at them. Many
-guards stand here, protecting their rulers. A royal jester is here, and also a
-servant. They all pace around the room, doing their duties. A large mural is
-painted on the wall, deplicting the family crest of the Royal family.
+This is the throne room for the King and Queen of Cups. The two marbel thrones are at the far end of the room, and the King and Queen sit at them. Many guards stand here, protecting their rulers. A royal jester is here, and also a servant. They all pace around the room, doing their duties. A large mural is painted on the wall, deplicting the family crest of the Royal family.
    The Queen sits beside the king on her throne.
    The King sits on his throne.
 
@@ -1092,9 +1000,7 @@ The vision fades, and the two thrones sepperate, revealing a small passage to th
 
 > n
 [ Holy grail chamber                                  Score: 140  Moves: 175 ]
-This room has a marbel floor, and is very polished. The roof is a high dome,
-perhaps 40 feet in the air. There is a feeling on magic in the room. A large,
-gold pedestal stands in the center of the room.
+This room has a marbel floor, and is very polished. The roof is a high dome, perhaps 40 feet in the air. There is a feeling on magic in the room. A large, gold pedestal stands in the center of the room.
    The holy grail stands on the pedestal.
    A glowing force field surrounds the grail.
 

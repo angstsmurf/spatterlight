@@ -77,8 +77,7 @@ At the sound of your voice, the door gives a sudden quiver and springs open!
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
 
  What now?  examine curtain
@@ -133,8 +132,7 @@ da
 The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway. A second later the flashlight comes sailing through the curtain and hits you on the head.
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There is a rechargeable flashlight here.
    There seems to be a shimmering curtain of some kind to the north.
 
@@ -157,9 +155,7 @@ This is an entryway of some kind with exits in all directions.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Living Room
-You are in a large, nicely-furnished living room. As in the bedroom, there
-are numerous shelves here, stacked with many books. There are doors to the
-north and east.
+You are in a large, nicely-furnished living room. As in the bedroom, there are numerous shelves here, stacked with many books. There are doors to the north and east.
    On the south wall, beside the large window, is an antique calendar.
    There is a crystal decanter here.
    On the west wall, between the many books, is a large fireplace.
@@ -316,8 +312,7 @@ Inside, you see the following:
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Closet
-You are standing in a small, walk-in closet.  There are clothes hanging
-everywhere. You can exit to the south.
+You are standing in a small, walk-in closet.  There are clothes hanging everywhere. You can exit to the south.
    There is a wooden dresser here, piled with odds and ends.
       There is a tattered umbrella here.
 
@@ -339,9 +334,7 @@ This is the bedroom. There are many bookshelves crammed with assorted junk. A wi
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Living Room
-You are in a large, nicely-furnished living room. As in the bedroom, there
-are numerous shelves here, stacked with many books. There are doors to the
-north and east.
+You are in a large, nicely-furnished living room. As in the bedroom, there are numerous shelves here, stacked with many books. There are doors to the north and east.
    On the south wall, beside the large window, is an antique calendar.
    There is a crystal decanter here.
    On the west wall, between the many books, is a large fireplace.
@@ -367,9 +360,7 @@ Inside, you see the following:
 [ Living Room                                           Score: 15  Moves: 26 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-The decanter is exquisitely crafted from cut crystal. There is something
-inside.
-Which contains:
+The decanter is exquisitely crafted from cut crystal. There is something inside. Which contains:
    Sherry wine
 
  What now?  examine radio
@@ -405,8 +396,7 @@ The fireplace is filled with cinders and soot.  It seems large enough for a tall
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Fireplace
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here.
 
  What now?  up
@@ -465,8 +455,7 @@ Inside, you see the following:
 [ Roof                                                  Score: 15  Moves: 38 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-This is a bottle of Bain de Soleil, sunblock #99 (supernova protection).
-Which contains:
+This is a bottle of Bain de Soleil, sunblock #99 (supernova protection). Which contains:
    Suntan lotion
 
  What now?  examine tutors
@@ -503,8 +492,7 @@ You can hardly breathe in here.  Your claustrophobia seems to be getting the bet
 The faithful pigeon is still here, waiting for you.  It coos happily to see you again.
 
 Fireplace
-The fireplace is a tight squeeze, but there may be room to go up. The living
-room is to the east.
+The fireplace is a tight squeeze, but there may be room to go up. The living room is to the east.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -512,9 +500,7 @@ room is to the east.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Living Room
-You are in a large, nicely-furnished living room. As in the bedroom, there
-are numerous shelves here, stacked with many books. There are doors to the
-north and east.
+You are in a large, nicely-furnished living room. As in the bedroom, there are numerous shelves here, stacked with many books. There are doors to the north and east.
    On the south wall, beside the large window, is an antique calendar.
    On the west wall, between the many books, is a large fireplace.
    There is a radio here, playing the old Drifter's hit "Up On The Roof."
@@ -536,9 +522,7 @@ This is an entryway of some kind with exits in all directions.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Closet
-This is a small coat closet that has been converted to a kitchenette.  There
-are all manner of appliances here, most of which could use a good cleaning.
-You can exit to the west.
+This is a small coat closet that has been converted to a kitchenette.  There are all manner of appliances here, most of which could use a good cleaning. You can exit to the west.
    There is a sharp knife here.
    There is a small Japanese refrigerator here.
    There is a rather scruffy-looking pigeon here.
@@ -589,8 +573,7 @@ This is an entryway of some kind with exits in all directions.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here.
 
@@ -605,9 +588,7 @@ It is difficult to examine the tub from here. Perhaps you should climb into it.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathtub
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.  Even the soap and shampoo look dingy.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.  Even the soap and shampoo look dingy.
    There is a faucet here.
    There is a matted hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here.
@@ -637,9 +618,7 @@ You glance down to see what struck the umbrella just in time to see the object d
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathtub
-You are in an old-fashioned claw-footed bathtub.  The ground-in grime and
-ancient rust stains tell a sordid story.  You imagine all sorts of horrid
-things that might have gone on here.  Even the soap and shampoo look dingy.
+You are in an old-fashioned claw-footed bathtub.  The ground-in grime and ancient rust stains tell a sordid story.  You imagine all sorts of horrid things that might have gone on here.  Even the soap and shampoo look dingy.
    There is a faucet here.
    There is a matted hairball here.  It seems to have a life of its own.
    There is a rather scruffy-looking pigeon here.
@@ -667,8 +646,7 @@ This is a skeleton key made of sturdy brass. It looks pretty much like any other
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. There is a door to the east.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. There is a door to the east.
    There is a bathtub here, against the west wall.
    There is a rather scruffy-looking pigeon here.
 
@@ -686,8 +664,7 @@ This is an entryway of some kind with exits in all directions.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east and an
-open doorway to the south.
+The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
    There seems to be a shimmering curtain of some kind to the north.
    There is a rather scruffy-looking pigeon here.
 
@@ -698,8 +675,7 @@ open doorway to the south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Stairwell
-This is a large stairwell with steps leading down.
-There is a hallway to the west.
+This is a large stairwell with steps leading down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
  What now?  down
@@ -707,8 +683,7 @@ There is a hallway to the west.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Stairwell
-This is a large stairwell with steps leading up and down.
-There is a hallway to the west.
+This is a large stairwell with steps leading up and down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
  What now?  west
@@ -716,8 +691,7 @@ There is a hallway to the west.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here.
 
  What now?  north
@@ -725,10 +699,7 @@ There is an open doorway to the north.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-a nice fire crackling on the hearth, no one seems to be at home.
-There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -736,9 +707,7 @@ There are doorways to the east, west and south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. The sink leaks constantly.
-The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
    There is a glass here.
    There is a rather scruffy-looking pigeon here.
 
@@ -759,10 +728,7 @@ You hold the glass under the drip until it is full.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-a nice fire crackling on the hearth, no one seems to be at home.
-There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  west
@@ -770,9 +736,7 @@ There are doorways to the east, west and south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a dead flower here. ( on the plant )
    There is a dying plant here.
    There is a rather scruffy-looking pigeon here.
@@ -788,9 +752,7 @@ You pour the water on the rosebush.  Suddenly, the plant begins to shudder and s
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk.
-A window on the north wall seems permanently sealed, but there is an open
-door to the east.
+This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the north wall seems permanently sealed, but there is an open door to the east.
    There is a happy, thriving plant here.
    There is a fragrant flower here.
    There is a rather scruffy-looking pigeon here.
@@ -806,10 +768,7 @@ You are now carrying the fragrant flower.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-a nice fire crackling on the hearth, no one seems to be at home.
-There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -817,9 +776,7 @@ There are doorways to the east, west and south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that
-this place has seen better days. The sink leaks constantly.
-The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
    There is a rather scruffy-looking pigeon here.
 
  What now?  fill glass with water
@@ -833,10 +790,7 @@ You hold the glass under the drip until it is full.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably
-furnished.  Sun streams in the curtained windows, and although there is
-a nice fire crackling on the hearth, no one seems to be at home.
-There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  south
@@ -844,8 +798,7 @@ There are doorways to the east, west and south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Hallway
-The hallway is dimly lit, but you can make out a stairwell to the east.
-There is an open doorway to the north.
+The hallway is dimly lit, but you can make out a stairwell to the east. There is an open doorway to the north.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -853,8 +806,7 @@ There is an open doorway to the north.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Stairwell
-This is a large stairwell with steps leading up and down.
-There is a hallway to the west.
+This is a large stairwell with steps leading up and down. There is a hallway to the west.
    There is a rather scruffy-looking pigeon here.
 
  What now?  down
@@ -862,8 +814,7 @@ There is a hallway to the west.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lobby
-This is the lobby of Apley Court.  There is a large stairway leading up,
-a smaller one leading down, and a locked door to the south.
+This is the lobby of Apley Court.  There is a large stairway leading up, a smaller one leading down, and a locked door to the south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  down
@@ -871,8 +822,7 @@ a smaller one leading down, and a locked door to the south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Basement
-This is a dank, creepy basement.  There is a stairway leading up and a
-foreboding opening to the south.
+This is a dank, creepy basement.  There is a stairway leading up and a foreboding opening to the south.
    There is a rather scruffy-looking pigeon here.
 
 You stop dead in your tracks as you see an enormous silverfish crouched in the shadows of the basement.  It must be someone's experiment gone awry. It is the size of a large doberman with fangs to match.  It looks at you with distinct interest, the way you might view a nice medium-rare sirloin. I'd get out of here if I were you!
@@ -934,8 +884,7 @@ You are in a maze of steam tunnels.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Alcove
-You are in an alcove in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
+You are in an alcove in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here.
    There is a matted nest in one corner.
    There is a battered skeleton here.
    There is a rather scruffy-looking pigeon here.
@@ -969,8 +918,7 @@ Inside, you see the following:
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Alcove
-You are in an alcove in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
+You are in an alcove in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here.
    There is a matted nest in one corner.
    There is a battered skeleton here.
       There is a map here.
@@ -1050,8 +998,7 @@ You turn the light off.
 The elevator bumps and jerks you to level 2, and you step gratefully through the doors.
 
 Lobby
-You are in the lobby of Lehman Hall. There are exits to the north, south, and
-west, and there is an elevator button against the east wall.
+You are in the lobby of Lehman Hall. There are exits to the north, south, and west, and there is an elevator button against the east wall.
    There is a rather scruffy-looking pigeon here.
 
  What now?  south
@@ -1209,8 +1156,7 @@ There is a sharp CLICK, and something slides out of the dial at your feet!
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Dudley Garden
-This is a small, enclosed garden.  There is a wooden bench here
-and a broken sundial.  The exit is southeast.
+This is a small, enclosed garden.  There is a wooden bench here and a broken sundial.  The exit is southeast.
    There is an ID Card here.
 
   Illustrations:   scene
@@ -1313,8 +1259,7 @@ You are in the Science Center.  Classes must be in session, since the normally b
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Computer Room
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
  What now?  examine computer
@@ -1393,9 +1338,7 @@ Mike looks at the ID and then stares at you intently.  It's obvious that he susp
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What now?  east
@@ -1403,9 +1346,7 @@ There are exits to the east, west, and south.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Grill
-You are in a small grill area, crammed with people buying food.  It is
-difficult even to move in such tight quarters.
-The door is to the west (if you can get to it).
+You are in a small grill area, crammed with people buying food.  It is difficult even to move in such tight quarters. The door is to the west (if you can get to it).
    There is an ancient alumnus here, hogging the line.
 
  What now?  examine alumnus
@@ -1474,9 +1415,7 @@ Cynthia Hanson enters the room and says hello.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What now?  examine statue
@@ -1540,9 +1479,7 @@ I don't understand the word 'art' as a noun.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Junior Common Room
-You are in a spacious, sunny area filled with plants and clustered with chairs
-and tables.  Here and there, people are reading or napping in the sun.  There
-is an exit to the east.
+You are in a spacious, sunny area filled with plants and clustered with chairs and tables.  Here and there, people are reading or napping in the sun.  There is an exit to the east.
    Against the north wall is a fine old grand piano.
 
  What now?  examine piano
@@ -1634,10 +1571,8 @@ Paul Hanson enters the room and nods to you.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Game Room
-You are in the game room.  There are a few people here, watching TV and
-relaxing.  You can exit to the east.
-   There is a librarian here, holding a pool cue and looking suspiciously at
-you.
+You are in the game room.  There are a few people here, watching TV and relaxing.  You can exit to the east.
+There is a librarian here, holding a pool cue and looking suspiciously at you.
 
  What now?  east
 [ Game Room                                            Score: 60  Moves: 179 ]
@@ -1863,10 +1798,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Library
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one senior (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one senior (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
@@ -1876,10 +1808,7 @@ library computer.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Library
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one senior (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one senior (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
@@ -1940,9 +1869,7 @@ You are in the lobby of Lehman Hall. There are exits to the north, south, and we
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
 
  What now?  touch statue
@@ -2091,8 +2018,7 @@ You are on the banks of the Charles River, which flows by to the north.  The riv
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Square
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
  What now?  down
@@ -2342,9 +2268,7 @@ To your south is the entrance to an odd-looking hotel. A young boy is furtively 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Corn Patch
-This is a small patch of corn that someone has tended lovingly.  There are
-no houses adjacent, so the gardener has taken the obvious precaution against
-marauding birds:
+This is a small patch of corn that someone has tended lovingly.  There are no houses adjacent, so the gardener has taken the obvious precaution against marauding birds:
    There is a tired-looking scarecrow here.
 
  What now?  examine scarecrow
@@ -2456,8 +2380,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Square
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
  What now?  west
@@ -2490,9 +2413,7 @@ You are in the lobby of Lehman Hall. There are exits to the north, south, and we
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Dining Hall
-You are in a large, busy dining hall. The tables are full of people eating
-and talking.  No one seems to notice you, so you explore the room carefully.
-There are exits to the east, west, and south.
+You are in a large, busy dining hall. The tables are full of people eating and talking.  No one seems to notice you, so you explore the room carefully. There are exits to the east, west, and south.
    There is a large wooden statue in one corner of the hall.
    There is a secret stairway here (behind the statue).
 
@@ -2556,9 +2477,7 @@ You hand the corn to one student, and he quickly prepares it. After toasting you
 The dinner conversation turns quickly to the Olympics, and the recent gold medal in swimming won by one of the residents.  Later, someone tells you about Damon Paine, who dropped by for Thanksgiving dinner and stayed for twelve years.  You promise to leave right after the meal, which seems to make everyone happier, and one by one they drift away, leaving you alone amid the dirty dishes and debris.
 
 Dining Room
-You see a sign through an open window informing you that you are in the
-"CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the
-moment, there is a table piled high with the remains of a recent meal.
+You see a sign through an open window informing you that you are in the "CENTER FOR HIGH-ENERGY METAPHYSICS."  Although the room is empty at the moment, there is a table piled high with the remains of a recent meal.
    There is a swimmer's nose plug here.
    There is a tassel here.
 
@@ -2697,10 +2616,7 @@ You are floating in the Charles River.  The current is slow here, and though the
  Really now. How can you enjoy the game with SOUND OFF?!
 
 River Bank
-You are on the banks of the Charles River, which flows by to the north.  The
-river continues on to the west, while off to the east you can see Harvard
-Square.  The roofs of Harvard Business School are visible across the river.
-Peabody Terrace lies behind a fence to your south.
+You are on the banks of the Charles River, which flows by to the north.  The river continues on to the west, while off to the east you can see Harvard Square.  The roofs of Harvard Business School are visible across the river. Peabody Terrace lies behind a fence to your south.
    There is a rechargeable flashlight here. (Providing light)
    There is a small brown bottle here.
    There is a brass key here.
@@ -2739,9 +2655,7 @@ You find yourself in a large Botanic Gardens.  There is a profusion of plants an
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Flower Beds
-You are in the midst of a large flower garden. There are paths winding through
-the various beds of roses and chrysanthemums, and you see several large bats
-swooping above a nearby hedge maze.
+You are in the midst of a large flower garden. There are paths winding through the various beds of roses and chrysanthemums, and you see several large bats swooping above a nearby hedge maze.
    There is a big-horn ram here, grazing on the flowers.
 
  What now?  enter maze
@@ -3323,8 +3237,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Square
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
  What now?  west
@@ -3355,8 +3268,7 @@ You are in the Science Center.  Classes must be in session, since the normally b
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Computer Room
-This room is filled with computer terminals, and with bleary-eyed students
-discovering the joys of unspecified object modules.
+This room is filled with computer terminals, and with bleary-eyed students discovering the joys of unspecified object modules.
    There is a MacAPPLE computer here.
 
  What now?  insert mouse
@@ -3519,8 +3431,7 @@ This is a crowded subway platform.  There are hundreds of people here, milling a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Square
-You are in the middle of Harvard Square, surrounded by crowds of people.
-Harvard Yard lies to your west, and there is a subway entrance leading down.
+You are in the middle of Harvard Square, surrounded by crowds of people. Harvard Yard lies to your west, and there is a subway entrance leading down.
    Brother Blue is here, telling his stories.
 
  What now?  west
@@ -4041,10 +3952,7 @@ You are on the top floor of Lehman Hall. There are doors to the east and west, a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Library
-Sshhh!!  You are in the library.  There are books and magazines everywhere.
-There are several students here, reading and studying, and one senior (who
-looks a bit like you) is playing some sort of a Harvard adventure game on the
-library computer.
+Sshhh!!  You are in the library.  There are books and magazines everywhere. There are several students here, reading and studying, and one senior (who looks a bit like you) is playing some sort of a Harvard adventure game on the library computer.
    There is a computer here.
    There is a small green book here.
    There is a large red book here.
@@ -4206,9 +4114,7 @@ You are standing on a busy residential corner.  The traffic roars by, creating a
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Room 404
-This room is in total disarray.  The wiring hasn't been completed, the windows
-aren't fully installed, only two walls are plastered, and the carpeting is
-still in rolls.
+This room is in total disarray.  The wiring hasn't been completed, the windows aren't fully installed, only two walls are plastered, and the carpeting is still in rolls.
    There is a busy workman here, laying carpet.
 
  What now?  examine workman
@@ -4262,8 +4168,7 @@ Suddenly you sit upright as you remember something else!  This is graduation day
 You shower in record time and pull on your clothes.  Your roommate has already left, wearing a rented cap and gown.  You look around for yours.
 
 Bedroom
-You are in a large carpeted bedroom lined with bookshelves.  There is a door
-to the east.
+You are in a large carpeted bedroom lined with bookshelves.  There is a door to the east.
    There is a tassel here.
    There is a dirty mortarboard here.
    There is a black gown here.

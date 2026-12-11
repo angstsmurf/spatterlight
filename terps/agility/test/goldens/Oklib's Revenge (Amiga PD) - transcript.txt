@@ -154,10 +154,7 @@ This is the east end of a corridor and has four rooms leading off it - one doorw
 
 > s
 [ Small Bedroom                                          Score: 6  Moves: 25 ]
-This relatively tiny room must belong to a child - a large child, probably the
-son of the Chief Giant. Posters of barbarian heroes decorate the walls apart
-from a gap around the north doorway. There is a wardrobe in one corner of the
-room next to the bed and on the other side of the bed is a chair.
+This relatively tiny room must belong to a child - a large child, probably the son of the Chief Giant. Posters of barbarian heroes decorate the walls apart from a gap around the north doorway. There is a wardrobe in one corner of the room next to the bed and on the other side of the bed is a chair.
    A doberman dog, which is chained to the bed, is snarling at you.
 
 > throw blanket over dog
@@ -183,8 +180,7 @@ The book is a small volume bound in purple leather, about 6" square. There's wri
 
 > exam cloak
 [ Small Bedroom                                         Score: 10  Moves: 31 ]
-The cloak is made of a coarse, dark green fabric. It has a pocket on one side
-and a hood attached to the back of the neck.
+The cloak is made of a coarse, dark green fabric. It has a pocket on one side and a hood attached to the back of the neck.
       You can see a small pocket (in the cloak)
 
 > exam pocket
@@ -206,17 +202,12 @@ You put on the cloak.
 
 > n
 [ Corridor                                              Score: 10  Moves: 36 ]
-This is the east end of a corridor and has four rooms leading off it - one
-doorway leads to the north, another south, a third east while a fourth exit is
-to the northeast. The stairs down will return you to the throne room and the
-corridor continues west.
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
    By your side is a large, friendly doberman.
 
 > e
 [ Lady's Bedroom                                        Score: 10  Moves: 37 ]
-This small room is tastefully decorated in shades of pink from the bright pink
-quilt on the bed to the darker pink carpet and the luminous pink mat on the
-small bedside table. You can leave west.
+This small room is tastefully decorated in shades of pink from the bright pink quilt on the bed to the darker pink carpet and the luminous pink mat on the small bedside table. You can leave west.
    At the side of the bed is a small table.
    By your side is a large, friendly doberman.
 
@@ -232,9 +223,7 @@ Inside, you see the following:
 
 > look
 [ Lady's Bedroom                                        Score: 10  Moves: 40 ]
-This small room is tastefully decorated in shades of pink from the bright pink
-quilt on the bed to the darker pink carpet and the luminous pink mat on the
-small bedside table. You can leave west.
+This small room is tastefully decorated in shades of pink from the bright pink quilt on the bed to the darker pink carpet and the luminous pink mat on the small bedside table. You can leave west.
    At the side of the bed is a small table.
       There's a large key here. (in the drawer)
    By your side is a large, friendly doberman.
@@ -245,29 +234,17 @@ You pick up the large key.
 
 > w
 [ Corridor                                              Score: 10  Moves: 42 ]
-This is the east end of a corridor and has four rooms leading off it - one
-doorway leads to the north, another south, a third east while a fourth exit is
-to the northeast. The stairs down will return you to the throne room and the
-corridor continues west.
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
    By your side is a large, friendly doberman.
 
 > d
 [ Throne Room                                           Score: 10  Moves: 43 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > e
 [ Dining Room                                           Score: 10  Moves: 44 ]
-Giants must enjoy their meals! No expense has been spared to make this room an
-ideal place to eat. The long wooden table has a beautiful polish on it,
-reflecting the light from the torches which burn gently on the wall, and the
-chairs are delicately carved. Faint smells of cooking come from the north.
+Giants must enjoy their meals! No expense has been spared to make this room an ideal place to eat. The long wooden table has a beautiful polish on it, reflecting the light from the torches which burn gently on the wall, and the chairs are delicately carved. Faint smells of cooking come from the north.
    By your side is a large, friendly doberman.
 
 > get torch
@@ -276,21 +253,12 @@ You reach up and take a torch from the wall.
 
 > w
 [ Throne Room                                           Score: 10  Moves: 46 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > s
 [ Entrance Hall                                         Score: 10  Moves: 47 ]
-This is the entrance hall of the building. The main doorway is to the south
-and rooms lead north and east while a flight of stone stairs leads down to the
-west. In the northwest corner is a gigantic suit of armour. When you look
-through the south doorway, you can see the sleeping giant.
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
    By your side is a large, friendly doberman.
 
 > s
@@ -299,41 +267,27 @@ You hold your breath and, trying once more not to wake him, step over the giant 
 
 The dog leaps across the giant's body and lands beside you.
 
-The building in front of you looks fairly normal apart from the doorway which
-looks out of proportion, being at least half as tall again as one would expect.
-The roof is made of thatch and there are a few small windows though they are
-all too high off the ground for you to reach. Lying by the doorway (which is
-to the north) is the most enormous giant you have ever seen. Luckily for you he
-is fast asleep. A path leads back into the forest to the south.
+The building in front of you looks fairly normal apart from the doorway which looks out of proportion, being at least half as tall again as one would expect. The roof is made of thatch and there are a few small windows though they are all too high off the ground for you to reach. Lying by the doorway (which is to the north) is the most enormous giant you have ever seen. Luckily for you he is fast asleep. A path leads back into the forest to the south.
    By your side is a large, friendly doberman.
 
 > s
 [ Middle of Forest                                      Score: 10  Moves: 49 ]
-This is the centre of the forest where various paths meet up. Taking into
-account the tortuous route that you have taken through the forest and the fact
-that very little light comes through the leaf canopy, it isn't surprising that
-you are completely disorientated and have no idea where each path will lead.
+This is the centre of the forest where various paths meet up. Taking into account the tortuous route that you have taken through the forest and the fact that very little light comes through the leaf canopy, it isn't surprising that you are completely disorientated and have no idea where each path will lead.
    By your side is a large, friendly doberman.
 
 > s
 [ Crossroads                                            Score: 10  Moves: 50 ]
-You are standing at a crossroads in the middle of who-knows-where. A rickety
-signpost stands here and there's a dark forest to the north. A path leads west
-towards a small hill and east into a misty meadow. To the south you can hear
-the sound of the sea.
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
    By your side is a large, friendly doberman.
 
 > e
 [ Path                                                  Score: 10  Moves: 51 ]
-You are walking along a path through a misty meadow. Tendrils of mist creep up
-around your ankles from the damp grass. To the east you can see the shore of a
-lake.
+You are walking along a path through a misty meadow. Tendrils of mist creep up around your ankles from the damp grass. To the east you can see the shore of a lake.
    By your side is a large, friendly doberman.
 
 > e
 [ Lake Shore                                            Score: 10  Moves: 52 ]
-The path ends here at the gently-lapping waters of a small lake. Across the
-lake you can see an island on which is a small, wooden building.
+The path ends here at the gently-lapping waters of a small lake. Across the lake you can see an island on which is a small, wooden building.
    A small sign leans crookedly near the water's edge.
    Someone has left a sledgehammer here. ( lying by the sign )
    By your side is a large, friendly doberman.
@@ -368,26 +322,17 @@ Three of them seem to have faint carvings on their surfaces.  The first is a car
 
 > w
 [ Path                                                  Score: 10  Moves: 58 ]
-You are walking along a path through a misty meadow. Tendrils of mist creep up
-around your ankles from the damp grass. To the east you can see the shore of a
-lake.
+You are walking along a path through a misty meadow. Tendrils of mist creep up around your ankles from the damp grass. To the east you can see the shore of a lake.
    By your side is a large, friendly doberman.
 
 > w
 [ Crossroads                                            Score: 10  Moves: 59 ]
-You are standing at a crossroads in the middle of who-knows-where. A rickety
-signpost stands here and there's a dark forest to the north. A path leads west
-towards a small hill and east into a misty meadow. To the south you can hear
-the sound of the sea.
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
    By your side is a large, friendly doberman.
 
 > s
 [ Cliff Top                                             Score: 10  Moves: 60 ]
-You are standing on top of a high cliff. At the base of the cliff, the sea
-rages and waves crash against the jagged rocks far below. Seagulls cry as they
-wheel in the air above you and a cold wind blows off the sea, bringing the tang
-of salt to your lips. A young birch tree is growing at the edge of the cliff
-despite the fierce sea winds which threaten to uproot it.
+You are standing on top of a high cliff. At the base of the cliff, the sea rages and waves crash against the jagged rocks far below. Seagulls cry as they wheel in the air above you and a cold wind blows off the sea, bringing the tang of salt to your lips. A young birch tree is growing at the edge of the cliff despite the fierce sea winds which threaten to uproot it.
    A sturdy plank lies here. ( against the tree )
    By your side is a large, friendly doberman.
 
@@ -407,8 +352,7 @@ Using your best boy scout knot, you tie the rope to the branch of the tree and g
 [ Foot of Cliff                                         Score: 12  Moves: 64 ]
 The dog whines as he sees that you are leaving him behind. You give him a final pat and say, "See you soon, boy." Then, taking a firm grip on the rope, you start to slide down it. You're about half-way down when you hear an ominous creaking. Looking up, you see the branch is bending quite considerably. You try to speed up and have almost reached the bottom of the rope when there's an almighty "crack!" and the branch breaks away. You fall to the bottom of the cliff and the rope and branch land beside you.
 
-You're standing at the foot of a steep cliff. A beach leads east and west into
-the distance.
+You're standing at the foot of a steep cliff. A beach leads east and west into the distance.
    There's a broken branch lying here. A rope is tied to it.
 
 > untie rope
@@ -433,8 +377,7 @@ You appear to have reached the eastern limit of the beach. Sand and small shells
 
 > w
 [ Foot of Cliff                                         Score: 12  Moves: 70 ]
-You're standing at the foot of a steep cliff. A beach leads east and west into
-the distance.
+You're standing at the foot of a steep cliff. A beach leads east and west into the distance.
    There's a long branch lying here.
 
 > w
@@ -451,8 +394,7 @@ You pick up the teeny-weeny rock.
 
 > e
 [ Foot of Cliff                                         Score: 12  Moves: 74 ]
-You're standing at the foot of a steep cliff. A beach leads east and west into
-the distance.
+You're standing at the foot of a steep cliff. A beach leads east and west into the distance.
    There's a long branch lying here.
 
 > get branch
@@ -465,11 +407,7 @@ You appear to have reached the eastern limit of the beach. Sand and small shells
 
 > n
 [ Small Cave                                            Score: 12  Moves: 77 ]
-This small cave smells of seaweed which is hardly surprising as the walls and
-ceiling are festooned in the stuff. The whole cave feels very damp and you
-realise that it was probably hollowed out ages ago by the sea and would fill
-with water at high tide. A small hole is in the floor and conveniently next to
-it is a small stalagmite.
+This small cave smells of seaweed which is hardly surprising as the walls and ceiling are festooned in the stuff. The whole cave feels very damp and you realise that it was probably hollowed out ages ago by the sea and would fill with water at high tide. A small hole is in the floor and conveniently next to it is a small stalagmite.
    The rope is tied to the stalagmite and dangles into the hole in the floor.
 
 > climb rope
@@ -478,9 +416,7 @@ Well, the stalagmite looks a lot stronger than the branch so you assume you'll b
 
 It's very wet underfoot here ... I wonder when high tide is?
 
-Apart from the rope hanging down from the small hole in the ceiling (which is
-out of reach unless you've got any bright ideas), the only exit from this small
-cave leads north into darkness.
+Apart from the rope hanging down from the small hole in the ceiling (which is out of reach unless you've got any bright ideas), the only exit from this small cave leads north into darkness.
    The end of the rope is dangling through the hole in the cave ceiling.
 
 > n
@@ -511,9 +447,7 @@ You run your hand over the wall. It definitely feels warm and you notice that wh
 [ Warm Cave                                             Score: 16  Moves: 85 ]
 You swing the sledgehammer a few times experimentally, then lunge at the wall. It takes quite a time, making you hot and sweaty, but eventually you manage to bash a hole through into the room next door. A cloud of steam and hot air leaks through the gap, causing you to cough and choke.
 
-The tunnel ends here in a roomy cave. The exit is cut into the north wall.
-It's quite warm in here, in fact the west wall feels especially hot to the
-touch.
+The tunnel ends here in a roomy cave. The exit is cut into the north wall. It's quite warm in here, in fact the west wall feels especially hot to the touch.
    A hole has been bashed through the west wall.
 
 > drop hammer
@@ -522,12 +456,7 @@ You drop the hammer.
 
 > w
 [ Dragon's Lair                                         Score: 16  Moves: 87 ]
-Now you can see the reason why this section of the caves is so warm. Sitting in
-the middle of the room is a huge green dragon, belching clouds of steam and
-small jets of fire. A few bits and pieces of treasure lie on the floor - a
-goblet, a carved figurine, a small helmet and other similar objects. The hole
-you bashed in the wall is to your east while a dragon-shaped crawl leads to the
-west.
+Now you can see the reason why this section of the caves is so warm. Sitting in the middle of the room is a huge green dragon, belching clouds of steam and small jets of fire. A few bits and pieces of treasure lie on the floor - a goblet, a carved figurine, a small helmet and other similar objects. The hole you bashed in the wall is to your east while a dragon-shaped crawl leads to the west.
    An enormous dragon stares at you, unblinking.
 
 > wait
@@ -549,12 +478,7 @@ He holds out a huge clawed foot, and cocks his head on one side, expectantly.
 g
 
 [ Dragon's Lair                                         Score: 19  Moves: 88 ]
-Now you can see the reason why this section of the caves is so warm. Sitting in
-the middle of the room is a huge green dragon, belching clouds of steam and
-small jets of fire. A few bits and pieces of treasure lie on the floor - a
-goblet, a carved figurine, a small helmet and other similar objects. The hole
-you bashed in the wall is to your east while a dragon-shaped crawl leads to the
-west.
+Now you can see the reason why this section of the caves is so warm. Sitting in the middle of the room is a huge green dragon, belching clouds of steam and small jets of fire. A few bits and pieces of treasure lie on the floor - a goblet, a carved figurine, a small helmet and other similar objects. The hole you bashed in the wall is to your east while a dragon-shaped crawl leads to the west.
    An enormous dragon stares at you, unblinking.
 
 > give branch to dragon
@@ -589,9 +513,7 @@ You pick up the brown marble.
 
 > e
 [ Warm Cave                                             Score: 21  Moves: 92 ]
-The tunnel ends here in a roomy cave. The exit is cut into the north wall.
-It's quite warm in here, in fact the west wall feels especially hot to the
-touch.
+The tunnel ends here in a roomy cave. The exit is cut into the north wall. It's quite warm in here, in fact the west wall feels especially hot to the touch.
    Someone has left a sledgehammer here.
    A hole has been bashed through the west wall.
 
@@ -811,9 +733,7 @@ You drop the key.
 
 > w
 [ Underground Room                                     Score: 27  Moves: 134 ]
-This small room has been cut into the rock and the air in here is damp from the
-river outside to the east. A series of roughly-hewn rock steps leads upwards to
-the north.
+This small room has been cut into the rock and the air in here is damp from the river outside to the east. A series of roughly-hewn rock steps leads upwards to the north.
    There's a hessian sack thrown in one corner of the room.
 
 > exam sack
@@ -848,11 +768,7 @@ You are standing at a crossroads in the middle of who-knows-where. A rickety sig
 
 > s
 [ Cliff Top                                            Score: 31  Moves: 142 ]
-You are standing on top of a high cliff. At the base of the cliff, the sea
-rages and waves crash against the jagged rocks far below. Seagulls cry as they
-wheel in the air above you and a cold wind blows off the sea, bringing the tang
-of salt to your lips. A young birch tree is growing at the edge of the cliff
-despite the fierce sea winds which threaten to uproot it.
+You are standing on top of a high cliff. At the base of the cliff, the sea rages and waves crash against the jagged rocks far below. Seagulls cry as they wheel in the air above you and a cold wind blows off the sea, bringing the tang of salt to your lips. A young birch tree is growing at the edge of the cliff despite the fierce sea winds which threaten to uproot it.
    One branch of the tree has been badly damaged.
    A sturdy plank lies here. ( against the tree )
    By your side is a large, friendly doberman.
@@ -863,26 +779,17 @@ The dog whirls round at the sound of your footsteps and you'd swear you see him 
 
 > n
 [ Crossroads                                           Score: 31  Moves: 144 ]
-You are standing at a crossroads in the middle of who-knows-where. A rickety
-signpost stands here and there's a dark forest to the north. A path leads west
-towards a small hill and east into a misty meadow. To the south you can hear
-the sound of the sea.
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
    By your side is a large, friendly doberman.
 
 > w
 [ Side of a Small Hill                                 Score: 31  Moves: 145 ]
-You are plodding along a hillside path which winds up the hill towards a castle
-to the west or down to the crossroads to the east.
+You are plodding along a hillside path which winds up the hill towards a castle to the west or down to the crossroads to the east.
    By your side is a large, friendly doberman.
 
 > w
 [ Outside a Castle                                     Score: 31  Moves: 146 ]
-On top of the hill is a large, stone castle, heavily-fortified against
-intruders. Four turrets with narrow windows reach into the sky at each corner;
-the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
-armed with bows and arrows look down nervously from the battlements. The
-entrance to the castle lies over a drawbridge to the northwest and a path
-leads along the moat to the north and south.
+On top of the hill is a large, stone castle, heavily-fortified against intruders. Four turrets with narrow windows reach into the sky at each corner; the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers armed with bows and arrows look down nervously from the battlements. The entrance to the castle lies over a drawbridge to the northwest and a path leads along the moat to the north and south.
    The drawbridge of the castle is raised.
    By your side is a large, friendly doberman.
 
@@ -905,10 +812,7 @@ The flag is triangular in shape. The background fabric is a rich blue and appliq
 
 > s
 [ Rear of Castle                                       Score: 31  Moves: 149 ]
-You are standing by the moat at the rear of the castle. A path leads north and
-south back to the front of the castle and the wall of the castle is about 20
-feet from where you're standing ... across the moat! High turrets reach into
-the sky at each corner of the building.
+You are standing by the moat at the rear of the castle. A path leads north and south back to the front of the castle and the wall of the castle is about 20 feet from where you're standing ... across the moat! High turrets reach into the sky at each corner of the building.
    By your side is a large, friendly doberman.
 
 > wait
@@ -931,10 +835,7 @@ You drop the torch. Oops! It went out!
 [ In the Moat                                          Score: 36  Moves: 154 ]
 You have a quick look at the moat. The water is rather dirty but you can't see anything moving about in it. Taking a deep breath, you jump from the path, landing with a faint "splosh" in the moat. Using a gentle dog-paddle, you swim across to the grille.
 
-You're swimming in the moat, close to the grille. As you reflect on the effect
-this disgusting water is having on your clothes, not to mention your health,
-you think that Sergeant Oklib has a lot to answer for. You also hope you get
-the chance to tell him how you feel about what he's done to you.
+You're swimming in the moat, close to the grille. As you reflect on the effect this disgusting water is having on your clothes, not to mention your health, you think that Sergeant Oklib has a lot to answer for. You also hope you get the chance to tell him how you feel about what he's done to you.
    There's a small, carved box here. ( bobbing in the water )
    The doberman is doing the 'dog paddle' next to you.
 
@@ -966,10 +867,7 @@ Okay.
 [ Rear of Castle                                       Score: 34  Moves: 161 ]
 You clamber out of the moat onto the path. With a grimace you look down at your filthy, sodden clothing. It may not have been the height of fashion before but now ... yuk! Luckily the sun is fairly warm so, muttering various curses against Oklib, you strip off, wring out your clothes as best you can and settle down by the moat (hoping no-one passes) until your clothing has dried. After a few hours, you don your clothing again, feeling presentable enough to continue on your quest.
 
-You are standing by the moat at the rear of the castle. A path leads north and
-south back to the front of the castle and the wall of the castle is about 20
-feet from where you're standing ... across the moat! High turrets reach into
-the sky at each corner of the building.
+You are standing by the moat at the rear of the castle. A path leads north and south back to the front of the castle and the wall of the castle is about 20 feet from where you're standing ... across the moat! High turrets reach into the sky at each corner of the building.
    There is a pair of heavy boots here.
    There's a torch lying here. It isn't alight.
    By your side is a large, friendly doberman.
@@ -996,66 +894,44 @@ The depression is round and incised into the front of the box.
 
 > put ring in depression
 [ Rear of Castle                                       Score: 35  Moves: 167 ]
-You fit the ring into the depression in the front of the box. It fits and you
-give it a slight push and a twist. The lid of the box flies open!
-The box is small and made from a dark brown wood. Its surface is intricately
-carved with a pastoral scene featuring dancing fauns and nymphs. It has a round
-depression on the front where you'd expect the lock to be.
+You fit the ring into the depression in the front of the box. It fits and you give it a slight push and a twist. The lid of the box flies open! The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
       There's a small blue marble rolling around. (in the box)
       There's a small red marble rolling about here. (in the box)
       There's a small black marble rolling about here. (in the box)
 
 > s
 [ Outside a Castle                                     Score: 35  Moves: 168 ]
-On top of the hill is a large, stone castle, heavily-fortified against
-intruders. Four turrets with narrow windows reach into the sky at each corner;
-the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers
-armed with bows and arrows look down nervously from the battlements. The
-entrance to the castle lies over a drawbridge to the northwest and a path
-leads along the moat to the north and south.
+On top of the hill is a large, stone castle, heavily-fortified against intruders. Four turrets with narrow windows reach into the sky at each corner; the right-hand front turret has a blue flag fluttering in the breeze.  Soldiers armed with bows and arrows look down nervously from the battlements. The entrance to the castle lies over a drawbridge to the northwest and a path leads along the moat to the north and south.
    The drawbridge of the castle is raised.
    By your side is a large, friendly doberman.
 
 > e
 [ Side of a Small Hill                                 Score: 35  Moves: 169 ]
-You are plodding along a hillside path which winds up the hill towards a castle
-to the west or down to the crossroads to the east.
+You are plodding along a hillside path which winds up the hill towards a castle to the west or down to the crossroads to the east.
    By your side is a large, friendly doberman.
 
 > e
 [ Crossroads                                           Score: 35  Moves: 170 ]
-You are standing at a crossroads in the middle of who-knows-where. A rickety
-signpost stands here and there's a dark forest to the north. A path leads west
-towards a small hill and east into a misty meadow. To the south you can hear
-the sound of the sea.
+You are standing at a crossroads in the middle of who-knows-where. A rickety signpost stands here and there's a dark forest to the north. A path leads west towards a small hill and east into a misty meadow. To the south you can hear the sound of the sea.
    By your side is a large, friendly doberman.
 
 > n
 [ Dark Forest                                          Score: 35  Moves: 171 ]
-You are walking through a dark and gloomy forest. A path of beaten earth leads
-south to the crossroads or north, deeper into the forest, past a huge oak tree.
+You are walking through a dark and gloomy forest. A path of beaten earth leads south to the crossroads or north, deeper into the forest, past a huge oak tree.
    By your side is a large, friendly doberman.
 
 > n
 [ Middle of Forest                                     Score: 35  Moves: 172 ]
 As you walk deeper into the forest, the trees crowd around the path which twists and turns until you are completely confused about which way you are facing. Finally, pushing your way between two bushes that are encroaching on the path, you arrive at the middle of the forest.
 
-This is the centre of the forest where various paths meet up. Taking into
-account the tortuous route that you have taken through the forest and the fact
-that very little light comes through the leaf canopy, it isn't surprising that
-you are completely disorientated and have no idea where each path will lead.
+This is the centre of the forest where various paths meet up. Taking into account the tortuous route that you have taken through the forest and the fact that very little light comes through the leaf canopy, it isn't surprising that you are completely disorientated and have no idea where each path will lead.
    By your side is a large, friendly doberman.
 
 > nw
 [ Outside a Building                                   Score: 35  Moves: 173 ]
 Eeny, meeny, miney ... mo! Decisively, you take a small path that leads off in a direction you believe to be northwest. Thorns tug at your clothes as you follow a winding path which (finally) emerges from the forest in front of a long, stone building.
 
-The building in front of you looks fairly normal apart from the doorway which
-looks out of proportion, being at least half as tall again as one would expect.
-The roof is made of thatch and there are a few small windows though they are
-all too high off the ground for you to reach. Lying by the doorway (which is
-to the north) is the most enormous giant you have ever seen. Luckily for you he
-is fast asleep. A path leads back into the forest to the south.
+The building in front of you looks fairly normal apart from the doorway which looks out of proportion, being at least half as tall again as one would expect. The roof is made of thatch and there are a few small windows though they are all too high off the ground for you to reach. Lying by the doorway (which is to the north) is the most enormous giant you have ever seen. Luckily for you he is fast asleep. A path leads back into the forest to the south.
    By your side is a large, friendly doberman.
 
 > n
@@ -1064,27 +940,17 @@ Whoops! As you climb across the giant's body, your left foot just clips his ear.
 
 The dog growls slightly at the giant, then leaps him once again, landing beside you in the hallway.
 
-This is the entrance hall of the building. The main doorway is to the south
-and rooms lead north and east while a flight of stone stairs leads down to the
-west. In the northwest corner is a gigantic suit of armour. When you look
-through the south doorway, you can see the sleeping giant.
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
    By your side is a large, friendly doberman.
 
 > e
 [ Guard Room                                           Score: 35  Moves: 175 ]
-This small room is the sleeping quarters of a guard - presumably the giant who
-is "guarding" the entrance. A long, solid bed lies along the north wall and a
-heavy wooden chest is at the foot of the bed. The entrance hall is to your west
-and a short flight of stone steps leads up to the east. At the top of the steps
-you can see daylight.
+This small room is the sleeping quarters of a guard - presumably the giant who is "guarding" the entrance. A long, solid bed lies along the north wall and a heavy wooden chest is at the foot of the bed. The entrance hall is to your west and a short flight of stone steps leads up to the east. At the top of the steps you can see daylight.
    By your side is a large, friendly doberman.
 
 > e
 [ Watchtower                                           Score: 35  Moves: 176 ]
-This is the top of a brick-walled watchtower which gives a good view of the
-surrounding countryside. As you pivot and look in all directions, you can see a
-lake with an island on which is a small wooden structure, a castle and the
-crossroads where you started. Far in the distance you can see the sea.
+This is the top of a brick-walled watchtower which gives a good view of the surrounding countryside. As you pivot and look in all directions, you can see a lake with an island on which is a small wooden structure, a castle and the crossroads where you started. Far in the distance you can see the sea.
    By your side is a large, friendly doberman.
 
 > exam wall
@@ -1095,10 +961,7 @@ You look closely at the walls and see that one of the walls has very rough brick
 [ Watchtower                                           Score: 37  Moves: 178 ]
 You scrape at the mortar around the brick. Seeing what you're doing, the dog joins in. His strong claws gouge into the mortar and soon the brick comes away. Putting it on the ground, you admire the hole you have made in the wall.
 
-This is the top of a brick-walled watchtower which gives a good view of the
-surrounding countryside. As you pivot and look in all directions, you can see a
-lake with an island on which is a small wooden structure, a castle and the
-crossroads where you started. Far in the distance you can see the sea.
+This is the top of a brick-walled watchtower which gives a good view of the surrounding countryside. As you pivot and look in all directions, you can see a lake with an island on which is a small wooden structure, a castle and the crossroads where you started. Far in the distance you can see the sea.
    One of the walls has a hole in it.
       There's a small box here (in the hole)
    Some vandal has dropped a brick here.
@@ -1114,8 +977,7 @@ The box is small and made of a light-coloured wood. There's a small clasp on the
 
 > open it
 [ Watchtower                                           Score: 37  Moves: 181 ]
-The box is small and made of a light-coloured wood. There's a small clasp on
-the front for opening and closing it.
+The box is small and made of a light-coloured wood. There's a small clasp on the front for opening and closing it.
       You can see a sheet of paper (in the box)
       There's a small purple marble rolling about here. (in the box)
 
@@ -1141,30 +1003,17 @@ You drop the box.
 
 > w
 [ Guard Room                                           Score: 38  Moves: 187 ]
-This small room is the sleeping quarters of a guard - presumably the giant who
-is "guarding" the entrance. A long, solid bed lies along the north wall and a
-heavy wooden chest is at the foot of the bed. The entrance hall is to your west
-and a short flight of stone steps leads up to the east. At the top of the steps
-you can see daylight.
+This small room is the sleeping quarters of a guard - presumably the giant who is "guarding" the entrance. A long, solid bed lies along the north wall and a heavy wooden chest is at the foot of the bed. The entrance hall is to your west and a short flight of stone steps leads up to the east. At the top of the steps you can see daylight.
    By your side is a large, friendly doberman.
 
 > w
 [ Entrance Hall                                        Score: 38  Moves: 188 ]
-This is the entrance hall of the building. The main doorway is to the south
-and rooms lead north and east while a flight of stone stairs leads down to the
-west. In the northwest corner is a gigantic suit of armour. When you look
-through the south doorway, you can see the sleeping giant.
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
    By your side is a large, friendly doberman.
 
 > n
 [ Throne Room                                          Score: 38  Moves: 189 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > wear hood
@@ -1177,11 +1026,7 @@ Sitting behind the desk in the middle of this study is a burly giant. He appears
 
 As you enter the room, the giant looks up and glances quickly at you. Giving what probably passes as a smile from a giant he says, "Hello, son. Come to see Dad, have you? I'm afraid you've caught me at a bad time." He waves his huge hand in the direction of the papers. "I won't be long, son, but remember, don't touch anything."
 
-This room is decorated in shades of brown. All the furniture is made of
-mahogany and a warm glow is cast over the room by the embers of a fire which is
-smouldering in the middle of the floor in a stone hearth, the smoke from it
-escaping through a chimney above. Pride of place is given to a large desk which
-is strewn with papers. On the west wall is a large cupboard.
+This room is decorated in shades of brown. All the furniture is made of mahogany and a warm glow is cast over the room by the embers of a fire which is smouldering in the middle of the floor in a stone hearth, the smoke from it escaping through a chimney above. Pride of place is given to a large desk which is strewn with papers. On the west wall is a large cupboard.
    By your side is a large, friendly doberman.
    Sitting at a desk is a burly giant. He must be the Chief Giant.
 
@@ -1221,28 +1066,17 @@ You push the extinguished torch deep into the glowing embers of the fire. Faint 
 
 > e
 [ Throne Room                                          Score: 41  Moves: 198 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > u
 [ Corridor                                             Score: 41  Moves: 199 ]
-This is the east end of a corridor and has four rooms leading off it - one
-doorway leads to the north, another south, a third east while a fourth exit is
-to the northeast. The stairs down will return you to the throne room and the
-corridor continues west.
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
    By your side is a large, friendly doberman.
 
 > n
 [ Large Bedroom                                        Score: 41  Moves: 200 ]
-This richly-furnished room must belong to the Chief Giant. There is a large,
-carved four-poster bed against the north wall. At the side of the bed is a
-small table. The doorway is south.
+This richly-furnished room must belong to the Chief Giant. There is a large, carved four-poster bed against the north wall. At the side of the bed is a small table. The doorway is south.
    On the table is a small axe.
    By your side is a large, friendly doberman.
    Lying on the bed is the chief giant.
@@ -1261,43 +1095,27 @@ You don't see anything special.
 
 > s
 [ Corridor                                             Score: 41  Moves: 204 ]
-This is the east end of a corridor and has four rooms leading off it - one
-doorway leads to the north, another south, a third east while a fourth exit is
-to the northeast. The stairs down will return you to the throne room and the
-corridor continues west.
+This is the east end of a corridor and has four rooms leading off it - one doorway leads to the north, another south, a third east while a fourth exit is to the northeast. The stairs down will return you to the throne room and the corridor continues west.
    By your side is a large, friendly doberman.
 
 > d
 [ Throne Room                                          Score: 41  Moves: 205 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > s
 [ Entrance Hall                                        Score: 41  Moves: 206 ]
-This is the entrance hall of the building. The main doorway is to the south
-and rooms lead north and east while a flight of stone stairs leads down to the
-west. In the northwest corner is a gigantic suit of armour. When you look
-through the south doorway, you can see the sleeping giant.
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
    By your side is a large, friendly doberman.
 
 > w
 [ Dungeon Entrance                                     Score: 41  Moves: 207 ]
-This dim corridor is clearly the entrance to the giants' dungeon. The entrance
-hall is up some steps to the east and rooms lead off north, south and west. The
-air here is bitterly cold.
+This dim corridor is clearly the entrance to the giants' dungeon. The entrance hall is up some steps to the east and rooms lead off north, south and west. The air here is bitterly cold.
    By your side is a large, friendly doberman.
 
 > n
 [ Armoury                                              Score: 41  Moves: 208 ]
-You are standing in an armoury. Various bits and pieces of armour and weaponry
-litter the floor, all of them battered, dented and rusty. There are exits south
-and east.
+You are standing in an armoury. Various bits and pieces of armour and weaponry litter the floor, all of them battered, dented and rusty. There are exits south and east.
    A solid door blocks your way east.
    At its side is a small panel.
    By your side is a large, friendly doberman.
@@ -1340,10 +1158,7 @@ You drop the box.
 
 > e
 [ Secret Store                                         Score: 41  Moves: 218 ]
-This small room is little more than a cupboard and there is just enough room
-for you to turn around in it. Its walls, ceiling and floor are covered in metal
-panels, probably the same metal used to make the door which has slid back along
-the west wall.
+This small room is little more than a cupboard and there is just enough room for you to turn around in it. Its walls, ceiling and floor are covered in metal panels, probably the same metal used to make the door which has slid back along the west wall.
    A suit of armour stands here.
    By your side is a large, friendly doberman.
 
@@ -1357,54 +1172,34 @@ Okay.
 
 > w
 [ Armoury                                              Score: 41  Moves: 221 ]
-You are standing in an armoury. Various bits and pieces of armour and weaponry
-litter the floor, all of them battered, dented and rusty. There are exits south
-and east.
+You are standing in an armoury. Various bits and pieces of armour and weaponry litter the floor, all of them battered, dented and rusty. There are exits south and east.
    There's a small, carved box here.
    The eastern exit is now open.
    By your side is a large, friendly doberman.
 
 > s
 [ Dungeon Entrance                                     Score: 41  Moves: 222 ]
-This dim corridor is clearly the entrance to the giants' dungeon. The entrance
-hall is up some steps to the east and rooms lead off north, south and west. The
-air here is bitterly cold.
+This dim corridor is clearly the entrance to the giants' dungeon. The entrance hall is up some steps to the east and rooms lead off north, south and west. The air here is bitterly cold.
    By your side is a large, friendly doberman.
 
 > e
 [ Entrance Hall                                        Score: 41  Moves: 223 ]
-This is the entrance hall of the building. The main doorway is to the south
-and rooms lead north and east while a flight of stone stairs leads down to the
-west. In the northwest corner is a gigantic suit of armour. When you look
-through the south doorway, you can see the sleeping giant.
+This is the entrance hall of the building. The main doorway is to the south and rooms lead north and east while a flight of stone stairs leads down to the west. In the northwest corner is a gigantic suit of armour. When you look through the south doorway, you can see the sleeping giant.
    By your side is a large, friendly doberman.
 
 > n
 [ Throne Room                                          Score: 41  Moves: 224 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > e
 [ Dining Room                                          Score: 41  Moves: 225 ]
-Giants must enjoy their meals! No expense has been spared to make this room an
-ideal place to eat. The long wooden table has a beautiful polish on it,
-reflecting the light from the torches which burn gently on the wall, and the
-chairs are delicately carved. Faint smells of cooking come from the north.
+Giants must enjoy their meals! No expense has been spared to make this room an ideal place to eat. The long wooden table has a beautiful polish on it, reflecting the light from the torches which burn gently on the wall, and the chairs are delicately carved. Faint smells of cooking come from the north.
    By your side is a large, friendly doberman.
 
 > n
 [ Kitchen                                              Score: 41  Moves: 226 ]
-The kitchen is small but contains all the essential features you would expect -
-a large, stone fireplace with a blackened stew pot hanging over the fire, pots
-and pans arranged along one wall, bunches of herbs hanging from the ceiling and
-a scrubbed, wooden table with a pile of wood under it. There is a door in the
-east wall.
+The kitchen is small but contains all the essential features you would expect - a large, stone fireplace with a blackened stew pot hanging over the fire, pots and pans arranged along one wall, bunches of herbs hanging from the ceiling and a scrubbed, wooden table with a pile of wood under it. There is a door in the east wall.
    There's a large wooden table here.
    A small hourglass stands here. ( on the table )
    By your side is a large, friendly doberman.
@@ -1419,30 +1214,17 @@ The hourglass would hardly measure enough time to boil a very soft egg. A small 
 
 > s
 [ Dining Room                                          Score: 41  Moves: 229 ]
-Giants must enjoy their meals! No expense has been spared to make this room an
-ideal place to eat. The long wooden table has a beautiful polish on it,
-reflecting the light from the torches which burn gently on the wall, and the
-chairs are delicately carved. Faint smells of cooking come from the north.
+Giants must enjoy their meals! No expense has been spared to make this room an ideal place to eat. The long wooden table has a beautiful polish on it, reflecting the light from the torches which burn gently on the wall, and the chairs are delicately carved. Faint smells of cooking come from the north.
    By your side is a large, friendly doberman.
 
 > w
 [ Throne Room                                          Score: 41  Moves: 230 ]
-This large and impressive hall must be the most important room in the building.
-The walls are panelled with fine wood and the floor is made of large wooden
-blocks, arranged in a geometric pattern. Stairs lead up to the first floor of
-the building from one corner of the room. From the southern doorway a
-finely woven red carpet leads to the foot of a throne at the north end of the
-room and a brilliantly-coloured tapestry adorns the wall behind it. There are
-other rooms to the east and west.
+This large and impressive hall must be the most important room in the building. The walls are panelled with fine wood and the floor is made of large wooden blocks, arranged in a geometric pattern. Stairs lead up to the first floor of the building from one corner of the room. From the southern doorway a finely woven red carpet leads to the foot of a throne at the north end of the room and a brilliantly-coloured tapestry adorns the wall behind it. There are other rooms to the east and west.
    By your side is a large, friendly doberman.
 
 > w
 [ Study                                                Score: 41  Moves: 231 ]
-This room is decorated in shades of brown. All the furniture is made of
-mahogany and a warm glow is cast over the room by the embers of a fire which is
-smouldering in the middle of the floor in a stone hearth, the smoke from it
-escaping through a chimney above. Pride of place is given to a large desk which
-is strewn with papers. On the west wall is a large cupboard.
+This room is decorated in shades of brown. All the furniture is made of mahogany and a warm glow is cast over the room by the embers of a fire which is smouldering in the middle of the floor in a stone hearth, the smoke from it escaping through a chimney above. Pride of place is given to a large desk which is strewn with papers. On the west wall is a large cupboard.
    Against one wall is a mahogany desk.
    By your side is a large, friendly doberman.
 
@@ -1460,8 +1242,7 @@ The desk is very large and made of mahogany. It's covered with papers. At the ba
 
 > exam inkwell
 [ Study                                                Score: 41  Moves: 235 ]
-The inkwell is made of a dark metal. It's quite dry. You can feel some small
-indentations along its inside surface.
+The inkwell is made of a dark metal. It's quite dry. You can feel some small indentations along its inside surface.
       You can see a quill pen (in the inkwell)
 
 > get pen
@@ -1480,24 +1261,17 @@ As you replace the pen in the inkwell, you scrape the tip along the inside and d
 [ Top of Stairs                                        Score: 43  Moves: 239 ]
 As you step into the cupboard, you hear a shout from behind you. Turning, you see the Chief Giant silhouetted in the doorway into the hall. "Intruder!" he yells and rushes towards you. In your panic you wave your arms wildly and as you brush your hand along the wall you find a tiny recessed button. Pressing it, the door swings shut, just as the Chief's full weight slams into it. You hear the sound of huge fists being banged against the wood and a few curses, then silence ...
 
-You are standing in a small alcove at the top of a flight of stone steps
-leading downwards into darkness. The east wall of the alcove has a wooden door
-in it. The door is closed and the small amount of light which seeps through
-the gap under it provides the only illumination. On the wall is a tiny recessed
-button.
+You are standing in a small alcove at the top of a flight of stone steps leading downwards into darkness. The east wall of the alcove has a wooden door in it. The door is closed and the small amount of light which seeps through the gap under it provides the only illumination. On the wall is a tiny recessed button.
    By your side is a large, friendly doberman.
 
 > d
 [ Foot of Stairs                                       Score: 43  Moves: 240 ]
-From this dismal room you can see a larger room to the east and a passage
-going west into even deeper darkness. Narrow stairs lead up.
+From this dismal room you can see a larger room to the east and a passage going west into even deeper darkness. Narrow stairs lead up.
    By your side is a large, friendly doberman.
 
 > e
 [ Library                                              Score: 43  Moves: 241 ]
-This small, square room has been cut deep into the surrounding rock. Shelves
-have been chipped away from the walls and are lined with rows of books. A dark
-passage leads west.
+This small, square room has been cut deep into the surrounding rock. Shelves have been chipped away from the walls and are lined with rows of books. A dark passage leads west.
    A shelf runs along the east wall.
    There's a bottle of blue potion here. ( on the shelf )
    By your side is a large, friendly doberman.
@@ -1510,22 +1284,17 @@ You pick up the blue bottle.
 [ Foot of Stairs                                       Score: 43  Moves: 243 ]
 In the distance you can hear the Chief Giant shouting to his henchmen to bring him his mace - quickly!
 
-From this dismal room you can see a larger room to the east and a passage
-going west into even deeper darkness. Narrow stairs lead up.
+From this dismal room you can see a larger room to the east and a passage going west into even deeper darkness. Narrow stairs lead up.
    By your side is a large, friendly doberman.
 
 > w
 [ Passage                                              Score: 43  Moves: 244 ]
-The floor of this east/west passageway is pitted with pools of water,
-constantly filled by water dripping from the walls and ceiling. Green algal
-growths cover the walls.
+The floor of this east/west passageway is pitted with pools of water, constantly filled by water dripping from the walls and ceiling. Green algal growths cover the walls.
    By your side is a large, friendly doberman.
 
 > w
 [ Bend in Passage                                      Score: 43  Moves: 245 ]
-The passage curves here, the eastern branch heading back to the giants'
-building. A small hole leads into daylight to the south but is overgrown with
-brambles and assorted greenery.
+The passage curves here, the eastern branch heading back to the giants' building. A small hole leads into daylight to the south but is overgrown with brambles and assorted greenery.
    By your side is a large, friendly doberman.
 
 > chop brambles with axe

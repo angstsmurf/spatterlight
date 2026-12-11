@@ -31,8 +31,7 @@ From then on, you have only the vaguest contact with what is going on. You have 
 [Press any key...]
 
 [ Dining Area                                             Score: 0  Moves: 0 ]
-You are in the dining area of your house.  Your table is in splinters on
-the floor.  Your kitchen is to the [west] and your living room to the [south].
+You are in the dining area of your house.  Your table is in splinters on the floor.  Your kitchen is to the [west] and your living room to the [south].
    Your DnD notebook is here, lying on the floor.
    There are ebony skeletons where your friends were sitting.
    Looking around, you realize Cindy is nowhere in sight.
@@ -40,8 +39,7 @@ the floor.  Your kitchen is to the [west] and your living room to the [south].
 
 > look
 [ Dining Area                                             Score: 0  Moves: 1 ]
-You are in the dining area of your house.  Your table is in splinters on
-the floor.  Your kitchen is to the [west] and your living room to the [south].
+You are in the dining area of your house.  Your table is in splinters on the floor.  Your kitchen is to the [west] and your living room to the [south].
    Your DnD notebook is here, lying on the floor.
    There are ebony skeletons where your friends were sitting.
    Looking around, you realize Cindy is nowhere in sight.
@@ -57,9 +55,7 @@ You pick up the gold cross.
 
 > w
 [ Kitchen                                                 Score: 0  Moves: 4 ]
-You are standing in your kitchen.  Some broken dishes are lying on the
-floor, a casualty of the earlier tremors and thunderclaps.  Your dining
-area is to the east and the utility room to the north.
+You are standing in your kitchen.  Some broken dishes are lying on the floor, a casualty of the earlier tremors and thunderclaps.  Your dining area is to the east and the utility room to the north.
    There is a drinking glass here. ( on the counter )
    There is an electrical outlet on the wall over the counter.
    There is a Waring blender here. ( plugged in outlet )
@@ -79,16 +75,12 @@ Fortunately, today is Sunday.  Tark takes the gold cross, places it in the drink
 
 > n
 [ Utility Room                                            Score: 0  Moves: 8 ]
-You are standing next to your washer and dryer.  There is a door to the north,
-you can see your back porch through the door to the east, and your kitchen
-is to the south.
+You are standing next to your washer and dryer.  There is a door to the north, you can see your back porch through the door to the east, and your kitchen is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Master Bedroom                                          Score: 0  Moves: 9 ]
-You are in your bedroom.  The windows to the west look out onto a solid wall
-of rock.  There is a bed near the west wall.  There are doors to the south
-and southwest.
+You are in your bedroom.  The windows to the west look out onto a solid wall of rock.  There is a bed near the west wall.  There are doors to the south and southwest.
    Your bathrobe is here. ( on the bed )
    Your television sits in the northeast corner.
    Tark is here, looking dazed and not quite herself.
@@ -99,22 +91,17 @@ Tark takes the robe and puts it on.  It covers her precariously as it only barel
 
 > s
 [ Utility Room                                           Score: 0  Moves: 11 ]
-You are standing next to your washer and dryer.  There is a door to the north,
-you can see your back porch through the door to the east, and your kitchen
-is to the south.
+You are standing next to your washer and dryer.  There is a door to the north, you can see your back porch through the door to the east, and your kitchen is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Back Porch                                             Score: 0  Moves: 12 ]
-Standing on your back porch, you faintly hear wind whistling outside.
-You can enter your back yard to the north, and there are doors to
-the west and south.
+Standing on your back porch, you faintly hear wind whistling outside. You can enter your back yard to the north, and there are doors to the west and south.
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Garage                                                 Score: 0  Moves: 13 ]
-You are standing in your garage.  There is a door to the north and the
-garage door to the south.
+You are standing in your garage.  There is a door to the north and the garage door to the south.
    There is a shovel here, retired after the great, dead garden purge.
    There is a power drill here.
    There is a 6' extension cord here.
@@ -135,31 +122,24 @@ You pick up the extension cord.
 
 > n
 [ Back Porch                                             Score: 0  Moves: 17 ]
-Standing on your back porch, you faintly hear wind whistling outside.
-You can enter your back yard to the north, and there are doors to
-the west and south.
+Standing on your back porch, you faintly hear wind whistling outside. You can enter your back yard to the north, and there are doors to the west and south.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Utility Room                                           Score: 0  Moves: 18 ]
-You are standing next to your washer and dryer.  There is a door to the north,
-you can see your back porch through the door to the east, and your kitchen
-is to the south.
+You are standing next to your washer and dryer.  There is a door to the north, you can see your back porch through the door to the east, and your kitchen is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Kitchen                                                Score: 0  Moves: 19 ]
-You are standing in your kitchen.  Some broken dishes are lying on the
-floor, a casualty of the earlier tremors and thunderclaps.  Your dining
-area is to the east and the utility room to the north.
+You are standing in your kitchen.  Some broken dishes are lying on the floor, a casualty of the earlier tremors and thunderclaps.  Your dining area is to the east and the utility room to the north.
    There is an electrical outlet on the wall over the counter.
    There is a Waring blender here. ( plugged in outlet )
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Dining Area                                            Score: 0  Moves: 20 ]
-You are in the dining area of your house.  Your table is in splinters on
-the floor.  Your kitchen is to the [west] and your living room to the [south].
+You are in the dining area of your house.  Your table is in splinters on the floor.  Your kitchen is to the [west] and your living room to the [south].
    Your DnD notebook is here, lying on the floor.
    There are ebony skeletons where your friends were sitting.
    Looking around, you realize Cindy is nowhere in sight.
@@ -167,22 +147,14 @@ the floor.  Your kitchen is to the [west] and your living room to the [south].
 
 > s
 [ Living Room                                            Score: 0  Moves: 21 ]
-You are in your living room.  The strangest thing about it, besides the
-huge, manly hands on the wall, is that your windows look out into the
-bottom of an ocean -- salt water, kelp, fish, and an occasional shark
-or two.  There are bookshelves along the north wall.  Your front door is
-to the south.  There is a small hall area to the west.
+You are in your living room.  The strangest thing about it, besides the huge, manly hands on the wall, is that your windows look out into the bottom of an ocean -- salt water, kelp, fish, and an occasional shark or two.  There are bookshelves along the north wall.  Your front door is to the south.  There is a small hall area to the west.
    A Walkman radio is here.
    There is a reference book here.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Hall Area                                              Score: 0  Moves: 22 ]
-You are in a small hall area.  It is now even smaller because the doors to
-the bedrooms have been ripped off their hinges, the doorways now completely
-filled with outcroppings of granite.  Your living room is to the east.  You
-see the top of an intact door to the north, but it is buried beneath a
-massive slide of dirt and loose rock.
+You are in a small hall area.  It is now even smaller because the doors to the bedrooms have been ripped off their hinges, the doorways now completely filled with outcroppings of granite.  Your living room is to the east.  You see the top of an intact door to the north, but it is buried beneath a massive slide of dirt and loose rock.
    Tark is here, looking dazed and not quite herself.
 
 > dig
@@ -201,29 +173,20 @@ The water swirls but doesn't go anywhere and the bowl slowly backs up. You see w
 
 > s
 [ Hall Area                                             Score: 10  Moves: 26 ]
-You are in a small hall area.  It is now even smaller because the doors to
-the bedrooms have been ripped off their hinges, the doorways now completely
-filled with outcroppings of granite.  Your living room is to the east.  You
-see the top of an intact door to the north, but it is buried beneath a
-massive slide of dirt and loose rock.
+You are in a small hall area.  It is now even smaller because the doors to the bedrooms have been ripped off their hinges, the doorways now completely filled with outcroppings of granite.  Your living room is to the east.  You see the top of an intact door to the north, but it is buried beneath a massive slide of dirt and loose rock.
    A passage has been dug to the door to the north.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Living Room                                           Score: 10  Moves: 27 ]
-You are in your living room.  The strangest thing about it, besides the
-huge, manly hands on the wall, is that your windows look out into the
-bottom of an ocean -- salt water, kelp, fish, and an occasional shark
-or two.  There are bookshelves along the north wall.  Your front door is
-to the south.  There is a small hall area to the west.
+You are in your living room.  The strangest thing about it, besides the huge, manly hands on the wall, is that your windows look out into the bottom of an ocean -- salt water, kelp, fish, and an occasional shark or two.  There are bookshelves along the north wall.  Your front door is to the south.  There is a small hall area to the west.
    A Walkman radio is here.
    There is a reference book here.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Dining Area                                           Score: 10  Moves: 28 ]
-You are in the dining area of your house.  Your table is in splinters on
-the floor.  Your kitchen is to the [west] and your living room to the [south].
+You are in the dining area of your house.  Your table is in splinters on the floor.  Your kitchen is to the [west] and your living room to the [south].
    Your DnD notebook is here, lying on the floor.
    There are ebony skeletons where your friends were sitting.
    Looking around, you realize Cindy is nowhere in sight.
@@ -231,62 +194,41 @@ the floor.  Your kitchen is to the [west] and your living room to the [south].
 
 > w
 [ Kitchen                                               Score: 10  Moves: 29 ]
-You are standing in your kitchen.  Some broken dishes are lying on the
-floor, a casualty of the earlier tremors and thunderclaps.  Your dining
-area is to the east and the utility room to the north.
+You are standing in your kitchen.  Some broken dishes are lying on the floor, a casualty of the earlier tremors and thunderclaps.  Your dining area is to the east and the utility room to the north.
    There is an electrical outlet on the wall over the counter.
    There is a Waring blender here. ( plugged in outlet )
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Utility Room                                          Score: 10  Moves: 30 ]
-You are standing next to your washer and dryer.  There is a door to the north,
-you can see your back porch through the door to the east, and your kitchen
-is to the south.
+You are standing next to your washer and dryer.  There is a door to the north, you can see your back porch through the door to the east, and your kitchen is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Back Porch                                            Score: 10  Moves: 31 ]
-Standing on your back porch, you faintly hear wind whistling outside.
-You can enter your back yard to the north, and there are doors to
-the west and south.
+Standing on your back porch, you faintly hear wind whistling outside. You can enter your back yard to the north, and there are doors to the west and south.
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Garage                                                Score: 10  Moves: 32 ]
-You are standing in your garage.  There is a door to the north and the
-garage door to the south.
+You are standing in your garage.  There is a door to the north and the garage door to the south.
    There is a burst water pipe and 6 inches of water here.
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Driveway                                              Score: 10  Moves: 33 ]
-You are now on the driveway in front of your house.  Everything seems
-perfectly normal except that, far down the street, there is a black spire
-rising above the houses.  You can make out dark shapes flying tight circles
-about its top, but you'd be hard pressed to say what they were.  Your front
-porch is to the north-west, your garage door to the north, or you can walk
-down the road to the east to investigate the tower.
+You are now on the driveway in front of your house.  Everything seems perfectly normal except that, far down the street, there is a black spire rising above the houses.  You can make out dark shapes flying tight circles about its top, but you'd be hard pressed to say what they were.  Your front porch is to the north-west, your garage door to the north, or you can walk down the road to the east to investigate the tower.
    There is a newspaper here.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ 59th Street                                           Score: 10  Moves: 34 ]
-You are walking down 59th Street.  Storm clouds seem to be brewing on the
-horizon.  To the east you can make out a dark castle standing on a block
-that used to be residences, four-star restaurants, and porno shops.
-To the west is your house.  Scattered on the street and lawns to either side
-is a layer of grey dust and small fragments of plaster and wood.
+You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops. To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Outside Castle                                        Score: 10  Moves: 35 ]
-You are standing before a medieval castle crafted of black stone.  A tall
-spire rises from its right side.  Stretching toward the castle is a scree
-of shattered concrete blocks, siding, twisted metal, and furniture fragments.
-The scree ends suddenly, as though cut with a knife, fifty feet from the
-castle walls where the earth becomes scorched and barren.  The entrance to
-the castle is north across the scree.  Home is back to the west.
+You are standing before a medieval castle crafted of black stone.  A tall spire rises from its right side.  Stretching toward the castle is a scree of shattered concrete blocks, siding, twisted metal, and furniture fragments. The scree ends suddenly, as though cut with a knife, fifty feet from the castle walls where the earth becomes scorched and barren.  The entrance to the castle is north across the scree.  Home is back to the west.
    Tark is here, looking dazed and not quite herself.
    There is a group of survivalists here, arguing excitedly.
 
@@ -300,16 +242,12 @@ What pouch?  There is no pouch here.
 
 > n
 [ Scree                                                 Score: 10  Moves: 38 ]
-You carefully pick your way across the shifting rubble, almost stepping
-on a severed arm along the way.  The entrance to the castle is to the
-north; the street is to the south.
+You carefully pick your way across the shifting rubble, almost stepping on a severed arm along the way.  The entrance to the castle is to the north; the street is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Castle Gate                                           Score: 10  Moves: 39 ]
-You stand before the castle gate.  Set into the stone wall is a pair of
-massive iron doors bearing huge ivory handles.  You may attempt to enter or
-head toward the street to the south.
+You stand before the castle gate.  Set into the stone wall is a pair of massive iron doors bearing huge ivory handles.  You may attempt to enter or head toward the street to the south.
    There is a corpse here, lying before the doors.
    Tark is here, looking dazed and not quite herself.
 
@@ -339,29 +277,17 @@ As you touch the gate, you feel a cold, numbing pain wash over you.  The pain fa
 
 ... to open you eyes again and feel hot hands pressed against your body. Tark surveys you critically for a moment, and then steps back satisfied.
 
-You are in a large room with stone walls and three cots along one wall.
-In the center of the room is a small round table and several chairs.  The
-only exit is to the west.  Here, as you will find in general, the interior
-walls glow with a soft grey light which illuminates the room.
+You are in a large room with stone walls and three cots along one wall. In the center of the room is a small round table and several chairs.  The only exit is to the west.  Here, as you will find in general, the interior walls glow with a soft grey light which illuminates the room.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Entryway                                              Score: 10  Moves: 46 ]
-You are standing in an arched entryway.  An open portcullis leads north
-to an inner courtyard.  A door to the west is ajar, and you catch a glimpse of
-several armored men inside.  They appear to be watching a Bears game on a Sony
-watchman TV.  There is another door to the east, and the castle gate is to the
-south.
+You are standing in an arched entryway.  An open portcullis leads north to an inner courtyard.  A door to the west is ajar, and you catch a glimpse of several armored men inside.  They appear to be watching a Bears game on a Sony watchman TV.  There is another door to the east, and the castle gate is to the south.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Courtyard                                             Score: 10  Moves: 47 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -369,8 +295,7 @@ and west.  Alternatively, you may enter the mud house.
 
 > in
 [ Mud-house                                             Score: 10  Moves: 48 ]
-A foul-smelling mixture of mud and excrement steadily drips from the
-ceiling onto your head.  There is an exit to the courtyard.
+A foul-smelling mixture of mud and excrement steadily drips from the ceiling onto your head.  There is an exit to the courtyard.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, covered in slime and looking disgusted.
 
@@ -380,12 +305,7 @@ Cindy fades from sight.
 
 > out
 [ Courtyard                                             Score: 20  Moves: 50 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -393,10 +313,7 @@ and west.  Alternatively, you may enter the mud house.
 
 > w
 [ Kitchen                                               Score: 20  Moves: 51 ]
-You are in the kitchen.  It looks mostly like what you would expect
-except for the high shelf along one wall bearing several human skulls
-wearing chef hats.  No one living seems to be around at the moment.
-There are doors to the north, south, and east.
+You are in the kitchen.  It looks mostly like what you would expect except for the high shelf along one wall bearing several human skulls wearing chef hats.  No one living seems to be around at the moment. There are doors to the north, south, and east.
    A spice rack hangs from the wall.
    There is a dinner tray here.
       There is a roasted human baby. (in the tray)
@@ -406,8 +323,7 @@ There are doors to the north, south, and east.
 
 > examine rack
 [ Kitchen                                               Score: 20  Moves: 52 ]
-The spice rack contains an impressive array of spices, including a number of
-exotic ones.  Among them, you find Jurbura, Muirapuma, and Skullcap.
+The spice rack contains an impressive array of spices, including a number of exotic ones.  Among them, you find Jurbura, Muirapuma, and Skullcap.
       There is a packet of Jurbura here. (in the rack)
       There is a packet of MuiraPuma here. (in the rack)
       There is a packet of Skullcap here. (in the rack)
@@ -418,9 +334,7 @@ You pick up the some jurbura.
 
 > n
 [ Dining Room                                           Score: 20  Moves: 54 ]
-You are in the dining room.  There are several large tables, one of which
-is raised on a dais.  Chandeliers hang from the ceiling.  There are doors to
-the south and east.
+You are in the dining room.  There are several large tables, one of which is raised on a dais.  Chandeliers hang from the ceiling.  There are doors to the south and east.
    Many framed paintings adorn the walls.
    Tark is here, looking dazed and not quite herself.
 
@@ -438,10 +352,7 @@ The painting fades away, leaving a blank canvas.
 
 > s
 [ Kitchen                                               Score: 30  Moves: 57 ]
-You are in the kitchen.  It looks mostly like what you would expect
-except for the high shelf along one wall bearing several human skulls
-wearing chef hats.  No one living seems to be around at the moment.
-There are doors to the north, south, and east.
+You are in the kitchen.  It looks mostly like what you would expect except for the high shelf along one wall bearing several human skulls wearing chef hats.  No one living seems to be around at the moment. There are doors to the north, south, and east.
    A spice rack hangs from the wall.
       There is a packet of MuiraPuma here. (in the rack)
       There is a packet of Skullcap here. (in the rack)
@@ -453,12 +364,7 @@ There are doors to the north, south, and east.
 
 > e
 [ Courtyard                                             Score: 30  Moves: 58 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -466,10 +372,7 @@ and west.  Alternatively, you may enter the mud house.
 
 > e
 [ Statue Gallery                                        Score: 30  Moves: 59 ]
-You have stepped into an orgy of rape, torture, and wantonness crafted in
-stone.  There is a staggering array of statues here, depicted in every
-act of betrayal and depravity imaginable.  The clergy is a popular theme.
-There are doors to the north and west.
+You have stepped into an orgy of rape, torture, and wantonness crafted in stone.  There is a staggering array of statues here, depicted in every act of betrayal and depravity imaginable.  The clergy is a popular theme. There are doors to the north and west.
    There are many stone statues here.
    Tark is here, looking dazed and not quite herself.
 
@@ -479,12 +382,7 @@ Examining the statues more carefully is both fascinating and revolting. In the p
 
 > w
 [ Courtyard                                             Score: 30  Moves: 61 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -492,24 +390,17 @@ and west.  Alternatively, you may enter the mud house.
 
 > n
 [ Main Hall                                             Score: 30  Moves: 62 ]
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > u
 [ Upstairs Hall                                         Score: 30  Moves: 63 ]
-You are in the upstairs hall.  A grand staircase leads downward, and
-there are doors to the east and west.
+You are in the upstairs hall.  A grand staircase leads downward, and there are doors to the east and west.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Winchester Room                                       Score: 30  Moves: 64 ]
-This room is a little bizarre.  In its center there is a ten-foot section
-of free-standing wall parallel to the east and west walls.  This wall
-sports a single door which appears to lead from one side to the other.
-You may attempt to enter this door or exit the room through the more
-functional doors to the south and west.
+This room is a little bizarre.  In its center there is a ten-foot section of free-standing wall parallel to the east and west walls.  This wall sports a single door which appears to lead from one side to the other. You may attempt to enter this door or exit the room through the more functional doors to the south and west.
    There is a wood cabinet in one corner of the room.
    Tark is here, looking dazed and not quite herself.
 
@@ -529,15 +420,12 @@ You pick up the paisley cake.
 
 > w
 [ Upstairs Hall                                         Score: 30  Moves: 68 ]
-You are in the upstairs hall.  A grand staircase leads downward, and
-there are doors to the east and west.
+You are in the upstairs hall.  A grand staircase leads downward, and there are doors to the east and west.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Main Hall                                             Score: 30  Moves: 69 ]
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > n
@@ -550,12 +438,7 @@ Time passes...
 
 > s
 [ Courtyard                                             Score: 30  Moves: 72 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -563,10 +446,7 @@ and west.  Alternatively, you may enter the mud house.
 
 > e
 [ Statue Gallery                                        Score: 30  Moves: 73 ]
-You have stepped into an orgy of rape, torture, and wantonness crafted in
-stone.  There is a staggering array of statues here, depicted in every
-act of betrayal and depravity imaginable.  The clergy is a popular theme.
-There are doors to the north and west.
+You have stepped into an orgy of rape, torture, and wantonness crafted in stone.  There is a staggering array of statues here, depicted in every act of betrayal and depravity imaginable.  The clergy is a popular theme. There are doors to the north and west.
    There are many stone statues here.
    There is a statue of Cindy here.
    Tark is here, looking dazed and not quite herself.
@@ -577,12 +457,7 @@ Tark steps up on the pedestal and kisses the statue lightly on the lips. As she 
 
 > w
 [ Courtyard                                             Score: 40  Moves: 75 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -590,35 +465,25 @@ and west.  Alternatively, you may enter the mud house.
 
 > n
 [ Main Hall                                             Score: 40  Moves: 76 ]
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > u
 [ Upstairs Hall                                         Score: 40  Moves: 77 ]
 You hear the clank of armor.  Someone is coming from the east!
 
-You are in the upstairs hall.  A grand staircase leads downward, and
-there are doors to the east and west.
+You are in the upstairs hall.  A grand staircase leads downward, and there are doors to the east and west.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Library                                               Score: 40  Moves: 78 ]
-The room is appointed with several comfortable chairs and two fine oak desks.
-The walls are lined with bookshelves.  Unfortunately, all of the books are in
-languages neither you nor Tark can read.  There are doors to the south and
-east.
+The room is appointed with several comfortable chairs and two fine oak desks. The walls are lined with bookshelves.  Unfortunately, all of the books are in languages neither you nor Tark can read.  There are doors to the south and east.
    There is a single, black book here in English. ( on the shelves )
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Long Hallway                                          Score: 40  Moves: 79 ]
-You are in a long hallway.  To the east are windows overlooking the courtyard.
-The walls between the windows are decorated with frescoes depicting creatures
-of various races bowing down in subservience to the viewer.  The floor is
-covered with a plush carpet.  To the south, you can see that the hallway
-turns west.  There are doors to the north, northwest, and southwest.
+You are in a long hallway.  To the east are windows overlooking the courtyard. The walls between the windows are decorated with frescoes depicting creatures of various races bowing down in subservience to the viewer.  The floor is covered with a plush carpet.  To the south, you can see that the hallway turns west.  There are doors to the north, northwest, and southwest.
    Tark is here, looking dazed and not quite herself.
 
 > nw
@@ -641,11 +506,7 @@ You have opened the vial.
 
 > se
 [ Long Hallway                                          Score: 40  Moves: 84 ]
-You are in a long hallway.  To the east are windows overlooking the courtyard.
-The walls between the windows are decorated with frescoes depicting creatures
-of various races bowing down in subservience to the viewer.  The floor is
-covered with a plush carpet.  To the south, you can see that the hallway
-turns west.  There are doors to the north, northwest, and southwest.
+You are in a long hallway.  To the east are windows overlooking the courtyard. The walls between the windows are decorated with frescoes depicting creatures of various races bowing down in subservience to the viewer.  The floor is covered with a plush carpet.  To the south, you can see that the hallway turns west.  There are doors to the north, northwest, and southwest.
    Tark is here, looking dazed and not quite herself.
 
 > sw
@@ -676,11 +537,7 @@ Time passes...
 
 > ne
 [ Long Hallway                                          Score: 40  Moves: 91 ]
-You are in a long hallway.  To the east are windows overlooking the courtyard.
-The walls between the windows are decorated with frescoes depicting creatures
-of various races bowing down in subservience to the viewer.  The floor is
-covered with a plush carpet.  To the south, you can see that the hallway
-turns west.  There are doors to the north, northwest, and southwest.
+You are in a long hallway.  To the east are windows overlooking the courtyard. The walls between the windows are decorated with frescoes depicting creatures of various races bowing down in subservience to the viewer.  The floor is covered with a plush carpet.  To the south, you can see that the hallway turns west.  There are doors to the north, northwest, and southwest.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -691,9 +548,7 @@ Time passes...
 [ Small Hallway                                         Score: 40  Moves: 93 ]
 The slight warmth which has been infusing you fades away.
 
-You are in a small east-west hallway which opens onto a longer hallway
-to the north.  To the west is a small staircase leading down.  There is
-a door to the east.
+You are in a small east-west hallway which opens onto a longer hallway to the north.  To the west is a small staircase leading down.  There is a door to the east.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -702,8 +557,7 @@ Time passes...
 
 > w
 [ Servant's Hallway                                     Score: 40  Moves: 95 ]
-You are in a small north-south hallway.  There are doors to the north and east
-and a small spiral staircase leading upward.
+You are in a small north-south hallway.  There are doors to the north and east and a small spiral staircase leading upward.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -712,10 +566,7 @@ Time passes...
 
 > n
 [ Kitchen                                               Score: 40  Moves: 97 ]
-You are in the kitchen.  It looks mostly like what you would expect
-except for the high shelf along one wall bearing several human skulls
-wearing chef hats.  No one living seems to be around at the moment.
-There are doors to the north, south, and east.
+You are in the kitchen.  It looks mostly like what you would expect except for the high shelf along one wall bearing several human skulls wearing chef hats.  No one living seems to be around at the moment. There are doors to the north, south, and east.
    A spice rack hangs from the wall.
       There is a packet of MuiraPuma here. (in the rack)
       There is a packet of Skullcap here. (in the rack)
@@ -741,22 +592,17 @@ Wait!  Someone is coming.  You crouch behind a counter just before the butler en
 
 > s
 [ Servant's Hallway                                    Score: 40  Moves: 102 ]
-You are in a small north-south hallway.  There are doors to the north and east
-and a small spiral staircase leading upward.
+You are in a small north-south hallway.  There are doors to the north and east and a small spiral staircase leading upward.
    Tark is here, looking dazed and not quite herself.
 
 > u
 [ Small Hallway                                        Score: 40  Moves: 103 ]
-You are in a small east-west hallway which opens onto a longer hallway
-to the north.  To the west is a small staircase leading down.  There is
-a door to the east.
+You are in a small east-west hallway which opens onto a longer hallway to the north.  To the west is a small staircase leading down.  There is a door to the east.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Study                                                Score: 40  Moves: 104 ]
-You are in a study.  There is a large ironwood desk by the north wall,
-overlooking the courtyard.  A floor-standing globe of the Peninsula
-sub-universe is by the desk.  Doors lead to the east and west.
+You are in a study.  There is a large ironwood desk by the north wall, overlooking the courtyard.  A floor-standing globe of the Peninsula sub-universe is by the desk.  Doors lead to the east and west.
    There is an ironwood desk here.
    There is a dinner tray here.
    There is a silver tray here.
@@ -777,22 +623,13 @@ What key?  There is no key here.
 
 > e
 [                                                      Score: 40  Moves: 107 ]
-You stand amidst punk chaos.  The floor is littered with rolls of barbed
-wire, broken glass, and shattered bones.  The walls are emblazoned with
-a bewildering pattern of black lightning bolts.  Dried blood stains much of
-the walls and floor.  The bone shards are fairly clean, but there are
-tufts of hair attached to small rotting pieces of flesh stuck to the
-walls.  In the middle of the chaos is a large, waist-high, ebony rock.
-The rock's sides are roughly hewn, but the top is polished smooth and
-level.  The only exit is to the west.
+You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock. The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
    There is a sword here, dripping blood.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Study                                                Score: 40  Moves: 108 ]
-You are in a study.  There is a large ironwood desk by the north wall,
-overlooking the courtyard.  A floor-standing globe of the Peninsula
-sub-universe is by the desk.  Doors lead to the east and west.
+You are in a study.  There is a large ironwood desk by the north wall, overlooking the courtyard.  A floor-standing globe of the Peninsula sub-universe is by the desk.  Doors lead to the east and west.
    There is an ironwood desk here.
    There is a dinner tray here.
    There is a silver tray here.
@@ -810,14 +647,7 @@ You pick up the quartz key.
 
 > e
 [                                                      Score: 40  Moves: 111 ]
-You stand amidst punk chaos.  The floor is littered with rolls of barbed
-wire, broken glass, and shattered bones.  The walls are emblazoned with
-a bewildering pattern of black lightning bolts.  Dried blood stains much of
-the walls and floor.  The bone shards are fairly clean, but there are
-tufts of hair attached to small rotting pieces of flesh stuck to the
-walls.  In the middle of the chaos is a large, waist-high, ebony rock.
-The rock's sides are roughly hewn, but the top is polished smooth and
-level.  The only exit is to the west.
+You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock. The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
    There is a sword here, dripping blood.
    Tark is here, looking dazed and not quite herself.
 
@@ -827,9 +657,7 @@ Your hand thrills to the touch of the bleeding sword. You pick up the bleeding s
 
 > w
 [ Study                                                Score: 40  Moves: 113 ]
-You are in a study.  There is a large ironwood desk by the north wall,
-overlooking the courtyard.  A floor-standing globe of the Peninsula
-sub-universe is by the desk.  Doors lead to the east and west.
+You are in a study.  There is a large ironwood desk by the north wall, overlooking the courtyard.  A floor-standing globe of the Peninsula sub-universe is by the desk.  Doors lead to the east and west.
    There is an ironwood desk here.
    There is a dinner tray here.
    There is a silver tray here.
@@ -837,23 +665,17 @@ sub-universe is by the desk.  Doors lead to the east and west.
 
 > w
 [ Small Hallway                                        Score: 40  Moves: 114 ]
-You are in a small east-west hallway which opens onto a longer hallway
-to the north.  To the west is a small staircase leading down.  There is
-a door to the east.
+You are in a small east-west hallway which opens onto a longer hallway to the north.  To the west is a small staircase leading down.  There is a door to the east.
    Tark is here, looking dazed and not quite herself.
 
 > w
 [ Servant's Hallway                                    Score: 40  Moves: 115 ]
-You are in a small north-south hallway.  There are doors to the north and east
-and a small spiral staircase leading upward.
+You are in a small north-south hallway.  There are doors to the north and east and a small spiral staircase leading upward.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Kitchen                                              Score: 40  Moves: 116 ]
-You are in the kitchen.  It looks mostly like what you would expect
-except for the high shelf along one wall bearing several human skulls
-wearing chef hats.  No one living seems to be around at the moment.
-There are doors to the north, south, and east.
+You are in the kitchen.  It looks mostly like what you would expect except for the high shelf along one wall bearing several human skulls wearing chef hats.  No one living seems to be around at the moment. There are doors to the north, south, and east.
    A spice rack hangs from the wall.
       There is a packet of MuiraPuma here. (in the rack)
       There is a packet of Skullcap here. (in the rack)
@@ -862,12 +684,7 @@ There are doors to the north, south, and east.
 
 > e
 [ Courtyard                                            Score: 40  Moves: 117 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -875,24 +692,17 @@ and west.  Alternatively, you may enter the mud house.
 
 > n
 [ Main Hall                                            Score: 40  Moves: 118 ]
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Tapestry Room                                        Score: 40  Moves: 119 ]
-You are in a hallway.  Tapestries line the walls, depicting battle
-scenes.  A spiral staircase leads downward.  There are doors to the south
-and west.
+You are in a hallway.  Tapestries line the walls, depicting battle scenes.  A spiral staircase leads downward.  There are doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Cellar Stairwell                                     Score: 40  Moves: 120 ]
-You are in a dark and dingy room.  The walls here are dirt rather than
-stone and do not glow.  After your eyes adjust, you can just make out
-the room by the light filtering down the spiral stairs from above.
-You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > s
@@ -903,14 +713,7 @@ It is dark. You can't see anything.
 [ Torture Room                                         Score: 40  Moves: 122 ]
 Tark conjures, and a light appears suspended at the far end of the room. Roaches rush for cover in all directions.
 
-Instruments of torture adorn the floor and walls: posts, flails,
-racks, thumbscrews, a multitude of nasty-looking things you don't recognize,
-and even an iron maiden.  There are a few snakes around the room which
-occasionally rear up and hiss at you.  Fortunately, you didn't step on
-any when the room was dark, and the room is large enough that you can
-avoid them now.  To the south there is a prison cell where five or six
-of the snakes are gathered together.  The cell door is open and the only
-prisoner there has long since decomposed.  There is also a door to the north.
+Instruments of torture adorn the floor and walls: posts, flails, racks, thumbscrews, a multitude of nasty-looking things you don't recognize, and even an iron maiden.  There are a few snakes around the room which occasionally rear up and hiss at you.  Fortunately, you didn't step on any when the room was dark, and the room is large enough that you can avoid them now.  To the south there is a prison cell where five or six of the snakes are gathered together.  The cell door is open and the only prisoner there has long since decomposed.  There is also a door to the north.
    You can see here by the light of Tark's spell. (Providing light)
    Tark is here, looking dazed and not quite herself.
 
@@ -920,8 +723,7 @@ Tark is excited because she knows this one.  She conjures for a bit, and all of 
 
 > s
 [ Prison Cell                                          Score: 40  Moves: 124 ]
-You are standing in a prison cell.  There is an open cell door to the
-north.
+You are standing in a prison cell.  There is an open cell door to the north.
    There is a shiny box here. ( beneath the snakes )
    You can still see here by the light of Tark's spell. (Providing light)
    Tark is here, looking dazed and not quite herself.
@@ -939,23 +741,13 @@ You pick up the shiny box.
 
 > n
 [ Torture Room                                         Score: 40  Moves: 127 ]
-Instruments of torture adorn the floor and walls: posts, flails,
-racks, thumbscrews, a multitude of nasty-looking things you don't recognize,
-and even an iron maiden.  There are a few snakes around the room which
-occasionally rear up and hiss at you.  Fortunately, you didn't step on
-any when the room was dark, and the room is large enough that you can
-avoid them now.  To the south there is a prison cell where five or six
-of the snakes are gathered together.  The cell door is open and the only
-prisoner there has long since decomposed.  There is also a door to the north.
+Instruments of torture adorn the floor and walls: posts, flails, racks, thumbscrews, a multitude of nasty-looking things you don't recognize, and even an iron maiden.  There are a few snakes around the room which occasionally rear up and hiss at you.  Fortunately, you didn't step on any when the room was dark, and the room is large enough that you can avoid them now.  To the south there is a prison cell where five or six of the snakes are gathered together.  The cell door is open and the only prisoner there has long since decomposed.  There is also a door to the north.
    You can see here by the light of Tark's spell. (Providing light)
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Cellar Stairwell                                     Score: 40  Moves: 128 ]
-You are in a dark and dingy room.  The walls here are dirt rather than
-stone and do not glow.  After your eyes adjust, you can just make out
-the room by the light filtering down the spiral stairs from above.
-You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > w
@@ -966,10 +758,7 @@ It is dark. You can't see anything.
 [ Vat Room                                             Score: 40  Moves: 130 ]
 Tark conjures, and a light appears suspended at the far end of the room. Roaches rush for cover in all directions.
 
-You are in a room containing three large, bubbling vats suspended over
-a bed of hot coals.  The contents of the vats look like boiling pink
-mud, and the fumes are almost overpowering.  There are doors to the
-south and east.
+You are in a room containing three large, bubbling vats suspended over a bed of hot coals.  The contents of the vats look like boiling pink mud, and the fumes are almost overpowering.  There are doors to the south and east.
    You can see here by the light of Tark's spell. (Providing light)
    Tark is here, looking dazed and not quite herself.
 
@@ -987,19 +776,13 @@ You collect some of the tears rolling down their cheeks, putting them in the per
 
 > n
 [ Vat Room                                             Score: 40  Moves: 133 ]
-You are in a room containing three large, bubbling vats suspended over
-a bed of hot coals.  The contents of the vats look like boiling pink
-mud, and the fumes are almost overpowering.  There are doors to the
-south and east.
+You are in a room containing three large, bubbling vats suspended over a bed of hot coals.  The contents of the vats look like boiling pink mud, and the fumes are almost overpowering.  There are doors to the south and east.
    You can see here by the light of Tark's spell. (Providing light)
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Cellar Stairwell                                     Score: 40  Moves: 134 ]
-You are in a dark and dingy room.  The walls here are dirt rather than
-stone and do not glow.  After your eyes adjust, you can just make out
-the room by the light filtering down the spiral stairs from above.
-You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -1008,9 +791,7 @@ Time passes...
 
 > u
 [ Tapestry Room                                        Score: 40  Moves: 136 ]
-You are in a hallway.  Tapestries line the walls, depicting battle
-scenes.  A spiral staircase leads downward.  There are doors to the south
-and west.
+You are in a hallway.  Tapestries line the walls, depicting battle scenes.  A spiral staircase leads downward.  There are doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -1019,9 +800,7 @@ Time passes...
 
 > w
 [ Main Hall                                            Score: 40  Moves: 138 ]
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -1036,27 +815,18 @@ Time passes...
 [ Upstairs Hall                                        Score: 40  Moves: 141 ]
 The bleeding sword is drying up.
 
-You are in the upstairs hall.  A grand staircase leads downward, and
-there are doors to the east and west.
+You are in the upstairs hall.  A grand staircase leads downward, and there are doors to the east and west.
    Tark is here, looking dazed and not quite herself.
 
 > e
 [ Winchester Room                                      Score: 40  Moves: 142 ]
-This room is a little bizarre.  In its center there is a ten-foot section
-of free-standing wall parallel to the east and west walls.  This wall
-sports a single door which appears to lead from one side to the other.
-You may attempt to enter this door or exit the room through the more
-functional doors to the south and west.
+This room is a little bizarre.  In its center there is a ten-foot section of free-standing wall parallel to the east and west walls.  This wall sports a single door which appears to lead from one side to the other. You may attempt to enter this door or exit the room through the more functional doors to the south and west.
    There is a wood cabinet in one corner of the room.
    Tark is here, looking dazed and not quite herself.
 
 > s
 [ Troll Room                                           Score: 40  Moves: 143 ]
-You are in a hall.  There are doors to the north and south and a spiral
-staircase leading upward.  The door to the south appears much sturdier
-than any of the other castle doors.  It is cast as a single block of
-metal.  The metal is somewhat like silver, but much more lustrous.  The
-door has a small keyhole.
+You are in a hall.  There are doors to the north and south and a spiral staircase leading upward.  The door to the south appears much sturdier than any of the other castle doors.  It is cast as a single block of metal.  The metal is somewhat like silver, but much more lustrous.  The door has a small keyhole.
    Tark is here, looking dazed and not quite herself.
    A troll lord is trying to pulverize you.
 
@@ -1070,12 +840,7 @@ As you disbelieve the door, it wavers slightly and fades.  You now see the door 
 
 > s
 [ Outer Stronghold                                     Score: 40  Moves: 146 ]
-This room appears to contain another, circular room at its center.  There
-is a cylindrical wall there, roughly 20 feet in diameter, into which is set
-a massive iron door with a keyhole.  The walls and floor here glow with the
-grey light you've seen everywhere, but the glow terminates in a sharp line
-5 feet from the cylindrical wall.  The iron door is to the south, and there
-is a door to the north.
+This room appears to contain another, circular room at its center.  There is a cylindrical wall there, roughly 20 feet in diameter, into which is set a massive iron door with a keyhole.  The walls and floor here glow with the grey light you've seen everywhere, but the glow terminates in a sharp line 5 feet from the cylindrical wall.  The iron door is to the south, and there is a door to the north.
    Tark is here, looking dazed and not quite herself.
    There are ten skeletons armed with swords and rushing toward you.
 
@@ -1096,9 +861,7 @@ You drop the sword.
 [ Inner Stronghold Door                                Score: 40  Moves: 149 ]
 "Ouch!" grunts Tark as she steps near the door.  She reaches a hand into her robe and then informs you matter-of-factly that she is now a eunuch.
 
-You are standing before the door to the cylindrical room.  It is made of
-iron and fitted with a lock.  The curved wall before you and the floor
-beneath your feet are not glowing.
+You are standing before the door to the cylindrical room.  It is made of iron and fitted with a lock.  The curved wall before you and the floor beneath your feet are not glowing.
    Tark is here, looking dazed and not quite herself.
 
 > drill lock
@@ -1107,9 +870,7 @@ Focusing on the lock, you start drilling holes through the iron door.  You ruin 
 
 > s
 [ Stronghold                                           Score: 40  Moves: 151 ]
-You are in a 20 foot diameter circular room.  10 foot circles of soft
-grey light glow on the floor and ceiling in the center of the room.
-The only exit is to the north.
+You are in a 20 foot diameter circular room.  10 foot circles of soft grey light glow on the floor and ceiling in the center of the room. The only exit is to the north.
    A heavy iron chest sits in the center of the room.
    Tark is here, looking dazed and not quite herself.
 
@@ -1128,19 +889,12 @@ As you continue reading, you find yourself speaking the words out loud. You seem
 
 > n
 [ Inner Stronghold Door                                Score: 40  Moves: 154 ]
-You are standing before the door to the cylindrical room.  It is made of
-iron and fitted with a lock.  The curved wall before you and the floor
-beneath your feet are not glowing.
+You are standing before the door to the cylindrical room.  It is made of iron and fitted with a lock.  The curved wall before you and the floor beneath your feet are not glowing.
    Tark is here, looking dazed and not quite herself.
 
 > n
 [ Outer Stronghold                                     Score: 40  Moves: 155 ]
-This room appears to contain another, circular room at its center.  There
-is a cylindrical wall there, roughly 20 feet in diameter, into which is set
-a massive iron door with a keyhole.  The walls and floor here glow with the
-grey light you've seen everywhere, but the glow terminates in a sharp line
-5 feet from the cylindrical wall.  The iron door is to the south, and there
-is a door to the north.
+This room appears to contain another, circular room at its center.  There is a cylindrical wall there, roughly 20 feet in diameter, into which is set a massive iron door with a keyhole.  The walls and floor here glow with the grey light you've seen everywhere, but the glow terminates in a sharp line 5 feet from the cylindrical wall.  The iron door is to the south, and there is a door to the north.
    There is a sword here, dripping blood.
    Tark is here, looking dazed and not quite herself.
 
@@ -1150,11 +904,7 @@ Your hand thrills to the touch of the bleeding sword. You pick up the bleeding s
 
 > n
 [ Troll Room                                           Score: 40  Moves: 157 ]
-You are in a hall.  There are doors to the north and south and a spiral
-staircase leading upward.  The door to the south appears much sturdier
-than any of the other castle doors.  It is cast as a single block of
-metal.  The metal is somewhat like silver, but much more lustrous.  The
-door has a small keyhole.
+You are in a hall.  There are doors to the north and south and a spiral staircase leading upward.  The door to the south appears much sturdier than any of the other castle doors.  It is cast as a single block of metal.  The metal is somewhat like silver, but much more lustrous.  The door has a small keyhole.
    The southern door is now translucent and barely visible.
    Tark is here, looking dazed and not quite herself.
    A troll lord is trying to pulverize you.
@@ -1167,24 +917,17 @@ As you swing the sword, you feel an exhilarating sense of competence.  You slice
 
 > u
 [ Tower Staircase                                      Score: 40  Moves: 159 ]
-You are on a long, spiraling staircase which hugs the outer perimeter of the
-tower.  There are arrow slits to the outside but no doors or openings to
-the interior.  The staircase is carpeted in sanguine red.  You may continue
-up or down.
+You are on a long, spiraling staircase which hugs the outer perimeter of the tower.  There are arrow slits to the outside but no doors or openings to the interior.  The staircase is carpeted in sanguine red.  You may continue up or down.
    Tark is here, looking dazed and not quite herself.
 
 > u
 [ Tower Staircase                                      Score: 40  Moves: 160 ]
-You are on a long, spiraling staircase which hugs the outer perimeter of the
-tower.  There are arrow slits to the outside but no doors or openings to
-the interior.  The staircase is carpeted in sanguine red.  You may continue
-up or down.
+You are on a long, spiraling staircase which hugs the outer perimeter of the tower.  There are arrow slits to the outside but no doors or openings to the interior.  The staircase is carpeted in sanguine red.  You may continue up or down.
    Tark is here, looking dazed and not quite herself.
 
 > u
 [ Tower Landing                                        Score: 40  Moves: 161 ]
-You are standing on a landing at the top of a long spiraling staircase.  To
-the north is a door.
+You are standing on a landing at the top of a long spiraling staircase.  To the north is a door.
    The door before you bears a very strange lock.
    Tark is here, looking dazed and not quite herself.
 
@@ -1194,10 +937,7 @@ Disregarding the strange lock, you pull open the door and stride forward. When y
 
 Standing near the center of the room is a Demigod -- black leathery skin, 8 feet tall, and covered head to foot in blue tatoos.  He is wearing chain mail fashioned from a metal similar to silver yet more lustrous. Centered on him are two translucent spheres roughly 10 feet in diameter -- a black one and a blue one.  His hands are thrust into a fountain of dark radiance streaming from the center of the floor.  He appears to be forging something from the radiance itself.  His back is to you, but he starts at the sound of your footsteps.
 
-You are in a large circular room with no windows. The floor is black marble,
-inlaid with large, silvery runes and marked with a variety of chalks and
-powders.  Cold, black radiance streams from a 10' diameter hole in the
-center of the floor.
+You are in a large circular room with no windows. The floor is black marble, inlaid with large, silvery runes and marked with a variety of chalks and powders.  Cold, black radiance streams from a 10' diameter hole in the center of the floor.
    Tark is here, looking dazed and not quite herself.
    There is a demigod here.
 
@@ -1217,33 +957,22 @@ You pick up the black heart.
 
 > s
 [ Tower Landing                                        Score: 50  Moves: 166 ]
-You are standing on a landing at the top of a long spiraling staircase.  To
-the north is a door.
+You are standing on a landing at the top of a long spiraling staircase.  To the north is a door.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Tower Staircase                                      Score: 50  Moves: 167 ]
-You are on a long, spiraling staircase which hugs the outer perimeter of the
-tower.  There are arrow slits to the outside but no doors or openings to
-the interior.  The staircase is carpeted in sanguine red.  You may continue
-up or down.
+You are on a long, spiraling staircase which hugs the outer perimeter of the tower.  There are arrow slits to the outside but no doors or openings to the interior.  The staircase is carpeted in sanguine red.  You may continue up or down.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Tower Staircase                                      Score: 50  Moves: 168 ]
-You are on a long, spiraling staircase which hugs the outer perimeter of the
-tower.  There are arrow slits to the outside but no doors or openings to
-the interior.  The staircase is carpeted in sanguine red.  You may continue
-up or down.
+You are on a long, spiraling staircase which hugs the outer perimeter of the tower.  There are arrow slits to the outside but no doors or openings to the interior.  The staircase is carpeted in sanguine red.  You may continue up or down.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Troll Room                                           Score: 50  Moves: 169 ]
-You are in a hall.  There are doors to the north and south and a spiral
-staircase leading upward.  The door to the south appears much sturdier
-than any of the other castle doors.  It is cast as a single block of
-metal.  The metal is somewhat like silver, but much more lustrous.  The
-door has a small keyhole.
+You are in a hall.  There are doors to the north and south and a spiral staircase leading upward.  The door to the south appears much sturdier than any of the other castle doors.  It is cast as a single block of metal.  The metal is somewhat like silver, but much more lustrous.  The door has a small keyhole.
    The southern door is now translucent and barely visible.
    Tark is here, looking dazed and not quite herself.
    A troll lord is trying to pulverize you.
@@ -1270,11 +999,7 @@ You have closed the box.
 
 > n
 [ Winchester Room                                      Score: 50  Moves: 175 ]
-This room is a little bizarre.  In its center there is a ten-foot section
-of free-standing wall parallel to the east and west walls.  This wall
-sports a single door which appears to lead from one side to the other.
-You may attempt to enter this door or exit the room through the more
-functional doors to the south and west.
+This room is a little bizarre.  In its center there is a ten-foot section of free-standing wall parallel to the east and west walls.  This wall sports a single door which appears to lead from one side to the other. You may attempt to enter this door or exit the room through the more functional doors to the south and west.
    There is a wood cabinet in one corner of the room.
    Tark is here, looking dazed and not quite herself.
 
@@ -1308,17 +1033,14 @@ Time passes...
 
 > w
 [ Upstairs Hall                                        Score: 50  Moves: 183 ]
-You are in the upstairs hall.  A grand staircase leads downward, and
-there are doors to the east and west.
+You are in the upstairs hall.  A grand staircase leads downward, and there are doors to the east and west.
    Tark is here, looking dazed and not quite herself.
 
 > d
 [ Main Hall                                            Score: 50  Moves: 184 ]
 The sword is bleeding much less than before.
 
-You are in a large hall with vaulted ceilings and stained glass windows.  A
-grand staircase leads upward.  There are double doors to the east, west,
-and south.
+You are in a large hall with vaulted ceilings and stained glass windows.  A grand staircase leads upward.  There are double doors to the east, west, and south.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -1335,12 +1057,7 @@ Time passes...
 
 > s
 [ Courtyard                                            Score: 50  Moves: 188 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a fountain here.
    There is an overturned school bus here.
    There is a small mud house here.
@@ -1354,12 +1071,7 @@ You are lying naked on a comfortable bed.  All of your possessions are gone and 
 
 > out
 [ Courtyard                                            Score: 60  Moves: 190 ]
-You are in a what would be a pleasant courtyard.  There is a well on the west
-side and a spectacular fountain on the east side.  There are just two things
-ruining the effect.  One is the small, mud house in the center; the other is
-the overturned school bus in the northwest corner.  There are double doors
-to the north, an open portcullis to the south, and doors to the east
-and west.  Alternatively, you may enter the mud house.
+You are in a what would be a pleasant courtyard.  There is a well on the west side and a spectacular fountain on the east side.  There are just two things ruining the effect.  One is the small, mud house in the center; the other is the overturned school bus in the northwest corner.  There are double doors to the north, an open portcullis to the south, and doors to the east and west.  Alternatively, you may enter the mud house.
    There is a small gold cross here.
    There is a shovel here, retired after the great, dead garden purge.
    There is a power drill here.
@@ -1427,39 +1139,26 @@ You're carrying:
 
 > s
 [ Entryway                                             Score: 60  Moves: 194 ]
-You are standing in an arched entryway.  An open portcullis leads north
-to an inner courtyard.  A door to the west is ajar, and you catch a glimpse of
-several armored men inside.  They appear to be watching a Bears game on a Sony
-watchman TV.  There is another door to the east, and the castle gate is to the
-south.
+You are standing in an arched entryway.  An open portcullis leads north to an inner courtyard.  A door to the west is ajar, and you catch a glimpse of several armored men inside.  They appear to be watching a Bears game on a Sony watchman TV.  There is another door to the east, and the castle gate is to the south.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > s
 [ Castle Gate                                          Score: 60  Moves: 195 ]
-You stand before the castle gate.  Set into the stone wall is a pair of
-massive iron doors bearing huge ivory handles.  You may attempt to enter or
-head toward the street to the south.
+You stand before the castle gate.  Set into the stone wall is a pair of massive iron doors bearing huge ivory handles.  You may attempt to enter or head toward the street to the south.
    There is a corpse here, lying before the doors.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > s
 [ Scree                                                Score: 60  Moves: 196 ]
-You carefully pick your way across the shifting rubble, almost stepping
-on a severed arm along the way.  The entrance to the castle is to the
-north; the street is to the south.
+You carefully pick your way across the shifting rubble, almost stepping on a severed arm along the way.  The entrance to the castle is to the north; the street is to the south.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > s
 [ Outside Castle                                       Score: 60  Moves: 197 ]
-You are standing before a medieval castle crafted of black stone.  A tall
-spire rises from its right side.  Stretching toward the castle is a scree
-of shattered concrete blocks, siding, twisted metal, and furniture fragments.
-The scree ends suddenly, as though cut with a knife, fifty feet from the
-castle walls where the earth becomes scorched and barren.  The entrance to
-the castle is north across the scree.  Home is back to the west.
+You are standing before a medieval castle crafted of black stone.  A tall spire rises from its right side.  Stretching toward the castle is a scree of shattered concrete blocks, siding, twisted metal, and furniture fragments. The scree ends suddenly, as though cut with a knife, fifty feet from the castle walls where the earth becomes scorched and barren.  The entrance to the castle is north across the scree.  Home is back to the west.
    A squad car is parked here.  Someone is in the back seat.
    Tark is here, looking dazed and not quite herself.
    There is a group of survivalists here, arguing excitedly.
@@ -1476,55 +1175,39 @@ You pick up the tagged pouch.
 
 > w
 [ 59th Street                                          Score: 60  Moves: 200 ]
-You are walking down 59th Street.  Storm clouds seem to be brewing on the
-horizon.  To the east you can make out a dark castle standing on a block
-that used to be residences, four-star restaurants, and porno shops.
-To the west is your house.  Scattered on the street and lawns to either side
-is a layer of grey dust and small fragments of plaster and wood.
+You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops. To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > w
 [ Driveway                                             Score: 60  Moves: 201 ]
-You are now on the driveway in front of your house.  Everything seems
-perfectly normal except that, far down the street, there is a black spire
-rising above the houses.  You can make out dark shapes flying tight circles
-about its top, but you'd be hard pressed to say what they were.  Your front
-porch is to the north-west, your garage door to the north, or you can walk
-down the road to the east to investigate the tower.
+You are now on the driveway in front of your house.  Everything seems perfectly normal except that, far down the street, there is a black spire rising above the houses.  You can make out dark shapes flying tight circles about its top, but you'd be hard pressed to say what they were.  Your front porch is to the north-west, your garage door to the north, or you can walk down the road to the east to investigate the tower.
    There is a newspaper here.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > n
 [ Garage                                               Score: 60  Moves: 202 ]
-You are standing in your garage.  There is a door to the north and the
-garage door to the south.
+You are standing in your garage.  There is a door to the north and the garage door to the south.
    There is a burst water pipe and 6 inches of water here.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > n
 [ Back Porch                                           Score: 60  Moves: 203 ]
-Standing on your back porch, you faintly hear wind whistling outside.
-You can enter your back yard to the north, and there are doors to
-the west and south.
+Standing on your back porch, you faintly hear wind whistling outside. You can enter your back yard to the north, and there are doors to the west and south.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > w
 [ Utility Room                                         Score: 60  Moves: 204 ]
-You are standing next to your washer and dryer.  There is a door to the north,
-you can see your back porch through the door to the east, and your kitchen
-is to the south.
+You are standing next to your washer and dryer.  There is a door to the north, you can see your back porch through the door to the east, and your kitchen is to the south.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 
 > s
 [ Kitchen                                              Score: 60  Moves: 205 ]
-You are standing in your kitchen.  Some broken dishes are lying on the
-floor, a casualty of the earlier tremors and thunderclaps.  Your dining
-area is to the east and the utility room to the north.
+You are standing in your kitchen.  Some broken dishes are lying on the floor, a casualty of the earlier tremors and thunderclaps.  Your dining area is to the east and the utility room to the north.
    There is an electrical outlet on the wall over the counter.
    There is a Waring blender here. ( plugged in outlet )
    Tark is here, looking dazed and not quite herself.
@@ -1588,8 +1271,7 @@ You pick up the clear liquid.
 
 > e
 [ Dining Area                                          Score: 60  Moves: 219 ]
-You are in the dining area of your house.  Your table is in splinters on
-the floor.  Your kitchen is to the [west] and your living room to the [south].
+You are in the dining area of your house.  Your table is in splinters on the floor.  Your kitchen is to the [west] and your living room to the [south].
    Your DnD notebook is here, lying on the floor.
    There are ebony skeletons where your friends were sitting.
    Tark is here, looking dazed and not quite herself.

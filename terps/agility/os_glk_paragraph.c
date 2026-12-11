@@ -322,6 +322,7 @@ gagt_paragraph_page (void)
       paragraph->first_line = start;
       paragraph->special = NULL;
       paragraph->line_count = 1;
+      paragraph->runs_on = FALSE;
       paragraph->id = gagt_paragraphs_tail ? gagt_paragraphs_tail->id + 1 : 0;
 
       /* Add to the list, creating a new list if necessary. */
@@ -343,9 +344,23 @@ gagt_paragraph_page (void)
         {
           for (line = start; line != end; line = gagt_get_next_page_line (line))
             {
-              if (gagt_line_is_wait_prompt (gagt_get_next_page_line (line)))
+              gagt_lineref_t next_line;
+
+              next_line = gagt_get_next_page_line (line);
+              if (gagt_line_is_wait_prompt (next_line))
                 {
                   end = line;
+                  break;
+                }
+
+              /*
+               * An object list is a paragraph of its own, apart from the
+               * text above and below it.
+               */
+              if (next_line->in_list != line->in_list)
+                {
+                  end = line;
+                  paragraph->runs_on = TRUE;
                   break;
                 }
             }

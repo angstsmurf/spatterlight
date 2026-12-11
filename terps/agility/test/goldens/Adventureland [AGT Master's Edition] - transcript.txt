@@ -31,8 +31,7 @@ You are in the middle of a thick forest.
 [ Sunny Meadow                                            Score: 0  Moves: 1 ]
 
 Sunny Meadow
-You are in the middle of a sunny meadow.  There is a lake to the east and a
-swamp-like area to the south.
+You are in the middle of a sunny meadow.  There is a lake to the east and a swamp-like area to the south.
    There is a small sign here.
    A large dragon is asleep near the edge of the meadow.  It is snoring loudly.
 
@@ -40,8 +39,7 @@ swamp-like area to the south.
 [ Shore of a Lake                                         Score: 8  Moves: 2 ]
 
 Shore of a Lake
-You are on the shore of a large lake.  To the west is a meadow.  A thick
-forest lies to the north.  To the south you can see a large hole.
+You are on the shore of a large lake.  To the west is a meadow.  A thick forest lies to the north.  To the south you can see a large hole.
    The lake has clear blue water.
    There is a wooden sign near the edge of the water.
    There is a small golden fish here.
@@ -71,8 +69,7 @@ Something you are holding vibrated and...
 You struggle through the bog and finally reach the shore.
 
 Shore of a Lake
-You are on the shore of a large lake.  To the west is a meadow.  A thick
-forest lies to the north.  To the south you can see a large hole.
+You are on the shore of a large lake.  To the west is a meadow.  A thick forest lies to the north.  To the south you can see a large hole.
    The lake has clear blue water.
    There is a wooden sign near the edge of the water.
    There is a small golden fish here.
@@ -88,8 +85,7 @@ You are standing on the edge of a bottomless hole.  There is a small ledge a few
 You carefully climb down to the ledge inside the hole.
 
 Ledge in Bottomless Hole
-You are perched precareiously on a small ledge near the top of the bottomless
-hole.  Be careful!
+You are perched precareiously on a small ledge near the top of the bottomless hole.  Be careful!
    There is a flint and steel here.
 
 > get flint
@@ -117,8 +113,7 @@ You are in the middle of a dismal swamp.  There is a meadow to the north.
 [ Hidden Grove                                          Score: 14  Moves: 13 ]
 
 Hidden Grove
-You are in a hidden grove of trees.  It is very peaceful here.  There are
-trees all around you except to the east where you can see a swamp-like area.
+You are in a hidden grove of trees.  It is very peaceful here.  There are trees all around you except to the east where you can see a swamp-like area.
    A large sign says - PAUL'S PLACE
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
@@ -188,8 +183,7 @@ You are now carrying the smelly mud.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    A large sign is nailed to the inside of the tree stump.
    You see a dark hole leading downward.
    There is a brass lamp here.
@@ -218,8 +212,7 @@ You are now carrying the pot-of rubies.
 [ In Large Hollow Stump                                 Score: 22  Moves: 29 ]
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    A large sign is nailed to the inside of the tree stump.
@@ -267,8 +260,7 @@ The "magic" oil attracts the magic lamp.  Your lamp is now full of oil.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    A large sign is nailed to the inside of the tree stump.
@@ -361,8 +353,7 @@ You are in a small root chamber under the stump.  A dark hole leads downward.
 [ In Large Hollow Stump                                 Score: 36  Moves: 52 ]
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    A large sign is nailed to the inside of the tree stump.
@@ -395,8 +386,7 @@ You put some of the swamp gas in the bladder.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    There is some evil-smelling mud here.
    You see a statue of a small blue oxe.
@@ -569,8 +559,7 @@ You are now carrying the persian rug.
 [ Bottom of a Chasm                                     Score: 68  Moves: 83 ]
 
 Bottom of a Chasm
-You are at the bottom of a chasm.  Far above you are two ledges.  One ledge
-has a bricked-up window just above it.
+You are at the bottom of a chasm.  Far above you are two ledges.  One ledge has a bricked-up window just above it.
    The body of a bear lies to one side.  He is quite dead.
    There is golden net here.
    There is a large sign here.
@@ -622,8 +611,7 @@ You are in a small root chamber under the stump.  A dark hole leads downward.
 [ In Large Hollow Stump                                 Score: 68  Moves: 92 ]
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    There is some evil-smelling mud here.
    You see a statue of a small blue oxe.
@@ -670,8 +658,7 @@ You are standing on the edge of a bottomless hole.  There is a small ledge a few
 [ Shore of a Lake                                       Score: 76  Moves: 99 ]
 
 Shore of a Lake
-You are on the shore of a large lake.  To the west is a meadow.  A thick
-forest lies to the north.  To the south you can see a large hole.
+You are on the shore of a large lake.  To the west is a meadow.  A thick forest lies to the north.  To the south you can see a large hole.
    The lake has clear blue water.
    There is a wooden sign near the edge of the water.
    There is a small golden fish here.
@@ -706,8 +693,7 @@ You are in the middle of a dismal swamp.  There is a meadow to the north.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    There is some evil-smelling mud here.
    You see a statue of a small blue oxe.
@@ -753,8 +739,7 @@ You fill the lamp with oil.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    There is a small golden fish here.
@@ -828,8 +813,7 @@ You are in a maze of pits.  Tunnels lead off in all directions.
 [ Bottom of a Chasm                                    Score: 84  Moves: 120 ]
 
 Bottom of a Chasm
-You are at the bottom of a chasm.  Far above you are two ledges.  One ledge
-has a bricked-up window just above it.
+You are at the bottom of a chasm.  Far above you are two ledges.  One ledge has a bricked-up window just above it.
    There are several loose fire bricks laying about.
    The body of a bear lies to one side.  He is quite dead.
    There is golden net here.
@@ -935,8 +919,7 @@ You are in a small root chamber under the stump.  A dark hole leads downward.
 [ In Large Hollow Stump                                Score: 92  Moves: 137 ]
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    There is a small golden fish here.
@@ -980,8 +963,7 @@ You drop the smelly mud.
 [ Sunny Meadow                                         Score: 92  Moves: 143 ]
 
 Sunny Meadow
-You are in the middle of a sunny meadow.  There is a lake to the east and a
-swamp-like area to the south.
+You are in the middle of a sunny meadow.  There is a lake to the east and a swamp-like area to the south.
    There is a small sign here.
    A large dragon is asleep near the edge of the meadow.  It is snoring loudly.
 
@@ -1010,8 +992,7 @@ You are in the middle of a dismal swamp.  There is a meadow to the north.
 You climb into the center of the hollow stump.
 
 In Large Hollow Stump
-You are in a large hollow stump in the middle of a dismal swamp.  There is a
-hole leading down into the darkness.
+You are in a large hollow stump in the middle of a dismal swamp.  There is a hole leading down into the darkness.
    There is some jeweled fruit here.
    You see a statue of a small blue oxe.
    There is a small golden fish here.

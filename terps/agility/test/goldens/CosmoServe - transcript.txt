@@ -1422,6 +1422,7 @@ Directory of C:\DOWNLD
 ORFWRITE  EXE      347893     5-24-01
      OVRA  TXT      127457      9-7-01
     HOWTO  TXT        3876      9-7-01
+
      SWAT  COM      423830      9-7-01
    BIBLIO  TXT        4456      9-7-01
 
@@ -1651,11 +1652,7 @@ You pick up the cold pizza.
 
 > open envelope
 [ Outside Your House                                   Score: 380  Moves: 92 ]
-Finally the delivery boy finds what he is looking for and throws a box
-at the driveway by your feet. With a giggle of relief he jumps in his car and
-roars away, wafting you in a cloud of car exhaust and pepperoni fumes.
-You have opened the envelope.
-Inside, you see the following:
+Finally the delivery boy finds what he is looking for and throws a box at the driveway by your feet. With a giggle of relief he jumps in his car and roars away, wafting you in a cloud of car exhaust and pepperoni fumes. You have opened the envelope. Inside, you see the following:
    There is a Phillips screwdriver here.
 
 > open carton
@@ -3107,9 +3104,7 @@ This is the WESTERN Junction of the OUTER Ring of the space station. The circula
 [ Virtual NORTHWEST DOCK                              Score: 820  Moves: 308 ]
 You slink warily down the passageway...
 
-This is the NORTHWEST Dock on the OUTER Ring of the space station. There are
-no ships currently berthed at this dock. The circular dock curves down and
-around to the relative south and east.
+This is the NORTHWEST Dock on the OUTER Ring of the space station. There are no ships currently berthed at this dock. The circular dock curves down and around to the relative south and east.
    A gangly primate lounges in the passageway.
 
 > close left eye
@@ -3234,9 +3229,7 @@ You are in the twisting tunnels of the space station maintenance ducts. Shadows 
 [ Virtual SOUTH DOCK                                  Score: 930  Moves: 329 ]
 You squeeze through a narrow passageway and emerge in the South Dock. The small opening closes and locks behind you.
 
-This is the SOUTH Dock on the OUTER Ring of the space station. There are no
-ships currently berthed at this dock. The circular dock curves down and
-around to the relative west and east.
+This is the SOUTH Dock on the OUTER Ring of the space station. There are no ships currently berthed at this dock. The circular dock curves down and around to the relative west and east.
    A toothy canine surveys the scene.
 
 > look
@@ -3266,9 +3259,7 @@ Tony laughs. "Oh yeah, that's a bug. I'll download you a patch. By the time you 
 [ Virtual SOUTH DOCK                                 Score: 1000  Moves: 332 ]
 Suddenly Carlos appears in the room. "Hi R.J. Hey! There's my clipboard!" He takes it out of your hands. "Thanks for hanging onto this for me. I'll put you right back where you were when you got killed." Everything goes dark for a moment and then you survey your new surroundings.
 
-This is the SOUTH Dock on the OUTER Ring of the space station. There are no
-ships currently berthed at this dock. The circular dock curves down and
-around to the relative west and east.
+This is the SOUTH Dock on the OUTER Ring of the space station. There are no ships currently berthed at this dock. The circular dock curves down and around to the relative west and east.
    A gangly primate lounges in the passageway.
 
 > look

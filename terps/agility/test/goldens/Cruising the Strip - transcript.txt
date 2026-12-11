@@ -167,14 +167,12 @@ You give the bartender $1.50 and go about your business
 You turn to your left to see SLUG'S mascot singing at the top of his lungs "There's no business like show business"
 
 RESTROOM
-You smell a stench.  You see a hole carved between the stalls and a eyeball
-looking at you.  In a few moments a person is standing near you.
+You smell a stench.  You see a hole carved between the stalls and a eyeball looking at you.  In a few moments a person is standing near you.
    A good looking groupie is following you.
 
 > n
 [ Renegades                                             Score: 50  Moves: 27 ]
-Your in a sleazy bar called Renegades.  To the east is Julian, and to the west
-is W. Santa Clara.
+Your in a sleazy bar called Renegades.  To the east is Julian, and to the west is W. Santa Clara.
    A good looking groupie is following you.
 
 > w
@@ -185,8 +183,7 @@ Your on the corner.  Looking to the south you see your favorite country bar Jus'
 
 > s
 [ Jus' Country                                          Score: 50  Moves: 29 ]
-You are in Jus' Country, the band is playing (awful as usual).  To the south
-is a bar stool.
+You are in Jus' Country, the band is playing (awful as usual).  To the south is a bar stool.
    A good looking groupie is following you.
 
 > s
@@ -203,8 +200,7 @@ You give the bartender $1.50 and go about your business
 
 > n
 [ Jus' Country                                          Score: 50  Moves: 32 ]
-You are in Jus' Country, the band is playing (awful as usual).  To the south
-is a bar stool.
+You are in Jus' Country, the band is playing (awful as usual).  To the south is a bar stool.
    A good looking groupie is following you.
 
 > n
@@ -215,9 +211,7 @@ Your on the corner.  Looking to the south you see your favorite country bar Jus'
 
 > n
 [ Alameda                                               Score: 50  Moves: 34 ]
-You are standing on the Alameda. Looking to the
-south you see W. Santa Clara, to the east you see a bunch of dykes going in and
-out of the Savoy. ( a few of the women are clad in leathers).
+You are standing on the Alameda. Looking to the south you see W. Santa Clara, to the east you see a bunch of dykes going in and out of the Savoy. ( a few of the women are clad in leathers).
    You and a bunch of streetwalkers are standing on the corner
    A good looking groupie is following you.
 
@@ -226,8 +220,7 @@ out of the Savoy. ( a few of the women are clad in leathers).
 You hear grunting and snorting noises cuming from nearby
 
 You are at a Women's
- bar called the Savoy. $2.00 says the women at the door, you
-pay and enter quickly.  You see a bartender with a poofy doo.
+ bar called the Savoy. $2.00 says the women at the door, you pay and enter quickly.  You see a bartender with a poofy doo.
    A good looking groupie is following you.
 
 > nw

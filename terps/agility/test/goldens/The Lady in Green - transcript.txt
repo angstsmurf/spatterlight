@@ -126,11 +126,7 @@ The Master bedroom lies to the east, ahead of you a small window is tightly shut
 
 > e
 [ Master Bedroom                                        Score: 55  Moves: 18 ]
-  This Austerely decorated room is shaded by partially closed shutters.
-It is dominated by a large four poster bed. There is fusty smell
-suggesting a period of disuse. Two new candles stand on an otherwise
-empty sidetable.  You could enter the ladys bedroom to the south if you
-had the key.
+This Austerely decorated room is shaded by partially closed shutters. It is dominated by a large four poster bed. There is fusty smell suggesting a period of disuse. Two new candles stand on an otherwise empty sidetable.  You could enter the ladys bedroom to the south if you had the key.
    A pair of soft leather Riding Breeches lies folded nearby
 
 > get breeches
@@ -251,9 +247,7 @@ The churchyard is unlike any you have ever seen. Rich marble gravestones contras
 
 > sw
 [ CHURCH                                               Score: 105  Moves: 43 ]
-  The medieval windows allow little daylight into this dark and holy place.
-Carvings adorn the wooden trusses which support the wide arched roof. You
-pause once more, reflecting on the task which awaits you.
+The medieval windows allow little daylight into this dark and holy place. Carvings adorn the wooden trusses which support the wide arched roof. You pause once more, reflecting on the task which awaits you.
    An old leather Bible rests on a pew
 
 > get bible
@@ -342,8 +336,7 @@ You tie the rope to the barrel and run it across the pulley wheel. Carefully you
 
 A pair of wide wooden boards partially cover the cellar beneath the inn. A foul smell draws your attention to a half starved cat running down a narrow ginnel to the East. The gates to a small forge ahead of you are high and securely locked.
 
-  You can see from your map that the eastward path will take you towards
-the docks.
+You can see from your map that the eastward path will take you towards the docks.
    You can see a large beer barrel
    You see a small coil of rope
 
@@ -353,11 +346,7 @@ You manage to push the Barrel into the alley. You manouvre it, but find that it 
 
     Once empty the barrel is easily upended.
 
-  This long and very narrow alleyway is replete with unsavoury odours.
-You are relieved that light is visible both to the West and the North East
-because it is too dark to see the ground. The high walls magnify the
-shrieks and laughter coming from an open window on the first floor of
-the ale house.
+This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
    You can see a large beer barrel
 
 > u
@@ -381,11 +370,7 @@ You pick up the naval uniform.
 
 > d
 [ GINNEL                                               Score: 165  Moves: 63 ]
-  This long and very narrow alleyway is replete with unsavoury odours.
-You are relieved that light is visible both to the West and the North East
-because it is too dark to see the ground. The high walls magnify the
-shrieks and laughter coming from an open window on the first floor of
-the ale house.
+This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
    You can see a large beer barrel
 
 > remove breeches

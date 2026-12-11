@@ -215,8 +215,7 @@ It must be remembered that your uncle died in that helmet, so it's wise to keep 
 
 > open cupboard with key
 [ Banqueting Hall                                       Score: 10  Moves: 22 ]
-  You have opened the Cupboard with the key.
-Inside, you see the following:
+You have opened the Cupboard with the key. Inside, you see the following:
      The sheet music for Colonel Bogie is here.
      There is a silver flute here.
 
@@ -786,7 +785,8 @@ Low Cavern
 The Courtyard of ... you know.
   You are in a magnificent courtyard.  To the North is a beautiful palace with a tiny mouse-sized door in the front.
 
-There's a flattened fence littering the Courtyard here.. There's something here that looks like a statue of an armoured man.  It is huge!  The foot is larger than you are.
+     There's a flattened fence littering the Courtyard here..
+There's something here that looks like a statue of an armoured man.  It is huge!  The foot is larger than you are.
 
 Yes!  You're right!  It's YOUR suit of armour, and you are so small that you've just walked out of a hole in the foot to the West of you here.
 

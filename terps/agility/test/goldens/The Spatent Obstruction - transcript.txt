@@ -29,13 +29,7 @@ CHAPTER 1: TO THE AIRPORT
 [Press any key...]
 
 [ Front Of House                                          Score: 0  Moves: 0 ]
-Standing in front of your house you see small birds flying above the already
-rising sun. The house looms above. Funny, looked smaller yesterday. A few too
-many to drink does this sort of thing to people. Coming from the house is a
-cement driveway sided by red flowers. To your right and left are woods, which
-is the main reason behind buying this house. You were always in favor of the
-old wooded look. A mailbox sits at the end of the driveway and you look around,
-wondering where your car is. Maybe the guys took it for a spin after the party.
+Standing in front of your house you see small birds flying above the already rising sun. The house looms above. Funny, looked smaller yesterday. A few too many to drink does this sort of thing to people. Coming from the house is a cement driveway sided by red flowers. To your right and left are woods, which is the main reason behind buying this house. You were always in favor of the old wooded look. A mailbox sits at the end of the driveway and you look around, wondering where your car is. Maybe the guys took it for a spin after the party.
    A white mailbox sits there.
    A wooden door is attached to your house.
    There is a gold doorknob on the door.
@@ -76,11 +70,7 @@ You pick up the fran-tastic letter.
 
 > ne
 [ Back Yard                                              Score: 56  Moves: 7 ]
-This is your back yard. You are totally surrounded by woods, which makes this
-an appealing sight. Green light plays through the leaves of the surrounding
-trees. A small deck and barn are the only real things that mark the otherwise
-perfect grass. The only exit to this area is back through the small, almost
-invisible, path you came from.
+This is your back yard. You are totally surrounded by woods, which makes this an appealing sight. Green light plays through the leaves of the surrounding trees. A small deck and barn are the only real things that mark the otherwise perfect grass. The only exit to this area is back through the small, almost invisible, path you came from.
    There is an oil lamp here.
 
 > get lamp
@@ -89,13 +79,7 @@ You pick up the oil lamp.
 
 > sw
 [ Front Of House                                         Score: 56  Moves: 9 ]
-Standing in front of your house you see small birds flying above the already
-rising sun. The house looms above. Funny, looked smaller yesterday. A few too
-many to drink does this sort of thing to people. Coming from the house is a
-cement driveway sided by red flowers. To your right and left are woods, which
-is the main reason behind buying this house. You were always in favor of the
-old wooded look. A mailbox sits at the end of the driveway and you look around,
-wondering where your car is. Maybe the guys took it for a spin after the party.
+Standing in front of your house you see small birds flying above the already rising sun. The house looms above. Funny, looked smaller yesterday. A few too many to drink does this sort of thing to people. Coming from the house is a cement driveway sided by red flowers. To your right and left are woods, which is the main reason behind buying this house. You were always in favor of the old wooded look. A mailbox sits at the end of the driveway and you look around, wondering where your car is. Maybe the guys took it for a spin after the party.
    A white mailbox sits there.
    A wooden door is attached to your house.
    There is a gold doorknob on the door.
@@ -108,11 +92,7 @@ Ahhh, the kitchen. Its beautiful plastic floors and wooden cabinets make it look
 
 > e
 [ Dining room                                           Score: 63  Moves: 11 ]
-This is your dining room. A table here, set with plates and a drape, sits in
-the center of this room. On the walls hand various painting, all of very good
-quality. The walls are painted a very plain white. In one corner of the room is
-a table with a vase on it. In the other is a small desk with nothing on
-it.
+This is your dining room. A table here, set with plates and a drape, sits in the center of this room. On the walls hand various painting, all of very good quality. The walls are painted a very plain white. In one corner of the room is a table with a vase on it. In the other is a small desk with nothing on it.
    There is a tight wad of wrapped money.
 
 > get money
@@ -145,11 +125,7 @@ straining to remember it. The phone rings.
 
 Before you really have time to protest you find yourself sitting in a cab in the middle of your driveway.
 
-You are inside the yellow cab. The cab driver seems to like the idea of filling
-the small space you are in with smoke. Considering you can't see anything you
-forget the idea of leaving the cab. The cab driver starts to whistle the tune
-to On Top Of Old Smokey and he does not do a very good job. He turns to look at
-you, expecting you to say something, then turns back.
+You are inside the yellow cab. The cab driver seems to like the idea of filling the small space you are in with smoke. Considering you can't see anything you forget the idea of leaving the cab. The cab driver starts to whistle the tune to On Top Of Old Smokey and he does not do a very good job. He turns to look at you, expecting you to say something, then turns back.
    There is a yellow sign posted on the interior side of the cab.
    There is a driver in here with you.
 
@@ -166,26 +142,18 @@ You give the ticket to your driver and he flips it around in his hand, giving yo
 
 CHAPTER 2: CONVERT FROM REALITY
 
-You are on the outside of the airport. Cars whip by at speeds you can't even
-begin to imagine. Little trains, filled with people move in all directions
-while suitcases are moved from terminal to terminal. Loud noises are heard from
-the leaving and coming planes.
+You are on the outside of the airport. Cars whip by at speeds you can't even begin to imagine. Little trains, filled with people move in all directions while suitcases are moved from terminal to terminal. Loud noises are heard from the leaving and coming planes.
    There is a yellow cab here.
    There is a small letter here, laying on the ground.
 
 > n
 [ Airportal                                             Score: 83  Moves: 18 ]
-You are in an Airportal. Reall, it's just sort of a technical name the people
-here give for a hall. People walk by in all directions while the sound of
-mixed conversations are heard from all around you. To the south you see a door
-marked "TO AIR EXIT" and to the west is a door marked "FRAN-TASTIC AIRWAYS". A
-few other doors mark the halls but nothing of major interest.
+You are in an Airportal. Reall, it's just sort of a technical name the people here give for a hall. People walk by in all directions while the sound of mixed conversations are heard from all around you. To the south you see a door marked "TO AIR EXIT" and to the west is a door marked "FRAN-TASTIC AIRWAYS". A few other doors mark the halls but nothing of major interest.
    There is an orange sign hanging on the west wall.
 
 > ne
 [ Maze Of Halls                                         Score: 86  Moves: 19 ]
-This is a maze of halls. It looks very easy to get lost in here since all the
-rooms look the same.
+This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
    There is a purple sign, boarded with yellow flashing lights, posted here.
 
 > n
@@ -210,8 +178,7 @@ This is a maze of halls. It looks very easy to get lost in here since all the ro
 
 > n
 [ PRIVATE AREA                                         Score: 114  Moves: 25 ]
-This is a maze of halls. It looks very easy to get lost in here since all the
-rooms look the same.
+This is a maze of halls. It looks very easy to get lost in here since all the rooms look the same.
    There is a hole puncher here.
 
 > get puncher
@@ -225,20 +192,12 @@ You insert the ticket between the metal arms and squeeze it. A piece of your tic
 
 > n
 [ Airportal                                             Score: 99  Moves: 28 ]
-You are in an Airportal. Reall, it's just sort of a technical name the people
-here give for a hall. People walk by in all directions while the sound of
-mixed conversations are heard from all around you. To the south you see a door
-marked "TO AIR EXIT" and to the west is a door marked "FRAN-TASTIC AIRWAYS". A
-few other doors mark the halls but nothing of major interest.
+You are in an Airportal. Reall, it's just sort of a technical name the people here give for a hall. People walk by in all directions while the sound of mixed conversations are heard from all around you. To the south you see a door marked "TO AIR EXIT" and to the west is a door marked "FRAN-TASTIC AIRWAYS". A few other doors mark the halls but nothing of major interest.
    There is an orange sign hanging on the west wall.
 
 > w
 [ Machine area                                         Score: 102  Moves: 29 ]
-This is the main desk to Fran-Tastic Airways. Funny, though, there is noboby
-hanging around in this area. Signs hang on all the walls showing people hanging
-around the various places in France. You stop, thinking about how nice it will
-be to take this little vacation and about the fact that it is costing you
-nothing.
+This is the main desk to Fran-Tastic Airways. Funny, though, there is noboby hanging around in this area. Signs hang on all the walls showing people hanging around the various places in France. You stop, thinking about how nice it will be to take this little vacation and about the fact that it is costing you nothing.
    There is a huge machine here.
    There is a green sign posted under the machine.
    There is a metal lever attached to the machine.
@@ -281,10 +240,7 @@ You're carrying:
 
 > e
 [ Seating                                              Score: 125  Moves: 33 ]
-This is the seating section for the passengers of the plane. Some people have
-already started seating and a few are even seated. Besides the seats, this
-looks much like the other room, both covered with the same brown material for
-the walls and various compartments cover what little space there is.
+This is the seating section for the passengers of the plane. Some people have already started seating and a few are even seated. Besides the seats, this looks much like the other room, both covered with the same brown material for the walls and various compartments cover what little space there is.
    An airline attendant walks around greeting people.
 
 > give attendant
@@ -303,11 +259,7 @@ You walk up to here and begin to speak.
 
 > ne
 [ Bathroom                                             Score: 143  Moves: 35 ]
-This is the bathroom to the plane. It looks like many of the sythetic batrooms
-all planes seem to have. Dim light flows from the ceiling while the soft
-humming of the plane can be heard. A toilet, which seems almost too big to be
-in this room, is sitting near the wall.  Cabinets line the walls to your
-right, under which stands a sink.
+This is the bathroom to the plane. It looks like many of the sythetic batrooms all planes seem to have. Dim light flows from the ceiling while the soft humming of the plane can be heard. A toilet, which seems almost too big to be in this room, is sitting near the wall.  Cabinets line the walls to your right, under which stands a sink.
    Someone seems to have left a 9-volt battery here.
 
 > get battery
@@ -366,28 +318,17 @@ seconds."
  "By the way, my name is Lexter."
  "Nice to meet you Lexter. My name is Aber Johnson."
 
-The room seems to be flooded with a red light. Its almost blinding and your not
-really sure if that's the reason for not being able to see the walls. There is
-no way to tell exits to this room because the room has no walls. It just
-travels into infinity. That is all you really see, red light and no enits or
-walls or any borders to this room.
+The room seems to be flooded with a red light. Its almost blinding and your not really sure if that's the reason for not being able to see the walls. There is no way to tell exits to this room because the room has no walls. It just travels into infinity. That is all you really see, red light and no enits or walls or any borders to this room.
    Lexter the robot is here.
 
 > look
 [ Red Room                                             Score: 143  Moves: 42 ]
-The room seems to be flooded with a red light. Its almost blinding and your not
-really sure if that's the reason for not being able to see the walls. There is
-no way to tell exits to this room because the room has no walls. It just
-travels into infinity. That is all you really see, red light and no enits or
-walls or any borders to this room.
+The room seems to be flooded with a red light. Its almost blinding and your not really sure if that's the reason for not being able to see the walls. There is no way to tell exits to this room because the room has no walls. It just travels into infinity. That is all you really see, red light and no enits or walls or any borders to this room.
    Lexter the robot is here.
 
 > n
 [ Blue Room                                            Score: 146  Moves: 43 ]
-This room is almost the same to the red room except this room is flooded with a
-hue of blue light. Unlike the red room, this room seems to contain shadows and
-bits of black areas. If only you had a camera. The walls of this room look much
-like a painting, with dancing lights and shades of blue, black, and white.
+This room is almost the same to the red room except this room is flooded with a hue of blue light. Unlike the red room, this room seems to contain shadows and bits of black areas. If only you had a camera. The walls of this room look much like a painting, with dancing lights and shades of blue, black, and white.
    There is a huge hole in the ceiling that probably leads to an upper level.
    Lexter the robot is here.
 
@@ -425,11 +366,7 @@ Lexter seems to move his head to the ceiling and he begins to look at the hole i
 
 CHAPTER 3: KNOWLEDGE IS A RARE OCCASION
 
-This room is colored totally white and, like the red room you were just in
-before, there is no way to tell where the walls start or end. There is no way
-to establish borders. But, you are finally able to make out details of objects
-located around the room. There are various levitating cabinets and, what looks
-to be, science related objects.
+This room is colored totally white and, like the red room you were just in before, there is no way to tell where the walls start or end. There is no way to establish borders. But, you are finally able to make out details of objects located around the room. There are various levitating cabinets and, what looks to be, science related objects.
    There is a huge hole in the floor of this room.
    There is a scientist running around the room.
    Lexter the robot is here.
@@ -470,18 +407,13 @@ to be, science related objects.
  "Very well. All I can do is wish you good luck."
  You thank the scientist and follow him through a few passages to the planet's top.
 
-This is the actual top of the planet. As far as you can see there is no animals
-or signs of life. There are various shaped rocks, all of different shades of
-brown and black. A desert can be seen is the distence and a few cliffs are seen
-to the far east.
+This is the actual top of the planet. As far as you can see there is no animals or signs of life. There are various shaped rocks, all of different shades of brown and black. A desert can be seen is the distence and a few cliffs are seen to the far east.
    There is a large rock sitting in the middle of some sand.
    Lexter the robot is here.
 
 > s
 [ Desert                                               Score: 156  Moves: 50 ]
-This is a desert. Sand, or what seems to be sand, is everywhere. There are no
-features to this place. Everything is a simple brown tint which causes great
-strain on your eyes.
+This is a desert. Sand, or what seems to be sand, is everywhere. There are no features to this place. Everything is a simple brown tint which causes great strain on your eyes.
    Sand seems to be everywhere.
    Lexter the robot is here.
 
@@ -491,13 +423,7 @@ You walk around, kicking sand, until you decide to give up. Finally, you trip ov
 
 > e
 [ Tree Span                                            Score: 166  Moves: 52 ]
-This whole area is filled with trees. It's almost a forest of lush green ivory.
-These plants seem normal and almost exact to the type seen on Earth. But, one
-thing seems strange. Each and every tree is planted at the exact same distance
-from the others so the whole area seems almost to the point that if you look at
-one tree all the others are invisible. This causes a sort of "blinking" and the
-illusion of shifting planets is seen. You almost pass out from the sight but
-regain control.
+This whole area is filled with trees. It's almost a forest of lush green ivory. These plants seem normal and almost exact to the type seen on Earth. But, one thing seems strange. Each and every tree is planted at the exact same distance from the others so the whole area seems almost to the point that if you look at one tree all the others are invisible. This causes a sort of "blinking" and the illusion of shifting planets is seen. You almost pass out from the sight but regain control.
    A large tree stands out from the rest.
    Lexter the robot is here.
 
@@ -507,40 +433,24 @@ You pick a tree that looks like you would be able to climb it and you do. You no
 
 > w
 [ Desert                                               Score: 166  Moves: 54 ]
-This is a desert. Sand, or what seems to be sand, is everywhere. There are no
-features to this place. Everything is a simple brown tint which causes great
-strain on your eyes.
+This is a desert. Sand, or what seems to be sand, is everywhere. There are no features to this place. Everything is a simple brown tint which causes great strain on your eyes.
    Sand seems to be everywhere.
    Lexter the robot is here.
 
 > n
 [ Planet Top                                           Score: 166  Moves: 55 ]
-This is the actual top of the planet. As far as you can see there is no animals
-or signs of life. There are various shaped rocks, all of different shades of
-brown and black. A desert can be seen is the distence and a few cliffs are seen
-to the far east.
+This is the actual top of the planet. As far as you can see there is no animals or signs of life. There are various shaped rocks, all of different shades of brown and black. A desert can be seen is the distence and a few cliffs are seen to the far east.
    There is a large rock sitting in the middle of some sand.
    Lexter the robot is here.
 
 > e
 [ Cliff Edge                                           Score: 166  Moves: 56 ]
-This is the edge of a cliff. It seems that this planet has vast underground
-tunnels. If you peer over the edge of the cliff you can see noth but darkness
-below. You decide against standing on the edge. The first signs of plant life
-are seen growing on the edge of the cliff. The plants seem almost alive and
-they seem to be feeding off each other. You are watching a life process happen
-before your very eyes. Plants grow at speeds which allow the growth process to
-be seen with the human eye. As each plant reaches what seems to be later
-in their life cycle another one of the smaller plants eat it with some sort of
-deformed mouth. You change your field of view to the west and see nothingness.
+This is the edge of a cliff. It seems that this planet has vast underground tunnels. If you peer over the edge of the cliff you can see noth but darkness below. You decide against standing on the edge. The first signs of plant life are seen growing on the edge of the cliff. The plants seem almost alive and they seem to be feeding off each other. You are watching a life process happen before your very eyes. Plants grow at speeds which allow the growth process to be seen with the human eye. As each plant reaches what seems to be later in their life cycle another one of the smaller plants eat it with some sort of deformed mouth. You change your field of view to the west and see nothingness.
    Lexter the robot is here.
 
 > d
 [ Cliff Bottom                                         Score: 175  Moves: 57 ]
-This is the bottom of the cliff you were just standing on. If you look up you
-can various holes in the cliff wall. You see the point you were just standing
-on, on the top lever of the cliff. You look on all sides and notice this whole
-place is simple a hole. There is no way to go but back the way you came.
+This is the bottom of the cliff you were just standing on. If you look up you can various holes in the cliff wall. You see the point you were just standing on, on the top lever of the cliff. You look on all sides and notice this whole place is simple a hole. There is no way to go but back the way you came.
    There is a dead fish here.
    There is a rusty knife here.
    Lexter the robot is here.
@@ -555,23 +465,12 @@ You pick up the rusty knife.
 
 > u
 [ Cliff Edge                                           Score: 175  Moves: 60 ]
-This is the edge of a cliff. It seems that this planet has vast underground
-tunnels. If you peer over the edge of the cliff you can see noth but darkness
-below. You decide against standing on the edge. The first signs of plant life
-are seen growing on the edge of the cliff. The plants seem almost alive and
-they seem to be feeding off each other. You are watching a life process happen
-before your very eyes. Plants grow at speeds which allow the growth process to
-be seen with the human eye. As each plant reaches what seems to be later
-in their life cycle another one of the smaller plants eat it with some sort of
-deformed mouth. You change your field of view to the west and see nothingness.
+This is the edge of a cliff. It seems that this planet has vast underground tunnels. If you peer over the edge of the cliff you can see noth but darkness below. You decide against standing on the edge. The first signs of plant life are seen growing on the edge of the cliff. The plants seem almost alive and they seem to be feeding off each other. You are watching a life process happen before your very eyes. Plants grow at speeds which allow the growth process to be seen with the human eye. As each plant reaches what seems to be later in their life cycle another one of the smaller plants eat it with some sort of deformed mouth. You change your field of view to the west and see nothingness.
    Lexter the robot is here.
 
 > w
 [ Planet Top                                           Score: 175  Moves: 61 ]
-This is the actual top of the planet. As far as you can see there is no animals
-or signs of life. There are various shaped rocks, all of different shades of
-brown and black. A desert can be seen is the distence and a few cliffs are seen
-to the far east.
+This is the actual top of the planet. As far as you can see there is no animals or signs of life. There are various shaped rocks, all of different shades of brown and black. A desert can be seen is the distence and a few cliffs are seen to the far east.
    There is a large rock sitting in the middle of some sand.
    Lexter the robot is here.
 
@@ -579,35 +478,20 @@ to the far east.
 [ Planet Top                                           Score: 180  Moves: 62 ]
 You move the rock, pushing with all your strength, and you notice the rock was covering a hole. As you finish pushing the rock it falls into the hole and lands with a thud at the bottom.
 
-This is the actual top of the planet. As far as you can see there is no animals
-or signs of life. There are various shaped rocks, all of different shades of
-brown and black. A desert can be seen is the distence and a few cliffs are seen
-to the far east.
+This is the actual top of the planet. As far as you can see there is no animals or signs of life. There are various shaped rocks, all of different shades of brown and black. A desert can be seen is the distence and a few cliffs are seen to the far east.
    There is a deep hole where the rock used to be.
    Lexter the robot is here.
 
 > d
 [ Ice Cavern                                           Score: 185  Moves: 63 ]
-This cavern is total ice. The walls are ice and the ceiling is a perfect dome
-of ice. Your feet make neat prints in the snow that covers the floor of this
-cavern. It's very cold in here and there seems to be no life or signs of life
-anywhere near here. A few small plants grow neat the walls but those, like
-everything elce in here, are white.
+This cavern is total ice. The walls are ice and the ceiling is a perfect dome of ice. Your feet make neat prints in the snow that covers the floor of this cavern. It's very cold in here and there seems to be no life or signs of life anywhere near here. A few small plants grow neat the walls but those, like everything elce in here, are white.
    Lexter the robot is here.
 
 > light match
 [ Fire Cavern                                          Score: 190  Moves: 64 ]
 You open the book of matches and pull out one match. You light and and watch the colors play off the ice walls. The flame reaches your fingers and you scream in pain. The match goes flying through the air and hits a snow bank on the east wall. To your surprise the match melts right through the wall. You walk over, noticing the wall is very thin and you break through it, entering another room.
 
-This cavern contains natural fires. You've read about such things back on Earth
-but you've never actually seen them. A natural fire is one that is coming from
-a small hole, that is supposed to lead to the core of the earth. This causes
-embers from the surface to turn to coal or near coal ash. These because of this
-they burn forever. Well, this room is loaded with fire. Your in no danger of
-burning or dying of the smoke. All the smoke is excaping from the open ceiling
-and fires such as these are always in control. Just as long as you don't get
-too close you will be fine. But, the heat in here is very strong and, if you
-spend too much time in here, it's possible you could die of dehydration.
+This cavern contains natural fires. You've read about such things back on Earth but you've never actually seen them. A natural fire is one that is coming from a small hole, that is supposed to lead to the core of the earth. This causes embers from the surface to turn to coal or near coal ash. These because of this they burn forever. Well, this room is loaded with fire. Your in no danger of burning or dying of the smoke. All the smoke is excaping from the open ceiling and fires such as these are always in control. Just as long as you don't get too close you will be fine. But, the heat in here is very strong and, if you spend too much time in here, it's possible you could die of dehydration.
    Lexter the robot is here.
 
 > drink soda
@@ -616,65 +500,34 @@ You guzzle the soda and realize that it is probably the worst you have ever tast
 
 > n
 [ Fire Hall                                            Score: 187  Moves: 66 ]
-This is just a simple hallway. Small flames of fire can be seen coming out of
-the walls. It seems to be getting real hot, almost to the point where you feel
-like resting or running out of the room. No smoke is produced by these little
-fires but the seems to be giving off an excess of heat.
+This is just a simple hallway. Small flames of fire can be seen coming out of the walls. It seems to be getting real hot, almost to the point where you feel like resting or running out of the room. No smoke is produced by these little fires but the seems to be giving off an excess of heat.
    Lexter the robot is here.
 
 > n
 [ Fire Ring                                            Score: 189  Moves: 67 ]
-This room is totally empty. The only things in here are two exit. The walls are
-solid rock and there are 12 small fires in the center of this room, forming a
-ring. You haveno chance of burning yourself since these fires seem to be under
-control. The heat in here is very great and you doubt if you will last much
-longer.
+This room is totally empty. The only things in here are two exit. The walls are solid rock and there are 12 small fires in the center of this room, forming a ring. You haveno chance of burning yourself since these fires seem to be under control. The heat in here is very great and you doubt if you will last much longer.
    Lexter the robot is here.
 
 > e
 [ Fire Walk                                            Score: 191  Moves: 68 ]
-Fis is a fire bridge. A small slab of stone serves as a bringe across a large
-pool of lave. The heat is getting almost to the point where you feel like your
-going to pass out. Lava boils under you shooting small blobs of lava up to
-where you are walking. You are hurrying to make it across the bridge while
-trying not to get hit with the lava blobs, which would probably cause you to go
-up in flames.
+Fis is a fire bridge. A small slab of stone serves as a bringe across a large pool of lave. The heat is getting almost to the point where you feel like your going to pass out. Lava boils under you shooting small blobs of lava up to where you are walking. You are hurrying to make it across the bridge while trying not to get hit with the lava blobs, which would probably cause you to go up in flames.
    Lexter the robot is here.
 
 > s
 [ Fire Exit                                            Score: 196  Moves: 69 ]
-This room actually seems to be the exit. You can actually feel a breeze coming
-from the south.It seems like you are going to make it out of this hell you are
-in. There are no lille fires in this room and no lava flows under your feat.
-The walls are all rock and seem to be giving off steam. Those are the only
-feelings of heat you are getting and you stop a moment to catch your breath.
+This room actually seems to be the exit. You can actually feel a breeze coming from the south.It seems like you are going to make it out of this hell you are in. There are no lille fires in this room and no lava flows under your feat. The walls are all rock and seem to be giving off steam. Those are the only feelings of heat you are getting and you stop a moment to catch your breath.
    Lexter the robot is here.
 
 > s
 [ Wind Cavern                                          Score: 201  Moves: 70 ]
-This cavern has high holes in the ceiling. It's obvious these holes must lead
-to a windy chamber because air speeds through these natural holes and fills
-this whole room with wind. The wind is so strong, in fact, that you have to
-struggle just to hold your balence. Everything elce in here is pretty normal.
-The walls look like granite and the floor is normal dirt. The walls are all
-indented with small holes, probably from flying bits of loose granite. The
-funny thing about this room is the fact that the dirt stays on the ground and
-the wind doesn;t seem to throw any of it into the air even though it is almost
-enough to knock you over.
+This cavern has high holes in the ceiling. It's obvious these holes must lead to a windy chamber because air speeds through these natural holes and fills this whole room with wind. The wind is so strong, in fact, that you have to struggle just to hold your balence. Everything elce in here is pretty normal. The walls look like granite and the floor is normal dirt. The walls are all indented with small holes, probably from flying bits of loose granite. The funny thing about this room is the fact that the dirt stays on the ground and the wind doesn;t seem to throw any of it into the air even though it is almost enough to knock you over.
    Lexter the robot is here.
 
 > play flute
 [ Water Cavern                                         Score: 206  Moves: 71 ]
 You pull the flute out and study it for a few seconds before rising it to your mouth. You blow into the small opening and press a few keys. Considering the way your using the thing, it should sound terrible. But, to your surprise, beautiful music comes from the flute. The entire flute starts to glow and the music starts to get faster even though you are blowing at the same rate. Suddenly, the wind that is being blown from the small holes, in the cavern ceiling, stops. The wind picks up again but this time it matches every note you produce on the flute. The entire cavern is filled with beautiful music. You stop playing, realizing this isn't getting you anywhere, and a hole in the hall opens to reveal a passage way. You follow it, knowing you have no other choice.
 
-This cavern is filled with three beautiful lakes. One of these lakes look like
-it is filled with water. The two others are a pinkish liquid. The walls of the
-cavern are either made by some living thing or its just that natural occurance
-has made them smooth to the point where you can almost see your reflection in
-the rock. Also, there are signs of animal life. Small colored creatures fly
-around the room and drink from the three lakes. Each time one of these
-creatures hit the water they change color. The whole room is perfect beauty
-with the pink liakes and color changing creatures.
+This cavern is filled with three beautiful lakes. One of these lakes look like it is filled with water. The two others are a pinkish liquid. The walls of the cavern are either made by some living thing or its just that natural occurance has made them smooth to the point where you can almost see your reflection in the rock. Also, there are signs of animal life. Small colored creatures fly around the room and drink from the three lakes. Each time one of these creatures hit the water they change color. The whole room is perfect beauty with the pink liakes and color changing creatures.
    Lexter the robot is here.
 
 > drop fish
@@ -708,11 +561,7 @@ will be fine."
 swimming through an underwater cavern. You come out and thank the fish before
 he swims back.
 
-This room is made of  glass. with the glass positioned in a way so it reflects
-all the ligh entering the room you are able to see hundreds of reflections of
-youself. You now notice haw bad you really look. It's about time for a shave
-and maybe a nice hot meal. Besides that glass the rooms ceiling is not visible
-and the floor seems to be made of a black marble.
+This room is made of  glass. with the glass positioned in a way so it reflects all the ligh entering the room you are able to see hundreds of reflections of youself. You now notice haw bad you really look. It's about time for a shave and maybe a nice hot meal. Besides that glass the rooms ceiling is not visible and the floor seems to be made of a black marble.
    There is a huge Metan here.
 
 > kill metan with knife
@@ -725,15 +574,7 @@ You pick up the rusty knife.
 
 > ne
 [ Scientist's Domain                                   Score: 219  Moves: 75 ]
-This is another lab like the one you were in about 3 hours ago. But this one
-should be called a domain. It looks like it was dug right into a wall of a
-cliff and the natural shelfs contain various electric equipment that is beyond
-what you have ever seen. The ceiling is not visible and movement can be seen
-from above. You take into consideration that fact that it is dark and the
-ceiling is high. So, the movement must be bats. You have a strange feeling,
-though, that what ever is flying around up there is about a million times that
-size of a bat and is ready to eat anything that moves. It's probably just your
-imagination, Aber.
+This is another lab like the one you were in about 3 hours ago. But this one should be called a domain. It looks like it was dug right into a wall of a cliff and the natural shelfs contain various electric equipment that is beyond what you have ever seen. The ceiling is not visible and movement can be seen from above. You take into consideration that fact that it is dark and the ceiling is high. So, the movement must be bats. You have a strange feeling, though, that what ever is flying around up there is about a million times that size of a bat and is ready to eat anything that moves. It's probably just your imagination, Aber.
    There is an old man sitting here.
 
 > talk man
@@ -772,24 +613,13 @@ This is the ship's main deck. This is where most of all the work would be done i
 
 > n
 [ Enemy Computer Room                                  Score: 219  Moves: 77 ]
-This room, as it is labeled from a sign, is the enemy computer room. The best
-guess you can make is that this is the room your supposed to run to if an enemy
-attacks. You just better hope against that because you have no idea what
-anything does in here. A large computer sits in the center of the room and the
-walls are painted totally black. Various maps and charts are mounted on the
-wall andthe computer seems to be running. Maybe, if your lucky, this thing runs
-by itself.
+This room, as it is labeled from a sign, is the enemy computer room. The best guess you can make is that this is the room your supposed to run to if an enemy attacks. You just better hope against that because you have no idea what anything does in here. A large computer sits in the center of the room and the walls are painted totally black. Various maps and charts are mounted on the wall andthe computer seems to be running. Maybe, if your lucky, this thing runs by itself.
    The enemy computer is humming along.
    There is a red button on the enemy computer, flashing red.
 
 > w
 [ Ship's Engine Room                                   Score: 219  Moves: 78 ]
-This is the engine room. A large beam of light reaches the ceiling and
-continues to the floor. The beam itself is really hard to describe because you
-can only look at it for a second before your eyes feel like they should be
-melting out of your skull. This room, unlike the empty main deck, does have
-computers and chairs of sorts. But, as the rest of the ship, it is running all
-by itself without any help.
+This is the engine room. A large beam of light reaches the ceiling and continues to the floor. The beam itself is really hard to describe because you can only look at it for a second before your eyes feel like they should be melting out of your skull. This room, unlike the empty main deck, does have computers and chairs of sorts. But, as the rest of the ship, it is running all by itself without any help.
    There is a gun here.
 
 > get gun
@@ -798,13 +628,7 @@ You pick up the lazer gun.
 
 > e
 [ Enemy Computer Room                                  Score: 219  Moves: 80 ]
-This room, as it is labeled from a sign, is the enemy computer room. The best
-guess you can make is that this is the room your supposed to run to if an enemy
-attacks. You just better hope against that because you have no idea what
-anything does in here. A large computer sits in the center of the room and the
-walls are painted totally black. Various maps and charts are mounted on the
-wall andthe computer seems to be running. Maybe, if your lucky, this thing runs
-by itself.
+This room, as it is labeled from a sign, is the enemy computer room. The best guess you can make is that this is the room your supposed to run to if an enemy attacks. You just better hope against that because you have no idea what anything does in here. A large computer sits in the center of the room and the walls are painted totally black. Various maps and charts are mounted on the wall andthe computer seems to be running. Maybe, if your lucky, this thing runs by itself.
    The enemy computer is humming along.
    There is a red button on the enemy computer, flashing red.
 
@@ -826,10 +650,7 @@ This is the sleeping quarters. Small cots, about 10 of them, fill the room. In o
 
 > n
 [ Ship's Bathroom                                      Score: 219  Moves: 83 ]
-This is the bathroom. You figure they do it the same way here as you did back
-home. A toilet and sink are the only items in this room. There is nothing odd
-about them and it looks much like a bathroom that would be locted on an
-airplane or train back on Earth.
+This is the bathroom. You figure they do it the same way here as you did back home. A toilet and sink are the only items in this room. There is nothing odd about them and it looks much like a bathroom that would be locted on an airplane or train back on Earth.
    There is a business card laying on the ground.
 
 > get card
@@ -845,13 +666,7 @@ Leading in HoloDeck Entertainment. Call us at: Magawyrdy Only from location of p
 [ HoloDeck Entertainment Co.                           Score: 219  Moves: 86 ]
 Refering to the business card you yell into the air the word "MAGAWYRDY" and you watch as your hands and arms disappear. You find yourself in a room, not knowing if it's on your ship or not.
 
-This is the HoloDeck Entertainment Company. A robot sits in the center of the
-room, probably to sell their product. You figure that the HoloDeck Co. is a
-traveling one. When you said the magic word you were not transported across the
-universe but the Co. was transported to you. So, in reality, you are still on
-your ship and this is just another temporary room. The walls of this room are a
-sort of yellow grid on black wall. That's about the only thing that makes this
-room even the least bit interesting.
+This is the HoloDeck Entertainment Company. A robot sits in the center of the room, probably to sell their product. You figure that the HoloDeck Co. is a traveling one. When you said the magic word you were not transported across the universe but the Co. was transported to you. So, in reality, you are still on your ship and this is just another temporary room. The walls of this room are a sort of yellow grid on black wall. That's about the only thing that makes this room even the least bit interesting.
    There is a Droid mounted in the center of this room.
 
 > talk droid
@@ -893,13 +708,7 @@ This is the kitchen. If you felt like eating something this would probably be th
 
 > w
 [ Enemy Computer Room                                  Score: 219  Moves: 91 ]
-This room, as it is labeled from a sign, is the enemy computer room. The best
-guess you can make is that this is the room your supposed to run to if an enemy
-attacks. You just better hope against that because you have no idea what
-anything does in here. A large computer sits in the center of the room and the
-walls are painted totally black. Various maps and charts are mounted on the
-wall andthe computer seems to be running. Maybe, if your lucky, this thing runs
-by itself.
+This room, as it is labeled from a sign, is the enemy computer room. The best guess you can make is that this is the room your supposed to run to if an enemy attacks. You just better hope against that because you have no idea what anything does in here. A large computer sits in the center of the room and the walls are painted totally black. Various maps and charts are mounted on the wall andthe computer seems to be running. Maybe, if your lucky, this thing runs by itself.
    The enemy computer is humming along.
    There is a red button on the enemy computer, flashing red.
 
@@ -1025,12 +834,7 @@ This part of the planet is tatally empty. The ground is totally flat and there i
 
 > e
 [ Natural Lake                                        Score: 219  Moves: 111 ]
-This, unlike to the west, contains great detail. There is a beautiful round
-lake with crystal clear water. Various plants and grass are covering the edges
-of the lake and the sky contains the detail you would expect the sky to
-contain. Floating clouds and small blue and yellow birds fill the sky. The
-grass stops to the east and in the eastern distance you see what seems to be
-many flat stones standing on their edge.
+This, unlike to the west, contains great detail. There is a beautiful round lake with crystal clear water. Various plants and grass are covering the edges of the lake and the sky contains the detail you would expect the sky to contain. Floating clouds and small blue and yellow birds fill the sky. The grass stops to the east and in the eastern distance you see what seems to be many flat stones standing on their edge.
    There is a big ugly dog here.
 
 > kill dog with knife
@@ -1043,11 +847,7 @@ You pick up the rusty knife.
 
 > e
 [ Burial Grounds                                      Score: 219  Moves: 114 ]
-The ground here is dirt, just like the stuff that comes from back home. But, no
-plants cover this area and about a dozen flat stones cover the area. It's
-obvious there was a mass burial here because all the stones contain the same
-marks: II.IV.  The only thing you can compare the markings to is roman numerals
-but you figure they probably mean something totally different.
+The ground here is dirt, just like the stuff that comes from back home. But, no plants cover this area and about a dozen flat stones cover the area. It's obvious there was a mass burial here because all the stones contain the same marks: II.IV.  The only thing you can compare the markings to is roman numerals but you figure they probably mean something totally different.
    There is a keycard here.
 
 > get keycard
@@ -1076,10 +876,7 @@ This part of the planet is tatally empty. The ground is totally flat and there i
 
 > n
 [ Desert Strip                                        Score: 219  Moves: 120 ]
-This part of the planet seems to be much desert. A few small plants grw here
-and there but nothing too exciting. In the background mountains and a small
-river is seen. To the naked eye, everything looks almost the same to earth
-except for the light pink sky that is around you.
+This part of the planet seems to be much desert. A few small plants grw here and there but nothing too exciting. In the background mountains and a small river is seen. To the naked eye, everything looks almost the same to earth except for the light pink sky that is around you.
    There is a wooden sign bolted into the ground here.
 
 > sign name
@@ -1090,11 +887,7 @@ This is some sort of secret underground cavern. If you look up you see the hole 
 
 > sw
 [ Cliff Cavern                                        Score: 219  Moves: 122 ]
-This cavern looks like a cavern should. You can only move a little bit in any
-direction because the cavern drops off to a deep cliff. If you look over the
-cliff water is seen below but it's too big a drop to try jumping it and even if
-you landed in the water you would probably break some bones. You really can't
-move anywhere but back the way you came because the cliff surrounds you.
+This cavern looks like a cavern should. You can only move a little bit in any direction because the cavern drops off to a deep cliff. If you look over the cliff water is seen below but it's too big a drop to try jumping it and even if you landed in the water you would probably break some bones. You really can't move anywhere but back the way you came because the cliff surrounds you.
    There is a huge heavy axe here.
 
 > get axe
@@ -1107,10 +900,7 @@ This is some sort of secret underground cavern. If you look up you see the hole 
 
 > e
 [ White Cavern                                        Score: 219  Moves: 125 ]
-This part of the cavern is totally white. It seems like somebody painted a
-regular cave with white paint. But, close examination shows that the stone that
-makes the walls is white in color. The change from darkness to light gives you
-a headache but the pure white cavern is really a sight of beauty.
+This part of the cavern is totally white. It seems like somebody painted a regular cave with white paint. But, close examination shows that the stone that makes the walls is white in color. The change from darkness to light gives you a headache but the pure white cavern is really a sight of beauty.
    There is a pile of wood here.
 
 > chop wood
@@ -1121,12 +911,7 @@ This part of the caverns were hidden. It looks much like the other parts of the 
 
 > se
 [ Metal Cavern                                        Score: 219  Moves: 127 ]
-This Cavern seems to have been built. Unlike the other caverns, this one has no
-features. Its simply a "metal box". This could possibly be a trap to visiters
-because there seems to be no way out. Metal bols hold the room together. Forget
-about taking them out, either. The bolts are melted into the cavern's wall. The
-person (or thing) who built this room sure did put loads of work into it. The
-walls are smooth and reflect the little light there is in here.
+This Cavern seems to have been built. Unlike the other caverns, this one has no features. Its simply a "metal box". This could possibly be a trap to visiters because there seems to be no way out. Metal bols hold the room together. Forget about taking them out, either. The bolts are melted into the cavern's wall. The person (or thing) who built this room sure did put loads of work into it. The walls are smooth and reflect the little light there is in here.
    There is a doctor here, sitting in a chair reading.
    There is a huge metal door on the east wall.
 
@@ -1142,11 +927,7 @@ This is just a simple hall. There are really no features worth talking about exc
 
 > s
 [ Spatent Room                                        Score: 219  Moves: 129 ]
-This is the Spatent room. The walls have been painted black, probably so that
-light does not enter the room. A large machine, that looks very similar to a
-huge pump, sits in the center of the room. It's running and large pistons and
-gears are turning on it. The room is very large to hold the huge machine and no
-exits are visible because of the great darkness that covers this room.
+This is the Spatent room. The walls have been painted black, probably so that light does not enter the room. A large machine, that looks very similar to a huge pump, sits in the center of the room. It's running and large pistons and gears are turning on it. The room is very large to hold the huge machine and no exits are visible because of the great darkness that covers this room.
    There is a large machine bolted to the floor here.
    There is a green Dial attached to the machine.
 

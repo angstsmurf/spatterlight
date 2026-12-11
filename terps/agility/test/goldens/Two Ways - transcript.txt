@@ -49,22 +49,14 @@ Miserable traveler that you are, once again, you stumble over some unseen object
 t
 
 [ DESERT TRAIL                                            Score: 0  Moves: 0 ]
-You are sprawled near the end of a long, dusty, desert trail that winds its
-way invisibly across the darkened landscape  behind you. Hoping that your long
-trek through the night will soon end, and more than willing to forget it, you
-gather yourself and prepare to forge ahead.
+You are sprawled near the end of a long, dusty, desert trail that winds its way invisibly across the darkened landscape  behind you. Hoping that your long trek through the night will soon end, and more than willing to forget it, you gather yourself and prepare to forge ahead.
    There is an unseen object here.
 
 > touch object
 [ DESERT TRAIL                                            Score: 6  Moves: 1 ]
 After groping about in the dark for a bit, you manage to find a discarded sword and scabbard.
 
-You are squatting near the end of a long, dusty, desert trail that winds its
-way invisibly westward across the darkened landscape  behind you. Convinced
-that your long trek through the night will soon be over, and already beginning
-to push its memories toward the recesses of your mind, you prepare to forge
-ahead.  Your eager senses tell you that the day-spring is swelling just below
-the horizon.
+You are squatting near the end of a long, dusty, desert trail that winds its way invisibly westward across the darkened landscape  behind you. Convinced that your long trek through the night will soon be over, and already beginning to push its memories toward the recesses of your mind, you prepare to forge ahead.  Your eager senses tell you that the day-spring is swelling just below the horizon.
    There is a discarded sword here.
       TRUTH and LIGHT reside (in the sword)
 
@@ -78,12 +70,7 @@ You move steadily along the trail beneath an ever expanding vault of azure sky. 
 
 > e
 [ BEND IN TRAIL                                           Score: 6  Moves: 4 ]
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
@@ -91,17 +78,13 @@ lie ahead.
 [ NARROW PATH                                            Score: 12  Moves: 5 ]
 Pushing the foliage aside you see angling off to the right a narrow path which had been hidden by the tree.  You decide quickly to follow it.
 
-As you walk along the path, it is obvious that not much traffic comes this way.
-Rounding an outcropping of rock, suddenly, you come face-to-face with a man
-dressed in the garb of an old Roman citizen.
+As you walk along the path, it is obvious that not much traffic comes this way. Rounding an outcropping of rock, suddenly, you come face-to-face with a man dressed in the garb of an old Roman citizen.
    You see a scroll.
    There is an old Roman here with some good news for you.
 
 > s
 [ NARROW PATH                                             Score: 7  Moves: 6 ]
-You stroll along the path toward your destination in a somewhat reflective
-mood.  Ahead you see another traveler coming along the path.  Her smile is
-sincere and she moves with an air of confidence and purpose.
+You stroll along the path toward your destination in a somewhat reflective mood.  Ahead you see another traveler coming along the path.  Her smile is sincere and she moves with an air of confidence and purpose.
    There is a woman on the path.
 
 > e
@@ -133,16 +116,12 @@ You pick up the discarded sword.
 
 > w
 [ NARROW PATH                                            Score: 8  Moves: 10 ]
-You stroll along the path toward your destination in a somewhat reflective
-mood.  Ahead you see another traveler coming along the path.  Her smile is
-sincere and she moves with an air of confidence and purpose.
+You stroll along the path toward your destination in a somewhat reflective mood.  Ahead you see another traveler coming along the path.  Her smile is sincere and she moves with an air of confidence and purpose.
    There is a woman on the path.
 
 > n
 [ NARROW PATH                                           Score: 13  Moves: 11 ]
-As you walk along the path, it is obvious that not much traffic comes this way.
-Rounding an outcropping of rock, suddenly, you come face-to-face with a man
-dressed in the garb of an old Roman citizen.
+As you walk along the path, it is obvious that not much traffic comes this way. Rounding an outcropping of rock, suddenly, you come face-to-face with a man dressed in the garb of an old Roman citizen.
    You see a scroll.
    There is an old Roman here with some good news for you.
 
@@ -158,30 +137,19 @@ Inside, you see the following:
 
 > nw
 [ BEND IN TRAIL                                         Score: 18  Moves: 14 ]
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 18  Moves: 15 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 19  Moves: 16 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -201,11 +169,7 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > s
 [ LIBRARY                                               Score: 19  Moves: 18 ]
-A quiet hush envelops you as you approach the desk in the library.  Collected
-here are copies of most of the literature known to man.  To the north, east and
-west are exits which lead elsewhere in the city.  Ahead of you are stacked row
-upon row of countless tomes. Tucked away in the right hand corner is a display
-case.  The librarian has deserted her post for the moment to locate a book.
+A quiet hush envelops you as you approach the desk in the library.  Collected here are copies of most of the literature known to man.  To the north, east and west are exits which lead elsewhere in the city.  Ahead of you are stacked row upon row of countless tomes. Tucked away in the right hand corner is a display case.  The librarian has deserted her post for the moment to locate a book.
    You notice a small case.
 
 > get case
@@ -221,9 +185,7 @@ Inside, you see the following:
 
 > sw
 [ DISPLAY CASE                                          Score: 19  Moves: 21 ]
-You find yourself standing before the glass display case.  Scotch-taped to its
-surface is a large hand-lettered sign.  Casting a furtive glance about the
-room, you quickly decide on your next move.
+You find yourself standing before the glass display case.  Scotch-taped to its surface is a large hand-lettered sign.  Casting a furtive glance about the room, you quickly decide on your next move.
    You see a sign.
    There is a display case in the corner.
 
@@ -241,8 +203,7 @@ Inside, you see the following:
 [ INSIDE DISPLAY CASE                                   Score: 26  Moves: 24 ]
 The popping sounds emanating from your knees  as you squat before the forbidden prize reverberate in your ears like firecrackers on the 4th of July.
 
-Having pushed the glass panel aside you thrust your head and shoulders inside
-the display case in order to better examine its contents.
+Having pushed the glass panel aside you thrust your head and shoulders inside the display case in order to better examine its contents.
    You see an old book.
 
 > get book
@@ -251,9 +212,7 @@ You pick up the old book.
 
 > exit
 [ DISPLAY CASE                                          Score: 26  Moves: 26 ]
-You find yourself standing before the glass display case.  Scotch-taped to its
-surface is a large hand-lettered sign.  Casting a furtive glance about the
-room, you quickly decide on your next move.
+You find yourself standing before the glass display case.  Scotch-taped to its surface is a large hand-lettered sign.  Casting a furtive glance about the room, you quickly decide on your next move.
    You see a sign.
    There is a display case in the corner.
       Ah!  There is a dusty shelf (in the case)
@@ -280,30 +239,19 @@ Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrecti
 [ BEND IN TRAIL                                         Score: 29  Moves: 27 ]
 You emerge coughing from a cloud of dark green smoke.
 
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 29  Moves: 28 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 29  Moves: 29 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -323,21 +271,17 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > n
 [ DESIREE'S PLACE                                       Score: 29  Moves: 31 ]
-Your eyes take a few moments to adjust to the dim lighting, tearing at the
-corners in response to the smoky atmosphere.  All around you swirls a babble
-of voices and the tinkling of ice cubes against glass.
+Your eyes take a few moments to adjust to the dim lighting, tearing at the corners in response to the smoky atmosphere.  All around you swirls a babble of voices and the tinkling of ice cubes against glass.
    A hostess sees you waiting.
 
 > follow hostess
 [ DESIREE'S PLACE                                       Score: 29  Moves: 32 ]
 You float along in her wake.
 
-The hostess leads you to a table and indicates a chair.  Gathered around you is
-an interesting array of characters.
+The hostess leads you to a table and indicates a chair.  Gathered around you is an interesting array of characters.
    You welcome the chance to sit for a few minutes.
    An attractive blond smiles at you above the brim of her glass.
-   The athletic appearing yuppie next to you is toying with a small white
-packet.
+   The athletic appearing yuppie next to you is toying with a small white packet.
    A cocktail waitress sets a complimentary beverage before you.
 
 > drink
@@ -360,30 +304,19 @@ It now becomes apparent that you have been led astray by your would-be friends.
 [ BEND IN TRAIL                                         Score: 31  Moves: 32 ]
 You emerge coughing from a cloud of dark green smoke.
 
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 31  Moves: 33 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 31  Moves: 34 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -403,11 +336,7 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > u
 [ PRIDE'S PEAK                                          Score: 32  Moves: 36 ]
-Ascending the final thirteen steps to the observation platform doesn't seem to
-require much effort.  In fact, the altitude and atmosphere portend a rather
-heady quality.  Glancing over the balustrade at the scene far below, very
-little thought is given as to how much smaller and less significant things now
-appear to you.
+Ascending the final thirteen steps to the observation platform doesn't seem to require much effort.  In fact, the altitude and atmosphere portend a rather heady quality.  Glancing over the balustrade at the scene far below, very little thought is given as to how much smaller and less significant things now appear to you.
    Wisps of smoke spiral lazily upward from below.
    The statue of a Babylonian stands at the eastern end of the observation deck.
    There is a proclamation chiseled in its base.
@@ -433,30 +362,19 @@ What you also now discover is that the short-lived bridge that was to conduct yo
 [ BEND IN TRAIL                                         Score: 34  Moves: 36 ]
 You emerge coughing from a cloud of dark green smoke.
 
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 34  Moves: 37 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 34  Moves: 38 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -476,10 +394,7 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > d
 [ DEEP SHADOWS                                          Score: 35  Moves: 40 ]
-Looking for a shortcut, you duck  down an alley behind Trasch Media and happen
-across a stairwell probably leading down to a service entrance.  Being almost
-invisible there in the gloom, you pause momentarily to rest against the top
-rail and listen to sounds from the street beyond.
+Looking for a shortcut, you duck  down an alley behind Trasch Media and happen across a stairwell probably leading down to a service entrance.  Being almost invisible there in the gloom, you pause momentarily to rest against the top rail and listen to sounds from the street beyond.
    You hear the sound of a troubled voice calling you.
 
 > d
@@ -501,30 +416,19 @@ Reaching the bottom of the stairwell, you strain your eyes against the darkness 
 [ BEND IN TRAIL                                         Score: 37  Moves: 40 ]
 You emerge coughing from a cloud of dark green smoke.
 
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 37  Moves: 41 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 37  Moves: 42 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -544,21 +448,14 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > w
 [ GOTROX MORTGAGE & TRUST                               Score: 37  Moves: 44 ]
-The clinking of coins and rustling of paper sound like music to the ears of
-one whose resources are all but depleted.  All around the bank clients and
-clerks are busy about matters financial.  A large, polished, Philippine
-mahogany desk dominates the room.
+The clinking of coins and rustling of paper sound like music to the ears of one whose resources are all but depleted.  All around the bank clients and clerks are busy about matters financial.  A large, polished, Philippine mahogany desk dominates the room.
    There is a stack of paper money on the desk.
    A bronze name plate is attached to the desk.
    There is a distinguished looking man walking toward the vault.
 
 > w
 [ BANK VAULT                                            Score: 37  Moves: 45 ]
-Standing behind the CEO in the bank vault you're overwhelm by the signs of
-enormous wealth.  All around you are piles of gold and silver coins and bars,
-jewels, paper certificates and securities; some locked in safety deposit boxes
-and some not.  Deep in the right hand corner of the vault a deposit box door
-stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
+Standing behind the CEO in the bank vault you're overwhelm by the signs of enormous wealth.  All around you are piles of gold and silver coins and bars, jewels, paper certificates and securities; some locked in safety deposit boxes and some not.  Deep in the right hand corner of the vault a deposit box door stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
    There is a unique coin mounted on the far wall.
 
 > w
@@ -573,18 +470,12 @@ Piecing things together with bits of information you have read or heard before, 
             and
      FAITH--Forsaking All I Trust Him
 
-You now understand that God's offer of deliverance through faith in the
-sacrificial work  of Jesus for sin is grace in action.  You wonder if this
-might be the time to exercise faith in Jesus.
+You now understand that God's offer of deliverance through faith in the sacrificial work  of Jesus for sin is grace in action.  You wonder if this might be the time to exercise faith in Jesus.
    A tattered scrap of paper flutters near your right foot.
 
 > e
 [ BANK VAULT                                            Score: 39  Moves: 47 ]
-Standing behind the CEO in the bank vault you're overwhelm by the signs of
-enormous wealth.  All around you are piles of gold and silver coins and bars,
-jewels, paper certificates and securities; some locked in safety deposit boxes
-and some not.  Deep in the right hand corner of the vault a deposit box door
-stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
+Standing behind the CEO in the bank vault you're overwhelm by the signs of enormous wealth.  All around you are piles of gold and silver coins and bars, jewels, paper certificates and securities; some locked in safety deposit boxes and some not.  Deep in the right hand corner of the vault a deposit box door stands slightly ajar.  Bold lettering warns you to "KEEP OUT".
    There is a unique coin mounted on the far wall.
 
 > nw
@@ -655,9 +546,7 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 [ NEW AGE TEMPLE                                        Score: 56  Moves: 61 ]
 Om om om om om om.
 
-Simultaneous with the smell of incense greeting your nostrils there comes to
-your ears the sound of transcendental meditation, one of the many religious
-practices of Hinduism.
+Simultaneous with the smell of incense greeting your nostrils there comes to your ears the sound of transcendental meditation, one of the many religious practices of Hinduism.
    Your foot strikes a crumpled wad of paper lying near the door.
    A beautifully variegated parrot sits atop a perch near the entrance.
 
@@ -667,11 +556,7 @@ You pick up the crumpled pamphlet.
 
 > e
 [ PARROT ROOM                                           Score: 56  Moves: 63 ]
-Stepping into the next room proves to be a challenge indeed.  Not only is it
-necessary to carefully place your feet but also to duck the brightly-colored
-missiles constantly assailing you with their kamikaze tactics.  Squawking with
-religious fervor as they pass, their senseless chatter fills the air with a
-cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+Stepping into the next room proves to be a challenge indeed.  Not only is it necessary to carefully place your feet but also to duck the brightly-colored missiles constantly assailing you with their kamikaze tactics.  Squawking with religious fervor as they pass, their senseless chatter fills the air with a cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
    There are three signs, one beside each door.
    There is a black bird here.
    A large white bird stands on one leg in the middle of a gently swaying bar.
@@ -686,20 +571,14 @@ You pick up the old book.
 
 > n
 [ DARKENED CHAMBER                                      Score: 57  Moves: 66 ]
-Opening a door you quickly step inside closing it quietly behind you.  In the
-darkness which follows hands reach out and grip your own, pulling you into a
-chair.  All the people in the room are seated around a table.
+Opening a door you quickly step inside closing it quietly behind you.  In the darkness which follows hands reach out and grip your own, pulling you into a chair.  All the people in the room are seated around a table.
    There is a medallion lying on the table before you.
    There is a medium here, trying to communicate with a departed spirit.
    A faint luminescence, perhaps a spirit, pulses in the corner.
 
 > s
 [ PARROT ROOM                                           Score: 57  Moves: 67 ]
-Stepping into the next room proves to be a challenge indeed.  Not only is it
-necessary to carefully place your feet but also to duck the brightly-colored
-missiles constantly assailing you with their kamikaze tactics.  Squawking with
-religious fervor as they pass, their senseless chatter fills the air with a
-cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+Stepping into the next room proves to be a challenge indeed.  Not only is it necessary to carefully place your feet but also to duck the brightly-colored missiles constantly assailing you with their kamikaze tactics.  Squawking with religious fervor as they pass, their senseless chatter fills the air with a cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
    There are three signs, one beside each door.
    A large white bird stands on one leg in the middle of a gently swaying bar.
 
@@ -707,19 +586,15 @@ cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
 [ SATANIC ALTAR                                         Score: 58  Moves: 68 ]
 You decide to examine the signs of the zodiac more closely.  Moving in the direction of the  zodiac, hypnotic and dreamlike feelings begin descending over you like a spell.  Bracing yourself against the wall, a hidden door slides open in response to your touch and you stumble into the next room.  The door snicks shot behind you closing the path of retreat.
 
-Scanning the dimly lit room you see several small animals and what obviously is
-an altar used for diabolic sacrifice.  The scent  of blood and incense move on
-the air.  You can feel oppression all around you.
+Scanning the dimly lit room you see several small animals and what obviously is an altar used for diabolic sacrifice.  The scent  of blood and incense move on the air.  You can feel oppression all around you.
    Could it be this is a dream?  Or, have you fallen prey to some evil spell?
    A dagger lies on the altar.
    A scarlet ribbon drops down beside the altar.
    You see a suckling pig.
    There is a chicken present.
    A young black foal nervously stamps his hoofs in the corner of the room.
-   Out of the corner of your eye you detect the faint outline of a mourning
-dove.
-   In the dimness you can feel the malignant glare of a yet undiscovered
-presence.
+   Out of the corner of your eye you detect the faint outline of a mourning dove.
+   In the dimness you can feel the malignant glare of a yet undiscovered presence.
 
 > awake spell
 [ ANTECHAMBER                                           Score: 59  Moves: 69 ]
@@ -731,11 +606,7 @@ You find yourself standing in the small room that leads to the herpaterrium.
 
 > w
 [ PARROT ROOM                                           Score: 59  Moves: 70 ]
-Stepping into the next room proves to be a challenge indeed.  Not only is it
-necessary to carefully place your feet but also to duck the brightly-colored
-missiles constantly assailing you with their kamikaze tactics.  Squawking with
-religious fervor as they pass, their senseless chatter fills the air with a
-cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
+Stepping into the next room proves to be a challenge indeed.  Not only is it necessary to carefully place your feet but also to duck the brightly-colored missiles constantly assailing you with their kamikaze tactics.  Squawking with religious fervor as they pass, their senseless chatter fills the air with a cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
    There are three signs, one beside each door.
    A large white bird stands on one leg in the middle of a gently swaying bar.
 
@@ -743,9 +614,7 @@ cacophony of noise.  The zodiac sprawls seductively across the remaining wall.
 [ NEW AGE TEMPLE                                        Score: 59  Moves: 71 ]
 Om om om om om om.
 
-Simultaneous with the smell of incense greeting your nostrils there comes to
-your ears the sound of transcendental meditation, one of the many religious
-practices of Hinduism.
+Simultaneous with the smell of incense greeting your nostrils there comes to your ears the sound of transcendental meditation, one of the many religious practices of Hinduism.
    A beautifully variegated parrot sits atop a perch near the entrance.
 
 > s
@@ -754,8 +623,7 @@ You walk briskly between the rows of clipped shrubbery lining the pathways. To y
 
 > s
 [ SCIENCE HALL                                          Score: 60  Moves: 73 ]
-Arriving a few minutes early for the biology lecture you are able to locate a
-seat in the front row.  Once settled, you look around.
+Arriving a few minutes early for the biology lecture you are able to locate a seat in the front row.  Once settled, you look around.
    There is a paper here.
    There is an instructor here waiting for his students to arrive.
    An attractive student with a winsome smile slides into the seat beside you.
@@ -766,9 +634,7 @@ You walk briskly between the rows of clipped shrubbery lining the pathways. To y
 
 > e
 [ PHILOSOPHY HALL                                       Score: 61  Moves: 75 ]
-Being an eager student you arrive five minutes early for class and take up a
-position near the front of the room.  You note that a handful of others have
-arrived before you.
+Being an eager student you arrive five minutes early for class and take up a position near the front of the room.  You note that a handful of others have arrived before you.
    Another student is seated by you reading a poem from a  book on his desk.
    The philosophy professor is seated behind his desk at the front of the hall.
    Someone is seated in the chair usually reserved for a guest lecturer.
@@ -805,30 +671,19 @@ Having fallen into the Prime Ordeal Ooze, with nothing solid on which to stand, 
 [ BEND IN TRAIL                                         Score: 62  Moves: 75 ]
 You emerge coughing from a cloud of dark green smoke.
 
-With the landscape awash in the light of another dawn, you see a massive
-boulder blocking the trail and preventing any further progress directly toward
-the east.  There is a tree with bushy branches next to it on your right.  The
-trail now bends toward the northeast, where it quickly broadens into a well
-traveled way.  You look around, seeking for some indication as to what could
-lie ahead.
+With the landscape awash in the light of another dawn, you see a massive boulder blocking the trail and preventing any further progress directly toward the east.  There is a tree with bushy branches next to it on your right.  The trail now bends toward the northeast, where it quickly broadens into a well traveled way.  You look around, seeking for some indication as to what could lie ahead.
    There is a massive boulder here.
    A bushy tree stands beside it.
 
 > ne
 [ BROAD PATH                                            Score: 62  Moves: 76 ]
-Thinking about the pleasant tree, you hurry along the broad way hoping to
-learn somewhat more about your destination.  Other travelers are also walking
-along the way.  Moving through the fringe of the crowd, you can see the wall of
-a city having a wide gate opening up before you.  Above the gate is written
-"APOLEIA" and across the way is a young man extolling the virtues of the city.
+Thinking about the pleasant tree, you hurry along the broad way hoping to learn somewhat more about your destination.  Other travelers are also walking along the way.  Moving through the fringe of the crowd, you can see the wall of a city having a wide gate opening up before you.  Above the gate is written "APOLEIA" and across the way is a young man extolling the virtues of the city.
    You are nearing a cosmopolitan city.
    There is a handsome young man calling out here.
 
 > n
 [ OUTSIDE WIDE GATE                                     Score: 62  Moves: 77 ]
-Trailing along behind the crowd as it compresses inward through the gate you
-see the word APOLEIA inscribed above the opening.  To one side stands a wizened
-old man greeting those who pass by.
+Trailing along behind the crowd as it compresses inward through the gate you see the word APOLEIA inscribed above the opening.  To one side stands a wizened old man greeting those who pass by.
    You are about to enter a megalopolis.
    There is a wizened old man standing near the gate.
 
@@ -848,27 +703,17 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > sw
 [ TRASCH MEDIA                                          Score: 62  Moves: 79 ]
-Thinking that it may be time to  catch up with current happenings, you wander
-into the Trasch Media Building.  A number of people are scattered around the
-room, busy at their daily tasks.  Above the studio 86 door in the west wall a
-red bulb winks on and off.  The rumble of printing presses can be heard above
-the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has
-been rakishly written over the garbage shoot at the south side of the room.
-Having no interest in rejects or desire to become one, you turn your attention
-in other directions.
+Thinking that it may be time to  catch up with current happenings, you wander into the Trasch Media Building.  A number of people are scattered around the room, busy at their daily tasks.  Above the studio 86 door in the west wall a red bulb winks on and off.  The rumble of printing presses can be heard above the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has been rakishly written over the garbage shoot at the south side of the room. Having no interest in rejects or desire to become one, you turn your attention in other directions.
    A letter lies open on the editorial desk.
 
 > w
 [ STUDIO 86                                             Score: 63  Moves: 80 ]
-You are now in the main production area for the television outlet.  Surrounding
-you are all the various tools of the trade.  Some rogue has scrawled over the
-trasch bin "FIRE EXIT".
+You are now in the main production area for the television outlet.  Surrounding you are all the various tools of the trade.  Some rogue has scrawled over the trasch bin "FIRE EXIT".
    There is a TV talk-show host present.
 
 > s
 [ PRINTING PRESSES                                      Score: 64  Moves: 81 ]
-Large presses are clattering all about the room.  They are spewing out ream
-upon ream of dubious printed materials bound in plain brown wrappers.
+Large presses are clattering all about the room.  They are spewing out ream upon ream of dubious printed materials bound in plain brown wrappers.
    The pressman has dropped his cigarette lighter.
    You see a freshly rolled cigarette.
    A monstrous printing press snarls and growls in the middle of the room.
@@ -883,14 +728,7 @@ You shoot the press; it vanishes in a cloud of red smoke.
 
 > ne
 [ TRASCH MEDIA                                          Score: 64  Moves: 84 ]
-Thinking that it may be time to  catch up with current happenings, you wander
-into the Trasch Media Building.  A number of people are scattered around the
-room, busy at their daily tasks.  Above the studio 86 door in the west wall a
-red bulb winks on and off.  The rumble of printing presses can be heard above
-the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has
-been rakishly written over the garbage shoot at the south side of the room.
-Having no interest in rejects or desire to become one, you turn your attention
-in other directions.
+Thinking that it may be time to  catch up with current happenings, you wander into the Trasch Media Building.  A number of people are scattered around the room, busy at their daily tasks.  Above the studio 86 door in the west wall a red bulb winks on and off.  The rumble of printing presses can be heard above the office clatter behind the doors to the southwest.  "TRASCH'S ASHES" has been rakishly written over the garbage shoot at the south side of the room. Having no interest in rejects or desire to become one, you turn your attention in other directions.
    A letter lies open on the editorial desk.
 
 > ne
@@ -909,9 +747,7 @@ You are standing in the central plaza of Apoleia.  Turning on your heels you gap
 
 > ne
 [ WELL HOUSE                                            Score: 65  Moves: 86 ]
-Seeing a number of people entering the small building at the northeast corner
-of the plaza you step inside too.  In the center is a lovely wishing well.
-Those walking past are continually adding to its contents.
+Seeing a number of people entering the small building at the northeast corner of the plaza you step inside too.  In the center is a lovely wishing well. Those walking past are continually adding to its contents.
    There is a wishing well situated in the center of the building.
    A sturdy looking wooden bucket gently sways above the well's mouth.
    There is a man wearing a uniform standing by the well.
@@ -924,24 +760,18 @@ Finding yourself in the sewer that runs beneath the city of Apoleia, you look fo
 
 > d
 [ SEWAGE DITCH                                          Score: 65  Moves: 88 ]
-You wade through the waist deep muck of the sewer to where it empties out into
-a fast moving stream.  Fearful of being swept away by the current you look to
-your right and left for possible escape.
+You wade through the waist deep muck of the sewer to where it empties out into a fast moving stream.  Fearful of being swept away by the current you look to your right and left for possible escape.
     There is a rescue mission up stream.
    Down stream there is a deserted looking public bathhouse.
 
 > u
 [ RESCUE MISSION                                        Score: 67  Moves: 89 ]
-Someone reaches down to give you a helping hand.  Scrambling over the edge of
-the bank you follow the man into the rescue mission where you are allowed to
-shower and put on clean clothing.  Following this a hot meal is served.
+Someone reaches down to give you a helping hand.  Scrambling over the edge of the bank you follow the man into the rescue mission where you are allowed to shower and put on clean clothing.  Following this a hot meal is served.
    The mission superintendent is here.
 
 > d
 [ SEWAGE DITCH                                          Score: 67  Moves: 90 ]
-You wade through the waist deep muck of the sewer to where it empties out into
-a fast moving stream.  Fearful of being swept away by the current you look to
-your right and left for possible escape.
+You wade through the waist deep muck of the sewer to where it empties out into a fast moving stream.  Fearful of being swept away by the current you look to your right and left for possible escape.
     There is a rescue mission up stream.
    Down stream there is a deserted looking public bathhouse.
 

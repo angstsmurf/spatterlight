@@ -19,11 +19,7 @@ This game is being executed by:
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 [ Inside 'Lodge'                                          Score: 0  Moves: 0 ]
-You are currently inside the now very famous Jubilee road newsagents shop,
-also known to the locals as the 'Lodge'. This is the place of your work
-and all around you stands some very familar sights. Like the stationary Area
-and the papers Rack. To the south of where you currently are, is a walk-thru,
-which leads to the back of the newsagents.
+You are currently inside the now very famous Jubilee road newsagents shop, also known to the locals as the 'Lodge'. This is the place of your work and all around you stands some very familar sights. Like the stationary Area and the papers Rack. To the south of where you currently are, is a walk-thru, which leads to the back of the newsagents.
    The customers door
    The paper display rack
    The stationary area
@@ -68,11 +64,7 @@ What a good idea, you carefully fill in the pages of the pad, which the headings
 
 > s
 [ Storeroom                                               Score: 3  Moves: 8 ]
-You are now inside the back storeroom of the 'Lodge' newsagents,
-this room looks like a small store area, mainly because of all the untidy
-Boxes lying around. Some of them have yet to be sorted and defenantly will
-require your attention soon. To the north is a walk-thru that leads back
-into the main shop.
+You are now inside the back storeroom of the 'Lodge' newsagents, this room looks like a small store area, mainly because of all the untidy Boxes lying around. Some of them have yet to be sorted and defenantly will require your attention soon. To the north is a walk-thru that leads back into the main shop.
    The back door
    The untidy storage boxes
    Mrs Dot Wilson
@@ -119,18 +111,12 @@ You have opened the door.
 [ Outside 'Lodge'                                        Score: 5  Moves: 17 ]
 As you go through the back door of the 'Lodge', Dot screams out, "Don't leave me alone, Riitttaaa!". You ignore her and leave anyway, shutting the door behind you.
 
-You are currently outside the side entrance of the 'lodge' newsagents,
-which is located on a small cul-de-sac, running from the north to the south.
-The staff entrance is just ahead of where you currently stand.
+You are currently outside the side entrance of the 'lodge' newsagents, which is located on a small cul-de-sac, running from the north to the south. The staff entrance is just ahead of where you currently stand.
    The back door
 
 > n
 [ Cul-de-sac                                             Score: 5  Moves: 18 ]
-You are currently in the middle of the small cul-de-sac, just off the main
-road to your north. To your east is the side of the 'Lodge' newsagents,
-where the main shop window is situated. Over to the west, passing a garden
-fence, you can see the small gardens of the new homes on the main road.
-The cul-de-sac continues to run southwards.
+You are currently in the middle of the small cul-de-sac, just off the main road to your north. To your east is the side of the 'Lodge' newsagents, where the main shop window is situated. Over to the west, passing a garden fence, you can see the small gardens of the new homes on the main road. The cul-de-sac continues to run southwards.
    The 'Lodge' shop window
    Some private advertisements
    A wooden garden fence
@@ -146,71 +132,45 @@ WANTED - Local person to look after
 
 > n
 [ Junction Nr.shops                                      Score: 5  Moves: 20 ]
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > w
 [ Jubilee Road                                           Score: 5  Moves: 21 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > w
 [ Jubilee Road                                           Score: 5  Moves: 22 ]
 You can hear and see a large dog barking at you from number 8.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > w
 [ Jubilee Road                                           Score: 5  Moves: 23 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southwest is the front garden of the new house number seven
-which looks to be in a terrible condition. There is also a sign outside the
-garden stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southwest is the front garden of the new house number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number three front door
 
 > w
 [ Jubilee Road                                           Score: 5  Moves: 24 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southeast is the front garden of number seven which looks
-to be in a terrible condition. There is also a sign outside the garden
-stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southeast is the front garden of number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number two front door
 
 > w
 [ Jubilee Road                                           Score: 5  Moves: 25 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced and new semi-homes of
-your friends and customers. To the southwest is the well supported charity
-shop, run by local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced and new semi-homes of your friends and customers. To the southwest is the well supported charity shop, run by local residents.
    Number ones front door
 
 > w
 [ Outside 'King Henry'                                   Score: 5  Moves: 26 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront of you stands the extremely famous and popular 'King Henry'
-public bar, whilst to the southeast is the well supported charity shop,
-run by the local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront of you stands the extremely famous and popular 'King Henry' public bar, whilst to the southeast is the well supported charity shop, run by the local residents.
    The pubs swing entrance door
 
 > push entrance
 [ 'King Henry'                                           Score: 5  Moves: 27 ]
-You are currently inside the extremly popular 'King Henry' public bar.
-You are infront of the bar and are able to see all the comings and goings
-of this pub. The public toilets stand to the northeast and east, whilst to
-the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    The bar entrance flap
    Cathy
@@ -242,36 +202,22 @@ You ask a very busy Bill to sign the petition, but he says he hasn't got time ri
 
 > push entrance
 [ Outside 'King Henry'                                   Score: 7  Moves: 33 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront of you stands the extremely famous and popular 'King Henry'
-public bar, whilst to the southeast is the well supported charity shop,
-run by the local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront of you stands the extremely famous and popular 'King Henry' public bar, whilst to the southeast is the well supported charity shop, run by the local residents.
    The pubs swing entrance door
 
 > e
 [ Jubilee Road                                           Score: 7  Moves: 34 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced and new semi-homes of
-your friends and customers. To the southwest is the well supported charity
-shop, run by local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced and new semi-homes of your friends and customers. To the southwest is the well supported charity shop, run by local residents.
    Number ones front door
 
 > e
 [ Jubilee Road                                           Score: 7  Moves: 35 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southeast is the front garden of number seven which looks
-to be in a terrible condition. There is also a sign outside the garden
-stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southeast is the front garden of number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number two front door
 
 > e
 [ Jubilee Road                                           Score: 7  Moves: 36 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southwest is the front garden of the new house number seven
-which looks to be in a terrible condition. There is also a sign outside the
-garden stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southwest is the front garden of the new house number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number three front door
 
 > knock on door
@@ -290,29 +236,20 @@ When you ask Arthur about signing your petition, he seems to get a little worked
 [ Jubilee Road                                           Score: 7  Moves: 40 ]
 Arthur suddenly closes his front door saying "its to cold to wait around out here."
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > e
 [ Jubilee Road                                           Score: 7  Moves: 41 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > e
 [ Junction Nr.shops                                      Score: 7  Moves: 42 ]
 You can hear and see a large dog barking at you from number 8.
 
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > unlock door with six's key
@@ -327,19 +264,13 @@ You have opened the door.
 [ Hallway of no.6                                        Score: 7  Moves: 45 ]
 You go through the front door of 6 Jubilee road, closing it behind you.
 
-You are currently inside the hallway of the home belonging to the newly weds
-Graham and Cathy, who live on Jubilee road. This hallway is beautifully
-decorated in matching carpet and wallpaper. To the north is the entrance to
-what appears to be the kitchen, whilst to the east is the living area.
-A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
 > e
 [ Living room                                            Score: 7  Moves: 46 ]
-You have now entered the main living area of number six, Jubilee road.
-All around you are modern accesories, such as cabinets, hi-tec stereo,
-expensive looking table and a comfortable looking couch.
+You have now entered the main living area of number six, Jubilee road. All around you are modern accesories, such as cabinets, hi-tec stereo, expensive looking table and a comfortable looking couch.
    A comfortable couch
    An expensive looking table
    A stereo hifi
@@ -354,20 +285,13 @@ You pick up the unit key.
 
 > w
 [ Hallway of no.6                                        Score: 8  Moves: 49 ]
-You are currently inside the hallway of the home belonging to the newly weds
-Graham and Cathy, who live on Jubilee road. This hallway is beautifully
-decorated in matching carpet and wallpaper. To the north is the entrance to
-what appears to be the kitchen, whilst to the east is the living area.
-A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
 > n
 [ Kitchen area                                           Score: 8  Moves: 50 ]
-You are now inside the kitchen of 6 Jubilee road. This kitchen has all the up
-to date features found in kitchen demonstration centres. It has a full
-cabinet, work bench and cooking equipment. The only exit leaving the kitchen
-is back southwards.
+You are now inside the kitchen of 6 Jubilee road. This kitchen has all the up to date features found in kitchen demonstration centres. It has a full cabinet, work bench and cooking equipment. The only exit leaving the kitchen is back southwards.
    The kitchen cabinet
    The kitchen work bench
 
@@ -396,11 +320,7 @@ You pick up the small key.
 
 > s
 [ Hallway of no.6                                        Score: 9  Moves: 56 ]
-You are currently inside the hallway of the home belonging to the newly weds
-Graham and Cathy, who live on Jubilee road. This hallway is beautifully
-decorated in matching carpet and wallpaper. To the north is the entrance to
-what appears to be the kitchen, whilst to the east is the living area.
-A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -410,10 +330,7 @@ You are at the top of the staircase that leads downwards toward the hallway of 6
 
 > e
 [ Nursery                                                Score: 9  Moves: 58 ]
-You are now inside the back bedroom of 6 Jubilee road, this room has been
-converted into a nursery for the newborn baby. As with other rooms in this
-house, the nursery is well decorated and furnished. To leave this room
-walk to your west.
+You are now inside the back bedroom of 6 Jubilee road, this room has been converted into a nursery for the newborn baby. As with other rooms in this house, the nursery is well decorated and furnished. To leave this room walk to your west.
    A babys cot
    Graham
 
@@ -455,11 +372,7 @@ You are at the top of the staircase that leads downwards toward the hallway of 6
 
 > d
 [ Hallway of no.6                                       Score: 10  Moves: 66 ]
-You are currently inside the hallway of the home belonging to the newly weds
-Graham and Cathy, who live on Jubilee road. This hallway is beautifully
-decorated in matching carpet and wallpaper. To the north is the entrance to
-what appears to be the kitchen, whilst to the east is the living area.
-A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -475,18 +388,12 @@ You have opened the door.
 [ Junction Nr.shops                                     Score: 10  Moves: 69 ]
 You go through the front door of 6 Jubilee road, closing it behind you.
 
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > w
 [ Jubilee Road                                          Score: 10  Moves: 70 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > z
@@ -504,10 +411,7 @@ Vic suddenly produces a valuable looking chain from his coat and places it insid
 
 You can hear and see a large dog barking at you from number 8.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
@@ -583,18 +487,12 @@ You search Vic's pockets and find a valuable looking gold cross on a chain. Vic 
 [ No.4 Hallway                                          Score: 10  Moves: 86 ]
 You knock on number fours front door and wait, Vic notices that you want to enter the house where he is a lodger, so he lets you in saying "I think Mrs Cake is somewhere inside Rita!" The front door closes behind you.
 
-You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
-hallway is decorated in an old fashioned style, with wooden staircase and
-walk-thru doors. The wallpaper, once a brillant white, has become yellowed
-with age. To your north and east are doorways leading to other parts of this
-old terraced house.
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance hallway is decorated in an old fashioned style, with wooden staircase and walk-thru doors. The wallpaper, once a brillant white, has become yellowed with age. To your north and east are doorways leading to other parts of this old terraced house.
    Number four front door
 
 > e
 [ Living area                                           Score: 10  Moves: 87 ]
-You are currently inside the living area of this 'old fashioned' home of
-Mrs Cake. There are various items of furniture here, that look quite old and
-valueable. To your west is the entrance hallway, leading out of this home.
+You are currently inside the living area of this 'old fashioned' home of Mrs Cake. There are various items of furniture here, that look quite old and valueable. To your west is the entrance hallway, leading out of this home.
    An old looking fireplace
    A victorian writing desk
 
@@ -608,19 +506,12 @@ You pick up the ones key.
 
 > w
 [ No.4 Hallway                                          Score: 10  Moves: 90 ]
-You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
-hallway is decorated in an old fashioned style, with wooden staircase and
-walk-thru doors. The wallpaper, once a brillant white, has become yellowed
-with age. To your north and east are doorways leading to other parts of this
-old terraced house.
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance hallway is decorated in an old fashioned style, with wooden staircase and walk-thru doors. The wallpaper, once a brillant white, has become yellowed with age. To your north and east are doorways leading to other parts of this old terraced house.
    Number four front door
 
 > n
 [ Kitchen area                                          Score: 10  Moves: 91 ]
-You are inside an 'old fashioned' kitchen area belonging to four Jubilee
-road. The kitchen equipment here looks like it has not been modernised or
-repaired for many years and is in a very sorry state. From where you stand
-walking south will bring you to the hallway.
+You are inside an 'old fashioned' kitchen area belonging to four Jubilee road. The kitchen equipment here looks like it has not been modernised or repaired for many years and is in a very sorry state. From where you stand walking south will bring you to the hallway.
    The kitchen cabinet
 
 > unlock cabinet with small key
@@ -643,28 +534,19 @@ You pick up the can opener.
 
 > s
 [ No.4 Hallway                                          Score: 10  Moves: 96 ]
-You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance
-hallway is decorated in an old fashioned style, with wooden staircase and
-walk-thru doors. The wallpaper, once a brillant white, has become yellowed
-with age. To your north and east are doorways leading to other parts of this
-old terraced house.
+You are inside the home of Mrs Cake and her nosey lodger Mr Pan. This entrance hallway is decorated in an old fashioned style, with wooden staircase and walk-thru doors. The wallpaper, once a brillant white, has become yellowed with age. To your north and east are doorways leading to other parts of this old terraced house.
    Number four front door
 
 > u
 [ Top of stairs                                         Score: 10  Moves: 97 ]
-You are currently at the top of the staircase, which from here you can easily
-get to the bedrooms. The bathroom may be located behind the door to your
-north, but the other rooms are to the south and east.
+You are currently at the top of the staircase, which from here you can easily get to the bedrooms. The bathroom may be located behind the door to your north, but the other rooms are to the south and east.
    The bathroom door
 
 > s
 [ Main bedroom                                          Score: 10  Moves: 98 ]
 From behind the bathroom door, you can hear noises!
 
-You are inside the main bedroom that overlooks the main road below.
-As with the rest of this house, this room is fashioned in the style of the
-turn of the century. It has a large single bed and furniture to match the
-wooden styles. Walking north brings out to the landing area.
+You are inside the main bedroom that overlooks the main road below. As with the rest of this house, this room is fashioned in the style of the turn of the century. It has a large single bed and furniture to match the wooden styles. Walking north brings out to the landing area.
    A single bed
 
 > look under bed
@@ -677,9 +559,7 @@ You pick up the vechical key.
 
 > n
 [ Top of stairs                                        Score: 10  Moves: 101 ]
-You are currently at the top of the staircase, which from here you can easily
-get to the bedrooms. The bathroom may be located behind the door to your
-north, but the other rooms are to the south and east.
+You are currently at the top of the staircase, which from here you can easily get to the bedrooms. The bathroom may be located behind the door to your north, but the other rooms are to the south and east.
    The bathroom door
 
 > knock on bathroom door
@@ -703,10 +583,7 @@ Time passes...
 [ Jubilee Road                                         Score: 12  Moves: 106 ]
 You ask the still embarrassed Mrs Cake to sign the petition to save the road. She quickly signs her name without really reading what the petitions about. She then asks you if you could go because she has to go out in a little while. So you leave as requested.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
    A gold cross
@@ -762,10 +639,7 @@ You put on the cap.
 
 > e
 [ Jubilee Road                                         Score: 12  Moves: 116 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > e
@@ -774,18 +648,12 @@ Mr Vic Pan arrives here and walks over saying "Hello again!"
 
 You can hear and see a large dog barking at you from number 8.
 
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > e
 [ Outside shops                                        Score: 12  Moves: 118 ]
-You are currently in the centre of the Jubilee road, around you are the main
-shops that serve the local community. Southwards is standing the 'Lodge'
-newsagents, whilst to the north is the very popular 'Mini-market' entrance.
-Jubilee road continues to run in an east-west direction.
+You are currently in the centre of the Jubilee road, around you are the main shops that serve the local community. Southwards is standing the 'Lodge' newsagents, whilst to the north is the very popular 'Mini-market' entrance. Jubilee road continues to run in an east-west direction.
    The customers door
 
 > n
@@ -798,11 +666,7 @@ You see water running from the mini-market entrance!
 
 As you step through the entrance of the mini-market, Mr Robinson rushes over to you and shouts rather loudly, "It's about time matey, Just look at my floor!" He then points to the back entrance to the shop and tells you the waters coming from back there. You quickly walk over to the back of the shop, just to get away from the usually friendly shop keeper!
 
-Here is the back storeroom for 'Garys' mini-market, where Gary and his
-assistant wife keep all used and unused food products. They are then in turn,
-kept in stacks of untidy boxes, lying about the floor. You take heart that
-this storeroom is alot more untidy than the one you own. To leave this unkept
-place, head either south, back to the shop or up the back stairs.
+Here is the back storeroom for 'Garys' mini-market, where Gary and his assistant wife keep all used and unused food products. They are then in turn, kept in stacks of untidy boxes, lying about the floor. You take heart that this storeroom is alot more untidy than the one you own. To leave this unkept place, head either south, back to the shop or up the back stairs.
    Some storage boxes
 
 > u
@@ -815,9 +679,7 @@ You are inside the flat located over the market shop. You hear that this flat is
 
 > nw
 [ Kitchen                                              Score: 12  Moves: 122 ]
-You are inside the now unused kitchen area in the flat above the market shop.
-You can see the usual kitchen furniture, like cabinets and a sink unit.
-To the south is the living room area.
+You are inside the now unused kitchen area in the flat above the market shop. You can see the usual kitchen furniture, like cabinets and a sink unit. To the south is the living room area.
    The Kitchen sink unit
    A can of dog food
 
@@ -841,22 +703,14 @@ You are at the top of the stairs that leads from the back storeroom of the mini-
 
 > d
 [ Back storeroom                                       Score: 12  Moves: 127 ]
-Here is the back storeroom for 'Garys' mini-market, where Gary and his
-assistant wife keep all used and unused food products. They are then in turn,
-kept in stacks of untidy boxes, lying about the floor. You take heart that
-this storeroom is alot more untidy than the one you own. To leave this unkept
-place, head either south, back to the shop or up the back stairs.
+Here is the back storeroom for 'Garys' mini-market, where Gary and his assistant wife keep all used and unused food products. They are then in turn, kept in stacks of untidy boxes, lying about the floor. You take heart that this storeroom is alot more untidy than the one you own. To leave this unkept place, head either south, back to the shop or up the back stairs.
    Some storage boxes
 
 > s
 [ Inside market                                        Score: 12  Moves: 128 ]
 Before you think about walking into the shop, you decide to discard the repairmans clothing, to stop Mr Robinson having another go at you.
 
-You are now inside the very popular 'Garys' mini-market store. Around you are
-the isles of food and vegetables that can be freshly purchased for bargin
-prices (which his sign states). You see to the north, an entrance to the back
-'staff only' part of the market, whilst to the south is the exit out of the
-shop.
+You are now inside the very popular 'Garys' mini-market store. Around you are the isles of food and vegetables that can be freshly purchased for bargin prices (which his sign states). You see to the north, an entrance to the back 'staff only' part of the market, whilst to the south is the exit out of the shop.
    A large pool of water
    Mr Gary Robinson
 
@@ -866,26 +720,17 @@ You hand the petition to save Jubilee road to Gary Robinson, which he reads very
 
 > s
 [ Outside shops                                        Score: 13  Moves: 130 ]
-You are currently in the centre of the Jubilee road, around you are the main
-shops that serve the local community. Southwards is standing the 'Lodge'
-newsagents, whilst to the north is the very popular 'Mini-market' entrance.
-Jubilee road continues to run in an east-west direction.
+You are currently in the centre of the Jubilee road, around you are the main shops that serve the local community. Southwards is standing the 'Lodge' newsagents, whilst to the north is the very popular 'Mini-market' entrance. Jubilee road continues to run in an east-west direction.
    The customers door
 
 > w
 [ Junction Nr.shops                                    Score: 13  Moves: 131 ]
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > w
 [ Jubilee Road                                         Score: 13  Moves: 132 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > knock on door
@@ -898,10 +743,7 @@ You can hear and see a large dog barking at you from number 8.
 
 You knock on the front door of number five, after a few minutes Diane opens the front door and is very pleased to see you. You step through and she tells you that she's lost her gold cross on a chain and you can lend a hand to help whilst your here.
 
-You are inside the home of 5 Jubilee road, this room as been converted so
-that the stairs and the living room area are located together. The room is
-brightly lit and has the usual furnishings found in MFI. Over to the north
-is the kitchen, whilst up the stairs are the bedrooms.
+You are inside the home of 5 Jubilee road, this room as been converted so that the stairs and the living room area are located together. The room is brightly lit and has the usual furnishings found in MFI. Over to the north is the kitchen, whilst up the stairs are the bedrooms.
    A white telephone
    A photo in a frame
    Number five front door
@@ -941,10 +783,7 @@ You have opened the food.
 [ Jubilee Road                                         Score: 13  Moves: 140 ]
 As the lost gold cross is now found, Diane is not to busy to open the front door for you and let you get on with obtaining names for the petition.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > z
@@ -998,10 +837,7 @@ You ask Craig the taxi driver to sign your petition to save the road. He takes t
 [ No.8 Garden                                          Score: 14  Moves: 147 ]
 You can hear and see a large dog barking at you from number 8.
 
-This is the front garden of 8 Jubilee road, it has a concrete walk leading
-to the front door with a small garden bed for some unkept and dying flowers.
-The road is to the north through the gate, whilst westward is the partition
-fence seperating the two new semi-detatched homes.
+This is the front garden of 8 Jubilee road, it has a concrete walk leading to the front door with a small garden bed for some unkept and dying flowers. The road is to the north through the gate, whilst westward is the partition fence seperating the two new semi-detatched homes.
    A large dog
    Number eight front door
 
@@ -1017,9 +853,7 @@ You hear a car start up and drive down the road.
 
 You enter Les's house and wait in his hallway.
 
-This is the hallway of 8 Jubilee road, which is decorated in badly painted
-colours and equally sickly wallpaper. To the east is an entrance to the
-living area, whilst a staircase leads upwards from this dreadful place.
+This is the hallway of 8 Jubilee road, which is decorated in badly painted colours and equally sickly wallpaper. To the east is an entrance to the living area, whilst a staircase leads upwards from this dreadful place.
    Number eight front door
    Les 'the bookie'
 
@@ -1039,40 +873,27 @@ You ask Les for a tip for todays meeting and explain the situation with Arthur o
 [ No.8 Garden                                          Score: 14  Moves: 153 ]
 As you leave Les's house, he tells you that he will see you later and for you to take care.
 
-This is the front garden of 8 Jubilee road, it has a concrete walk leading
-to the front door with a small garden bed for some unkept and dying flowers.
-The road is to the north through the gate, whilst westward is the partition
-fence seperating the two new semi-detatched homes.
+This is the front garden of 8 Jubilee road, it has a concrete walk leading to the front door with a small garden bed for some unkept and dying flowers. The road is to the north through the gate, whilst westward is the partition fence seperating the two new semi-detatched homes.
    A can of dog food
    A large dog
    Number eight front door
 
 > n
 [ Jubilee Road                                         Score: 14  Moves: 154 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > w
 [ Jubilee Road                                         Score: 14  Moves: 155 ]
 You can hear and see a large dog barking at you from number 8.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > w
 [ Jubilee Road                                         Score: 14  Moves: 156 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southwest is the front garden of the new house number seven
-which looks to be in a terrible condition. There is also a sign outside the
-garden stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southwest is the front garden of the new house number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number three front door
 
 > knock on door
@@ -1091,29 +912,20 @@ You pick up the ten note.
 [ Jubilee Road                                         Score: 14  Moves: 160 ]
 Arthur suddenly closes his front door saying "its to cold to wait around out here."
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > e
 [ Jubilee Road                                         Score: 14  Moves: 161 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > sw
 [ No.8 Garden                                          Score: 14  Moves: 162 ]
 You can hear and see a large dog barking at you from number 8.
 
-This is the front garden of 8 Jubilee road, it has a concrete walk leading
-to the front door with a small garden bed for some unkept and dying flowers.
-The road is to the north through the gate, whilst westward is the partition
-fence seperating the two new semi-detatched homes.
+This is the front garden of 8 Jubilee road, it has a concrete walk leading to the front door with a small garden bed for some unkept and dying flowers. The road is to the north through the gate, whilst westward is the partition fence seperating the two new semi-detatched homes.
    A can of dog food
    A large dog
    Number eight front door
@@ -1126,9 +938,7 @@ Sorry, you can't do that....
 [ Hallway                                              Score: 14  Moves: 164 ]
 You enter Les's house and wait in his hallway.
 
-This is the hallway of 8 Jubilee road, which is decorated in badly painted
-colours and equally sickly wallpaper. To the east is an entrance to the
-living area, whilst a staircase leads upwards from this dreadful place.
+This is the hallway of 8 Jubilee road, which is decorated in badly painted colours and equally sickly wallpaper. To the east is an entrance to the living area, whilst a staircase leads upwards from this dreadful place.
    Number eight front door
    Les 'the bookie'
 
@@ -1150,40 +960,27 @@ You ask Les to sign the petition to save the road, and he quickly obliges by sig
 [ No.8 Garden                                          Score: 15  Moves: 168 ]
 As you leave Les's house, he tells you that he will see you later and for you to take care.
 
-This is the front garden of 8 Jubilee road, it has a concrete walk leading
-to the front door with a small garden bed for some unkept and dying flowers.
-The road is to the north through the gate, whilst westward is the partition
-fence seperating the two new semi-detatched homes.
+This is the front garden of 8 Jubilee road, it has a concrete walk leading to the front door with a small garden bed for some unkept and dying flowers. The road is to the north through the gate, whilst westward is the partition fence seperating the two new semi-detatched homes.
    A can of dog food
    A large dog
    Number eight front door
 
 > n
 [ Jubilee Road                                         Score: 15  Moves: 169 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > w
 [ Jubilee Road                                         Score: 15  Moves: 170 ]
 You can hear and see a large dog barking at you from number 8.
 
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > w
 [ Jubilee Road                                         Score: 15  Moves: 171 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southwest is the front garden of the new house number seven
-which looks to be in a terrible condition. There is also a sign outside the
-garden stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southwest is the front garden of the new house number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number three front door
 
 > knock on door
@@ -1204,19 +1001,12 @@ You hand over the petition to Arthur, which he signs eventually. He tells you he
 
 > w
 [ Jubilee Road                                         Score: 16  Moves: 175 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southeast is the front garden of number seven which looks
-to be in a terrible condition. There is also a sign outside the garden
-stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southeast is the front garden of number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number two front door
 
 > w
 [ Jubilee Road                                         Score: 16  Moves: 176 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced and new semi-homes of
-your friends and customers. To the southwest is the well supported charity
-shop, run by local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced and new semi-homes of your friends and customers. To the southwest is the well supported charity shop, run by local residents.
    Number ones front door
 
 > knock on door
@@ -1253,9 +1043,7 @@ You have opened the door.
 
 > go door
 [ Hallway                                              Score: 17  Moves: 184 ]
-This hallway is brightly decorated and leads to what looks like the back
-kitchen. There is also a staircase here that probably goes to the bedrooms
-and to your west is another doorway.
+This hallway is brightly decorated and leads to what looks like the back kitchen. There is also a staircase here that probably goes to the bedrooms and to your west is another doorway.
    Number ones front door
    Living room door
 
@@ -1265,10 +1053,7 @@ This is the landing area, from here you can enter the bedrooms to your south and
 
 > w
 [ Main bedroom                                         Score: 17  Moves: 186 ]
-This room belongs to the current owner of this house, you friend
-Louise. She has only a single bed, no longer married but her room is
-beautifully decorated with all the furnishings. To the east is the
-landing area.
+This room belongs to the current owner of this house, you friend Louise. She has only a single bed, no longer married but her room is beautifully decorated with all the furnishings. To the east is the landing area.
    A single bed
 
 > look under bed
@@ -1285,34 +1070,23 @@ This is the landing area, from here you can enter the bedrooms to your south and
 
 > d
 [ Hallway                                              Score: 17  Moves: 190 ]
-This hallway is brightly decorated and leads to what looks like the back
-kitchen. There is also a staircase here that probably goes to the bedrooms
-and to your west is another doorway.
+This hallway is brightly decorated and leads to what looks like the back kitchen. There is also a staircase here that probably goes to the bedrooms and to your west is another doorway.
    Number ones front door
    Living room door
 
 > go one door
 [ Jubilee Road                                         Score: 17  Moves: 191 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced and new semi-homes of
-your friends and customers. To the southwest is the well supported charity
-shop, run by local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced and new semi-homes of your friends and customers. To the southwest is the well supported charity shop, run by local residents.
    Number ones front door
 
 > w
 [ Outside 'King Henry'                                 Score: 17  Moves: 192 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront of you stands the extremely famous and popular 'King Henry'
-public bar, whilst to the southeast is the well supported charity shop,
-run by the local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront of you stands the extremely famous and popular 'King Henry' public bar, whilst to the southeast is the well supported charity shop, run by the local residents.
    The pubs swing entrance door
 
 > push entrance
 [ 'King Henry'                                         Score: 17  Moves: 193 ]
-You are currently inside the extremly popular 'King Henry' public bar.
-You are infront of the bar and are able to see all the comings and goings
-of this pub. The public toilets stand to the northeast and east, whilst to
-the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    A glass of sherry
    The bar entrance flap
@@ -1380,23 +1154,17 @@ Time passes...
 
 > go flap
 [ Behind bar                                           Score: 18  Moves: 205 ]
-You are now behind the bar of the 'King Henry' pub. From here the drinks are
-made up and served to the thirsty punters. A doorway is to the north, leading
-to the owners private rooms.
+You are now behind the bar of the 'King Henry' pub. From here the drinks are made up and served to the thirsty punters. A doorway is to the north, leading to the owners private rooms.
    The bar entrance flap
 
 > n
 [ Back stairs                                          Score: 18  Moves: 206 ]
-This is the back private area of the 'King Henry' public bar,
-in this room is the stairs leading to the bedrooms and the back entrance
-to the bar. The living room is off to your west.
+This is the back private area of the 'King Henry' public bar, in this room is the stairs leading to the bedrooms and the back entrance to the bar. The living room is off to your west.
    A Lost property box
 
 > w
 [ Living room                                          Score: 18  Moves: 207 ]
-This room is used by the owners of the pub to relax and enjoy
-there free time. It has all the furnishings of a living room found
-in homes around this area. To the east is a doorway to the back stairs.
+This room is used by the owners of the pub to relax and enjoy there free time. It has all the furnishings of a living room found in homes around this area. To the east is a doorway to the back stairs.
    Beth 'the barmaid'
 
 > ask beth about nicky
@@ -1409,9 +1177,7 @@ You inform Beth that Vic has recently lost his valuable war medal and you think 
 
 > e
 [ Back stairs                                          Score: 18  Moves: 210 ]
-This is the back private area of the 'King Henry' public bar,
-in this room is the stairs leading to the bedrooms and the back entrance
-to the bar. The living room is off to your west.
+This is the back private area of the 'King Henry' public bar, in this room is the stairs leading to the bedrooms and the back entrance to the bar. The living room is off to your west.
    A Lost property box
 
 > unlock box with brass key
@@ -1434,9 +1200,7 @@ You pick up the war medal.
 
 > u
 [ Top of stairs                                        Score: 19  Moves: 215 ]
-You are at the top of the back stairs of the public bar. To your
-west is an entrance to a bedroom, there is also a door here, possibly leading
-to another bedroom.
+You are at the top of the back stairs of the public bar. To your west is an entrance to a bedroom, there is also a door here, possibly leading to another bedroom.
    Bedroom door
 
 > knock on door
@@ -1445,9 +1209,7 @@ You knock on the bedroom door and a the voice of Nicky replies saying "If thats 
 
 > go door
 [ Bedroom                                              Score: 19  Moves: 217 ]
-This bedroom is the temporary room to Nicky, the guest staying
-with Bill and Beth. It is dotted with posters of pop groups, tv stars and
-the usual teenage furnishings.
+This bedroom is the temporary room to Nicky, the guest staying with Bill and Beth. It is dotted with posters of pop groups, tv stars and the usual teenage furnishings.
    Bedroom door
    A teenage bed
    Step cousin Nicky
@@ -1462,9 +1224,7 @@ You ask Nicky to sign the petition to save the road from the builders and get he
 
 > go door
 [ Top of stairs                                        Score: 20  Moves: 220 ]
-You are at the top of the back stairs of the public bar. To your
-west is an entrance to a bedroom, there is also a door here, possibly leading
-to another bedroom.
+You are at the top of the back stairs of the public bar. To your west is an entrance to a bedroom, there is also a door here, possibly leading to another bedroom.
    Bedroom door
 
 > w
@@ -1481,23 +1241,17 @@ You pick up the ten coin.
 
 > e
 [ Top of stairs                                        Score: 20  Moves: 224 ]
-You are at the top of the back stairs of the public bar. To your
-west is an entrance to a bedroom, there is also a door here, possibly leading
-to another bedroom.
+You are at the top of the back stairs of the public bar. To your west is an entrance to a bedroom, there is also a door here, possibly leading to another bedroom.
    Bedroom door
 
 > d
 [ Back stairs                                          Score: 20  Moves: 225 ]
-This is the back private area of the 'King Henry' public bar,
-in this room is the stairs leading to the bedrooms and the back entrance
-to the bar. The living room is off to your west.
+This is the back private area of the 'King Henry' public bar, in this room is the stairs leading to the bedrooms and the back entrance to the bar. The living room is off to your west.
    A Lost property box
 
 > w
 [ Living room                                          Score: 20  Moves: 226 ]
-This room is used by the owners of the pub to relax and enjoy
-there free time. It has all the furnishings of a living room found
-in homes around this area. To the east is a doorway to the back stairs.
+This room is used by the owners of the pub to relax and enjoy there free time. It has all the furnishings of a living room found in homes around this area. To the east is a doorway to the back stairs.
    Beth 'the barmaid'
 
 > sign pad
@@ -1506,24 +1260,17 @@ When you ask beth to sign the petition, she tells you how glad she is now you ha
 
 > e
 [ Back stairs                                          Score: 21  Moves: 228 ]
-This is the back private area of the 'King Henry' public bar,
-in this room is the stairs leading to the bedrooms and the back entrance
-to the bar. The living room is off to your west.
+This is the back private area of the 'King Henry' public bar, in this room is the stairs leading to the bedrooms and the back entrance to the bar. The living room is off to your west.
    A Lost property box
 
 > s
 [ Behind bar                                           Score: 21  Moves: 229 ]
-You are now behind the bar of the 'King Henry' pub. From here the drinks are
-made up and served to the thirsty punters. A doorway is to the north, leading
-to the owners private rooms.
+You are now behind the bar of the 'King Henry' pub. From here the drinks are made up and served to the thirsty punters. A doorway is to the north, leading to the owners private rooms.
    The bar entrance flap
 
 > go flap
 [ 'King Henry'                                         Score: 21  Moves: 230 ]
-You are currently inside the extremly popular 'King Henry' public bar.
-You are infront of the bar and are able to see all the comings and goings
-of this pub. The public toilets stand to the northeast and east, whilst to
-the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    A glass of sherry
    The bar entrance flap
@@ -1533,10 +1280,7 @@ the south is the exit, via a doorway.
 
 > push entrance
 [ Outside 'King Henry'                                 Score: 21  Moves: 231 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront of you stands the extremely famous and popular 'King Henry'
-public bar, whilst to the southeast is the well supported charity shop,
-run by the local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront of you stands the extremely famous and popular 'King Henry' public bar, whilst to the southeast is the well supported charity shop, run by the local residents.
    The pubs swing entrance door
 
 > se
@@ -1551,9 +1295,7 @@ You cannot enter the charity shop at the moment, because it is temporarily close
 [ Charity shop                                         Score: 21  Moves: 234 ]
 You walk into the charity shop via the entrance which is open.
 
-You are currently inside the Charity Shop at the end of Jubilee road.
-All around you lie bargins galore, much of which are second hand clothes.
-Northwards is the exit to the main road, via a doorway.
+You are currently inside the Charity Shop at the end of Jubilee road. All around you lie bargins galore, much of which are second hand clothes. Northwards is the exit to the main road, via a doorway.
    Some second hand clothes
    Tom Wilton
 
@@ -1589,55 +1331,35 @@ You are just outside the entrance to the famous Charity Shop, run by the local r
 
 > ne
 [ Jubilee Road                                         Score: 22  Moves: 242 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced and new semi-homes of
-your friends and customers. To the southwest is the well supported charity
-shop, run by local residents.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced and new semi-homes of your friends and customers. To the southwest is the well supported charity shop, run by local residents.
    Number ones front door
 
 > e
 [ Jubilee Road                                         Score: 22  Moves: 243 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southeast is the front garden of number seven which looks
-to be in a terrible condition. There is also a sign outside the garden
-stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southeast is the front garden of number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number two front door
 
 > e
 [ Jubilee Road                                         Score: 22  Moves: 244 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the homes of your friends and
-customers. To the southwest is the front garden of the new house number seven
-which looks to be in a terrible condition. There is also a sign outside the
-garden stating to 'beware'?
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the homes of your friends and customers. To the southwest is the front garden of the new house number seven which looks to be in a terrible condition. There is also a sign outside the garden stating to 'beware'?
    Number three front door
 
 > e
 [ Jubilee Road                                         Score: 22  Moves: 245 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the back to back style homes of your
-friends and customers. To the southeast is the front garden of number eight,
-via its front garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the back to back style homes of your friends and customers. To the southeast is the front garden of number eight, via its front garden gate.
    A parked van here
    Number four front door
 
 > e
 [ Jubilee Road                                         Score: 22  Moves: 246 ]
-You are currently on the famous Jubilee road that runs from an east, west
-direction. Infront and behind you stand the terraced homes of your friends
-and customers. To the southwest is the front garden of the new number eight
-house via a garden gate.
+You are currently on the famous Jubilee road that runs from an east, west direction. Infront and behind you stand the terraced homes of your friends and customers. To the southwest is the front garden of the new number eight house via a garden gate.
    Number five front door
 
 > e
 [ Junction Nr.shops                                    Score: 22  Moves: 247 ]
 You can hear and see a large dog barking at you from number 8.
 
-You have arrived at the main junction of Jubilee road with the cul-de-sac.
-Northwards of where you are, stand the homes of your fellow friends and
-paying customers. Just to your east is the front face of the 'Lodge'
-newsagents. Whilst to to the south and west continue the roads.
+You have arrived at the main junction of Jubilee road with the cul-de-sac. Northwards of where you are, stand the homes of your fellow friends and paying customers. Just to your east is the front face of the 'Lodge' newsagents. Whilst to to the south and west continue the roads.
    Number six's front door
 
 > z
@@ -1692,21 +1414,14 @@ As you ask Vic to sign the petition, you hand over his war medal you have recove
 [ Outside shops                                        Score: 22  Moves: 257 ]
 Vic suddenly tells you that he has to go for a minute, but will see you again!
 
-You are currently in the centre of the Jubilee road, around you are the main
-shops that serve the local community. Southwards is standing the 'Lodge'
-newsagents, whilst to the north is the very popular 'Mini-market' entrance.
-Jubilee road continues to run in an east-west direction.
+You are currently in the centre of the Jubilee road, around you are the main shops that serve the local community. Southwards is standing the 'Lodge' newsagents, whilst to the north is the very popular 'Mini-market' entrance. Jubilee road continues to run in an east-west direction.
    The customers door
 
 > n
 [ Inside market                                        Score: 22  Moves: 258 ]
 You go through the entrance to the market.
 
-You are now inside the very popular 'Garys' mini-market store. Around you are
-the isles of food and vegetables that can be freshly purchased for bargin
-prices (which his sign states). You see to the north, an entrance to the back
-'staff only' part of the market, whilst to the south is the exit out of the
-shop.
+You are now inside the very popular 'Garys' mini-market store. Around you are the isles of food and vegetables that can be freshly purchased for bargin prices (which his sign states). You see to the north, an entrance to the back 'staff only' part of the market, whilst to the south is the exit out of the shop.
    A large pool of water
    Mr Gary Robinson
 

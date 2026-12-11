@@ -27,9 +27,7 @@ Somewhere nearby is Humongous Cave, where others have found fortunes in treasure
 o
 
 [ End of road                                             Score: 0  Moves: 0 ]
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > foobar
@@ -43,11 +41,7 @@ You really are a wizard!  From now on, your lamp will shine without using up its
 
 > in
 [ Inside building                                         Score: 0  Moves: 2 ]
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -78,8 +72,7 @@ It is now pitch dark.  If you proceed you will likely fall into a pit. Your lamp
 
 > e
 [ Cobble crawlway                                         Score: 0  Moves: 7 ]
-You are crawling over cobbles in a low passage.  There is a dim light at the
-east end of the passage.
+You are crawling over cobbles in a low passage.  There is a dim light at the east end of the passage.
    There is a small wicker cage discarded nearby.
 
 > get cage
@@ -100,9 +93,7 @@ You are in an awkward sloping east/west canyon.
 
 > w
 [ Bird chamber                                           Score: 0  Moves: 11 ]
-You are in a splendid chamber thirty feet high.  The walls are frozen rivers
-of orange stone.  An awkward canyon and a good passage exit from east and west
-sides of the chamber.
+You are in a splendid chamber thirty feet high.  The walls are frozen rivers of orange stone.  An awkward canyon and a good passage exit from east and west sides of the chamber.
    A cheerful little bird is sitting here singing.
 
 > get bird
@@ -135,29 +126,22 @@ You are in a splendid chamber thirty feet high.  The walls are frozen rivers of 
 
 > w
 [ Top of small pit                                       Score: 0  Moves: 18 ]
-At your feet is a small pit breathing traces of white mist.  An east passage
-ends here except for a small "carpal tunnel" leading on.
+At your feet is a small pit breathing traces of white mist.  An east passage ends here except for a small "carpal tunnel" leading on.
    Rough stone steps lead down to the pit.
 
 > d
 [ Hall of mists                                          Score: 0  Moves: 19 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > w
 [ East bank of fissure                                   Score: 0  Moves: 20 ]
-You are on the east bank of a fissure slicing clear across the hall.  The mist
-is quite thick here, and the fissure is too wide to jump.
+You are on the east bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump.
    You see a book entitled "Adventure Guidebook".
 
 > wave rod
 [ East bank of fissure                                   Score: 0  Moves: 21 ]
-You are on the east bank of a fissure slicing clear across the hall.  The mist
-is quite thick here, and the fissure is too wide to jump.
+You are on the east bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump.
    You see a book entitled "Adventure Guidebook".
    A crystal bridge now spans the fissure.
 
@@ -190,18 +174,13 @@ You pick up the several diamonds.
 [ East bank of fissure                                   Score: 0  Moves: 26 ]
 Out from the shadows behind you pounces a bearded pirate!  "Har, har" he chortles, "I'll just take all this booty and hide it away with me chest deep in the maze!".  He snatches your treasure and vanishes into the gloom.
 
-You are on the east bank of a fissure slicing clear across the hall.  The mist
-is quite thick here, and the fissure is too wide to jump.
+You are on the east bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump.
    You see a book entitled "Adventure Guidebook".
    A crystal bridge now spans the fissure.
 
 > e
 [ Hall of mists                                          Score: 0  Moves: 27 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > s
@@ -216,11 +195,7 @@ You pick up the gold nugget.
 
 > n
 [ Hall of mists                                         Score: 15  Moves: 30 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -258,8 +233,7 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > n
 [ Low N-S passage                                       Score: 55  Moves: 38 ]
-You are in a low north-south passage at a hole in the floor.  The hole goes
-down to an east-west passage.
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
    There are bars of silver here!
 
 > get silver
@@ -275,8 +249,7 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > w
 [ West side chamber                                     Score: 70  Moves: 41 ]
-You are in the west side chamber of the hall of the mountain king.  A passage
-continues to the west.
+You are in the west side chamber of the hall of the mountain king.  A passage continues to the west.
    There are many rare coins here!
 
 > get coins
@@ -302,11 +275,7 @@ You are in a large room, with a passage to the south, a passage to the west, and
 [ Inside building                                       Score: 70  Moves: 46 ]
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -397,8 +366,7 @@ You are at the west end of the twopit room.  There is a large hole in the wall a
 
 > d
 [ West pit                                              Score: 70  Moves: 63 ]
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    There is a tiny little plant in the pit, murmuring "Water, Water, ..."
 
 > pour water
@@ -407,8 +375,7 @@ The plant spurts into furious growth for a few seconds.
 
 > u
 [ W end of twopit room                                  Score: 75  Moves: 65 ]
-You are at the west end of the twopit room.  There is a large hole in the wall
-above the pit at this end of the room.
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
    The top of a 12-foot-tall beanstalk is poking up out of the west pit.
 
 > w
@@ -425,13 +392,7 @@ There are faint rustling noises from the darkness behind you.
 
 As you turn toward the noise, the beam of your lamp falls across a bearded pirate.  He is carrying a large chest.  "Shiver me timbers!"  he cries, "I've been spotted!  I'd best hide meself off to the maze and hide me chest!"  With that, he vanished into the gloom.
 
-You are in a north/south canyon about 25 feet across.  The floor is covered by
-white mist seeping in from the north.  The walls extend upward for well over
-100 feet.  Suspended from some unseen point far above you, an enormous two-
-sided mirror is hanging parallel to and midway between the canyon walls.  (The
-mirror is obviously provided for the use of the dwarves, who as you know, are
-extremely vain.)  A small window can be seen in either wall, some fifty feet
-up.
+You are in a north/south canyon about 25 feet across.  The floor is covered by white mist seeping in from the north.  The walls extend upward for well over 100 feet.  Suspended from some unseen point far above you, an enormous two-sided mirror is hanging parallel to and midway between the canyon walls.  (The mirror is obviously provided for the use of the dwarves, who as you know, are extremely vain.)  A small window can be seen in either wall, some fifty feet up.
    You see a shiny mirror here.
 
 > n
@@ -444,13 +405,7 @@ Your bottle is now full of water.
 
 > s
 [ Mirror canyon                                         Score: 75  Moves: 71 ]
-You are in a north/south canyon about 25 feet across.  The floor is covered by
-white mist seeping in from the north.  The walls extend upward for well over
-100 feet.  Suspended from some unseen point far above you, an enormous two-
-sided mirror is hanging parallel to and midway between the canyon walls.  (The
-mirror is obviously provided for the use of the dwarves, who as you know, are
-extremely vain.)  A small window can be seen in either wall, some fifty feet
-up.
+You are in a north/south canyon about 25 feet across.  The floor is covered by white mist seeping in from the north.  The walls extend upward for well over 100 feet.  Suspended from some unseen point far above you, an enormous two-sided mirror is hanging parallel to and midway between the canyon walls.  (The mirror is obviously provided for the use of the dwarves, who as you know, are extremely vain.)  A small window can be seen in either wall, some fifty feet up.
    You see a shiny mirror here.
 
 > s
@@ -463,14 +418,12 @@ You are in a large low circular chamber whose floor is an immense slab fallen fr
 
 > s
 [ W end of twopit room                                  Score: 75  Moves: 74 ]
-You are at the west end of the twopit room.  There is a large hole in the wall
-above the pit at this end of the room.
+You are at the west end of the twopit room.  There is a large hole in the wall above the pit at this end of the room.
    The top of a 12-foot-tall beanstalk is poking up out of the west pit.
 
 > d
 [ West pit                                              Score: 75  Moves: 75 ]
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    A 12-foot-tall beanstalk stretches out of the pit, bellowing "Water!!!"
 
 > pour water
@@ -503,16 +456,14 @@ You are at the west end of the twopit room.  There is a large hole in the wall a
 
 > d
 [ West pit                                              Score: 79  Moves: 83 ]
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    There is a gigantic beanstalk stretching all the way up to the hole.
 
 > climb beanstalk
 [ Long narrow corridor                                  Score: 79  Moves: 84 ]
 You climb up the beanstalk and scurry through the hole in the ceiling of the cavern.
 
-You are in a long, narrow corridor stretching out of sight to the west.  At
-the eastern end is a hole through which you can see a profusion of leaves,
+You are in a long, narrow corridor stretching out of sight to the west.  At the eastern end is a hole through which you can see a profusion of leaves,
    There is a huge beanstalk growing out of the west pit up to the hole.
 
 > w
@@ -545,9 +496,7 @@ The oil has freed up the hinges so that the door will now move, although it requ
 [ Cavern with waterfall                                Score: 119  Moves: 89 ]
 With a sudden gust of air, a large cave bat flutters into view, flies around your head several times, squeaks with disgust, and flutters on out of sight.
 
-You are in a magnificent cavern with a rushing stream, which cascades over a
-sparkling waterfall into a roaring whirlpool which disappears through a hole
-in the floor.  Passages exit to the south and west.
+You are in a magnificent cavern with a rushing stream, which cascades over a sparkling waterfall into a roaring whirlpool which disappears through a hole in the floor.  Passages exit to the south and west.
    There is a jewel-encrusted trident here!
 
 > get trident
@@ -564,9 +513,7 @@ You are in a large low room.  Crawls lead north, southeast, and southwest.
 
 > se
 [ Oriental room                                        Score: 134  Moves: 93 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
    There is a delicate, precious, ming vase here!
 
@@ -576,8 +523,7 @@ You are in a room whose walls resemble swiss cheese.  Obvious passages go west, 
 
 > e
 [ Soft room                                            Score: 119  Moves: 95 ]
-You are in the soft room.  The walls are covered with heavy curtains, the
-floor with a thick pile carpet.  Moss covers the ceiling.
+You are in the soft room.  The walls are covered with heavy curtains, the floor with a thick pile carpet.  Moss covers the ceiling.
    A small velvet pillow lies on the floor.
    You see a carpet of moss here.
 
@@ -591,9 +537,7 @@ You are in a room whose walls resemble swiss cheese.  Obvious passages go west, 
 
 > nw
 [ Oriental room                                        Score: 134  Moves: 98 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
    There is a delicate, precious, ming vase here!
 
@@ -628,8 +572,7 @@ You drop the vase.
 [ Plover room                                         Score: 104  Moves: 104 ]
 You just barely manage to squeeze through the tunnel into the next room.
 
-You're in a small chamber lit by an eerie green light.  An extremely narrow
-tunnel exits to the west.  A dark corridor leads northeast.
+You're in a small chamber lit by an eerie green light.  An extremely narrow tunnel exits to the west.  A dark corridor leads northeast.
    There is an emerald here the size of a plover's egg!
 
 > get emerald
@@ -640,9 +583,7 @@ You pick up the egg-sized emerald.
 [ Alcove                                              Score: 149  Moves: 106 ]
 You just barely manage to squeeze through the tunnel into the next room.
 
-You are in an alcove.  A small northwest path seems to widen after a short
-distance.  An extremely tight tunnel leads east.  It looks like a very tight
-squeeze.  An eerie light can be seen at the other end.
+You are in an alcove.  A small northwest path seems to widen after a short distance.  An extremely tight tunnel leads east.  It looks like a very tight squeeze.  An eerie light can be seen at the other end.
    There is a lamp shining nearby. (Providing light)
    There is a large, brown knapsack here.
    There are several iron keys on the ground here.
@@ -689,9 +630,7 @@ You are following a wide path around the outer edge of a large cavern.  Far belo
 
 > s
 [ Oriental room                                       Score: 149  Moves: 115 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
 
 > se
@@ -708,10 +647,7 @@ You are at a complex junction.  A low hands and knees passage from the north joi
 
 > n
 [ Shell room                                          Score: 149  Moves: 119 ]
-You're in a large room carved out of sedimentary rock.  The floor and walls
-are littered with bits of shells imbedded in the stone.  A shallow passage
-proceeds downward, and a somewhat steeper one leads up.  A low hands and knees
-passage enters from the south.
+You're in a large room carved out of sedimentary rock.  The floor and walls are littered with bits of shells imbedded in the stone.  A shallow passage proceeds downward, and a somewhat steeper one leads up.  A low hands and knees passage enters from the south.
    There is an enormous clam here with its shell tightly closed.
 
 > open clam
@@ -739,10 +675,7 @@ You are in a long sloping corridor with ragged sharp walls.
 
 > u
 [ Shell room                                          Score: 179  Moves: 125 ]
-You're in a large room carved out of sedimentary rock.  The floor and walls
-are littered with bits of shells imbedded in the stone.  A shallow passage
-proceeds downward, and a somewhat steeper one leads up.  A low hands and knees
-passage enters from the south.
+You're in a large room carved out of sedimentary rock.  The floor and walls are littered with bits of shells imbedded in the stone.  A shallow passage proceeds downward, and a somewhat steeper one leads up.  A low hands and knees passage enters from the south.
    There is an enormous oyster here with its shell tightly closed.
 
 > s
@@ -849,11 +782,7 @@ You are in a large room, with a passage to the south, a passage to the west, and
 [ Inside building                                     Score: 205  Moves: 143 ]
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -935,17 +864,12 @@ You are in a jumble of rock, with cracks everywhere.
 
 > u
 [ Hall of mists                                       Score: 220  Moves: 157 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > w
 [ East bank of fissure                                Score: 220  Moves: 158 ]
-You are on the east bank of a fissure slicing clear across the hall.  The mist
-is quite thick here, and the fissure is too wide to jump.
+You are on the east bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump.
    You see a book entitled "Adventure Guidebook".
    A crystal bridge now spans the fissure.
 
@@ -968,9 +892,7 @@ You are in a maze of twisty little passages, all alike.
 
 > e
 [ Pirate's Den                                        Score: 250  Moves: 163 ]
-You are in the Pirate's den.  It is very messy and smells awful.  There is a
-black Jolly Rodger flag hanging from the ceiling -- too high to reach.  There
-are exits leading east, west, south, north, up and down.
+You are in the Pirate's den.  It is very messy and smells awful.  There is a black Jolly Rodger flag hanging from the ceiling -- too high to reach.  There are exits leading east, west, south, north, up and down.
    There are several diamonds here!
    The pirate's treasure chest is here!
 
@@ -994,8 +916,7 @@ You are in a splendid chamber thirty feet high.  The walls are frozen rivers of 
 
 > w
 [ Top of small pit                                    Score: 250  Moves: 168 ]
-At your feet is a small pit breathing traces of white mist.  An east passage
-ends here except for a small "carpal tunnel" leading on.
+At your feet is a small pit breathing traces of white mist.  An east passage ends here except for a small "carpal tunnel" leading on.
    Rough stone steps lead down to the pit.
 
 > w
@@ -1044,9 +965,7 @@ You are outside an iron gate.  Above the gateway there is a large plaque which i
 
    Abandon every HELP all ye who enter here!
 
-The gate is closed.  Through it you can see flames and hear cries of great
-pain and agony.  It is incredibly hot!  The heat seems to be coming from
-beyond the gate.  Stairs lead up.
+The gate is closed.  Through it you can see flames and hear cries of great pain and agony.  It is incredibly hot!  The heat seems to be coming from beyond the gate.  Stairs lead up.
    There is an old rusty bell here.
 
 > ring
@@ -1106,17 +1025,12 @@ Suddenly, you experience some pain in your wrists and it becomes difficult to ty
 
 > e
 [ Top of small pit                                    Score: 265  Moves: 179 ]
-At your feet is a small pit breathing traces of white mist.  An east passage
-ends here except for a small "carpal tunnel" leading on.
+At your feet is a small pit breathing traces of white mist.  An east passage ends here except for a small "carpal tunnel" leading on.
    Rough stone steps lead down to the pit.
 
 > d
 [ Hall of mists                                       Score: 265  Moves: 180 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -1138,11 +1052,7 @@ You are in a large room, with a passage to the south, a passage to the west, and
 [ Inside building                                     Score: 265  Moves: 184 ]
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -1171,9 +1081,7 @@ As the chest hits the floor, it disappears in a puff of blue smoke!
 
 > w
 [ End of road                                         Score: 265  Moves: 188 ]
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > w
@@ -1184,10 +1092,7 @@ A path leads down into a large valley to the west.
 
 > w
 [ Eastern Side Of Valley                              Score: 265  Moves: 190 ]
-You are standing amidst some trees on the eastern edge of a large valley.  The
-forest continues to the north, south and west, although a deep stream bars any
-exit west.  There is a small path winding through the trees and up the hill to
-the east.
+You are standing amidst some trees on the eastern edge of a large valley.  The forest continues to the north, south and west, although a deep stream bars any exit west.  There is a small path winding through the trees and up the hill to the east.
    A small but wilted rose has been left here.
 
 > get rose
@@ -1196,9 +1101,7 @@ You pick up the small rose.
 
 > n
 [ Thick Forest                                        Score: 280  Moves: 192 ]
-You are lost amidst a thick mass of trees and bushes which block direct paths
-forcing you to take long and probably circular routes in your attempts to get
-past them.
+You are lost amidst a thick mass of trees and bushes which block direct paths forcing you to take long and probably circular routes in your attempts to get past them.
    A large juicy red apple lies temptingly before you.
 
 > get apple
@@ -1225,10 +1128,7 @@ Tracks lead through the trees in all directions.
 
 > w
 [ Spring                                              Score: 280  Moves: 198 ]
-You are standing in a small rocky hollow on the edge of the western mountains.
-A single spring trickles from the rock here, running eastward out into the
-valley proper.  Apart from east back into the valley, steep rocky cliffs bar
-all exits.
+You are standing in a small rocky hollow on the edge of the western mountains. A single spring trickles from the rock here, running eastward out into the valley proper.  Apart from east back into the valley, steep rocky cliffs bar all exits.
    A small stone pitcher has been placed here.
 
 > get pitcher
@@ -1289,8 +1189,7 @@ You stand in the center of the now battered and dilapidated church.  Water runs 
 
 > n
 [ North End Of Church                                 Score: 305  Moves: 212 ]
-You stand at the north end of the church, looking south down between the
-silent rows of rotting pews.  Another doorway leads east into a small room.
+You stand at the north end of the church, looking south down between the silent rows of rotting pews.  Another doorway leads east into a small room.
    There are some wax candles here.
 
 > get candles
@@ -1315,10 +1214,7 @@ You are standing beside the altar, now barely recognizable, a smashed and aged p
 
 > s
 [ Behind The Altar                                    Score: 335  Moves: 218 ]
-You stand behind the altar looking northward along the length of the church
-which is a very sorry sight indeed, everything wooden is rotting, the
-stonework is moss covered, and gaping holes in the roof allow you to look
-skyward.
+You stand behind the altar looking northward along the length of the church which is a very sorry sight indeed, everything wooden is rotting, the stonework is moss covered, and gaping holes in the roof allow you to look skyward.
    A small silver cross on a silver chain lies sparkling before you!
 
 > get cross
@@ -1345,8 +1241,7 @@ Ding! Dong!
 [ The Belfry                                          Score: 360  Moves: 224 ]
 You climb up the rope to the room above, where you find...
 
-You stand in a large chamber packed with bells.  There is a doorway to the
-north.  The bell ropes hang down through holes in the floor.
+You stand in a large chamber packed with bells.  There is a doorway to the north.  The bell ropes hang down through holes in the floor.
    A golden weathercock has been left here, somewhat out of order.
 
 > get weathercock
@@ -1400,9 +1295,7 @@ You stand on a set of slippery stone steps which lead both downwards and upward 
 
 > d
 [ The Crypt                                           Score: 370  Moves: 233 ]
-You stand in the crypt.  The room is damp and dismal and smells moldy.  It is
-a creepy and sinister place.  You can't help but give a little shudder either
-from the cold or from fear.  A staircase leads up and back out of the crypt.
+You stand in the crypt.  The room is damp and dismal and smells moldy.  It is a creepy and sinister place.  You can't help but give a little shudder either from the cold or from fear.  A staircase leads up and back out of the crypt.
    You see a very grimy, dirty urn.
    A large closed coffin sits against one wall.
    There are quite a few moldy bones scattered on the floor.
@@ -1439,23 +1332,19 @@ You manage to slide the coffin lid off and discover a stairway inside the coffin
 
 > d
 [ Cavern                                              Score: 370  Moves: 240 ]
-You are in a cavern with iridescent glowing walls.  A stairway leads up.
-There is an opening in the wall to the east.
+You are in a cavern with iridescent glowing walls.  A stairway leads up. There is an opening in the wall to the east.
    There is a long ladder here.
 
 > e
 [ Odd room                                            Score: 370  Moves: 241 ]
-You are in an odd-shaped room with a strange smell.  It is dark and musty.
-There are openings to the west and to the south.
+You are in an odd-shaped room with a strange smell.  It is dark and musty. There are openings to the west and to the south.
    There is a brass plaque mounted on the north wall of the room.
 
 > s
 [ North ledge                                         Score: 370  Moves: 242 ]
 You hear the flapping of many wings.  Bats!!  A shiver of fear shocks your very being.
 
-You are on a ledge overlooking a deep and wide chasm.  It is too wide to jump.
-Peering down into the chasm, you can just barely see the bottom far below.
-There is only one exit from the room and it is an opening to the north.
+You are on a ledge overlooking a deep and wide chasm.  It is too wide to jump. Peering down into the chasm, you can just barely see the bottom far below. There is only one exit from the room and it is an opening to the north.
    You see a narrow ledge on the other side of the chasm.
 
 > throw ashes
@@ -1469,22 +1358,18 @@ You shouldn't believe everything you read in Adventure Games -- even the HELP me
 [Try 'glk help' for help on special interpreter commands]
 > n
 [ Odd room                                            Score: 380  Moves: 245 ]
-You are in an odd-shaped room with a strange smell.  It is dark and musty.
-There are openings to the west and to the south.
+You are in an odd-shaped room with a strange smell.  It is dark and musty. There are openings to the west and to the south.
    There is a brass plaque mounted on the north wall of the room.
    Several giant vampire bats are flying about the room.
 
 > w
 [ Cavern                                              Score: 380  Moves: 246 ]
-You are in a cavern with iridescent glowing walls.  A stairway leads up.
-There is an opening in the wall to the east.
+You are in a cavern with iridescent glowing walls.  A stairway leads up. There is an opening in the wall to the east.
    There is a long ladder here.
 
 > u
 [ The Crypt                                           Score: 380  Moves: 247 ]
-You stand in the crypt.  The room is damp and dismal and smells moldy.  It is
-a creepy and sinister place.  You can't help but give a little shudder either
-from the cold or from fear.  A staircase leads up and back out of the crypt.
+You stand in the crypt.  The room is damp and dismal and smells moldy.  It is a creepy and sinister place.  You can't help but give a little shudder either from the cold or from fear.  A staircase leads up and back out of the crypt.
    There are quite a few moldy bones scattered on the floor.
    There is a small skull nearby.
    There are cobwebs everywhere.
@@ -1542,18 +1427,12 @@ A path leads down into a large valley to the west.
 
 > e
 [ End of road                                         Score: 395  Moves: 260 ]
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > e
 [ Inside building                                     Score: 395  Moves: 261 ]
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -1616,11 +1495,7 @@ You pick up the suction cups.
 
 > s
 [ Inside building                                     Score: 380  Moves: 271 ]
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe door is closed.
    A large grandfather clock stands against the wall.
    There are some old, ugly, dirty tennis shoes here.
@@ -1675,10 +1550,7 @@ The safe is already open!
 [ Southern end of long hall                           Score: 395  Moves: 277 ]
 You climb down the steep stairway in the safe.
 
-You are at the southern end of a long hall.  A stairway leads up into the
-darkness.  There is a curtain over the open doorway to the south.  The door to
-the north is closed.  It is made of thick steel and looks like it could
-survive a nuclear blast.
+You are at the southern end of a long hall.  A stairway leads up into the darkness.  There is a curtain over the open doorway to the south.  The door to the north is closed.  It is made of thick steel and looks like it could survive a nuclear blast.
    Next to the steel door is a small slot.
 
 > s
@@ -1697,19 +1569,14 @@ A bearded programmer steps out from the shadows and says, "Since you didn't try 
 
      TURBO
 
-You are at the southern end of a long hall.  A stairway leads up into the
-darkness.  There is a curtain over the open doorway to the south.  The door to
-the north is closed.  It is made of thick steel and looks like it could
-survive a nuclear blast.
+You are at the southern end of a long hall.  A stairway leads up into the darkness.  There is a curtain over the open doorway to the south.  The door to the north is closed.  It is made of thick steel and looks like it could survive a nuclear blast.
    Next to the steel door is a small slot.
 
 > drop card
 [ Computer Center                                     Score: 395  Moves: 280 ]
 You insert the card into the slot.  A very loud buzzing sound comes from the door and then the door swings open and you enter the room to find ...
 
-You are in a large computer center with a raised floor and recessed lights in
-the ceiling.  Large mainframes are everywhere.  There are exits to the north
-and south.  There is a sign on the east wall.
+You are in a large computer center with a raised floor and recessed lights in the ceiling.  Large mainframes are everywhere.  There are exits to the north and south.  There is a sign on the east wall.
    An ancient IBM PC-XT is on a small table in the corner.
 
 > attach cups to floor
@@ -1742,9 +1609,7 @@ You are in a small room below the computer center.  Near the ceiling there are a
 
 > u
 [ Computer Center                                     Score: 425  Moves: 287 ]
-You are in a large computer center with a raised floor and recessed lights in
-the ceiling.  Large mainframes are everywhere.  There are exits to the north
-and south.  There is a sign on the east wall.
+You are in a large computer center with a raised floor and recessed lights in the ceiling.  Large mainframes are everywhere.  There are exits to the north and south.  There is a sign on the east wall.
    There is a hole in the floor where one of the tiles has been removed.
    An ancient IBM PC-XT is on a small table in the corner.
 
@@ -1879,36 +1744,25 @@ You are at a elbow-turn in the duct.  The duct extends to the west and to the so
 
 > w
 [ Air-Conditioned Room                                Score: 465  Moves: 311 ]
-You are in a small barren room.  There is an exit south to the computer
-center.  The room is very, very cold because of the cold air blasting thru the
-air-conditioning duct in the east wall.
+You are in a small barren room.  There is an exit south to the computer center.  The room is very, very cold because of the cold air blasting thru the air-conditioning duct in the east wall.
    There is a metal air-conditioning grate on the floor.
 
 > s
 [ Computer Center                                     Score: 465  Moves: 312 ]
-You are in a large computer center with a raised floor and recessed lights in
-the ceiling.  Large mainframes are everywhere.  There are exits to the north
-and south.  There is a sign on the east wall.
+You are in a large computer center with a raised floor and recessed lights in the ceiling.  Large mainframes are everywhere.  There are exits to the north and south.  There is a sign on the east wall.
    There is a hole in the floor where one of the tiles has been removed.
    An ancient IBM PC-XT is on a small table in the corner.
 
 > s
 [ Southern end of long hall                           Score: 465  Moves: 313 ]
-You are at the southern end of a long hall.  A stairway leads up into the
-darkness.  There is a curtain over the open doorway to the south.  The door to
-the north is closed.  It is made of thick steel and looks like it could
-survive a nuclear blast.
+You are at the southern end of a long hall.  A stairway leads up into the darkness.  There is a curtain over the open doorway to the south.  The door to the north is closed.  It is made of thick steel and looks like it could survive a nuclear blast.
    Next to the steel door is a small slot.
 
 > u
 [ Inside building                                     Score: 465  Moves: 314 ]
 You climb up the stairs and enter the room above through the open safe door.
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
@@ -1992,8 +1846,7 @@ You are at a division in a narrow passage.  Two spurs run east and north; the ma
 
 > e
 [ Toad's Hall                                         Score: 465  Moves: 328 ]
-You are in a small, dank cubicle of rock.  A small passage leads back out to
-the south; there is no other obvious exit.
+You are in a small, dank cubicle of rock.  A small passage leads back out to the south; there is no other obvious exit.
    There is a small mushroom (?) growing on the wall.
    You see a horny toad hopping madly about.
 
@@ -2082,16 +1935,14 @@ You are at the west end of the twopit room.  There is a large hole in the wall a
 [ West pit                                            Score: 465  Moves: 340 ]
 The toad hops along after you.
 
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    There is a gigantic beanstalk stretching all the way up to the hole.
 
 > climb beanstalk
 [ Long narrow corridor                                Score: 465  Moves: 341 ]
 You climb up the beanstalk and scurry through the hole in the ceiling of the cavern.
 
-You are in a long, narrow corridor stretching out of sight to the west.  At
-the eastern end is a hole through which you can see a profusion of leaves,
+You are in a long, narrow corridor stretching out of sight to the west.  At the eastern end is a hole through which you can see a profusion of leaves,
    There is a huge beanstalk growing out of the west pit up to the hole.
 
 > w
@@ -2136,10 +1987,7 @@ Yes or no?  y
 [ Northern end of the reservoir                       Score: 480  Moves: 346 ]
 You plunge into the water and are sucked down by the whirlpool. The swirling waters deposit you, not ungently, on solid ground.
 
-You are at the northern end of a large underground reservoir.  Across the
-water to the south, a dark passage is visible.  Another passage leads north
-from here.  Large, clawed tracks are visible in the damp ground, leading from
-the passage into the water.
+You are at the northern end of a large underground reservoir.  Across the water to the south, a dark passage is visible.  Another passage leads north from here.  Large, clawed tracks are visible in the damp ground, leading from the passage into the water.
    There is a large brass gong fastened to the wall here.
 
 > n
@@ -2154,15 +2002,7 @@ The toad hops along after you.
 
 There are faint rustling noises from the darkness behind you.
 
-You are in a high balcony carved out of solid rock overlooking a large, bare
-chamber lit by dozens of flickering torches.  A rushing stream pours into the
-chamber through a two-foot slit in the east wall and drains into a large pool
-along the north side of the chamber.  A small plaque riveted to the edge of
-the balcony reads, "You are looking at the Witt Company's main treasure room,
-constructed by the famous architect Ralph Witt in 1965 A. D., and dedicated to
-the proposition that all adventurers are created equal (although some are more
-equal than others).  NO ADMITTANCE VIA THIS ENTRANCE!"  A small, dark tunnel
-leads out to the west.
+You are in a high balcony carved out of solid rock overlooking a large, bare chamber lit by dozens of flickering torches.  A rushing stream pours into the chamber through a two-foot slit in the east wall and drains into a large pool along the north side of the chamber.  A small plaque riveted to the edge of the balcony reads, "You are looking at the Witt Company's main treasure room, constructed by the famous architect Ralph Witt in 1965 A. D., and dedicated to the proposition that all adventurers are created equal (although some are more equal than others).  NO ADMITTANCE VIA THIS ENTRANCE!"  A small, dark tunnel leads out to the west.
    You see a 5 1/4 inch floppy disk here.
    There is a string of ancient Indian turquoise beads here!
 
@@ -2186,10 +2026,7 @@ You are in a small chamber with warm walls.  Mist drifts into the chamber from a
 [ Northern end of the reservoir                       Score: 510  Moves: 352 ]
 The toad hops along after you.
 
-You are at the northern end of a large underground reservoir.  Across the
-water to the south, a dark passage is visible.  Another passage leads north
-from here.  Large, clawed tracks are visible in the damp ground, leading from
-the passage into the water.
+You are at the northern end of a large underground reservoir.  Across the water to the south, a dark passage is visible.  Another passage leads north from here.  Large, clawed tracks are visible in the damp ground, leading from the passage into the water.
    There is a large brass gong fastened to the wall here.
 
 > ring gong
@@ -2217,13 +2054,7 @@ You are on the southern edge of a large underground reservoir.  A thick cloud of
 [ Mirror canyon                                       Score: 510  Moves: 355 ]
 The toad hops along after you.
 
-You are in a north/south canyon about 25 feet across.  The floor is covered by
-white mist seeping in from the north.  The walls extend upward for well over
-100 feet.  Suspended from some unseen point far above you, an enormous two-
-sided mirror is hanging parallel to and midway between the canyon walls.  (The
-mirror is obviously provided for the use of the dwarves, who as you know, are
-extremely vain.)  A small window can be seen in either wall, some fifty feet
-up.
+You are in a north/south canyon about 25 feet across.  The floor is covered by white mist seeping in from the north.  The walls extend upward for well over 100 feet.  Suspended from some unseen point far above you, an enormous two-sided mirror is hanging parallel to and midway between the canyon walls.  (The mirror is obviously provided for the use of the dwarves, who as you know, are extremely vain.)  A small window can be seen in either wall, some fifty feet up.
    You see a shiny mirror here.
 
 > s
@@ -2287,17 +2118,14 @@ The toad says: RIB--BIT!
 
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
    A small stone pitcher has been placed here.  It is full of water.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
          There is a giant rabbit's foot here. (in the pocket)
       And, strangely enough, a pocket on the left side also. (in the parka)
@@ -2334,17 +2162,14 @@ You pick up the long-handled shovel.
 [ Inside building                                     Score: 510  Moves: 367 ]
 The toad hops along after you.
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
    A small stone pitcher has been placed here.  It is full of water.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
          There is a giant rabbit's foot here. (in the pocket)
       And, strangely enough, a pocket on the left side also. (in the parka)
@@ -2398,9 +2223,7 @@ You are in the hall of the mountain king, with passages off in all directions.
 [ Morion room                                         Score: 525  Moves: 375 ]
 The toad hops along after you.
 
-You are in a small room.  The walls are composed of a dark, almost black form
-of smoky quartz; they glisten like teeth in the lamp-light.  The only exit is
-the passage to the south through which you entered.
+You are in a small room.  The walls are composed of a dark, almost black form of smoky quartz; they glisten like teeth in the lamp-light.  The only exit is the passage to the south through which you entered.
    There is a gem-encrusted visorless helmet sitting on the floor!
 
 > get helmet
@@ -2456,10 +2279,7 @@ The toad hops along after you.
 
 The toad says: RIB--BIT!
 
-You're in a large room carved out of sedimentary rock.  The floor and walls
-are littered with bits of shells imbedded in the stone.  A shallow passage
-proceeds downward, and a somewhat steeper one leads up.  A low hands and knees
-passage enters from the south.
+You're in a large room carved out of sedimentary rock.  The floor and walls are littered with bits of shells imbedded in the stone.  A shallow passage proceeds downward, and a somewhat steeper one leads up.  A low hands and knees passage enters from the south.
    There is an enormous oyster here with its shell tightly closed.
 
 > u
@@ -2504,10 +2324,7 @@ You are standing at the entrance of the Jonah room, a cavernous hall with high r
 [ South end of Jonah room                             Score: 540  Moves: 390 ]
 The toad hops along after you.
 
-You are at the south end of the Jonah room.  Ahead of you, the way is barred
-by a large set of immense stalactites and stalagmites which intermesh like
-clenched teeth.  Nothing except blackness is visible between the stone
-formations.
+You are at the south end of the Jonah room.  Ahead of you, the way is barred by a large set of immense stalactites and stalagmites which intermesh like clenched teeth.  Nothing except blackness is visible between the stone formations.
    There is a small spyglass carved out of whale baleen sitting here!
 
 > get spyglass
@@ -2548,13 +2365,7 @@ You are standing on a large shelf of sedimentary rock overlooking a lava beach. 
 [ On beach                                            Score: 555  Moves: 396 ]
 The toad hops along after you.
 
-You are standing on a small black-sand beach.  The sand is composed of specks
-of hardened black lava.  Rugged and unclimbable volcanic hills block all view
-to the north and south, and a seemingly infinite cliff fills the entire
-western hemisphere.  To the east, a narrow inlet of ocean water laps gently
-upon the beach.  The scene is illuminated by the light of three small moons
-shining through the shimmering glow of an aurora that fills the entire sky
-with golden splendor.  Steps lead up the cliff to a shelf of rock.
+You are standing on a small black-sand beach.  The sand is composed of specks of hardened black lava.  Rugged and unclimbable volcanic hills block all view to the north and south, and a seemingly infinite cliff fills the entire western hemisphere.  To the east, a narrow inlet of ocean water laps gently upon the beach.  The scene is illuminated by the light of three small moons shining through the shimmering glow of an aurora that fills the entire sky with golden splendor.  Steps lead up the cliff to a shelf of rock.
    Lying upon the beach are the shattered remains of a dinghy.
       A bag (filled with pieces of eight) lies off to one side! (in the dinghy)
    There is a large X painted on a spot in the sand.
@@ -2587,13 +2398,7 @@ You are at the bottom of a very deep hole.  The walls of the hole are loose sand
 [ Shaft Room                                          Score: 565  Moves: 402 ]
 You begin to dig furiously in the sand.  All of a sudden, your shovel breaks through into empty space.  The sand crumbles around the sides of the hole and you fall into the hole.  Fortunately, enough sand fell before you did to cushion your fall as you land on a mound of sand.
 
-You are standing on a mound of black sand in the middle of a large cavernous
-room. Far above, you can see a hole in the roof of the room, but it is too
-high above you to reach.  In the middle of the room is large shaft descending
-through the floor into the darkness below.  In the middle of that shaft is
-another kind of shaft -- sort of like a 'Fire-house pole' -- that also
-disappears into the darkness.  The shaft appears to be the only exit from the
-room.
+You are standing on a mound of black sand in the middle of a large cavernous room. Far above, you can see a hole in the roof of the room, but it is too high above you to reach.  In the middle of the room is large shaft descending through the floor into the darkness below.  In the middle of that shaft is another kind of shaft -- sort of like a 'Fire-house pole' -- that also disappears into the darkness.  The shaft appears to be the only exit from the room.
    There is a shaft going down.
 
 > d
@@ -2612,9 +2417,7 @@ This is a rather wide room.  In the corner is a rickety wooden ladder, leading u
 [ Outside Rabbit's Warren                             Score: 565  Moves: 405 ]
 The toad hops along after you.
 
-You are in a small room.  There are two exits.  To the east and to the north.
-Above the north exit is a sign that reads 'Rabbit's Warren'.  It sounds like
-another one of those !@#$%^&*ing mazes.
+You are in a small room.  There are two exits.  To the east and to the north. Above the north exit is a sign that reads 'Rabbit's Warren'.  It sounds like another one of those !@#$%^&*ing mazes.
    There is a very angry, gigantic rabbit blocking the exit to the north.
 
 > throw foot to rabbit
@@ -2693,18 +2496,14 @@ You are at a elbow-turn in the duct.  The duct extends to the west and to the so
 [ Air-Conditioned Room                                Score: 580  Moves: 416 ]
 The toad hops along after you.
 
-You are in a small barren room.  There is an exit south to the computer
-center.  The room is very, very cold because of the cold air blasting thru the
-air-conditioning duct in the east wall.
+You are in a small barren room.  There is an exit south to the computer center.  The room is very, very cold because of the cold air blasting thru the air-conditioning duct in the east wall.
    There is a metal air-conditioning grate on the floor.
 
 > s
 [ Computer Center                                     Score: 580  Moves: 417 ]
 The toad hops along after you.
 
-You are in a large computer center with a raised floor and recessed lights in
-the ceiling.  Large mainframes are everywhere.  There are exits to the north
-and south.  There is a sign on the east wall.
+You are in a large computer center with a raised floor and recessed lights in the ceiling.  Large mainframes are everywhere.  There are exits to the north and south.  There is a sign on the east wall.
    There is a hole in the floor where one of the tiles has been removed.
    An ancient IBM PC-XT is on a small table in the corner.
 
@@ -2806,10 +2605,7 @@ PRINT ORDER FORM
 [ Southern end of long hall                           Score: 590  Moves: 419 ]
 The toad hops along after you.
 
-You are at the southern end of a long hall.  A stairway leads up into the
-darkness.  There is a curtain over the open doorway to the south.  The door to
-the north is closed.  It is made of thick steel and looks like it could
-survive a nuclear blast.
+You are at the southern end of a long hall.  A stairway leads up into the darkness.  There is a curtain over the open doorway to the south.  The door to the north is closed.  It is made of thick steel and looks like it could survive a nuclear blast.
    Next to the steel door is a small slot.
 
 > u
@@ -2818,17 +2614,14 @@ The toad hops along after you.
 
 You climb up the stairs and enter the room above through the open safe door.
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
    A small stone pitcher has been placed here.  It is full of water.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
       And, strangely enough, a pocket on the left side also. (in the parka)
    There is a small plastic card here!
@@ -2910,8 +2703,7 @@ You are at a division in a narrow passage.  Two spurs run east and north; the ma
 [ Toad's Hall                                         Score: 590  Moves: 432 ]
 The toad hops along after you.
 
-You are in a small, dank cubicle of rock.  A small passage leads back out to
-the south; there is no other obvious exit.
+You are in a small, dank cubicle of rock.  A small passage leads back out to the south; there is no other obvious exit.
    There is a small mushroom (?) growing on the wall.
 
 > kiss toad
@@ -2944,18 +2736,12 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > e
 [ Hall of mists                                       Score: 600  Moves: 437 ]
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > e
 [ Sandstone chamber                                   Score: 600  Moves: 438 ]
-You are in a small chamber to the east of the Hall of Mists.  The walls are
-composed of rough red sandstone.  There is a large, cubical chunk of rock in
-the center of the room.
+You are in a small chamber to the east of the Hall of Mists.  The walls are composed of rough red sandstone.  There is a large, cubical chunk of rock in the center of the room.
    There is a sword here with its blade plunged deep into the block of stone.
 
 > get sword
@@ -2966,11 +2752,7 @@ The singing sword slides easily out of the rock.
 [ Hall of mists                                       Score: 615  Moves: 440 ]
 The sharp and shiny sword somehow managing to sing Harry Partch's "Daphne of the Dunes" without destroying its singing organs (whatever they happen to be...)
 
-You are at one end of a vast hall stretching forward out of sight to the west,
-filled with wisps of white mist that sway to and fro almost as if alive.
-Rough stone steps lead up to a passage at the top of a dome above you.  A wide
-staircase runs downward into the darkness; a chill wind blows up from below.
-There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -2987,8 +2769,7 @@ You are at a division in a narrow passage.  Two spurs run east and north; the ma
 [ Spherical room                                      Score: 615  Moves: 443 ]
 The sword is (somehow) singing Tchaikovsky's "1812 Overture" in twelve parts, by itself!
 
-You're in a large, completely spherical room with polished walls.  A narrow
-passage leads out to the north.
+You're in a large, completely spherical room with polished walls.  A narrow passage leads out to the north.
    On the ground lies a small glass vial filled with an oily liquid.
 
 > get vial
@@ -3017,8 +2798,7 @@ Time passes...
 
 > e
 [ Toad's Hall                                         Score: 615  Moves: 448 ]
-You are in a small, dank cubicle of rock.  A small passage leads back out to
-the south; there is no other obvious exit.
+You are in a small, dank cubicle of rock.  A small passage leads back out to the south; there is no other obvious exit.
    There is a small mushroom (?) growing on the wall.
 
 > get mushroom
@@ -3081,16 +2861,14 @@ You are at the west end of the twopit room.  There is a large hole in the wall a
 [ West pit                                            Score: 615  Moves: 462 ]
 The sword begins singing "Witchi-Tai-To" in two-part harmony with itself.
 
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    There is a gigantic beanstalk stretching all the way up to the hole.
 
 > climb beanstalk
 [ Long narrow corridor                                Score: 615  Moves: 463 ]
 You climb up the beanstalk and scurry through the hole in the ceiling of the cavern.
 
-You are in a long, narrow corridor stretching out of sight to the west.  At
-the eastern end is a hole through which you can see a profusion of leaves,
+You are in a long, narrow corridor stretching out of sight to the west.  At the eastern end is a hole through which you can see a profusion of leaves,
    There is a huge beanstalk growing out of the west pit up to the hole.
 
 > w
@@ -3109,9 +2887,7 @@ You are in a low tunnel with an irregular ceiling.  To the north, the tunnel is 
 
 > n
 [ Room with glassy walls                              Score: 615  Moves: 466 ]
-You're standing in a very large room (which however is smaller than the Giant
-room) which has smooth, glassy-looking walls.  A passage enters from the south
-and exits to the north.
+You're standing in a very large room (which however is smaller than the Giant room) which has smooth, glassy-looking walls.  A passage enters from the south and exits to the north.
    There is a large, nasty-looking ogre blocking your path!
 
 > attack ogre with sword
@@ -3144,8 +2920,7 @@ You are following a narrow crack in the rock which enters from the southwest, tu
 
 > se
 [ North end of passage                                Score: 645  Moves: 473 ]
-You are standing at the northern end of a rather tight passage.  A narrow
-crack in the rock leads west.
+You are standing at the northern end of a rather tight passage.  A narrow crack in the rock leads west.
    The passage to the south is swathed with sheets of evil-looking green slime.
 
 > blast vial
@@ -3259,14 +3034,12 @@ scrawled the inscription:
 
 > s
 [ Long narrow corridor                                Score: 675  Moves: 495 ]
-You are in a long, narrow corridor stretching out of sight to the west.  At
-the eastern end is a hole through which you can see a profusion of leaves,
+You are in a long, narrow corridor stretching out of sight to the west.  At the eastern end is a hole through which you can see a profusion of leaves,
    There is a huge beanstalk growing out of the west pit up to the hole.
 
 > e
 [ West pit                                            Score: 675  Moves: 496 ]
-You are at the bottom of the western pit in the twopit room.  There is a large
-hole in the wall about 25 feet above you.
+You are at the bottom of the western pit in the twopit room.  There is a large hole in the wall about 25 feet above you.
    There is a gigantic beanstalk stretching all the way up to the hole.
 
 > u
@@ -3283,8 +3056,7 @@ You are in a room whose walls resemble swiss cheese.  Obvious passages go west, 
 
 > e
 [ Soft room                                           Score: 675  Moves: 500 ]
-You are in the soft room.  The walls are covered with heavy curtains, the
-floor with a thick pile carpet.  Moss covers the ceiling.
+You are in the soft room.  The walls are covered with heavy curtains, the floor with a thick pile carpet.  Moss covers the ceiling.
    You see a carpet of moss here.
 
 > n
@@ -3301,11 +3073,7 @@ There are many computers here: micros, minis, maxis and megas.
 [ Inside building                                     Score: 675  Moves: 502 ]
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
@@ -3313,6 +3081,7 @@ steel safe has been installed into the brick wall on the east wall.
    There is a long-handled shovel here.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
       And, strangely enough, a pocket on the left side also. (in the parka)
    A Boy-Scout compass is lying nearby.
@@ -3352,11 +3121,7 @@ You pick up the golden eggs.
 
 > s
 [ Inside building                                     Score: 690  Moves: 508 ]
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
@@ -3364,6 +3129,7 @@ steel safe has been installed into the brick wall on the east wall.
    There is a long-handled shovel here.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
       And, strangely enough, a pocket on the left side also. (in the parka)
    A Boy-Scout compass is lying nearby.
@@ -3387,8 +3153,7 @@ There are many computers here: micros, minis, maxis and megas.
 
 > s
 [ Soft room                                           Score: 690  Moves: 510 ]
-You are in the soft room.  The walls are covered with heavy curtains, the
-floor with a thick pile carpet.  Moss covers the ceiling.
+You are in the soft room.  The walls are covered with heavy curtains, the floor with a thick pile carpet.  Moss covers the ceiling.
    You see a carpet of moss here.
 
 > w
@@ -3397,9 +3162,7 @@ You are in a room whose walls resemble swiss cheese.  Obvious passages go west, 
 
 > nw
 [ Oriental room                                       Score: 690  Moves: 512 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
 
 > n
@@ -3408,9 +3171,7 @@ You are following a wide path around the outer edge of a large cavern.  Far belo
 
 > w
 [ Alcove                                              Score: 690  Moves: 514 ]
-You are in an alcove.  A small northwest path seems to widen after a short
-distance.  An extremely tight tunnel leads east.  It looks like a very tight
-squeeze.  An eerie light can be seen at the other end.
+You are in an alcove.  A small northwest path seems to widen after a short distance.  An extremely tight tunnel leads east.  It looks like a very tight squeeze.  An eerie light can be seen at the other end.
    There is a large, brown knapsack here.
    There are several iron keys on the ground here.
    There is a small empty bottle here.
@@ -3426,9 +3187,7 @@ You are following a wide path around the outer edge of a large cavern.  Far belo
 
 > s
 [ Oriental room                                       Score: 690  Moves: 517 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
 
 > w
@@ -3441,9 +3200,7 @@ You are in a long winding north/south corridor sloping out of sight in both dire
 
 > n
 [ SW side of chasm                                    Score: 690  Moves: 520 ]
-You are on one side of a large deep chasm.  A heavy white mist rising up from
-below obscures all view of the far side.  A southwest path leads away from the
-chasm into a winding corridor.
+You are on one side of a large deep chasm.  A heavy white mist rising up from below obscures all view of the far side.  A southwest path leads away from the chasm into a winding corridor.
    A rickety bridge extends across the chasm, vanishing into the mist.
    There is a small sign posted on the bridge.
 
@@ -3461,8 +3218,7 @@ The troll catches your treasure and scurries away out of sight.
 [ NE side of chasm                                    Score: 675  Moves: 523 ]
 Quickly, you scamper across the bridge -- before the troll returns.
 
-You are on the far side of the chasm.  A northeast path leads away from the
-chasm on this side.
+You are on the far side of the chasm.  A northeast path leads away from the chasm on this side.
    A rickety bridge extends across the chasm, vanishing into the mist.
    The troll is nowhere to be seen.
 
@@ -3480,9 +3236,7 @@ The walls are quite warm here.  From the north can be heard a steady roar, so lo
 
 > e
 [ Chamber of boulders                                 Score: 690  Moves: 527 ]
-You are in a small chamber filled with large boulders.  The walls are very
-warm, causing the air in the room to be almost stifling from the heat.  The
-only exit is a crawl heading west, through which is coming a low rumbling.
+You are in a small chamber filled with large boulders.  The walls are very warm, causing the air in the room to be almost stifling from the heat.  The only exit is a crawl heading west, through which is coming a low rumbling.
    There are rare spices here!
 
 > get spices
@@ -3513,9 +3267,7 @@ You are standing at the entrance to a large, barren room.  A sign posted above t
 [ Barren room                                         Score: 690  Moves: 533 ]
 From somewhere in the distance, there comes a musical skirl of light, elvish laughter and the sounds of merriment.
 
-You are inside a barren room.  The center of the room is completely empty
-except for some dust.  Marks in the dust lead away toward the far end of the
-room.  The only exit is the way you came in.
+You are inside a barren room.  The center of the room is completely empty except for some dust.  Marks in the dust lead away toward the far end of the room.  The only exit is the way you came in.
    The bear is locked to the wall with a golden chain!
    There is a ferocious cave bear eyeing you from the far end of the room!
 
@@ -3592,9 +3344,7 @@ You are in a chamber with golden walls and a high ceiling.  Passages lead south,
 
 > nw
 [ Translucent room                                    Score: 745  Moves: 549 ]
-You are in a large room whose walls are composed of some translucent whitish
-mineral.  The room is illuminated by a flickering reddish glow shining through
-the southern wall.  A passage leads east.
+You are in a large room whose walls are composed of some translucent whitish mineral.  The room is illuminated by a flickering reddish glow shining through the southern wall.  A passage leads east.
    There is an ancient Chinese jade bracelet here!
 
 > get bracelet
@@ -3619,8 +3369,7 @@ You are in a chamber with golden walls and a high ceiling.  Passages lead south,
 
 > ne
 [ Arabesque room                                      Score: 760  Moves: 554 ]
-You are in a small room whose walls are covered with an elaborate pattern of
-arabesque figures and designs.
+You are in a small room whose walls are covered with an elaborate pattern of arabesque figures and designs.
    There is a small, tightly-sealed earthenware flask on the ground here.
 
 > get flask
@@ -3639,12 +3388,7 @@ You are in a winding passage which enters from the northwest, loops around sever
 
 > nw
 [ North end of valley                                 Score: 760  Moves: 558 ]
-You are standing at the north end of the Valley of the Stone Faces.  Above
-you, an incredible bas-relief statue of an immense minotaur has been carved
-out of the rock.  At least sixty feet high, it sits gazing down at you with a
-faint but definite expression of amusement.  Between its feet and the floor is
-a rock wall about ten feet high which extends across the entire north end of
-the valley.
+You are standing at the north end of the Valley of the Stone Faces.  Above you, an incredible bas-relief statue of an immense minotaur has been carved out of the rock.  At least sixty feet high, it sits gazing down at you with a faint but definite expression of amusement.  Between its feet and the floor is a rock wall about ten feet high which extends across the entire north end of the valley.
    Dark tunnels lead northeast, north, and northwest.
 
 > nw
@@ -3707,8 +3451,7 @@ Your lamp is now shining brightly!
 
 > d
 [ Nondescript chamber                                 Score: 760  Moves: 571 ]
-You're in a small, nondescript chamber.  A dark passage leads up and to the
-south, and a wide but low crawl leads north.
+You're in a small, nondescript chamber.  A dark passage leads up and to the south, and a wide but low crawl leads north.
    There is a small toy yacht sitting on the floor.
 
 > examine yacht
@@ -3721,8 +3464,7 @@ You pick up the toy yacht.
 
 > n
 [ Room with pentagram                                 Score: 775  Moves: 574 ]
-You're in a small room with a very smooth rock floor.  A low crawl leads out
-to the west, and a crack in the rock leads north.
+You're in a small room with a very smooth rock floor.  A low crawl leads out to the west, and a crack in the rock leads north.
    A pentagram has been marked on the floor.
 
 > drop flask
@@ -3771,18 +3513,12 @@ You are standing at the southern end of what appears to be a large room filled w
 
 > s
 [ North end of valley                                 Score: 790  Moves: 582 ]
-You are standing at the north end of the Valley of the Stone Faces.  Above
-you, an incredible bas-relief statue of an immense minotaur has been carved
-out of the rock.  At least sixty feet high, it sits gazing down at you with a
-faint but definite expression of amusement.  Between its feet and the floor is
-a rock wall about ten feet high which extends across the entire north end of
-the valley.
+You are standing at the north end of the Valley of the Stone Faces.  Above you, an incredible bas-relief statue of an immense minotaur has been carved out of the rock.  At least sixty feet high, it sits gazing down at you with a faint but definite expression of amusement.  Between its feet and the floor is a rock wall about ten feet high which extends across the entire north end of the valley.
    Dark tunnels lead northeast, north, and northwest.
 
 > n
 [ Rough and narrow passage                            Score: 790  Moves: 583 ]
-You are in a narrow and rough passage running north and south.  A dull
-rumbling sound can be heard from the south.
+You are in a narrow and rough passage running north and south.  A dull rumbling sound can be heard from the south.
    There is a basilisk lying in the corridor to the north, snoring quietly.
 
 > n
@@ -3821,9 +3557,7 @@ A small tunnel exits from the steps and leads north.  The steps continue downwar
 [ "Y2" room                                           Score: 805  Moves: 591 ]
 There are faint rustling noises from the darkness behind you.
 
-You are in a large room, with a passage to the south, a passage to the west,
-and a wall of broken rock to the east.  There is a large "Y2" on a rock in the
-room's center.
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
    There is a piece of torn paper here.  It is torn on the bottom.
 
 > w
@@ -3882,9 +3616,7 @@ You are standing at the west end of the royal Audience Hall.  The walls here are
 
 > e
 [ East end of Audience Hall                           Score: 805  Moves: 604 ]
-You are at the eastern end of the Audience Hall.  There is a large dais rising
-out of the floor here; resting upon the dais is a strange-looking throne
-made out of interlocking bars and rods of metal.
+You are at the eastern end of the Audience Hall.  There is a large dais rising out of the floor here; resting upon the dais is a strange-looking throne made out of interlocking bars and rods of metal.
    Sitting on the throne is an incredible skeleton.
 
 > eat mushroom
@@ -3952,9 +3684,7 @@ You are in the catacombs.  Enchanted tunnels lead in all directions.
 [ "Y2" room                                           Score: 835  Moves: 617 ]
 A strange malaise suddenly afflicts you.  You shiver with chill, and your muscles seem to turn to putty; everything around you becomes gray and unreal. The fit quickly passes, and you find that your body has degenerated back to what it was like before you ate the mushroom.
 
-You are in a large room, with a passage to the south, a passage to the west,
-and a wall of broken rock to the east.  There is a large "Y2" on a rock in the
-room's center.
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
    There is a piece of torn paper here.  It is torn on the bottom.
 
 > s
@@ -3978,8 +3708,7 @@ You're in rough passage to the north of the basilisk's den.
 [ Rough and narrow passage                            Score: 835  Moves: 622 ]
 The basilisk stirs grumpily and awakens, peering sleepily about.  It sees its reflection in the metal plate that you are carrying, shudders, and turns into solid granite.
 
-You are in a narrow and rough passage running north and south.  A dull
-rumbling sound can be heard from the south.
+You are in a narrow and rough passage running north and south.  A dull rumbling sound can be heard from the south.
    There is a petrified basilisk in the corridor to the north.
 
 > n
@@ -4085,18 +3814,12 @@ You're in rough passage to the north of the basilisk's den.
 
 > s
 [ Rough and narrow passage                            Score: 850  Moves: 640 ]
-You are in a narrow and rough passage running north and south.  A dull
-rumbling sound can be heard from the south.
+You are in a narrow and rough passage running north and south.  A dull rumbling sound can be heard from the south.
    There is a petrified basilisk in the corridor to the north.
 
 > s
 [ North end of valley                                 Score: 850  Moves: 641 ]
-You are standing at the north end of the Valley of the Stone Faces.  Above
-you, an incredible bas-relief statue of an immense minotaur has been carved
-out of the rock.  At least sixty feet high, it sits gazing down at you with a
-faint but definite expression of amusement.  Between its feet and the floor is
-a rock wall about ten feet high which extends across the entire north end of
-the valley.
+You are standing at the north end of the Valley of the Stone Faces.  Above you, an incredible bas-relief statue of an immense minotaur has been carved out of the rock.  At least sixty feet high, it sits gazing down at you with a faint but definite expression of amusement.  Between its feet and the floor is a rock wall about ten feet high which extends across the entire north end of the valley.
    Dark tunnels lead northeast, north, and northwest.
 
 > s
@@ -4139,9 +3862,7 @@ You are standing at the entrance to a large, barren room.  A sign posted above t
 
 > e
 [ Barren room                                         Score: 850  Moves: 648 ]
-You are inside a barren room.  The center of the room is completely empty
-except for some dust.  Marks in the dust lead away toward the far end of the
-room.  The only exit is the way you came in.
+You are inside a barren room.  The center of the room is completely empty except for some dust.  Marks in the dust lead away toward the far end of the room.  The only exit is the way you came in.
    There is a contented-looking bear wandering about nearby.
 
 > get bear
@@ -4178,8 +3899,7 @@ You're in a long east/west corridor.  A faint rumbling noise can be heard in the
 [ NE side of chasm                                    Score: 850  Moves: 654 ]
 You are being followed by a very large, tame bear.
 
-You are on the far side of the chasm.  A northeast path leads away from the
-chasm on this side.
+You are on the far side of the chasm.  A northeast path leads away from the chasm on this side.
    A rickety bridge extends across the chasm, vanishing into the mist.
 
 > sw
@@ -4198,9 +3918,7 @@ There are faint rustling noises from the darkness behind you.
 
 Quickly, you scamper across the bridge -- before the troll returns.
 
-You are on one side of a large deep chasm.  A heavy white mist rising up from
-below obscures all view of the far side.  A southwest path leads away from the
-chasm into a winding corridor.
+You are on one side of a large deep chasm.  A heavy white mist rising up from below obscures all view of the far side.  A southwest path leads away from the chasm into a winding corridor.
    A rickety bridge extends across the chasm, vanishing into the mist.
    There is a small sign posted on the bridge.
    The troll is nowhere to be seen.
@@ -4231,9 +3949,7 @@ You are in a large low room.  Crawls lead north, southeast, and southwest.
 
 > se
 [ Oriental room                                       Score: 875  Moves: 664 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
 
 > n
@@ -4242,9 +3958,7 @@ You are following a wide path around the outer edge of a large cavern.  Far belo
 
 > w
 [ Alcove                                              Score: 875  Moves: 666 ]
-You are in an alcove.  A small northwest path seems to widen after a short
-distance.  An extremely tight tunnel leads east.  It looks like a very tight
-squeeze.  An eerie light can be seen at the other end.
+You are in an alcove.  A small northwest path seems to widen after a short distance.  An extremely tight tunnel leads east.  It looks like a very tight squeeze.  An eerie light can be seen at the other end.
    There is a large, brown knapsack here.
    There is a small empty bottle here.
    There is a little axe here.
@@ -4261,9 +3975,7 @@ You are following a wide path around the outer edge of a large cavern.  Far belo
 
 > s
 [ Oriental room                                       Score: 875  Moves: 669 ]
-This is the oriental room.  A gently sloping passage leads upward to the
-north, another passage leads southeast, and a hands and knees crawl leads
-west.
+This is the oriental room.  A gently sloping passage leads upward to the north, another passage leads southeast, and a hands and knees crawl leads west.
    Ancient oriental cave drawings cover the walls.
 
 > se
@@ -4272,8 +3984,7 @@ You are in a room whose walls resemble swiss cheese.  Obvious passages go west, 
 
 > e
 [ Soft room                                           Score: 875  Moves: 671 ]
-You are in the soft room.  The walls are covered with heavy curtains, the
-floor with a thick pile carpet.  Moss covers the ceiling.
+You are in the soft room.  The walls are covered with heavy curtains, the floor with a thick pile carpet.  Moss covers the ceiling.
    You see a carpet of moss here.
 
 > n
@@ -4290,11 +4001,7 @@ There are many computers here: micros, minis, maxis and megas.
 [ Inside building                                     Score: 875  Moves: 673 ]
         >>Foof!<<
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
@@ -4302,6 +4009,7 @@ steel safe has been installed into the brick wall on the east wall.
    There is a long-handled shovel here.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
       And, strangely enough, a pocket on the left side also. (in the parka)
    A Boy-Scout compass is lying nearby.
@@ -4311,9 +4019,7 @@ steel safe has been installed into the brick wall on the east wall.
 
 > w
 [ End of road                                         Score: 875  Moves: 674 ]
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > n
@@ -4327,9 +4033,7 @@ Are you trying to get into the cave?
 
 Yes or no?  n
 [ Thick woods                                         Score: 875  Moves: 676 ]
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The only path leads south -- back the
-way you came.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The only path leads south -- back the way you came.
    There are large trees here.
    There are a lot of leaves on the ground all around you.
 
@@ -4348,20 +4052,14 @@ You are in open forest, with a deep valley to one side.
 
 > s
 [ End of road                                         Score: 900  Moves: 680 ]
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > e
 [ Inside building                                     Score: 900  Moves: 681 ]
 It is a full moon tonight and you can see quite clearly even though it is night time.
 
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
-of the pipes.  There is a doorway in the middle of the north wall.  A huge
-steel safe has been installed into the brick wall on the east wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one of the pipes.  There is a doorway in the middle of the north wall.  A huge steel safe has been installed into the brick wall on the east wall.
    The safe's door is wide open!
       A stone stairway leads down. (in the safe)
    A large grandfather clock stands against the wall.
@@ -4369,6 +4067,7 @@ steel safe has been installed into the brick wall on the east wall.
    There is a long-handled shovel here.
    There are a pair of suction cups here.
    A nice heavy parka is here.
+
       There is a pocket on the right side of the parka. (in the parka)
       And, strangely enough, a pocket on the left side also. (in the parka)
    A Boy-Scout compass is lying nearby.
@@ -4476,9 +4175,7 @@ Strange!  Nothing happened.  At least, nothing obvious happened.
 [ End of road                                         Score: 960  Moves: 696 ]
         >>Foof!<<
 
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    Next to the door of the building, there is a faded sign.
 
 > s

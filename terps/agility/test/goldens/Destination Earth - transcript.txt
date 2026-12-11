@@ -17,12 +17,7 @@ This game is being executed by:
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 [ Security Check                                          Score: 5  Moves: 0 ]
-This is the area where the security guards would control your passport,
-do an X-Ray of your bags, and check that you did not bring any
-computer-viruses onto the planet. At least that is what they would do if
-they weren't dead all of them, eaten alive by the alien species.
-There are exits to the east, where you came from, to the west, and to  the
-north, into a transporter.
+This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species. There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
    On the floor lies a flashlight.
 
 > get flashlight
@@ -31,9 +26,7 @@ You pick up the atomic flashlight.
 
 > n
 [ Transporter 1                                          Score: 20  Moves: 2 ]
-You are standing in a transporter. There is a red glow coming from the
-the transporting beamer in the ceiling. This looks like a Star Trek movie!
-There is an exit to the south.
+You are standing in a transporter. There is a red glow coming from the the transporting beamer in the ceiling. This looks like a Star Trek movie! There is an exit to the south.
    There's a button on the wall.
    There is a laser gun on the ground.
 
@@ -51,9 +44,7 @@ This room is a dressing room, where the austronauts put of their suits. There is
 
 > s
 [ Computer Central                                       Score: 30  Moves: 6 ]
-This room is filled with electronics. There are computers everywhere, and
-you wish you had this processing power on your PC.
-There is a door to the north.
+This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC. There is a door to the north.
    There's a green button on the wall.
    There is a very uggly alien here, and it's about to attack!
 The alien seems to be getting angrier.
@@ -71,9 +62,7 @@ You pick up the laser gun.
 You are disolved into atoms, transported through hyperspace, and then put together again in a different room. You feel dizzy.
 
 EB-5 STORAGE AREA
-All the food of the base has been placed here, in this huge storage area.
-There is a transporter to the north, and a sign that reads EB-4 Computer
-Central is placed over it.
+All the food of the base has been placed here, in this huge storage area. There is a transporter to the north, and a sign that reads EB-4 Computer Central is placed over it.
    There is a wooden wand here.
 
 > get wand
@@ -82,9 +71,7 @@ You pick up the magic wand.
 
 > n
 [ Computer Central                                      Score: 50  Moves: 11 ]
-This room is filled with electronics. There are computers everywhere, and
-you wish you had this processing power on your PC.
-There is a door to the north.
+This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC. There is a door to the north.
    There's a green button on the wall.
 
 > n
@@ -97,9 +84,7 @@ This is the area where the security guards would control your passport, do an X-
 
 > n
 [ Transporter 1                                         Score: 50  Moves: 14 ]
-You are standing in a transporter. There is a red glow coming from the
-the transporting beamer in the ceiling. This looks like a Star Trek movie!
-There is an exit to the south.
+You are standing in a transporter. There is a red glow coming from the the transporting beamer in the ceiling. This looks like a Star Trek movie! There is an exit to the south.
    There's a button on the wall.
 
 > push button
@@ -107,9 +92,7 @@ There is an exit to the south.
 You are thrown into hyperspace, and to late you notice the sign on the wall saying "This is a one way-only transporter". You have better taken all the things you needed from sector one of the base, or otherwise you might find yourself in serious trouble. You land in the...
 
 HANGAR
-This is the northern part of a hangar. It continues south, and a metal
-stairway is to the north. The stairway appears to go up to the entrance of
-a spaceship.
+This is the northern part of a hangar. It continues south, and a metal stairway is to the north. The stairway appears to go up to the entrance of a spaceship.
    There is a bug-spray on the floor.
 
 > get spray
@@ -118,9 +101,7 @@ You pick up the bug spray.
 
 > s
 [ South Hangar                                          Score: 70  Moves: 17 ]
-You are in the souther parts of the hangar. You notice a sign to the south
-showing visitors to the showers and toilets.
-The hangar continues to the north.
+You are in the souther parts of the hangar. You notice a sign to the south showing visitors to the showers and toilets. The hangar continues to the north.
    There is a disgusting giant spider here.
 The spider seems to be getting angrier.
 
@@ -134,8 +115,7 @@ You pick up the bug spray.
 
 > s
 [ Bathroom                                              Score: 85  Moves: 20 ]
-This is the bathroom of the Europa Base. Its number is EB-10.
-There are (luckily) no dead people here, and everything is very clean.
+This is the bathroom of the Europa Base. Its number is EB-10. There are (luckily) no dead people here, and everything is very clean.
    There is a jelly bean on the floor.
 
 > get bean
@@ -147,8 +127,7 @@ You pick up the jelly bean.
 The wand pulls you toward a wall. Strangely, it goes straight through. You understand that it must be a holographic wall image.
 
 TREASURE ROOM
-This is a secret treasure room. There is an exit through a holographic
-wall to the west.
+This is a secret treasure room. There is an exit through a holographic wall to the west.
    There is a bag full of gold here!
 
 > get bag
@@ -171,10 +150,7 @@ This is the northern part of a hangar. It continues south, and a metal stairway 
 
 > u
 [ Spaceship Enterprise                                 Score: 125  Moves: 27 ]
-This is the cockpit of the spaceship Enterprise. There is a consol full of
-buttons in front of you, but you do not know which button to push. You
-remember that you read in a magazine that these cargoships normally are
-completely automatic.
+This is the cockpit of the spaceship Enterprise. There is a consol full of buttons in front of you, but you do not know which button to push. You remember that you read in a magazine that these cargoships normally are completely automatic.
    There is a button on the wall with the text "launch".
 
 > push button
@@ -182,9 +158,7 @@ completely automatic.
 The ship slowly starts to move. You can feel the G-forces pushing you to the floor. In the last moment you notice an anti-G seat in the cockpit. You sit down and rest as the ship rises through the atmosphere, and jumps through hyperspace at an incredible speed. One by one, the motors are turned of. After a while, the main jet is shut off. You are now in an orbit around the moon.
 
 SHIP IN ORBIT
-This is the main control room of this ship. As you took of, a hatch in the
-floor opened. You look down it, but you can only see darkness. The rest off
-the bridge looks exactly like before the take off.
+This is the main control room of this ship. As you took of, a hatch in the floor opened. You look down it, but you can only see darkness. The rest off the bridge looks exactly like before the take off.
    There is a button on the computer console.
    There is a metal key on the floor.
 
@@ -229,8 +203,7 @@ You pick up the army bazooka.
 
 > d
 [ Machine-Room                                         Score: 170  Moves: 37 ]
-This is the motor room. It is filled with pipes, big boltas, and colored
-buttons.
+This is the motor room. It is filled with pipes, big boltas, and colored buttons.
    There's a red button on the wall saying "self-destruct".
 
 > u
@@ -242,9 +215,7 @@ This is the cargo-area of the ship. It is a dark and gloomy area.
 [ Spaceship in orbit                                   Score: 170  Moves: 39 ]
 
 SHIP IN ORBIT
-This is the main control room of this ship. As you took of, a hatch in the
-floor opened. You look down it, but you can only see darkness. The rest off
-the bridge looks exactly like before the take off.
+This is the main control room of this ship. As you took of, a hatch in the floor opened. You look down it, but you can only see darkness. The rest off the bridge looks exactly like before the take off.
    There is a button on the computer console.
 
 > push button
@@ -264,10 +235,8 @@ This is a spacecraft hangar on Luna Base 5. You notice that the aliens have atta
 
 > w
 [ Fuel Tanks                                           Score: 190  Moves: 43 ]
-You are standing next to some large fuel tanks. The air smells like gas,
-and you are eager to leave.
-   What used to be a human, and that's now a zombie, is here. It looks
-dangerous.
+You are standing next to some large fuel tanks. The air smells like gas, and you are eager to leave.
+What used to be a human, and that's now a zombie, is here. It looks dangerous.
 The zombie seems to be getting angrier.
 
 > kill zombie with laser
@@ -284,9 +253,7 @@ This is a spacecraft hangar on Luna Base 5. You notice that the aliens have atta
 
 > e
 [ Air Lock                                             Score: 200  Moves: 47 ]
-This is an airlock out, onto the surface. Unfortunately, the airlocks
-outer door has been jammed, as if something heavy has been thrown against
-it.
+This is an airlock out, onto the surface. Unfortunately, the airlocks outer door has been jammed, as if something heavy has been thrown against it.
    There is a paper on the floor.
    There is a dead body on the floor.
 
@@ -309,15 +276,12 @@ You are lost in some corridors. There are exits in all directions.
 
 > s
 [ Corridor 1                                           Score: 215  Moves: 52 ]
-You are walking in some corridors. There are exits to the north, south,
-and east.
+You are walking in some corridors. There are exits to the north, south, and east.
    The ghost of a dead man is here. It does not seem hostile.
 
 > e
 [ Cafeteria                                            Score: 220  Moves: 53 ]
-This is the cafeteria. The tables have been thrown across the room, and
-it seems like there's been a fire here.
-There are exits to the east and the west.
+This is the cafeteria. The tables have been thrown across the room, and it seems like there's been a fire here. There are exits to the east and the west.
    There is some graffitti on the wall.
    The ghost of a dead man is here. It does not seem hostile.
 
@@ -339,8 +303,7 @@ You pick up the jelly bean.
 
 > s
 [ Teleporter                                           Score: 230  Moves: 57 ]
-This is a transporter. There is a bright red glow in here.
-There is a door to the north.
+This is a transporter. There is a bright red glow in here. There is a door to the north.
    There is a red button on the wall.
    The ghost of a dead man is here. It does not seem hostile.
 
@@ -349,10 +312,7 @@ There is a door to the north.
 You fall into a deep sleep. When you wake up, you are in a hospital bed, on earth.
 
 EARTH!!
-You inform the earth's government about the terrible threat, and they take
-action immediately, by sending an exterminator force to the attacked areas
-The special forces drop some nuclear bombs on the aliens, and they are
-stopped forever. You are the hero of earth!
+You inform the earth's government about the terrible threat, and they take action immediately, by sending an exterminator force to the attacked areas The special forces drop some nuclear bombs on the aliens, and they are stopped forever. You are the hero of earth!
    The ghost of a dead man is here. It does not seem hostile.
 
 ***** You have won! *****

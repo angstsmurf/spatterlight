@@ -30,22 +30,14 @@ Many thoughts run through your head, after receiving the summons from the king. 
 [Press any key...]
 
 [ forest                                                  Score: 0  Moves: 0 ]
-You are standing in a forest, tall trees are all around you.  To
-the east is a path through the forest. To the south can be seen a
-hole in the ground of some kind.  To the north and west of you
-are huge mountains that can not be climb.  The ground all around
-you is covered by a thick layer of leaves and other forest
-litter.  You can here song birds singing all around you.  In
-the middle of the clearing is a large oak tree.
+You are standing in a forest, tall trees are all around you.  To the east is a path through the forest. To the south can be seen a hole in the ground of some kind.  To the north and west of you are huge mountains that can not be climb.  The ground all around you is covered by a thick layer of leaves and other forest litter.  You can here song birds singing all around you.  In the middle of the clearing is a large oak tree.
    This is an oak tree.
 
 > climb tree
 [ top of oak tree                                        Score: 10  Moves: 1 ]
 After walking around the tree to find the best hand and foot holds, you begin to climb hand over hand.  The bark of the tree feels ruff to your skin.  You climb to the top of the tree and sit on a branch.
 
-You are sitting on a branch at the top of a very large oak tree.
-Far below you can see the forest floor, although it is hard to
-see because of the foliage.
+You are sitting on a branch at the top of a very large oak tree. Far below you can see the forest floor, although it is hard to see because of the foliage.
    a bird's nest is here on a limb.
       This is a silver crucifix. (in the nest)
 
@@ -55,22 +47,12 @@ You pick up the silver crucifix.
 
 > d
 [ forest                                                 Score: 10  Moves: 3 ]
-You are standing in a forest, tall trees are all around you.  To
-the east is a path through the forest. To the south can be seen a
-hole in the ground of some kind.  To the north and west of you
-are huge mountains that can not be climb.  The ground all around
-you is covered by a thick layer of leaves and other forest
-litter.  You can here song birds singing all around you.  In
-the middle of the clearing is a large oak tree.
+You are standing in a forest, tall trees are all around you.  To the east is a path through the forest. To the south can be seen a hole in the ground of some kind.  To the north and west of you are huge mountains that can not be climb.  The ground all around you is covered by a thick layer of leaves and other forest litter.  You can here song birds singing all around you.  In the middle of the clearing is a large oak tree.
    This is an oak tree.
 
 > e
 [ forest path                                            Score: 10  Moves: 4 ]
-You are standing on a rocky path that runs through the forest
-south of here.  To the west is the clearing
-you just left.  The trees are more close together here, and their
-canopies do a good job of blotting the
-sky from your view.
+You are standing on a rocky path that runs through the forest south of here.  To the west is the clearing you just left.  The trees are more close together here, and their canopies do a good job of blotting the sky from your view.
    a grey stone is laying here on the ground.
 
 > get stone
@@ -79,11 +61,7 @@ You pick up the grey stone.
 
 > s
 [ forest path south                                      Score: 10  Moves: 6 ]
-You are at the south end of the forest path.  The path ends here
-at an impenetrable undergrowth.  The few trees that are here, are
-widely space, and let in a great deal of the suns rays.  A song
-bird sings in one of the near by trees.  A robin darts from tree
-to tree.
+You are at the south end of the forest path.  The path ends here at an impenetrable undergrowth.  The few trees that are here, are widely space, and let in a great deal of the suns rays.  A song bird sings in one of the near by trees.  A robin darts from tree to tree.
    a rattle snake is ready to strike at you.
 
 > attack snake
@@ -96,12 +74,7 @@ You are standing on a rocky path that runs through the forest south of here.  To
 
 > n
 [ forest path north                                      Score: 20  Moves: 9 ]
-You are standing on the northern part of the forest path.  The
-path winds away through the trees to the south of you.  To the
-north the path stops at a shear cliff face.  Examining the face
-of the cliff you can barely make out the out line of a door.  On
-the door there are three circles.  The trees are a little thinner
-here allowing in some of the sun's rays.
+You are standing on the northern part of the forest path.  The path winds away through the trees to the south of you.  To the north the path stops at a shear cliff face.  Examining the face of the cliff you can barely make out the out line of a door.  On the door there are three circles.  The trees are a little thinner here allowing in some of the sun's rays.
    a huge stone door is imbedded into the face of the cliff
    a red circle is on the door.
    a green triangle is on the door.
@@ -129,19 +102,12 @@ You are in a sandy passage that runs west and east.  Back to the west is the mis
 
 > e
 [ beach middle                                          Score: 40  Moves: 14 ]
-You are standing on a wide sandy beach, on the shore of a wide
-clear lake.  The beach continues north and south of you.  The
-water in the lake is extremely clear, and you can clearly see
-your reflection in the surface of the lake.  As you gaze across
-the lake, you see the distant shore line on the other side of the
-lake.
+You are standing on a wide sandy beach, on the shore of a wide clear lake.  The beach continues north and south of you.  The water in the lake is extremely clear, and you can clearly see your reflection in the surface of the lake.  As you gaze across the lake, you see the distant shore line on the other side of the lake.
    the water of the lake laps at the shore.
 
 > n
 [ beach north                                           Score: 40  Moves: 15 ]
-You are standing on the north part of the sandy beach.  All
-around you there are shear cliffs that extend up.  The only clear
-exit is south back to the beach.
+You are standing on the north part of the sandy beach.  All around you there are shear cliffs that extend up.  The only clear exit is south back to the beach.
    a dirty shovel is here.
 
 > get shovel
@@ -150,12 +116,7 @@ You pick up the dirty shovel.
 
 > s
 [ beach middle                                          Score: 40  Moves: 17 ]
-You are standing on a wide sandy beach, on the shore of a wide
-clear lake.  The beach continues north and south of you.  The
-water in the lake is extremely clear, and you can clearly see
-your reflection in the surface of the lake.  As you gaze across
-the lake, you see the distant shore line on the other side of the
-lake.
+You are standing on a wide sandy beach, on the shore of a wide clear lake.  The beach continues north and south of you.  The water in the lake is extremely clear, and you can clearly see your reflection in the surface of the lake.  As you gaze across the lake, you see the distant shore line on the other side of the lake.
    the water of the lake laps at the shore.
 
 > w
@@ -172,12 +133,7 @@ You are standing just inside the stone door, that you manage to open.  A low pas
 
 > s
 [ forest path north                                     Score: 40  Moves: 21 ]
-You are standing on the northern part of the forest path.  The
-path winds away through the trees to the south of you.  To the
-north the path stops at a shear cliff face.  Examining the face
-of the cliff you can barely make out the out line of a door.  On
-the door there are three circles.  The trees are a little thinner
-here allowing in some of the sun's rays.
+You are standing on the northern part of the forest path.  The path winds away through the trees to the south of you.  To the north the path stops at a shear cliff face.  Examining the face of the cliff you can barely make out the out line of a door.  On the door there are three circles.  The trees are a little thinner here allowing in some of the sun's rays.
    a huge stone door is imbedded into the face of the cliff
    a red circle is on the door.
    a green triangle is on the door.
@@ -191,13 +147,7 @@ You are standing on a rocky path that runs through the forest south of here.  To
 
 > w
 [ forest                                                Score: 40  Moves: 23 ]
-You are standing in a forest, tall trees are all around you.  To
-the east is a path through the forest. To the south can be seen a
-hole in the ground of some kind.  To the north and west of you
-are huge mountains that can not be climb.  The ground all around
-you is covered by a thick layer of leaves and other forest
-litter.  You can here song birds singing all around you.  In
-the middle of the clearing is a large oak tree.
+You are standing in a forest, tall trees are all around you.  To the east is a path through the forest. To the south can be seen a hole in the ground of some kind.  To the north and west of you are huge mountains that can not be climb.  The ground all around you is covered by a thick layer of leaves and other forest litter.  You can here song birds singing all around you.  In the middle of the clearing is a large oak tree.
    This is an oak tree.
 
 > s

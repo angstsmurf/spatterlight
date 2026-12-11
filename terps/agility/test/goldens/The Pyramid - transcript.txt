@@ -84,12 +84,7 @@ A forsaken taxi sign is the last outpost of civilization under a blazing desert 
 [ Taxi Cab                                               Score: 10  Moves: 7 ]
 You whistle loudly and wave your 100-dollar bill. It is a well-known fact the by waving money in the air the genius of the taxi drivers can be summonned. Suddenly a grey cab appears from nowhere. "Ju want a go to dee pigamids?" the driver asks. Without hesitation you climb into the back of the cab.
 
-You sit in the back of a shabby Mercedes Taxi Cab. You feel your
-skin itching from bobbing along on the woollen rags covering the
-seats. The driver steps on the accelerator as soon as you enter
-the cab and takes you through an endless stretch of untouched
-desert sand. When he finally stops you find yourself in front of
-a souvenir shop at the foot of a great pyramid.
+You sit in the back of a shabby Mercedes Taxi Cab. You feel your skin itching from bobbing along on the woollen rags covering the seats. The driver steps on the accelerator as soon as you enter the cab and takes you through an endless stretch of untouched desert sand. When he finally stops you find yourself in front of a souvenir shop at the foot of a great pyramid.
    The wall-eyed taxi driver is smiling at you in the rear mirror.
 
 > pay driver
@@ -176,7 +171,8 @@ This room displays a marvellous collection of Egyptian handicrafts starting from
 
    A large display stand is located in the center of the room.
    You can see a small brazen oil lamp
-   You see a small gold coin. There are various artifacts with dates and descriptions here.
+   You see a small gold coin.
+There are various artifacts with dates and descriptions here.
 
 > take all
 [ Crafts Room  >E                                       Score: 37  Moves: 20 ]
@@ -238,9 +234,7 @@ The exit lies to the south.
 
 > north
 [ Exhibition Hall  >S                                   Score: 49  Moves: 26 ]
-This is the main exhibition room. Treasures and furnishings from
-several burial chambers have been collected in this hall.
-A large pedestal has been built here for the pharao's mummy.
+This is the main exhibition room. Treasures and furnishings from several burial chambers have been collected in this hall. A large pedestal has been built here for the pharao's mummy.
    A huge decorated sarcophagus is standing upright in the room's center.
    You see an embalmed mummy with the king's death mask.
 
@@ -637,10 +631,7 @@ The oil lamp flickers wildly for lack of fuel. As you heartily turn the crank on
 
 > open machine
 [ Bus Stop  >N                                         Score: 146  Moves: 95 ]
-The oil lamp flickers wildly for lack of fuel.
-The small oil lamp flickers and finally goes out.
-You have opened the machine.
-Inside, you see the following:
+The oil lamp flickers wildly for lack of fuel. The small oil lamp flickers and finally goes out. You have opened the machine. Inside, you see the following:
    You can see a crumpled bus ticket.
 
 > take ticket

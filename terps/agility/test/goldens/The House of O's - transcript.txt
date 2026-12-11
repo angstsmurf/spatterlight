@@ -62,9 +62,7 @@ You have opened the door.
 
 > n
 [ Foyer                                                  Score: 10  Moves: 5 ]
-  The entry foyer floor is covered with fake slate tiles.  There is an ornate
-chandelier hanging from above.  None of the lights in this house seem to have
-obvious switches.  Stairs lead up and down.
+The entry foyer floor is covered with fake slate tiles.  There is an ornate chandelier hanging from above.  None of the lights in this house seem to have obvious switches.  Stairs lead up and down.
    There is a white paneled door here.
    On the wall is a fancy mirror.
    There is a clothes hook firmly attached to the wall.
@@ -154,9 +152,7 @@ This is the lower hallway. Exits go in almost all directions. You can go up to t
 
 > u
 [ Foyer                                                 Score: 30  Moves: 20 ]
-  The entry foyer floor is covered with fake slate tiles.  There is an ornate
-chandelier hanging from above.  None of the lights in this house seem to have
-obvious switches.  Stairs lead up and down.
+The entry foyer floor is covered with fake slate tiles.  There is an ornate chandelier hanging from above.  None of the lights in this house seem to have obvious switches.  Stairs lead up and down.
    There is a white paneled door here.
    There is a pair of cruddy shoes here.
    On the wall is a fancy mirror.
@@ -175,8 +171,7 @@ This is is the top of the half flight of stairs.  The stairs lead down to the fo
 
 > e
 [ Middle of Hall                                        Score: 30  Moves: 23 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -196,8 +191,7 @@ You pick up the bowling ball.
 
 > n
 [ Middle of Hall                                        Score: 30  Moves: 26 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -223,8 +217,7 @@ You put the BALL in the chute. After a while you hear a loud Thud!
 
 > nw
 [ Middle of Hall                                        Score: 40  Moves: 31 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -243,8 +236,7 @@ You pick up the milk crate.
 
 > n
 [ Middle of Hall                                        Score: 40  Moves: 34 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -391,9 +383,7 @@ You pick up the water jug.
 
 > w
 [ Dining Room                                           Score: 80  Moves: 60 ]
-  The dining room though it is rarely used for dining.  Plants line the north
-wall.  An antique commode (for the uninformed - a chest for holding a "potty"
-stands against the west wall. You can go east or south from here.
+The dining room though it is rarely used for dining.  Plants line the north wall.  An antique commode (for the uninformed - a chest for holding a "potty" stands against the west wall. You can go east or south from here.
    There are many plants under the window.
    There is a snack tray here. ( on the commode )
    A middle-aged woman (Mrs. O) is here.
@@ -443,9 +433,7 @@ Ahh - just what the doctor ordered. The pill was a VITAMIN! You feel great now.
 [ Dining Room                                          Score: 110  Moves: 69 ]
 You climb off the pile of household implements and continue with your task.
 
-  The dining room though it is rarely used for dining.  Plants line the north
-wall.  An antique commode (for the uninformed - a chest for holding a "potty"
-stands against the west wall. You can go east or south from here.
+The dining room though it is rarely used for dining.  Plants line the north wall.  An antique commode (for the uninformed - a chest for holding a "potty" stands against the west wall. You can go east or south from here.
    There are many plants under the window.
    A middle-aged woman (Mrs. O) is here.
 
@@ -487,8 +475,7 @@ This is is the top of the half flight of stairs.  The stairs lead down to the fo
 
 > e
 [ Middle of Hall                                       Score: 125  Moves: 77 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -518,8 +505,7 @@ You grab the pill. Maybe it is a vitamin, this game playing is tiring.
 
 > s
 [ Middle of Hall                                       Score: 130  Moves: 82 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -576,9 +562,7 @@ You have opened the door.
 
 > nw
 [ Master Bath                                          Score: 140  Moves: 92 ]
-  The master bath (for "masterbathers") is decorated in shades of yellow. It
-boasts the usual amenities. A glass shower stall lies to the west. The master
-bedroom is southeast.
+The master bath (for "masterbathers") is decorated in shades of yellow. It boasts the usual amenities. A glass shower stall lies to the west. The master bedroom is southeast.
    There is a toilet here, of course. There's some writing on it.
    There is a wallpapered door connecting the master bath and bedroom.
 
@@ -612,8 +596,7 @@ This is the east end of the hall. Rooms lies to the south and to the east. The h
 
 > w
 [ Middle of Hall                                       Score: 150  Moves: 98 ]
-  The halfway point of this hallway has a room to the south and doors to the
-north and southeast. The hall continues to the east and to the west.
+The halfway point of this hallway has a room to the south and doors to the north and southeast. The hall continues to the east and to the west.
    There is a closet door here.
    There is a bathroom door here.
    A middle-aged woman (Mrs. O) is here.
@@ -678,9 +661,7 @@ The clutter is undescribable.
 
 > w
 [ Garage                                              Score: 165  Moves: 108 ]
-This area of the garage is a second kitchen, used when the O's were into
-canning and preserving vegetables from their garden  - a throwback to their
-days on the farm.  It has most of the amenities - a stove, sink, and cabinets.
+This area of the garage is a second kitchen, used when the O's were into canning and preserving vegetables from their garden  - a throwback to their days on the farm.  It has most of the amenities - a stove, sink, and cabinets.
    There is a makeshift drawer in this garage "kitchenette".
    A middle-aged woman (Mrs. O) is here.
 
@@ -798,8 +779,7 @@ The clutter here is undescribable.
 
 > e
 [ Garage                                              Score: 170  Moves: 131 ]
-This small closet is crammed with more stuff than seems humanly possible.  But
-judging from the rest of the garage, you'd believe anything.
+This small closet is crammed with more stuff than seems humanly possible.  But judging from the rest of the garage, you'd believe anything.
    The closet has a shelf made of pressed wood.
    A middle-aged woman (Mrs. O) is here.
 
@@ -1261,9 +1241,7 @@ This is the lower hallway. Exits go in almost all directions. You can go up to t
 
 > u
 [ Foyer                                               Score: 225  Moves: 219 ]
-  The entry foyer floor is covered with fake slate tiles.  There is an ornate
-chandelier hanging from above.  None of the lights in this house seem to have
-obvious switches.  Stairs lead up and down.
+The entry foyer floor is covered with fake slate tiles.  There is an ornate chandelier hanging from above.  None of the lights in this house seem to have obvious switches.  Stairs lead up and down.
    There is a white paneled door here.
    There is a pair of cruddy shoes here.
    On the wall is a fancy mirror.

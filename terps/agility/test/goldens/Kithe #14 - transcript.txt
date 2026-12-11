@@ -63,10 +63,7 @@ A grandiose example of 18th century Baroque architecture, this Great Hall towers
 
 In the middle of the hall, you espy a magnificent spiral staircase; it glitters gold and silver, wrapping upwards like a clockwork snake around a tree of sculpted granite who's branches scar the ceiling as they spread outward. The staircase's end is never quite in sight, no matter which way you turn -- at it's bottom, the stairs continue underground, burrowing into the earth like a corkscrew.
 
-There are working doors to the north-east, north, north-west, west,
-south-west, south, and east. There is a suspicious-looking door in the far
-north-east corner, which has been boarded up and appears abandoned and
-unused. Furthermore, you may ascend or descend the staircase.
+There are working doors to the north-east, north, north-west, west, south-west, south, and east. There is a suspicious-looking door in the far north-east corner, which has been boarded up and appears abandoned and unused. Furthermore, you may ascend or descend the staircase.
    A tasteful female nude statue sits in the corner, waving armless to the past.
    Spidery words and hieroglyphs circle the belly and navel of the statue.
    A faded sign hangs from the handle of the door to the north.
@@ -79,9 +76,7 @@ This room is the ultimate phreak phantasy: white walls, white linoleum, white ce
 
 The whole room is set up around a central monitor and keyboard -- from it, wires erupt like tidalwaves, attaching to ceiling sockets, ceiling fans, printers, harddrives, and strange stereophonic devices. Reel-to-reel microrecorders line the north wall, and something that looks suspiciously like the Bat-Computer spits out decimals of Pi at an alarming rate.
 
-You can leave this haven of the hardc0re through a door to the south, but
-the strange goggles lying near the computer hint at a different sort of
-escape.
+You can leave this haven of the hardc0re through a door to the south, but the strange goggles lying near the computer hint at a different sort of escape.
    A familiar computer sits before you, waiting to be used.
 
 > enter

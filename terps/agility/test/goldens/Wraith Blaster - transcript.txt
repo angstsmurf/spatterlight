@@ -7324,9 +7324,7 @@ Your Rank is:  Master.
 > d
 
 [ Keenobate Docking Bay                                Score: 0  Moves: 1352 ]
-There are several ships lined up along the walls in this
-cavernous room.  You can beam down to the planet from here, or go
-west to enter your ship.  Upstairs is a ship improvement shop.
+There are several ships lined up along the walls in this cavernous room.  You can beam down to the planet from here, or go west to enter your ship.  Upstairs is a ship improvement shop.
    A sonic bazooka is here.
 
 > d

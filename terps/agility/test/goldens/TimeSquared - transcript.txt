@@ -52,8 +52,7 @@ You're naked.
 
 > nw
 [ Dressing room.                                          Score: 0  Moves: 2 ]
-This is a tiny cranny in the northwest corner. Just enough room for
-one piece of furniture. There are signs of a plumbing disaster here.
+This is a tiny cranny in the northwest corner. Just enough room for one piece of furniture. There are signs of a plumbing disaster here.
    There is a wastepaper basket here.
    There is a modern painting here.
    There is a standup closet here.
@@ -86,9 +85,7 @@ You try to straighten the painting, but it just rocks crazily on its mounting, a
 
 > say nick
 [ Dressing room.                                         Score: 50  Moves: 8 ]
-As you speak the your name the voice sampler determines that
-you are indeed Nick MacGear, owner of the safe. The door hisses
-open, revealing...
+As you speak the your name the voice sampler determines that you are indeed Nick MacGear, owner of the safe. The door hisses open, revealing...
    You have a trusty backup credcard.
    There is a Kendall laser here.
    There is an energy shield here.
@@ -109,9 +106,7 @@ You pick up the energy shield.
 You get the feeling you've been through all this before.
 
 [ Your Apartment                                        Score: 50  Moves: 12 ]
-Your spartan flat: a bed, dresser, holo phone. You have your
-bathroom and a food dispensory. What else you need? Do you
-need help?
+Your spartan flat: a bed, dresser, holo phone. You have your bathroom and a food dispensory. What else you need? Do you need help?
    There is a rumpled suit here.
       There is an apartment key here. (in the suit)
       There is an Omnibank Credcard here. (in the suit)
@@ -122,8 +117,7 @@ need help?
 Man, it's hot and stuffy in here. If you open that window you'd be doing your brain a big favor.
 
 [ Food dispensory                                       Score: 50  Moves: 13 ]
-You are in your cramped dispensory. There's a fooderizer and a
-little cushioned booth.
+You are in your cramped dispensory. There's a fooderizer and a little cushioned booth.
    There is a wallmounted fooderizer here.
 
 > push fooderizer
@@ -156,9 +150,7 @@ The drawer starts to retract, then falters. Sparks jump out of the slot behind t
 
 > sw
 [ Your Apartment                                        Score: 50  Moves: 20 ]
-Your spartan flat: a bed, dresser, holo phone. You have your
-bathroom and a food dispensory. What else you need? Do you
-need help?
+Your spartan flat: a bed, dresser, holo phone. You have your bathroom and a food dispensory. What else you need? Do you need help?
    There is a rumpled suit here.
       There is an apartment key here. (in the suit)
       There is an Omnibank Credcard here. (in the suit)
@@ -189,9 +181,7 @@ Good idea, you take off what you're wearing, and you take a nice soothing shower
 
 > e
 [ Your Apartment                                        Score: 50  Moves: 26 ]
-Your spartan flat: a bed, dresser, holo phone. You have your
-bathroom and a food dispensory. What else you need? Do you
-need help?
+Your spartan flat: a bed, dresser, holo phone. You have your bathroom and a food dispensory. What else you need? Do you need help?
    There is a rumpled suit here.
       There is an apartment key here. (in the suit)
       There is an Omnibank Credcard here. (in the suit)
@@ -405,10 +395,7 @@ You pick up the omnibank credcard.
 [ Hallway                                              Score: 150  Moves: 71 ]
 You step through the door, and it slams shut behind you. The lock clicks solidly.
 
-This is the hallway of your building. There are three very different
-doors here. Yours is on the west wall. At the north end of the hall
-is a service door leading to a stairshaft. It is easier to use the
-elevator, which you operate by pushing a plastic rectangle next to it.
+This is the hallway of your building. There are three very different doors here. Yours is on the west wall. At the north end of the hall is a service door leading to a stairshaft. It is easier to use the elevator, which you operate by pushing a plastic rectangle next to it.
    Your apartment door is here.
    The building's elevator is here.
    There is a friendly denebian here.
@@ -417,17 +404,12 @@ elevator, which you operate by pushing a plastic rectangle next to it.
 [ Stairshaft, 3rd floor landing.                       Score: 150  Moves: 72 ]
 You step through the door, and it slams shut behind you. The lock clicks solidly.
 
-You are in an ill-lit stairshaft. Emergency stairs lead down from
-here. There is an echoing cavernous feel to the place. It makes you
-feel uneasy. The door to your apartment hallway is to your south.
+You are in an ill-lit stairshaft. Emergency stairs lead down from here. There is an echoing cavernous feel to the place. It makes you feel uneasy. The door to your apartment hallway is to your south.
    There is a friendly denebian here.
 
 > d
 [ Stairshaft, 2nd floor landing.                       Score: 150  Moves: 73 ]
-You are in an ill-lit stairshaft. Emergency stairs lead up and
-down from here. There is an echoing cavernous feel to the place.
-It makes you most uneasy. On the south wall, there is a door that
-leads out to the hallway of the second floor.
+You are in an ill-lit stairshaft. Emergency stairs lead up and down from here. There is an echoing cavernous feel to the place. It makes you most uneasy. On the south wall, there is a door that leads out to the hallway of the second floor.
    There is a friendly denebian here.
 
 > drop laser
@@ -440,12 +422,7 @@ You drop the pistol.
 
 > d
 [ Stairshaft, ground floor.                            Score: 150  Moves: 76 ]
-You are at the bottom of your apartment building's stairshaft.
-You can go up from here. There is some sort of trash compacting
-device here, and several instrument panels, apparently for the
-boiler. There is also a door to your south that, you assume,
-must lead out to the lobby, and another to your north that must
-lead out to the utility lot behind your building.
+You are at the bottom of your apartment building's stairshaft. You can go up from here. There is some sort of trash compacting device here, and several instrument panels, apparently for the boiler. There is also a door to your south that, you assume, must lead out to the lobby, and another to your north that must lead out to the utility lot behind your building.
    There is a gray door here.
    Your grouchy superintendant is here.
    There is a friendly denebian here.
@@ -464,10 +441,7 @@ The super senses that you are concerned about something, and he unlocks the door
 
 > u
 [ Stairshaft, 2nd floor landing.                       Score: 200  Moves: 79 ]
-You are in an ill-lit stairshaft. Emergency stairs lead up and
-down from here. There is an echoing cavernous feel to the place.
-It makes you most uneasy. On the south wall, there is a door that
-leads out to the hallway of the second floor.
+You are in an ill-lit stairshaft. Emergency stairs lead up and down from here. There is an echoing cavernous feel to the place. It makes you most uneasy. On the south wall, there is a door that leads out to the hallway of the second floor.
    There is a deadly looking pistol here.
    There is a Kendall laser here.
    There is a friendly denebian here.
@@ -482,12 +456,7 @@ You pick up the deadly pistol.
 
 > d
 [ Stairshaft, ground floor.                            Score: 200  Moves: 82 ]
-You are at the bottom of your apartment building's stairshaft.
-You can go up from here. There is some sort of trash compacting
-device here, and several instrument panels, apparently for the
-boiler. There is also a door to your south that, you assume,
-must lead out to the lobby, and another to your north that must
-lead out to the utility lot behind your building.
+You are at the bottom of your apartment building's stairshaft. You can go up from here. There is some sort of trash compacting device here, and several instrument panels, apparently for the boiler. There is also a door to your south that, you assume, must lead out to the lobby, and another to your north that must lead out to the utility lot behind your building.
    There is a gray door here.
    Your grouchy superintendant is here.
    There is a friendly denebian here.
@@ -496,17 +465,7 @@ lead out to the utility lot behind your building.
 [ East end of utility lot.                             Score: 200  Moves: 83 ]
 The super eyes your weapon with some alarm.
 
-The lot is quite expansive. There are several structures, sheds and
-such, fenced off within the lot. Everywhere are weeds and piles
-of sand and gravel. To the west you can see some sort of pillbox
-shaped structure, and beyond that, through the chemical haze of the
-west end, you can make out the towers and ships of the starport.
-To the east you can see the narrow entrance of an alley beyond the
-chainlink fence. Your own apartment building borders the lot to the
-south, and there is a gray door on that wall, though from where you
-stand, it appears to be shut. A doubled wired fence runs along
-the northern side of the lot, and beyond, the great trucks of the
-intercity roar past.
+The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport. To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
    There is a friendly denebian here.
 
 > drop omnibank credcard
@@ -517,14 +476,7 @@ You drop the credcard.
 [ West end of utility lot.                             Score: 200  Moves: 85 ]
 As you cross the lot to have a better look at what's on the other side, you see Bobbi, the extraterrestrial boy from down the hall. He is throwing rocks at the gray dome. There is something not at all idle about the way he does it; he seems to be studying the trajectories of the stones. He is so intent in his observations that he doesn't notice as you approach.
 
-You are at the west end of the utility lot.
-The weeds in this part of the lot are lusher. In some way that you
-cannot describe, they seem foreign, though you can't say you know
-enough about weeds to confidently make any such judgement. It's
-just a feeling. There's considerable haze here, drifting over from
-the industrial lots to the south, and from the space port complex
-across the channel that lies just beyond the fenced in western
-boundary of this place.
+You are at the west end of the utility lot. The weeds in this part of the lot are lusher. In some way that you cannot describe, they seem foreign, though you can't say you know enough about weeds to confidently make any such judgement. It's just a feeling. There's considerable haze here, drifting over from the industrial lots to the south, and from the space port complex across the channel that lies just beyond the fenced in western boundary of this place.
    There is some sort of domeshaped structure here.
    There is a very fancy hoverboard here.
    There is a friendly denebian here.
@@ -566,17 +518,7 @@ You open the flenzer, noting that there is a grey void behind the zipper. Turnin
 [ East end of utility lot.                             Score: 250  Moves: 91 ]
 You wisely retreat from the scene of the encounter. Bobbi needs no further prompting to leave the lot. You see him running toward the fence, and crawling under it where it crosses the end of the alleyway on the north side of your building.
 
-The lot is quite expansive. There are several structures, sheds and
-such, fenced off within the lot. Everywhere are weeds and piles
-of sand and gravel. To the west you can see some sort of pillbox
-shaped structure, and beyond that, through the chemical haze of the
-west end, you can make out the towers and ships of the starport.
-To the east you can see the narrow entrance of an alley beyond the
-chainlink fence. Your own apartment building borders the lot to the
-south, and there is a gray door on that wall, though from where you
-stand, it appears to be shut. A doubled wired fence runs along
-the northern side of the lot, and beyond, the great trucks of the
-intercity roar past.
+The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport. To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
    There is an Omnibank Credcard here.
 
 > e
@@ -591,11 +533,7 @@ You pick up the omnibank credcard.
 [ Alley.                                               Score: 250  Moves: 94 ]
 You crawl under the fence, further destroying any semblance you have of presentability. You stand up in the alleyway and take a foolish moment straightening you clothes.
 
-You are in a narrow alleyway that runs along the north side of the
-closed warehouse. The alley dead-ends at a wire mesh fence to the
-west. Beyond this is the expanse of the utility lot. The north wall
-of the alley seperates you from the heavy traffic of the North One
-robo-gridway. The ground here is dusty.
+You are in a narrow alleyway that runs along the north side of the closed warehouse. The alley dead-ends at a wire mesh fence to the west. Beyond this is the expanse of the utility lot. The north wall of the alley seperates you from the heavy traffic of the North One robo-gridway. The ground here is dusty.
    There is a dead end here.
 
 > drop hoverboard
@@ -637,28 +575,12 @@ This is the lobby of your building, dominated by a huge, age-spotted mirror, acr
 
 > e
 [ Sidewalk.                                           Score: 250  Moves: 102 ]
-The street in front of your building is a busy little spot. A
-steady flow of pedestrian and robotic traffic passes through,
-going to and from the bus confluence to the north, the subway
-entrance to your south, and the service bridge to the southeast.
-From here you can go north and south, depending on which mode of
-transportation you will require. To get over to the municipal
-complex you would have to cross the narrow covered walkbridge
-southeast. Southwest, you can see a quiet looking sidestreet,
-though to get to it, you will have to squeeze by the newly erected
-subway kisok. There is an alley, as well, to the  northwest, dead
-end, as far as you know. All along the eastern  side of the sidewalk
-is a rail, overlooking the whizzing traffic of the magnegrid. Your
-building shares the block with an abandoned warehouse.
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
    You can see the Chronos Tower.
 
 > nw
 [ Alley.                                              Score: 250  Moves: 103 ]
-You are in a narrow alleyway that runs along the north side of the
-closed warehouse. The alley dead-ends at a wire mesh fence to the
-west. Beyond this is the expanse of the utility lot. The north wall
-of the alley seperates you from the heavy traffic of the North One
-robo-gridway. The ground here is dusty.
+You are in a narrow alleyway that runs along the north side of the closed warehouse. The alley dead-ends at a wire mesh fence to the west. Beyond this is the expanse of the utility lot. The north wall of the alley seperates you from the heavy traffic of the North One robo-gridway. The ground here is dusty.
    You have a trusty backup credcard.
    There is a Kendall laser here.
    There is a dead end here.
@@ -674,19 +596,7 @@ You pick up the backup credcard.
 
 > se
 [ Sidewalk.                                           Score: 250  Moves: 106 ]
-The street in front of your building is a busy little spot. A
-steady flow of pedestrian and robotic traffic passes through,
-going to and from the bus confluence to the north, the subway
-entrance to your south, and the service bridge to the southeast.
-From here you can go north and south, depending on which mode of
-transportation you will require. To get over to the municipal
-complex you would have to cross the narrow covered walkbridge
-southeast. Southwest, you can see a quiet looking sidestreet,
-though to get to it, you will have to squeeze by the newly erected
-subway kisok. There is an alley, as well, to the  northwest, dead
-end, as far as you know. All along the eastern  side of the sidewalk
-is a rail, overlooking the whizzing traffic of the magnegrid. Your
-building shares the block with an abandoned warehouse.
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
    You can see the Chronos Tower.
 
 > x watch
@@ -735,11 +645,7 @@ A skybus lands.
 
 You see your colleague Dr. Diggs emerge from the crowd and step up to the loading ramp.
 
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
 
    Your professor, Dr. Diggs, is here.
@@ -753,11 +659,7 @@ Dr. Diggs takes heed of the urgency in your voice, and steps away from the ramp.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 117 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -765,11 +667,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 118 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -777,11 +675,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 119 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -789,11 +683,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 120 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -801,11 +691,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 121 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -813,11 +699,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 122 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -825,11 +707,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 123 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -837,11 +715,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 124 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -849,11 +723,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 125 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -861,11 +731,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 126 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -873,11 +739,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 127 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -885,11 +747,7 @@ platform that tells you northbound skybuses come every half hour.
 
 > look
 [ Transportation confluence.                          Score: 300  Moves: 128 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -906,11 +764,7 @@ The time is now 40 after 7 A.M.
 [ Transportation confluence.                          Score: 300  Moves: 130 ]
 A clunky old autovendor has rolled onto the scene, a wandering dogmatic. It is shaped like a hotdog, bun and all, under a yellow parasol. It broadcasts soothing music through a horn shaped speaker. Its 'head' swivels, sensors taking in the morning crowd, looking for a customer. Wouldn't you like a mouthwatering hot dog right about now?
 
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    You can see the Chronos Tower.
    There is flaming wreckage here.
 
@@ -1019,19 +873,7 @@ You stand on a ramp down to the complex of subterrain slideways. Both humans and
 
 > n
 [ Sidewalk.                                           Score: 300  Moves: 145 ]
-The street in front of your building is a busy little spot. A
-steady flow of pedestrian and robotic traffic passes through,
-going to and from the bus confluence to the north, the subway
-entrance to your south, and the service bridge to the southeast.
-From here you can go north and south, depending on which mode of
-transportation you will require. To get over to the municipal
-complex you would have to cross the narrow covered walkbridge
-southeast. Southwest, you can see a quiet looking sidestreet,
-though to get to it, you will have to squeeze by the newly erected
-subway kisok. There is an alley, as well, to the  northwest, dead
-end, as far as you know. All along the eastern  side of the sidewalk
-is a rail, overlooking the whizzing traffic of the magnegrid. Your
-building shares the block with an abandoned warehouse.
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
    You can see the Chronos Tower.
 
 > sw
@@ -1058,30 +900,12 @@ You stand on a ramp down to the complex of subterrain slideways. Both humans and
 
 > n
 [ Sidewalk.                                           Score: 300  Moves: 148 ]
-The street in front of your building is a busy little spot. A
-steady flow of pedestrian and robotic traffic passes through,
-going to and from the bus confluence to the north, the subway
-entrance to your south, and the service bridge to the southeast.
-From here you can go north and south, depending on which mode of
-transportation you will require. To get over to the municipal
-complex you would have to cross the narrow covered walkbridge
-southeast. Southwest, you can see a quiet looking sidestreet,
-though to get to it, you will have to squeeze by the newly erected
-subway kisok. There is an alley, as well, to the  northwest, dead
-end, as far as you know. All along the eastern  side of the sidewalk
-is a rail, overlooking the whizzing traffic of the magnegrid. Your
-building shares the block with an abandoned warehouse.
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
    You can see the Chronos Tower.
 
 > sw
 [ 334rth Street.                                      Score: 300  Moves: 149 ]
-This is a little pedestrian side street. This section of town used
-to be posh, and the shops on this street were once pricey antique
-shops and the like. Now all are closed but one, and that is a small
-anonymous looking store to the north. The street dead-ends at a
-wire mesh fence to the west. Beyond this you can see the utility
-lot. To your east you can see the entry ramp to the underground
-slideways.
+This is a little pedestrian side street. This section of town used to be posh, and the shops on this street were once pricey antique shops and the like. Now all are closed but one, and that is a small anonymous looking store to the north. The street dead-ends at a wire mesh fence to the west. Beyond this you can see the utility lot. To your east you can see the entry ramp to the underground slideways.
    There is a repair shop here.
 
 > n
@@ -1096,19 +920,7 @@ You stand on a ramp down to the complex of subterrain slideways. Both humans and
 
 > n
 [ Sidewalk.                                           Score: 350  Moves: 152 ]
-The street in front of your building is a busy little spot. A
-steady flow of pedestrian and robotic traffic passes through,
-going to and from the bus confluence to the north, the subway
-entrance to your south, and the service bridge to the southeast.
-From here you can go north and south, depending on which mode of
-transportation you will require. To get over to the municipal
-complex you would have to cross the narrow covered walkbridge
-southeast. Southwest, you can see a quiet looking sidestreet,
-though to get to it, you will have to squeeze by the newly erected
-subway kisok. There is an alley, as well, to the  northwest, dead
-end, as far as you know. All along the eastern  side of the sidewalk
-is a rail, overlooking the whizzing traffic of the magnegrid. Your
-building shares the block with an abandoned warehouse.
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
    You can see the Chronos Tower.
 
 > n
@@ -1117,11 +929,7 @@ You are crossing a bridge over the 14th East-West robo-gridway. Underneath you t
 
 > n
 [ Transportation confluence.                          Score: 350  Moves: 154 ]
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    There is flaming wreckage here.
    There is a wandering Dogmatic here.
 
@@ -1129,11 +937,7 @@ platform that tells you northbound skybuses come every half hour.
 [ Transportation confluence.                          Score: 350  Moves: 155 ]
 A skybus lands.
 
-You stand on a wide paved area where sky buses land. To the south
-you can see the towers of greater Centropolis. To the north are
-the rolling hills of the free range. On the northern horizon you
-can see the Chronos Tower. There is a sign by the skybus landing
-platform that tells you northbound skybuses come every half hour.
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
    There is flaming wreckage here.
 
    There is a wandering Dogmatic here.
@@ -1143,66 +947,26 @@ platform that tells you northbound skybuses come every half hour.
 [ The Chronos Pavillion.                              Score: 350  Moves: 156 ]
 You board the bus, pushing your credcard into the appropriate slot. You are beginning to realize there are not many people out and about... There are seats near the front. You take one. The bus lifts off and glides along fifty feet above the ground. Behind you can see the towers and smog of Centropolis. Ahead are the gleaming buildings of the Chronos Complex. It's really a very brief ride. In a few minutes the bus puts down on the wide pavilion before the Chronos Gates. You step down the ramp and into the morning sunlight.
 
-The Chronos Pavillion is a wide expanse of flagstone paving. There
-are rows of flowers, fountains, and pools with bridges. A great
-effort has gone into making this place splendorous. On the north
-side of the pavillion are the gates of the main building, and
-rising above them, the magnificent Chronos Tower. By the enormous
-clock on the tower you see the time. All around you is the bustle
-of excited activity, other cadets in graduation blacks, Chronos
-officers in finery, parents and friends of graduates. The pavillion
-is set among the fragrent pine woods of the Northern Preserve. There
-is a lone road stretching south toward the city, though overland
-traffic is fairly uncommon. There are exotic gardens to the west.
+The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    Your professor, Dr. Diggs, is here.
 
 > look
 [ The Chronos Pavillion.                              Score: 350  Moves: 157 ]
 Your friend, Professor Diggs, approaches you. He expresses belated gratitude at your having saved his life. He asks you if you have managed to gather any evidence of the feared timeline invasion.
 
-The Chronos Pavillion is a wide expanse of flagstone paving. There
-are rows of flowers, fountains, and pools with bridges. A great
-effort has gone into making this place splendorous. On the north
-side of the pavillion are the gates of the main building, and
-rising above them, the magnificent Chronos Tower. By the enormous
-clock on the tower you see the time. All around you is the bustle
-of excited activity, other cadets in graduation blacks, Chronos
-officers in finery, parents and friends of graduates. The pavillion
-is set among the fragrent pine woods of the Northern Preserve. There
-is a lone road stretching south toward the city, though overland
-traffic is fairly uncommon. There are exotic gardens to the west.
+The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    You can see the Chronos Tower.
    Your professor, Dr. Diggs, is here.
 
 > look
 [ The Chronos Pavillion.                              Score: 350  Moves: 158 ]
-The Chronos Pavillion is a wide expanse of flagstone paving. There
-are rows of flowers, fountains, and pools with bridges. A great
-effort has gone into making this place splendorous. On the north
-side of the pavillion are the gates of the main building, and
-rising above them, the magnificent Chronos Tower. By the enormous
-clock on the tower you see the time. All around you is the bustle
-of excited activity, other cadets in graduation blacks, Chronos
-officers in finery, parents and friends of graduates. The pavillion
-is set among the fragrent pine woods of the Northern Preserve. There
-is a lone road stretching south toward the city, though overland
-traffic is fairly uncommon. There are exotic gardens to the west.
+The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    You can see the Chronos Tower.
    Your professor, Dr. Diggs, is here.
 
 > look
 [ The Chronos Pavillion.                              Score: 350  Moves: 159 ]
-The Chronos Pavillion is a wide expanse of flagstone paving. There
-are rows of flowers, fountains, and pools with bridges. A great
-effort has gone into making this place splendorous. On the north
-side of the pavillion are the gates of the main building, and
-rising above them, the magnificent Chronos Tower. By the enormous
-clock on the tower you see the time. All around you is the bustle
-of excited activity, other cadets in graduation blacks, Chronos
-officers in finery, parents and friends of graduates. The pavillion
-is set among the fragrent pine woods of the Northern Preserve. There
-is a lone road stretching south toward the city, though overland
-traffic is fairly uncommon. There are exotic gardens to the west.
+The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    You can see the Chronos Tower.
    Your professor, Dr. Diggs, is here.
 
@@ -1218,10 +982,7 @@ Intently, Diggs studies the evidence you have brought, taking measurements with 
 
 > w
 [ Gardens of time...                                  Score: 450  Moves: 162 ]
-You are in the gardens on the west side of the Great Hall. You
-are surrounded by remarkable landscaping, redolent with plants
-from many worlds. To your northeast, there is a side door to the
-Hall, which is likely to be locked.
+You are in the gardens on the west side of the Great Hall. You are surrounded by remarkable landscaping, redolent with plants from many worlds. To your northeast, there is a side door to the Hall, which is likely to be locked.
    There is a beautiful fountain here.
 
 > look
@@ -1230,10 +991,7 @@ You glimpse a saboteur, a sinister looking character, carrying an ominous device
 
 He seems to be picking the lock of the side entrance to the Chronos Hall. Perhaps sensing your eyes on him, he turns and levels a very deadly looking handgun at you. His first shot is wide of the mark.
 
-You are in the gardens on the west side of the Great Hall. You
-are surrounded by remarkable landscaping, redolent with plants
-from many worlds. To your northeast, there is a side door to the
-Hall, which is likely to be locked.
+You are in the gardens on the west side of the Great Hall. You are surrounded by remarkable landscaping, redolent with plants from many worlds. To your northeast, there is a side door to the Hall, which is likely to be locked.
    There is a beautiful fountain here.
    There is a cloaked saboteur here.
 
@@ -1251,17 +1009,7 @@ You put on the CEREMONIAL UNIFORM.
 
 > e
 [ The Chronos Pavillion.                              Score: 500  Moves: 167 ]
-The Chronos Pavillion is a wide expanse of flagstone paving. There
-are rows of flowers, fountains, and pools with bridges. A great
-effort has gone into making this place splendorous. On the north
-side of the pavillion are the gates of the main building, and
-rising above them, the magnificent Chronos Tower. By the enormous
-clock on the tower you see the time. All around you is the bustle
-of excited activity, other cadets in graduation blacks, Chronos
-officers in finery, parents and friends of graduates. The pavillion
-is set among the fragrent pine woods of the Northern Preserve. There
-is a lone road stretching south toward the city, though overland
-traffic is fairly uncommon. There are exotic gardens to the west.
+The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    You can see the Chronos Tower.
    There is a stunned insect here.
    Your professor, Dr. Diggs, is here.

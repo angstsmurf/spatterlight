@@ -98,8 +98,7 @@ Just over the wall, you can make out the back of the dark, sinister mansion.
 [ Thick woods                                            Score: 0   10:30 am ]
 
 Thick woods
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The path leads both north and south.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The path leads both north and south.
    There is a very large tree here.
    There are a lot of leaves on the ground all around you.
 
@@ -117,8 +116,7 @@ Something shakes out of the nest and falls to the ground below.
 [ Thick woods                                            Score: 0   10:33 am ]
 
 Thick woods
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The path leads both north and south.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The path leads both north and south.
    There is a very large tree here.
    There are a lot of leaves on the ground all around you.
    There are fresh batteries here.
@@ -146,10 +144,7 @@ You are standing at the end of a road before a small brick building.  Around you
 A little man wearing a derby shambles up and hands you a note.
 
 Inside building
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the
-north wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the north wall.
    There is a beautiful Persian carpet on the floor.
    A nice heavy parka is here.
       There is a pocket on the right side of the parka.
@@ -223,10 +218,7 @@ What a great idea, however!  You are really thinking!  Just because you are tryi
 Your lamp is now shining brightly!
 
 Inside building
-You are inside a small building, a well house for a large spring.  The stream
-bubbles up out of the ground and flows out the side of the building through a
-pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the
-north wall.
+You are inside a small building, a well house for a large spring.  The stream bubbles up out of the ground and flows out the side of the building through a pair of 1 foot diameter sewer pipes.  There is a doorway in the middle of the north wall.
    Some worn-out batteries have been discarded nearby.
 
 > score
@@ -239,9 +231,7 @@ You have visited 11 locations.
 [ End of road                                           Score: 30   11:15 am ]
 
 End of road
-You are standing at the end of a road before a small brick building.  Around
-you is a forest.  A small stream flows out of the building and down a gully to
-the south.
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
    A little man in a derby is standing next to you.
 
 > w
@@ -274,8 +264,7 @@ With great effort, you open the window far enough to allow passage.
 You climb through the window.
 
 Kitchen
-You are in the kitchen of the white house.  A passage leads to the west, and a
-dark staircase can be seen leading upward.
+You are in the kitchen of the white house.  A passage leads to the west, and a dark staircase can be seen leading upward.
    In one corner of the room, there is a window which is open.
    A table seems to have been used recently for the preparation of food.
    There is a plain brown paper sack here. ( on the table )
@@ -312,9 +301,7 @@ The trapdoor reluctantly opens to reveal a rickety staircase descending into dar
 You climb through the trapdoor and descend on the rickety staircase into the darkness below.
 
 Cellar
-You are in a dark and damp cellar with a narrow passageway leading east, and a
-crawlway to the south.  To the west is the bottom of a steep metal ramp which
-is unclimbable.
+You are in a dark and damp cellar with a narrow passageway leading east, and a crawlway to the south.  To the west is the bottom of a steep metal ramp which is unclimbable.
    Up the stairs, you see an open trapdoor.
 
 > s
@@ -377,9 +364,7 @@ You are outside an iron gate.  Above the gateway there is a large plaque which i
 
    Abandon every HELP all ye who enter here!
 
-The gate is closed.  Through it you can see flames and hear cries of great
-pain and agony.  It is incredibly hot!  The heat seems to be coming from
-beyond the gate.  Stairs lead up.
+The gate is closed.  Through it you can see flames and hear cries of great pain and agony.  It is incredibly hot!  The heat seems to be coming from beyond the gate.  Stairs lead up.
    There is an old rusty bell here.
 
 > ring bell
@@ -463,9 +448,7 @@ You are on the west edge of a chasm, the bottom of which cannot be seen. The eas
 The batteries in your lamp are growing weaker.  They will only last for 23 more turns!
 
 Cellar
-You are in a dark and damp cellar with a narrow passageway leading east, and a
-crawlway to the south.  To the west is the bottom of a steep metal ramp which
-is unclimbable.
+You are in a dark and damp cellar with a narrow passageway leading east, and a crawlway to the south.  To the west is the bottom of a steep metal ramp which is unclimbable.
    Up the stairs, you see an open trapdoor.
 
 > u
@@ -492,8 +475,7 @@ Your lamp is now off.
 [ Kitchen                                               Score: 55   12:12 pm ]
 
 Kitchen
-You are in the kitchen of the white house.  A passage leads to the west, and a
-dark staircase can be seen leading upward.
+You are in the kitchen of the white house.  A passage leads to the west, and a dark staircase can be seen leading upward.
    There is a beautiful Persian carpet on the floor.
    In one corner of the room, there is a window which is open.
    A table seems to have been used recently for the preparation of food.
@@ -532,8 +514,7 @@ A path leads down into a heavily-wooded valley to the west.
 [ Thick woods                                           Score: 55   12:30 pm ]
 
 Thick woods
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The path leads both north and south.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The path leads both north and south.
    There is a very large tree here.
    There are a lot of leaves on the ground all around you.
 
@@ -714,8 +695,7 @@ You are at one end of a long corridor.  At the other end is a rickety wooden lad
 The batteries in your lamp are growing weaker.  They will only last for 13 more turns!
 
 Small Low Room
-This is a small, very low room.  In the corner is a rickety wooden ladder
-that disappears into the darkness below.
+This is a small, very low room.  In the corner is a rickety wooden ladder that disappears into the darkness below.
    Just above your head, within reach, is a trapdoor set into the ceiling.
 
 > score
@@ -797,8 +777,7 @@ Just over the wall, you can make out the back of the dark, sinister mansion.
 [ Thick woods                                           Score: 80    1:52 pm ]
 
 Thick woods
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The path leads both north and south.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The path leads both north and south.
    There is a very large tree here.
    There are a lot of leaves on the ground all around you.
 
@@ -873,8 +852,7 @@ Just over the wall, you can make out the back of the dark, sinister mansion.
 [ Thick woods                                           Score: 80    2:13 pm ]
 
 Thick woods
-You are in the midst of a thick woods.  The ground is damp with dew.  The air
-is chilly and you shiver from the cold.  The path leads both north and south.
+You are in the midst of a thick woods.  The ground is damp with dew.  The air is chilly and you shiver from the cold.  The path leads both north and south.
    There is a very large tree here.
    There are a lot of leaves on the ground all around you.
 
@@ -904,8 +882,7 @@ You are behind the white house.
 You climb through the window.
 
 Kitchen
-You are in the kitchen of the white house.  A passage leads to the west, and a
-dark staircase can be seen leading upward.
+You are in the kitchen of the white house.  A passage leads to the west, and a dark staircase can be seen leading upward.
    In one corner of the room, there is a window which is open.
    A table seems to have been used recently for the preparation of food.
    There is a plain brown paper sack here. ( on the table )
@@ -961,9 +938,7 @@ At your feet all the water of the stream splashes into a 2-inch slit in the rock
 [ Outside grate                                         Score: 80    2:45 pm ]
 
 Outside grate
-You are in a 20-foot depression floored with bare dirt.  Set into the dirt is
-a strong steel grate mounted in concrete.  A dry streambed leads into the
-depression.
+You are in a 20-foot depression floored with bare dirt.  Set into the dirt is a strong steel grate mounted in concrete.  A dry streambed leads into the depression.
    An iron grate covers a hole in the pit.
    Next to the grate is a small sign.
 
@@ -979,8 +954,7 @@ The iron grate is now open.
 As you enter the pit, the grate lock snaps shut behind you.
 
 Tiger Pit
-You are in a small square pit.  It smells awful in here.  The only exit is
-through the grate above you.
+You are in a small square pit.  It smells awful in here.  The only exit is through the grate above you.
    You see a large coil of sturdy rope. ( beside the tiger )
    There is a ferocious tiger eyeing you from the far end of the room!
 

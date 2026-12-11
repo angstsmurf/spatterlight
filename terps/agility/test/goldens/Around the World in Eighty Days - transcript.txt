@@ -67,8 +67,7 @@ You are about to set out on your voyage around the world in eighty days. You are
 
 > s
 [ Paris                                                   Score: 1  Moves: 1 ]
-     You have arrived in Paris at the Gare du Nord railway station.
-     You see a sign_board at the entrance to the Metro.
+You have arrived in Paris at the Gare du Nord railway station. You see a sign_board at the entrance to the Metro.
         You spot a sign_board at the entrance to the Metro.
 
 > ne

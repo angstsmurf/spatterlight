@@ -57,13 +57,7 @@ You are  standing in a  turn in the  only road leading to  Nottingham  town and 
 [ EAST BANK OF RIVER                                      Score: 0  Moves: 2 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing on the east bank of the  Locksley River.   The river is moving
-too swiftly for you to swim across and is too deep for you to wade across.   To
-to east,  south and  north is more of  Sherwood Forest, as well as  more of the
-forest across the river.   There are tall bushes lining the banks  of the river
-that are so overgrown they prevent you from being able to get to the water, but
-there is a large tree  that has fallen across the tall bushes as well as across
-the river that appears like it would hold your weight.
+You are standing on the east bank of the  Locksley River.   The river is moving too swiftly for you to swim across and is too deep for you to wade across.   To to east,  south and  north is more of  Sherwood Forest, as well as  more of the forest across the river.   There are tall bushes lining the banks  of the river that are so overgrown they prevent you from being able to get to the water, but there is a large tree  that has fallen across the tall bushes as well as across the river that appears like it would hold your weight.
    There is an oaken staff.
 
 > get staff
@@ -74,44 +68,28 @@ You are enjoying the rays of the morning sun as it rises in the east. You pick u
 [ LOG BRIDGE OVER RIVER                                   Score: 0  Moves: 4 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing on the log across the river trying to decide which side of the
-river to go towards.
+You are standing on the log across the river trying to decide which side of the river to go towards.
    Little John is curious as to what you are going to do next.
 
 > w
 [ WEST BANK OF RIVER                                      Score: 0  Moves: 5 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing on the west bank of the Locksley River.   The river  is moving
-too swiftly for you to swim across and is too deep for you to wade across.   To
-to west,  south and  north is more of  Sherwood Forest,  as well as more of the
-forest across the river.   There are tall bushes  lining the banks of the river
-that are so overgrown they prevent you from being able to get to the water, but
-there is a large tree  that has fallen across the tall bushes as well as across
-the river that appears like it would hold your weight.
+You are standing on the west bank of the Locksley River.   The river  is moving too swiftly for you to swim across and is too deep for you to wade across.   To to west,  south and  north is more of  Sherwood Forest,  as well as more of the forest across the river.   There are tall bushes  lining the banks of the river that are so overgrown they prevent you from being able to get to the water, but there is a large tree  that has fallen across the tall bushes as well as across the river that appears like it would hold your weight.
    Little John is curious as to what you are going to do next.
 
 > n
 [ WEST BANK OF RIVER                                      Score: 0  Moves: 6 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing on the west bank of the  Locksley River.   The river is moving
-too swiftly for you to swim across and is too deep for you to wade across.   To
-the west and  south is more of  Sherwood Forest,  as well as more of the forest
-across the river.  You are standing near the northern edge of  Sherwood Forest,
-which ends at the  base of a cliff that is too steep  to climb and  a waterfall
-falls from the top of the cliff into  the river at your feet.   There  are tall
-bushes  lining the banks  of the river  that are so overgrown they  prevent you
-from being able to get to the water.
+You are standing on the west bank of the  Locksley River.   The river is moving too swiftly for you to swim across and is too deep for you to wade across.   To the west and  south is more of  Sherwood Forest,  as well as more of the forest across the river.  You are standing near the northern edge of  Sherwood Forest, which ends at the  base of a cliff that is too steep  to climb and  a waterfall falls from the top of the cliff into  the river at your feet.   There  are tall bushes  lining the banks  of the river  that are so overgrown they  prevent you from being able to get to the water.
    Little John is curious as to what you are going to do next.
 
 > ne
 [ WATERFALL                                               Score: 0  Moves: 7 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing  in a small depression in the rock wall behind  the waterfall.
-The water falls from the top of the cliff and splashes into the valley floor to
-the south to become the Locksley River.
+You are standing  in a small depression in the rock wall behind  the waterfall. The water falls from the top of the cliff and splashes into the valley floor to the south to become the Locksley River.
    There is a wooden staff.
    There is a suit of green leathers.
    There is a scroll.
@@ -133,48 +111,28 @@ The sun casts its brilliant morning light all around you as it begins its climb 
 [ MOAT                                                   Score: 0  Moves: 11 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You walk thru the waterfall and fall into the river.......but since you are not carrying too much weight you are able  to stay afloat and float down the river. The banks of the river are so overgrown  with bushes and thorns that you cannot climb onto the banks.   You pass under a log bridge over the river and then you pass under the road  bridge with its guards,  and you end up wading in the moat in front of the north town wall of Nottingham. You collect all your possessions you can find.
 
-You are standing chest-deep in the muddy water of  the moat where the  Locksley
-River  empties into  it between  Sherwood Forest  to the north  and the wall of
-Nottingham town to the south.   The moat continues to the east and to the west.
-The Nottingham side of the moat is  so thickly overgrown with tall  bushes that
-it is impossible to get out of the moat in that direction.
+You are standing chest-deep in the muddy water of  the moat where the  Locksley River  empties into  it between  Sherwood Forest  to the north  and the wall of Nottingham town to the south.   The moat continues to the east and to the west. The Nottingham side of the moat is  so thickly overgrown with tall  bushes that it is impossible to get out of the moat in that direction.
    Little John is curious as to what you are going to do next.
 
 > ne
 [ EAST BANK OF RIVER/EDGE OF MOA                         Score: 0  Moves: 12 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing on the east bank of the  Locksley River where it empties  into
-the moat around  Nottingham town.   The river is moving too swiftly for you  to
-swim across and is too deep for you to wade  across.   To the south is the moat
-separating  Nottingham town and  Sherwood Forest, and the  moat appears to be a
-little  shallower  here.   To the north  and east  is more of  Sherwood Forest.
-There are tall  bushes lining the banks of the river that are so overgrown that
-they prevent you from being able to get to the water.
+You are standing on the east bank of the  Locksley River where it empties  into the moat around  Nottingham town.   The river is moving too swiftly for you  to swim across and is too deep for you to wade  across.   To the south is the moat separating  Nottingham town and  Sherwood Forest, and the  moat appears to be a little  shallower  here.   To the north  and east  is more of  Sherwood Forest. There are tall  bushes lining the banks of the river that are so overgrown that they prevent you from being able to get to the water.
    Little John is curious as to what you are going to do next.
 
 > n
 [ EAST BANK OF RIVER                                     Score: 0  Moves: 13 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing on the east bank of the  Locksley River.   The river is moving
-too swiftly for you to swim across and is too deep for you to wade across.   To
-the north is the only road leading to  Nottingham town and  Castle , and to the
-northwest is the bridge across the river, but it is well guarded.  To the south
-and east is more of  Sherwood Forest,  as well as more of the forest across the
-river.   There  are  tall bushes  lining the  banks of  the river  that  are so
-overgrown they prevent you from being able to get to the water.
+You are standing on the east bank of the  Locksley River.   The river is moving too swiftly for you to swim across and is too deep for you to wade across.   To the north is the only road leading to  Nottingham town and  Castle , and to the northwest is the bridge across the river, but it is well guarded.  To the south and east is more of  Sherwood Forest,  as well as more of the forest across the river.   There  are  tall bushes  lining the  banks of  the river  that  are so overgrown they prevent you from being able to get to the water.
    Little John is curious as to what you are going to do next.
 
 > ne
 [ TURN IN ROAD                                           Score: 0  Moves: 14 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in the middle of a turn in the only road leading to Nottingham
-town and Castle.  The road goes to the north and to the west.   To the east and
-to the south is more of  Sherwood Forest.   You can hear the sounds of  rushing
-water from the west,  as well as a large rock formation sticking out  above the
-tops of the trees to the northwest.
+You are standing in the middle of a turn in the only road leading to Nottingham town and Castle.  The road goes to the north and to the west.   To the east and to the south is more of  Sherwood Forest.   You can hear the sounds of  rushing water from the west,  as well as a large rock formation sticking out  above the tops of the trees to the northwest.
    There is an unused torch.
    Little John is curious as to what you are going to do next.
 
@@ -186,20 +144,14 @@ The sun casts its brilliant morning light all around you as it begins its climb 
 [ EAST END OF RIVER BRIDGE                               Score: 0  Moves: 16 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in the middle of the only road leading to  Nottingham town and
-Castle.   The road goes to  the east and to the west there is a bridge over the
-river.   The bridge is guarded by the Sheriff's men, who are stopping everybody
-who uses  the bridge and questioning them.   To the north and  south is more of
-Sherwood Forest, as well as more of the forest across the river.
+You are standing in the middle of the only road leading to  Nottingham town and Castle.   The road goes to  the east and to the west there is a bridge over the river.   The bridge is guarded by the Sheriff's men, who are stopping everybody who uses  the bridge and questioning them.   To the north and  south is more of Sherwood Forest, as well as more of the forest across the river.
    Little John is curious as to what you are going to do next.
 
 > w
 [ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 17 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in the middle of  the only road to Nottingham town and  Castle
-as it crosses the  Locksley River.  The bridge is well guarded by the Sheriff's
-men and they search every person and wagon that passes over the bridge.
+You are standing in the middle of  the only road to Nottingham town and  Castle as it crosses the  Locksley River.  The bridge is well guarded by the Sheriff's men and they search every person and wagon that passes over the bridge.
    There are some bridge guards present.
    Little John is curious as to what you are going to do next.
 
@@ -223,53 +175,35 @@ The sun is glaring down from high overhead. You attack the bridge guards with   
 [ WEST END OF RIVER BRIDGE                               Score: 5  Moves: 22 ]
 The sun is glaring down from high overhead. You have finally  killed  the bridge  guards!!   They will  not be  stopping or questioning or harassing any more people in this life.
 
-You are standing in the middle of the only road leading to  Nottingham town and
-Castle.   The road goes to the west and to the east there is  a bridge over the
-river.  The bridge is guarded by the Sheriff's men,  who are stopping everybody
-who uses the  bridge and questioning them.   To the north and south  is more of
-Sherwood Forest, as well as more of the forest across the river.
+You are standing in the middle of the only road leading to  Nottingham town and Castle.   The road goes to the west and to the east there is  a bridge over the river.  The bridge is guarded by the Sheriff's men,  who are stopping everybody who uses the  bridge and questioning them.   To the north and south  is more of Sherwood Forest, as well as more of the forest across the river.
    Little John is curious as to what you are going to do next.
 
 > n
 [ WEST BANK OF RIVER                                     Score: 5  Moves: 23 ]
 The sun is glaring down from high overhead.
 
-You are standing on the west bank of the  Locksley River.   The river is moving
-too swiftly for you to swim across and is too deep for you to wade across.   To
-the north  and west is the  rest of  Sherwood Forest,  as well as  more of  the
-forest across the river.   To the south is the only road leading to  Nottingham
-town and Castle, and to the southeast is the bridge across the river, but it is
-well guarded.   There are tall bushes lining the banks of the river that are so
-overgrown that they prevent you from being able to get to the water.
+You are standing on the west bank of the  Locksley River.   The river is moving too swiftly for you to swim across and is too deep for you to wade across.   To the north  and west is the  rest of  Sherwood Forest,  as well as  more of  the forest across the river.   To the south is the only road leading to  Nottingham town and Castle, and to the southeast is the bridge across the river, but it is well guarded.   There are tall bushes lining the banks of the river that are so overgrown that they prevent you from being able to get to the water.
    Little John is curious as to what you are going to do next.
 
 > nw
 [ SHERWOOD FOREST                                        Score: 5  Moves: 24 ]
 The sun is glaring down from high overhead.
 
-You are standing in Sherwood Forest, with more of the forest surrounding you in
-every direction, except to the west and northwest, where a large rock formation
-sticks out above the  tops of the trees.   You can hear  the sounds  of rushing
-water coming from the east.
+You are standing in Sherwood Forest, with more of the forest surrounding you in every direction, except to the west and northwest, where a large rock formation sticks out above the  tops of the trees.   You can hear  the sounds  of rushing water coming from the east.
    Little John is curious as to what you are going to do next.
 
 > nw
 [ ENTRANCE TO OUTLAW CAMP                                Score: 5  Moves: 25 ]
 The sun is glaring down from high overhead.
 
-You are squeezing  yourself thru the large cracks in the rocks to where you can
-see a large  patch of open ground to the north between all of the rocks,  and a
-small hidden tunnel leading to the west.
+You are squeezing  yourself thru the large cracks in the rocks to where you can see a large  patch of open ground to the north between all of the rocks,  and a small hidden tunnel leading to the west.
    Little John is curious as to what you are going to do next.
 
 > n
 [ OPEN PATCH OF GROUND                                   Score: 5  Moves: 26 ]
 The sun is glaring down from high overhead.
 
-You are  standing in a large  open patch of ground between all the rocks.   The
-ground slopes down to an  entrance of a cave to the north, and there is another
-series of large cracks to the south that look like they might be big enough for
-you to squeeze thru.
+You are  standing in a large  open patch of ground between all the rocks.   The ground slopes down to an  entrance of a cave to the north, and there is another series of large cracks to the south that look like they might be big enough for you to squeeze thru.
    Little John is curious as to what you are going to do next.
 
 > n
@@ -286,23 +220,18 @@ It is dark. You can't see anything.
 
 > w
 [ SE CORNER OF LARGE CHAMBER                             Score: 5  Moves: 30 ]
-You are standing in the southeast corner of a very large chamber.   The chamber
-continues  to the west  and north and you  can hardly  see the  far end  of the
-chamber to the north, and the exit from the chamber is to the east.
+You are standing in the southeast corner of a very large chamber.   The chamber continues  to the west  and north and you  can hardly  see the  far end  of the chamber to the north, and the exit from the chamber is to the east.
    Little John is curious as to what you are going to do next.
 
 > nw
 [ WEST WALL OF LARGE CHAMBER                             Score: 5  Moves: 31 ]
-You are standing in a the middle of the west wall of a very large chamber.  The
-chamber continues to the east, south and north.
+You are standing in a the middle of the west wall of a very large chamber.  The chamber continues to the east, south and north.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > n
 [ NW CORNER OF LARGE CHAMBER                             Score: 5  Moves: 32 ]
-You are standing  in the northwest corner of a very large chamber.  The chamber
-continues  to the  east and south  and you can  hardly see  the far end  of the
-chamber to the south.
+You are standing  in the northwest corner of a very large chamber.  The chamber continues  to the  east and south  and you can  hardly see  the far end  of the chamber to the south.
    There is an iron key.
    There is an old, handdrawn map.
    Little John is curious as to what you are going to do next.
@@ -314,16 +243,13 @@ You pick up the iron key.
 
 > s
 [ WEST WALL OF LARGE CHAMBER                             Score: 5  Moves: 34 ]
-You are standing in a the middle of the west wall of a very large chamber.  The
-chamber continues to the east, south and north.
+You are standing in a the middle of the west wall of a very large chamber.  The chamber continues to the east, south and north.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > se
 [ SE CORNER OF LARGE CHAMBER                             Score: 5  Moves: 35 ]
-You are standing in the southeast corner of a very large chamber.   The chamber
-continues  to the west  and north and you  can hardly  see the  far end  of the
-chamber to the north, and the exit from the chamber is to the east.
+You are standing in the southeast corner of a very large chamber.   The chamber continues  to the west  and north and you  can hardly  see the  far end  of the chamber to the north, and the exit from the chamber is to the east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -341,18 +267,13 @@ It is dark. You can't see anything.
 
 > s
 [ OPEN PATCH OF GROUND                                   Score: 5  Moves: 39 ]
-You are  standing in a large  open patch of ground between all the rocks.   The
-ground slopes down to an  entrance of a cave to the north, and there is another
-series of large cracks to the south that look like they might be big enough for
-you to squeeze thru.
+You are  standing in a large  open patch of ground between all the rocks.   The ground slopes down to an  entrance of a cave to the north, and there is another series of large cracks to the south that look like they might be big enough for you to squeeze thru.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > s
 [ ENTRANCE TO OUTLAW CAMP                                Score: 5  Moves: 40 ]
-You are squeezing  yourself thru the large cracks in the rocks to where you can
-see a large  patch of open ground to the north between all of the rocks,  and a
-small hidden tunnel leading to the west.
+You are squeezing  yourself thru the large cracks in the rocks to where you can see a large  patch of open ground to the north between all of the rocks,  and a small hidden tunnel leading to the west.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -360,10 +281,7 @@ small hidden tunnel leading to the west.
 [ SHERWOOD FOREST                                        Score: 5  Moves: 41 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in a small area of  Sherwood Forest  that is surrounded to the
-north,  south and east by a large rock formation that sticks out above the tops
-of the trees.   The only exit is to the west where you can see more of Sherwood
-Forest.
+You are standing in a small area of  Sherwood Forest  that is surrounded to the north,  south and east by a large rock formation that sticks out above the tops of the trees.   The only exit is to the west where you can see more of Sherwood Forest.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -371,9 +289,7 @@ Forest.
 [ SHERWOOD FOREST                                        Score: 5  Moves: 42 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in Sherwood Forest, with more of the forest surrounding you in
-every direction,  except to the east,  where a large  rock formation sticks out
-above the tops of the trees.
+You are standing in Sherwood Forest, with more of the forest surrounding you in every direction,  except to the east,  where a large  rock formation sticks out above the tops of the trees.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -381,9 +297,7 @@ above the tops of the trees.
 [ SHERWOOD FOREST                                        Score: 5  Moves: 43 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in Sherwood Forest, with more of the forest surrounding you in
-every direction,  except to the northeast,  where a large rock formation sticks
-out above the tops of the trees.
+You are standing in Sherwood Forest, with more of the forest surrounding you in every direction,  except to the northeast,  where a large rock formation sticks out above the tops of the trees.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -399,9 +313,7 @@ You are standing in Sherwood Forest, which surrounds you in all directions.
 [ SHERWOOD FOREST                                        Score: 5  Moves: 45 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in  Sherwood Forest,  which extends  around you to  the north,
-west and south.   To the east is a turn in the only road leading to  Nottingham
-town and Castle.
+You are standing in  Sherwood Forest,  which extends  around you to  the north, west and south.   To the east is a turn in the only road leading to  Nottingham town and Castle.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -409,11 +321,7 @@ town and Castle.
 [ ROAD TO DRAWBRIDGE                                     Score: 5  Moves: 46 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in the middle of the only road leading to  Nottingham town and
-Castle.  To the east and west are more sections of  Sherwood Forest.   The road
-leads to the north and to the south is the  drawbridge to the gate leading into
-Nottingham  town.   The  drawbridge is  guarded by the  Sheriff's  men who  are
-stopping and questioning everybody who tries to enter Nottingham.
+You are standing in the middle of the only road leading to  Nottingham town and Castle.  To the east and west are more sections of  Sherwood Forest.   The road leads to the north and to the south is the  drawbridge to the gate leading into Nottingham  town.   The  drawbridge is  guarded by the  Sheriff's  men who  are stopping and questioning everybody who tries to enter Nottingham.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -421,10 +329,7 @@ stopping and questioning everybody who tries to enter Nottingham.
 [ DRAWBRIDGE                                             Score: 5  Moves: 47 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are  walking over the drawbridge that spans the moat between Nottingham and
-end of the  road that goes thru Sherwood Forest.   The Sheriff's guards  are on
-duty  stopping  and  questioning  everyone that  enters  Nottingham  using  the
-drawbridge.
+You are  walking over the drawbridge that spans the moat between Nottingham and end of the  road that goes thru Sherwood Forest.   The Sheriff's guards  are on duty  stopping  and  questioning  everyone that  enters  Nottingham  using  the drawbridge.
    There are some drawbridge guards present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -461,12 +366,7 @@ The sun  casts its  brilliant  afternoon light all  around you as it begins its 
 [ NORTH TOWN GATE                                       Score: 10  Moves: 55 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You have finally  killed the drawbridge guards!!   They will not be stopping or questioning or harassing any more people in this life.
 
-You are standing inside the north gate of Nottingham town,  at the intersection
-of North Street and the only road that leads to Nottingham town and Castle.  To
-the south is the town square,  while North Street  continues to the east and to
-the west.  Directly south of you is a back alley  between two rows of shops and
-stalls used  by the local merchants to sell their wares top the public.   Above
-you are the covered catwalks the guards use for sentry duty.
+You are standing inside the north gate of Nottingham town,  at the intersection of North Street and the only road that leads to Nottingham town and Castle.  To the south is the town square,  while North Street  continues to the east and to the west.  Directly south of you is a back alley  between two rows of shops and stalls used  by the local merchants to sell their wares top the public.   Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -474,12 +374,7 @@ you are the covered catwalks the guards use for sentry duty.
 [ NORTH STREET                                          Score: 10  Moves: 56 ]
 The sun is creating a vivid sunset as it sets in the west.
 
-You are standing near the north wall of Nottingham town on North Street.  North
-Street  continues to the east and to the west it turns into North Alley,  while
-the town square  is to your south.   Directly south of you is one of the stalls
-used by local merchants to sell their wares to the public.  The town gate is to
-the  northeast.  Above you are the covered  catwalks the guards  use for sentry
-duty.
+You are standing near the north wall of Nottingham town on North Street.  North Street  continues to the east and to the west it turns into North Alley,  while the town square  is to your south.   Directly south of you is one of the stalls used by local merchants to sell their wares to the public.  The town gate is to the  northeast.  Above you are the covered  catwalks the guards  use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -487,11 +382,7 @@ duty.
 [ INTERSECTION OF NORTH/WEST STR                        Score: 10  Moves: 57 ]
 The sun is creating a vivid sunset as it sets in the west.
 
-You are standing near the north wall of Nottingham town, at the intersection of
-North and  West Streets.   North Street goes east,  West Street goes south, and
-North  Alley is to your west.  The town square is to your southeast,  and there
-is a warehouse to the southwest.  Above you are the covered catwalks the guards
-use for sentry duty.
+You are standing near the north wall of Nottingham town, at the intersection of North and  West Streets.   North Street goes east,  West Street goes south, and North  Alley is to your west.  The town square is to your southeast,  and there is a warehouse to the southwest.  Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -499,11 +390,7 @@ use for sentry duty.
 [ NORTH ALLEY                                           Score: 10  Moves: 58 ]
 The sun is creating a vivid sunset as it sets in the west.
 
-You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the
-intersection  of the north  and west  town walls,  commonly called North Alley.
-North Street  begins to the east  and to the south  is a door leading into what
-appears to be a warehouse.   There is a  ladder in the  corner that leads above
-you to the covered catwalks the guards use for sentry duty.
+You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the intersection  of the north  and west  town walls,  commonly called North Alley. North Street  begins to the east  and to the south  is a door leading into what appears to be a warehouse.   There is a  ladder in the  corner that leads above you to the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -515,11 +402,7 @@ The sun is creating a vivid sunset as it sets in the west. The door is now unloc
 [ NORTH ALLEY                                           Score: 10  Moves: 60 ]
 The sun is creating a vivid sunset as it sets in the west. You have lit the torch.
 
-You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the
-intersection  of the north  and west  town walls,  commonly called North Alley.
-North Street  begins to the east  and to the south  is a door leading into what
-appears to be a warehouse.   There is a  ladder in the  corner that leads above
-you to the covered catwalks the guards use for sentry duty.
+You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the intersection  of the north  and west  town walls,  commonly called North Alley. North Street  begins to the east  and to the south  is a door leading into what appears to be a warehouse.   There is a  ladder in the  corner that leads above you to the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -527,10 +410,7 @@ you to the covered catwalks the guards use for sentry duty.
 [ NORTH END WAREHOUSE                                   Score: 10  Moves: 61 ]
 The sun is creating a vivid sunset as it sets in the west. The torch is burning fiercely.
 
-You are standing in a large,  dark warehouse.  There is a door to the north and
-more of the warehouse continues to the south. There are many stacks of assorted
-sized boxes and crates.  You see something moving in the shadows, trying not to
-be seen.  You think it might be a thief of some sort.
+You are standing in a large,  dark warehouse.  There is a door to the north and more of the warehouse continues to the south. There are many stacks of assorted sized boxes and crates.  You see something moving in the shadows, trying not to be seen.  You think it might be a thief of some sort.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -538,12 +418,7 @@ be seen.  You think it might be a thief of some sort.
 [ SOUTH END WAREHOUSE                                   Score: 10  Moves: 62 ]
 The torch is burning fiercely.
 
-You standing in the south end of the warehouse.   You see  stacks of  boxes and
-crates,  shelves full of flasks,  bottles  -  some of which are full of liquid,
-some of which seem to be empty. There are several rows of wooden barrels to the
-one side, not all of them the same color,  as well as a row of metal drums.   A
-wine rack is against the opposite wall from the barrels.  You hear snoring from
-somewhere in one of the dark corners.
+You standing in the south end of the warehouse.   You see  stacks of  boxes and crates,  shelves full of flasks,  bottles  -  some of which are full of liquid, some of which seem to be empty. There are several rows of wooden barrels to the one side, not all of them the same color,  as well as a row of metal drums.   A wine rack is against the opposite wall from the barrels.  You hear snoring from somewhere in one of the dark corners.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -581,10 +456,7 @@ You pick up the small key.
 [ NORTH END WAREHOUSE                                   Score: 10  Moves: 69 ]
 The torch is burning fiercely.
 
-You are standing in a large,  dark warehouse.  There is a door to the north and
-more of the warehouse continues to the south. There are many stacks of assorted
-sized boxes and crates.  You see something moving in the shadows, trying not to
-be seen.  You think it might be a thief of some sort.
+You are standing in a large,  dark warehouse.  There is a door to the north and more of the warehouse continues to the south. There are many stacks of assorted sized boxes and crates.  You see something moving in the shadows, trying not to be seen.  You think it might be a thief of some sort.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -592,11 +464,7 @@ be seen.  You think it might be a thief of some sort.
 [ NORTH ALLEY                                           Score: 10  Moves: 70 ]
 The torch is burning fiercely.
 
-You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the
-intersection  of the north  and west  town walls,  commonly called North Alley.
-North Street  begins to the east  and to the south  is a door leading into what
-appears to be a warehouse.   There is a  ladder in the  corner that leads above
-you to the covered catwalks the guards use for sentry duty.
+You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the intersection  of the north  and west  town walls,  commonly called North Alley. North Street  begins to the east  and to the south  is a door leading into what appears to be a warehouse.   There is a  ladder in the  corner that leads above you to the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -608,11 +476,7 @@ Even though  the sun has set,  and the moon has not yet risen,  there is enough 
 [ INTERSECTION OF NORTH/WEST STR                        Score: 10  Moves: 72 ]
 Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
 
-You are standing near the north wall of Nottingham town, at the intersection of
-North and  West Streets.   North Street goes east,  West Street goes south, and
-North  Alley is to your west.  The town square is to your southeast,  and there
-is a warehouse to the southwest.  Above you are the covered catwalks the guards
-use for sentry duty.
+You are standing near the north wall of Nottingham town, at the intersection of North and  West Streets.   North Street goes east,  West Street goes south, and North  Alley is to your west.  The town square is to your southeast,  and there is a warehouse to the southwest.  Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -620,12 +484,7 @@ use for sentry duty.
 [ NORTH STREET                                          Score: 10  Moves: 73 ]
 Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
 
-You are standing near the north wall of Nottingham town on North Street.  North
-Street  continues to the east and to the west it turns into North Alley,  while
-the town square  is to your south.   Directly south of you is one of the stalls
-used by local merchants to sell their wares to the public.  The town gate is to
-the  northeast.  Above you are the covered  catwalks the guards  use for sentry
-duty.
+You are standing near the north wall of Nottingham town on North Street.  North Street  continues to the east and to the west it turns into North Alley,  while the town square  is to your south.   Directly south of you is one of the stalls used by local merchants to sell their wares to the public.  The town gate is to the  northeast.  Above you are the covered  catwalks the guards  use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -633,12 +492,7 @@ duty.
 [ NORTH TOWN GATE                                       Score: 10  Moves: 74 ]
 Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
 
-You are standing inside the north gate of Nottingham town,  at the intersection
-of North Street and the only road that leads to Nottingham town and Castle.  To
-the south is the town square,  while North Street  continues to the east and to
-the west.  Directly south of you is a back alley  between two rows of shops and
-stalls used  by the local merchants to sell their wares top the public.   Above
-you are the covered catwalks the guards use for sentry duty.
+You are standing inside the north gate of Nottingham town,  at the intersection of North Street and the only road that leads to Nottingham town and Castle.  To the south is the town square,  while North Street  continues to the east and to the west.  Directly south of you is a back alley  between two rows of shops and stalls used  by the local merchants to sell their wares top the public.   Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -646,11 +500,7 @@ you are the covered catwalks the guards use for sentry duty.
 [ NORTH STREET                                          Score: 10  Moves: 75 ]
 Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
 
-You are standing near the north wall of Nottingham town, on North Street, which
-continues to the east and west, while to the south is the town square. Directly
-to the south is one of the shops used by local merchants to sell their wares to
-the public.   The gate is to the northwest.   You see a ladder leading up above
-to the covered catwalks the guards use for sentry duty.
+You are standing near the north wall of Nottingham town, on North Street, which continues to the east and west, while to the south is the town square. Directly to the south is one of the shops used by local merchants to sell their wares to the public.   The gate is to the northwest.   You see a ladder leading up above to the covered catwalks the guards use for sentry duty.
    There is a shiny coin.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -660,11 +510,7 @@ to the covered catwalks the guards use for sentry duty.
 [ NORTH STREET                                          Score: 10  Moves: 76 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing near the north wall of Nottingham town,  on North Street.   To
-the south is the town square,  while North Street continues  to the east and to
-the  west.  Directly to the  south is an alley  between two rows of  stalls and
-shops used by local merchants to sell their wares to the public.  Above you are
-the covered catwalks the guards use for sentry duty.
+You are standing near the north wall of Nottingham town,  on North Street.   To the south is the town square,  while North Street continues  to the east and to the  west.  Directly to the  south is an alley  between two rows of  stalls and shops used by local merchants to sell their wares to the public.  Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -672,11 +518,7 @@ the covered catwalks the guards use for sentry duty.
 [ NORTH STREET                                          Score: 10  Moves: 77 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing near the north wall of Nottingham town,  on North Street.   To
-the south is the town square,  while North Street continues to the east and  to
-the west.   Directly to the south is the space used by the tinker when he is in
-town hawking  his wares to the public.   Above you are the covered catwalks the
-guards use for sentry duty.
+You are standing near the north wall of Nottingham town,  on North Street.   To the south is the town square,  while North Street continues to the east and  to the west.   Directly to the south is the space used by the tinker when he is in town hawking  his wares to the public.   Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -684,12 +526,7 @@ guards use for sentry duty.
 [ INTERSECTION OF EAST/NORTH STR                        Score: 10  Moves: 78 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing near the north wall of Nottingham town, at the intersection of
-North and East Streets.   North Street goes to the west and East Street goes to
-the south,  continuing to the gate into Nottingham Castle.   To the east is the
-door of a merchants shop.  The town square stretches out to the southwest.  You
-see a ladder leading up above to the covered catwalks the guards use for sentry
-duty.
+You are standing near the north wall of Nottingham town, at the intersection of North and East Streets.   North Street goes to the west and East Street goes to the south,  continuing to the gate into Nottingham Castle.   To the east is the door of a merchants shop.  The town square stretches out to the southwest.  You see a ladder leading up above to the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -697,12 +534,7 @@ duty.
 [ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 79 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing in the front of a merchants shop.   You see that the north and
-south walls  are hung with  provisions,  weapons and many other  items that are
-both necessary  and useful if you  are to release  the Lady Marion.   The north
-wall of the shop  is the north wall  of the town,  and you can see doors in the
-east and west walls of the shop. The owner of the shop is talking with a couple
-of customers.
+You are standing in the front of a merchants shop.   You see that the north and south walls  are hung with  provisions,  weapons and many other  items that are both necessary  and useful if you  are to release  the Lady Marion.   The north wall of the shop  is the north wall  of the town,  and you can see doors in the east and west walls of the shop. The owner of the shop is talking with a couple of customers.
    There are some crossbow darts.
    There is a spear.
    There is a sabre.
@@ -718,12 +550,7 @@ The door is now unlocked.
 [ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 81 ]
 You have lit the torch.
 
-You are standing in the front of a merchants shop.   You see that the north and
-south walls  are hung with  provisions,  weapons and many other  items that are
-both necessary  and useful if you  are to release  the Lady Marion.   The north
-wall of the shop  is the north wall  of the town,  and you can see doors in the
-east and west walls of the shop. The owner of the shop is talking with a couple
-of customers.
+You are standing in the front of a merchants shop.   You see that the north and south walls  are hung with  provisions,  weapons and many other  items that are both necessary  and useful if you  are to release  the Lady Marion.   The north wall of the shop  is the north wall  of the town,  and you can see doors in the east and west walls of the shop. The owner of the shop is talking with a couple of customers.
    There are some crossbow darts.
    There is a spear.
    There is a sabre.
@@ -735,10 +562,7 @@ of customers.
 [ BACK OF MERCHANTS SHOP                                Score: 10  Moves: 82 ]
 The torch is burning fiercely.
 
-You are standing in the back room  of a merchant's shop,  and you can see  that
-this room occupies the northeast corner of the town wall.  You see more weapons
-and clothing that you will find useful in attempting to release the Lady Marion
-from the clutches of the Sheriff.  There is only one door leading to the west.
+You are standing in the back room  of a merchant's shop,  and you can see  that this room occupies the northeast corner of the town wall.  You see more weapons and clothing that you will find useful in attempting to release the Lady Marion from the clutches of the Sheriff.  There is only one door leading to the west.
    There is a heavy mace.
    There is a pike.
    There is a lance.
@@ -758,12 +582,7 @@ You pick up the long sword.
 [ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 84 ]
 The torch is burning fiercely.
 
-You are standing in the front of a merchants shop.   You see that the north and
-south walls  are hung with  provisions,  weapons and many other  items that are
-both necessary  and useful if you  are to release  the Lady Marion.   The north
-wall of the shop  is the north wall  of the town,  and you can see doors in the
-east and west walls of the shop. The owner of the shop is talking with a couple
-of customers.
+You are standing in the front of a merchants shop.   You see that the north and south walls  are hung with  provisions,  weapons and many other  items that are both necessary  and useful if you  are to release  the Lady Marion.   The north wall of the shop  is the north wall  of the town,  and you can see doors in the east and west walls of the shop. The owner of the shop is talking with a couple of customers.
    There are some crossbow darts.
    There is a spear.
    There is a sabre.
@@ -778,12 +597,7 @@ You have extinguished the torch.
 
 > w
 [ INTERSECTION OF EAST/NORTH STR                        Score: 10  Moves: 86 ]
-You are standing near the north wall of Nottingham town, at the intersection of
-North and East Streets.   North Street goes to the west and East Street goes to
-the south,  continuing to the gate into Nottingham Castle.   To the east is the
-door of a merchants shop.  The town square stretches out to the southwest.  You
-see a ladder leading up above to the covered catwalks the guards use for sentry
-duty.
+You are standing near the north wall of Nottingham town, at the intersection of North and East Streets.   North Street goes to the west and East Street goes to the south,  continuing to the gate into Nottingham Castle.   To the east is the door of a merchants shop.  The town square stretches out to the southwest.  You see a ladder leading up above to the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -791,12 +605,7 @@ duty.
 [ EAST STREET                                           Score: 10  Moves: 87 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing in the middle of East Street.   The intersection of  North and
-East Streets  is to the north, with a ladder to the catwalks above beyond that.
-There  is a  door to  a house  of  ill repute  to the east,  while East  Street
-continues south to the gate into Nottingham Castle.   The town Square is to the
-west.   Directly to the west is the space where the tinker parks his wagon when
-he is in town hawking his wares to the public.
+You are standing in the middle of East Street.   The intersection of  North and East Streets  is to the north, with a ladder to the catwalks above beyond that. There  is a  door to  a house  of  ill repute  to the east,  while East  Street continues south to the gate into Nottingham Castle.   The town Square is to the west.   Directly to the west is the space where the tinker parks his wagon when he is in town hawking his wares to the public.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -812,12 +621,7 @@ Around the Nottingham town square the street lamps allow you to see quite well. 
 [ EAST STREET                                           Score: 10  Moves: 90 ]
 Around the Nottingham town square the street lamps allow you to see quite well. Your Health Points have exceeded the maximum and have been reset to 50 points.
 
-You are  standing in the  middle of East Street.  East Street  continues to the
-north  towards the town  wall and to  the south  thru the gate into  Nottingham
-Castle.   To the east is a  door leading into a  fletcher's shop , and the town
-square stretches  to the west and south.   Directly to  the west is  one of the
-stalls used by local merchants to sell their wares to the public.  To the south
-you can see Nottingham Castle rising on the hill.
+You are  standing in the  middle of East Street.  East Street  continues to the north  towards the town  wall and to  the south  thru the gate into  Nottingham Castle.   To the east is a  door leading into a  fletcher's shop , and the town square stretches  to the west and south.   Directly to  the west is  one of the stalls used by local merchants to sell their wares to the public.  To the south you can see Nottingham Castle rising on the hill.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -825,12 +629,7 @@ you can see Nottingham Castle rising on the hill.
 [ EAST STREET                                           Score: 10  Moves: 91 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing in the middle of East Street outside the gate into  Nottingham
-Castle, which is to the south.  The castle gate is guarded by the Sheriff's men
-who are stopping and questioning everybody who tries to enter the Castle.  East
-Street continues to the north, and the town square is to the west.  Directly to
-the west is the stall where the tax collector collects the taxes imposed by the
-evil King John.  To the east is a doorway leading into a bakery.
+You are standing in the middle of East Street outside the gate into  Nottingham Castle, which is to the south.  The castle gate is guarded by the Sheriff's men who are stopping and questioning everybody who tries to enter the Castle.  East Street continues to the north, and the town square is to the west.  Directly to the west is the stall where the tax collector collects the taxes imposed by the evil King John.  To the east is a doorway leading into a bakery.
    There are tax guards present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -867,11 +666,7 @@ Around the Nottingham town square the street lamps allow you to see quite well. 
 [ STALL AREA                                            Score: 15  Moves: 99 ]
 Around the Nottingham town square the street lamps allow you to see quite well. You have finally  killed the  tax guards!!   They will not be able to  warn the castle, or the Sheriff, of your presence in Nottingham.
 
-You are in the  town square and it  stretches around you to the north and west.
-East Street  is to the east,  and Nottingham Castle  rises directly in front of
-you on the hill to the south.   This part of the  town square has an open stall
-set up on it  that the tax collector  uses to  shelter himself  from the fierce
-sun while he robs the people of their hard earned goods and coin.
+You are in the  town square and it  stretches around you to the north and west. East Street  is to the east,  and Nottingham Castle  rises directly in front of you on the hill to the south.   This part of the  town square has an open stall set up on it  that the tax collector  uses to  shelter himself  from the fierce sun while he robs the people of their hard earned goods and coin.
    The tax collector is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -904,12 +699,7 @@ Around the Nottingham town square the street lamps allow you to see quite well. 
 [ EAST STREET                                          Score: 20  Moves: 106 ]
 Around the Nottingham town square the street lamps allow you to see quite well.
 
-You are standing in the middle of East Street outside the gate into  Nottingham
-Castle, which is to the south.  The castle gate is guarded by the Sheriff's men
-who are stopping and questioning everybody who tries to enter the Castle.  East
-Street continues to the north, and the town square is to the west.  Directly to
-the west is the stall where the tax collector collects the taxes imposed by the
-evil King John.  To the east is a doorway leading into a bakery.
+You are standing in the middle of East Street outside the gate into  Nottingham Castle, which is to the south.  The castle gate is guarded by the Sheriff's men who are stopping and questioning everybody who tries to enter the Castle.  East Street continues to the north, and the town square is to the west.  Directly to the west is the stall where the tax collector collects the taxes imposed by the evil King John.  To the east is a doorway leading into a bakery.
    The bodies of the dead tax guards are laying at your feet.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1003,16 +793,13 @@ The sun is creating a vivid sunrise as it rises in the east. Time passes...
 [ GUARD'S DAY ROOM                                     Score: 20  Moves: 124 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You have entered one of the guard rooms of Nottingham Castle.  There are tables
-in the room and weapons and armor hanging on the walls.   There are doorways to
-the south, west and east.
+You have entered one of the guard rooms of Nottingham Castle.  There are tables in the room and weapons and armor hanging on the walls.   There are doorways to the south, west and east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > s
 [ CASTLE COURTYARD                                     Score: 20  Moves: 125 ]
-You are  standing in the  northwest corner of the inner courtyard of Nottingham
-Castle.  The courtyard stretches out to the south and east.
+You are  standing in the  northwest corner of the inner courtyard of Nottingham Castle.  The courtyard stretches out to the south and east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1020,10 +807,7 @@ Castle.  The courtyard stretches out to the south and east.
 [ STOREROOM                                            Score: 20  Moves: 126 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You have  entered a storeroom for  vegetables,  fruits and other foodstuffs for
-the kitchen in the castle.  There is a ladder leading to the floor above in the
-corner of the room.  There is more of the storeroom to the south and an exit
-to the east.
+You have  entered a storeroom for  vegetables,  fruits and other foodstuffs for the kitchen in the castle.  There is a ladder leading to the floor above in the corner of the room.  There is more of the storeroom to the south and an exit to the east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1066,13 +850,7 @@ below the west window.  There are doorways to the east and to the south.
 [ NORTHWEST TOWER - 2nd FLOOR                          Score: 20  Moves: 133 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in the second floor tower room in the northwest tower.   There
-are windows in the walls in all four directions.   The windows are too small to
-fit thru, even if they weren't blocked with an intricate pattern of metal bars.
-The tower drops to the castle battlements to the east and south, and from there
-to the moat  below to the north.   There is a steep  cliff  that drops  several
-thousand feet  to the ground below the west window.   There is a set  of stairs
-leading both to the floor below and to the floor above.
+You are standing in the second floor tower room in the northwest tower.   There are windows in the walls in all four directions.   The windows are too small to fit thru, even if they weren't blocked with an intricate pattern of metal bars. The tower drops to the castle battlements to the east and south, and from there to the moat  below to the north.   There is a steep  cliff  that drops  several thousand feet  to the ground below the west window.   There is a set  of stairs leading both to the floor below and to the floor above.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1080,12 +858,7 @@ leading both to the floor below and to the floor above.
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 134 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing  in the top floor  tower room  in the northwest tower.   There
-are windows, large enough to fit through, in the walls in all  four directions.
-The tower drops to the castle battlements to the east and south, and from there
-to the moat  below to the north.   There is a  steep cliff  that drops  several
-thousand feet to the ground below the west window.  There is a stairway leading
-to the floor below in the corner.
+You are standing  in the top floor  tower room  in the northwest tower.   There are windows, large enough to fit through, in the walls in all  four directions. The tower drops to the castle battlements to the east and south, and from there to the moat  below to the north.   There is a  steep cliff  that drops  several thousand feet to the ground below the west window.  There is a stairway leading to the floor below in the corner.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1311,13 +1084,7 @@ The sun  casts its  brilliant  afternoon light all  around you as it begins its 
 [ NORTHWEST TOWER - 2nd FLOOR                          Score: 45  Moves: 155 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in the second floor tower room in the northwest tower.   There
-are windows in the walls in all four directions.   The windows are too small to
-fit thru, even if they weren't blocked with an intricate pattern of metal bars.
-The tower drops to the castle battlements to the east and south, and from there
-to the moat  below to the north.   There is a steep  cliff  that drops  several
-thousand feet  to the ground below the west window.   There is a set  of stairs
-leading both to the floor below and to the floor above.
+You are standing in the second floor tower room in the northwest tower.   There are windows in the walls in all four directions.   The windows are too small to fit thru, even if they weren't blocked with an intricate pattern of metal bars. The tower drops to the castle battlements to the east and south, and from there to the moat  below to the north.   There is a steep  cliff  that drops  several thousand feet  to the ground below the west window.   There is a set  of stairs leading both to the floor below and to the floor above.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1352,17 +1119,13 @@ It is dark. You can't see anything.
 
 > d
 [ STOREROOM                                            Score: 45  Moves: 160 ]
-You have  entered a storeroom for  vegetables,  fruits and other foodstuffs for
-the kitchen in the castle.  There is a ladder leading to the floor above in the
-corner of the room.  There is more of the storeroom to the south and an exit
-to the east.
+You have  entered a storeroom for  vegetables,  fruits and other foodstuffs for the kitchen in the castle.  There is a ladder leading to the floor above in the corner of the room.  There is more of the storeroom to the south and an exit to the east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > e
 [ CASTLE COURTYARD                                     Score: 45  Moves: 161 ]
-You are  standing in the  northwest corner of the inner courtyard of Nottingham
-Castle.  The courtyard stretches out to the south and east.
+You are  standing in the  northwest corner of the inner courtyard of Nottingham Castle.  The courtyard stretches out to the south and east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1370,8 +1133,7 @@ Castle.  The courtyard stretches out to the south and east.
 [ CASTLE COURTYARD                                     Score: 45  Moves: 162 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in the middle of the inner courtyard of Nottingham Castle. The
-courtyard stretches out around you in all directions.
+You are standing in the middle of the inner courtyard of Nottingham Castle. The courtyard stretches out around you in all directions.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1379,9 +1141,7 @@ courtyard stretches out around you in all directions.
 [ CASTLE COURTYARD                                     Score: 45  Moves: 163 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing  in the south end of the inner courtyard of Nottingham Castle.
-The greater part of  the courtyard stretches out to the north.   There is a set
-of large double doors in the south wall of the courtyard near you.
+You are standing  in the south end of the inner courtyard of Nottingham Castle. The greater part of  the courtyard stretches out to the north.   There is a set of large double doors in the south wall of the courtyard near you.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1389,8 +1149,7 @@ of large double doors in the south wall of the courtyard near you.
 [ CASTLE COURTYARD                                     Score: 45  Moves: 164 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are  standing in the  southwest corner of the inner courtyard of Nottingham
-Castle.  The courtyard stretches out to the north and east.
+You are  standing in the  southwest corner of the inner courtyard of Nottingham Castle.  The courtyard stretches out to the north and east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1398,15 +1157,13 @@ Castle.  The courtyard stretches out to the north and east.
 [ STAIRWAY                                             Score: 45  Moves: 165 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing  at the top of a stairway that goes down to the north.   There
-is a hallway leading to the east.
+You are standing  at the top of a stairway that goes down to the north.   There is a hallway leading to the east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > d
 [ STAIRWAY LANDING                                     Score: 45  Moves: 166 ]
-You are standing on a landing between two flights of stairs,  one going down to
-the north and the other leading up to the south.
+You are standing on a landing between two flights of stairs,  one going down to the north and the other leading up to the south.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1450,8 +1207,7 @@ Alan A'Dale currently has 18 Spell Points. You currently have 55 Health Points.
 [ END OF DUNGEON PASSAGEWAY                            Score: 45  Moves: 176 ]
 Your Health Points have exceeded the maximum and have been reset to 50 points. You have lit the torch.
 
-You are standing  in the end of a  passage that goes  to the west.   There is a
-small door to the south that leads to a dark, dirty cell.
+You are standing  in the end of a  passage that goes  to the west.   There is a small door to the south that leads to a dark, dirty cell.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1464,10 +1220,7 @@ The door is now unlocked.
 [ DUNGEON CELL                                         Score: 45  Moves: 178 ]
 The torch is burning fiercely.
 
-You are standing  in one of the cells in the dungeon.  There is a small door to
-the north  and a window in the east wall that is little more than a hole in the
-rock the  dungeons were hollowed out of.   Outside the  window the  sheer cliff
-drops several thousand feet to the ground below.
+You are standing  in one of the cells in the dungeon.  There is a small door to the north  and a window in the east wall that is little more than a hole in the rock the  dungeons were hollowed out of.   Outside the  window the  sheer cliff drops several thousand feet to the ground below.
    There is an unused lamp.
    There is a dagger made of silver.
    Little John is curious as to what you are going to do next.
@@ -1515,8 +1268,7 @@ You pick up the small keyring.
 [ END OF DUNGEON PASSAGEWAY                            Score: 50  Moves: 186 ]
 The torch is burning brightly.
 
-You are standing  in the end of a  passage that goes  to the west.   There is a
-small door to the south that leads to a dark, dirty cell.
+You are standing  in the end of a  passage that goes  to the west.   There is a small door to the south that leads to a dark, dirty cell.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1532,8 +1284,7 @@ You are standing in a passage that goes to the east and to the west.
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 188 ]
 The torch is burning brightly.
 
-You are standing  in an intersection of passages in the dungeon.  The  passages
-go to the north, south and east.
+You are standing  in an intersection of passages in the dungeon.  The  passages go to the north, south and east.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1541,9 +1292,7 @@ go to the north, south and east.
 [ DUNGEON PASSAGEWAY                                   Score: 50  Moves: 189 ]
 The torch is burning brightly.
 
-You are  in a narrow passage  in the dungeon  that goes to the north and to the
-south.   The walls have caved in and partially block the passage.   You have to
-crawl thru a narrow opening to get to the other side.
+You are  in a narrow passage  in the dungeon  that goes to the north and to the south.   The walls have caved in and partially block the passage.   You have to crawl thru a narrow opening to get to the other side.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1559,8 +1308,7 @@ You are in a passage in the dungeon that goes to the north and to the south.
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 191 ]
 The torch is burning brightly.
 
-You are in an intersection of the passages in the dungeon.   The passages go to
-the north, south, east and west.
+You are in an intersection of the passages in the dungeon.   The passages go to the north, south, east and west.
    There are some dungeon guards present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1633,8 +1381,7 @@ You are in a passage in the dungeon that goes to the north and to the south.
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 204 ]
 The torch is burning brightly.
 
-You are in an intersection of the passages in the dungeon.   The passages go to
-the north, south, east and west.
+You are in an intersection of the passages in the dungeon.   The passages go to the north, south, east and west.
    There are some dungeon guards present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1699,8 +1446,7 @@ The door is now unlocked.
 [ DUNGEON CELL                                        Score: 100  Moves: 216 ]
 The torch is burning brightly.
 
-You are standing in one of the many cells in the dungeon.  There are no windows
-in either the walls or in the door to the south.
+You are standing in one of the many cells in the dungeon.  There are no windows in either the walls or in the door to the south.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1709,8 +1455,7 @@ in either the walls or in the door to the south.
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 217 ]
 The torch is burning brightly.
 
-You are in an intersection of the passages in the dungeon.   The passages go to
-the north, south, east and west.
+You are in an intersection of the passages in the dungeon.   The passages go to the north, south, east and west.
    The dungeon guards are laying dead on the floor.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
@@ -1729,8 +1474,7 @@ You are in a passage in the dungeon that goes to the north and to the south.
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 219 ]
 The torch is burning brightly.
 
-You are in an intersection of the passages in the dungeon.   The passages go to
-the north, south, east and west.
+You are in an intersection of the passages in the dungeon.   The passages go to the north, south, east and west.
    There are some dungeon guards present.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
@@ -1840,25 +1584,21 @@ It is dark. You can't see anything.
 
 > u
 [ STAIRWAY LANDING                                    Score: 175  Moves: 240 ]
-You are standing on a landing between two flights of stairs,  one going down to
-the north and the other leading up to the south.
+You are standing on a landing between two flights of stairs,  one going down to the north and the other leading up to the south.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > u
 [ STAIRWAY                                            Score: 175  Moves: 241 ]
-You are standing  at the top of a stairway that goes down to the north.   There
-is a hallway leading to the east.
+You are standing  at the top of a stairway that goes down to the north.   There is a hallway leading to the east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > e
 [ GUARD ROOM                                          Score: 175  Moves: 242 ]
-You have entered one of the guard room of Nottingham Castle.   There are tables
-and chairs in the room and weapons and armor hanging on the walls.  There is a
-door in the east wall and a door in the west wall.
+You have entered one of the guard room of Nottingham Castle.   There are tables and chairs in the room and weapons and armor hanging on the walls.  There is a door in the east wall and a door in the west wall.
    The north castle wall guards are present.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
@@ -1866,18 +1606,14 @@ door in the east wall and a door in the west wall.
 
 > e
 [ ENTRANCE TO CASTLE PROPER                           Score: 175  Moves: 243 ]
-You are standing in the entrance to the royal halls of Nottingham Castle. There
-is a double set of stairs going up to the east and a guard room to the west.  A
-set of very large doors is to the north.
+You are standing in the entrance to the royal halls of Nottingham Castle. There is a double set of stairs going up to the east and a guard room to the west.  A set of very large doors is to the north.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > n
 [ CASTLE COURTYARD                                    Score: 175  Moves: 244 ]
-You are standing  in the south end of the inner courtyard of Nottingham Castle.
-The greater part of  the courtyard stretches out to the north.   There is a set
-of large double doors in the south wall of the courtyard near you.
+You are standing  in the south end of the inner courtyard of Nottingham Castle. The greater part of  the courtyard stretches out to the north.   There is a set of large double doors in the south wall of the courtyard near you.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1886,8 +1622,7 @@ of large double doors in the south wall of the courtyard near you.
 [ CASTLE COURTYARD                                    Score: 175  Moves: 245 ]
 The sun is creating a vivid sunrise as it rises in the east. The torches set in the stone walls of  the castle provide enough light  for you to see.
 
-You are standing in the middle of the inner courtyard of Nottingham Castle. The
-courtyard stretches out around you in all directions.
+You are standing in the middle of the inner courtyard of Nottingham Castle. The courtyard stretches out around you in all directions.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1896,8 +1631,7 @@ courtyard stretches out around you in all directions.
 [ CASTLE COURTYARD                                    Score: 175  Moves: 246 ]
 The sun is creating a vivid sunrise as it rises in the east. The torches set in the stone walls of  the castle provide enough light  for you to see.
 
-You are  standing in the  northwest corner of the inner courtyard of Nottingham
-Castle.  The courtyard stretches out to the south and east.
+You are  standing in the  northwest corner of the inner courtyard of Nottingham Castle.  The courtyard stretches out to the south and east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1906,18 +1640,14 @@ Castle.  The courtyard stretches out to the south and east.
 [ GUARD'S DAY ROOM                                    Score: 175  Moves: 247 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You have entered one of the guard rooms of Nottingham Castle.  There are tables
-in the room and weapons and armor hanging on the walls.   There are doorways to
-the south, west and east.
+You have entered one of the guard rooms of Nottingham Castle.  There are tables in the room and weapons and armor hanging on the walls.   There are doorways to the south, west and east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
 > e
 [ CASTLE GATE                                         Score: 175  Moves: 248 ]
-You  are standing  inside the gate to  Nottingham Castle.   The gate  is to the
-north and  the greater part of the  inner courtyard of the castle stretches out
-to the south.
+You  are standing  inside the gate to  Nottingham Castle.   The gate  is to the north and  the greater part of the  inner courtyard of the castle stretches out to the south.
    There are some castle gate guards present.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
@@ -1927,12 +1657,7 @@ to the south.
 [ EAST STREET                                         Score: 175  Moves: 249 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing in the middle of East Street outside the gate into  Nottingham
-Castle, which is to the south.  The castle gate is guarded by the Sheriff's men
-who are stopping and questioning everybody who tries to enter the Castle.  East
-Street continues to the north, and the town square is to the west.  Directly to
-the west is the stall where the tax collector collects the taxes imposed by the
-evil King John.  To the east is a doorway leading into a bakery.
+You are standing in the middle of East Street outside the gate into  Nottingham Castle, which is to the south.  The castle gate is guarded by the Sheriff's men who are stopping and questioning everybody who tries to enter the Castle.  East Street continues to the north, and the town square is to the west.  Directly to the west is the stall where the tax collector collects the taxes imposed by the evil King John.  To the east is a doorway leading into a bakery.
    The bodies of the dead tax guards are laying at your feet.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
@@ -1942,11 +1667,7 @@ evil King John.  To the east is a doorway leading into a bakery.
 [ STALL AREA                                          Score: 175  Moves: 250 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are in the  town square and it  stretches around you to the north and west.
-East Street  is to the east,  and Nottingham Castle  rises directly in front of
-you on the hill to the south.   This part of the  town square has an open stall
-set up on it  that the tax collector  uses to  shelter himself  from the fierce
-sun while he robs the people of their hard earned goods and coin.
+You are in the  town square and it  stretches around you to the north and west. East Street  is to the east,  and Nottingham Castle  rises directly in front of you on the hill to the south.   This part of the  town square has an open stall set up on it  that the tax collector  uses to  shelter himself  from the fierce sun while he robs the people of their hard earned goods and coin.
    The tax collector is laying dead at your feet.
       There is a bag. (in the tax collector)
    The Lady Marion is present.
@@ -1957,11 +1678,7 @@ sun while he robs the people of their hard earned goods and coin.
 [ ALLEY                                               Score: 175  Moves: 251 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are in the  town square and it  surrounds you in all directions,  except to
-the south where  Nottingham Castle  rises directly in  front of you on the hill
-to the south.   You are standing  in an alley that goes north and south between
-the armorer's  shop to the west,  and where the tax  collector has a  stall for
-collecting the evil King John's taxes to the east.
+You are in the  town square and it  surrounds you in all directions,  except to the south where  Nottingham Castle  rises directly in  front of you on the hill to the south.   You are standing  in an alley that goes north and south between the armorer's  shop to the west,  and where the tax  collector has a  stall for collecting the evil King John's taxes to the east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1970,10 +1687,7 @@ collecting the evil King John's taxes to the east.
 [ TOWN SQUARE                                         Score: 175  Moves: 252 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing in the town square and it surrounds you in all directions. You
-can see Nottingham Castle  rising directly  in front of you  on the hill to the
-southeast.   There is an armorer's shop to the north.   Inside you can see many
-weapons and suits of armor on display for sale to the public.
+You are standing in the town square and it surrounds you in all directions. You can see Nottingham Castle  rising directly  in front of you  on the hill to the southeast.   There is an armorer's shop to the north.   Inside you can see many weapons and suits of armor on display for sale to the public.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1982,13 +1696,7 @@ weapons and suits of armor on display for sale to the public.
 [ BACK ALLEY                                          Score: 175  Moves: 253 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are near the southwest corner of the town square.   West Street is a little
-distance to the west,  past the store operated by the  brewer and West Alley is
-the same  distance to  the south.   The town square  stretches to the north and
-east,  and you can see  Nottingham Castle  rising up on the  hill the the east.
-You are standing just south of a back alley that goes north  and south behind a
-row of  stands and stalls  used by local merchants  to sell their wares  to the
-public.
+You are near the southwest corner of the town square.   West Street is a little distance to the west,  past the store operated by the  brewer and West Alley is the same  distance to  the south.   The town square  stretches to the north and east,  and you can see  Nottingham Castle  rising up on the  hill the the east. You are standing just south of a back alley that goes north  and south behind a row of  stands and stalls  used by local merchants  to sell their wares  to the public.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -1997,11 +1705,7 @@ public.
 [ TOWN SQUARE                                         Score: 175  Moves: 254 ]
 You are enjoying the rays of the morning sun as it rises in the east.
 
-You are standing near the west end of the town square.   West Street  is to the
-west and the  town square surrounds  you in all other directions.   You can see
-Nottingham Castle  looming larger  on the hill  to the  southeast.   There is a
-butcher's  shop to the east where portions of deer,  boar and other animals are
-on display and available for sale to the public.
+You are standing near the west end of the town square.   West Street  is to the west and the  town square surrounds  you in all other directions.   You can see Nottingham Castle  looming larger  on the hill  to the  southeast.   There is a butcher's  shop to the east where portions of deer,  boar and other animals are on display and available for sale to the public.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2010,11 +1714,7 @@ on display and available for sale to the public.
 [ TOWN SQUARE                                         Score: 175  Moves: 255 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing near the southwest corner of the town square.   West Street is
-to the west and  West Alley is a little farther to the south.   The town square
-stretches to the north and east, and you can see Nottingham Castle rising up on
-the hill to  the east.   To the east there is a brewery where  the owner of the
-pub brews his own liquor.
+You are standing near the southwest corner of the town square.   West Street is to the west and  West Alley is a little farther to the south.   The town square stretches to the north and east, and you can see Nottingham Castle rising up on the hill to  the east.   To the east there is a brewery where  the owner of the pub brews his own liquor.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2027,10 +1727,7 @@ The sun casts its brilliant morning light all around you as it begins its climb 
 [ BREWER'S SHOP                                       Score: 175  Moves: 257 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-This is a brewer's stand set up  permanently on  this site by the owner  of the
-pub to brew his ales and malted beverages.   All the brews that are made on the
-site are in barrels for sale to the public.  The manager is behind the counter.
-There is a door and a window in the west wall.
+This is a brewer's stand set up  permanently on  this site by the owner  of the pub to brew his ales and malted beverages.   All the brews that are made on the site are in barrels for sale to the public.  The manager is behind the counter. There is a door and a window in the west wall.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2039,10 +1736,7 @@ There is a door and a window in the west wall.
 [ MOAT                                                Score: 175  Moves: 258 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You strain  to lift the  cistern  cover and  cannot move it by  yourself.   The brewery  manager  comes over  and  lends  you a hand  and you  finally move the cistern cover,  exposing the sewer  below.   You turn your  head to one side to take  a very deep breath, hold it  and lower  yourself into the hole  and allow the force of the flowing liquid to  pull you down the length of the sewer.  You wonder where the  sewer empties  out  when suddenly you are dumped through some bushes into some water.  You regain your feet and stand up.
 
-You are standing  chest-deep in the  muddy water of the  moat between  Sherwood
-Forest to the north  and the wall of  Nottingham town to the south.   The  moat
-continues to the east  and to the west.   You are standing directly  underneath
-the drawbridge that leads thru the north gate of Nottingham town.
+You are standing  chest-deep in the  muddy water of the  moat between  Sherwood Forest to the north  and the wall of  Nottingham town to the south.   The  moat continues to the east  and to the west.   You are standing directly  underneath the drawbridge that leads thru the north gate of Nottingham town.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2051,9 +1745,7 @@ the drawbridge that leads thru the north gate of Nottingham town.
 [ EDGE OF MOAT                                        Score: 175  Moves: 259 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-To the south is the  moat separating Nottingham town and  Sherwood Forest.   To
-the north  and east is more of Sherwood Forest.   To the west is the  only road
-leading to Nottingham town and Castle.
+To the south is the  moat separating Nottingham town and  Sherwood Forest.   To the north  and east is more of Sherwood Forest.   To the west is the  only road leading to Nottingham town and Castle.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2062,9 +1754,7 @@ leading to Nottingham town and Castle.
 [ SHERWOOD FOREST                                     Score: 175  Moves: 260 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-To the south and east is more of Sherwood Forest.  To the north and west is the
-only road leading to Nottingham  town and Castle.   You can hear  the sounds of
-rushing water from the east.
+To the south and east is more of Sherwood Forest.  To the north and west is the only road leading to Nottingham  town and Castle.   You can hear  the sounds of rushing water from the east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2073,11 +1763,7 @@ rushing water from the east.
 [ EAST-WEST ROAD                                      Score: 175  Moves: 261 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in the middle of the only road leading to  Nottingham town and
-Castle.  The road goes to the west and to the east.   To the north and south is
-more of  Sherwood Forest.   You can hear the sounds  of rushing water  from the
-east,  as well as a  large rock formation  sticking out  above the  tops of the
-trees to the northwest.
+You are standing in the middle of the only road leading to  Nottingham town and Castle.  The road goes to the west and to the east.   To the north and south is more of  Sherwood Forest.   You can hear the sounds  of rushing water  from the east,  as well as a  large rock formation  sticking out  above the  tops of the trees to the northwest.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2086,11 +1772,7 @@ trees to the northwest.
 [ SHERWOOD FOREST                                     Score: 175  Moves: 262 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in Sherwood Forest, with more of the forest surrounding you to
-the north, east and west, except to the northwest, where a large rock formation
-sticks  out above the  tops of the trees.   To the south is a  turn in the only
-road leading to Nottingham town and Castle.  You can hear the sounds of rushing
-water to the east.
+You are standing in Sherwood Forest, with more of the forest surrounding you to the north, east and west, except to the northwest, where a large rock formation sticks  out above the  tops of the trees.   To the south is a  turn in the only road leading to Nottingham town and Castle.  You can hear the sounds of rushing water to the east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2099,10 +1781,7 @@ water to the east.
 [ SHERWOOD FOREST                                     Score: 175  Moves: 263 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are standing in Sherwood Forest, with more of the forest surrounding you in
-every direction, except to the west and northwest, where a large rock formation
-sticks out above the  tops of the trees.   You can hear  the sounds  of rushing
-water coming from the east.
+You are standing in Sherwood Forest, with more of the forest surrounding you in every direction, except to the west and northwest, where a large rock formation sticks out above the  tops of the trees.   You can hear  the sounds  of rushing water coming from the east.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2111,9 +1790,7 @@ water coming from the east.
 [ ENTRANCE TO OUTLAW CAMP                             Score: 175  Moves: 264 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are squeezing  yourself thru the large cracks in the rocks to where you can
-see a large  patch of open ground to the north between all of the rocks,  and a
-small hidden tunnel leading to the west.
+You are squeezing  yourself thru the large cracks in the rocks to where you can see a large  patch of open ground to the north between all of the rocks,  and a small hidden tunnel leading to the west.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2122,10 +1799,7 @@ small hidden tunnel leading to the west.
 [ OPEN PATCH OF GROUND                                Score: 175  Moves: 265 ]
 The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 
-You are  standing in a large  open patch of ground between all the rocks.   The
-ground slopes down to an  entrance of a cave to the north, and there is another
-series of large cracks to the south that look like they might be big enough for
-you to squeeze thru.
+You are  standing in a large  open patch of ground between all the rocks.   The ground slopes down to an  entrance of a cave to the north, and there is another series of large cracks to the south that look like they might be big enough for you to squeeze thru.
    The Lady Marion is present.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
@@ -2147,12 +1821,7 @@ It is dark. You can't see anything.
 [ HALL OF FAME                                        Score: 300  Moves: 268 ]
 Time passes...
 
-This is the HALL OF FAME where all the outstanding gamers congregate after they
-successfully  complete the adventures created by ALTERED PERCEPTIONS.   Send in
-a hard copy of the last  several moves including this room and we will send you
-a copy of the HALL OF FAME with your  name on it,  as well as include a list of
-those  who have  made the  HALL OF FAME  at this  point in the  game in  future
-versions of ADVENTURES IN SHERWOOD!!
+This is the HALL OF FAME where all the outstanding gamers congregate after they successfully  complete the adventures created by ALTERED PERCEPTIONS.   Send in a hard copy of the last  several moves including this room and we will send you a copy of the HALL OF FAME with your  name on it,  as well as include a list of those  who have  made the  HALL OF FAME  at this  point in the  game in  future versions of ADVENTURES IN SHERWOOD!!
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 

@@ -108,13 +108,7 @@ Perhaps you'll check in with Deean before going over to see Lief...
 [Press any key...]
 
 [ Mim's Cabin                                             Score: 0  Moves: 0 ]
-The inside of your log cabin is a long and cylindrical hollow; the curved
-wood walls sport small tokens and keepsakes but nothing of any great value.
-A small card table made of a large 5 of diamonds and accompanied by a lone
-chair serves as a desk and dining table and a cupboard enchanted with a
-freshness spell is fastened to one wall with gluebark.
-The only exit from the cabin is through the front door to the east, this exit
-opens out into the village common.
+The inside of your log cabin is a long and cylindrical hollow; the curved wood walls sport small tokens and keepsakes but nothing of any great value. A small card table made of a large 5 of diamonds and accompanied by a lone chair serves as a desk and dining table and a cupboard enchanted with a freshness spell is fastened to one wall with gluebark. The only exit from the cabin is through the front door to the east, this exit opens out into the village common.
    Your stout walking staff is here. ( against the wall )
 
 > get staff
@@ -138,14 +132,7 @@ The Gap Village common is a very nice square of thick clover and grass that invi
 
 > e
 [ Lief's Cottage Cheese                                   Score: 1  Moves: 5 ]
-Although a great many years old, Lief's cottage cheese seems to be holding
-up very well. The cheese-rind walls are painted in bright greens and pinks
-and hung with long plank shelves, each shelf is crammed with dozens of small
-potted plants which Lief is taking care of.
-The cottage is devoid of all furniture save a tame bed-bug with green polka
-dot sheets and a tiny, wooden chair.
-The only exit out of the cottage cheese is to the west, into the Gap Village
-Common.
+Although a great many years old, Lief's cottage cheese seems to be holding up very well. The cheese-rind walls are painted in bright greens and pinks and hung with long plank shelves, each shelf is crammed with dozens of small potted plants which Lief is taking care of. The cottage is devoid of all furniture save a tame bed-bug with green polka dot sheets and a tiny, wooden chair. The only exit out of the cottage cheese is to the west, into the Gap Village Common.
    A wooden statue of Lief is standing here, posed as if in surprise.
 
 > drop all
@@ -163,13 +150,7 @@ The Gap Village common is a very nice square of thick clover and grass that invi
 
 > ne
 [ Deean's Home                                            Score: 4  Moves: 9 ]
-Deean's family lives within this charming spruce cabin; being made of spruce
-helps the home spruce itself up for visitors. A lovely 3-D tapestry depicting
-Xanthian homelife decorates the wall, Deean's mother's talent being the
-creation of such remarkable art, and various pieces of well-carved furniture
-decorate the room.
-As you enter, a small door-mouse hurriedly closes the door behind you and
-disappears into a magical hole in the wainscotting.
+Deean's family lives within this charming spruce cabin; being made of spruce helps the home spruce itself up for visitors. A lovely 3-D tapestry depicting Xanthian homelife decorates the wall, Deean's mother's talent being the creation of such remarkable art, and various pieces of well-carved furniture decorate the room. As you enter, a small door-mouse hurriedly closes the door behind you and disappears into a magical hole in the wainscotting.
    Deean is here.
 
 > show statue to deean
@@ -261,14 +242,7 @@ The Gap Village common is a very nice square of thick clover and grass that invi
 [ Lief's Cottage Cheese                                  Score: 4  Moves: 16 ]
 The duration of your conjuration has expired; your magic mirror vanishes into itself and is gone at once.
 
-Although a great many years old, Lief's cottage cheese seems to be holding
-up very well. The cheese-rind walls are painted in bright greens and pinks
-and hung with long plank shelves, each shelf is crammed with dozens of small
-potted plants which Lief is taking care of.
-The cottage is devoid of all furniture save a tame bed-bug with green polka
-dot sheets and a tiny, wooden chair.
-The only exit out of the cottage cheese is to the west, into the Gap Village
-Common.
+Although a great many years old, Lief's cottage cheese seems to be holding up very well. The cheese-rind walls are painted in bright greens and pinks and hung with long plank shelves, each shelf is crammed with dozens of small potted plants which Lief is taking care of. The cottage is devoid of all furniture save a tame bed-bug with green polka dot sheets and a tiny, wooden chair. The only exit out of the cottage cheese is to the west, into the Gap Village Common.
    Your stout walking staff is here.
    A loaf of Rye Breadfruit is here.
    Lief is here.
@@ -290,135 +264,72 @@ You pick up the walking staff.
 
 > w
 [ Gap Village Common                                     Score: 4  Moves: 20 ]
-The Gap Village common is a very nice square of thick clover and grass that
-invites the passerby to settle down for a short while and rest. A squat,
-grey speaker-stone sits in the middle of the common, surrounded by lush,
-multi-colored tulips; each tulip using its lips to pay lip-service to
-whatever speaker is using the stone.
-To the west of the common is the giant log that you have hollowed out and are
-using for a home, to the east lies the cottage cheese of Lief, the plant
-healer, Deean and her family own a small dwelling to the north-east, Pek,
-another gardener, owns a small shack to the south-west and jungle-paths
-stretch to the north (to North Village) and southward towards the Gap.
-There are other homes clustered around the small common but these Xanthians
-enjoy their privacy and do not welcome unwarranted intrusion.
+The Gap Village common is a very nice square of thick clover and grass that invites the passerby to settle down for a short while and rest. A squat, grey speaker-stone sits in the middle of the common, surrounded by lush, multi-colored tulips; each tulip using its lips to pay lip-service to whatever speaker is using the stone. To the west of the common is the giant log that you have hollowed out and are using for a home, to the east lies the cottage cheese of Lief, the plant healer, Deean and her family own a small dwelling to the north-east, Pek, another gardener, owns a small shack to the south-west and jungle-paths stretch to the north (to North Village) and southward towards the Gap. There are other homes clustered around the small common but these Xanthians enjoy their privacy and do not welcome unwarranted intrusion.
    Lief is here.
 
 > s
 [ The Southern Path                                      Score: 4  Moves: 21 ]
-This is the northern-most end of the Southern Path where it runs through the
-Gap Village; to the south, the small footpath winds its way through huge
-iron-wood trees and wide, drooping jungle palms (each waving it's five long
-fronds in greeting). This path has been enchanted for safe travel so it is
-wise not to stray far from it when journeying from one village to another as
-the wilds of Xanth can be quite hazardous to one's health.
+This is the northern-most end of the Southern Path where it runs through the Gap Village; to the south, the small footpath winds its way through huge iron-wood trees and wide, drooping jungle palms (each waving it's five long fronds in greeting). This path has been enchanted for safe travel so it is wise not to stray far from it when journeying from one village to another as the wilds of Xanth can be quite hazardous to one's health.
    Lief is here.
 
 > s
 [ Path Intersection                                      Score: 9  Moves: 22 ]
-The surrounding jungle thins out a bit here where several paths intersect
-each other. There is heavily trodden path that leads to the north, evidently
-the path back to the Gap Village, a small, over-grown path to the east that
-is almost hidden, a wide walkway heads generally southwards and a typical
-jungle footpath winds its way between several huge, drooping trees to the
-southwest.
+The surrounding jungle thins out a bit here where several paths intersect each other. There is heavily trodden path that leads to the north, evidently the path back to the Gap Village, a small, over-grown path to the east that is almost hidden, a wide walkway heads generally southwards and a typical jungle footpath winds its way between several huge, drooping trees to the southwest.
    Lief is here.
 
 > e
 [ Over-grown Path                                        Score: 9  Moves: 23 ]
-The Overgrown path is so choked with magical weeds and vegetation, that it is
-difficult to follow the path; at times it almost disappears. It cuts in an
-east-west direction and further to the west can be heard the faint sound of
-trickling water or of rushing air.
+The Overgrown path is so choked with magical weeds and vegetation, that it is difficult to follow the path; at times it almost disappears. It cuts in an east-west direction and further to the west can be heard the faint sound of trickling water or of rushing air.
    Lief is here.
 
 > e
 [ Overgrown Path                                         Score: 9  Moves: 24 ]
-This path goes from east to west through a tiny grove of healthy pine trees;
-to the east is the sound of loud, rushing water from beyond the pines.
-You consider picking some of the cones from the pine trees but as you have no
-Eyes from Scream birds, there is little point in gathering the things. (Eyes
-Scream in a pine cone is a favorite delicacy of yours)
+This path goes from east to west through a tiny grove of healthy pine trees; to the east is the sound of loud, rushing water from beyond the pines. You consider picking some of the cones from the pine trees but as you have no Eyes from Scream birds, there is little point in gathering the things. (Eyes Scream in a pine cone is a favorite delicacy of yours)
    Lief is here.
 
 > e
 [ Western River Bank                                     Score: 9  Moves: 25 ]
-You are standing along the western river bank of a particularly turbulent and
-fast-moving river. The bank you are on is made up of golden sands and
-littered with tiny aquatic creatures: Sand Dollars, Penny-Winkles and a
-couple Clams.
-Across the rushing waters is another sandy bank, and you can make out the
-continuation of the path to the east; although there is no bridge.
+You are standing along the western river bank of a particularly turbulent and fast-moving river. The bank you are on is made up of golden sands and littered with tiny aquatic creatures: Sand Dollars, Penny-Winkles and a couple Clams. Across the rushing waters is another sandy bank, and you can make out the continuation of the path to the east; although there is no bridge.
    Lief is here.
 
 > e
 [ Mid-River                                              Score: 9  Moves: 26 ]
-The river here is running very rapidly, it rushes from the north and seems to
-flow upwards a bit here where the path intersects from west to east,
-continuing its passage south. Apparently, there was once a bridge here as
-there are signs of destroyed moorings on the east and western shore; what
-has happened to the bridge is a mystery.
+The river here is running very rapidly, it rushes from the north and seems to flow upwards a bit here where the path intersects from west to east, continuing its passage south. Apparently, there was once a bridge here as there are signs of destroyed moorings on the east and western shore; what has happened to the bridge is a mystery.
    Lief is here.
 
 > n
 [ Mid-River                                              Score: 9  Moves: 27 ]
 All around is rushing water that tugs and pulls forcefully at your arms and legs, dragging you downstream as your feet desperately seek a toe-hold on the slick stream bed. It is almost impossible to make any progress and you continue to slide along stones enchanted with slip-spells, the fierce current pounding into you and pushing steadily towards the south.
 
-The river here is running very rapidly, it rushes from the north and seems to
-flow upwards a bit here where the path intersects from west to east,
-continuing its passage south. Apparently, there was once a bridge here as
-there are signs of destroyed moorings on the east and western shore; what
-has happened to the bridge is a mystery.
+The river here is running very rapidly, it rushes from the north and seems to flow upwards a bit here where the path intersects from west to east, continuing its passage south. Apparently, there was once a bridge here as there are signs of destroyed moorings on the east and western shore; what has happened to the bridge is a mystery.
    Lief is here.
 
 > e
 [ East Shore of River                                   Score: 14  Moves: 28 ]
-The path is small and difficult to follow, meandering through the jungle on
-an east-west course. To the west lies a rushing river, white foam and
-water smashing and splashing over the river rocks. To the east, the path picks
-up again and leads from the shore through a thick grove of blanket trees.
+The path is small and difficult to follow, meandering through the jungle on an east-west course. To the west lies a rushing river, white foam and water smashing and splashing over the river rocks. To the east, the path picks up again and leads from the shore through a thick grove of blanket trees.
    Lief is here.
 
 > e
 [ Lake Shore                                            Score: 14  Moves: 29 ]
-You are standing on the western shore of an enormous, fresh-water lake. Far
-off in the lake, you can see a few Sea-Monsters cavorting and playing, the
-waves from their rough-housing lapping right up onto the muddy shore. Just
-beyond the Sea-Monsters is a tiny island in the center of the lake.
-About one hundred feet to the north is a swampy area that seems to be
-reachable from here by walking along the lake shore, while the path from the
-west fades out into the lake.
-There is also a faint trail leading from here towards the west.
+You are standing on the western shore of an enormous, fresh-water lake. Far off in the lake, you can see a few Sea-Monsters cavorting and playing, the waves from their rough-housing lapping right up onto the muddy shore. Just beyond the Sea-Monsters is a tiny island in the center of the lake. About one hundred feet to the north is a swampy area that seems to be reachable from here by walking along the lake shore, while the path from the west fades out into the lake. There is also a faint trail leading from here towards the west.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > e
 [ Lake Path                                             Score: 14  Moves: 30 ]
-You are on a magic path that is built right into the surface of the lake.
-The water beneath your boots is springy and elastic, rather like the fruit
-from a Water-Balloon Tree, but it gives you a solid enough surface to walk
-on. You wonder what would happen if you poked the path with a sharp object,
-but you quickly dismiss that train of thought.
-The water-path travels in a direct line from east to west; to the west is the
-shore of the lake and a bit farther to the east is a small island.
+You are on a magic path that is built right into the surface of the lake. The water beneath your boots is springy and elastic, rather like the fruit from a Water-Balloon Tree, but it gives you a solid enough surface to walk on. You wonder what would happen if you poked the path with a sharp object, but you quickly dismiss that train of thought. The water-path travels in a direct line from east to west; to the west is the shore of the lake and a bit farther to the east is a small island.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > e
 [ Lake Path                                             Score: 14  Moves: 31 ]
-You are on a magic path that is built right into the surface of the lake, and
-although the lake is rippling and wavey, you have a firm footing beneath you.
-The watery path continues to the western shore of the lake and also leads up
-to an island immediately to the east.
+You are on a magic path that is built right into the surface of the lake, and although the lake is rippling and wavey, you have a firm footing beneath you. The watery path continues to the western shore of the lake and also leads up to an island immediately to the east.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > e
 [ Lake Island                                           Score: 21  Moves: 32 ]
-You are on a tiny island in the center of the lake. Although no more than a
-few yards wide, there is a large Tree-Stumper here that is surrounded by
-broken bones and bits of chewed cloth. Closer examination reveal the bones to
-be human ones.
+You are on a tiny island in the center of the lake. Although no more than a few yards wide, there is a large Tree-Stumper here that is surrounded by broken bones and bits of chewed cloth. Closer examination reveal the bones to be human ones.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
@@ -468,56 +379,30 @@ You have opened the flask.
 
 > w
 [ Lake Path                                             Score: 21  Moves: 37 ]
-You are on a magic path that is built right into the surface of the lake, and
-although the lake is rippling and wavey, you have a firm footing beneath you.
-The watery path continues to the western shore of the lake and also leads up
-to an island immediately to the east.
+You are on a magic path that is built right into the surface of the lake, and although the lake is rippling and wavey, you have a firm footing beneath you. The watery path continues to the western shore of the lake and also leads up to an island immediately to the east.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > w
 [ Lake Path                                             Score: 21  Moves: 38 ]
-You are on a magic path that is built right into the surface of the lake.
-The water beneath your boots is springy and elastic, rather like the fruit
-from a Water-Balloon Tree, but it gives you a solid enough surface to walk
-on. You wonder what would happen if you poked the path with a sharp object,
-but you quickly dismiss that train of thought.
-The water-path travels in a direct line from east to west; to the west is the
-shore of the lake and a bit farther to the east is a small island.
+You are on a magic path that is built right into the surface of the lake. The water beneath your boots is springy and elastic, rather like the fruit from a Water-Balloon Tree, but it gives you a solid enough surface to walk on. You wonder what would happen if you poked the path with a sharp object, but you quickly dismiss that train of thought. The water-path travels in a direct line from east to west; to the west is the shore of the lake and a bit farther to the east is a small island.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > w
 [ Lake Shore                                            Score: 21  Moves: 39 ]
-You are standing on the western shore of an enormous, fresh-water lake. Far
-off in the lake, you can see a few Sea-Monsters cavorting and playing, the
-waves from their rough-housing lapping right up onto the muddy shore. Just
-beyond the Sea-Monsters is a tiny island in the center of the lake.
-About one hundred feet to the north is a swampy area that seems to be
-reachable from here by walking along the lake shore, while the path from the
-west fades out into the lake.
-There is also a faint trail leading from here towards the west.
+You are standing on the western shore of an enormous, fresh-water lake. Far off in the lake, you can see a few Sea-Monsters cavorting and playing, the waves from their rough-housing lapping right up onto the muddy shore. Just beyond the Sea-Monsters is a tiny island in the center of the lake. About one hundred feet to the north is a swampy area that seems to be reachable from here by walking along the lake shore, while the path from the west fades out into the lake. There is also a faint trail leading from here towards the west.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > n
 [ Sandy Shoreline                                       Score: 21  Moves: 40 ]
-This is a thin wedge of sandy beach that skirts around the edge of the great
-lake. To the north is a swampy morass and to the south is more lake and
-jungle.
+This is a thin wedge of sandy beach that skirts around the edge of the great lake. To the north is a swampy morass and to the south is more lake and jungle.
    Lief is here.
 
 > n
 [ Swampy Morass                                         Score: 22  Moves: 41 ]
-This a thick, bubbling swamp choked with weeds and murky water. It is part of
-a great lake that lays to the east and runs off to form a river to the west.
-It is interesting how the river seems to form right off of the swamp but does
-nothing to stir up the cloudy water. Possibly this is the magic of swamp
-predators who prefer to have their water just the way it is.
-The current makes a swift creek that flows to the west while there is a thin
-shore of sand that skirts along the edge of the lake to the south.
-Growing on a small mound of swampy dirt is a stunted marsh mallow bush that
-is fighting to grow a crop here at the edge of the swamp.
+This a thick, bubbling swamp choked with weeds and murky water. It is part of a great lake that lays to the east and runs off to form a river to the west. It is interesting how the river seems to form right off of the swamp but does nothing to stir up the cloudy water. Possibly this is the magic of swamp predators who prefer to have their water just the way it is. The current makes a swift creek that flows to the west while there is a thin shore of sand that skirts along the edge of the lake to the south. Growing on a small mound of swampy dirt is a stunted marsh mallow bush that is fighting to grow a crop here at the edge of the swamp.
    Some marsh mallows are here. ( on the bush )
    Lief is here.
 
@@ -527,58 +412,37 @@ You pick up the marsh mallows.
 
 > s
 [ Sandy Shoreline                                       Score: 22  Moves: 43 ]
-This is a thin wedge of sandy beach that skirts around the edge of the great
-lake. To the north is a swampy morass and to the south is more lake and
-jungle.
+This is a thin wedge of sandy beach that skirts around the edge of the great lake. To the north is a swampy morass and to the south is more lake and jungle.
    Lief is here.
 
 > s
 [ Lake Shore                                            Score: 22  Moves: 44 ]
-You are standing on the western shore of an enormous, fresh-water lake. Far
-off in the lake, you can see a few Sea-Monsters cavorting and playing, the
-waves from their rough-housing lapping right up onto the muddy shore. Just
-beyond the Sea-Monsters is a tiny island in the center of the lake.
-About one hundred feet to the north is a swampy area that seems to be
-reachable from here by walking along the lake shore, while the path from the
-west fades out into the lake.
-There is also a faint trail leading from here towards the west.
+You are standing on the western shore of an enormous, fresh-water lake. Far off in the lake, you can see a few Sea-Monsters cavorting and playing, the waves from their rough-housing lapping right up onto the muddy shore. Just beyond the Sea-Monsters is a tiny island in the center of the lake. About one hundred feet to the north is a swampy area that seems to be reachable from here by walking along the lake shore, while the path from the west fades out into the lake. There is also a faint trail leading from here towards the west.
    Lief is here.
    Several enormous Sea Monsters are eyeing you hungrily from the water.
 
 > w
 [ East Shore of River                                   Score: 22  Moves: 45 ]
-The path is small and difficult to follow, meandering through the jungle on
-an east-west course. To the west lies a rushing river, white foam and
-water smashing and splashing over the river rocks. To the east, the path picks
-up again and leads from the shore through a thick grove of blanket trees.
+The path is small and difficult to follow, meandering through the jungle on an east-west course. To the west lies a rushing river, white foam and water smashing and splashing over the river rocks. To the east, the path picks up again and leads from the shore through a thick grove of blanket trees.
    Lief is here.
 
 > w
 [ Mid-River                                             Score: 22  Moves: 46 ]
-The river here is running very rapidly, it rushes from the north and seems to
-flow upwards a bit here where the path intersects from west to east,
-continuing its passage south. Apparently, there was once a bridge here as
-there are signs of destroyed moorings on the east and western shore; what
-has happened to the bridge is a mystery.
+The river here is running very rapidly, it rushes from the north and seems to flow upwards a bit here where the path intersects from west to east, continuing its passage south. Apparently, there was once a bridge here as there are signs of destroyed moorings on the east and western shore; what has happened to the bridge is a mystery.
    Lief is here.
 
 > s
 [ Mid-River                                             Score: 22  Moves: 47 ]
 All around is rushing water that tugs and pulls forcefully at your arms and legs, dragging you downstream as your feet desperately seek a toe-hold on the slick stream bed. It is almost impossible to make any progress and you continue to slide along stones enchanted with slip-spells, the fierce current pounding into you and pushing steadily towards the south.
 
-The river continues to flow rapidly from north to south with no way of
-gaining access to the shore. To the south, over the sound of the pounding
-current is a strange sound that resembles a whistling almost.
+The river continues to flow rapidly from north to south with no way of gaining access to the shore. To the south, over the sound of the pounding current is a strange sound that resembles a whistling almost.
    Lief is here.
 
 > e
 [ River Grotto                                          Score: 27  Moves: 48 ]
 All around is rushing water that tugs and pulls forcefully at your arms and legs, dragging you downstream as your feet desperately seek a toe-hold on the slick stream bed. It is almost impossible to make any progress and you continue to slide along stones enchanted with slip-spells, the fierce current pounding into you and pushing steadily towards the south.
 
-This tiny, nestled grotto in the side of the river canyon is a cave that has
-been churned and carved out of the side of the wall by the river over many
-centuries. Broken pieces of driftwood drift lazily in the air and various
-pieces of river garbage are washed up into this tiny shelter.
+This tiny, nestled grotto in the side of the river canyon is a cave that has been churned and carved out of the side of the wall by the river over many centuries. Broken pieces of driftwood drift lazily in the air and various pieces of river garbage are washed up into this tiny shelter.
    A small Fire-Fly is sitting here. ( keeping dry ) (Providing light)
    Lief is here.
 
@@ -588,52 +452,36 @@ You pick up the fire fly.
 
 > w
 [ Lower River                                           Score: 27  Moves: 50 ]
-The bank of the shore levels out with the river here and forms a small beach
-on the west and has dug out a sandy grotto along the canyon wall to the east.
-The current is nearly inescapable and roars along from the north to the south,
-from which a terrible pounding sound is heard.
+The bank of the shore levels out with the river here and forms a small beach on the west and has dug out a sandy grotto along the canyon wall to the east. The current is nearly inescapable and roars along from the north to the south, from which a terrible pounding sound is heard.
    Lief is here.
 
 > n
 [ Lower River                                           Score: 27  Moves: 51 ]
 All around is rushing water that tugs and pulls forcefully at your arms and legs, dragging you downstream as your feet desperately seek a toe-hold on the slick stream bed. It is almost impossible to make any progress and you continue to slide along stones enchanted with slip-spells, the fierce current pounding into you and pushing steadily towards the south.
 
-The bank of the shore levels out with the river here and forms a small beach
-on the west and has dug out a sandy grotto along the canyon wall to the east.
-The current is nearly inescapable and roars along from the north to the south,
-from which a terrible pounding sound is heard.
+The bank of the shore levels out with the river here and forms a small beach on the west and has dug out a sandy grotto along the canyon wall to the east. The current is nearly inescapable and roars along from the north to the south, from which a terrible pounding sound is heard.
    Lief is here.
 
 > w
 [ Rocky Shore                                           Score: 27  Moves: 52 ]
-You are standing on the rocky shore of a river that lies to the east. The
-waters are churning by rapidly, to the west is a thin path leading into the
-jungle.
+You are standing on the rocky shore of a river that lies to the east. The waters are churning by rapidly, to the west is a thin path leading into the jungle.
    Lief is here.
 
 > w
 [ Path to river                                         Score: 27  Moves: 53 ]
-You are on a small foot-path that leads to a swiftly flowing river to the east
-and a rocky glade to the south.
+You are on a small foot-path that leads to a swiftly flowing river to the east and a rocky glade to the south.
    Lief is here.
 
 > s
 [ Rocky Glade                                           Score: 27  Moves: 54 ]
-Evidently this is a natural rock garden growing along the edges of the path;
-to the southeast is a thick clump of trees, to the north winds a thin path and
-northwest the path continues towards a huge Needler Cactus.
-The rocks in the rock-garden seem to be wild rocks grown from seed, mostly of
-the hard-rock variety, although you spot a few of the softer type as well.
-Fortunately, there do not appear to be any of the dangerous acid-rocks growing
-here.
+Evidently this is a natural rock garden growing along the edges of the path; to the southeast is a thick clump of trees, to the north winds a thin path and northwest the path continues towards a huge Needler Cactus. The rocks in the rock-garden seem to be wild rocks grown from seed, mostly of the hard-rock variety, although you spot a few of the softer type as well. Fortunately, there do not appear to be any of the dangerous acid-rocks growing here.
    Lief is here.
 
 > se
 [ Glue-Bark Grove                                       Score: 30  Moves: 55 ]
 As soon as you enter this grove, you spot a smiling face peering out at you from behind one of the wider Glue-Bark trees. You see a thin female shape partially concealed behind the tacky bark of the tree, quickly the girl vanishes into the tree and then appears to step right out of a closer tree; obviously some sort of forest Nymph of some kind. Interactions with a forest Nymph, especially this sort, could get sticky.
 
-You are in a small grove of Glue-Bark trees. There is various shrubbery and
-assorted undergrowth cropped around the magical path.
+You are in a small grove of Glue-Bark trees. There is various shrubbery and assorted undergrowth cropped around the magical path.
    A thick, sticky piece of glue-bark is here. ( attached to tree )
    Lief is here.
    An attractive forest Nymph is cavorting here.
@@ -661,80 +509,39 @@ She reaches deep into the trunk of the tree and produces a handful of small red 
 
 > nw
 [ Rocky Glade                                           Score: 30  Moves: 58 ]
-Evidently this is a natural rock garden growing along the edges of the path;
-to the southeast is a thick clump of trees, to the north winds a thin path and
-northwest the path continues towards a huge Needler Cactus.
-The rocks in the rock-garden seem to be wild rocks grown from seed, mostly of
-the hard-rock variety, although you spot a few of the softer type as well.
-Fortunately, there do not appear to be any of the dangerous acid-rocks growing
-here.
+Evidently this is a natural rock garden growing along the edges of the path; to the southeast is a thick clump of trees, to the north winds a thin path and northwest the path continues towards a huge Needler Cactus. The rocks in the rock-garden seem to be wild rocks grown from seed, mostly of the hard-rock variety, although you spot a few of the softer type as well. Fortunately, there do not appear to be any of the dangerous acid-rocks growing here.
    Lief is here.
 
 > nw
 [ Needle Cactus Path                                    Score: 30  Moves: 59 ]
-This is a major junction of several paths: to the northwest, a path leads to
-the Gap Village, to the southwest you can see a peaceful grove of healthy
-pine and Fur trees, and to the southeast you can see a well-worn path that
-skirts between some broken stones.
-However, It is dangerous to go any further because there is an enormous
-Needler Cactus partially blocking the path. This ornery creature is one of the
-most dangerous types of plants in all of Xanth as a volley of its needles can
-be extremely painful and even fatal.
-Deean was supposed to come down here and turn this creature to wood in order
-to re-open this path to the villagers but the sheer size and bad temper of
-this particular Needler Cactus has prevented her from being successful.
-As you approach, the cactus quivers its spines menacingly.
+This is a major junction of several paths: to the northwest, a path leads to the Gap Village, to the southwest you can see a peaceful grove of healthy pine and Fur trees, and to the southeast you can see a well-worn path that skirts between some broken stones. However, It is dangerous to go any further because there is an enormous Needler Cactus partially blocking the path. This ornery creature is one of the most dangerous types of plants in all of Xanth as a volley of its needles can be extremely painful and even fatal. Deean was supposed to come down here and turn this creature to wood in order to re-open this path to the villagers but the sheer size and bad temper of this particular Needler Cactus has prevented her from being successful. As you approach, the cactus quivers its spines menacingly.
    Lief is here.
 
 > nw
 [ Wide Path                                             Score: 30  Moves: 60 ]
-The wide path from Gap Village forks to the southeast and southwest here; also
-continuing its way to the northwest, past a jumble of broken stones.
-The path to the southwest appears to travel through a dense copse of Fur Trees
-and pines while the path to the southeast is crowded on one side by an
-enormous Needler Cactus; a very vicious creature!
+The wide path from Gap Village forks to the southeast and southwest here; also continuing its way to the northwest, past a jumble of broken stones. The path to the southwest appears to travel through a dense copse of Fur Trees and pines while the path to the southeast is crowded on one side by an enormous Needler Cactus; a very vicious creature!
    Lief is here.
 
 > nw
 [ Wide Path                                             Score: 30  Moves: 61 ]
-The path here is wide and well-travelled. However, often the most attractive
-path is the most dangerous; some of the residents of the Xanthian jungle
-use magic to lure in prey and often that magic takes the form of an attractive
-path or a refreshing spring.
-The path is wide enough for two Centaurs to gallop flank-by-flank and goes
-north towards the Gap Village and southeast towards the Gap.
+The path here is wide and well-travelled. However, often the most attractive path is the most dangerous; some of the residents of the Xanthian jungle use magic to lure in prey and often that magic takes the form of an attractive path or a refreshing spring. The path is wide enough for two Centaurs to gallop flank-by-flank and goes north towards the Gap Village and southeast towards the Gap.
    Lief is here.
 
 > n
 [ Path Intersection                                     Score: 30  Moves: 62 ]
-The surrounding jungle thins out a bit here where several paths intersect
-each other. There is heavily trodden path that leads to the north, evidently
-the path back to the Gap Village, a small, over-grown path to the east that
-is almost hidden, a wide walkway heads generally southwards and a typical
-jungle footpath winds its way between several huge, drooping trees to the
-southwest.
+The surrounding jungle thins out a bit here where several paths intersect each other. There is heavily trodden path that leads to the north, evidently the path back to the Gap Village, a small, over-grown path to the east that is almost hidden, a wide walkway heads generally southwards and a typical jungle footpath winds its way between several huge, drooping trees to the southwest.
    Lief is here.
 
 > sw
 [ Narrow Path                                           Score: 30  Moves: 63 ]
-This is a narrow hiking path that threads its way between the mammoth trunks
-of several enormous trees. The path is littered with tiny bone fragments and
-what appear to be sweepings: sticks, pebbles, dead leaves, etc. The path
-leads from southwest to northeast although it seems that the southwest part
-of the path is nearly choked with dangling branches that sway and quiver in
-the wind.
-Through the southwest branches a dim, bluish glittering is visible.
+This is a narrow hiking path that threads its way between the mammoth trunks of several enormous trees. The path is littered with tiny bone fragments and what appear to be sweepings: sticks, pebbles, dead leaves, etc. The path leads from southwest to northeast although it seems that the southwest part of the path is nearly choked with dangling branches that sway and quiver in the wind. Through the southwest branches a dim, bluish glittering is visible.
    Lief is here.
 
 > sw
 [ Tangler Grove                                         Score: 35  Moves: 64 ]
 As you push through the last few vines and dangling branches, you see what has been causing the glittering. It is a Will O' Wisp, a parasitic creature that feeds off of the pain and death of living creatures and its sparkling surface is indication that it is doing quite well in this locale. As you are deciding whether or not to backtrack or skirt around this menace, the long drooping branches and vines all about you suddenly quiver and snake into action; you are amidst a grove of Tangler-Trees! The Tangler-Trees begin to grope and reach for you, attempting to get hold of you in order to thrust you into their vicious trunk-maw.
 
-This is a large grove filled with the skeletal remains of many Xanth
-creatures. Goblin skulls, a centaur skeleton, and many human remains as well
-are scattered about the bare ground. A glittering Will O' Wisp hovers
-evily in the relative center of the grove, just above a small sinkhole.
-The grove is completely encircled with large Tangler-Trees.
+This is a large grove filled with the skeletal remains of many Xanth creatures. Goblin skulls, a centaur skeleton, and many human remains as well are scattered about the bare ground. A glittering Will O' Wisp hovers evily in the relative center of the grove, just above a small sinkhole. The grove is completely encircled with large Tangler-Trees.
    A piece of broken stone is laying here.
    Lief is here.
 
@@ -744,15 +551,7 @@ You pick up the broken stone.
 
 > d
 [ Upper Sinkhole                                        Score: 35  Moves: 66 ]
-You are in the upper chamber of an underground sinkhole complex; immediately
-above you is a flood of light from the surface of Xanth and you can feel warm
-jungle air flowing down into the crevice where you are crouching.
-Although roots and vines are obscuring your view out of the hole, the Will O'
-is glimmering and shining down into the crack, scintillating like a gem.
-On all sides of you, rich earth is mixed heavily with broken stone, with the
-occasional root and creeper-vine poking out into the chamber.
-Below you, the crevice in the rock breaks a bit wider and slides down a rather
-steep rock face, further into the bowels of Xanth.
+You are in the upper chamber of an underground sinkhole complex; immediately above you is a flood of light from the surface of Xanth and you can feel warm jungle air flowing down into the crevice where you are crouching. Although roots and vines are obscuring your view out of the hole, the Will O' is glimmering and shining down into the crack, scintillating like a gem. On all sides of you, rich earth is mixed heavily with broken stone, with the occasional root and creeper-vine poking out into the chamber. Below you, the crevice in the rock breaks a bit wider and slides down a rather steep rock face, further into the bowels of Xanth.
    A wiry length of creeper-root is here. ( poking out the wall )
    Lief is here.
 
@@ -768,46 +567,26 @@ You pick up the creeper root.
 [ Broken Stone Face                                     Score: 35  Moves: 69 ]
 Carefully, you brace yourself against the sheer rock face and attempt to slide down feet-first. Small pebbles grind under your boots and you slip down along the wall; some of the tiny rocks magically transport out of your way, but at last you have come to rest at the bottom of the stone crevice.
 
-You are in a cool, underground crevice. Far above you is a split in the
-surface of the ground that is letting light flow down through a matrix of
-roots and floor-vines.
-All about the floor is a litter of tiny splinters of bone and particles of
-dirt and vegetation.
-A broken face of stone forms a steep wall upwards but looks very difficult to
-climb due to the smoothness of the rock and the lack of handholds.
-The only obvious exit that you can see is through a large fracture in the
-rock that leads southeast.
+You are in a cool, underground crevice. Far above you is a split in the surface of the ground that is letting light flow down through a matrix of roots and floor-vines. All about the floor is a litter of tiny splinters of bone and particles of dirt and vegetation. A broken face of stone forms a steep wall upwards but looks very difficult to climb due to the smoothness of the rock and the lack of handholds. The only obvious exit that you can see is through a large fracture in the rock that leads southeast.
    Lief is here.
 
 > se
 [ Small Tunnel                                          Score: 37  Moves: 70 ]
-This is a small underground pathway created by some sort of tunneling
-creature; the whole of the tunnel is no more than four feet high and you
-are forced to crouch down lest you smack your head again a chunk of stone
-protruding from the roughly carved ceiling.
-Your surroundings are dimly lit by magical fungi that grow in these lightless
-conditions and illuminate the sides of the hole faintly; a fissure in the rock
-leads to the northwest and the tunnel itself seems to widen out somewhat and
-travel eastwards.
-   A small patch of glowing fungus is here. ( on the rock wall ) (Providing
-light)
+This is a small underground pathway created by some sort of tunneling creature; the whole of the tunnel is no more than four feet high and you are forced to crouch down lest you smack your head again a chunk of stone protruding from the roughly carved ceiling. Your surroundings are dimly lit by magical fungi that grow in these lightless conditions and illuminate the sides of the hole faintly; a fissure in the rock leads to the northwest and the tunnel itself seems to widen out somewhat and travel eastwards.
+A small patch of glowing fungus is here. ( on the rock wall ) (Providing light)
+
    Lief is here.
 
 > e
 [ Narrow Tunnel                                         Score: 37  Moves: 71 ]
-You are in a cramped and rubble-choked tunnel that twists from east to west;
-the walls have obviously been chiseled out with tools in an attempt to find
-gems and other underground-treasures. Splinters of rock and gravel make up
-most of the tunnel floor.
+You are in a cramped and rubble-choked tunnel that twists from east to west; the walls have obviously been chiseled out with tools in an attempt to find gems and other underground-treasures. Splinters of rock and gravel make up most of the tunnel floor.
    Lief is here.
 
 > e
 [ Narrow Tunnel                                         Score: 37  Moves: 72 ]
 In response to the dark and dismal caverns, the little Fire-Fly that you have rescued from the river-grotto rubs his wings together and sparks up a very nice little fire; giving off a good deal of light.
 
-This is a tunnel that winds from west to the southeast. A faint breeze of
-fresh air is blowing from the west and the noise of gutteral voices and
-grinding stone is coming from the southeast.
+This is a tunnel that winds from west to the southeast. A faint breeze of fresh air is blowing from the west and the noise of gutteral voices and grinding stone is coming from the southeast.
    Lief is here.
 
 > se
@@ -828,11 +607,7 @@ less-than-ideal option.
 "Well, quit yer gawkin' boys, let's take 'em back fer dinner. Yer it!"
 The Goblins begin to advance on you slowly.
 
-The air of this malodorous chamber is heavy with goblin sweat and rock dust;
-large, fist-sized holes have been drilled and chopped into and out of the
-rock walls in this tiny chamber. Over a small stone ledge is the mouth of a
-narrow tunnel leading to the northwest and two crawl spaces lead to the south
-and southwest, presumably to other branches of the mine.
+The air of this malodorous chamber is heavy with goblin sweat and rock dust; large, fist-sized holes have been drilled and chopped into and out of the rock walls in this tiny chamber. Over a small stone ledge is the mouth of a narrow tunnel leading to the northwest and two crawl spaces lead to the south and southwest, presumably to other branches of the mine.
    Lief is here.
    A host of about a dozen Goblin Miners is here.
 
@@ -866,25 +641,12 @@ make your exit before it does.
 
 > s
 [ Goblin Mines                                          Score: 40  Moves: 77 ]
-There is a small pool in this crude cave and the water within the pool
-glimmers and sparkles in the light of the Fire-Fly's flame. Surrounding the
-pool is a ring of broken rock fragments and dusty gravel.
-Several small Goblin-sized tunnels lead out of this room, one leads to the
-north where the sounds of muttering Goblins can be heard, one leads to the
-northwest and a well-worn tunnel twists to the west.
+There is a small pool in this crude cave and the water within the pool glimmers and sparkles in the light of the Fire-Fly's flame. Surrounding the pool is a ring of broken rock fragments and dusty gravel. Several small Goblin-sized tunnels lead out of this room, one leads to the north where the sounds of muttering Goblins can be heard, one leads to the northwest and a well-worn tunnel twists to the west.
    Lief is here.
 
 > w
 [ Goblin Cave                                           Score: 45  Moves: 78 ]
-The cave is a junction in the Goblin mines; a ladder carved into a thick
-stalactite leads upwards through a hole in the cave roof and a well-worn
-tunnel branches off to the east.
-The only furnishing in this hollow is a large, flat slab of stone placed in
-the center of the cave.
-There are loud, gravely voices coming from the upper chamber; the sound of
-flapping, leathery feet and of angry shouts and curses as well.
-To the east, there is a sound of dripping water and of distant Goblins
-striking stone against stone.
+The cave is a junction in the Goblin mines; a ladder carved into a thick stalactite leads upwards through a hole in the cave roof and a well-worn tunnel branches off to the east. The only furnishing in this hollow is a large, flat slab of stone placed in the center of the cave. There are loud, gravely voices coming from the upper chamber; the sound of flapping, leathery feet and of angry shouts and curses as well. To the east, there is a sound of dripping water and of distant Goblins striking stone against stone.
    Lief is here.
 
 > push slab
@@ -893,25 +655,12 @@ The duration of your conjuration has expired; your magic mirror vanishes into it
 
 > d
 [ Downward Shaft                                        Score: 45  Moves: 80 ]
-This passage is more of a shaft than a tunnel; it angles steeply downward
-towards a golden brightness and ascends into darkness.
-Enough light filters in from the bottom of the shaft to illuminate the
-passage.
+This passage is more of a shaft than a tunnel; it angles steeply downward towards a golden brightness and ascends into darkness. Enough light filters in from the bottom of the shaft to illuminate the passage.
    Lief is here.
 
 > d
 [ Gap Cave                                              Score: 50  Moves: 81 ]
-You are in a wide cave that has naturally formed in the north side of the Gap.
-Beyond a few heavy stalagmites, to the rear of the cave, is a small tunnel
-that angles upwards into the stone ceiling while to the rest of the cave is
-exposed to the wide open space of the Gap.
-Across the Gap, sunlight is shining down against the far wall and projecting
-a bright, golden glow across the chasm. There is absolute silence in the Gap
-as small clouds drift through the massive canyon and to the east you can make
-out a terrific waterfall that plummets over the edge of the jungle and tumbles
-deep down into the Gap.
-Below you is the narrow wedge-like floor of the Gap, but the drop is almost
-forty feet down and very steep.
+You are in a wide cave that has naturally formed in the north side of the Gap. Beyond a few heavy stalagmites, to the rear of the cave, is a small tunnel that angles upwards into the stone ceiling while to the rest of the cave is exposed to the wide open space of the Gap. Across the Gap, sunlight is shining down against the far wall and projecting a bright, golden glow across the chasm. There is absolute silence in the Gap as small clouds drift through the massive canyon and to the east you can make out a terrific waterfall that plummets over the edge of the jungle and tumbles deep down into the Gap. Below you is the narrow wedge-like floor of the Gap, but the drop is almost forty feet down and very steep.
    Lief is here.
 
 > tie root to stalagmite
@@ -920,13 +669,7 @@ You take the length of creeper-root that you have been carrying around and faste
 
 > d
 [ Gap Floor                                             Score: 50  Moves: 83 ]
-This is the floor of the Gap chasm. You are standing against the north wall;
-a wall made up of sheer stone that rises hundreds of feet; there is a small
-cave dug into the side of the northern wall. The Gap runs in an east-west
-direction as far as the eye can see, while to the south there lies another
-great wall of featureless rock.
-There seems to be a cloud of vapor forming off to the east, as well as a deep
-rumbling sound that fills the chasm.
+This is the floor of the Gap chasm. You are standing against the north wall; a wall made up of sheer stone that rises hundreds of feet; there is a small cave dug into the side of the northern wall. The Gap runs in an east-west direction as far as the eye can see, while to the south there lies another great wall of featureless rock. There seems to be a cloud of vapor forming off to the east, as well as a deep rumbling sound that fills the chasm.
    Lief is here.
 
 > drink flask
@@ -944,45 +687,28 @@ Ah, that did the trick! Your hunger is abated quite rapidly and you feel fit to 
 
 > e
 [ Gap Chasm Floor                                       Score: 50  Moves: 87 ]
-You are against the northern wall of the Gap; to the west, southwest, south
-and southeast are more barren areas of stone and rock but to your immediate
-east is the bottom of a spectacular waterfall that plummets down the entire
-wall of the Gap.
-You can't help but marvel at the magic talent the water has to form into
-vapor and rise to ceaselessly replenish the water at the top; sometimes the
-most amazing talents belong to the inanimate.
+You are against the northern wall of the Gap; to the west, southwest, south and southeast are more barren areas of stone and rock but to your immediate east is the bottom of a spectacular waterfall that plummets down the entire wall of the Gap. You can't help but marvel at the magic talent the water has to form into vapor and rise to ceaselessly replenish the water at the top; sometimes the most amazing talents belong to the inanimate.
    Lief is here, at least you think he is anyway.
 
 > e
 [ Bottom of Falls                                       Score: 50  Moves: 88 ]
 Without warning, you flicker back into solid visibility.
 
-You are at the mouth a great underground river, fed by the tremendous falls
-from above. The sound is deafening here and even the stones look pained as
-they suffer under a barrage of falling water. You take great care not to get
-too close to the smashing of the falls as you would be blasted into pulp by
-the hammering waves of water.
-You are able to go to the east, west, south, southeast and southwest.
+You are at the mouth a great underground river, fed by the tremendous falls from above. The sound is deafening here and even the stones look pained as they suffer under a barrage of falling water. You take great care not to get too close to the smashing of the falls as you would be blasted into pulp by the hammering waves of water. You are able to go to the east, west, south, southeast and southwest.
    Lief is here, at least you think he is anyway.
 
 > se
 [ Bottom of Gap                                         Score: 50  Moves: 89 ]
 Far off in the distance, you can just make out an unusual disturbance along the floor of the Gap from the east. Something seems to be rapidly moving in your direction; and that something seems to be moving at a very rapid pace. Lief is visible once again!
 
-To the north is the northern wall of the Gap, west and east bring you along
-the base of the southern wall, although you can make out a stony ledge poking
-out of the rock laying to the east.
-The falls are to your northwest and the Gap closes up to the northeast.
+To the north is the northern wall of the Gap, west and east bring you along the base of the southern wall, although you can make out a stony ledge poking out of the rock laying to the east. The falls are to your northwest and the Gap closes up to the northeast.
    Lief is here.
 
 > e
 [ Rocky Gap Ledge                                       Score: 51  Moves: 90 ]
 The distant ground disturbance seems to be rapidly closing on you now. Clouds of dust are being thrown up from the dry bottom of the Gap as the 'thing' charges down the gorge from the east. You take a moment to survey the approaching phenomenon and suddenly the danger becomes apparent; it is the Gap Dragon and it is chugging along at a terrific rate. The dusty floor of the Gap is whipped up into small dust-devils with the Dragon's approach and the combination of fear and devilish dust makes you swallow hard. The Gap Dragon is a horrifying predator of great skill and cunning, a Dragon that has ruled this slice of Xanth for many years undaunted. You try to imagine how on Xanth you could've forgotten about a beast like the Gap Dragon until you remember the rumor of the forget spell that supposedly lingers over parts of the Gap. Regardless of your recollections, the Gap Dragon is running you down; steam firing from his steel-plated nostrils as he 'whomps' rapidly forward.
 
-Like immense stairs, these flat, broken stones are piled up here from a
-avalanche long ago. The rocky ledge leads up to what appears to be a small
-cave in the southern wall of the Gap and stony trails lead down to the west,
-northwest and north.
+Like immense stairs, these flat, broken stones are piled up here from a avalanche long ago. The rocky ledge leads up to what appears to be a small cave in the southern wall of the Gap and stony trails lead down to the west, northwest and north.
    Lief is here.
    The Gap Dragon is bearing down upon you!
 
@@ -990,20 +716,12 @@ northwest and north.
 [ Cave Mouth                                            Score: 54  Moves: 91 ]
 With the menacing Gap Dragon hot on your heels, you manage to fling yourself high enough to avoid his snapping and gnashing jaws. Hot steam soaks your boots as you pull your body up and out of the Gap. From below, you hear the Gap Dragon sigh angrily as he lowers his snakey body into a small rock crevice, hoping that you change your mind and come back down.
 
-Not particularly large or high, this cave seems to be inaccessible to the
-snake-like body of Gap Dragon.
-Down below the cave is a rocky ledge that drops into the Gap and to the south
-is a man-sized fissure in the wall.
+Not particularly large or high, this cave seems to be inaccessible to the snake-like body of Gap Dragon. Down below the cave is a rocky ledge that drops into the Gap and to the south is a man-sized fissure in the wall.
    Lief is here.
 
 > s
 [ Fissure                                               Score: 54  Moves: 92 ]
-In this cramped fracture in the side of the cave is a shaft that seems to
-tunnel almost straight up through the rock in a perfect hole. The shaft is
-about three feet wide and is bored smoothly through the solid rock, almost
-as if a tremendous Wiggle-Worm has shot through this rock earlier.
-To the north of the fissure is a brightly lit cave that opens out into the
-Gap.
+In this cramped fracture in the side of the cave is a shaft that seems to tunnel almost straight up through the rock in a perfect hole. The shaft is about three feet wide and is bored smoothly through the solid rock, almost as if a tremendous Wiggle-Worm has shot through this rock earlier. To the north of the fissure is a brightly lit cave that opens out into the Gap.
    Lief is here.
 
 > touch bark
@@ -1014,46 +732,32 @@ Touching the glue-bark, a thin, transparent fluid oozes out onto your hands and 
 [ Shaft                                                 Score: 64  Moves: 94 ]
 With Lief below you and giving you a boost, you reach up and attempt to grab the bottom edge of the shaft. With your hands smeared with Glue from the glue bark, you have no problem getting a solid grasp of the shaft walls, your hands stick to the smooth rock like those of a spider. Lief has glued himself as well and scuttles up into the shaft behind you.
 
-The hollow tube of the shaft is difficult to climb; the rock is worn smooth
-from some mysterious magic and no handholds exist. The shaft continues up at
-a sharp angle and drops down into a rocky crag below.
+The hollow tube of the shaft is difficult to climb; the rock is worn smooth from some mysterious magic and no handholds exist. The shaft continues up at a sharp angle and drops down into a rocky crag below.
    Lief is here.
 
 > u
 [ Top of Shaft                                          Score: 64  Moves: 95 ]
-This is the top part of a long shaft that is drilled deep into the rock. Just
-above you is the sunny surface of Xanth and down below, the shaft drops into
-darkness.
+This is the top part of a long shaft that is drilled deep into the rock. Just above you is the sunny surface of Xanth and down below, the shaft drops into darkness.
    Lief is here.
 
 > u
 [ Grassy Cliff                                          Score: 64  Moves: 96 ]
-This is a grassy area on the southern ledge of the Gap Chasm. You have an
-awe-inspiring view of the whole Gap as it is spread before you; far across the
-Gap you watch the cascading falls of a river as it plummets into the gorge.
-At your feet is a three foot wide shaft that seems to tunnel straight down
-into the earth and the rock below it.
+This is a grassy area on the southern ledge of the Gap Chasm. You have an awe-inspiring view of the whole Gap as it is spread before you; far across the Gap you watch the cascading falls of a river as it plummets into the gorge. At your feet is a three foot wide shaft that seems to tunnel straight down into the earth and the rock below it.
    Lief is here.
 
 > w
 [ Jagged Cliff                                          Score: 64  Moves: 97 ]
-A small, dusty path runs along the edge of the Gap here. To the east is a
-hilly knoll and to the west there the path seems to lead to a thin bridge
-that spans the Gap.
+A small, dusty path runs along the edge of the Gap here. To the east is a hilly knoll and to the west there the path seems to lead to a thin bridge that spans the Gap.
    Lief is here.
 
 > w
 [ Foot of Gap Bridge                                    Score: 64  Moves: 98 ]
-To the north, a thin bridge spans over the vast Gap. To the east, you see a
-path along the edge of the Gap and a wider path leads to the south. There is
-a sign next to the southern path.
+To the north, a thin bridge spans over the vast Gap. To the east, you see a path along the edge of the Gap and a wider path leads to the south. There is a sign next to the southern path.
    Lief is here.
 
 > s
 [ Royal Path                                            Score: 64  Moves: 99 ]
-This part of the royal Roogna path; enchanted for safety. The path runs north
-to the edge of the Gap and northeast towards a grassy hill next to the Gap.
-The path gets wider and more easily traveled towards the south.
+This part of the royal Roogna path; enchanted for safety. The path runs north to the edge of the Gap and northeast towards a grassy hill next to the Gap. The path gets wider and more easily traveled towards the south.
    An immature but blindingly bright Sun-flower plant is here.
    Lief is here.
 
@@ -1063,8 +767,7 @@ You pick up the small flower.
 
 > s
 [ Royal Path                                           Score: 65  Moves: 101 ]
-The royal path runs in a north-south direction: south towards Castle Roogna
-and north towards the Gap. To the southeast is thick, Xanthian jungle.
+The royal path runs in a north-south direction: south towards Castle Roogna and north towards the Gap. To the southeast is thick, Xanthian jungle.
    Lief is here.
 
 > s
@@ -1090,11 +793,7 @@ The little man looks sincere enough, perhaps he is telling the truth.
 "Great! Why don't you take me along with you! Just carry me on your shoulder
  or something. I'll hide under your collar so that Jax can't see me."
 
-The path runs north-south. North towards the Gap. To the south lies the
-orchard of Castle Roogna and the great stone castle itself beyond that.
-Even from here, the majestic spires of Castle Roogna shoot upwards into the
-blue sky. The impenetrable Xanthian jungle appears to be at least slightly
-penetrable to the east.
+The path runs north-south. North towards the Gap. To the south lies the orchard of Castle Roogna and the great stone castle itself beyond that. Even from here, the majestic spires of Castle Roogna shoot upwards into the blue sky. The impenetrable Xanthian jungle appears to be at least slightly penetrable to the east.
    Lief is here.
    Grundy the Golem is here.
 
@@ -1106,30 +805,20 @@ You reach down and Grundy leaps into your hand. In a moment, he seats himself on
 [ Roogna's Orchard                                     Score: 66  Moves: 104 ]
 As soon as you enter the orchard surrounding Castle Roogna, you are shocked to see that the majestic line of Sen-Trees that once surrounded the castle is gone, only a sparse hedge remains. While you are looking up at the great stone face of Castle Roogna, the ground before you tears open and a great zombie lurches up out of its grave. No ordinary zombie, this creature was once an Ogre while alive and surely retains some of the rock-pulping, dragon-squeezing strength that Ogres naturally have. The awful Ogre Zombie glares at you through milky eyes and shakes his rotted ham-fists at you: "Me hollow, YOU FOLLOW!" The Ogre Zombie smacks its huge chest with his hand and the resulting echo proves that the Ogre is indeed hollow, probably after years of decay. The Ogre Zombie then turns away from you and begins to stump its way southwards towards the drawbridge that spans across the castle moat. Dribbling small mounds of moldy flesh, the Ogre stops before the bridge and bellows: "Give me no hassle, you come to castle!" Evidently, the zombification process has not robbed this Ogre of his magical talent of verbalization.
 
-This the orchard of Castle Roogna. None of the fabulous trees seem to be in
-bloom at this time of year but the rows of plants of all varieties is quite
-impressive.
-To the north is a path that shoots towards the gap, while Castle Roogna lies
-immediately to the south, behind a wide, bubbling moat. To the west and east
-is jungle surrounding the castle and to the southeast
-and southwest the moat arcs around the castle demense in a wide circle.
+This the orchard of Castle Roogna. None of the fabulous trees seem to be in bloom at this time of year but the rows of plants of all varieties is quite impressive. To the north is a path that shoots towards the gap, while Castle Roogna lies immediately to the south, behind a wide, bubbling moat. To the west and east is jungle surrounding the castle and to the southeast and southwest the moat arcs around the castle demense in a wide circle.
    A drawbridge is to the south, lowered over the seething moat.
    Lief is here.
    Grundy the Golem is here.
 
 > s
 [ Moat Crossing                                        Score: 66  Moves: 105 ]
-This is where the moat is crossed by drawbridge.
-The murky waters are thick with unpleasant shapes and ripples. A greasy
-tentacle sporting a single eye glides up from the moat and seems to examine
-you carefully.
+This is where the moat is crossed by drawbridge. The murky waters are thick with unpleasant shapes and ripples. A greasy tentacle sporting a single eye glides up from the moat and seems to examine you carefully.
    Lief is here.
    Grundy the Golem is here.
 
 > s
 [ Gateway                                              Score: 66  Moves: 106 ]
-This is the enormous gateway through the great walls of Castle Roogna. The
-massive gate is currently suspended above the gateway with bulky chains.
+This is the enormous gateway through the great walls of Castle Roogna. The massive gate is currently suspended above the gateway with bulky chains.
    Lief is here.
    Grundy the Golem is here.
 
@@ -1143,10 +832,7 @@ The Zombie Ogre stands in the center of the great hall, dripping bits of ichor a
 
 Off to one side of the hall is a beautiful woman in a tidy, white dress who looks at you anxiously.
 
-This is the Castle's entry hall; a long stairway winds both upwards as well
-as downwards, an elaborately decorated archway to the south evidently opens
-into the King's audience hall while the gateway of Castle Roogna stands open
-along the north.
+This is the Castle's entry hall; a long stairway winds both upwards as well as downwards, an elaborately decorated archway to the south evidently opens into the King's audience hall while the gateway of Castle Roogna stands open along the north.
    Lief is here.
    Millie the ex-ghost maid is here.
    A tremendous, horrifying Ogre Zombie is here.
@@ -1201,10 +887,7 @@ Jax leans forward into the throne and looks at you closely:
 "I want you to take a moment to think about what I am offering you, Mim. Think
  about your future here."
 
-The King's audience hall is a darkened chamber hung with long, animated
-tapestries and a single stone dais that supports a massive, golden throne.
-The room is dimly lit with veiled, magical gems set into the walls while soft
-blue light oozes into the room through the partially shuttered windows.
+The King's audience hall is a darkened chamber hung with long, animated tapestries and a single stone dais that supports a massive, golden throne. The room is dimly lit with veiled, magical gems set into the walls while soft blue light oozes into the room through the partially shuttered windows.
    A small wire cage holds a toad and a bug.
    The evil magician Jax is here.
    Lief is here.
@@ -1227,10 +910,7 @@ Lief turns to you:
 "Mim, it's been a while since you checked in with Trent, why don't you find
  out the status of those Sen-Trees."
 
-This is the Castle's entry hall; a long stairway winds both upwards as well
-as downwards, an elaborately decorated archway to the south evidently opens
-into the King's audience hall while the gateway of Castle Roogna stands open
-along the north.
+This is the Castle's entry hall; a long stairway winds both upwards as well as downwards, an elaborately decorated archway to the south evidently opens into the King's audience hall while the gateway of Castle Roogna stands open along the north.
    Millie the ex-ghost maid is here.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
@@ -1238,31 +918,21 @@ along the north.
 
 > n
 [ Gateway                                              Score: 91  Moves: 113 ]
-This is the enormous gateway through the great walls of Castle Roogna. The
-massive gate is currently suspended above the gateway with bulky chains.
+This is the enormous gateway through the great walls of Castle Roogna. The massive gate is currently suspended above the gateway with bulky chains.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > n
 [ Moat Crossing                                        Score: 91  Moves: 114 ]
-This is where the moat is crossed by drawbridge.
-The murky waters are thick with unpleasant shapes and ripples. A greasy
-tentacle sporting a single eye glides up from the moat and seems to examine
-you carefully.
+This is where the moat is crossed by drawbridge. The murky waters are thick with unpleasant shapes and ripples. A greasy tentacle sporting a single eye glides up from the moat and seems to examine you carefully.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > n
 [ Roogna's Orchard                                     Score: 91  Moves: 115 ]
-This the orchard of Castle Roogna. None of the fabulous trees seem to be in
-bloom at this time of year but the rows of plants of all varieties is quite
-impressive.
-To the north is a path that shoots towards the gap, while Castle Roogna lies
-immediately to the south, behind a wide, bubbling moat. To the west and east
-is jungle surrounding the castle and to the southeast
-and southwest the moat arcs around the castle demense in a wide circle.
+This the orchard of Castle Roogna. None of the fabulous trees seem to be in bloom at this time of year but the rows of plants of all varieties is quite impressive. To the north is a path that shoots towards the gap, while Castle Roogna lies immediately to the south, behind a wide, bubbling moat. To the west and east is jungle surrounding the castle and to the southeast and southwest the moat arcs around the castle demense in a wide circle.
    A drawbridge is to the south, lowered over the seething moat.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
@@ -1270,46 +940,35 @@ and southwest the moat arcs around the castle demense in a wide circle.
 
 > n
 [ Royal Path                                           Score: 91  Moves: 116 ]
-The path runs north-south. North towards the Gap. To the south lies the
-orchard of Castle Roogna and the great stone castle itself beyond that.
-Even from here, the majestic spires of Castle Roogna shoot upwards into the
-blue sky. The impenetrable Xanthian jungle appears to be at least slightly
-penetrable to the east.
+The path runs north-south. North towards the Gap. To the south lies the orchard of Castle Roogna and the great stone castle itself beyond that. Even from here, the majestic spires of Castle Roogna shoot upwards into the blue sky. The impenetrable Xanthian jungle appears to be at least slightly penetrable to the east.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > e
 [ Jungle                                               Score: 91  Moves: 117 ]
-The thick Xanthian undergrowth is choked with weird plants and scuttling
-creatures. It is impossible to make out any sort of a path.
+The thick Xanthian undergrowth is choked with weird plants and scuttling creatures. It is impossible to make out any sort of a path.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > e
 [ Jungle                                               Score: 91  Moves: 118 ]
-The thick Xanthian undergrowth is choked with weird plants and scuttling
-creatures. It is impossible to make out any sort of a path.
+The thick Xanthian undergrowth is choked with weird plants and scuttling creatures. It is impossible to make out any sort of a path.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > e
 [ Jungle Clearing                                      Score: 91  Moves: 119 ]
-Jungle lies to the west and a strange, squat castle rises up out of the
-foliage to the east.
+Jungle lies to the west and a strange, squat castle rises up out of the foliage to the east.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
 
 > e
 [ Moat Edge of Castle                                  Score: 91  Moves: 120 ]
-To the east is a short, square castle surrounded by a thick, grungy moat
-swirling with hungry predators.  Bubbles form on the surface of the oily
-waters as a long reptilian shape glides by.
-To the west lies the dense jungle growth and the moat deepens and widens
-to the north.
+To the east is a short, square castle surrounded by a thick, grungy moat swirling with hungry predators.  Bubbles form on the surface of the oily waters as a long reptilian shape glides by. To the west lies the dense jungle growth and the moat deepens and widens to the north.
    A tiny, cloth bag is lying here.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
@@ -1337,10 +996,7 @@ Inside, you see the following:
 
 > n
 [ Far Side of Moat                                     Score: 91  Moves: 124 ]
-You are standing on the far side of Humfrey's moat. The sludgey waters look
-much deeper here.
-To the south is a small clearing next to the moat and across the moat sits
-Humfrey's castle.
+You are standing on the far side of Humfrey's moat. The sludgey waters look much deeper here. To the south is a small clearing next to the moat and across the moat sits Humfrey's castle.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
    Grundy the Golem is here.
@@ -1357,11 +1013,7 @@ golem, this may be your chance.
 
 > s
 [ Moat Edge of Castle                                  Score: 91  Moves: 126 ]
-To the east is a short, square castle surrounded by a thick, grungy moat
-swirling with hungry predators.  Bubbles form on the surface of the oily
-waters as a long reptilian shape glides by.
-To the west lies the dense jungle growth and the moat deepens and widens
-to the north.
+To the east is a short, square castle surrounded by a thick, grungy moat swirling with hungry predators.  Bubbles form on the surface of the oily waters as a long reptilian shape glides by. To the west lies the dense jungle growth and the moat deepens and widens to the north.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
 
@@ -1369,21 +1021,13 @@ to the north.
 [ Moat Gunk                                            Score: 91  Moves: 127 ]
 With the moat monsters distracted by Grundy, you wade through the water unmolested.
 
-You sink up to your chest in the thick, sluggish waters but it appears that
-you can walk across the moat along the muddy bottom. To the west is the shore
-leading to the Xanthian jungle and to the east is a gateway to Humfrey's
-castle.
+You sink up to your chest in the thick, sluggish waters but it appears that you can walk across the moat along the muddy bottom. To the west is the shore leading to the Xanthian jungle and to the east is a gateway to Humfrey's castle.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
 
 > e
 [ Gate of Castle                                       Score: 91  Moves: 128 ]
-The gate leading into Humfrey's castle seems unimposing. A heavy iron
-porticullis is currently lowered across the opening. The porticullis seems
-far too heavy to lift, but there are some oddly shaped locks built around
-the gateway.
-To the west is the castle moat and eastwards, through the gate, seems to lead
-into a castle great-hall.
+The gate leading into Humfrey's castle seems unimposing. A heavy iron porticullis is currently lowered across the opening. The porticullis seems far too heavy to lift, but there are some oddly shaped locks built around the gateway. To the west is the castle moat and eastwards, through the gate, seems to lead into a castle great-hall.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
 
@@ -1403,8 +1047,7 @@ You unlock the lock with the key.
 [ Hall of Castle                                       Score: 96  Moves: 132 ]
 Just as you were about to give up, the huge porticullis rises into the archway with a metallic whisper; exposing the entrance to Humfrey's castle. Afraid that the gate might come down again, you duck under it, into the hall.
 
-This is a wide hall decorated with a number of ornate tapestries and a large,
-painted pedestal.  The only obvious exit is to the west, through the gate.
+This is a wide hall decorated with a number of ornate tapestries and a large, painted pedestal.  The only obvious exit is to the west, through the gate.
    A painted statue of man is atop the pedestal.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
@@ -1419,12 +1062,7 @@ You carefully climb up the vacated pedestal and look about the small hall. From 
 
 > u
 [ Humfrey's Library                                    Score: 96  Moves: 135 ]
-Humfrey's library is a enormous chamber crammed with a vast amount of magical
-and scientific equipment. Huge shelves are weighed down with thousands of
-books and tomes while an open chest reveals its contents as dozens of mystical
-potions and flasks.
-The only exit out of the cramped room appears to be a trapdoor in the floor
-leading down.
+Humfrey's library is a enormous chamber crammed with a vast amount of magical and scientific equipment. Huge shelves are weighed down with thousands of books and tomes while an open chest reveals its contents as dozens of mystical potions and flasks. The only exit out of the cramped room appears to be a trapdoor in the floor leading down.
    The good magician Humfrey is here, a heavy tome in his hands.
    The transformed king Trent is here, as a lumpy toad.
    Queen Iris, now a harmless bug, is here.
@@ -1494,13 +1132,7 @@ The path runs north-south. North towards the Gap. To the south lies the orchard 
 
 > s
 [ Roogna's Orchard                                    Score: 101  Moves: 146 ]
-This the orchard of Castle Roogna. None of the fabulous trees seem to be in
-bloom at this time of year but the rows of plants of all varieties is quite
-impressive.
-To the north is a path that shoots towards the gap, while Castle Roogna lies
-immediately to the south, behind a wide, bubbling moat. To the west and east
-is jungle surrounding the castle and to the southeast
-and southwest the moat arcs around the castle demense in a wide circle.
+This the orchard of Castle Roogna. None of the fabulous trees seem to be in bloom at this time of year but the rows of plants of all varieties is quite impressive. To the north is a path that shoots towards the gap, while Castle Roogna lies immediately to the south, behind a wide, bubbling moat. To the west and east is jungle surrounding the castle and to the southeast and southwest the moat arcs around the castle demense in a wide circle.
    A drawbridge is to the south, lowered over the seething moat.
 
 > s
@@ -1513,17 +1145,12 @@ This is the enormous gateway through the great walls of Castle Roogna. The massi
 
 > s
 [ Great Hall                                          Score: 101  Moves: 149 ]
-This is the Castle's entry hall; a long stairway winds both upwards as well
-as downwards, an elaborately decorated archway to the south evidently opens
-into the King's audience hall while the gateway of Castle Roogna stands open
-along the north.
+This is the Castle's entry hall; a long stairway winds both upwards as well as downwards, an elaborately decorated archway to the south evidently opens into the King's audience hall while the gateway of Castle Roogna stands open along the north.
    Millie the ex-ghost maid is here.
 
 > s
 [ Throne Room                                         Score: 111  Moves: 150 ]
-The King's audience hall is an ornate chamber hung with long, animated
-tapestries and a single stone dais that supports a massive, golden throne.
-The room is brightly lit by brilliant magical gems set into the walls.
+The King's audience hall is an ornate chamber hung with long, animated tapestries and a single stone dais that supports a massive, golden throne. The room is brightly lit by brilliant magical gems set into the walls.
    An immature but blindingly bright Sun-flower plant is here.
    A gleaming, enchanted sword is here.
    Magician-King Trent is here.

@@ -195,7 +195,8 @@ The kitchen is to the east, and there are two west exits. Call them northwest an
 > nw
 [ Hallway                                                Score: 3  Moves: 24 ]
 You are in a little, magically lit east-west hallway. There is also a south exit.
-   There is a large, mean-looking dog here. You think it's a pit bull. The dog seems to be getting angrier.
+   There is a large, mean-looking dog here. You think it's a pit bull.
+The dog seems to be getting angrier.
 
 > throw bone at dog
 [ Hallway                                                Score: 4  Moves: 25 ]

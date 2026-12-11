@@ -37,9 +37,7 @@ must escape ... if you can ....
 [Press any key...]
 
 [ Dungeon                                                 Score: 5  Moves: 0 ]
-You are in a dungeon. The Cell door in the North wall is closed and locked. You
-have been able to loosen a few stones in the East wall and  have  opened  up  a
-small hole there.
+You are in a dungeon. The Cell door in the North wall is closed and locked. You have been able to loosen a few stones in the East wall and  have  opened  up  a small hole there.
    There is a pitch torch here
 
 > get torch
@@ -52,17 +50,14 @@ The torch is now lit.
 
 > e
 [ Dungeon                                                Score: 10  Moves: 3 ]
-You are in another dungeon cell. The room has a corrupt smell. Probably from
-the bloated body on the floor. There is a hole in the West wall. The Cell
-Door in the North wall is tightly bolted.
+You are in another dungeon cell. The room has a corrupt smell. Probably from the bloated body on the floor. There is a hole in the West wall. The Cell Door in the North wall is tightly bolted.
    There is the body of a dead prisoner laying on the floor
 
 > turn body
 [ Dungeon                                                Score: 20  Moves: 4 ]
 As you turn the body over ... you hear a little "Clink". The body rolls back onto it's face.
 
-The body vanishes into a cloud of blue smoke. There is a hole in the West
-wall. The Door in then North wall is tightly bolted.
+The body vanishes into a cloud of blue smoke. There is a hole in the West wall. The Door in then North wall is tightly bolted.
    There is an Iron Key here.
    There is an old parchment here
 
@@ -107,9 +102,7 @@ You are in a dungeon. The Cell door in the North wall is closed and locked. You 
 [ Torture Room                                           Score: 26  Moves: 9 ]
 As you turn the key in the lock you hear a "CLICK" and the door swings open with a loud creak! You quietly, and carefully, go through the door and it suddenly slams shut behind you.
 
-You stand in a torture chamber. The room is well equiped for the extraction
-of the "Truth" from any hapless prisoner entrapped here. South is your cell
-West is another and East is a staircase.
+You stand in a torture chamber. The room is well equiped for the extraction of the "Truth" from any hapless prisoner entrapped here. South is your cell West is another and East is a staircase.
    There is an Iron Bar here
    There is a Rawhide Whip here
    There are Iron Manacles here
@@ -127,9 +120,7 @@ You kill the master; it vanishes in a cloud of red smoke.
 
 > look
 [ Torture Room                                          Score: 26  Moves: 12 ]
-You stand in a torture chamber. The room is well equiped for the extraction
-of the "Truth" from any hapless prisoner entrapped here. South is your cell
-West is another and East is a staircase.
+You stand in a torture chamber. The room is well equiped for the extraction of the "Truth" from any hapless prisoner entrapped here. South is your cell West is another and East is a staircase.
    There is an Iron Bar here
    There is a Rawhide Whip here
    There are Iron Manacles here
@@ -138,8 +129,7 @@ West is another and East is a staircase.
 
 > e
 [ Dungeon                                               Score: 36  Moves: 13 ]
-You stand in a dungeon. The dungeon door is not locked. There is no need
-as prisoner is manacled to the wall.
+You stand in a dungeon. The dungeon door is not locked. There is no need as prisoner is manacled to the wall.
    There is a jeweled pendant here
    There is a woman prisoner manacled to the wall. She is drooling.
 
@@ -164,9 +154,7 @@ The writing on the Pendant says:
 
 > w
 [ Torture Room                                          Score: 36  Moves: 16 ]
-You stand in a torture chamber. The room is well equiped for the extraction
-of the "Truth" from any hapless prisoner entrapped here. South is your cell
-West is another and East is a staircase.
+You stand in a torture chamber. The room is well equiped for the extraction of the "Truth" from any hapless prisoner entrapped here. South is your cell West is another and East is a staircase.
    There is an Iron Bar here
    There is a Rawhide Whip here
    There are Iron Manacles here
@@ -196,11 +184,7 @@ Stone staircase.
 
 > u
 [ Tower room                                            Score: 46  Moves: 22 ]
-You are in the tower room. High above the Castle. There is a window in the
-South wall. It is unbarred. From it you see a river emerging from the wall
-of the castle and going West into a forest. The window is small, but you could
-fit through it. You can see no more from this position. There is a Stone
-staircase leading down into the depths of the castle.
+You are in the tower room. High above the Castle. There is a window in the South wall. It is unbarred. From it you see a river emerging from the wall of the castle and going West into a forest. The window is small, but you could fit through it. You can see no more from this position. There is a Stone staircase leading down into the depths of the castle.
    A tall Wooden Cabinette stands against the wall
    There is a Battle Banner here
 
@@ -243,8 +227,7 @@ You stand in a well lighted Gallery. There are exits East and West The East exit
 [ Court Yard                                            Score: 76  Moves: 31 ]
 The key unlocks the door. You open it and step through. The door then closes and relocks.
 
-You stand now in a open court yard. There are deep gouges in the Stone Walls
-and courtyard flagging. There is a large stain of dried blood here.
+You stand now in a open court yard. There are deep gouges in the Stone Walls and courtyard flagging. There is a large stain of dried blood here.
    An oil painting hangs on the wall.
    There is a huge, ugly, Ghoulish Guard here.
 
@@ -279,8 +262,7 @@ You have entered what is obviously a Soldier's Barracks. Rough bunks and a rough
 
 > s
 [ Court Yard                                            Score: 96  Moves: 39 ]
-You stand now in a open court yard. There are deep gouges in the Stone Walls
-and courtyard flagging. There is a large stain of dried blood here.
+You stand now in a open court yard. There are deep gouges in the Stone Walls and courtyard flagging. There is a large stain of dried blood here.
    An oil painting hangs on the wall.
 
 > s
@@ -289,9 +271,7 @@ You are in a North to East passageway.
 
 > e
 [ Throne Room                                           Score: 96  Moves: 41 ]
-You stand in a throne room. Many battle flags hang from the rafters. The
-great door to the West remains open. Testament to countries and armies
-defeated and conquored.
+You stand in a throne room. Many battle flags hang from the rafters. The great door to the West remains open. Testament to countries and armies defeated and conquored.
    A Massive Throne dominates the room
 
 > push throne
@@ -323,15 +303,12 @@ You are on a stair case the walls of which are covered in tapestries.
 
 > u
 [ Landing                                              Score: 116  Moves: 47 ]
-You stand on a little landing. It is quite narrow. Stairs continue
-Up and Down.
+You stand on a little landing. It is quite narrow. Stairs continue Up and Down.
    An old man runs his hands up and down your thigh. He Drools lecherously
 
 > u
 [ Bulwark                                              Score: 121  Moves: 48 ]
-You are now on an Bulwark which runs along the side of another tower over
-the courtyard. A stair well opens to the East and Westward is an Archway.
-All other directions are probably fatal.
+You are now on an Bulwark which runs along the side of another tower over the courtyard. A stair well opens to the East and Westward is an Archway. All other directions are probably fatal.
    An old Maid here berrates you for tempting her husband on the stairs below
 
 > kill maid with dagger
@@ -344,9 +321,7 @@ You pick up the silver dagger.
 
 > e
 [ Guard room                                           Score: 121  Moves: 51 ]
-You are in a Guard room. There isn't much here except for a huge red lever
-attached to a rope which leads through the floor. A sign by the lever
-says,"In event of attack, pull lever!"
+You are in a Guard room. There isn't much here except for a huge red lever attached to a rope which leads through the floor. A sign by the lever says,"In event of attack, pull lever!"
    There is a large lever here attached to a rope
 
 > pull lever
@@ -372,9 +347,7 @@ You pick up the wounded prince.
 
 > n
 [ Guard room                                           Score: 171  Moves: 56 ]
-You are in a Guard room. There isn't much here except for a huge red lever
-attached to a rope which leads through the floor. A sign by the lever
-says,"In event of attack, pull lever!"
+You are in a Guard room. There isn't much here except for a huge red lever attached to a rope which leads through the floor. A sign by the lever says,"In event of attack, pull lever!"
    There is a large lever here attached to a rope
 
 > w
@@ -383,8 +356,7 @@ You are now on an Bulwark which runs along the side of another tower over the co
 
 > w
 [ Landing                                              Score: 171  Moves: 58 ]
-You stand on a little landing. It is quite narrow. Stairs continue
-Up and Down.
+You stand on a little landing. It is quite narrow. Stairs continue Up and Down.
    An old man runs his hands up and down your thigh. He Drools lecherously
 
 > d
@@ -394,9 +366,7 @@ You are on a stair case the walls of which are covered in tapestries.
 
 > w
 [ Throne Room                                          Score: 171  Moves: 60 ]
-You stand in a throne room. Many battle flags hang from the rafters. The
-great door to the West remains open. Testament to countries and armies
-defeated and conquored.
+You stand in a throne room. Many battle flags hang from the rafters. The great door to the West remains open. Testament to countries and armies defeated and conquored.
    A Massive Throne dominates the room
 
 > w
@@ -405,8 +375,7 @@ You are in a North to East passageway.
 
 > n
 [ Court Yard                                           Score: 171  Moves: 62 ]
-You stand now in a open court yard. There are deep gouges in the Stone Walls
-and courtyard flagging. There is a large stain of dried blood here.
+You stand now in a open court yard. There are deep gouges in the Stone Walls and courtyard flagging. There is a large stain of dried blood here.
    An oil painting hangs on the wall.
 
 > turn key
@@ -432,9 +401,7 @@ The Staircase is made of stone.
 [ Well                                                 Score: 171  Moves: 67 ]
 As your hand touches the mirror - It suddenly passes completely through the glass. You are suddenly pulled forcably through the mirror and find yourself standing on the opposite side of the wall. The mirror has vanished.
 
-You are on a small ledge inside a deep well. The opening above you is filled
-with dirt and rock. It impassable. There is another ledge just below and
-deeper into the well.
+You are on a small ledge inside a deep well. The opening above you is filled with dirt and rock. It impassable. There is another ledge just below and deeper into the well.
    There is a metal lamp bolted to the wall (Providing light)
 
 > d

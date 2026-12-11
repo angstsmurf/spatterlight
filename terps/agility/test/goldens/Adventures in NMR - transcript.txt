@@ -32,11 +32,7 @@ Good luck!
 [Press any key...]
 
 [ Office                                                  Score: 0  Moves: 0 ]
-This is your office.  It is quite small, and crowded with a
-single desk and one extra chair just in case a visitor or student
-should happen to drop by.  The bookshelves contain an untidy
-array of battered books.  The door, to the west, opens onto a
-hallway.
+This is your office.  It is quite small, and crowded with a single desk and one extra chair just in case a visitor or student should happen to drop by.  The bookshelves contain an untidy array of battered books.  The door, to the west, opens onto a hallway.
    There is a rolodex full of telephone numbers on the desk.
    There is a telephone on the desk
    There is a scientific journal here. ( on the desk. )
@@ -71,10 +67,7 @@ The is the west end of a hallway which lies outside your office. There is a door
 
 > n
 [ Coffee Room                                             Score: 0  Moves: 7 ]
-This is a small coffee room.  There is a table and some chairs
-here, and an old and battered looking coffee maker with some cups
-in the corner.  There is a terrible smell in the room, somewhat
-like burned coffee.
+This is a small coffee room.  There is a table and some chairs here, and an old and battered looking coffee maker with some cups in the corner.  There is a terrible smell in the room, somewhat like burned coffee.
    There is a coffee pot here. ( on the coffee maker. )
    There is a toaster oven here. ( next to the coffee )
    There is a battered, old refrigerator here.
@@ -105,9 +98,7 @@ This is the east end of a hallway which lies outside your office. There is a sta
 
 > n
 [ Dean's Anteroom                                        Score: 0  Moves: 14 ]
-This is the anteroom to the Dean's office.  It is well furnished,
-and contains a secretary's desk.  To the north is the door to the
-Dean's office.
+This is the anteroom to the Dean's office.  It is well furnished, and contains a secretary's desk.  To the north is the door to the Dean's office.
    The door to the Dean's office appears to be locked.
    There is an ill-tempered secretary here.
 
@@ -117,9 +108,7 @@ You show the message from the dean to the secretary.  She looks annoyed, then wo
 
 > n
 [ Dean's Office                                         Score: 25  Moves: 16 ]
-This is the Dean's office.  It is very well furnished with wooden
-chairs and desk, and beautiful collections of books on shelves on
-the walls.  The only door to the room is to the south.
+This is the Dean's office.  It is very well furnished with wooden chairs and desk, and beautiful collections of books on shelves on the walls.  The only door to the room is to the south.
    The Dean appears to be asleep in his chair!
 
 > wake dean
@@ -140,9 +129,7 @@ You gently shake the Dean.  He awakens immediately, and seems to be in an ugly m
 
 > s
 [ Dean's Anteroom                                       Score: 25  Moves: 18 ]
-This is the anteroom to the Dean's office.  It is well furnished,
-and contains a secretary's desk.  To the north is the door to the
-Dean's office.
+This is the anteroom to the Dean's office.  It is well furnished, and contains a secretary's desk.  To the north is the door to the Dean's office.
    There is a friendly secretary here.
 
 > s
@@ -151,11 +138,7 @@ This is the east end of a hallway which lies outside your office. There is a sta
 
 > e
 [ Office                                                Score: 25  Moves: 20 ]
-This is your office.  It is quite small, and crowded with a
-single desk and one extra chair just in case a visitor or student
-should happen to drop by.  The bookshelves contain an untidy
-array of battered books.  The door, to the west, opens onto a
-hallway.
+This is your office.  It is quite small, and crowded with a single desk and one extra chair just in case a visitor or student should happen to drop by.  The bookshelves contain an untidy array of battered books.  The door, to the west, opens onto a hallway.
    There is a rolodex full of telephone numbers on the desk.
    There is a telephone on the desk
    There is a tweed coat here. ( on a hook on the door)
@@ -293,11 +276,7 @@ You are in your office.  This morning was your first day back from vacation, and
 
 In fact, you can't even remember where the instrument is!  You decide to pull yourself together and get on with things.
 
-This is your office.  It is quite small, and crowded with a
-single desk and one extra chair just in case a visitor or student
-should happen to drop by.  The bookshelves contain an untidy
-array of battered books.  The door, to the west, opens onto a
-hallway.
+This is your office.  It is quite small, and crowded with a single desk and one extra chair just in case a visitor or student should happen to drop by.  The bookshelves contain an untidy array of battered books.  The door, to the west, opens onto a hallway.
    There is a rolodex full of telephone numbers on the desk.
    There is a telephone on the desk
    There is a tweed coat here.
@@ -323,10 +302,7 @@ The is the west end of a hallway which lies outside your office. There is a door
 
 > n
 [ Coffee Room                                          Score: 175  Moves: 45 ]
-This is a small coffee room.  There is a table and some chairs
-here, and an old and battered looking coffee maker with some cups
-in the corner.  There is a terrible smell in the room, somewhat
-like burned coffee.
+This is a small coffee room.  There is a table and some chairs here, and an old and battered looking coffee maker with some cups in the corner.  There is a terrible smell in the room, somewhat like burned coffee.
    There is a coffee pot here. ( on the coffee maker. )
    There is a battered, old refrigerator here.
 
@@ -354,8 +330,7 @@ You are at the top of the stairs which lead from the west end of the hall to the
 
 > d
 [ Lower Basement Stairs                                Score: 200  Moves: 51 ]
-You are at the bottom of the stairs which lead from the west end
-of the hall to the basement.  The only doorway leads east.
+You are at the bottom of the stairs which lead from the west end of the hall to the basement.  The only doorway leads east.
    There is a large iron door here.
 
 > unlock door with silver key
@@ -372,12 +347,7 @@ You drop the key.
 
 > e
 [ NMR Laboratory                                       Score: 200  Moves: 55 ]
-This is the new NMR laboratory.  You are amazed at the
-transformation which has taken place during your vacation.  What
-used to be a damp, cluttered basement storage area is now a
-modern, if somewhat crowded, laboratory.  There is a door to the
-south, and another to the east.  The door to the stairs is to the
-west.
+This is the new NMR laboratory.  You are amazed at the transformation which has taken place during your vacation.  What used to be a damp, cluttered basement storage area is now a modern, if somewhat crowded, laboratory.  There is a door to the south, and another to the east.  The door to the stairs is to the west.
    There is an NMR spectrometer here!
    There is a red LED display on the spectrometer ( above the shims )
    There is a large operator's manual here.
@@ -387,8 +357,7 @@ west.
 [ Lower Basement Stairs                                Score: 225  Moves: 56 ]
 There is a loud beeping noise coming from the spectrometer.
 
-You are at the bottom of the stairs which lead from the west end
-of the hall to the basement.  The only doorway leads east.
+You are at the bottom of the stairs which lead from the west end of the hall to the basement.  The only doorway leads east.
    There is a small silver key here.
 
 > u
@@ -405,11 +374,7 @@ This is the east end of a hallway which lies outside your office. There is a sta
 
 > e
 [ Office                                               Score: 225  Moves: 60 ]
-This is your office.  It is quite small, and crowded with a
-single desk and one extra chair just in case a visitor or student
-should happen to drop by.  The bookshelves contain an untidy
-array of battered books.  The door, to the west, opens onto a
-hallway.
+This is your office.  It is quite small, and crowded with a single desk and one extra chair just in case a visitor or student should happen to drop by.  The bookshelves contain an untidy array of battered books.  The door, to the west, opens onto a hallway.
    There is a rolodex full of telephone numbers on the desk.
    There is a telephone on the desk
    There is a tweed coat here.
@@ -437,19 +402,13 @@ You are at the top of the stairs which lead from the west end of the hall to the
 
 > s
 [ Lower Basement Stairs                                Score: 225  Moves: 66 ]
-You are at the bottom of the stairs which lead from the west end
-of the hall to the basement.  The only doorway leads east.
+You are at the bottom of the stairs which lead from the west end of the hall to the basement.  The only doorway leads east.
    There is a large iron door here.
    There is a small silver key here.
 
 > e
 [ NMR Laboratory                                       Score: 225  Moves: 67 ]
-This is the new NMR laboratory.  You are amazed at the
-transformation which has taken place during your vacation.  What
-used to be a damp, cluttered basement storage area is now a
-modern, if somewhat crowded, laboratory.  There is a door to the
-south, and another to the east.  The door to the stairs is to the
-west.
+This is the new NMR laboratory.  You are amazed at the transformation which has taken place during your vacation.  What used to be a damp, cluttered basement storage area is now a modern, if somewhat crowded, laboratory.  There is a door to the south, and another to the east.  The door to the stairs is to the west.
    There is an NMR spectrometer here!
    There is a red LED display on the spectrometer ( above the shims )
    There is a large operator's manual here.
@@ -459,10 +418,7 @@ west.
 [ Loading Dock                                         Score: 225  Moves: 68 ]
 There is a loud beeping noise coming from the spectrometer.
 
-This is a new loading dock.  It wasn't here before, but is
-obviously part of the renovation which has taken place while you
-were away.  The NMR spectrometer must have been brought in this
-way.
+This is a new loading dock.  It wasn't here before, but is obviously part of the renovation which has taken place while you were away.  The NMR spectrometer must have been brought in this way.
    There is a liquid helium dewar here!
 
 > get dewar
@@ -471,12 +427,7 @@ You pick up the helium dewar.
 
 > w
 [ NMR Laboratory                                       Score: 225  Moves: 70 ]
-This is the new NMR laboratory.  You are amazed at the
-transformation which has taken place during your vacation.  What
-used to be a damp, cluttered basement storage area is now a
-modern, if somewhat crowded, laboratory.  There is a door to the
-south, and another to the east.  The door to the stairs is to the
-west.
+This is the new NMR laboratory.  You are amazed at the transformation which has taken place during your vacation.  What used to be a damp, cluttered basement storage area is now a modern, if somewhat crowded, laboratory.  There is a door to the south, and another to the east.  The door to the stairs is to the west.
    There is a large iron door here.
    There is an NMR spectrometer here!
    There is a red LED display on the spectrometer ( above the shims )
@@ -529,8 +480,7 @@ You pick up the nmr spectrum.
 
 > w
 [ Lower Basement Stairs                                Score: 375  Moves: 80 ]
-You are at the bottom of the stairs which lead from the west end
-of the hall to the basement.  The only doorway leads east.
+You are at the bottom of the stairs which lead from the west end of the hall to the basement.  The only doorway leads east.
    There is a small silver key here.
 
 > u
@@ -547,16 +497,12 @@ This is the east end of a hallway which lies outside your office. There is a sta
 
 > n
 [ Dean's Anteroom                                      Score: 375  Moves: 84 ]
-This is the anteroom to the Dean's office.  It is well furnished,
-and contains a secretary's desk.  To the north is the door to the
-Dean's office.
+This is the anteroom to the Dean's office.  It is well furnished, and contains a secretary's desk.  To the north is the door to the Dean's office.
    There is a friendly secretary here.
 
 > n
 [ Dean's Office                                        Score: 375  Moves: 85 ]
-This is the Dean's office.  It is very well furnished with wooden
-chairs and desk, and beautiful collections of books on shelves on
-the walls.  The only door to the room is to the south.
+This is the Dean's office.  It is very well furnished with wooden chairs and desk, and beautiful collections of books on shelves on the walls.  The only door to the room is to the south.
    The Dean is here.
 
 > show spectrum to dean

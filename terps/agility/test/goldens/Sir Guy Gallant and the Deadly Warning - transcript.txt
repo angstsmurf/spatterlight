@@ -797,8 +797,8 @@ This passage, which leads from the great hall, has oak paneled walls and a
 strapwork decorated plaster ceiling. This passage ends at an oak staircase.
 There are openings in both the east & west walls.
                                     -<<*>>-
-   The handrail of the staircase is supported by a newel post with an open
-panel.
+The handrail of the staircase is supported by a newel post with an open panel.
+
    There's a folded page lying on the floor.
 
 > get page
@@ -1158,14 +1158,7 @@ As soon as Sir Guy gives the boar meat to the bitch hound, she starts eating. Si
 
 > examine fireplace
 [ Withdrawing room                                   Score: 4950  Moves: 120 ]
-The fireplace is two-tiered. The bottom tier, which includes the firegrate,
-is made of brick. On each side of the firegrate are two carved oak posts
-supporting the upper tier, which projects outward from the wall. The same
-two sets of carved posts are repeated on a strapwork carved oak pediment
-that separates the upper from the lower tier. Between each set of
-posts on the upper tier is a carved figure of an armored knight holding a
-sword. In the center of this tier is an plaster mounted knight attacking a
-griffin. The upper tier is topped by a strapwork carved oak mantle.
+The fireplace is two-tiered. The bottom tier, which includes the firegrate, is made of brick. On each side of the firegrate are two carved oak posts supporting the upper tier, which projects outward from the wall. The same two sets of carved posts are repeated on a strapwork carved oak pediment that separates the upper from the lower tier. Between each set of posts on the upper tier is a carved figure of an armored knight holding a sword. In the center of this tier is an plaster mounted knight attacking a griffin. The upper tier is topped by a strapwork carved oak mantle.
       There's a,burned, piece of parchment here. (in the fireplace)
 
 > get parchment
@@ -1334,14 +1327,7 @@ walls, on either side of a fireplace, in the south wall.
 
 > examine fireplace
 [ Library                                            Score: 5500  Moves: 146 ]
-The fireplace is two-tiered. The bottom tier, which includes the firegrate,
-is made of brick. On each side of the firegrate are two carved oak posts
-supporting the upper tier, which projects outward from the wall. The same
-two sets of carved posts are repeated on a guilloche carved oak pediment
-that separates the upper from the lower tier. Between each set of carved
-posts on the upper tier is a plaster figure of a cavalier soldier. In the
-center of this tier is a partially unrolled plaster scroll.
-The upper tier is topped by a guilloche carved oak mantle.
+The fireplace is two-tiered. The bottom tier, which includes the firegrate, is made of brick. On each side of the firegrate are two carved oak posts supporting the upper tier, which projects outward from the wall. The same two sets of carved posts are repeated on a guilloche carved oak pediment that separates the upper from the lower tier. Between each set of carved posts on the upper tier is a plaster figure of a cavalier soldier. In the center of this tier is a partially unrolled plaster scroll. The upper tier is topped by a guilloche carved oak mantle.
       There's a firedog. (in the fireplace)
 
 > get firedog

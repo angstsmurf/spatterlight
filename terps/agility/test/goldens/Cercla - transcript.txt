@@ -77,11 +77,7 @@ You are standing in a carpeted hallway.  To the north is the office of your boss
 
 > n
 [ Boss's Office                                          Score: 10  Moves: 6 ]
-You are standing in your boss's office.  He is away at the moment at his
-weekly tryst with his administrative assistant, an attractive, but mentally
-vacant, blonde.  The office is huge, and contains a very expensive desk,
-with absolutely nothing upon it except a telephone and a desk blotter.
-The blotter looks unused.
+You are standing in your boss's office.  He is away at the moment at his weekly tryst with his administrative assistant, an attractive, but mentally vacant, blonde.  The office is huge, and contains a very expensive desk, with absolutely nothing upon it except a telephone and a desk blotter. The blotter looks unused.
    There is a thin booklet peeking out from under the blotter.
 
 > get booklet
@@ -102,12 +98,7 @@ You are standing in a carpeted hallway.  There is a fancy, gold-plated water fou
 
 > n
 [ Storeroom                                             Score: 15  Moves: 11 ]
-This is the storeroom of Vigilant Engineers, Inc.  The room is lined with metal
-shelves that are filled with a variety of technical gear.  You see respirators
-of all types.  There are countless sample bottles, with Teflon-lined caps.
-Electronic gear abounds.  You see HNu's by the score, and several portable gas
-chromatographs.  One section of shelves contains nothing but coolers for the
-storage of samples.
+This is the storeroom of Vigilant Engineers, Inc.  The room is lined with metal shelves that are filled with a variety of technical gear.  You see respirators of all types.  There are countless sample bottles, with Teflon-lined caps. Electronic gear abounds.  You see HNu's by the score, and several portable gas chromatographs.  One section of shelves contains nothing but coolers for the storage of samples.
    There is a large flashlight here.
    There is a paper sign taped to the wall.
 
@@ -153,12 +144,7 @@ You are standing in a carpeted hallway.  Directly to the west is a door marked "
 
 > w
 [ Library                                               Score: 20  Moves: 22 ]
-You are standing in the corporate library.  Innumerable books line the
-long walls of the room.  A tall, wide cabinet stands off to the right, at
-the back of the room.  It has many drawers that contain a wide variety of
-topographical maps.  A tall file cabinet stands beside it.  The L-M drawer
-stands open.  There is an assortment of journals lying here and there. To
-the east lies the hallway from which you came.
+You are standing in the corporate library.  Innumerable books line the long walls of the room.  A tall, wide cabinet stands off to the right, at the back of the room.  It has many drawers that contain a wide variety of topographical maps.  A tall file cabinet stands beside it.  The L-M drawer stands open.  There is an assortment of journals lying here and there. To the east lies the hallway from which you came.
    There is a book here.
    There is a single, green file folder lying at your feet.
 
@@ -232,10 +218,7 @@ Immediately upon entering this room, you are struck in the nose by the choking s
 [ Parking Lot                                           Score: 30  Moves: 35 ]
 You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
 
-Your car is not here.  There is some broken glass in the parking space
-where you left it.  It looks to have been stolen, and that means you'll
-have to walk.  Too bad, but it is good for you, unless of course, you
-subscribe to the limited heartbeat theory.
+Your car is not here.  There is some broken glass in the parking space where you left it.  It looks to have been stolen, and that means you'll have to walk.  Too bad, but it is good for you, unless of course, you subscribe to the limited heartbeat theory.
    There is a wrinkled piece of paper on the ground at your feet.
 
 > se
@@ -252,9 +235,7 @@ You are standing in the family room.  A large fireplace lines one wall. Facing t
 
 > w
 [ Kitchen                                               Score: 30  Moves: 39 ]
-This is the kitchen.  It is likely to be like most kitchens, so I don't have to
-tell you where things like eating utensils are located.  There are doors to the
-east, west, and south.
+This is the kitchen.  It is likely to be like most kitchens, so I don't have to tell you where things like eating utensils are located.  There are doors to the east, west, and south.
    There is a drawer underneath the counter.
 
 > open drawer
@@ -281,9 +262,7 @@ You are standing on the landing.  There are many doors here.
 
 > ne
 [ Bedroom                                               Score: 50  Moves: 45 ]
-This is obviously the bedroom of a child.  The walls are lined with posters
-of professional wrestlers and football players.  Baseball and football team
-pennants abound.
+This is obviously the bedroom of a child.  The walls are lined with posters of professional wrestlers and football players.  Baseball and football team pennants abound.
    There are some candy coins here.
 
 > get coins
@@ -300,12 +279,7 @@ You are standing in the foyer.  Doors lead to the east, south, and west.  There 
 
 > d
 [ Cellar                                                Score: 50  Moves: 49 ]
-You are standing in the cellar of the house.  It is a cool, damp room.
-There is a Sears dehumidifier chugging away in the corner.  It gurgles
-now and then as the condensed water flows away down the drain.  There are
-stairs leading back to the foyer.  Although your cellar is a single room,
-you could truthfully swear on a stack of bibles that you hear a noise coming
-from behind the wall to the east.  Intrigued, you go over to inspect it.
+You are standing in the cellar of the house.  It is a cool, damp room. There is a Sears dehumidifier chugging away in the corner.  It gurgles now and then as the condensed water flows away down the drain.  There are stairs leading back to the foyer.  Although your cellar is a single room, you could truthfully swear on a stack of bibles that you hear a noise coming from behind the wall to the east.  Intrigued, you go over to inspect it.
    There is a damp wall here.
 
 > push wall
@@ -316,9 +290,7 @@ You have found a secret room!  It is very quiet and cold here.  Along the walls 
 
 There is a small table in the exact center of the room.
 
-Funny, the room seems to have no west wall!  In that direction, the room
-just extends into the darkness.  The source of the cold seems to be in that
-direction.
+Funny, the room seems to have no west wall!  In that direction, the room just extends into the darkness.  The source of the cold seems to be in that direction.
    There is an official-looking badge lying on the table.
 
 > get badge
@@ -337,10 +309,7 @@ You have come to a most unusual place.  It is a perfectly circular area floored 
 
 > n
 [ Stone Tower                                           Score: 60  Moves: 54 ]
-The tower is hollow within.  There are no floors above you and you can see
-all the way to the top of the tower.  On the stone floor are uncountable human
-bones, skulls are especially prevalent.  You have an uneasy feeling about this
-place.
+The tower is hollow within.  There are no floors above you and you can see all the way to the top of the tower.  On the stone floor are uncountable human bones, skulls are especially prevalent.  You have an uneasy feeling about this place.
    There is a bloodthirsty redcap here.
 
 > attack redcap with cross
@@ -372,8 +341,7 @@ You are standing in a dry creek bed spanned by an ancient stone bridge.  The dar
 [ Gully                                                Score: 120  Moves: 60 ]
 You cautiously creep up to the bridge and place the gold colored chocolate coins on the ground a few yards from the underside of the bridge.  Not being too bright, and being VERY greedy, the troll ventures out to pick up the coins. For a moment, your plan to lure him into the sun is in jeopardy, as a cloud happens along and blocks the sun's rays.  You hold your breath and pray that he doesn't see you.  The troll is carrying his chest of gold, and as he stoops to pick up the coins, he places the chest on the ground.  Just then, the cloud moves away, and a brilliant beam of sunlight catches him dead-on.  With a basso profoundo shriek, suddenly cut off, he stiffens and turns to stone.
 
-The troll's inert, bent form casts a shadow V across the gully.  He still
-smells terrible, but is no longer a threat to you.
+The troll's inert, bent form casts a shadow V across the gully.  He still smells terrible, but is no longer a threat to you.
    There is a small chest here.
 
 > get chest
@@ -392,10 +360,7 @@ You have come to a most unusual place.  It is a perfectly circular area floored 
 
 > s
 [ Cave                                                 Score: 120  Moves: 64 ]
-You enter the cave and gasp.  Before you lies a wondrous array of finely
-sculpted stone columns.  The little sunlight that enters the cave is somehow
-amplified so much that you can see without difficulty.  You walk farther into
-the cave.  Lining the walls are veins of what are clearly gold and silver.
+You enter the cave and gasp.  Before you lies a wondrous array of finely sculpted stone columns.  The little sunlight that enters the cave is somehow amplified so much that you can see without difficulty.  You walk farther into the cave.  Lining the walls are veins of what are clearly gold and silver.
    There is a tiny dwarf here.
 
 > give chest
@@ -425,11 +390,7 @@ You are standing in a sunlit clearing.  The grass is a blinding green under the 
 
 > w
 [ Abandoned McArdle farm                               Score: 160  Moves: 70 ]
-You see a forlorn, dissipated structure.  It is the McArdle farm house.  The
-front porch is sagging and the front door is gone.  Surprisingly, the roof is
-still present.  Lining the front porch is a tangle of blackberry bushes.  To
-the north lies the decontamination zone for the waste site.  To the east is a
-sunlit area.
+You see a forlorn, dissipated structure.  It is the McArdle farm house.  The front porch is sagging and the front door is gone.  Surprisingly, the roof is still present.  Lining the front porch is a tangle of blackberry bushes.  To the north lies the decontamination zone for the waste site.  To the east is a sunlit area.
    There is a single piece of shiny paper glued to the door of the farmhouse.
 
 > w
@@ -440,26 +401,12 @@ This is the staging area of the McArdle NPL site.  It consists of a 700 yard squ
 [ Parking Lot                                          Score: 160  Moves: 72 ]
 You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
 
-Your car is not here.  There is some broken glass in the parking space
-where you left it.  It looks to have been stolen, and that means you'll
-have to walk.  Too bad, but it is good for you, unless of course, you
-subscribe to the limited heartbeat theory.
+Your car is not here.  There is some broken glass in the parking space where you left it.  It looks to have been stolen, and that means you'll have to walk.  Too bad, but it is good for you, unless of course, you subscribe to the limited heartbeat theory.
    There is a wrinkled piece of paper on the ground at your feet.
 
 > nw
 [ McGillicudy's Pub                                    Score: 180  Moves: 73 ]
-You have attained McGillicudy's Pub, a haven of Celticism.  The tight sounds
-of The Chieftains surround you, and the heady aroma of beer and ale assails
-your nostrils.  The walls are lined with an astounding array of Irish para-
-phernalia.  There are shamrocks, Irish flags, and many, many photos of
-Ireland.  The bar stools sport gleaming green leather.  Small wooden lepre-
-chauns fill every available niche.  Then, there is McGillicudy himself.  He
-is huge.  A black-haired, blue-eyed Celt, he hulks over the bar with such an
-overpowering presence that none dare question his authority.  Tall, fat
-tankards look tiny in his hands.  He is the chief loremaster on Celtic beings
-hereabouts.  Many is the time he has filled the bar just by holding forth on
-such arcane topics as banshees, hobgoblins, and the irresistible, incredibly
-sensuous White Ladies.  He knows them all.
+You have attained McGillicudy's Pub, a haven of Celticism.  The tight sounds of The Chieftains surround you, and the heady aroma of beer and ale assails your nostrils.  The walls are lined with an astounding array of Irish paraphernalia.  There are shamrocks, Irish flags, and many, many photos of Ireland.  The bar stools sport gleaming green leather.  Small wooden leprechauns fill every available niche.  Then, there is McGillicudy himself.  He is huge.  A black-haired, blue-eyed Celt, he hulks over the bar with such an overpowering presence that none dare question his authority.  Tall, fat tankards look tiny in his hands.  He is the chief loremaster on Celtic beings hereabouts.  Many is the time he has filled the bar just by holding forth on such arcane topics as banshees, hobgoblins, and the irresistible, incredibly sensuous White Ladies.  He knows them all.
    There is a small vial behind the bar.
    There is a large book sitting on the bar surrounded by beer tankards.
 
@@ -475,10 +422,7 @@ You pick up the large book.
 [ Parking Lot                                          Score: 180  Moves: 76 ]
 You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
 
-Your car is not here.  There is some broken glass in the parking space
-where you left it.  It looks to have been stolen, and that means you'll
-have to walk.  Too bad, but it is good for you, unless of course, you
-subscribe to the limited heartbeat theory.
+Your car is not here.  There is some broken glass in the parking space where you left it.  It looks to have been stolen, and that means you'll have to walk.  Too bad, but it is good for you, unless of course, you subscribe to the limited heartbeat theory.
    There is a wrinkled piece of paper on the ground at your feet.
 
 > w
@@ -487,15 +431,7 @@ You are standing in a sunlit area of the local park.  Before you, you see many b
 
 > w
 [ Park                                                 Score: 180  Moves: 78 ]
-You are in a park.  Scattered about the perimeter of the clearing in which
-you are standing are a large number of peoples wearing tie-dyed clothes.
-They are all engaged in hugging trees.  Some of them are talking or singing
-to the trees.  You feel as though you have stepped into a time warp and ended
-up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows
-against your feet.  Heart pounding and with a frisson of foreboding, you pick
-it up, expecting to see a 1960's dateline, but no, it portrays the current
-date.  Relieved, you toss the paper back to the ground, eliciting reproachful
-stares from the tree-huggers.  Paths lead off in several directions.
+You are in a park.  Scattered about the perimeter of the clearing in which you are standing are a large number of peoples wearing tie-dyed clothes. They are all engaged in hugging trees.  Some of them are talking or singing to the trees.  You feel as though you have stepped into a time warp and ended up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows against your feet.  Heart pounding and with a frisson of foreboding, you pick it up, expecting to see a 1960's dateline, but no, it portrays the current date.  Relieved, you toss the paper back to the ground, eliciting reproachful stares from the tree-huggers.  Paths lead off in several directions.
    There is a tall tree here.  It is an Eastern Hophornbeam.
 
 > w
@@ -508,15 +444,7 @@ You are standing at the base of a small, grassy knoll.  Before you, to the west,
 
 > w
 [ Perilous Chapel                                      Score: 180  Moves: 81 ]
-As you enter the chapel, a deep voice intones,  `Who is it that dares enter The
-Chapel Perilous?'  Then, complete silence falls, the voice does not return, in
-spite of your quavering answer.  It is very dark inside.  The only light comes
-from seven, tall, white candles that sit upon a wax coated altar.  The shadows
-play across the wall behind the altar.  There you see the shadowy shape of a
-mighty sword, although there is no object in the room capable of casting such
-a shadow.  As you stare at the wall, you notice a small discontinuity about six
-feet up the wall on the left hand side of the altar.  Looking closer, you see a
-small door that is not shut tightly.
+As you enter the chapel, a deep voice intones,  `Who is it that dares enter The Chapel Perilous?'  Then, complete silence falls, the voice does not return, in spite of your quavering answer.  It is very dark inside.  The only light comes from seven, tall, white candles that sit upon a wax coated altar.  The shadows play across the wall behind the altar.  There you see the shadowy shape of a mighty sword, although there is no object in the room capable of casting such a shadow.  As you stare at the wall, you notice a small discontinuity about six feet up the wall on the left hand side of the altar.  Looking closer, you see a small door that is not shut tightly.
    There is a small cubbyhole here.
 
 > open cubbyhole
@@ -559,8 +487,7 @@ Thus saying, he stands upon his head, awaiting your answer.
 [ Park                                                 Score: 230  Moves: 88 ]
 You threaten the torred with the steel paring knife, and he cringes in abject terror.  As you watch, he slinks away and disappears from view.
 
-You are alone with the dark stone bench in the cool darkness that the
-evergreens cast upon your face and hands.
+You are alone with the dark stone bench in the cool darkness that the evergreens cast upon your face and hands.
    There is a thin HASP here.
 
 > get hasp
@@ -569,15 +496,7 @@ You pick up the thin hasp.
 
 > e
 [ Park                                                 Score: 230  Moves: 90 ]
-You are in a park.  Scattered about the perimeter of the clearing in which
-you are standing are a large number of peoples wearing tie-dyed clothes.
-They are all engaged in hugging trees.  Some of them are talking or singing
-to the trees.  You feel as though you have stepped into a time warp and ended
-up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows
-against your feet.  Heart pounding and with a frisson of foreboding, you pick
-it up, expecting to see a 1960's dateline, but no, it portrays the current
-date.  Relieved, you toss the paper back to the ground, eliciting reproachful
-stares from the tree-huggers.  Paths lead off in several directions.
+You are in a park.  Scattered about the perimeter of the clearing in which you are standing are a large number of peoples wearing tie-dyed clothes. They are all engaged in hugging trees.  Some of them are talking or singing to the trees.  You feel as though you have stepped into a time warp and ended up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows against your feet.  Heart pounding and with a frisson of foreboding, you pick it up, expecting to see a 1960's dateline, but no, it portrays the current date.  Relieved, you toss the paper back to the ground, eliciting reproachful stares from the tree-huggers.  Paths lead off in several directions.
    There is a tall tree here.  It is an Eastern Hophornbeam.
 
 > e
@@ -588,10 +507,7 @@ You are standing in a sunlit area of the local park.  Before you, you see many b
 [ Parking Lot                                          Score: 230  Moves: 92 ]
 You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
 
-Your car is not here.  There is some broken glass in the parking space
-where you left it.  It looks to have been stolen, and that means you'll
-have to walk.  Too bad, but it is good for you, unless of course, you
-subscribe to the limited heartbeat theory.
+Your car is not here.  There is some broken glass in the parking space where you left it.  It looks to have been stolen, and that means you'll have to walk.  Too bad, but it is good for you, unless of course, you subscribe to the limited heartbeat theory.
    There is a wrinkled piece of paper on the ground at your feet.
 
 > e
@@ -618,10 +534,7 @@ You see a strange figure by the pond.  He is wearing what appears to be an antiq
 
 > ne
 [ NPL site                                             Score: 240  Moves: 98 ]
-The eastern shore of the lake lies to the north.  You see a small stream
-flowing out of the lake to the east.  A raccoon is washing something in the
-stream.  When it sees you, the raccoon drops its treasure, and flees,
-chittering as it goes.
+The eastern shore of the lake lies to the north.  You see a small stream flowing out of the lake to the east.  A raccoon is washing something in the stream.  When it sees you, the raccoon drops its treasure, and flees, chittering as it goes.
    There is a key here.
 
 > get key
@@ -638,10 +551,7 @@ You are standing in a test pit.  It is very damp here, and the wiggling ends of 
 
 > w
 [ Dim grotto                                          Score: 240  Moves: 102 ]
-You are standing in a dim grotto.  What light there is comes down from the
-sloping passage up to the test pit to the east.  There is a path to the south.
-On the wall you see a small sign, with letters consisting of what appears to
-be dried blood.
+You are standing in a dim grotto.  What light there is comes down from the sloping passage up to the test pit to the east.  There is a path to the south. On the wall you see a small sign, with letters consisting of what appears to be dried blood.
    There is a small sign here.
 
 > s
@@ -657,9 +567,7 @@ As you stand considering this sign, a vast array of very tiny individuals pass y
               The toxic waste is gone.
               Ding dong, the toxic waste is gone.
 
-So singing they proceed out of the room into the test pit beyond, and up the
-ladder.
-There is a path to the southeast.
+So singing they proceed out of the room into the test pit beyond, and up the ladder. There is a path to the southeast.
    There is a Celtic harp here.
 
 > get harp
@@ -789,12 +697,7 @@ There is a door to the southeast.
 
 > se
 [ Elfland                                             Score: 300  Moves: 126 ]
-You find yourself at the landing of a funicular, high up on the side of an snow
-clad mountain.  It is very cold here.  Looking down, you see the car far below
-you heading your way.  Several thousand feet down, you see many dark evergreen
-trees that cover the lower slopes of the mountain.  The car is quite close now.
-There is no one in it.  Creaking ominously, the car crunches to a stop in the
-frigid air.  It is absolutely quiet here.
+You find yourself at the landing of a funicular, high up on the side of an snow clad mountain.  It is very cold here.  Looking down, you see the car far below you heading your way.  Several thousand feet down, you see many dark evergreen trees that cover the lower slopes of the mountain.  The car is quite close now. There is no one in it.  Creaking ominously, the car crunches to a stop in the frigid air.  It is absolutely quiet here.
    There is a small flyer stuck to the window of the car.
 
 > get flyer
@@ -805,10 +708,7 @@ You pick up the small flyer.
 [ Dim grotto                                          Score: 300  Moves: 128 ]
 You type the magic word, and the car door slides open silently.  The car is empty, so you sit wherever you please.  Swaying with the wind, the car moves down the cable with an occasional scraping sound.  The ride is uneventful, and you soon find yourself deposited back where you began your travels through Elfland.
 
-You are standing in a dim grotto.  What light there is comes down from the
-sloping passage up to the test pit to the east.  There is a path to the south.
-On the wall you see a small sign, with letters consisting of what appears to
-be dried blood.
+You are standing in a dim grotto.  What light there is comes down from the sloping passage up to the test pit to the east.  There is a path to the south. On the wall you see a small sign, with letters consisting of what appears to be dried blood.
    There is a small sign here.
 
 > e
@@ -839,10 +739,7 @@ This is the staging area of the McArdle NPL site.  It consists of a 700 yard squ
 [ Parking Lot                                         Score: 300  Moves: 135 ]
 You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
 
-Your car is not here.  There is some broken glass in the parking space
-where you left it.  It looks to have been stolen, and that means you'll
-have to walk.  Too bad, but it is good for you, unless of course, you
-subscribe to the limited heartbeat theory.
+Your car is not here.  There is some broken glass in the parking space where you left it.  It looks to have been stolen, and that means you'll have to walk.  Too bad, but it is good for you, unless of course, you subscribe to the limited heartbeat theory.
    There is a wrinkled piece of paper on the ground at your feet.
 
 > s

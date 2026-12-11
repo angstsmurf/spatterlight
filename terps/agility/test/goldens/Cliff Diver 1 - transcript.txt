@@ -141,8 +141,7 @@ The hallway continues to the east. There's an open doorway to the north.
 
 > e
 [ Ninth Floor: East Hall                                 Score: 0  Moves: 16 ]
-End of the road. This is as far east as this hallway can go. There's a doorway
-just off to the south.
+End of the road. This is as far east as this hallway can go. There's a doorway just off to the south.
    There's a two-piece metal door set into the north wall.
 
 > s
@@ -166,8 +165,7 @@ Get the TAPE?  Ok, I reach over and pick up the TAPE.
 
 > n
 [ Ninth Floor: East Hall                                 Score: 0  Moves: 21 ]
-End of the road. This is as far east as this hallway can go. There's a doorway
-just off to the south.
+End of the road. This is as far east as this hallway can go. There's a doorway just off to the south.
    There's a two-piece metal door set into the north wall.
 
 > push door
@@ -308,8 +306,7 @@ The hallway continues to the east. There's an open doorway to the north.
 
 > e
 [ Ninth Floor: East Hall                                 Score: 0  Moves: 46 ]
-End of the road. This is as far east as this hallway can go. There's a doorway
-just off to the south.
+End of the road. This is as far east as this hallway can go. There's a doorway just off to the south.
    There's a two-piece metal door set into the north wall.
 
 > push door
@@ -694,8 +691,7 @@ I hear a whistling sound and feel a breeze blowing from the west.
 [ Seventh Floor: Stairwell                             Score: 30  Moves: 102 ]
 I'm at the top of a flight of wooden stairs that head down and to the south.
 
-There was a light fixture hanging overhead, but it was either burnt out or hit
-by something. The only light here is what's filtering up from down below.
+There was a light fixture hanging overhead, but it was either burnt out or hit by something. The only light here is what's filtering up from down below.
    There's an empty riser here, just ahead.
 
 > spread bottle on step
@@ -763,8 +759,7 @@ I see a wide ledge outside an open south window. Boy, it's cold out there tonigh
 
 > s
 [ Sixth floor: Ledge (west end)                        Score: 60  Moves: 112 ]
-I'm on a ledge that runs across the building. There's what looks like an open
-window just a few steps to the east. Boy, it's cold out here tonight.
+I'm on a ledge that runs across the building. There's what looks like an open window just a few steps to the east. Boy, it's cold out here tonight.
    You know, I'm surprised. This ledge is really quite sturdy.
 
 > e
@@ -914,8 +909,7 @@ I see a wide ledge outside an open south window. Boy, it's cold out there tonigh
 
 > s
 [ Sixth floor: Ledge (west end)                        Score: 60  Moves: 136 ]
-I'm on a ledge that runs across the building. There's what looks like an open
-window just a few steps to the east. Boy, it's cold out here tonight.
+I'm on a ledge that runs across the building. There's what looks like an open window just a few steps to the east. Boy, it's cold out here tonight.
    You know, I'm surprised. This ledge is really quite sturdy.
 
 > tie string to balloon
@@ -1087,8 +1081,7 @@ I can see dancing lights coming from an area off to the south.
 [ Fifth Floor: Stairwell                              Score: 100  Moves: 162 ]
 I'm at the top of a flight of stairs that go down and turn to the south.
 
-There it is again. I distinctly hear water running. The sound's coming from an
-area behind the wall just in front of me, downstairs.
+There it is again. I distinctly hear water running. The sound's coming from an area behind the wall just in front of me, downstairs.
    Speaking of which, these metal stairs are far more substantial than wood.
 
 > climb stairs
@@ -1335,9 +1328,7 @@ Get the GLASS?  Ok, I reach over and pick up the GLASS.
 
 > s
 [ Second Floor: Bandstand                             Score: 280  Moves: 193 ]
-An allergy to tropical plants would be a disadvantage to the musician who had
-to sit in on a session. These plants give new meaning to the phrase, "It's a
-jungle out there."
+An allergy to tropical plants would be a disadvantage to the musician who had to sit in on a session. These plants give new meaning to the phrase, "It's a jungle out there."
    Some jazz musician left his flute here.
    There's a compressed tree near the back of the bandstand.
    There's an air register directly overhead, in the ceiling.
@@ -1379,14 +1370,12 @@ It doesn't make any difference. The rope's reacting to the flute and beginning t
 [ Second Floor: East Hall                             Score: 280  Moves: 200 ]
 Easy, big fella. All I'm going to do is reach out, put my arms around you, and climb down to the floor. Can you believe this?  I'm sitting here talking to a floating rope. [CLIMBING DOWN THE ROPE]
 
-This is more of a landing than a hallway. To the west is that full-length win-
-dow I was looking through. That flight of stairs is just off to the east.
+This is more of a landing than a hallway. To the west is that full-length window I was looking through. That flight of stairs is just off to the east.
    The rope's hanging, uncoiled, between the air duct and the floor.
 
 > e
 [ Second Floor: Stairwell                             Score: 280  Moves: 201 ]
-I'm at the top of a flight of stairs that head down to the east. Up here I can
-see where they make a sharp u-turn about halfway along, continuing on down.
+I'm at the top of a flight of stairs that head down to the east. Up here I can see where they make a sharp u-turn about halfway along, continuing on down.
    Good, there's more of those substanstial metal stairs.
 
 > climb stairs

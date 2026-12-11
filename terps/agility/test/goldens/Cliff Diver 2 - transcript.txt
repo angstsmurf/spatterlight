@@ -125,10 +125,7 @@ Now what? northeast
 
 Warehouse     █        Office
 
-I'm inside the main office of Dennis Valeux's warehouse. Wow, what a pig sty.
-Four huge galleries displaying beautiful works of art, and his warehouse staff
-has to work in these conditions. I've seen pictures of prison farms that pro-
-vided better surroundings than this. I wouldn't sit down without a seat cover.
+I'm inside the main office of Dennis Valeux's warehouse. Wow, what a pig sty. Four huge galleries displaying beautiful works of art, and his warehouse staff has to work in these conditions. I've seen pictures of prison farms that provided better surroundings than this. I wouldn't sit down without a seat cover.
    There's a brown desk (along that north wall)
       The desk has a matching brown drawer
    A Siberian Malamute looks up at me
@@ -170,9 +167,7 @@ Warehouse                  NE
 
 I'm east of an open storage area, with a doorway to the northeast. From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
 
-One other route( south ) crosses a storage area for a marble fountain and its
-grey stone and ceramic tile enclosure. The overhead lights have been turned
-off, making it darker here than it is out in the center of the warehouse.
+One other route( south ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
    Sonia walks over and sits down beside me
 
 Now what? southwest
@@ -180,9 +175,7 @@ Now what? southwest
 
 Warehouse            (Center)
 
-I'm in the center of the warehouse, under a huge skylight. There's not a cloud
-in the sky this afternoon and the sun is directly overhead, shining down onto
-me and everything around me.
+I'm in the center of the warehouse, under a huge skylight. There's not a cloud in the sky this afternoon and the sun is directly overhead, shining down onto me and everything around me.
    Sonia walks over and sits down beside me
     The Foreman has moved around in front of me
 
@@ -236,10 +229,7 @@ MARIPOSA       ╝      FLORIDA
 
 I'm at the corner of Mariposa( west ) and Florida( north ).
 
-Somebody forgot his copy of the Chronicle. Too late now, the wind has picked
-it up and blown it down the street. A Datebook article reported an accident
-involving Michelle Pfeiffer down in Monterey. The article reported that, "the
-area in which Miss Pfeiffer was injured is most scenic." Yeah ... I'll bet!
+Somebody forgot his copy of the Chronicle. Too late now, the wind has picked it up and blown it down the street. A Datebook article reported an accident involving Michelle Pfeiffer down in Monterey. The article reported that, "the area in which Miss Pfeiffer was injured is most scenic." Yeah ... I'll bet!
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -278,10 +268,7 @@ ANNIE        ╚         MARKET
 
 I'm at the corner of Annie( north ) and Market( west ).
 
-That's Pearl Lu'Stre standing out in front of Macklen's bookstore across the
-street. Don't let those baby-blue eyes, her high coquettish giggle, or that
-skimpy high-school "rah-rah-rah" cheerleader's outfit fool you. Pearl (Joan
-Tillerman) is one tough operator. She takes major credit cards - literally!
+That's Pearl Lu'Stre standing out in front of Macklen's bookstore across the street. Don't let those baby-blue eyes, her high coquettish giggle, or that skimpy high-school "rah-rah-rah" cheerleader's outfit fool you. Pearl (Joan Tillerman) is one tough operator. She takes major credit cards - literally!
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -301,11 +288,7 @@ MARKET         ╝          3RD
 
 I'm at the corner of Market( east ) and 3rd( north ).
 
-Giuseppe Garasamonde has been standing at that corner across the street - from
-11:00a to 4:00p every day (except when it rains) - for over 40 years; a third
-generation hurdy-gurdy. Every day he appears - on time - with his faded green
-jacket, Spumone XII (his monkey), and his authentic 1891 "Muzio Bros." Italian
-street organ (handed down to him from his great-great-grandfather, Andisio).
+Giuseppe Garasamonde has been standing at that corner across the street - from 11:00a to 4:00p every day (except when it rains) - for over 40 years; a third generation hurdy-gurdy. Every day he appears - on time - with his faded green jacket, Spumone XII (his monkey), and his authentic 1891 "Muzio Bros." Italian street organ (handed down to him from his great-great-grandfather, Andisio).
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -340,10 +323,7 @@ MISSOURI     ╚       MARIPOSA
 
 I'm at the corner of Missouri( north ) and Mariposa( east ).
 
-The Wilson triplets decided to pool their resources and invest in a sailboat;
-a tri-maran, or three-hull. They take turns taking it out every third weekend.
-They don't get along too well and I hope they don't develop sibling rivalry.
-I'd hate to be around when they start arguing over who receives which hull.
+The Wilson triplets decided to pool their resources and invest in a sailboat; a tri-maran, or three-hull. They take turns taking it out every third weekend. They don't get along too well and I hope they don't develop sibling rivalry. I'd hate to be around when they start arguing over who receives which hull.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -363,10 +343,7 @@ MARIPOSA       ╝        TEXAS
 
 I'm at the corner of Mariposa( west ) and Texas( north ).
 
-Henry Rickall got his boat ready to sail through one of those LifeTime How-To
-series of informative books. He was doing great until LifeTime made a mistake
-and sent him a 2-hour video entitled "Disasters at Sea: Part 1, The Titanic".
-For two months you could find Henry scanning San Francisco Bay for icebergs.
+Henry Rickall got his boat ready to sail through one of those LifeTime How-To series of informative books. He was doing great until LifeTime made a mistake and sent him a 2-hour video entitled "Disasters at Sea: Part 1, The Titanic". For two months you could find Henry scanning San Francisco Bay for icebergs.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -374,8 +351,7 @@ Now what? north
 
 TEXAS          ║        TEXAS
 
-I'm facing Texas. 17th is to the north. Mariposa is off to the south.
-Dennis Valeux's Eastside Gallery is to the west.
+I'm facing Texas. 17th is to the north. Mariposa is off to the south. Dennis Valeux's Eastside Gallery is to the west.
    There's a Rt-80 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -387,10 +363,7 @@ Eastside                Lobby
 
 Artistic works are displayed here and in areas to the south and southwest.
 
-To the west, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the west, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -400,10 +373,7 @@ Eastside                   SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-The paintings displayed in this area are subtle in their presentation; hiding
-a message that appears only after repeated viewings. I read that in Artistic
-Appreciative; a magazine I fished out of a waste basket while waiting for the
-cablecar to show up in Union Square.
+The paintings displayed in this area are subtle in their presentation; hiding a message that appears only after repeated viewings. I read that in Artistic Appreciative; a magazine I fished out of a waste basket while waiting for the cablecar to show up in Union Square.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -411,9 +381,7 @@ Now what? west
 
 Eastside                    S
 
-Areas to the east, west, northeast and northwest display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the east, west, northeast and northwest display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -423,10 +391,7 @@ Eastside                   SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-I could never see myself taking up a brush, dipping it into some paint, and
-putting my thoughts down upon a blank canvas. I'd get started on some idea,
-make a mistake, dip the brush into the white paint and erase all my effort in
-a pointless attempt to start over. My best work would be "Blank Canvas".
+I could never see myself taking up a brush, dipping it into some paint, and putting my thoughts down upon a blank canvas. I'd get started on some idea, make a mistake, dip the brush into the white paint and erase all my effort in a pointless attempt to start over. My best work would be "Blank Canvas".
    There's a single ocean painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -437,8 +402,7 @@ Eastside                    W
 
 Areas to the north, south, northeast and southeast display many fine works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -449,10 +413,7 @@ Eastside                   NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-"Still Life", another name for "Picture of a bowl of fruit". My uncle went out
-for painting; tried his hand at "Still Life". Well, actually he had my sister
-and I sit in his "drawing room" and he kept telling us to "sit still" or he'd
-brain us. In less than a month he lost interest in painting. Took up stamps.
+"Still Life", another name for "Picture of a bowl of fruit". My uncle went out for painting; tried his hand at "Still Life". Well, actually he had my sister and I sit in his "drawing room" and he kept telling us to "sit still" or he'd brain us. In less than a month he lost interest in painting. Took up stamps.
    Sonia walks over and sits down beside me
    A well-dressed gentleman acknowledges me by snapping to attention
 
@@ -461,8 +422,7 @@ Now what? east
 
 Eastside                    N
 
-Artistic works are displayed here and in areas to the west and southwest.
-There's an open doorway to the east.
+Artistic works are displayed here and in areas to the west and southwest. There's an open doorway to the east.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -504,8 +464,7 @@ Now what? west
 
 Eastside                    N
 
-Artistic works are displayed here and in areas to the west and southwest.
-There's an open doorway to the east.
+Artistic works are displayed here and in areas to the west and southwest. There's an open doorway to the east.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -515,10 +474,7 @@ Eastside                   NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-"Still Life", another name for "Picture of a bowl of fruit". My uncle went out
-for painting; tried his hand at "Still Life". Well, actually he had my sister
-and I sit in his "drawing room" and he kept telling us to "sit still" or he'd
-brain us. In less than a month he lost interest in painting. Took up stamps.
+"Still Life", another name for "Picture of a bowl of fruit". My uncle went out for painting; tried his hand at "Still Life". Well, actually he had my sister and I sit in his "drawing room" and he kept telling us to "sit still" or he'd brain us. In less than a month he lost interest in painting. Took up stamps.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -528,8 +484,7 @@ Eastside                    W
 
 Areas to the north, south, northeast and southeast display many fine works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -539,10 +494,7 @@ Eastside                   SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-I could never see myself taking up a brush, dipping it into some paint, and
-putting my thoughts down upon a blank canvas. I'd get started on some idea,
-make a mistake, dip the brush into the white paint and erase all my effort in
-a pointless attempt to start over. My best work would be "Blank Canvas".
+I could never see myself taking up a brush, dipping it into some paint, and putting my thoughts down upon a blank canvas. I'd get started on some idea, make a mistake, dip the brush into the white paint and erase all my effort in a pointless attempt to start over. My best work would be "Blank Canvas".
    There's a single ocean painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -570,9 +522,7 @@ Sonia pauses to bring her paw up and wipe the corner of her eye.
 
 Eastside                    S
 
-Areas to the east, west, northeast and northwest display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the east, west, northeast and northwest display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -582,10 +532,7 @@ Eastside                   SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-The paintings displayed in this area are subtle in their presentation; hiding
-a message that appears only after repeated viewings. I read that in Artistic
-Appreciative; a magazine I fished out of a waste basket while waiting for the
-cablecar to show up in Union Square.
+The paintings displayed in this area are subtle in their presentation; hiding a message that appears only after repeated viewings. I read that in Artistic Appreciative; a magazine I fished out of a waste basket while waiting for the cablecar to show up in Union Square.
    Sonia walks over and sits down beside me
    A well-dressed gentleman acknowledges me by snapping to attention
 
@@ -596,10 +543,7 @@ Eastside                Lobby
 
 Artistic works are displayed here and in areas to the south and southwest.
 
-To the west, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the west, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -607,8 +551,7 @@ Now what? east
 
 TEXAS          ║        TEXAS
 
-I'm facing Texas. 17th is to the north. Mariposa is off to the south.
-Dennis Valeux's Eastside Gallery is to the west.
+I'm facing Texas. 17th is to the north. Mariposa is off to the south. Dennis Valeux's Eastside Gallery is to the west.
    There's a Rt-80 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -635,10 +578,7 @@ GREENWICH      ╗     FRANKLIN
 
 I'm at the corner of Greenwich( west ) and Franklin( south ).
 
-Traffic along Van Ness Avenue, the next block over, seems to be moving right
-along. No four car tie-ups, fender-benders, shouting matches, or intersection
-gridlock to frazzle nerves and lengthen on-the-go power lunches and cellular
-business communications. How's today's busy CEO suppose to get any work done?
+Traffic along Van Ness Avenue, the next block over, seems to be moving right along. No four car tie-ups, fender-benders, shouting matches, or intersection gridlock to frazzle nerves and lengthen on-the-go power lunches and cellular business communications. How's today's busy CEO suppose to get any work done?
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -646,8 +586,7 @@ Now what? west
 
 GREENWICH     ═     GREENWICH
 
-I'm facing Greenwich. Gough is to the west. Franklin is off to the east.
-Dennis Valeux's Northside Gallery is south.
+I'm facing Greenwich. Gough is to the west. Franklin is off to the east. Dennis Valeux's Northside Gallery is south.
    There's a Rt-3 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -658,10 +597,7 @@ Northside               Lobby
 
 Artistic works are displayed here and in areas to the east and southeast.
 
-To the south, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the south, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -671,10 +607,7 @@ Northside                  NE
 
 I'm in the gallery's northeast corner. There are areas to the west and south.
 
-The paintings displayed in this area are quiet in their presentation; their
-tone and texture are soft, their colors specifically blended to appeal to a
-less hurried individual. I read that in Artistic Appreciative; a magazine I
-thumbed through while riding the BART train under the bay over to Oakland.
+The paintings displayed in this area are quiet in their presentation; their tone and texture are soft, their colors specifically blended to appeal to a less hurried individual. I read that in Artistic Appreciative; a magazine I thumbed through while riding the BART train under the bay over to Oakland.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -682,9 +615,7 @@ Now what? south
 
 Northside                   E
 
-Areas to the north, south, northwest and southwest display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the north, south, northwest and southwest display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -694,10 +625,7 @@ Northside                  SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-It seems a shame. An artist spends the better part of his or her life working
-day and night on a project, only to have that work displayed in some gallery
-where people who don't know their Vermeers from their Manets waltz by saying,
-"Oh yes, very nice. Very, very ... very nice." What's this world coming to?
+It seems a shame. An artist spends the better part of his or her life working day and night on a project, only to have that work displayed in some gallery where people who don't know their Vermeers from their Manets waltz by saying, "Oh yes, very nice. Very, very ... very nice." What's this world coming to?
    There's one oil painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -708,8 +636,7 @@ Northside                   S
 
 Areas to the east, west, northeast and northwest display many artistic works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -719,10 +646,7 @@ Northside                  SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-The artists in this area tend to be rather heavy-handed in their use of color
-and texture. They scream at their viewer through the bristles of the brush. I
-don't care for this type of painting and I couldn't possibly see one of these
-in my apartment (for one thing, I'd have to move to a bigger apartment).
+The artists in this area tend to be rather heavy-handed in their use of color and texture. They scream at their viewer through the bristles of the brush. I don't care for this type of painting and I couldn't possibly see one of these in my apartment (for one thing, I'd have to move to a bigger apartment).
    Sonia walks over and sits down beside me
    A young man acknowledges me with a nod
 
@@ -732,8 +656,7 @@ Sonia stops to give herself a healthy, "all-over, head-to-tail" shakedown.
 
 Northside                   W
 
-Artistic works are displayed here and in areas to the south and southeast.
-There's an open doorway to the north.
+Artistic works are displayed here and in areas to the south and southeast. There's an open doorway to the north.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -776,8 +699,7 @@ Now what? south
 
 Northside                   W
 
-Artistic works are displayed here and in areas to the south and southeast.
-There's an open doorway to the north.
+Artistic works are displayed here and in areas to the south and southeast. There's an open doorway to the north.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -787,10 +709,7 @@ Northside                  SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-The artists in this area tend to be rather heavy-handed in their use of color
-and texture. They scream at their viewer through the bristles of the brush. I
-don't care for this type of painting and I couldn't possibly see one of these
-in my apartment (for one thing, I'd have to move to a bigger apartment).
+The artists in this area tend to be rather heavy-handed in their use of color and texture. They scream at their viewer through the bristles of the brush. I don't care for this type of painting and I couldn't possibly see one of these in my apartment (for one thing, I'd have to move to a bigger apartment).
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -800,8 +719,7 @@ Northside                   S
 
 Areas to the east, west, northeast and northwest display many artistic works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -811,10 +729,7 @@ Northside                  SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-It seems a shame. An artist spends the better part of his or her life working
-day and night on a project, only to have that work displayed in some gallery
-where people who don't know their Vermeers from their Manets waltz by saying,
-"Oh yes, very nice. Very, very ... very nice." What's this world coming to?
+It seems a shame. An artist spends the better part of his or her life working day and night on a project, only to have that work displayed in some gallery where people who don't know their Vermeers from their Manets waltz by saying, "Oh yes, very nice. Very, very ... very nice." What's this world coming to?
    There's one oil painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -838,9 +753,7 @@ Sonia pauses to sniff at something on the ground. She sees it ... I can't.
 
 Northside                   E
 
-Areas to the north, south, northwest and southwest display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the north, south, northwest and southwest display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -851,10 +764,7 @@ Northside                  NE
 
 I'm in the gallery's northeast corner. There are areas to the west and south.
 
-The paintings displayed in this area are quiet in their presentation; their
-tone and texture are soft, their colors specifically blended to appeal to a
-less hurried individual. I read that in Artistic Appreciative; a magazine I
-thumbed through while riding the BART train under the bay over to Oakland.
+The paintings displayed in this area are quiet in their presentation; their tone and texture are soft, their colors specifically blended to appeal to a less hurried individual. I read that in Artistic Appreciative; a magazine I thumbed through while riding the BART train under the bay over to Oakland.
    Sonia walks over and sits down beside me
    A young man acknowledges me with a nod
 
@@ -865,10 +775,7 @@ Northside               Lobby
 
 Artistic works are displayed here and in areas to the east and southeast.
 
-To the south, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the south, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -876,8 +783,7 @@ Now what? north
 
 GREENWICH     ═     GREENWICH
 
-I'm facing Greenwich. Gough is to the west. Franklin is off to the east.
-Dennis Valeux's Northside Gallery is south.
+I'm facing Greenwich. Gough is to the west. Franklin is off to the east. Dennis Valeux's Northside Gallery is south.
    There's a Rt-3 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -888,10 +794,7 @@ GOUGH        ╔      GREENWICH
 
 I'm at the corner of Gough( south ) and Greenwich( east ).
 
-That's odd. Along this street, this day of the week and this hour of the day,
-traffic should be heavier; orderly, yet congested. There's far too much day-
-light between those bumpers. I know, some driver thought the city had one too
-many stoplights and knocked a few over to keep them from multiplying. Right...
+That's odd. Along this street, this day of the week and this hour of the day, traffic should be heavier; orderly, yet congested. There's far too much daylight between those bumpers. I know, some driver thought the city had one too many stoplights and knocked a few over to keep them from multiplying. Right...
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -925,10 +828,7 @@ ARMY           ╝       CHURCH
 
 I'm at the corner of Army( west ) and Church( north ).
 
-When I was younger, traveling with my folks, I used to bring home sand from a
-far-away beach in a cardboard box. I have to laugh as I watch this 5-year old
-across the street holding a quart jar of "San Francisco Water" like it was a
-stamped commemorative gold coin from the depository gift shop at Fort Knox.
+When I was younger, traveling with my folks, I used to bring home sand from a far-away beach in a cardboard box. I have to laugh as I watch this 5-year old across the street holding a quart jar of "San Francisco Water" like it was a stamped commemorative gold coin from the depository gift shop at Fort Knox.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -936,8 +836,7 @@ Now what? west
 
 ARMY          ═          ARMY
 
-I'm facing Army. Sanchez is off to the west. Church is to the east.
-Dennis Valeux's Southside Gallery is north.
+I'm facing Army. Sanchez is off to the west. Church is to the east. Dennis Valeux's Southside Gallery is north.
    There's a Rt-120 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -948,10 +847,7 @@ Southside               Lobby
 
 Artistic works are displayed here and in areas to the west and northwest.
 
-To the north, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the north, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -961,10 +857,7 @@ Southside                  SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-The paintings displayed in this area are noisy; attempting to say too much at
-one time to the unaware and, as is the case, unfortunate viewer. I read that
-in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop
-out at San Francisco International Airport.
+The paintings displayed in this area are noisy; attempting to say too much at one time to the unaware and, as is the case, unfortunate viewer. I read that in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop out at San Francisco International Airport.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -972,9 +865,7 @@ Now what? north
 
 Southside                   W
 
-Areas to the north, south, southeast and northeast display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the north, south, southeast and northeast display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -984,10 +875,7 @@ Southside                  NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gil-
-bert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking
-down at these galleries we've built and saying to themselves, "Look fellows,
-that tomato in the green skirt is admiring my picture." Yeah sure ... right!
+Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gilbert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking down at these galleries we've built and saying to themselves, "Look fellows, that tomato in the green skirt is admiring my picture." Yeah sure ... right!
    There's one lone painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -998,8 +886,7 @@ Southside                   N
 
 Areas to the east, west, southeast and southwest display many artistic works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -1009,10 +896,7 @@ Southside                  NE
 
 I'm in the gallery's northeast corner. There are areas to the south and west.
 
-I got to hand it to these object artists. They'll work for months making some-
-thing like a tin can look so real on canvas it'll fool you. I saw one fellow
-stand twelve minutes in front of what he thought was a picture of a fire door.
-Blew his mind when a city fire inspector opened the door and walked inside.
+I got to hand it to these object artists. They'll work for months making something like a tin can look so real on canvas it'll fool you. I saw one fellow stand twelve minutes in front of what he thought was a picture of a fire door. Blew his mind when a city fire inspector opened the door and walked inside.
    Sonia walks over and sits down beside me
    A simple-looking soul acknowledges me with a wholesome "Howdy!"
 
@@ -1021,8 +905,7 @@ Now what? south
 
 Southside                   E
 
-Artistic works are displayed here and in areas to the north and northwest.
-There's an open doorway to the south.
+Artistic works are displayed here and in areas to the north and northwest. There's an open doorway to the south.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1065,8 +948,7 @@ Now what? north
 
 Southside                   E
 
-Artistic works are displayed here and in areas to the north and northwest.
-There's an open doorway to the south.
+Artistic works are displayed here and in areas to the north and northwest. There's an open doorway to the south.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1076,10 +958,7 @@ Southside                  NE
 
 I'm in the gallery's northeast corner. There are areas to the south and west.
 
-I got to hand it to these object artists. They'll work for months making some-
-thing like a tin can look so real on canvas it'll fool you. I saw one fellow
-stand twelve minutes in front of what he thought was a picture of a fire door.
-Blew his mind when a city fire inspector opened the door and walked inside.
+I got to hand it to these object artists. They'll work for months making something like a tin can look so real on canvas it'll fool you. I saw one fellow stand twelve minutes in front of what he thought was a picture of a fire door. Blew his mind when a city fire inspector opened the door and walked inside.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1089,8 +968,7 @@ Southside                   N
 
 Areas to the east, west, southeast and southwest display many artistic works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1100,10 +978,7 @@ Southside                  NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gil-
-bert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking
-down at these galleries we've built and saying to themselves, "Look fellows,
-that tomato in the green skirt is admiring my picture." Yeah sure ... right!
+Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gilbert Stuart, Giovanni Tiepolo, all the great masters - up in heaven - looking down at these galleries we've built and saying to themselves, "Look fellows, that tomato in the green skirt is admiring my picture." Yeah sure ... right!
    There's one lone painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -1126,9 +1001,7 @@ Now what? south
 
 Southside                   W
 
-Areas to the north, south, southeast and northeast display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the north, south, southeast and northeast display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1138,10 +1011,7 @@ Southside                  SW
 
 I'm in the gallery's southwest corner. There are areas to the north and east.
 
-The paintings displayed in this area are noisy; attempting to say too much at
-one time to the unaware and, as is the case, unfortunate viewer. I read that
-in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop
-out at San Francisco International Airport.
+The paintings displayed in this area are noisy; attempting to say too much at one time to the unaware and, as is the case, unfortunate viewer. I read that in Artistic Appreciative; a magazine I thumbed-through in the duty-free shop out at San Francisco International Airport.
    Sonia walks over and sits down beside me
    A simple-looking soul acknowledges me with a wholesome "Howdy!"
 
@@ -1152,10 +1022,7 @@ Southside               Lobby
 
 Artistic works are displayed here and in areas to the west and northwest.
 
-To the north, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the north, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1163,8 +1030,7 @@ Now what? south
 
 ARMY          ═          ARMY
 
-I'm facing Army. Sanchez is off to the west. Church is to the east.
-Dennis Valeux's Southside Gallery is north.
+I'm facing Army. Sanchez is off to the west. Church is to the east. Dennis Valeux's Southside Gallery is north.
    There's a Rt-120 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -1175,10 +1041,7 @@ SANCHEZ      ╚           ARMY
 
 I'm at the corner of Sanchez( north ) and Army( east ).
 
-Travelers will always be plagued with the question of what to bring back to
-those who couldn't travel with them. Watching this couple pack the car across
-the street, it's no question who'll get what. Grandma will enjoy that satin
-pillow from Alcatraz, and the nephews will go nuts over those cablecar shirts.
+Travelers will always be plagued with the question of what to bring back to those who couldn't travel with them. Watching this couple pack the car across the street, it's no question who'll get what. Grandma will enjoy that satin pillow from Alcatraz, and the nephews will go nuts over those cablecar shirts.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1206,8 +1069,7 @@ Despite the stops every five to ten blocks and the fact that two-thirds of the s
 
 44TH         ║           44TH
 
-I'm facing 44th. Irving is off to the north. Judah is to the south.
-Dennis Valeux's Westside Gallery is east.
+I'm facing 44th. Irving is off to the north. Judah is to the south. Dennis Valeux's Westside Gallery is east.
    There's a Rt-61 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -1218,10 +1080,7 @@ Westside                Lobby
 
 Artistic works are displayed here and in areas to the north and northeast.
 
-To the east, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the east, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1231,10 +1090,7 @@ Westside                   NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-The paintings displayed in this area are abstract; borne to life from sponta-
-neity. Without waiting to remove excess paint from the brush, these thoughts
-are put to the waiting canvas. I read that in Artistic Appreciative; a maga-
-zine I "read" while I waited for a burger and fries at Ghirardelli Square.
+The paintings displayed in this area are abstract; borne to life from spontaneity. Without waiting to remove excess paint from the brush, these thoughts are put to the waiting canvas. I read that in Artistic Appreciative; a magazine I "read" while I waited for a burger and fries at Ghirardelli Square.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -1242,9 +1098,7 @@ Now what? east
 
 Westside                    N
 
-Areas to the east, west, southwest and southeast display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the east, west, southwest and southeast display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -1254,10 +1108,7 @@ Westside                   NE
 
 I'm in the gallery's northeast corner. There are areas to the south and west.
 
-A gallery causes a person to dream. What a wonderful thought to be able to
-step into one of these works of art; to fish all day from the shore of that
-mirror-glass lake, to wander down that tree-lined road, to sit in that park
-and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
+A gallery causes a person to dream. What a wonderful thought to be able to step into one of these works of art; to fish all day from the shore of that mirror-glass lake, to wander down that tree-lined road, to sit in that park and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
    There's one large painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -1268,8 +1119,7 @@ Westside                    E
 
 Areas to the north, south, northwest and southwest display many fine works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1279,10 +1129,7 @@ Westside                   SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-Who comes up with these miniature paintings!?!  What's the point of painting a
-picture so small you have to haul out a magnifying glass to see the subject?
-Check out the work of Carl Rubio. That man spent three years painting the Mona
-Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
+Who comes up with these miniature paintings!?!  What's the point of painting a picture so small you have to haul out a magnifying glass to see the subject? Check out the work of Carl Rubio. That man spent three years painting the Mona Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
    Sonia walks over and sits down beside me
    An elderly chap acknowledges me with a proper British salute
 
@@ -1291,8 +1138,7 @@ Now what? west
 
 Westside                    S
 
-Artistic works are displayed here and in areas to the east and northeast.
-There's an open doorway to the west.
+Artistic works are displayed here and in areas to the east and northeast. There's an open doorway to the west.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1330,8 +1176,7 @@ Sonia puts her head down between her paws and rubs the top of her muzzle.
 
 Westside                    S
 
-Artistic works are displayed here and in areas to the east and northeast.
-There's an open doorway to the west.
+Artistic works are displayed here and in areas to the east and northeast. There's an open doorway to the west.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -1342,10 +1187,7 @@ Westside                   SE
 
 I'm in the gallery's southeast corner. There are areas to the north and west.
 
-Who comes up with these miniature paintings!?!  What's the point of painting a
-picture so small you have to haul out a magnifying glass to see the subject?
-Check out the work of Carl Rubio. That man spent three years painting the Mona
-Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
+Who comes up with these miniature paintings!?!  What's the point of painting a picture so small you have to haul out a magnifying glass to see the subject? Check out the work of Carl Rubio. That man spent three years painting the Mona Lisa onto the head of an ordinary straight pin. Now that, my friend, is art!
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1355,8 +1197,7 @@ Westside                    E
 
 Areas to the north, south, northwest and southwest display many fine works.
 
-This gallery is alive with color and activity; not half as dead and stuffy as
-I first thought it would be. Just goes to show how art can influence a person.
+This gallery is alive with color and activity; not half as dead and stuffy as I first thought it would be. Just goes to show how art can influence a person.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1366,10 +1207,7 @@ Westside                   NE
 
 I'm in the gallery's northeast corner. There are areas to the south and west.
 
-A gallery causes a person to dream. What a wonderful thought to be able to
-step into one of these works of art; to fish all day from the shore of that
-mirror-glass lake, to wander down that tree-lined road, to sit in that park
-and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
+A gallery causes a person to dream. What a wonderful thought to be able to step into one of these works of art; to fish all day from the shore of that mirror-glass lake, to wander down that tree-lined road, to sit in that park and have some dyspeptic pigeon miss you by "just that much!". Ah yes...
    There's one large painting displayed in this area
    Sonia walks over and sits down beside me
 
@@ -1392,9 +1230,7 @@ Now what? west
 
 Westside                    N
 
-Areas to the east, west, southwest and southeast display the works of many
-outstanding artists from around the world as well as local artists living in
-San Francisco and the surrounding Bay area.
+Areas to the east, west, southwest and southeast display the works of many outstanding artists from around the world as well as local artists living in San Francisco and the surrounding Bay area.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1404,10 +1240,7 @@ Westside                   NW
 
 I'm in the gallery's northwest corner. There are areas to the south and east.
 
-The paintings displayed in this area are abstract; borne to life from sponta-
-neity. Without waiting to remove excess paint from the brush, these thoughts
-are put to the waiting canvas. I read that in Artistic Appreciative; a maga-
-zine I "read" while I waited for a burger and fries at Ghirardelli Square.
+The paintings displayed in this area are abstract; borne to life from spontaneity. Without waiting to remove excess paint from the brush, these thoughts are put to the waiting canvas. I read that in Artistic Appreciative; a magazine I "read" while I waited for a burger and fries at Ghirardelli Square.
    Sonia walks over and sits down beside me
    An elderly chap acknowledges me with a proper British salute
 
@@ -1418,10 +1251,7 @@ Westside                Lobby
 
 Artistic works are displayed here and in areas to the north and northeast.
 
-To the east, in a naturally illuminated rotunda, a large fountain commands
-attention from the center of the gallery floor. The white marble fountain,
-surrounded by a grey stone and ceramic tile enclosure, provides a form of
-natural air conditioning throughout the entire gallery.
+To the east, in a naturally illuminated rotunda, a large fountain commands attention from the center of the gallery floor. The white marble fountain, surrounded by a grey stone and ceramic tile enclosure, provides a form of natural air conditioning throughout the entire gallery.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1429,8 +1259,7 @@ Now what? west
 
 44TH         ║           44TH
 
-I'm facing 44th. Irving is off to the north. Judah is to the south.
-Dennis Valeux's Westside Gallery is east.
+I'm facing 44th. Irving is off to the north. Judah is to the south. Dennis Valeux's Westside Gallery is east.
    There's a Rt-61 bus (parked at the curb)
    Sonia walks over and sits down beside me
 
@@ -1441,10 +1270,7 @@ Now what? north
 
 I'm at the corner of 44th( south ) and Irving( east ).
 
-Across the street, a family is preparing for a barbecue. Of course the reality
-of planning, assembling, and actually producing an outdoor dining event would
-never occur to these individuals. No, right now they're eagerly anticipatating
-the arrival of the caterers who'll supply the food, drinks, and mosquitoes.
+Across the street, a family is preparing for a barbecue. Of course the reality of planning, assembling, and actually producing an outdoor dining event would never occur to these individuals. No, right now they're eagerly anticipatating the arrival of the caterers who'll supply the food, drinks, and mosquitoes.
    Sonia walks over and sits down beside me
 
 Now what? east
@@ -1465,10 +1291,7 @@ IRVING         ╗         43RD
 
 I'm at the corner of Irving( west ) and 43rd( south ).
 
-Loudmouth over there is trying to help his neighbor by insisting that he take
-over the cooking chores; letting the neighbor mingle with his guests. Watching
-him poke at the steaks while he stirs the dying embers, I can understand the
-consensus amoung the guests regarding what to throw on the grill next, hmmmm?
+Loudmouth over there is trying to help his neighbor by insisting that he take over the cooking chores; letting the neighbor mingle with his guests. Watching him poke at the steaks while he stirs the dying embers, I can understand the consensus amoung the guests regarding what to throw on the grill next, hmmmm?
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1507,10 +1330,7 @@ CLEMENT        ╝         20TH
 
 I'm at the corner of Clement( west ) and 20th( north ).
 
-A retired movie set designer for MGM, now an independent landscape contractor
-(gardener), puts the finishing touches on three very impressive topiary trees
-in the front yard of a townhouse across the street. You know, I've never seen
-J. Paul Getty, Nelson Rockefeller, and Donald Trump looking any better.
+A retired movie set designer for MGM, now an independent landscape contractor (gardener), puts the finishing touches on three very impressive topiary trees in the front yard of a townhouse across the street. You know, I've never seen J. Paul Getty, Nelson Rockefeller, and Donald Trump looking any better.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1530,8 +1350,7 @@ La Chateau   Service Entrance
 
 What appears to be expensive Italian marble tile is in reality no-wax linoleum from New Jersey (You know, if I hadn't attended that Home Show over at the Cow Palace last September, I'd have never known the difference).
 
-The way west is blocked by a large fountain, but not entirely cut off. I can
-make my way around it to the northwest or southwest.
+The way west is blocked by a large fountain, but not entirely cut off. I can make my way around it to the northwest or southwest.
    Sonia walks over and sits down beside me
 
 Now what? northwest
@@ -1541,8 +1360,7 @@ La Chateau                 NE
 
 I'm between the hall and the 20th Avenue entrance, at the northeast corner of the fountain. I can see the service entrance to the southeast.
 
-From here, I can cross the hall( west ), take the long way( northwest ), or
-parallel the hall( south ). There's an open door to the northeast.
+From here, I can cross the hall( west ), take the long way( northwest ), or parallel the hall( south ). There's an open door to the northeast.
    Sonia walks over and sits down beside me
 
 Now what? west
@@ -1552,8 +1370,7 @@ La Chateau                 NW
 
 I'm between the hall and the 21st Avenue entrance, at the northwest corner of the fountain. The french doors leading to the foyer are closed.
 
-From here, I can cross the hall( east ), take the long way( northeast ), or
-parallel the hall( south ). There's an open door to the northwest.
+From here, I can cross the hall( east ), take the long way( northeast ), or parallel the hall( south ). There's an open door to the northwest.
    Sonia walks over and sits down beside me
 
 Now what? south
@@ -1563,8 +1380,7 @@ La Chateau                 SW
 
 I'm between the hall and the 21st Avenue entrance, at the southwest corner of the fountain. The french doors leading to the foyer are closed.
 
-From here, I can cross the hall( east ), take the long way( southeast ), or
-parallel the hall( north ). There's an open door to the southwest.
+From here, I can cross the hall( east ), take the long way( southeast ), or parallel the hall( north ). There's an open door to the southwest.
    Sonia walks over and sits down beside me
 
 Now what? southwest
@@ -1572,10 +1388,7 @@ Now what? southwest
 
 La Chateau    █       Gallery
 
-A dozen or so paintings grace the walls of this pint-sized gallery; four early
-Botticelli's, two rare Gericault's, three old Chabas', three even older look-
-ing Van Gogh's, and a Albertinelli that's made one or two trips to the restor-
-ation lab. These are too valuable. No, this must be Valeux's private gallery.
+A dozen or so paintings grace the walls of this pint-sized gallery; four early Botticelli's, two rare Gericault's, three old Chabas', three even older looking Van Gogh's, and a Albertinelli that's made one or two trips to the restoration lab. These are too valuable. No, this must be Valeux's private gallery.
    There's one illuminated painting (hanging on that south wall)
    Sonia walks over and sits down beside me
 
@@ -1590,8 +1403,7 @@ La Chateau                 SW
 
 I'm between the hall and the 21st Avenue entrance, at the southwest corner of the fountain. The french doors leading to the foyer are closed.
 
-From here, I can cross the hall( east ), take the long way( southeast ), or
-parallel the hall( north ). There's an open door to the southwest.
+From here, I can cross the hall( east ), take the long way( southeast ), or parallel the hall( north ). There's an open door to the southwest.
    Sonia walks over and sits down beside me
 
 Now what? north
@@ -1601,8 +1413,7 @@ La Chateau                 NW
 
 I'm between the hall and the 21st Avenue entrance, at the northwest corner of the fountain. The french doors leading to the foyer are closed.
 
-From here, I can cross the hall( east ), take the long way( northeast ), or
-parallel the hall( south ). There's an open door to the northwest.
+From here, I can cross the hall( east ), take the long way( northeast ), or parallel the hall( south ). There's an open door to the northwest.
    Sonia walks over and sits down beside me
 
 Now what? northwest
@@ -1610,10 +1421,7 @@ Now what? northwest
 
 La Chateau    █         Study
 
-Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
-classic American and European literature, an original portrait of a reclining
-semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
-just have be Dennis Valeux's private study. An open door leads southeast.
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of classic American and European literature, an original portrait of a reclining semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This just have be Dennis Valeux's private study. An open door leads southeast.
    Sonia walks over and sits down beside me
 
 Now what? examine the painting
@@ -1637,9 +1445,7 @@ The name of the work is Venus and Cupid, by Diego Velazquez (1599-1660).
 
 The picture is not hung in the conventional gallery display style, but appears to be mounted to the wall in a heavy wooden frame. You can just see the joints of a piano hinge running along the length of the left side of the frame.
 
-Someone painted a picture of a framed portrait directly onto the wall behind
-the frame (amateur attempt at humor). It's faded away to less than a shadow.
-Which contains:
+Someone painted a picture of a framed portrait directly onto the wall behind the frame (amateur attempt at humor). It's faded away to less than a shadow. Which contains:
    There's a wall safe  (Inside original portrait)
    There's a combination lock  (Inside original portrait)
 
@@ -1687,10 +1493,7 @@ Now what? look
 
 La Chateau    █         Study
 
-Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
-classic American and European literature, an original portrait of a reclining
-semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
-just have be Dennis Valeux's private study. An open door leads southeast.
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of classic American and European literature, an original portrait of a reclining semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This just have be Dennis Valeux's private study. An open door leads southeast.
       There's a wall safe  (Inside original portrait)
          There's what looks like someone's bank statement
       There's a combination lock  (Inside original portrait)
@@ -1709,21 +1512,14 @@ Now what? look
 
 La Chateau    █         Study
 
-Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of
-classic American and European literature, an original portrait of a reclining
-semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This
-just have be Dennis Valeux's private study. An open door leads southeast.
+Plush, deep-pile carpeting, imported mahogany bookcases loaded with volumes of classic American and European literature, an original portrait of a reclining semi-nude by Velazquez gracing the wall behind the huge solid oak desk. This just have be Dennis Valeux's private study. An open door leads southeast.
       There's a wall safe  (Inside original portrait)
          There's what looks like someone's bank statement
       There's a combination lock  (Inside original portrait)
 
 Now what? examine the safe
 [ La Chateau    █         Study                       Score: 250  Moves: 156 ]
-Valeux uses an expensive but rather old-world gimmick to hide the location of
-an equally expensive and very hi-tech wall safe equipped with micro-circuitry
-(as evidenced by the LCD display in the door of the safe). The safe is secured
-by a combination lock (dial), of course (why doesn't that surprise me...).
-Which contains:
+Valeux uses an expensive but rather old-world gimmick to hide the location of an equally expensive and very hi-tech wall safe equipped with micro-circuitry (as evidenced by the LCD display in the door of the safe). The safe is secured by a combination lock (dial), of course (why doesn't that surprise me...). Which contains:
    There's what looks like someone's bank statement
 
 Now what? examine the statement
@@ -1891,10 +1687,7 @@ Now what? west
 
 Buddy's   1-Hour   Photo Shop
 
-Allen "Buddy" Richardson was a former photo-journalist for the Chronicle. His
-most prized possession is an autographed picture of Tony Bennett standing in
-front of a jukebox - his finger pressing B17, "New York, New York", by Frank
-Sinatra. Tony wrote, "Buddy, you print this and I'll break-a you face!  -TB".
+Allen "Buddy" Richardson was a former photo-journalist for the Chronicle. His most prized possession is an autographed picture of Tony Bennett standing in front of a jukebox - his finger pressing B17, "New York, New York", by Frank Sinatra. Tony wrote, "Buddy, you print this and I'll break-a you face!  -TB".
    Buddy looks up from behind the counter
 
 Now what? talk to buddy

@@ -72,9 +72,7 @@ to kick the door open, leading to a dark room.
 [Press any key...]
 
 [ Dark Pit                                                Score: 0  Moves: 0 ]
-You are in a deep pit. Climbing back up is simply impossible: the side of the
-pit is far too steep and is too slippery to grip. Through a shattered wooden
-door, you can faintly make out an exit to the west.
+You are in a deep pit. Climbing back up is simply impossible: the side of the pit is far too steep and is too slippery to grip. Through a shattered wooden door, you can faintly make out an exit to the west.
    There is a short metal bar here.
    There is a disposable flashlight here.
 
@@ -92,9 +90,7 @@ You pick up the metal bar.
 
 > w
 [ Storage Room                                            Score: 1  Moves: 4 ]
-You are in a small, dimly-lit room. Empty shelves line the wall; this must
-have been a storage room of some sort. A broken plastic door leads east, back
-to the pit you fell into. Another open door leads west.
+You are in a small, dimly-lit room. Empty shelves line the wall; this must have been a storage room of some sort. A broken plastic door leads east, back to the pit you fell into. Another open door leads west.
    There is a large wooden crate here.
    There is a small laser-powered handgun here.
    There is a grey wolf here, snarling and growling at you.
@@ -117,14 +113,12 @@ This is a well-lit corridor, leading north and south. To the east, an open door 
 
 > n
 [ N End of Corridor                                       Score: 1  Moves: 9 ]
-This is the north end of a long corridor. An open door leads east; an arch
-leads north.
+This is the north end of a long corridor. An open door leads east; an arch leads north.
    Over the arch is a sign.
 
 > n
 [ Entry Hall                                             Score: 1  Moves: 10 ]
-This is a small entry hall. An arch leads south to a corridor; smaller arches
-lead east and west. Another passage goes north.
+This is a small entry hall. An arch leads south to a corridor; smaller arches lead east and west. Another passage goes north.
    There is a metal desk near the door.
       There is a small drawer. (in the desk)
 
@@ -140,9 +134,7 @@ You pick up the plastic key.
 
 > e
 [ Collapsed Room                                         Score: 3  Moves: 13 ]
-Something terrible has happened here, probably a cave-in. The walls have
-collapsed, and all exits are blocked except the door to the west through which
-you entered. Dirt and mud cover much of the floor.
+Something terrible has happened here, probably a cave-in. The walls have collapsed, and all exits are blocked except the door to the west through which you entered. Dirt and mud cover much of the floor.
    There is a small, square, electronic module here.
 
 > get module
@@ -151,8 +143,7 @@ You pick up the rt module.
 
 > w
 [ Entry Hall                                             Score: 3  Moves: 15 ]
-This is a small entry hall. An arch leads south to a corridor; smaller arches
-lead east and west. Another passage goes north.
+This is a small entry hall. An arch leads south to a corridor; smaller arches lead east and west. Another passage goes north.
    There is a metal desk near the door.
       There is a small drawer. (in the desk)
 
@@ -178,8 +169,7 @@ This is the west end of a narrow corridor. Doors lead west, north and south.
 
 > s
 [ SW Cramped Bedroom                                     Score: 5  Moves: 21 ]
-This is a small room, apparently a bedroom. Four bunks are mounted on each of
-three walls -- it's hard to imagine how twelve people could share one room!
+This is a small room, apparently a bedroom. Four bunks are mounted on each of three walls -- it's hard to imagine how twelve people could share one room!
    There is an envelope here.
 
 > open envelope
@@ -206,15 +196,13 @@ This is the east end of a narrow corridor. An arch leads east; doors lead north 
 
 > e
 [ Entry Hall                                             Score: 5  Moves: 27 ]
-This is a small entry hall. An arch leads south to a corridor; smaller arches
-lead east and west. Another passage goes north.
+This is a small entry hall. An arch leads south to a corridor; smaller arches lead east and west. Another passage goes north.
    There is a metal desk near the door.
       There is a small drawer. (in the desk)
 
 > s
 [ N End of Corridor                                      Score: 5  Moves: 28 ]
-This is the north end of a long corridor. An open door leads east; an arch
-leads north.
+This is the north end of a long corridor. An open door leads east; an arch leads north.
    Over the arch is a sign.
 
 > s
@@ -227,9 +215,7 @@ This is the south end of a long north-south corridor. A door leads south. A larg
 
 > s
 [ Elevator                                               Score: 5  Moves: 31 ]
-This is an elevator car, with an electroluminescent control panel. The
-turbo-thrusters hum quietly beneath your feet, ready to rush you to your
-destination.
+This is an elevator car, with an electroluminescent control panel. The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
    There is a blue square visible on the control console.
 
 > push square
@@ -247,9 +233,7 @@ car is traveling.
 your surprise and confusion, the door opens behind you, to the south.
 On the control panel, a red triangle image appears.
 
-This is an elevator car, with an electroluminescent control panel. The
-turbo-thrusters hum quietly beneath your feet, ready to rush you to your
-destination.
+This is an elevator car, with an electroluminescent control panel. The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
    There is a red triangle visible on the control console.
 
 > s
@@ -302,8 +286,7 @@ This is an access walkway, leading to an open doorway to the east.
 
 > e
 [ Shuttle Bay 4                                          Score: 7  Moves: 45 ]
-This is Shuttle Bay Four, a typical space shuttle launching bay.
-A ramp leads up.
+This is Shuttle Bay Four, a typical space shuttle launching bay. A ramp leads up.
    There is a Warrior-Class space shuttle here.
 
 > u
@@ -316,22 +299,14 @@ You are on a platform outside the hatch leading into the shuttle. The hatch is o
 
 > e
 [ Auxiliary Airlock                                      Score: 7  Moves: 48 ]
-This is the shuttle's auxiliary airlock, used for boarding the shuttle before
-takeoff and also for emergencies when the main airlock is not functioning.
-There is a standard control panel here similar to the control panels used in
-most elevators. To the west is the hatch leading outside; to the east is a
-locked door.
+This is the shuttle's auxiliary airlock, used for boarding the shuttle before takeoff and also for emergencies when the main airlock is not functioning. There is a standard control panel here similar to the control panels used in most elevators. To the west is the hatch leading outside; to the east is a locked door.
    The image of a diamond is visible on the control panel.
 
 > push diamond
 [ Auxiliary Airlock                                      Score: 8  Moves: 49 ]
 When you touch the control panel's diamond icon, you hear a "click" as the outer door's lock releases, and motors grind as they close it. Another "click" locks the outer door tightly, and then you hear and feel the signs of re-pressurization as the air is replaced by canned gases. A gentle "pop" signals the release of the inner door's lock, and the motors grind again to lift the inner door clear so you can safely enter. You hear a "click" as the door locks into its open position.
 
-This is the shuttle's auxiliary airlock, used for boarding the shuttle before
-takeoff and also for emergencies when the main airlock is not functioning.
-There is a standard control panel here similar to the control panels used in
-most elevators. To the west is a locked hatch leading outside; to the east is
-an open door.
+This is the shuttle's auxiliary airlock, used for boarding the shuttle before takeoff and also for emergencies when the main airlock is not functioning. There is a standard control panel here similar to the control panels used in most elevators. To the west is a locked hatch leading outside; to the east is an open door.
    There is a white circle on the control console's touchscreen.
 
 > e
@@ -383,11 +358,7 @@ This is the shuttle's cargo bay. During any flight, it should be full of crates,
 
 > e
 [ Main Airlock                                          Score: 10  Moves: 60 ]
-This is the shuttle's main airlock, with a standard command console.. During
-space voyages, it is used to dock with space stations and other spacecraft.
-After landing, it is used to disembark and to load and unload cargo before the
-shuttle is raised to a launch position. When the shuttle is in launch
-position, all cargo and passengers must use the auxiliary airlock.
+This is the shuttle's main airlock, with a standard command console.. During space voyages, it is used to dock with space stations and other spacecraft. After landing, it is used to disembark and to load and unload cargo before the shuttle is raised to a launch position. When the shuttle is in launch position, all cargo and passengers must use the auxiliary airlock.
    The control panel displays a red oval.
 
 > w
@@ -412,11 +383,7 @@ This is the north end of the upper deck. It continues to the south; there is a d
 
 > n
 [ Bridge                                                Score: 10  Moves: 66 ]
-This is the bridge, the command hub of the shuttle. The only visible exit is
-to the south. Like most space vehicles, this one runs almost entirely
-automatically, with all flight parameters pre-programmed. There is a command
-console here, but it is dark. Mounted just below it is a small keyhole. It is
-currently set to 'off.'
+This is the bridge, the command hub of the shuttle. The only visible exit is to the south. Like most space vehicles, this one runs almost entirely automatically, with all flight parameters pre-programmed. There is a command console here, but it is dark. Mounted just below it is a small keyhole. It is currently set to 'off.'
    There is a small, round keyhole in the command console.
 
 > turn key

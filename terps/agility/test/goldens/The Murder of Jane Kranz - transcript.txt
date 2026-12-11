@@ -31,8 +31,7 @@ You, Pete Sharpeye, the famous private detective, are sitting in your office. Th
 o
 
 [ Outside the house.                                      Score: 0  Moves: 0 ]
-You are standing in front of the house. The house is in the old
-Victorian style. It has 3 floors.
+You are standing in front of the house. The house is in the old Victorian style. It has 3 floors.
    The door is closed.
    There is a handle on the door.
 
@@ -42,10 +41,7 @@ You press the handle and open the door. You can now enter the hall to the south.
 
 > s
 [ Main hall.                                              Score: 0  Moves: 2 ]
-You are in the main hall of the house. There is a carpet on the floor.
-There is a mirror and some paintings on the wall. You can go east to the
-stairs leading up on 1st floor and down in the cellar. The hall
-continues south.
+You are in the main hall of the house. There is a carpet on the floor. There is a mirror and some paintings on the wall. You can go east to the stairs leading up on 1st floor and down in the cellar. The hall continues south.
    The mirror is hanging besides the stairs.
    There is an old painting on the wall.
    There is an expensive carpet on the floor.
@@ -65,10 +61,7 @@ He continues, "The most weird thing is that the door was locked from the inside 
 
 After you have got this information you return to the fire place.
 
-You are in the southern part of the livingroom. This is the "cozy
-corner" of the room. There is a fireplace surrounded by a three-piece
-livingroom set. Above the fireplace is a painting by Renoir. The
-livingroom continues to the north.
+You are in the southern part of the livingroom. This is the "cozy corner" of the room. There is a fireplace surrounded by a three-piece livingroom set. Above the fireplace is a painting by Renoir. The livingroom continues to the north.
    There is a bottle of wine here. It is half full.
    The painting is genuine!
    Inspector Dumb Blind is here.
@@ -83,9 +76,7 @@ livingroom continues to the north.
 
 > go library
 [ Library                                                 Score: 0  Moves: 4 ]
-You are in the library. There is a quiet and nice atmosphere here. There
-are many books and in the middle of the room is a table and two chairs.
-You can exit the room to the north.
+You are in the library. There is a quiet and nice atmosphere here. There are many books and in the middle of the room is a table and two chairs. You can exit the room to the north.
    The victim's left hand is clinched tightly together.
    There is a bloody candlestick lying on the floor.
    There are various books in the library.
@@ -120,8 +111,7 @@ Congratulations! Your cleverness has earned you 25 points.
 
 > s
 [ You are in a secret passage.                           Score: 45  Moves: 9 ]
-You are in a secret passage. It looks as if someone has been here
-recently because there are foot prints in the dust.
+You are in a secret passage. It looks as if someone has been here recently because there are foot prints in the dust.
    There is a big cord hanging here.
 
 > pull cord
@@ -130,8 +120,7 @@ You pull the cord and a door swings open.
 
 > s
 [ Wine cellar                                           Score: 45  Moves: 11 ]
-You are in the wine cellar. The shelves are filled with various types of
-wines, both expensive and cheap ones.
+You are in the wine cellar. The shelves are filled with various types of wines, both expensive and cheap ones.
    There is an old corkscrew here.
    There is a mirror on the wall.
    There are many bottles of wine here.
@@ -151,9 +140,7 @@ You pick up the small key.
 
 > go bedroom
 [ Master bedroom                                        Score: 70  Moves: 14 ]
-You are in the master bedroom of the house. There is a big bed (a
-four-poster), a closet and a dressing table. You can go out on the
-passageway to the east.
+You are in the master bedroom of the house. There is a big bed (a four-poster), a closet and a dressing table. You can go out on the passageway to the east.
    There is a big bed here.
    There is a big closet beside the bed.
    There is a dressing table at the wall.
@@ -168,8 +155,7 @@ You are in a passageway. It continues to the north. To the east is the butler's 
 
 > e
 [ Butler's room                                         Score: 70  Moves: 17 ]
-You are in the butler's room. It looks very old-fashioned. There is a
-bed, a closet and a chair in the room. You can go west from here.
+You are in the butler's room. It looks very old-fashioned. There is a bed, a closet and a chair in the room. You can go west from here.
    There is a pile of books on the table.
    There is a bed here.
    The closet is standing beside the bed.
@@ -218,9 +204,7 @@ You are in the passageway. It continues to the south. The bathroom is to the eas
 
 > w
 [ Lodger's room                                         Score: 80  Moves: 26 ]
-You are in the lodger's, Peter Drier's, room. There is a table and some
-chairs in the room. The room continues to the south and you can enter
-the passageway to the east.
+You are in the lodger's, Peter Drier's, room. There is a table and some chairs in the room. The room continues to the south and you can enter the passageway to the east.
    There is a wastebasket standing on the floor, beside the table.
    There is a small ashtray on the table.
    There is a big table at the window.
@@ -254,9 +238,7 @@ You are in a passageway. It continues north. To the west is Mr. Drier's room. To
 
 > e
 [ Lumber-room                                           Score: 90  Moves: 32 ]
-You have entered the lumber-room. It is very dusty in here and there are
-many different objects scattered around. You can enter the passageway to
-the west.
+You have entered the lumber-room. It is very dusty in here and there are many different objects scattered around. You can enter the passageway to the west.
    There is a little black notebook here.
    There is a neat little chest here.
 

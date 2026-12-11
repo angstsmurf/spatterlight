@@ -727,7 +727,8 @@ You ventured into the dark passage.  You had to stoop to get past a very low ove
 You are in a small cave with a low ceiling.  The walls are jagged, with several ledges and protruding rocks.  You see dirt and bones on the floor of the cave.  You can't see where some of the ledges lead.  They extend into darkness and shadow.
 
    You see a huge black panther crouch low and move toward you.
-   Gunther is with you. The panther seems to be getting angrier.
+   Gunther is with you.
+The panther seems to be getting angrier.
 
 > fire bow to panther
 [ Dark cave                                          Score: 7710  Moves: 114 ]
@@ -829,9 +830,7 @@ You're carrying:
    black key
 You're wearing:
    leather rucksack
-     Slowly turning around, your eyes adjusting to the subdued light, you
-notice a large single stone set into the wall of the entryway.  As you walk
-past the chair, you find yourself gazing at the single stone.
+Slowly turning around, your eyes adjusting to the subdued light, you notice a large single stone set into the wall of the entryway.  As you walk past the chair, you find yourself gazing at the single stone.
 
 Wait a minute!  You've been here before!  At the end of the entryway is a heavy, closed door -- the front door, of course!  You're back where you started from -- right inside the entryway to the Lost Stone Mansion!
 
@@ -849,10 +848,7 @@ You're carrying:
    black key
 You're wearing:
    leather rucksack
-     You hear a soft whirring sound, and notice the white-gold cylinder rising
-out of the top of the pyramid!  It clicks to a stop.  You see the tip of the
-bright emerald inside the cylinder.  The emerald is the Lost Stone!  You have
-found the great secret of The Lost Stone Mansion!
+You hear a soft whirring sound, and notice the white-gold cylinder rising out of the top of the pyramid!  It clicks to a stop.  You see the tip of the bright emerald inside the cylinder.  The emerald is the Lost Stone!  You have found the great secret of The Lost Stone Mansion!
 
 Gunther looks over at you with a big grin and howls with delight!  "You did it!" he shouts.  He gives you a bear hug.  "Hooray!"  Gunther yells. "You saved us!"  A broad grin slowly spreads across your face.
 

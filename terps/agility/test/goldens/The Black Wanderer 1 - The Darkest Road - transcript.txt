@@ -39,25 +39,14 @@ SILENT SONG was a gift inherited from your father, an elf from beyond the Forest
 [Press any key...]
 
 [ Outside Homestead Farmhouse                             Score: 0  Moves: 0 ]
-You stand outside your little farmhouse which you can see has a small sign
-hanging a little lopsidedly from the eaves. To the east you can see a small
-barn while off to the north stretch the vast grasslands of the Western Reaches.
-The doorway to your house is badly in need of a fresh lick of paint and the
-rest of the house is just as bad. A sighing wind seems to curl down from the
-north causing you to shiver rather unceremoniously on the doorstep. As you
-sniff the air, you sense that winter is on the way.
+You stand outside your little farmhouse which you can see has a small sign hanging a little lopsidedly from the eaves. To the east you can see a small barn while off to the north stretch the vast grasslands of the Western Reaches. The doorway to your house is badly in need of a fresh lick of paint and the rest of the house is just as bad. A sighing wind seems to curl down from the north causing you to shiver rather unceremoniously on the doorstep. As you sniff the air, you sense that winter is on the way.
    The farmhouse is in front of you.
    The sign hangs above the door.
    The door looks solid.
 
 > w
 [ Inside Homestead Farmhouse                              Score: 0  Moves: 1 ]
-Well this is a homely sort of place. The walls appear to be lined with a kind
-of wood panelling that is badly in need of repair. An old wooden desk sits
-rather ornately in one corner while in another a small table stands pushed
-against the wall. A large chair, which has quite obviously seen much better
-days, sits rather forlornly in the centre of the otherwise empty room.
-The bedroom lies to the west and the way out is east.
+Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room. The bedroom lies to the west and the way out is east.
    Some wood panelling lines the walls.
    A wooden desk is here.
    A table is in the room.
@@ -85,14 +74,7 @@ You pick up the small map.
 
 > w
 [ The Bedroom at Homestead                                Score: 2  Moves: 7 ]
-The bedroom of your little farmhouse is somewhat sparsely furnished. The bed
-itself is a rather nondescript heap of less than clean mattress and bedclothes.
-A small bedside table wobbles rather unsteadily on the worn and tarnished
-carpet that just fails to reach to the walls of the room. The aforementioned
-walls are adorned with drab, peeling fawn paint that completely fails to
-capture the attention. Little else of interest can be seen in the bedroom
-although one small spider does scuttle merrily about the room studiously
-avoiding your grasp. An open doorway leads east to the lounge.
+The bedroom of your little farmhouse is somewhat sparsely furnished. The bed itself is a rather nondescript heap of less than clean mattress and bedclothes. A small bedside table wobbles rather unsteadily on the worn and tarnished carpet that just fails to reach to the walls of the room. The aforementioned walls are adorned with drab, peeling fawn paint that completely fails to capture the attention. Little else of interest can be seen in the bedroom although one small spider does scuttle merrily about the room studiously avoiding your grasp. An open doorway leads east to the lounge.
    A tiny spider scurries about.
    The ricketty table is here.
    The bed is in a bit of a mess.
@@ -110,12 +92,7 @@ You pick up the small orb.
 
 > e
 [ Inside Homestead Farmhouse                             Score: 3  Moves: 10 ]
-Well this is a homely sort of place. The walls appear to be lined with a kind
-of wood panelling that is badly in need of repair. An old wooden desk sits
-rather ornately in one corner while in another a small table stands pushed
-against the wall. A large chair, which has quite obviously seen much better
-days, sits rather forlornly in the centre of the otherwise empty room.
-The bedroom lies to the west and the way out is east.
+Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room. The bedroom lies to the west and the way out is east.
    Some wood panelling lines the walls.
    A wooden desk is here.
    A table is in the room.
@@ -123,38 +100,20 @@ The bedroom lies to the west and the way out is east.
 
 > e
 [ Outside Homestead Farmhouse                            Score: 3  Moves: 11 ]
-You stand outside your little farmhouse which you can see has a small sign
-hanging a little lopsidedly from the eaves. To the east you can see a small
-barn while off to the north stretch the vast grasslands of the Western Reaches.
-The doorway to your house is badly in need of a fresh lick of paint and the
-rest of the house is just as bad. A sighing wind seems to curl down from the
-north causing you to shiver rather unceremoniously on the doorstep. As you
-sniff the air, you sense that winter is on the way.
+You stand outside your little farmhouse which you can see has a small sign hanging a little lopsidedly from the eaves. To the east you can see a small barn while off to the north stretch the vast grasslands of the Western Reaches. The doorway to your house is badly in need of a fresh lick of paint and the rest of the house is just as bad. A sighing wind seems to curl down from the north causing you to shiver rather unceremoniously on the doorstep. As you sniff the air, you sense that winter is on the way.
    The farmhouse is in front of you.
    The sign hangs above the door.
    The door looks solid.
 
 > e
 [ The Barn at Homestead                                  Score: 3  Moves: 12 ]
-The old barn stands anciently before you like a ramshackle old shed badly in
-need of repair. The doors hang forlornly from the rusty hinges leaving scuff
-tracks in the damp earth. You feel a sudden chill in the autumn air as a cold
-wind from the north begins to creep down the land. The odd gull can be seen
-soaring overhead as it makes its weary way homeward through the azure sky.
-The sun smiles wanly down upon the farmhouse as if it too realizes that summer
-has finally gone. The entrance to the barn lies to the east.
+The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky. The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
    An old barn lies ahead.
    The hinges look very rusty.
 
 > e
 [ Inside the Barn                                        Score: 3  Moves: 13 ]
-Standing inside the old barn, you can just make out a pile of hay in one dark
-corner with what appears to be an old manger, dried out and unused, set off to
-one side of the hay. A strange, musty smell fills your senses, reminding you
-of the cattle you once owned in those halcyon days now gone. Sadness seems to
-well up in you as you remember what once was and what can never come again.
-Ah well, you muse, brushing the hair from your eyes, what must be, must be.
-The exit from the barn lies west.
+Standing inside the old barn, you can just make out a pile of hay in one dark corner with what appears to be an old manger, dried out and unused, set off to one side of the hay. A strange, musty smell fills your senses, reminding you of the cattle you once owned in those halcyon days now gone. Sadness seems to well up in you as you remember what once was and what can never come again. Ah well, you muse, brushing the hair from your eyes, what must be, must be. The exit from the barn lies west.
    The haystack is a bit smelly.
    The manger sits within the barn.
 
@@ -195,25 +154,13 @@ This is the secret way through Death Swamp. Guard this map well! Without it you 
 
 > w
 [ The Barn at Homestead                                  Score: 6  Moves: 22 ]
-The old barn stands anciently before you like a ramshackle old shed badly in
-need of repair. The doors hang forlornly from the rusty hinges leaving scuff
-tracks in the damp earth. You feel a sudden chill in the autumn air as a cold
-wind from the north begins to creep down the land. The odd gull can be seen
-soaring overhead as it makes its weary way homeward through the azure sky.
-The sun smiles wanly down upon the farmhouse as if it too realizes that summer
-has finally gone. The entrance to the barn lies to the east.
+The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky. The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
    An old barn lies ahead.
    The hinges look very rusty.
 
 > w
 [ Outside Homestead Farmhouse                            Score: 6  Moves: 23 ]
-You stand outside your little farmhouse which you can see has a small sign
-hanging a little lopsidedly from the eaves. To the east you can see a small
-barn while off to the north stretch the vast grasslands of the Western Reaches.
-The doorway to your house is badly in need of a fresh lick of paint and the
-rest of the house is just as bad. A sighing wind seems to curl down from the
-north causing you to shiver rather unceremoniously on the doorstep. As you
-sniff the air, you sense that winter is on the way.
+You stand outside your little farmhouse which you can see has a small sign hanging a little lopsidedly from the eaves. To the east you can see a small barn while off to the north stretch the vast grasslands of the Western Reaches. The doorway to your house is badly in need of a fresh lick of paint and the rest of the house is just as bad. A sighing wind seems to curl down from the north causing you to shiver rather unceremoniously on the doorstep. As you sniff the air, you sense that winter is on the way.
    The farmhouse is in front of you.
    The sign hangs above the door.
    The door looks solid.
@@ -232,10 +179,7 @@ This narrow tract of land runs between the towering Harm's Ridge to the west and
 
 > n
 [ The Western Reaches                                    Score: 6  Moves: 27 ]
-The grasslands continue to the north and south through what looks like a
-tunnel created by the Ridge to the west and impenetrable shrubbery to the
-east. This strange avenue seems almost not of this world. The track through
-the grasslands wends north and south.
+The grasslands continue to the north and south through what looks like a tunnel created by the Ridge to the west and impenetrable shrubbery to the east. This strange avenue seems almost not of this world. The track through the grasslands wends north and south.
    A dead elf lies on the ground before you.
 
 > examine elf
@@ -256,20 +200,12 @@ This narrow tract of land runs between the towering Harm's Ridge to the west and
 
 > e
 [ The Forest of Silence                                  Score: 7  Moves: 32 ]
-All is fairly quiet within the dark and brooding forest. Autumnal leaves
-carpet the otherwise bare forest floor while immense old trees tower
-majestically into the azure sky, obscuring the fading warmth and light of the
-sun. As you stand in the silence, an occasional leaf tumbles lazily from the
-heights to dance fleetingly before your eyes. Well-worn tracks lead in all
-directions.
+All is fairly quiet within the dark and brooding forest. Autumnal leaves carpet the otherwise bare forest floor while immense old trees tower majestically into the azure sky, obscuring the fading warmth and light of the sun. As you stand in the silence, an occasional leaf tumbles lazily from the heights to dance fleetingly before your eyes. Well-worn tracks lead in all directions.
    The leaves are dry and brittle here.
 
 > n
 [ The Clearing in the Forest                             Score: 7  Moves: 33 ]
-You find yourself in a small clearing in the forest. A strange ethereal light
-fills the clearing and standing tall before you, light filtering through his
-translucent body is the Shade of the Forest, his sightless eyes fixed intently
-upon you causing you to freeze momentarily with awe at this frightening sight.
+You find yourself in a small clearing in the forest. A strange ethereal light fills the clearing and standing tall before you, light filtering through his translucent body is the Shade of the Forest, his sightless eyes fixed intently upon you causing you to freeze momentarily with awe at this frightening sight.
    The Shade of the Forest stands before you.
 
 > z
@@ -279,12 +215,7 @@ The Shade of the Forest approaches and his gentle voice speaks: "For thy true si
 
 > s
 [ The Forest of Silence                                 Score: 12  Moves: 35 ]
-All is fairly quiet within the dark and brooding forest. Autumnal leaves
-carpet the otherwise bare forest floor while immense old trees tower
-majestically into the azure sky, obscuring the fading warmth and light of the
-sun. As you stand in the silence, an occasional leaf tumbles lazily from the
-heights to dance fleetingly before your eyes. Well-worn tracks lead in all
-directions.
+All is fairly quiet within the dark and brooding forest. Autumnal leaves carpet the otherwise bare forest floor while immense old trees tower majestically into the azure sky, obscuring the fading warmth and light of the sun. As you stand in the silence, an occasional leaf tumbles lazily from the heights to dance fleetingly before your eyes. Well-worn tracks lead in all directions.
    The leaves are dry and brittle here.
 
 > w
@@ -293,10 +224,7 @@ This narrow tract of land runs between the towering Harm's Ridge to the west and
 
 > n
 [ The Western Reaches                                   Score: 12  Moves: 37 ]
-The grasslands continue to the north and south through what looks like a
-tunnel created by the Ridge to the west and impenetrable shrubbery to the
-east. This strange avenue seems almost not of this world. The track through
-the grasslands wends north and south.
+The grasslands continue to the north and south through what looks like a tunnel created by the Ridge to the west and impenetrable shrubbery to the east. This strange avenue seems almost not of this world. The track through the grasslands wends north and south.
    A dead elf lies on the ground before you.
 
 > n
@@ -313,11 +241,7 @@ You are swimming in the still waters of the beautiful Bottomless Lake. The water
 
 > d
 [ The Bottomless Lake                                   Score: 12  Moves: 41 ]
-The current here beneath the surface is not terribly strong and you are able
-to swim quite easily. The water is so blue that it quite takes your breath
-away. As you swim, you become aware of the quiet and solitude beneath the
-surface and you also come to realize that there are no fish to be seen
-anywhere.
+The current here beneath the surface is not terribly strong and you are able to swim quite easily. The water is so blue that it quite takes your breath away. As you swim, you become aware of the quiet and solitude beneath the surface and you also come to realize that there are no fish to be seen anywhere.
    The Mermaid floats within the peaceful lake.
 
 > kiss mermaid
@@ -346,25 +270,12 @@ The mighty trees, though impenetrable to the east, thin out to the west. A stran
 
 > w
 [ The Forest of Forgiveness                             Score: 17  Moves: 48 ]
-At the western edge of the great forest you find yourself surrounded by a
-stillness that all but fills the air. An ancient man, white beard flowing
-almost to the forest floor, stands before you. "I am the Guardian of this
-Forest," he calls in a small, broken voice. "Only those of great Goodness may
-pass this way!"
-As you look at the ancient form, you are aware of the purity emanating from
-him. Behind him, to the south, you can see the entrance to a cave.
+At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!" As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
    The Guardian stands before you.
 
 > s
 [ The Cavern Of Life                                    Score: 17  Moves: 49 ]
-You find yourself within the exquisite Cavern of Life, an ancient burial
-chamber from a bygone age. The very oxygen within this cavern is rich with
-life and you feel a sense almost of reverence in this silent place. A great
-feeling of well-being fills you to overflowing. From within, you can see the
-Guardian waiting outside the cavern entrance, protecting you from all possible
-evil. For just a moment you pause to take in this wonderful feeling, wishing
-that you could take it with you always. The exit from the cavern is to the
-north.
+You find yourself within the exquisite Cavern of Life, an ancient burial chamber from a bygone age. The very oxygen within this cavern is rich with life and you feel a sense almost of reverence in this silent place. A great feeling of well-being fills you to overflowing. From within, you can see the Guardian waiting outside the cavern entrance, protecting you from all possible evil. For just a moment you pause to take in this wonderful feeling, wishing that you could take it with you always. The exit from the cavern is to the north.
    A beautiful mask is here.
 
 > get mask
@@ -377,13 +288,7 @@ You put on the mask.
 
 > n
 [ The Forest of Forgiveness                             Score: 17  Moves: 52 ]
-At the western edge of the great forest you find yourself surrounded by a
-stillness that all but fills the air. An ancient man, white beard flowing
-almost to the forest floor, stands before you. "I am the Guardian of this
-Forest," he calls in a small, broken voice. "Only those of great Goodness may
-pass this way!"
-As you look at the ancient form, you are aware of the purity emanating from
-him. Behind him, to the south, you can see the entrance to a cave.
+At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!" As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
    The Guardian stands before you.
 
 > hide mask
@@ -404,10 +309,7 @@ The Reaches merge here into the region known as the Dead Plains - a sprawling, b
 
 > s
 [ The Western Reaches                                   Score: 17  Moves: 57 ]
-The grasslands continue to the north and south through what looks like a
-tunnel created by the Ridge to the west and impenetrable shrubbery to the
-east. This strange avenue seems almost not of this world. The track through
-the grasslands wends north and south.
+The grasslands continue to the north and south through what looks like a tunnel created by the Ridge to the west and impenetrable shrubbery to the east. This strange avenue seems almost not of this world. The track through the grasslands wends north and south.
    A dead elf lies on the ground before you.
 
 > s
@@ -424,13 +326,7 @@ You stand upon the lush grasslands of the Western Reaches. A dark forest lies om
 
 > e
 [ The Grasslands of the Reaches                         Score: 17  Moves: 61 ]
-The grasslands appear less lush in this part of the land. A track meanders east
-into what appears to be a damp swamplike place. The grim forestland lies to the
-north but the passage south is blocked by thick, impenetrable bracken that
-causes all manner of discomfort as you prod and poke at it. The fetid aromas
-from the east seem much more pronounced here and your stomach churns as you try
-to block out the disgusting stench. The ground also seems a little less solid
-as you get closer to the swampland. A track wends west towards Homestead.
+The grasslands appear less lush in this part of the land. A track meanders east into what appears to be a damp swamplike place. The grim forestland lies to the north but the passage south is blocked by thick, impenetrable bracken that causes all manner of discomfort as you prod and poke at it. The fetid aromas from the east seem much more pronounced here and your stomach churns as you try to block out the disgusting stench. The ground also seems a little less solid as you get closer to the swampland. A track wends west towards Homestead.
    The bracken is thick and tangled here.
 
 > e
@@ -455,12 +351,7 @@ As you wait, so a strong breeze clears away some of the marsh gases.
 
 > n
 [ Darklen Moor                                          Score: 17  Moves: 67 ]
-You wander aimlessly through the depressing moorland as the chill seems to
-penetrate right through to your very bones. Various bits of scrub lie around
-and a rock sits unceremoniously before you. The moorland is very open to the
-elements and a fine drizzle peppers down upon your upturned face as you gaze
-hopefully into the sky, looking for some signs of better weather. The track
-you are following wends north and south.
+You wander aimlessly through the depressing moorland as the chill seems to penetrate right through to your very bones. Various bits of scrub lie around and a rock sits unceremoniously before you. The moorland is very open to the elements and a fine drizzle peppers down upon your upturned face as you gaze hopefully into the sky, looking for some signs of better weather. The track you are following wends north and south.
    A large rock stands before you.
 
 > move rock
@@ -485,13 +376,7 @@ You are floundering through the evil swamp, up to your waist in the disgusting w
 
 > w
 [ The Grasslands of the Reaches                         Score: 22  Moves: 73 ]
-The grasslands appear less lush in this part of the land. A track meanders east
-into what appears to be a damp swamplike place. The grim forestland lies to the
-north but the passage south is blocked by thick, impenetrable bracken that
-causes all manner of discomfort as you prod and poke at it. The fetid aromas
-from the east seem much more pronounced here and your stomach churns as you try
-to block out the disgusting stench. The ground also seems a little less solid
-as you get closer to the swampland. A track wends west towards Homestead.
+The grasslands appear less lush in this part of the land. A track meanders east into what appears to be a damp swamplike place. The grim forestland lies to the north but the passage south is blocked by thick, impenetrable bracken that causes all manner of discomfort as you prod and poke at it. The fetid aromas from the east seem much more pronounced here and your stomach churns as you try to block out the disgusting stench. The ground also seems a little less solid as you get closer to the swampland. A track wends west towards Homestead.
    The bracken is thick and tangled here.
 
 > w
@@ -508,10 +393,7 @@ This narrow tract of land runs between the towering Harm's Ridge to the west and
 
 > n
 [ The Western Reaches                                   Score: 22  Moves: 77 ]
-The grasslands continue to the north and south through what looks like a
-tunnel created by the Ridge to the west and impenetrable shrubbery to the
-east. This strange avenue seems almost not of this world. The track through
-the grasslands wends north and south.
+The grasslands continue to the north and south through what looks like a tunnel created by the Ridge to the west and impenetrable shrubbery to the east. This strange avenue seems almost not of this world. The track through the grasslands wends north and south.
    A dead elf lies on the ground before you.
 
 > n
@@ -528,12 +410,7 @@ You are crossing the barren and desolate Dead Plains some midway between the Bot
 
 > e
 [ The Ruins                                             Score: 22  Moves: 81 ]
-You stand within an ancient ruin which has lost most of its shape throughout
-the ages. To the north a small window looks out onto the mountain ranges while
-the only thing of interest within the ruin is a well-worn dais which appears
-to have a circular metal insert upon it. A fine mist crawls along the ground
-towards you and it seems to be emanating from the east in the direction of the
-oppressive Darklen Moor.
+You stand within an ancient ruin which has lost most of its shape throughout the ages. To the north a small window looks out onto the mountain ranges while the only thing of interest within the ruin is a well-worn dais which appears to have a circular metal insert upon it. A fine mist crawls along the ground towards you and it seems to be emanating from the east in the direction of the oppressive Darklen Moor.
    The window is high above.
    The dais sits within the ruin.
 
@@ -566,12 +443,7 @@ This cavern is much like the last. The walls are smooth to the touch and the flo
 
 > nw
 [ The Crypt of the Demon                                Score: 45  Moves: 87 ]
-This chamber is chilling to the core and a sense of true evil fills the air.
-The passage turns back on itself, heading eastwards towards a much brighter
-cavern. With a sense of unease, you pause for a moment to allow your eyes to
-become a little more accustomed to the bright light emanating from the east.
-The only other way out of here is via the passage you entered which lies to
-the southeast.
+This chamber is chilling to the core and a sense of true evil fills the air. The passage turns back on itself, heading eastwards towards a much brighter cavern. With a sense of unease, you pause for a moment to allow your eyes to become a little more accustomed to the bright light emanating from the east. The only other way out of here is via the passage you entered which lies to the southeast.
    The Wraiths hover menacingly before you.
 
 > stand still
@@ -580,11 +452,7 @@ As you remain perfectly still, the Wraiths seem to lose interest in you and they
 
 > e
 [ The Shrine of the Demon                               Score: 45  Moves: 89 ]
-Behold! The Shrine of the Demon! This unholy shrine glitters with all the
-falsity of evil. A deep sense of foreboding wells up inside you as you stare
-to the north. Coming from that direction is a terrible smell. You somehow know
-that your path lies that way but it would probably be safer and wiser to leave
-this evil place!
+Behold! The Shrine of the Demon! This unholy shrine glitters with all the falsity of evil. A deep sense of foreboding wells up inside you as you stare to the north. Coming from that direction is a terrible smell. You somehow know that your path lies that way but it would probably be safer and wiser to leave this evil place!
    The shrine is very gaudy.
 
 > examine shrine
@@ -605,11 +473,7 @@ As you prick your finger with the needle, your precious blood drips slowly into 
 
 > n
 [ The Demon's Lair                                      Score: 50  Moves: 94 ]
-Here is the Demon's Lair and here is the Demon. He glowers at you with evil
-red eyes, his slavering jaws tinged with the blood of his victims. Coarse
-black hair covers his body and his talons are long and sharp. A pile of filthy
-ancient bones lies in a corner while behind the Demon you can see another dark
-passageway.
+Here is the Demon's Lair and here is the Demon. He glowers at you with evil red eyes, his slavering jaws tinged with the blood of his victims. Coarse black hair covers his body and his talons are long and sharp. A pile of filthy ancient bones lies in a corner while behind the Demon you can see another dark passageway.
    The bones appear to be very old.
    The Demon towers over you.
 
@@ -647,11 +511,7 @@ This grand corridor leads from the hallway and then branches, one way appears to
 
 > w
 [ The Idol of the Gods                                 Score: 64  Moves: 103 ]
-You stand in a small, brightly-lit room, the centre point of which is is a
-huge one-eyed idol which appears to stand guard over this place. A strange
-doorway lies to the west, shimmering translucently as you gaze upon it. This
-small room is very quiet, hushed beyond reasoning and you begin to feel rather
-apprehensive.
+You stand in a small, brightly-lit room, the centre point of which is is a huge one-eyed idol which appears to stand guard over this place. A strange doorway lies to the west, shimmering translucently as you gaze upon it. This small room is very quiet, hushed beyond reasoning and you begin to feel rather apprehensive.
    The Idol towers in front of you.
 
 > insert diamond
@@ -664,10 +524,7 @@ This grand corridor leads from the hallway and then branches, one way appears to
 
 > sw
 [ The Dining Room of the Portal                        Score: 64  Moves: 106 ]
-You seem to be walking through a dining room of sorts. A great ornate table
-seems to fill the room but strangely, no chairs can be seen. The walls of this
-room are tastefully decorated with murals depicting various scenes from the
-land's history.
+You seem to be walking through a dining room of sorts. A great ornate table seems to fill the room but strangely, no chairs can be seen. The walls of this room are tastefully decorated with murals depicting various scenes from the land's history.
    The table fills the room.
    The mural is very attractive.
 
@@ -681,11 +538,7 @@ You pick up the strange food.
 
 > n
 [ The Idol of the Gods                                 Score: 65  Moves: 109 ]
-You stand in a small, brightly-lit room, the centre point of which is is a
-huge one-eyed idol which appears to stand guard over this place. A strange
-doorway lies to the west, shimmering translucently as you gaze upon it. This
-small room is very quiet, hushed beyond reasoning and you begin to feel rather
-apprehensive.
+You stand in a small, brightly-lit room, the centre point of which is is a huge one-eyed idol which appears to stand guard over this place. A strange doorway lies to the west, shimmering translucently as you gaze upon it. This small room is very quiet, hushed beyond reasoning and you begin to feel rather apprehensive.
    The Idol towers in front of you.
 
 > w
@@ -717,10 +570,7 @@ In one dark corner of the room you spy a lever!
 As you pull the lever, a trapdoor opens at your feet sending you tumbling ever
 downwards...............
 
-You have tumbled safely down from the Portal of the Gods to find yourself in a
-green valley somewhere deep within the Eagleshorn. Towards the west you can
-see a tower reaching for the sky which must be the Pinnacle. As you stare in
-awe you become aware of a strange creature standing before you.
+You have tumbled safely down from the Portal of the Gods to find yourself in a green valley somewhere deep within the Eagleshorn. Towards the west you can see a tower reaching for the sky which must be the Pinnacle. As you stare in awe you become aware of a strange creature standing before you.
    The Changeling is before you.
 
 > look changeling
@@ -735,10 +585,7 @@ Strange feelings try to overwhelm you as you manage to get past the Changeling a
 [ The Green Valley                                     Score: 82  Moves: 119 ]
 As you rub the statuette, you find your senses returning. A strange vapour has been released from the statuette allowing you to function normally again. It was lucky you had the statuette.
 
-You now find yourself close to the edge of the valley where the grass is even
-greener than it was before. There is a great feeling of peace and tranquility
-about this valley that belies the fact that you are closer yet to the evil
-Pinnacle which rises darkly just beyond.
+You now find yourself close to the edge of the valley where the grass is even greener than it was before. There is a great feeling of peace and tranquility about this valley that belies the fact that you are closer yet to the evil Pinnacle which rises darkly just beyond.
    A dog prances merrily about.
 
 > feed dog
@@ -751,11 +598,7 @@ You pick up the small cat.
 
 > s
 [ The Green Valley                                     Score: 85  Moves: 122 ]
-The green grass of the valley ends somewhat abruptly in what appears to be a
-cave entrance that seems to lead back into the Eagleshorn. Strange fronds hang
-about the entrance to the cave which seems to be the only way out of this
-valley. You sense danger ahead, yet what else can be done. You must press on
-to whatever fate has in store for you.
+The green grass of the valley ends somewhat abruptly in what appears to be a cave entrance that seems to lead back into the Eagleshorn. Strange fronds hang about the entrance to the cave which seems to be the only way out of this valley. You sense danger ahead, yet what else can be done. You must press on to whatever fate has in store for you.
    The fronds wave about in the breeze.
 
 > examine grasslands

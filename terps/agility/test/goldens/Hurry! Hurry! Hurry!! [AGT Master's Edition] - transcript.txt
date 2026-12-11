@@ -43,8 +43,7 @@ Field
 
 In this game you will get points for (1) recovering the stolen art works, (2) apprehending the thief, and (3) doing and/or seeing interesting and/or fun things.
 
-You are at the edge of a vast field of oak trees.  There is a large circus
-tent to the north.  You can hear calliope music in the distance.
+You are at the edge of a vast field of oak trees.  There is a large circus tent to the north.  You can hear calliope music in the distance.
    There is a large sign here.
    Your faithful dog Rex is here.
 
@@ -98,8 +97,7 @@ It's a solar eclipse!  Funny... you didn't hear it was expected.
 [ Field                                                 Score: 30   10:30 am ]
 
 Field
-You are in the middle of a vast field of oak trees.  Through the trees to the
-south you can see a large house.
+You are in the middle of a vast field of oak trees.  Through the trees to the south you can see a large house.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  dog rex  sky  house  tree
@@ -247,8 +245,7 @@ You are in the middle of a vast field of oak trees.
 You can hear calliope music in the distance.
 
 Field
-You are at the edge of a vast field of oak trees.  There is a large circus
-tent to the north.  You can hear calliope music in the distance.
+You are at the edge of a vast field of oak trees.  There is a large circus tent to the north.  You can hear calliope music in the distance.
    There is a large sign here.
    Your faithful dog Rex is here.
 
@@ -307,8 +304,7 @@ You are in the middle of a vast field of oak trees.
 You can hear calliope music in the distance.
 
 Field
-You are at the edge of a vast field of oak trees.  There is a large circus
-tent to the north.  You can hear calliope music in the distance.
+You are at the edge of a vast field of oak trees.  There is a large circus tent to the north.  You can hear calliope music in the distance.
    There is a large sign here.
    Your faithful dog Rex is here.
 
@@ -344,9 +340,7 @@ The calliope music in the distance suddenly stops.
 The barker glances at your pass and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
 
 South End of the Midway
-You are at the south end of the midway.  There is a shooting gallery to the
-east.  The menagerie is to the west.  The remainder of the midway is north.
-The main exit from the circus is south.
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
    Your faithful dog Rex is here.
 
   Illustrations:   dog rex
@@ -389,9 +383,7 @@ The kid slinks away muttering something about "police brutality" under his breat
 [ South End of the Midway                              Score: 140   11:48 am ]
 
 South End of the Midway
-You are at the south end of the midway.  There is a shooting gallery to the
-east.  The menagerie is to the west.  The remainder of the midway is north.
-The main exit from the circus is south.
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
    Your faithful dog Rex is here.
 
   Illustrations:   teddy bear  dog rex
@@ -404,8 +396,7 @@ A barker stands by the entrance to the menagerie ballyhooing the wonders to be f
 
 The animal cages in wagons, parked end to end, line the interior of the menagerie.  They are not the great and gaudy gold-encrusted parade of wagons that you remember from your youth; but rather, simply painted, red and white trucks and trailers with bars on the sides.
 
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
    Your faithful dog Rex is here.
@@ -426,8 +417,7 @@ You are now carrying the fiberglass pole.
 [ West End of Menagerie                                Score: 150   11:57 am ]
 
 West End of Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is an obnoxious kid here leaning against a skate board.
    There is a large gorilla, sitting peacefully in one end of its cage.
    There is a very tall giraffe here behind a fenced off area.
@@ -442,8 +432,7 @@ Illustrations:   teddy bear  obnoxious kid  large gorilla  giraffe  gray elephan
 [ East End of Menagerie                                Score: 150   12:01 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
    Your faithful dog Rex is here.
@@ -455,8 +444,7 @@ around you and even more to the west.  To the east is the midway.
 Two roustabouts walk by carrying buckets of water in both hands.  You over hear one of them mention that the giraffe has a sore throat.
 
 West End of Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is an obnoxious kid here leaning against a skate board.
    There is a large gorilla, sitting peacefully in one end of its cage.
    There is a very tall giraffe here behind a fenced off area.
@@ -469,8 +457,7 @@ Illustrations:   teddy bear  obnoxious kid  large gorilla  giraffe  gray elephan
 [ East End of Menagerie                                Score: 150   12:05 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
    Your faithful dog Rex is here.
@@ -481,9 +468,7 @@ around you and even more to the west.  To the east is the midway.
 [ South End of the Midway                              Score: 150   12:06 pm ]
 
 South End of the Midway
-You are at the south end of the midway.  There is a shooting gallery to the
-east.  The menagerie is to the west.  The remainder of the midway is north.
-The main exit from the circus is south.
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
    Your faithful dog Rex is here.
 
   Illustrations:   teddy bear  dog rex
@@ -492,17 +477,10 @@ The main exit from the circus is south.
 [ Midway of the Midway                                 Score: 150   12:10 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    Your faithful dog Rex is here.
-There is a small monkey here (sitting on top of the organ).
-You reach out to pet the monkey.  As you touch it, the monkey jumps up
-on the organ-grinder's head.  It then yawns, scratches itself, and
-climbs back down to sit on top of the organ.  The monkey decides to
-ignore you.
+There is a small monkey here (sitting on top of the organ). You reach out to pet the monkey.  As you touch it, the monkey jumps up on the organ-grinder's head.  It then yawns, scratches itself, and climbs back down to sit on top of the organ.  The monkey decides to ignore you.
 
   Illustrations:   teddy bear  small monkey  dog rex
 
@@ -546,8 +524,7 @@ There are the usual office-type pieces of furniture:
    There is a cushy swivel chair. ( behind desk )
    There is a pile of mail here.
    There is a IBM 486 sitting on a table against the wall near the door.
-Above the computer, there is a map on the wall.
-Next to the map on the wall is a Marilyn Monroe calendar.
+Above the computer, there is a map on the wall. Next to the map on the wall is a Marilyn Monroe calendar.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  ibm 486  us map  wall calendar  dog rex
@@ -767,10 +744,7 @@ You drop the hint book.
 [ Bedroom                                              Score: 200   12:53 pm ]
 
 Bedroom
-The bedroom is quite messy.  The bed is unmade.  There is a night table
-next to the bed.  The doorway to the office is to the east.  A bathroom is to
-the south.
-Above the bed, an oil painting hangs somewhat askew.
+The bedroom is quite messy.  The bed is unmade.  There is a night table next to the bed.  The doorway to the office is to the east.  A bathroom is to the south. Above the bed, an oil painting hangs somewhat askew.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
@@ -808,9 +782,7 @@ You feel the power of the medicine coursing through your body!
 [ Bedroom                                              Score: 220    1:10 pm ]
 
 Bedroom
-The bedroom is quite messy.  The bed is unmade.  There is a night table
-next to the bed.  The doorway to the office is to the east.  A bathroom is to
-the south.
+The bedroom is quite messy.  The bed is unmade.  There is a night table next to the bed.  The doorway to the office is to the east.  A bathroom is to the south.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
@@ -844,9 +816,7 @@ Illustrations:   scene  teddy bear  rare book  dali painting  ibm 486  us map wa
 [ By White Wagon                                       Score: 220    1:15 pm ]
 
 By White Wagon
-You are by entrance door to the "White Wagon," the circus' main office.  There
-is a door bell just to the right of the door.  The midway can be found to the
-east.
+You are by entrance door to the "White Wagon," the circus' main office.  There is a door bell just to the right of the door.  The midway can be found to the east.
    Your faithful dog Rex is here.
 
   Illustrations:   teddy bear  rare book  dali painting  dog rex
@@ -855,10 +825,7 @@ east.
 [ Midway of the Midway                                 Score: 220    1:17 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
    Your faithful dog Rex is here.
@@ -875,11 +842,7 @@ A barker is ballyhooing the side show with vigor and passion.
 
 Ten big acts, all inside, all alive, and all for just one price...."
 
-You glance at the gaudy pictures showing the "acts" to be found inside and see
-a tattooed lady, a sword swallower, a beautiful jungle girl, a giant monster,
-a knife thrower, and others such as a bearded lady, a wild man from deepest
-Borneo, a human pin cushion, a "living doll" midget lady, a pair of Siamese
-twins, and a man on a bed of nails.
+You glance at the gaudy pictures showing the "acts" to be found inside and see a tattooed lady, a sword swallower, a beautiful jungle girl, a giant monster, a knife thrower, and others such as a bearded lady, a wild man from deepest Borneo, a human pin cushion, a "living doll" midget lady, a pair of Siamese twins, and a man on a bed of nails.
    There are a row of gaudy paintings showing the "acts" to be found inside.
    A barker is giving his sales pitch while pointing to various pictures.
    Your faithful dog Rex is here.
@@ -891,8 +854,7 @@ twins, and a man on a bed of nails.
 The barker notices your badge and lets you enter the sideshow.
 
 Sideshow
-You are in the middle of the side show.  Various exhibits can be found to the
-north and south.  The exit is to the west.
+You are in the middle of the side show.  Various exhibits can be found to the north and south.  The exit is to the west.
    Sheena, the Jungle Girl, is behind a chained-off area here.
    Your faithful dog Rex is here.
 
@@ -902,8 +864,7 @@ north and south.  The exit is to the west.
 [ Sideshow                                             Score: 220    1:29 pm ]
 
 Sideshow
-You are in the middle of the side show.  Various exhibits can be found to the
-north and south.
+You are in the middle of the side show.  Various exhibits can be found to the north and south.
    A tattooed lady is standing with her back to you..
    A tall monster-like person/thing is standing next to the tattooed lady.
    Your faithful dog Rex is here.
@@ -914,10 +875,7 @@ Illustrations:   teddy bear  rare book  dali painting  tattooed lady  monster do
 [ South Side Of Fat Lady                               Score: 220    1:29 pm ]
 
 South Side Of Fat Lady
-An enormous fat lady sits (though no chair is visible) breathtakingly to the
-north.  The lady literally fills your vision.  She smiles at you cheerfully
-and blows you a kiss and then blushes.  You blush as well (for some strange
-reason).  She laughs at your embarrassment.
+An enormous fat lady sits (though no chair is visible) breathtakingly to the north.  The lady literally fills your vision.  She smiles at you cheerfully and blows you a kiss and then blushes.  You blush as well (for some strange reason).  She laughs at your embarrassment.
    There is a large wooden sign beside the fat lady.
    Your faithful dog Rex is here.
 
@@ -932,10 +890,7 @@ Tina says, "Well aren't you a sweetie!  Thanks for the Teddy Bear!  But, you may
 Tina hands you the chair and smiles sweetly at you.
 
 South Side Of Fat Lady
-The fat lady smiles at you cheerfully and blows you a kiss and then blushes.
-You blush as well (for some strange reason).  She laughs at your embarrassment.
-Paths around her lead to the northwest and northeast.  More of the midway
-can be found to the south.
+The fat lady smiles at you cheerfully and blows you a kiss and then blushes. You blush as well (for some strange reason).  She laughs at your embarrassment. Paths around her lead to the northwest and northeast.  More of the midway can be found to the south.
    There is a large wooden sign beside the fat lady.
    Your faithful dog Rex is here.
 
@@ -945,8 +900,7 @@ can be found to the south.
 [ Sideshow                                             Score: 230    1:39 pm ]
 
 Sideshow
-You are in the middle of the side show.  Various exhibits can be found to the
-north and south.
+You are in the middle of the side show.  Various exhibits can be found to the north and south.
    A tattooed lady is standing with her back to you..
    A tall monster-like person/thing is standing next to the tattooed lady.
    Your faithful dog Rex is here.
@@ -957,8 +911,7 @@ Illustrations:   teddy bear  rare book  dali painting  tattooed lady  monster do
 [ Sideshow                                             Score: 230    1:42 pm ]
 
 Sideshow
-You are in the middle of the side show.  Various exhibits can be found to the
-north and south.  The exit is to the west.
+You are in the middle of the side show.  Various exhibits can be found to the north and south.  The exit is to the west.
    Sheena, the Jungle Girl, is behind a chained-off area here.
    Your faithful dog Rex is here.
 
@@ -987,8 +940,7 @@ The sword swallower looks at your badge and smiles.  "Sure officer, go ahead and
 > n
 
 Sideshow
-You are in the middle of the side show.  Various exhibits can be found to the
-north and south.  The exit is to the west.
+You are in the middle of the side show.  Various exhibits can be found to the north and south.  The exit is to the west.
    Sheena, the Jungle Girl, is behind a chained-off area here.
    Your faithful dog Rex is here.
 
@@ -1009,10 +961,7 @@ You are in front of the entrance to the sideshow.  The midway is to the east.
 [ Midway of the Midway                                 Score: 230    1:54 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
    Your faithful dog Rex is here.
@@ -1023,9 +972,7 @@ south.
 [ South End of the Midway                              Score: 230    1:57 pm ]
 
 South End of the Midway
-You are at the south end of the midway.  There is a shooting gallery to the
-east.  The menagerie is to the west.  The remainder of the midway is north.
-The main exit from the circus is south.
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
    Your faithful dog Rex is here.
 
   Illustrations:   teddy bear  rare book  dali painting  dog rex
@@ -1034,9 +981,7 @@ The main exit from the circus is south.
 [ Front Door                                           Score: 230    2:01 pm ]
 
 Front Door
-You are standing by the front door of the circus.  There is an opening in the
-wall of canvas to the north.  People are buying tickets and pouring through
-this opening.
+You are standing by the front door of the circus.  There is an opening in the wall of canvas to the north.  People are buying tickets and pouring through this opening.
    A barker is making a passion-filled sales pitch.
    Your faithful dog Rex is here.
 
@@ -1047,8 +992,7 @@ Illustrations:   scene  teddy bear  rare book  dali painting  barker  dog rex sk
 You can hear calliope music in the distance.
 
 Field
-You are at the edge of a vast field of oak trees.  There is a large circus
-tent to the north.  You can hear calliope music in the distance.
+You are at the edge of a vast field of oak trees.  There is a large circus tent to the north.  You can hear calliope music in the distance.
    There is a large sign here.
    Your faithful dog Rex is here.
 
@@ -1068,9 +1012,7 @@ Rex gives you the key (and its stick) and you scratch him behind his ears and gi
 [ Front Door                                           Score: 230    2:08 pm ]
 
 Front Door
-You are standing by the front door of the circus.  There is an opening in the
-wall of canvas to the north.  People are buying tickets and pouring through
-this opening.
+You are standing by the front door of the circus.  There is an opening in the wall of canvas to the north.  People are buying tickets and pouring through this opening.
    A barker is making a passion-filled sales pitch.
    Your faithful dog Rex is here.
 
@@ -1083,9 +1025,7 @@ The calliope music in the distance suddenly stops.
 The barker glances at your pass and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
 
 South End of the Midway
-You are at the south end of the midway.  There is a shooting gallery to the
-east.  The menagerie is to the west.  The remainder of the midway is north.
-The main exit from the circus is south.
+You are at the south end of the midway.  There is a shooting gallery to the east.  The menagerie is to the west.  The remainder of the midway is north. The main exit from the circus is south.
    Your faithful dog Rex is here.
 
   Illustrations:   teddy bear  rare book  dali painting  dog rex
@@ -1094,10 +1034,7 @@ The main exit from the circus is south.
 [ Midway of the Midway                                 Score: 230    2:08 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
    Your faithful dog Rex is here.
@@ -1108,10 +1045,7 @@ south.
 [ North End of the Midway                              Score: 230    2:10 pm ]
 
 North End of the Midway
-You are in the north end of the midway.  The rest of the midway can be found
-to the south.  The entrance to the "Big Top" is to the north.  A barker is
-loudly extolling the delights and pleasures to be found in the "Hoochie
-Coochie Show" to the west.
+You are in the north end of the midway.  The rest of the midway can be found to the south.  The entrance to the "Big Top" is to the north.  A barker is loudly extolling the delights and pleasures to be found in the "Hoochie Coochie Show" to the west.
    Your faithful dog Rex is here.
 
 The barker's mouth is a blur of motion as he ballyhoos the show...
@@ -1132,8 +1066,7 @@ Hurry!  Hurry!  Hurry!  Step right up ...."
 [ Big Top Entrance                                     Score: 230    2:13 pm ]
 
 Big Top Entrance
-You are standing in front of the entrance to the Big Top.  People are streaming
-through the entrance to the show to the north.  To the south is the midway.
+You are standing in front of the entrance to the Big Top.  People are streaming through the entrance to the show to the north.  To the south is the midway.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
@@ -1142,9 +1075,7 @@ through the entrance to the show to the north.  To the south is the midway.
 [ Center Ring                                          Score: 230    2:15 pm ]
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The
-number one ring is to the east and the number three ring is to the west.
-To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
 The Ring-Master waves his arms in the air and says, "Welcome to Florian's Flourishing Florilegium of Flamboyant Wonders -- the greatest circus in the universe.
@@ -1164,8 +1095,7 @@ Finally, he struggles to pull up his pants.
 You decide you have seen enough and wander away.
 
 Number Three Ring
-You are standing in the middle of hippodrome track near the number three ring.
-The "blues" are to the west.  The center ring is to the east.
+You are standing in the middle of hippodrome track near the number three ring. The "blues" are to the west.  The center ring is to the east.
    There is a large bucket filled with water here.
    Your faithful dog Rex is here.
 
@@ -1234,9 +1164,7 @@ You shake your head in amazement.  That is another feat that you are glad you do
 You walk back to the center ring.
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The
-number one ring is to the east and the number three ring is to the west.
-To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
 The Ring-Master waves his arms in the air and says, "And now for the moment in the show that you have all been waiting for...  Mindy the Magnificent, the greatest trapeze artist in the world...  The only woman flyer that does the hardest move on the trapeze, the death defying TRIPLE!!!
@@ -1266,8 +1194,7 @@ She lands on the platform, takes several bows as the audience continues to clap 
 [ Number One Ring                                      Score: 230    2:47 pm ]
 
 Number One Ring
-You are standing in the middle of hippodrome track near the number one ring.
-The "blues" are to the east.  The center ring is to the west.
+You are standing in the middle of hippodrome track near the number one ring. The "blues" are to the east.  The center ring is to the west.
    A clown is riding a unicycle and juggling in the middle of the ring.
    Your faithful dog Rex is here.
 
@@ -1280,8 +1207,7 @@ The clown is a very good juggler.  He rides back and forth and all around the ri
 After a while, you begin to get bored and walk away.
 
 East "Blues"
-You are standing in the middle of hippodrome track near the east "blues."
-The number one ring is to the west.
+You are standing in the middle of hippodrome track near the east "blues." The number one ring is to the west.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  east bleachers  dog rex  crowd
@@ -1290,8 +1216,7 @@ The number one ring is to the west.
 [ Number One Ring                                      Score: 230    2:55 pm ]
 
 Number One Ring
-You are standing in the middle of hippodrome track near the number one ring.
-The "blues" are to the east.  The center ring is to the west.
+You are standing in the middle of hippodrome track near the number one ring. The "blues" are to the east.  The center ring is to the west.
    Your faithful dog Rex is here.
 
 The Ring-Master waves his arms in the air and says, "Direct your attention to ring number one where you are about to be thrilled by a truly amazing display of daring.  I give you Marco, the King of the Wire-Walker!"
@@ -1333,9 +1258,7 @@ You are standing in the middle of hippodrome track near the east "blues." The nu
 You crawl under the bleachers.
 
 Under East Bleachers
-You are standing between the underside of the bleachers and the side wall of
-the big top.  Not unexpectedly, the ground here is strewn with trash.  The
-only exit is west.
+You are standing between the underside of the bleachers and the side wall of the big top.  Not unexpectedly, the ground here is strewn with trash.  The only exit is west.
    Your faithful dog Rex is here.
 
   Illustrations:   dog rex
@@ -1349,9 +1272,7 @@ The trash is just worthless... candy wrappers, popcorn boxes, and the like. Howe
 You cut a hole in the side-wall of the tent and climb thru.
 
 Behind Trailer
-You are in behind of an old, rather non-descript metal trailer.  The door to
-the trailer is to the north.  There is a high chain-link fence to the east and
-west.  The side-wall of the Big Top is to the south.
+You are in behind of an old, rather non-descript metal trailer.  The door to the trailer is to the north.  There is a high chain-link fence to the east and west.  The side-wall of the Big Top is to the south.
    There is a large hole cut in the side-wall of the tent.
    Your faithful dog Rex is here.
 
@@ -1362,9 +1283,7 @@ west.  The side-wall of the Big Top is to the south.
 You climb through the hole in the side-wall of the tent.
 
 Under East Bleachers
-You are standing between the underside of the bleachers and the side wall of
-the big top.  Not unexpectedly, the ground here is strewn with trash.  The
-only exit is west.
+You are standing between the underside of the bleachers and the side wall of the big top.  Not unexpectedly, the ground here is strewn with trash.  The only exit is west.
    There is a large hole cut in the side-wall of the tent.
    Your faithful dog Rex is here.
 
@@ -1374,8 +1293,7 @@ only exit is west.
 [ East "Blues"                                         Score: 240    3:14 pm ]
 
 East "Blues"
-You are standing in the middle of hippodrome track near the east "blues."
-The number one ring is to the west.
+You are standing in the middle of hippodrome track near the east "blues." The number one ring is to the west.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  east bleachers  dog rex  crowd
@@ -1384,8 +1302,7 @@ The number one ring is to the west.
 [ Number One Ring                                      Score: 240    3:18 pm ]
 
 Number One Ring
-You are standing in the middle of hippodrome track near the number one ring.
-The "blues" are to the east.  The center ring is to the west.
+You are standing in the middle of hippodrome track near the number one ring. The "blues" are to the east.  The center ring is to the west.
    A rope ladder dangles down from the tightrope platform just out of reach.
    Your faithful dog Rex is here.
 
@@ -1465,9 +1382,7 @@ You are standing, poised high above the arena floor, nearly all the way across t
 West Platform
 "Ta Daaaaaaaaaaa."  Those familiar notes from today's show reverberate through your body in triumph.
 
-You're standing on a small, unstable platform which is suspended high above
-the arena floor by guy wires converging on it from all directions.  The
-tightrope stretches east to the opposite platform.
+You're standing on a small, unstable platform which is suspended high above the arena floor by guy wires converging on it from all directions.  The tightrope stretches east to the opposite platform.
    There is an ancient Egyptian tapestry here.
 
   Illustrations:   egyptian tapestry
@@ -1533,8 +1448,7 @@ You drop the fiberglass pole.
 You grasp the ladder firmly and climb down ...
 
 Number One Ring
-You are standing in the middle of hippodrome track near the number one ring.
-The "blues" are to the east.  The center ring is to the west.
+You are standing in the middle of hippodrome track near the number one ring. The "blues" are to the east.  The center ring is to the west.
    There is a wooden chair here.
    A rope ladder dangles down from the tightrope platform just out of reach.
    Your faithful dog Rex is here.
@@ -1545,9 +1459,7 @@ The "blues" are to the east.  The center ring is to the west.
 [ Center Ring                                          Score: 260    4:14 pm ]
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The
-number one ring is to the east and the number three ring is to the west.
-To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  dog rex  crowd
@@ -1556,8 +1468,7 @@ To the south is an exit from the Big Top.
 [ Number Three Ring                                    Score: 260    4:17 pm ]
 
 Number Three Ring
-You are standing in the middle of hippodrome track near the number three ring.
-The "blues" are to the west.  The center ring is to the east.
+You are standing in the middle of hippodrome track near the number three ring. The "blues" are to the west.  The center ring is to the east.
    There are several loose keys here.
    There is a large teddy bear here.
    You see a rare 1st edition of Sir Arthur Conan Doyle.
@@ -1583,8 +1494,7 @@ You are now carrying the water bucket.
 [ West "Blues"                                         Score: 260    4:22 pm ]
 
 West "Blues"
-You are standing in the middle of hippodrome track near the west "blues."
-The number three ring is to the east.
+You are standing in the middle of hippodrome track near the west "blues." The number three ring is to the east.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  water bucket  west bleachers  dog rex  crowd
@@ -1594,9 +1504,7 @@ The number three ring is to the east.
 You crawl under the bleachers.
 
 Under West Bleachers
-You are standing between the underside of the bleachers and the side wall of
-the big top.  Not unexpectedly, the ground here is strewn with trash.  The only
-exit is east.
+You are standing between the underside of the bleachers and the side wall of the big top.  Not unexpectedly, the ground here is strewn with trash.  The only exit is east.
    Your faithful dog Rex is here.
 
   Illustrations:   water bucket  dog rex
@@ -1606,9 +1514,7 @@ exit is east.
 You cut a hole in the side-wall of the tent and climb thru.
 
 Inside Prop Tent
-This dimly lighted tent houses a ragtag collection of outrageous props and
-wacky devices, including a midget automobile that's garaged in here.  To the
-shadowy north are the pleats of the canvas wall.
+This dimly lighted tent houses a ragtag collection of outrageous props and wacky devices, including a midget automobile that's garaged in here.  To the shadowy north are the pleats of the canvas wall.
    There is a large hole cut in the side-wall of the tent.
    Lying here in a heap is a gorilla suit.
    By the wall of the tent is a large trunk (or Keister in Circus lingo).
@@ -1735,8 +1641,7 @@ You grab the door before it can close and step inside.
 In Clown Alley
 The gut of the trailer exposes the underside of circus life -- grungy costumes strewn about, crooked and cracked mirrors, the musty odor of fresh makeup mingled with clown sweat infusing the air.
 
-Against the wall is a row of cramped-looking bunks, and running from the floor
-to one upper bunk is a small ladder.
+Against the wall is a row of cramped-looking bunks, and running from the floor to one upper bunk is a small ladder.
    Chuckles the clown is leaning in front of a mirror, fixing his makeup.
 
   Illustrations:   water bucket  renoir painting  chuckles
@@ -1765,8 +1670,7 @@ You climb down the ladder and are now standing in the middle of the room.
 In Clown Alley
 The gut of the trailer exposes the underside of circus life -- grungy costumes strewn about, crooked and cracked mirrors, the musty odor of fresh makeup mingled with clown sweat infusing the air.
 
-Against the wall is a row of cramped-looking bunks, and running from the floor
-to one upper bunk is a small ladder.
+Against the wall is a row of cramped-looking bunks, and running from the floor to one upper bunk is a small ladder.
    Chuckles the clown is leaning in front of a mirror, fixing his makeup.
 
   Illustrations:   water bucket  renoir painting  chuckles
@@ -1824,10 +1728,7 @@ You are at the west end of the Back Yard.  To the south is the Big Top.  A small
 The guard waves to you as you walk into the Big Top.
 
 Back Door
-You are at the "Back Door" of the Big Top.  An opening to the north leads to
-the area where the circus performers live, i.e., the circus' "Back Yard."
-Through the opening you can see a bunch of trailers and tents.  Several
-roustabouts and circus performers are walking between the trailers.
+You are at the "Back Door" of the Big Top.  An opening to the north leads to the area where the circus performers live, i.e., the circus' "Back Yard." Through the opening you can see a bunch of trailers and tents.  Several roustabouts and circus performers are walking between the trailers.
    A hugh security guard stands with his arms folded across his massive chest.
 
   Illustrations:   water bucket  renoir painting
@@ -1861,10 +1762,7 @@ You are standing in front of the entrance to the Big Top.  People are streaming 
 [ North End of the Midway                              Score: 310    5:52 pm ]
 
 North End of the Midway
-You are in the north end of the midway.  The rest of the midway can be found
-to the south.  The entrance to the "Big Top" is to the north.  A barker is
-loudly extolling the delights and pleasures to be found in the "Hoochie
-Coochie Show" to the west.
+You are in the north end of the midway.  The rest of the midway can be found to the south.  The entrance to the "Big Top" is to the north.  A barker is loudly extolling the delights and pleasures to be found in the "Hoochie Coochie Show" to the west.
    The barker's mouth is a blur of motion as he ballyhoos the show...
 
   Illustrations:   water bucket  renoir painting  barker
@@ -1873,10 +1771,7 @@ Coochie Show" to the west.
 [ Midway of the Midway                                 Score: 310    5:53 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
 
@@ -1894,8 +1789,7 @@ You are at the south end of the midway.  There is a shooting gallery to the east
 [ East End of Menagerie                                Score: 310    5:55 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
 
@@ -1911,8 +1805,7 @@ Time passes...
 You unlock the tiger's cage, quickly step inside and lock the cage door behind you.  The tiger eyes you as if you were breakfast, lunch and dinner all wrapped into one.
 
 Inside Tiger's Cage
-You are inside the Tiger's cage at the east end of the menagerie.  There are
-bars on the door and the sides of the cage.  The floor is covered with straw.
+You are inside the Tiger's cage at the east end of the menagerie.  There are bars on the door and the sides of the cage.  The floor is covered with straw.
    The tiger paces back and forth and roars as it comes close to you.
 
   Illustrations:   water bucket  renoir painting  striped tiger
@@ -1930,8 +1823,7 @@ Buried under the straw at the far end of the cage, you discover one of Picasso's
 You unlock the cage door, quickly step outside and lock the door behind you.
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
 
@@ -1941,8 +1833,7 @@ around you and even more to the west.  To the east is the midway.
 [ West End of Menagerie                                Score: 330    6:13 pm ]
 
 West End of Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is an obnoxious kid here leaning against a skate board.
    There is a large gorilla, sitting peacefully in one end of its cage.
    There is a very tall giraffe here behind a fenced off area.
@@ -1960,8 +1851,7 @@ After the water is gone, you notice a large water-tight tube at the bottom of th
 [ East End of Menagerie                                Score: 350    6:19 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
 
@@ -1979,10 +1869,7 @@ You are at the south end of the midway.  There is a shooting gallery to the east
 [ Midway of the Midway                                 Score: 350    6:25 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
 
@@ -1992,10 +1879,7 @@ south.
 [ North End of the Midway                              Score: 350    6:28 pm ]
 
 North End of the Midway
-You are in the north end of the midway.  The rest of the midway can be found
-to the south.  The entrance to the "Big Top" is to the north.  A barker is
-loudly extolling the delights and pleasures to be found in the "Hoochie
-Coochie Show" to the west.
+You are in the north end of the midway.  The rest of the midway can be found to the south.  The entrance to the "Big Top" is to the north.  A barker is loudly extolling the delights and pleasures to be found in the "Hoochie Coochie Show" to the west.
    The barker's mouth is a blur of motion as he ballyhoos the show...
 
   Illustrations:   van-gogh painting  renoir painting  barker
@@ -2018,10 +1902,7 @@ For once, the barker didn't exaggerate -- it really is hard to believe the littl
 As you leave the show, the loud music fades in the distance.
 
 North End of the Midway
-You are in the north end of the midway.  The rest of the midway can be found
-to the south.  The entrance to the "Big Top" is to the north.  A barker is
-loudly extolling the delights and pleasures to be found in the "Hoochie
-Coochie Show" to the west.
+You are in the north end of the midway.  The rest of the midway can be found to the south.  The entrance to the "Big Top" is to the north.  A barker is loudly extolling the delights and pleasures to be found in the "Hoochie Coochie Show" to the west.
    The barker's mouth is a blur of motion as he ballyhoos the show...
 
   Illustrations:   van-gogh painting  renoir painting  barker
@@ -2037,8 +1918,7 @@ The organ grinder's music in the distance suddenly stops.
 The barker glances at your ticket and says, "Enjoy the show!"  You walk past him and through the opening in the canvas.
 
 In Hoochie Coochie Show
-You are in a smoke-filled room.  Loud music fills the air from a hidden PA
-system.  A small stage is at the end of the room.  The exit is to the east.
+You are in a smoke-filled room.  Loud music fills the air from a hidden PA system.  A small stage is at the end of the room.  The exit is to the east.
    A dancer shakes and shimmies on the edge of the stage.
 
   Illustrations:   van-gogh painting  renoir painting  spanish dancer
@@ -2052,10 +1932,7 @@ The dancer gives you one of her feathers.
 As you leave the show, the loud music fades in the distance.
 
 North End of the Midway
-You are in the north end of the midway.  The rest of the midway can be found
-to the south.  The entrance to the "Big Top" is to the north.  A barker is
-loudly extolling the delights and pleasures to be found in the "Hoochie
-Coochie Show" to the west.
+You are in the north end of the midway.  The rest of the midway can be found to the south.  The entrance to the "Big Top" is to the north.  A barker is loudly extolling the delights and pleasures to be found in the "Hoochie Coochie Show" to the west.
    The barker's mouth is a blur of motion as he ballyhoos the show...
 
   Illustrations:   van-gogh painting  renoir painting  barker
@@ -2064,10 +1941,7 @@ Coochie Show" to the west.
 [ Midway of the Midway                                 Score: 350    6:54 pm ]
 
 Midway of the Midway
-You are in the middle of the midway.  A barker can be seen and heard to the
-east outside the entrance to the sideshow.  To the west is the "White Wagon,"
-the circus' main office.  More of the midway can be found to the north and the
-south.
+You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    There is a small monkey here (sitting on top of the organ).
 
@@ -2085,8 +1959,7 @@ You are at the south end of the midway.  There is a shooting gallery to the east
 [ East End of Menagerie                                Score: 350    6:58 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
 
@@ -2096,8 +1969,7 @@ Illustrations:   van-gogh painting  renoir painting  large cheeta  striped tiger
 [ West End of Menagerie                                Score: 350    7:02 pm ]
 
 West End of Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is a bucket with some water in it here.
    There is an obnoxious kid here leaning against a skate board.
    There is a large gorilla, sitting peacefully in one end of its cage.
@@ -2111,8 +1983,7 @@ Illustrations:   van-gogh painting  renoir painting  water bucket  obnoxious kid
 With great difficulty, you manage to climb the tree.
 
 Top of Tree Near Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    A very tall giraffe has its head in the branches eating tree leaves.
 
   Illustrations:   van-gogh painting  renoir painting  tall giraffe
@@ -2125,8 +1996,7 @@ As you examine the giraffe's sore throat, you notice something deep inside its t
 [ Top of Tree Near Menagerie                           Score: 370    7:12 pm ]
 
 Top of Tree Near Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is an Andrew Wyeth painting here.
    A very tall giraffe has its head in the branches eating tree leaves.
 
@@ -2136,8 +2006,7 @@ Illustrations:   van-gogh painting  renoir painting  wyeth painting  tall giraff
 [ West End of Menagerie                                Score: 370    7:13 pm ]
 
 West End of Menagerie
-You are at the west end of the menagerie.  There are animals and cages all
-around you and even more to the east.
+You are at the west end of the menagerie.  There are animals and cages all around you and even more to the east.
    There is a bucket with some water in it here.
    There is an obnoxious kid here leaning against a skate board.
    There is a large gorilla, sitting peacefully in one end of its cage.
@@ -2150,8 +2019,7 @@ Illustrations:   van-gogh painting  renoir painting  water bucket  obnoxious kid
 [ East End of Menagerie                                Score: 370    7:18 pm ]
 
 East End of Menagerie
-You are at the east end of the menagerie.  There are animals and cages all
-around you and even more to the west.  To the east is the midway.
+You are at the east end of the menagerie.  There are animals and cages all around you and even more to the west.  To the east is the midway.
    There is a large cheeta here, pacing in its cage.
    There is a beautiful striped tiger here in a large cage.
 
@@ -2169,9 +2037,7 @@ You are at the south end of the midway.  There is a shooting gallery to the east
 [ Front Door                                           Score: 370    7:24 pm ]
 
 Front Door
-You are standing by the front door of the circus.  There is an opening in the
-wall of canvas to the north.  People are buying tickets and pouring through
-this opening.
+You are standing by the front door of the circus.  There is an opening in the wall of canvas to the north.  People are buying tickets and pouring through this opening.
    A barker is making a passion-filled sales pitch.
 
   Illustrations:   scene  van-gogh painting  renoir painting  barker  sky
@@ -2181,8 +2047,7 @@ this opening.
 You can hear calliope music in the distance.
 
 Field
-You are at the edge of a vast field of oak trees.  There is a large circus
-tent to the north.  You can hear calliope music in the distance.
+You are at the edge of a vast field of oak trees.  There is a large circus tent to the north.  You can hear calliope music in the distance.
    There is a large sign here.
 
   Illustrations:   scene  van-gogh painting  renoir painting  sky  tree

@@ -25,10 +25,7 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 [ Bridge                                                  Score: 0  Moves: 0 ]
 
 Bridge
-This is Voyagers bridge, the various stations that surround you control the
-ships movement and various internal systems.  The main viewscreen is mounted
-on the wall in front of you.  To the South is a Turbolift.  The Captains
-Ready Room is SouthWest of here and The Wardroom is to the SouthEast.
+This is Voyagers bridge, the various stations that surround you control the ships movement and various internal systems.  The main viewscreen is mounted on the wall in front of you.  To the South is a Turbolift.  The Captains Ready Room is SouthWest of here and The Wardroom is to the SouthEast.
    Ensign Harry Kim is here.
    Commander Chakotay is here
    Captain Kathryn Janeway is here
@@ -461,9 +458,7 @@ There is a cooridor to the North and the Primary Shuttlebay is south of here.
 [ ShuttleBay                                             Score: 0  Moves: 84 ]
 
 ShuttleBay
-The ship's primary shuttlebay is a immense  room compared to most of the ship.
-It extends several hundred feet in all directions, with room for several
-shuttles, shuttlepods, and even larger vessels such as Neelix's ship.
+The ship's primary shuttlebay is a immense  room compared to most of the ship. It extends several hundred feet in all directions, with room for several shuttles, shuttlepods, and even larger vessels such as Neelix's ship.
    There is a Shuttle here.
 
 > enter shuttle
@@ -471,9 +466,7 @@ shuttles, shuttlepods, and even larger vessels such as Neelix's ship.
 You Board the shuttle.
 
 Shuttle
-The shuttle's interior is relativly spartan compared to Voyagers, but the
-little ship is sturdy enough to do a surprislingly large number of jobs. A
-large number of controls, readouts, and displays are available to the pilot.
+The shuttle's interior is relativly spartan compared to Voyagers, but the little ship is sturdy enough to do a surprislingly large number of jobs. A large number of controls, readouts, and displays are available to the pilot.
    B'elanna Torres, Voyagers Chief Engineer is here.
 
 > turn power on
