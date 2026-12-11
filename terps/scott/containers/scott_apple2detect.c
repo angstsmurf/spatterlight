@@ -158,8 +158,9 @@ static GameIDType LoadApple2Database(uint8_t *database, size_t length)
    where the alternative version won't display the ship building
    or the navigation animations. Thus, we reload the correct database
    from the other disk. */
-static void ReloadDatabaseFromCompanion(uint8_t *companionfile, size_t companionsize, int isnib)
+static int ReloadDatabaseFromCompanion(uint8_t *companionfile, size_t companionsize, int isnib)
 {
+    int ok = 1;
     uint8_t *invimg = NULL, *m2 = NULL, *m3 = NULL, *closeups = NULL;
     size_t invimgsiz, m3len = 0;
 
@@ -167,24 +168,27 @@ static void ReloadDatabaseFromCompanion(uint8_t *companionfile, size_t companion
     InitA2DiskImage(companionfile, companionsize, isnib);
     uint8_t *temp = ReadApple2DOSFile(companionfile, &companionsize, &invimg, &invimgsiz, &m2, &m3, &m3len, &closeups);
     if (temp) {
-        int finalresult = LoadBinaryDatabase(temp + A2_DATABASE_OFFSET, companionsize - A2_DATABASE_OFFSET, *Game, 0);
-        if (!finalresult) {
-            Fatal("Bad database");
-        }
+        /* LoadBinaryDatabase has freed the first database by now, so a
+           failure here loses the game */
+        if (companionsize <= A2_DATABASE_OFFSET
+            || LoadBinaryDatabase(temp + A2_DATABASE_OFFSET, companionsize - A2_DATABASE_OFFSET, *Game, 0) == UNKNOWN_GAME)
+            ok = 0;
         free(temp);
     }
     free(invimg);
     free(m2);
     free(m3);
     free(closeups);
+    return ok;
 }
 
 #define CLAYMORGUE_INVENTORY_IMAGE_OFFSET 0x7e84
 #define CLAYMORGUE_INVENTORY_IMAGE_SIZE   0x4f8
 
 /* The database is loaded: set up the system and find the pictures.
-   Takes ownership of companionfile. */
-static void SetUpApple2Images(uint8_t *datafile, size_t datasize, uint8_t *companionfile,
+   Takes ownership of companionfile. Returns 0 if the database had to be
+   read again from the companion file and that failed. */
+static int SetUpApple2Images(uint8_t *datafile, size_t datasize, uint8_t *companionfile,
     size_t companionsize, int isnib, uint8_t *sf, size_t extent)
 {
     CurrentSys = SYS_APPLE2;
@@ -202,9 +206,12 @@ static void SetUpApple2Images(uint8_t *datafile, size_t datasize, uint8_t *compa
         SetA2InventoryImage(inv, invsize);
     }
     if (companionfile != NULL) {
+        int ok = 1;
         if (ExtractImagesFromApple2CompanionFile(companionfile, companionsize, sf, extent, isnib) == WRONG_DATABASE)
-            ReloadDatabaseFromCompanion(companionfile, companionsize, isnib);
+            ok = ReloadDatabaseFromCompanion(companionfile, companionsize, isnib);
         free(companionfile);
+        if (!ok)
+            return 0;
     } else if (CurrentGame == SECRET_MISSION_US) {
         /* There are one-disk versions of Secret Mission,
            so look for image files on the main disk as well */
@@ -212,6 +219,7 @@ static void SetUpApple2Images(uint8_t *datafile, size_t datasize, uint8_t *compa
     } else {
         FreeImages();
     }
+    return 1;
 }
 
 static int A2PictureIndex(USImageType usage, int slot);
@@ -335,8 +343,9 @@ GameIDType DetectApple2(uint8_t **sf, size_t *extent)
     if (result != UNKNOWN_GAME) {
         if (closeups == NULL && companionfile != NULL)
             closeups = ReadA2CloseupsFromCompanion(companionfile, companionsize, isnib);
-        SetUpApple2Images(datafile, *extent, companionfile, companionsize, isnib, *sf, disksize);
-        if (closeups) {
+        if (!SetUpApple2Images(datafile, *extent, companionfile, companionsize, isnib, *sf, disksize))
+            result = UNKNOWN_GAME;
+        else if (closeups) {
             SetA2Closeups(closeups);
             AddExtraCloseups(result);
         }

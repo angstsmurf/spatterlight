@@ -279,7 +279,7 @@ GameIDType DetectZXSpectrum(void)
        addresses) are stored in saved Z80 registers at fixed offsets.
        Addresses are adjusted by -ZX_RAM_BASE (0x4000) to convert from
        the Spectrum's memory map to the file buffer. */
-    if (!detectedGame && was_z80_snapshot && file_length > PARSEC_SECOND_PASS_END + 1) {
+    if (detectedGame == UNKNOWN_GAME && was_z80_snapshot && file_length > PARSEC_SECOND_PASS_END + 1) {
         uint8_t *file_data = entire_file;
         /* HL: source pointer for the first Parsec pass (the compressed
            data inside the snapshot). */
@@ -295,15 +295,11 @@ GameIDType DetectZXSpectrum(void)
             if (BC < file_length && DE < file_length)
                 DecompressParsec(&file_data[BC], &file_data[DE], first_pass_result);
             dict_type = GetId(entire_file, file_length, &dict_offset);
-            if (dict_type == NOT_A_GAME)
-                Fatal("Unsupported game!");
-            if (TryGamesWithDictionary(dict_type, dict_offset) != UNKNOWN_GAME)
+            if (dict_type != NOT_A_GAME
+                && TryGamesWithDictionary(dict_type, dict_offset) != UNKNOWN_GAME)
                 detectedGame = Game->gameID;
         }
     }
-
-    if (!detectedGame)
-        Fatal("Unsupported game!");
 
     return detectedGame;
 }

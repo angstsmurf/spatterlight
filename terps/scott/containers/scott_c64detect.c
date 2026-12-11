@@ -362,7 +362,7 @@ static GameIDType AdventurePackMenu(uint8_t **sf, size_t *extent)
 
     if (file != NULL) {
         GameIDType result = LoadBinaryDatabase(file, length, *Game, 0);
-        if (result) {
+        if (result != UNKNOWN_GAME) {
             CurrentSys = SYS_C64;
             free(*sf);
             *sf = MemAlloc(length);
@@ -689,7 +689,7 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                         return handle_all_in_one(sf, extent, c64_registry[i]);
                     }
                     GameIDType result = LoadBinaryDatabase(*sf, *extent, *Game, 0);
-                    if (result) {
+                    if (result != UNKNOWN_GAME) {
                         CurrentSys = SYS_C64;
                         return CurrentGame;
                     }
@@ -733,7 +733,7 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                 GameIDType result = LoadBinaryDatabase(database_file, newlength, *Game, 0);
                 /* An unpacked program may hold the interpreter in front
                    of the database, which SAGA.DB loads to $8030. */
-                if (!result && c64_registry[i].decompress_iterations && newlength > 2) {
+                if (result == UNKNOWN_GAME && c64_registry[i].decompress_iterations && newlength > 2) {
                     long dbstart = 0x8030 - READ_LE_UINT16(database_file);
                     if (dbstart > 0 && (size_t)dbstart < newlength) {
                         newlength -= dbstart;
@@ -741,7 +741,7 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                         result = LoadBinaryDatabase(database_file, newlength, *Game, 0);
                     }
                 }
-                if (result) {
+                if (result != UNKNOWN_GAME) {
                     CurrentSys = SYS_C64;
                     LoadC64USImages(*sf, *extent);
                     SetC64USCloseups(*sf, *extent);
@@ -821,22 +821,23 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec record)
     }
 
     if (Game->Title == NULL) {
-        Fatal("Game not found!");
+        debug_print("ProcessC64: game %d is not in the table\n", record.id);
+        return UNKNOWN_GAME;
     }
 
     size_t offset;
 
     DictionaryType dictype = GetId(*sf, length, &offset);
     if (dictype != Game->dictionary) {
-        Fatal("Wrong game?");
+        debug_print("ProcessC64: the dictionary is not the one %s has\n", Game->Title);
+        return UNKNOWN_GAME;
     }
 
     /* TryLoading adopts the buffer into entire_file/file_length internally;
        if entire_file was pointing at the source disk image, it is freed
        as part of that adoption. */
-    if (TryLoading(*sf, length, Game, offset) == UNKNOWN_GAME) {
-        Fatal("Game could not be read!");
-    }
+    if (TryLoading(*sf, length, Game, offset) == UNKNOWN_GAME)
+        return UNKNOWN_GAME;
 
     if (savage_island_appendix_1 != NULL) {
         AppendSavageIslandFiles(sf, extent);
