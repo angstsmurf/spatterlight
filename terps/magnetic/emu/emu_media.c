@@ -494,11 +494,7 @@ static void picture_at(struct picture *pic, type8 *p)
 /* Reads length bytes at offset in the graphics file into gfx2.buf. */
 static type8 read_picture2(type32 offset, type32 length)
 {
-	if (gfx2.buf)
-	{
-		free(gfx2.buf);
-		gfx2.buf = 0;
-	}
+	free(gfx2.buf);
 
 	gfx2.buf = malloc(length);
 	if (!gfx2.buf)

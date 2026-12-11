@@ -44,10 +44,8 @@ void init_hints(struct ms_stream *hnt)
 	hint_contents = malloc(MAX_HCONTENTS);
 	if ((hints == 0) || (hint_contents == 0))
 	{
-		if (hints)
-			free(hints);
-		if (hint_contents)
-			free(hint_contents);
+		free(hints);
+		free(hint_contents);
 		hints = 0;
 		hint_contents = 0;
 		return;
@@ -116,10 +114,8 @@ void init_hints(struct ms_stream *hnt)
 /* Frees the hints (see ms_freemem()). */
 void hints_free(void)
 {
-	if (hints)
-		free(hints);
-	if (hint_contents)
-		free(hint_contents);
+	free(hints);
+	free(hint_contents);
 	hints = 0;
 	hint_contents = 0;
 }

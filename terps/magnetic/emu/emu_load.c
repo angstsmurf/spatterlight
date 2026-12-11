@@ -92,22 +92,30 @@ int ms_stream_seek(struct ms_stream *s, type32 offset)
 
 void ms_freemem(void)
 {
-	if (emu_game.code)
-		free(emu_game.code);
-	if (emu_game.strings)
-		free(emu_game.strings);
-	if (emu_game.dict)
-		free(emu_game.dict);
+	static const struct emu_game no_game;
+
+	free(emu_game.code);
+	free(emu_game.strings);
+	free(emu_game.dict);
 	undo_clear();
 	emu_room.exits_last.have = 0;
 	emu_room.picture_room = emu_room.picture_wanted = emu_room.picture_shown = 0;
 	undo_free();
-	if (emu_game.restart)
-		free(emu_game.restart);
-	emu_game.code = emu_game.strings = emu_game.dict = emu_game.restart = 0;
+	free(emu_game.restart);
+	emu_game = no_game;
 	media_free();
 	char_out_reset();
 	hints_free();
+}
+
+/* Opens the log of a logging build, once: ms_init() restarts with a null
+   name. */
+static void log_open(void)
+{
+#ifdef EMU_LOGGING
+	if (!dbg_log)
+		dbg_log = fopen(LOG_FILE, "wt");
+#endif
 }
 
 /* Restart the loaded game. Returns 0 if no game is loaded. */
@@ -299,9 +307,7 @@ type8 ms_init(const char *name, const char *gfxname, const char *hntname,
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-#ifdef EMU_LOGGING
-	dbg_log = fopen(LOG_FILE, "wt");
-#endif
+	log_open();
 	if (!name)
 		return ms_restart();
 
@@ -321,9 +327,7 @@ type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, typ
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-#ifdef EMU_LOGGING
-	dbg_log = fopen(LOG_FILE, "wt");
-#endif
+	log_open();
 	if (!mag)
 		return ms_restart();
 
