@@ -26,6 +26,20 @@ void char_out_reset(void)
 	text_state.lastchar = 0;
 }
 
+/* A character for the status line, or in later games for the name of
+   an item, in capitals. */
+static void status_char_out(type8 c)
+{
+	if (c == '_' || c == '@')
+		c = ' ';
+	if (emu_game.version >= 4)
+		item_name_char(c);
+	if ((c >= 'a') && (c <= 'z'))
+		c &= 0xdf;
+	if (emu_game.version < 4)
+		ms_statuschar(c);
+}
+
 /* [35c4] */
 
 void char_out(type8 c, int channel, int no_plural)
@@ -38,14 +52,7 @@ void char_out(type8 c, int channel, int no_plural)
 	c &= 0x7f;
 	if (channel)
 	{
-		if (c == '_' || c == '@')
-			c = ' ';
-		if (emu_game.version >= 4)
-			item_name_char(c);
-		if ((c >= 'a') && (c <= 'z'))
-			c &= 0xdf;
-		if (emu_game.version < 4)
-			ms_statuschar(c);
+		status_char_out(c);
 		return;
 	}
 	if (c == '^')
@@ -73,22 +80,13 @@ void char_out(type8 c, int channel, int no_plural)
 			char_out(' ', channel, no_plural);
 	}
 	text_state.period = 0;
-	if (emu_game.version < 4)
-	{
-		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
-			text_state.big = 1;
-		else if (c == '"')
-			text_state.big = 0;
-	}
-	else
-	{
-		if ((c == ' ') && (text_state.lastchar == '\n'))
-			return;
-		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
-			text_state.big = 1;
-		else if (c == '"')
-			text_state.big = 0;
-	}
+	/* Later games drop a space at the start of a line. */
+	if (emu_game.version >= 4 && c == ' ' && text_state.lastchar == '\n')
+		return;
+	if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
+		text_state.big = 1;
+	else if (c == '"')
+		text_state.big = 0;
 	if (((c == ' ') || (c == '\n')) && (c == text_state.lastchar))
 		return;
 	if (emu_game.version < 3)
