@@ -63,7 +63,8 @@ void init_vals(void)
 /* These are used by RESTART and UNDO as well as SAVE and RESTORE */
 
 /* Game State format: */ 
-/* The first two bytes indicate the length of the block (unsigned).*/ 
+/* The first four bytes give the length of the block (unsigned; older
+   save files have two, and loadgame() widens them). */ 
 /* The next two bytes indicate the game file somehow (so we don't try to */
 /* restore to a different game). */
 /* After this comes the game information itself. */
@@ -143,6 +144,66 @@ static file_info fi_saveustr[]={
 
 
 
+/* The length in a state block's first four bytes */
+static long state_length(const uchar *gs)
+{
+  return gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24);
+}
+
+/* What walk_state() does with each section */
+enum { STATE_SIZE, STATE_WRITE, STATE_READ };
+
+/* One section of n values of ft at bp; returns its length */
+static long state_block(int mode, void *data, int ft, long n, long bp)
+{
+  if (mode==STATE_WRITE) return write_recblock(data,ft,n,bp);
+  if (mode==STATE_READ) read_recblock(data,ft,n,bp,0);
+  return ft_leng[ft]*n;
+}
+
+/* One section of n records laid out by fi at bp; returns its length */
+static long state_array(int mode, void *data, long eltsize, long n,
+			file_info *fi, long bp)
+{
+  if (mode==STATE_WRITE) return write_recarray(data,eltsize,n,fi,bp);
+  if (mode==STATE_READ) read_recarray(data,eltsize,n,fi,0,bp,0);
+  return compute_recsize(fi)*n;
+}
+
+/* Size, write or read every section of a state block after its six-byte
+   header, through the internal buffer for writing and reading; returns
+   the block's length */
+static long walk_state(int mode)
+{
+  long bp=6;
+
+  fi_saveroom[0].ptr=room_ptr;
+  fi_savenoun[0].ptr=noun_ptr;
+  fi_savecreat[0].ptr=creat_ptr;
+
+  if (mode==STATE_WRITE) write_globalrec(fi_savehead,bp);
+  else if (mode==STATE_READ) read_globalrec(fi_savehead,0,bp,0);
+  bp+=compute_recsize(fi_savehead);
+  bp+=state_block(mode,flag,FT_BYTE,FLAG_NUM+1,bp);
+  bp+=state_block(mode,agt_counter,FT_INT16,CNT_NUM+1,bp);
+  bp+=state_block(mode,agt_var,FT_INT32,VAR_NUM+1,bp);
+  bp+=state_array(mode,room,sizeof(room_rec),rangefix(maxroom-first_room+1),
+		  fi_saveroom,bp);
+  bp+=state_array(mode,noun,sizeof(noun_rec),rangefix(maxnoun-first_noun+1),
+		  fi_savenoun,bp);
+  bp+=state_array(mode,creature,sizeof(creat_rec),
+		  rangefix(maxcreat-first_creat+1),fi_savecreat,bp);
+  if (userstr!=NULL)
+    bp+=state_array(mode,userstr,sizeof(tline),MAX_USTR,fi_saveustr,bp);
+  /* The size has always counted these two, present or not */
+  if (objflag!=NULL || mode==STATE_SIZE)
+    bp+=state_block(mode,objflag,FT_BYTE,objextsize(0),bp);
+  if (objprop!=NULL || mode==STATE_SIZE)
+    bp+=state_block(mode,objprop,FT_INT32,objextsize(1),bp);
+  return bp;
+}
+
+
 uchar *getstate(uchar *gs) 
 /* Returns block containing game state.  
   If gs!=NULL, uses that space as a buffer; 
@@ -158,37 +219,15 @@ uchar *getstate(uchar *gs)
     new_block=1;
   } else new_block=0;
 
-  /* First two bytes reserved for block size, which we don't know yet.*/
+  /* First four bytes reserved for block size, which we don't know yet.*/
   gs[4]=game_sig&0xFF;
   gs[5]=(game_sig>>8)&0xFF;
 
   tscore-=objscore;  /* Only include "permanent" part of score;
 			objscore we can recompute on RESTORE */
   
-  /* Need to setup here */
   set_internal_buffer(gs);
-  fi_saveroom[0].ptr=room_ptr;
-  fi_savenoun[0].ptr=noun_ptr;
-  fi_savecreat[0].ptr=creat_ptr;
-
-  bp=6;
-  bp+=write_globalrec(fi_savehead,bp);
-  bp+=write_recblock(flag,FT_BYTE,FLAG_NUM+1,bp);
-  bp+=write_recblock(agt_counter,FT_INT16,CNT_NUM+1,bp);
-  bp+=write_recblock(agt_var,FT_INT32,VAR_NUM+1,bp);
-  bp+=write_recarray(room,sizeof(room_rec),rangefix(maxroom-first_room+1),
-		     fi_saveroom,bp);
-  bp+=write_recarray(noun,sizeof(noun_rec),rangefix(maxnoun-first_noun+1),
-		     fi_savenoun,bp);
-  bp+=write_recarray(creature,sizeof(creat_rec),
-		     rangefix(maxcreat-first_creat+1),
-		     fi_savecreat,bp);
-  if (userstr!=NULL)
-    bp+=write_recarray(userstr,sizeof(tline),MAX_USTR,fi_saveustr,bp);
-  if (objflag!=NULL)
-    bp+=write_recblock(objflag,FT_BYTE, objextsize(0), bp);
-  if (objprop!=NULL)
-    bp+=write_recblock(objprop,FT_INT32, objextsize(1), bp);
+  bp=walk_state(STATE_WRITE);
   set_internal_buffer(NULL);
   gs[0]=bp & 0xFF;
   gs[1]=(bp>>8) & 0xFF;
@@ -204,11 +243,9 @@ uchar *getstate(uchar *gs)
 
 void putstate(uchar *gs) /* Restores games state. */
 {
-  long size, bp, numrec, i;
+  long i;
 
-
-  size=gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24); 
-  if (size!=state_size) {
+  if (state_length(gs)!=state_size) {
     writeln("Size difference in save files!");
     agt_delay(3);
     return;
@@ -232,44 +269,8 @@ void putstate(uchar *gs) /* Restores games state. */
   }
 
 
-  /* setup... */
   set_internal_buffer(gs);
-  fi_saveroom[0].ptr=room_ptr;
-  fi_savenoun[0].ptr=noun_ptr;
-  fi_savecreat[0].ptr=creat_ptr;
-  bp=6;
-
-  read_globalrec(fi_savehead,0,bp,0);
-    bp+=compute_recsize(fi_savehead);
-  read_recblock(flag,FT_BYTE,FLAG_NUM+1,bp,0);
-    bp+=ft_leng[FT_BYTE]*(FLAG_NUM+1);
-  read_recblock(agt_counter,FT_INT16,CNT_NUM+1,bp,0);
-    bp+=ft_leng[FT_INT16]*(CNT_NUM+1);
-  read_recblock(agt_var,FT_INT32,VAR_NUM+1,bp,0);
-    bp+=ft_leng[FT_INT32]*(VAR_NUM+1);
-  
-  numrec=rangefix(maxroom-first_room+1);
-   read_recarray(room,sizeof(room_rec),numrec,fi_saveroom,0,bp,0);
-   bp+=compute_recsize(fi_saveroom)*numrec;
-  numrec=rangefix(maxnoun-first_noun+1);
-   read_recarray(noun,sizeof(noun_rec),numrec,fi_savenoun,0,bp,0);
-   bp+=compute_recsize(fi_savenoun)*numrec;
-  numrec=rangefix(maxcreat-first_creat+1); 
-   read_recarray(creature,sizeof(creat_rec),numrec,fi_savecreat,0,bp,0);
-   bp+=compute_recsize(fi_savecreat)*numrec;
-  if (userstr!=NULL) {
-    read_recarray(userstr,sizeof(tline),MAX_USTR,fi_saveustr,0,bp,0);
-    bp+=ft_leng[FT_TLINE]*MAX_USTR;
-  }
-  if (objflag!=NULL) {
-    i=objextsize(0);
-    read_recblock(objflag,FT_BYTE,i,bp,0);
-    bp+=ft_leng[FT_BYTE]*i;
-  }
-  if (objprop!=NULL) {
-    i=objextsize(1);
-    read_recblock(objprop,FT_INT32,i,bp,0);
-  }
+  walk_state(STATE_READ);
   set_internal_buffer(NULL);
 
   if (skip_descr)   /* Need to "fix" position information. This is a hack. */
@@ -302,17 +303,7 @@ void init_state_sys(void)
 /* Initializes the state saving mechanisms */
 /* Mainly it just computes the size of a state block */
 {
-  state_size=compute_recsize(fi_savehead) 
-    + compute_recsize(fi_saveroom)*rangefix(maxroom-first_room+1) 
-    + compute_recsize(fi_savenoun)*rangefix(maxnoun-first_noun+1)
-    + compute_recsize(fi_savecreat)*rangefix(maxcreat-first_creat+1)
-    + ft_leng[FT_BYTE]*(FLAG_NUM+1)
-    + ft_leng[FT_INT16]*(CNT_NUM+1)
-    + ft_leng[FT_INT32]*(VAR_NUM+1)
-    + ft_leng[FT_BYTE]*objextsize(0)
-    + ft_leng[FT_INT32]*objextsize(1)
-    + 6;  /* Six bytes in header */
-  if (userstr!=NULL) state_size+=ft_leng[FT_TLINE]*MAX_USTR; 
+  state_size=walk_state(STATE_SIZE);
 }
 
 
@@ -323,7 +314,6 @@ void savegame(void)
 {
   genfile savefile;
   uchar *gs;
-  long size;
 
   if (klaus_save()) return;  /* Kept for Klaustrophobia's next part */
   gs=getstate(NULL);
@@ -334,10 +324,10 @@ void savegame(void)
   savefile=get_user_file(AGT_SAVE);
   if (!filevalid(savefile,fSAV)) {
     writeln("That is not a valid save file.");
+    rfree(gs);
     return;
   }
-  size=gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24); 
-  if (!binwrite(savefile,gs,size,1,0))
+  if (!binwrite(savefile,gs,state_length(gs),1,0))
     writeln("Error writing save file.");
   rfree(gs);
   writeclose(savefile,NO_FILE_ID);
@@ -375,7 +365,7 @@ rbool loadgame(void)
     rfree(gs);
     return 1;
   }
-  if (size!=gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24)){
+  if (size!=state_length(gs)) {
     if (size==gs[0]+(((long)gs[1])<<8)) { 
       /* Old save file format; patch to look like new format */
       gs=rrealloc(gs,size+2);
