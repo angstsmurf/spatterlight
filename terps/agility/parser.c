@@ -246,11 +246,21 @@ static rbool orig_agt_verb(word w)
 	ones, but this causes problems and is generally a bad idea.)
  */
 
+/* Whether w is one of this room's verb synonyms (its replacing_word list) */
+static rbool is_room_synonym(word w)
+{
+  int j;
+
+  for(j=room[loc].replacing_word;syntbl[j]!=0;j++)
+    if (w==syntbl[j]) return 1;
+  return 0;
+}
+
 static int id_verb(void)
 /* Identify verb at ip=i ; return verb id if found, 0 otherwise */
 {
   word w;
-  int j, canon_word, tmp;
+  int canon_word, tmp;
 
   w=comb_verb();  /* Combine 2-word verbs */
   if (w==0) return 0;
@@ -258,33 +268,29 @@ static int id_verb(void)
   /* Room-specific synonyms see the word as typed first: in a room whose
      synonyms are "read=talk, call", TALK SIGN reads the sign in AGT 1.35's
      RUN.EXE, while canonizing first would turn TALK into TELL and miss. */
-  for(j=room[loc].replacing_word;syntbl[j]!=0;j++)
-    if (w==syntbl[j]) {
-      w=room[loc].replace_word;
-      goto identify;
+  if (is_room_synonym(w))
+    w=room[loc].replace_word;
+  else {
+    /* Pre-Canonization of w: see if w has any built-in synonyms */
+    canon_word=verb_builtin(w);
+    if (canon_word!=0) {
+      if (!agt_is_magx() && orig_agt_verb(w))
+	/* In orig AGT, author-defined verbs don't override builtin syns */
+	tmp=0;
+      else
+	tmp=verb_authorsyn(w);  /* Author-defined verbs override built-in ones */
+      if (tmp==0 || tmp==canon_word)
+	w=syntbl[auxsyn[canon_word]];
     }
 
-  /* Pre-Canonization of w: see if w has any built-in synonyms */
-  canon_word=verb_builtin(w);
-  if (canon_word!=0) {
-    if (!agt_is_magx() && orig_agt_verb(w))
-      /* In orig AGT, author-defined verbs don't override builtin syns */
-      tmp=0;
-    else
-      tmp=verb_authorsyn(w);  /* Author-defined verbs override built-in ones */
-    if (tmp==0 || tmp==canon_word)
-      w=syntbl[auxsyn[canon_word]];
-  }
-
-/* Now check room-specific synonyms (being the most localized,
-      they have the highest priority) */
-  for(j=room[loc].replacing_word;syntbl[j]!=0;j++)
-    if (w==syntbl[j])
+    /* Now check room-specific synonyms (being the most localized,
+       they have the highest priority) */
+    if (is_room_synonym(w))
       w=room[loc].replace_word;
+  }
 
 /* Next check to see if we already have the canonical form of the verb. */
  /* and go through the built-in list of synonyms */
-identify:
   canon_word=verb_code(w);
   if (!PURE_DUMMY && canon_word==VERB_AFTER) canon_word=0;
   return canon_word;
@@ -1472,19 +1478,12 @@ static void v_undo(void)
   return;
 }
 
-rbool parse(void)
-/* Wrapper around parse_cmd to handle disambiguation, etc */
-/* It returns 1 if everything is okay; 0 if there is ambiguity */
+/* OOPS <word>, alone on a line, puts word in place of the one the last
+   parse error was about (ep) and parses that line again */
+static void apply_oops(void)
 {
-  parse_rec *currnoun;
   int fixword;
-  int start_ip;
 
-  currnoun=NULL;start_ip=ip;
-  /* First, we need to see if someone has issued an OOPS command.
-     OOPS commands are always assumed to stand alone. (i.e. no
-     THEN nonsense). OOPS commands are always of the form
-     OOPS <word> */
   if (ip==0 && input[0]==ext_code[woops] && input[1]>0 && 
       input[2]==-1 && ep>-1) {
     fixword=input[ip+1];
@@ -1493,26 +1492,78 @@ rbool parse(void)
     ambig_flag=AMBIG_NONE;
   }
   ep=-1;
-  
+}
 
- /* Next, we need to determine if someone is trying to do 
-    disambiguation. This is only the case if 
+/* Whether the line answers the last disambiguation question.  This is
+   only the case if
     i)ambig_flag is set
     ii)ip=0 (no multiple command nonsense)
-    iii)there is only one noun on the line. */
+    iii)there is only one noun on the line.
+   If it does, the answer's nouns are returned and the question's line
+   restored; if not, NULL, and parsing starts afresh. */
+static parse_rec *take_disambig_answer(void)
+{
+  parse_rec *currnoun;
+
   if (ip!=0) ambig_flag=AMBIG_NONE;
-  if (ambig_flag) {
-    currnoun=parse_disambig_answer();
-    if (input[ip]==-1 && currnoun[0].info!=D_END) 
-      {restore_input();ip=parse_ip;}   /* Yep, we're disambiguaing. */
-      else { /* nope; it's a new command */
-	ip=0;
-	ambig_flag=AMBIG_NONE;
-	rfree(currnoun);
-	freeall();
-	currnoun=NULL;
-      }  
+  if (!ambig_flag) return NULL;
+  currnoun=parse_disambig_answer();
+  if (input[ip]==-1 && currnoun[0].info!=D_END) {
+    restore_input();ip=parse_ip;   /* Yep, we're disambiguaing. */
+    return currnoun;
   }
+  /* nope; it's a new command */
+  ip=0;
+  ambig_flag=AMBIG_NONE;
+  rfree(currnoun);
+  freeall();
+  return NULL;
+}
+
+/* Expand ALL in lnoun; 0 (with the message printed) if it comes to
+   nothing */
+static rbool expand_all_nouns(void)
+{
+  int msgnum;
+
+  if (PURE_ALL || lnoun[0].info!=D_ALL) return 1;
+  lnoun=expand_all(lnoun);
+  if (lnoun[0].info!=D_END) return 1;
+  /* ALL expands to nothing */
+  if (vnum>=VERB_OPEN && vnum<=VERB_DRINK)
+    msgnum=all_err_msg[vnum-VERB_OPEN];
+  else 
+    msgnum=239;
+  parseerr(msgnum,"I don't know what you are referring to.",np);
+  return 0;
+}
+
+/* Keep the state as it is before a command, for UNDO */
+static void snapshot_undo(void)
+{
+  if (undo_state!=NULL) {
+    undo_state=getstate(undo_state);
+    can_undo=1;
+  }
+}
+
+rbool parse(void)
+/* Wrapper around parse_cmd to handle disambiguation, etc */
+/* It returns 1 if everything is okay; 0 if there is ambiguity */
+{
+  parse_rec *currnoun;
+  int start_ip;
+
+  start_ip=ip;
+  /* First, we need to see if someone has issued an OOPS command.
+     OOPS commands are always assumed to stand alone. (i.e. no
+     THEN nonsense). OOPS commands are always of the form
+     OOPS <word> */
+  apply_oops();
+
+ /* Next, we need to determine if someone is trying to do 
+    disambiguation. */
+  currnoun=take_disambig_answer();
 
  /* Next we go looking for UNDO; again, this must be the first
   thing on an empty line. */
@@ -1553,27 +1604,13 @@ rbool parse(void)
   rfree(currnoun);
 
 /* Next, expand ALL if neccessary */
-  if (!PURE_ALL && lnoun[0].info==D_ALL) { 
-    lnoun=expand_all(lnoun);
-    if (lnoun[0].info==D_END) { /* ALL expands to nothing */
-      int msgnum;
-      if (vnum>=VERB_OPEN && vnum<=VERB_DRINK)
-	msgnum=all_err_msg[vnum-VERB_OPEN];
-      else 
-	msgnum=239;
-      parseerr(msgnum,"I don't know what you are referring to.",np);
-      return 1;
-    }
-  }
+  if (!expand_all_nouns()) return 1;
 
 /* Now that we know that we have an executable command, 
    we save the undo state before executing if this is the first command
    in a sequence. (That is, UNDO undoes whole lines of commands,
    not just individual commands) */
-  if (start_ip==0 && undo_state!=NULL) {
-	undo_state=getstate(undo_state);
-	can_undo=1;
-      }
+  if (start_ip==0) snapshot_undo();
 
 /* Now to actually execute the command that has been parsed. */
 /* Remember: disambiguation has been done by this time. */
@@ -1625,6 +1662,16 @@ static void menu_end_rec(parse_rec *rec)
   tmpobj(rec);
   rec->info=D_END;
   rec->score=0;
+}
+
+/* Give up on a menu command: free what menu_cmd() built and return
+   typed, the command typed in place of a choice if any */
+static char *menu_abandon(menuentry *nounmenu, int *nounval, char *typed)
+{
+  rfree(nounmenu);
+  rfree(nounval);
+  rfree(lnoun);
+  return typed;
 }
 
 char *menu_cmd(void)
@@ -1683,7 +1730,7 @@ char *menu_cmd(void)
     if (nm_size==0) {  /* agt_menu() would return entry 0 of nothing */
       gen_sysmsg(239,"I don't know what you are referring to.",
 		 MSG_PARSE,"");
-      rfree(nounval);rfree(lnoun);return NULL;
+      return menu_abandon(nounmenu,nounval,NULL);
     }
     nounmenu=rmalloc(nm_size*sizeof(menuentry));
     nm_width=0;
@@ -1703,7 +1750,7 @@ char *menu_cmd(void)
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
     if (choice<0 || pending) 
-      {rfree(nounmenu);rfree(nounval);rfree(lnoun);return typed;}
+      return menu_abandon(nounmenu,nounval,typed);
 
     n=strlen(echo);
     snprintf(echo+n,sizeof(echo)-n," %s",nounmenu[choice]);
@@ -1724,7 +1771,7 @@ char *menu_cmd(void)
     choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
     rfree(curr_cmd);
     if (choice<0 || pending) 
-      {rfree(lnoun);rfree(nounmenu);rfree(nounval);return typed;}
+      return menu_abandon(nounmenu,nounval,typed);
 
     menu_noun_rec(nounval[choice],&mobj);
     n=strlen(echo);
@@ -1741,10 +1788,7 @@ char *menu_cmd(void)
     return NULL;
   }
   
-  if (undo_state!=NULL) {
-    undo_state=getstate(undo_state);
-    can_undo=1;
-  }
+  snapshot_undo();
 
   /* Now to actually execute the command that has been selected. */
   menu_end_rec(&actrec);
