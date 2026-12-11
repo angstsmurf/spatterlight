@@ -145,87 +145,92 @@ static rbool emptyline(unsigned char *s)
   return 1;
 }
 
-static void print_title(fc_type fc)
+/* No title file: the game's name and who made it */
+static void print_plain_title(fc_type fc)
+{
+  char *s;
+
+  writeln("");writeln("");
+  s=formal_name(fc,fNONE);
+  if (s!=NULL) {
+    s[0]=toupper(s[0]);
+    agt_center(1);
+    agt_textcolor(AGT_EMPHASIS);
+    writeln(s);
+    agt_textcolor(AGT_DE_EMPHASIS);
+    agt_center(0);
+    rfree(s);
+  }
+  writeln("");writeln("");
+
+  if (!agt_is_magx())
+    writeln("This game was created with Malmberg and Welch's Adventure "
+	    "Game Toolkit; it is being executed by");
+  else writeln("This game is being executed by ");
+  writeln("");
+}
+
+/* The title's TB_CENTER or TB_NOCENT. Boxed and Cosmoserve titles are
+   centred; otherwise the title is centred unless most of its non-empty
+   lines start with a space (that is, it was laid out by hand). */
+static unsigned long title_centering(descr_line *buff,int first)
+{
+  int i, indented;
+
+  if (box_title || aver==AGTCOS) return TB_CENTER;
+  indented=0;  /* Lines starting with a space, less those that don't */
+  for(i=first;buff[i]!=NULL;i++)
+    if (!emptyline((uchar*)buff[i])) {
+      if (rspace(buff[i][0])) indented++;
+      else indented--;
+    }
+  return (indented<=0) ? TB_CENTER : TB_NOCENT;  /* includes aver==AGT135 */
+}
+
+/* Prints the title from buff; returns its height in lines */
+static int print_title_text(descr_line *buff)
 {
   int height;
-  signed char center_mode; /* Center title? */
-  descr_line *buff;
+  int skip_line; /* Skip first line: it has COLORS */
+
+  skip_line=(buff[0]!=NULL && strncasecmp(buff[0],"COLORS",6)==0);
+  for(height=0;buff[height]!=NULL;height++);
+
+  if (!bold_mode) agt_textcolor(AGT_EMPHASIS);
+  agt_clrscr();
+  /* The runners that box the title (RUNF and MRUN) draw the box growing
+     out from the middle of the screen; the port shows that if it can,
+     from the title as it stands in the file. */
+  if (!box_title || !agt_titlebox(buff,agx_file ? 0 : title_tail))
+    textbox(buff+skip_line,height-skip_line,title_centering(buff,skip_line)|
+	    ( bold_mode ? 0: TB_BOLD) | TB_TTL |
+	    ( box_title ? TB_BORDER : 0));
+  if (!bold_mode) agt_textcolor(AGT_DE_EMPHASIS); /* Bold off */
+  return height;
+}
+
+/* Whether n lines are left below a title height lines tall */
+static rbool lines_left(int height,int n)
+{
+  return height<=screen_height-n;
+}
+
+/* AGiliTy's own lines under the title, as many as fit */
+static void print_credits(int height,rbool had_title)
+{
   char *s;
-  rbool skip_line; /* Skip first line: it has COLORS */
-
-  if (agx_file)
-    buff=read_descr(title_ptr.start,title_ptr.size);
-  else
-    buff=read_ttl(fc);
-
-  if (buff==NULL) {
-    writeln("");writeln("");
-    s=formal_name(fc,fNONE);
-    if (s!=NULL) {
-      s[0]=toupper(s[0]);
-      agt_center(1);
-      agt_textcolor(AGT_EMPHASIS);
-      writeln(s);
-      agt_textcolor(AGT_DE_EMPHASIS);
-      agt_center(0);
-      rfree(s);
-    }
-    writeln("");writeln("");
-
-    if (!agt_is_magx())
-      writeln("This game was created with Malmberg and Welch's Adventure "
-	      "Game Toolkit; it is being executed by");
-    else writeln("This game is being executed by ");
-    writeln("");
-    height=0;
-  } else {
-    if (buff[0]!=NULL && strncasecmp(buff[0],"COLORS",6)==0) {
-      /* Do screen colors */
-      skip_line=1;
-    } else skip_line=0;
-    /* Compute height and count the number of non-empty lines
-       starting with spaces. We use height as a loop variable
-       and center_mode to store the count temporarily. */
-    center_mode=0;
-    for(height=skip_line;buff[height]!=NULL;height++)
-      if (!emptyline((uchar*)buff[height])) {
-	if (rspace(buff[height][0])) center_mode++;
-	else center_mode--;    
-      }
-
-    if (box_title || aver==AGTCOS) center_mode=TB_CENTER;
-    else /* includes aver==AGT135 */
-      if (center_mode<=0) center_mode=TB_CENTER;
-      else center_mode=TB_NOCENT;
-    
-    if (!bold_mode) agt_textcolor(AGT_EMPHASIS);
-    agt_clrscr();
-    /* The runners that box the title (RUNF and MRUN) draw the box growing
-       out from the middle of the screen; the port shows that if it can,
-       from the title as it stands in the file. */
-    if (!box_title || !agt_titlebox(buff,agx_file ? 0 : title_tail))
-      textbox(buff+skip_line,height-skip_line,center_mode|
-	      ( bold_mode ? 0: TB_BOLD) | TB_TTL |
-	      ( box_title ? TB_BORDER : 0));
-    if (!bold_mode) agt_textcolor(AGT_DE_EMPHASIS); /* Bold off */
-  }  /* End printing of title proper */
-
-  if (agx_file)
-    free_descr(buff);
-  else 
-    free_ttl(buff);
 
   agt_textcolor(AGT_NORMAL);
   agt_center(1);
-  if (buff!=NULL) {
-    if (!agt_is_magx() && height<=screen_height-6) 
+  if (had_title) {
+    if (!agt_is_magx() && lines_left(height,6))
       writeln("[Created with Malmberg and Welch's Adventure Game Toolkit]");
-    if (height<=screen_height-9) writeln("");
-    if (height<=screen_height-5) writeln("This game is being executed by");
+    if (lines_left(height,9)) writeln("");
+    if (lines_left(height,5)) writeln("This game is being executed by");
   }
   agt_textcolor(AGT_EMPHASIS);
   s=rmalloc(80);
-  if (height<=screen_height-5)
+  if (lines_left(height,5))
     snprintf(s,80,"AGiliTy: "
 	    "The (Mostly) Universal AGT Interpreter  %s",version_str);
   else 
@@ -235,11 +240,37 @@ static void print_title(fc_type fc)
   writeln(s);
   rfree(s);
   agt_textcolor(AGT_DE_EMPHASIS);
-  if (height<=screen_height-5)
+  if (lines_left(height,5))
     writeln("Copyright (C) 1996-99,2001 by Robert Masenten"); 
-  if (height<=screen_height-3) writeln(portstr);
-  if (height<=screen_height-10) writeln("");
+  if (lines_left(height,3)) writeln(portstr);
+  if (lines_left(height,10)) writeln("");
   agt_center(0);
+}
+
+static void print_title(fc_type fc)
+{
+  int height;
+  descr_line *buff;
+  rbool had_title;
+
+  if (agx_file)
+    buff=read_descr(title_ptr.start,title_ptr.size);
+  else
+    buff=read_ttl(fc);
+
+  if (buff==NULL) {
+    print_plain_title(fc);
+    height=0;
+  } else
+    height=print_title_text(buff);
+  had_title=(buff!=NULL);
+
+  if (agx_file)
+    free_descr(buff);
+  else 
+    free_ttl(buff);
+
+  print_credits(height,had_title);
 }
 
 
@@ -449,6 +480,80 @@ static void ask_after_end(void)
   writestr(" or quit? ");
 }
 
+/* Offers a resurrection when the player has died with lives left;
+   returns true if the player is back in the game. */
+static rbool offer_resurrection(void)
+{
+  /* The classic runtimes resurrect the player MAX_LIVES times, so
+     MAX_LIVES 1 still gives one second chance (AGT 1.7 EXECSUBS.PA4:
+     Current_Life starts at 1 and Resurrect asks while it is no more
+     than Max_Lives; RUN.PAS skips it only for Max_Lives 0).  AGT 1.35
+     RUN.EXE does this with Magic Mansion.  The Master's Edition counts
+     lives, the last of which is final.  Games of 1.8x never resurrect:
+     finish_read() gives them one life. */
+  int last_life = agt_is_classic_runtime() ? 0 : 1;
+
+  if (curr_lives<=last_life) {
+    if (max_lives>last_life) 
+      gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
+    return 0;
+  }
+  if (curr_lives==max_lives)
+    gen_sysmsg(151,"Hmmm.... so $you$'ve gotten $your$self killed. "
+	       "Would you like me to try a resurrection?",MSG_MAIN,NULL);
+  else gen_sysmsg(152,"<Sigh>  $You$'ve died *again*. "
+		  "Would you like me to try another resurrection?",
+		  MSG_MAIN,NULL);
+  if (!yesno("? ")) {
+    writeln(runtime_str(RS_AS_YOU_WISH));
+    return 0;
+  }
+  curr_lives--;
+  quitflag=deadflag=0;
+  gen_sysmsg(154,
+	     "$You$ emerge coughing from a cloud of dark green smoke.",
+	     MSG_MAIN,NULL);
+  writeln("");
+  loc=resurrect_room-first_room;
+  newlife_flag=1;
+  set_statline();
+  do_look=do_autoverb=1; 
+  newroom();
+  return 1;
+}
+
+/* One answer to "restart, restore, undo or quit?"; returns true once
+   the game has been left one way or another. */
+static rbool end_answer(const char *s)
+{
+  if (strncasecmp(s,"RESTART",7)==0) {
+    if (restart_state==NULL) {
+      writeln("Sorry, I'm unable to do that because of limited memory.");
+      return 0;
+    }
+    restart_game();
+    return 1;
+  }
+  if (strncasecmp(s,"RESTORE",7)==0) {
+    if (loadgame()) return 1;
+    writeln("(RESTORE failed)");
+    return 0;
+  }
+  if (strncasecmp(s,"UNDO",4)==0) {
+    if (!can_undo || undo_state==NULL) {
+      writeln("Insufficiant memory to support UNDO");
+      return 0;
+    }
+    putstate(undo_state);
+    return 1;
+  }
+  if (toupper(s[0])=='Q' || (dutch_agt && toupper(s[0])=='E')) {
+    quitflag=1;
+    return 1;
+  }
+  return 0;
+}
+
 static void game_end(void)
 {
   rbool done_flag;
@@ -462,40 +567,8 @@ static void game_end(void)
       gen_sysmsg(147,"***** $You$ have died! *****",MSG_MAIN,NULL);
     writeln("");writeln("");agt_center(0);
   }
-  if (deadflag && !endflag) {
-    /* The classic runtimes resurrect the player MAX_LIVES times, so
-       MAX_LIVES 1 still gives one second chance (AGT 1.7 EXECSUBS.PA4:
-       Current_Life starts at 1 and Resurrect asks while it is no more
-       than Max_Lives; RUN.PAS skips it only for Max_Lives 0).  AGT 1.35
-       RUN.EXE does this with Magic Mansion.  The Master's Edition counts
-       lives, the last of which is final.  Games of 1.8x never resurrect:
-       finish_read() gives them one life. */
-    int last_life = agt_is_classic_runtime() ? 0 : 1;
-    if (curr_lives>last_life) { /* Resurrection code */
-      if (curr_lives==max_lives)
-	gen_sysmsg(151,"Hmmm.... so $you$'ve gotten $your$self killed. "
-		"Would you like me to try a resurrection?",MSG_MAIN,NULL);
-      else gen_sysmsg(152,"<Sigh>  $You$'ve died *again*. "
-		  "Would you like me to try another resurrection?",
-		      MSG_MAIN,NULL);
-      if (yesno("? ")) {  /* Now do resurrection */
-	curr_lives--;
-	quitflag=deadflag=0;
-	gen_sysmsg(154,
-	   "$You$ emerge coughing from a cloud of dark green smoke.",
-		   MSG_MAIN,NULL);
-	writeln("");
-	loc=resurrect_room-first_room;
-	newlife_flag=1;
-	set_statline();
-	do_look=do_autoverb=1; 
-	newroom();
-	return; 
-      } else writeln(runtime_str(RS_AS_YOU_WISH));
-    }
-    else if (max_lives>last_life) 
-      gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
-  }
+  if (deadflag && !endflag && offer_resurrection())
+    return;
   writeln("");
   print_score();
   writeln("");
@@ -503,19 +576,8 @@ static void game_end(void)
   while (!done_flag && !quitflag) {
     ask_after_end();
     s=agt_readline(INPUT_GAME_OVER);
-    if (strncasecmp(s,"RESTART",7)==0)
-      if (restart_state!=NULL)
-	{restart_game();done_flag=1;}
-      else writeln("Sorry, I'm unable to do that because of limited memory.");
-    else if (strncasecmp(s,"RESTORE",7)==0)
-      if (loadgame()) {done_flag=1;}
-      else writeln("(RESTORE failed)");
-    else if (strncasecmp(s,"UNDO",4)==0)
-      if (can_undo && undo_state!=NULL)
-	{putstate(undo_state);done_flag=1;}
-      else writeln("Insufficiant memory to support UNDO");
-    else if (toupper(s[0])=='Q' || (dutch_agt && toupper(s[0])=='E'))
-      {quitflag=1;done_flag=1;}
+    done_flag=end_answer(s);
+    rfree(s);
   }
   set_statline();
 }
@@ -652,10 +714,48 @@ static void mainloop(void)
 /*   clean up after the game ends.                                   */
 /*-------------------------------------------------------------------*/
 
+/* nomatch_aware: some metacommand header uses NOMATCH (-1).
+   smart_look: no game command is LOOK with a noun, so LOOK <x> may
+   be taken as EXAMINE <x>. */
+static void scan_command_headers(void)
+{
+  int i;
+
+  nomatch_aware=0; /* By default, not aware. */
+  smart_look=1;  /*  By default, LOOK <x> --> EXAMINE */
+  for(i=0;i<last_cmd;i++) {
+    if (command[i].nouncmd==-1 || command[i].objcmd==-1 
+	|| command[i].noun_adj==-1 || command[i].obj_adj==-1
+	|| command[i].prep==-1) 
+      nomatch_aware=1;
+    if (command[i].verbcmd==ext_code[wlook] &&
+	(command[i].nouncmd>0 || command[i].noun_adj>0
+	 || command[i].objcmd>0 || command[i].obj_adj>0
+	 || command[i].prep>0) )
+      smart_look=0;
+  }
+}
+
+/* Sets up undo_state and restart_state if memory allows, keeping
+   MEM_MARGIN in hand; returns whether there is room to save at all. */
+static int alloc_states(void)
+{
+  uchar *margin, *probe;
+  int can_save;
+
+  margin=rmalloc(MEM_MARGIN);  /* Preserve some work space */
+  probe=getstate(NULL); /* Make sure we have space to save */
+  can_save=(probe!=NULL);
+  undo_state=(probe!=NULL) ? getstate(NULL) : NULL;
+  restart_state=(undo_state!=NULL) ? getstate(NULL) : NULL;
+  rfree(margin);
+  rfree(probe);
+  return can_save;
+}
+
 static int init(void)
 {
-  int i, can_save;
-  uchar *tmp1, *tmp2;
+  int i;
 
   init_vals();
   init_creat_fix();
@@ -690,42 +790,15 @@ static int init(void)
     noun[i].initpos=noun[i].position;
   }
 
-  nomatch_aware=0; /* By default, not aware. */
-  smart_look=1;  /*  By default, LOOK <x> --> EXAMINE */
-  for(i=0;i<last_cmd;i++) {
-    if (command[i].nouncmd==-1 || command[i].objcmd==-1 
-	|| command[i].noun_adj==-1 || command[i].obj_adj==-1
-	|| command[i].prep==-1) 
-      nomatch_aware=1;
-    if (command[i].verbcmd==ext_code[wlook] &&
-	(command[i].nouncmd>0 || command[i].noun_adj>0
-	 || command[i].objcmd>0 || command[i].obj_adj>0
-	 || command[i].prep>0) )
-      smart_look=0;
-  }
+  scan_command_headers();
 
   pictable=rmalloc(sizeof(int)*maxpict);
   for(i=0;i<maxpict;i++) pictable[i]=i;
   init_state_sys(); /* Initialize the system for saving and restoring
 		       game states */
-  tmp1=rmalloc(MEM_MARGIN);  /* Preserve some work space */
-
-  tmp2=getstate(NULL); /* Make sure we have space to save */
-  if (tmp2==NULL) can_save=0;
-  else can_save=1;
-
-  if (tmp2!=NULL)
-    undo_state=getstate(NULL);
-  else undo_state=NULL;
-
-  if (undo_state!=NULL) 
-    restart_state=getstate(NULL);
-  else restart_state=NULL;
-
-  rfree(tmp1);
-  rfree(tmp2);
-  return can_save;
+  return alloc_states();
 }
+
 
 
 static void ext_dict(void)
@@ -777,100 +850,108 @@ static void fix_dummy(void)
 
 /* char *v */
 
+/* print_license's text after the heading, one entry to a line */
+static const char *const license_text[]={
+  "",
+  "  This is an interpreter for game files created with Malmberg and "
+   "Welch's _Adventure Game Toolkit_. AGiliTy is universal in the "
+   "sense that it understands and interprets most of the many versions "
+   "of the AGT game file format.",
+  "  It is *not* a port of the original interpreters but rather a "
+   "completely new interpreter built around the game file format; "
+   "while it follows the original interpreters on most things, there "
+   "are some differences which are described in the file "
+   "'readme.agility' which should have come with this program.",
+  "",
+  "  This software is copyright 1996-1999,2001 by Robert Masenten ",
+  "  This program is free software; you can redistribute it and/or "
+   "modify it under the terms of version 2 of the GNU General "
+   "Public License as published by the Free Software Foundation.",
+  "  This program is distributed in the hope that it will be useful, "
+   "but WITHOUT ANY WARRANTY; without even the implied warranty of "
+   "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the "
+   "GNU General Public License for more details.",
+  "  You should have received a copy of the GNU General Public "
+   "License along with this program; if not, write to the Free "
+   "Software Foundation, Inc., 59 Temple Place, Suite 330, "
+   "Boston, MA  02111-1307  USA",
+  "",
+  "  Bugs can be reported at this project's GitHub page at "
+   "https://github.com/DavidKinder/Windows-AGiliTy/",
+  "",
+  "ACKNOWLEDGMENTS",
+  "Thanks to Jay Goemmer, who has sent me pages and pages of "
+   "comments and bug reports; "
+   "David Kinder, responsible for the Amiga and Windows ports and a "
+   "source of much valuble feedback; "
+   "David Youd, who has uncovered many subtle and complex bugs in "
+   "both AGiliTy and Magx; "
+   "Mitch Mlinar, who has contributed several patches and other "
+   "suggestions; "
+   "all of those who have sent me suggestions and bug reports, "
+   "including "
+   "Audrey DeLisle (responsible for the red smoke), David Doherty,"
+   "Al Golden, "
+   "John Hartnup, Walter Isaac, Sami Kivela, Alexander Lehmann, "
+   "Grant E. Metcalf, "
+   "Paul Mikell, Adam Myrow, Olav Nielsen, "
+   "D.J. Picton, Kevin Soucy, Ben Straub, \"Grand Moff Tarkin\", "
+   "Adam Thornton, "
+   "Mark Tilford, David Turpin, and Gil Williamson; "
+   "Volker Blasius,"
+   " original maintainer of the Interactive Fiction Archive; "
+   "Robert Pelak, who suggested the name \"AGiliTy\"; "
+   "and to everyone on Rec.arts.int-fiction who suggested names for "
+   "my interpreter.",
+  "",
+  "SPECIAL VERBS RECOGNIZED",
+  "These are all of the special verbs recognized by the interpreter:",
+  "  SCORE  Print out your score.",
+  "  NOTIFY Turn score notification on and off.",
+  "  INSTRUCTIONS or INS  Display the instructions for the game.",
+  "  INTRODUCTION or INTRO  Repeat the introduction of the game.",
+  "  VIEW <picture>  Views an illustration. (Not supported on all "
+   "platforms.)",
+  "  BRIEF   Don't print room descriptions for rooms you've seen.",
+  "  VERBOSE  Print room descriptions even  for rooms you've already "
+   "seen.",
+  "  LIST EXITS  List the exits from a room.",
+  "  LISTEXIT ON/OFF  Turn on/off automatic listing of exits.",
+  "  SCRIPT  Start sending a transcript to a file.",
+  "  UNSCRIPT  Stop creating a transcript.",
+  "  SOUND ON, OFF  Turn sound on/off.",
+  "  LOG  Start sending all of your commands to a file.",
+  "  REPLAY <number>  Replay your commands from a file, "
+   "executing one every <number> seconds.",
+  "  REPLAY FAST  Replay your commands from a file without waiting "
+   "for you to read the scrolling text.",
+  "  REPLAY STEP  Replay your commands from a file, "
+   "one for every keypress.",
+  "  AGILDEBUG  Access debugging commands.",
+  "  MENU  Toggle menu mode on or off.",
+  "  OOPS  Correct a word you just mistyped; must be the first "
+   "command on a line.",
+  "  UNDO  Undo your last move; must be the first command on a line.",
+  "  SAVE  Save the game.",
+  "  RESTORE  Restore the game.",
+  "  RESTART  Restart the game.",
+  "  QUIT  Quit.",
+  ""
+};
+
 static void print_license(void)
 {
+  size_t i;
+
   writeln("AGiliTy");
   writestr("The (Mostly) Universal AGT Interpreter, ");
   writeln(version_str);
   writeln("  Copyright (C) 1996-1999,2001 by Robert Masenten");
   writestr("[");writestr(portstr);writeln("]");
   writeln("-----------------------------------------------------------");
-  writeln("");
-  writeln("  This is an interpreter for game files created with Malmberg and "
-	  "Welch's _Adventure Game Toolkit_. AGiliTy is universal in the "
-	  "sense that it understands and interprets most of the many versions "
-	  "of the AGT game file format.");
-  writeln("  It is *not* a port of the original interpreters but rather a "
-	  "completely new interpreter built around the game file format; "
-	  "while it follows the original interpreters on most things, there "
-	  "are some differences which are described in the file "
-	  "'readme.agility' which should have come with this program.");
-  writeln("");
-  writeln("  This software is copyright 1996-1999,2001 by Robert Masenten ");
-  writeln("  This program is free software; you can redistribute it and/or "
-	  "modify it under the terms of version 2 of the GNU General "
-	  "Public License as published by the Free Software Foundation.");
-  writeln("  This program is distributed in the hope that it will be useful, "
-	  "but WITHOUT ANY WARRANTY; without even the implied warranty of "
-	  "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the "
-	  "GNU General Public License for more details.");
-  writeln("  You should have received a copy of the GNU General Public "
-	  "License along with this program; if not, write to the Free "
-	  "Software Foundation, Inc., 59 Temple Place, Suite 330, "
-	  "Boston, MA  02111-1307  USA");
-  writeln("");
-  writeln("  Bugs can be reported at this project's GitHub page at "
-    "https://github.com/DavidKinder/Windows-AGiliTy/");
-  writeln("");
-  writeln("ACKNOWLEDGMENTS");
-  writeln("Thanks to Jay Goemmer, who has sent me pages and pages of "
-	  "comments and bug reports; "
-	  "David Kinder, responsible for the Amiga and Windows ports and a "
-	  "source of much valuble feedback; "
-	  "David Youd, who has uncovered many subtle and complex bugs in "
-	  "both AGiliTy and Magx; "
-	  "Mitch Mlinar, who has contributed several patches and other "
-	  "suggestions; "
-	  "all of those who have sent me suggestions and bug reports, "
-	  "including "
-	  "Audrey DeLisle (responsible for the red smoke), David Doherty,"
-	  "Al Golden, "
-	  "John Hartnup, Walter Isaac, Sami Kivela, Alexander Lehmann, "
-	  "Grant E. Metcalf, "
-	  "Paul Mikell, Adam Myrow, Olav Nielsen, "
-	  "D.J. Picton, Kevin Soucy, Ben Straub, \"Grand Moff Tarkin\", "
-	  "Adam Thornton, "
-	  "Mark Tilford, David Turpin, and Gil Williamson; "
-	  "Volker Blasius,"
-	  " original maintainer of the Interactive Fiction Archive; "
-	  "Robert Pelak, who suggested the name \"AGiliTy\"; "
-	  "and to everyone on Rec.arts.int-fiction who suggested names for "
-	  "my interpreter.");
-  writeln("");
-  writeln("SPECIAL VERBS RECOGNIZED");
-  writeln("These are all of the special verbs recognized by the interpreter:");
-  writeln("  SCORE  Print out your score.");
-  writeln("  NOTIFY Turn score notification on and off.");
-  writeln("  INSTRUCTIONS or INS  Display the instructions for the game.");
-  writeln("  INTRODUCTION or INTRO  Repeat the introduction of the game.");
-  writeln("  VIEW <picture>  Views an illustration. (Not supported on all "
-	  "platforms.)");
-  writeln("  BRIEF   Don't print room descriptions for rooms you've seen.");
-  writeln("  VERBOSE  Print room descriptions even  for rooms you've already "
-	  "seen.");
-  writeln("  LIST EXITS  List the exits from a room.");
-  writeln("  LISTEXIT ON/OFF  Turn on/off automatic listing of exits.");
-  writeln("  SCRIPT  Start sending a transcript to a file.");
-  writeln("  UNSCRIPT  Stop creating a transcript.");
-  writeln("  SOUND ON, OFF  Turn sound on/off.");
-  writeln("  LOG  Start sending all of your commands to a file.");
-  writeln("  REPLAY <number>  Replay your commands from a file, "
-	  "executing one every <number> seconds.");
-  writeln("  REPLAY FAST  Replay your commands from a file without waiting "
-	  "for you to read the scrolling text.");
-  writeln("  REPLAY STEP  Replay your commands from a file, "
-	  "one for every keypress.");
-  writeln("  AGILDEBUG  Access debugging commands.");
-  writeln("  MENU  Toggle menu mode on or off.");
-  writeln("  OOPS  Correct a word you just mistyped; must be the first "
-	  "command on a line.");
-  writeln("  UNDO  Undo your last move; must be the first command on a line.");
-  writeln("  SAVE  Save the game.");
-  writeln("  RESTORE  Restore the game.");
-  writeln("  RESTART  Restart the game.");
-  writeln("  QUIT  Quit.");
-  writeln("");
-} 
+  for(i=0;i<sizeof(license_text)/sizeof(license_text[0]);i++)
+    writeln(license_text[i]);
+}
 
 
 /* This is a hack to get rid of the "What Now?" prompt. */
@@ -890,13 +971,10 @@ static void fix_prompt(void)
 static void close_game(void); /* Called by setup_game, and so needs
 				 to be defined here. */
 
-static fc_type setup_game(fc_type fc)
-/* game_name is the common filename of the AGT game files */
+/* The options and modes a game starts with, before any configuration
+   file is read */
+static void reset_options(fc_type fc)
 {
-  int can_save;
-  char choice;
-  rbool have_ins;
-
   bold_mode=0;
   rm_acct=1;rm_trap=1;  
   ralloc_cnt=rfree_cnt=0;
@@ -910,7 +988,11 @@ static fc_type setup_game(fc_type fc)
   if (make_test) BATCH_MODE=0;
   hold_fc=fc;
   set_default_filenames(fc);
+}
 
+/* Reads the configuration files and the game and gets its tables ready */
+static void load_game(fc_type fc)
+{
   init_stack();
   read_config(agt_globalfile(0),1);   /* Global configuration file */
 
@@ -935,12 +1017,15 @@ static fc_type setup_game(fc_type fc)
   fix_dummy(); /* Prevent player from calling dummy verbs or subroutines by 
 		    typing 'Subroutine n' on the command line */
   klaus_setup();
-  can_save=init();
-  if (!agx_file) open_descr(fc);
-  fix_prompt(); /* Kill off 'What Now?' prompt. */
-  if (BATCH_MODE || make_test) 
-    set_test_mode(fc);
-  start_interface(fc);
+}
+
+/* The intro (before or after the title, as the game asks), the title and
+   the instructions/information menu */
+static void show_opening(fc_type fc)
+{
+  char choice;
+  rbool have_ins;
+
   if (intro_first && intro_ptr.size>0) {
     agt_clrscr();
     print_descr(intro_ptr,1);
@@ -969,6 +1054,22 @@ static fc_type setup_game(fc_type fc)
     wait_return();
     agt_clrscr();
   }
+}
+
+static fc_type setup_game(fc_type fc)
+/* game_name is the common filename of the AGT game files */
+{
+  int can_save;
+
+  reset_options(fc);
+  load_game(fc);
+  can_save=init();
+  if (!agx_file) open_descr(fc);
+  fix_prompt(); /* Kill off 'What Now?' prompt. */
+  if (BATCH_MODE || make_test) 
+    set_test_mode(fc);
+  start_interface(fc);
+  show_opening(fc);
   if (maxroom<first_room) {close_game();exit(EXIT_SUCCESS);}
   set_statline();
   if (can_save==0) {
@@ -1009,9 +1110,6 @@ void run_game(fc_type fc)
   fc_type next=NULL;
 
   pending=PENDING_NONE;
-  rm_acct=1;rm_trap=1;  
-  ralloc_cnt=rfree_cnt=0;
-  read_config(agt_globalfile(0),1);   /* Global configuration file */
   do {
     if (pending==PENDING_NEWGAME) {
       release_file_context(&fc);
