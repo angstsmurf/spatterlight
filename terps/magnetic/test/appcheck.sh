@@ -130,6 +130,9 @@ guild=(key:32 look tick:30 mouse:2:100:100 mouse:2:300:200 n w
 	"glk graphics" "glk gamma high" look
 	"glk abbreviations off" l "glk abbreviations on" x
 	"glk summary" "glk undo" s e "glk graphics off" n "glk graphics on" tick:30
+	"glk gamma high" "glk gamma on" "glk gamma none" "glk gamma x" "glk g"
+	"glk xyz" "glk" "glk help sc" "glk help a" "glk help qq" "glk script x"
+	"glk inputlog" "glk readlog off" "glk version now"
 	score hint key:q)
 
 # --- building and running ---------------------------------------------------
