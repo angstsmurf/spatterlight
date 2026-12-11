@@ -72,6 +72,15 @@ void sb_putc(strbuf *sb, char c)
     sb->buf[sb->len++] = c;
 }
 
+/* cap.text as a C string, to print. Its NUL is not counted in its length,
+ * so more can be added after it. */
+static const char *cap_text_cstr(void)
+{
+    sb_putc(&cap.text, '\0');
+    cap.text.len--;
+    return cap.text.buf;
+}
+
 /* Routed output primitives: when capturing, divert to cap.text.buf; otherwise behave
  * exactly like the underlying Glk calls. opch32() and listat() use these so
  * that normal (non-description) output is unaffected. */
@@ -557,8 +566,7 @@ void describe_end(void)
 	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n'
 				|| cap.text.buf[cap.text.len - 1] == ' '))
 	    cap.text.len--;
-	sb_putc(&cap.text, '\0');
-	out_string(cap.text.buf);
+	out_string(cap_text_cstr());
 	out_string("\n\n");
     }
 }
@@ -582,11 +590,10 @@ void status_bar(void (*print)(void), int col)
     status_grid(1);
     if (statuswin)
     {
-	sb_putc(&cap.text, '\0');
 	glk_set_window(statuswin);
 	glk_window_clear(statuswin);
 	glk_window_move_cursor(statuswin, (glui32)col, 0);
-	out_string(cap.text.buf);
+	out_string(cap_text_cstr());
 	glk_set_window(mainwin);
     }
     capture_pop(&saved);
@@ -638,10 +645,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     if (screen)
 	print_captured_screen();
     else if (cap.text.buf)
-    {
-	sb_putc(&cap.text, '\0');
-	out_string(cap.text.buf);
-    }
+	out_string(cap_text_cstr());
     capture_pop(&saved);
     if (screen)
 	op_at_line_start();	/* it ended with its line, and a blank one */
