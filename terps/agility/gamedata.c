@@ -297,6 +297,9 @@ const fix_array FIX_LIST[]= /* An array of arrays, indexed by aver */
 {FIX_135, /* Aver=0: unknown format, might as well assume Classic */
    FIX_10, FIX_118, FIX_135, FIX_135, FIX_135, FIX_182, FIX_183, 
    FIX_15, FIX_15, FIX_15, FIX_ME0, FIX_ME0A, FIX_ME15, FIX_ME15, FIX_ME};
+/* One for each aver below AGX00: AGX files are not translated */
+_Static_assert(sizeof(FIX_LIST)/sizeof(FIX_LIST[0])==AGX00,
+	       "FIX_LIST needs an entry for each aver up to AGX00");
 
 
 /* ------------------------------------------------------------- */
@@ -311,6 +314,8 @@ const char* averstr[]={"????","1.0","1.18",
 		       "ME/1.0b","ME/1.0a",
 		       "ME/1.5","ME/1.55","ME/1.6",
 		       "Magx"};
+_Static_assert(sizeof(averstr)/sizeof(averstr[0])==AGX00+1,
+	       "averstr needs a name for each aver");
 
 const char *portstr=PORTSTR;
 const char *version_str="version 1.1.2";
@@ -1245,16 +1250,22 @@ void free_descr(descr_line *txt)
 
 long objextsize(char op)
 {
-
   /* op=0 for flags, =1 for props */
-  if (op==0)
-    return num_rflags*rangefix(room_count())
-      +num_nflags*rangefix(noun_count())
-      +num_cflags*rangefix(creat_count());
-  else
-    return num_rprops*rangefix(room_count())
-      +num_nprops*rangefix(noun_count())
-      +num_cprops*rangefix(creat_count());
+  rbool isflag=(op==0);
+
+  return num_oattrs(OBJ_KIND_ROOM,isflag)*rangefix(room_count())
+    +num_oattrs(OBJ_KIND_NOUN,isflag)*rangefix(noun_count())
+    +num_oattrs(OBJ_KIND_CREATURE,isflag)*rangefix(creat_count());
+}
+
+/* The OBJ_KIND_ of obj, and the first number of that kind; -1 if obj is
+   not a room, noun or creature */
+static int obj_kind_of(integer obj, int *firstobj)
+{
+  if (troom(obj)) {*firstobj=first_room; return OBJ_KIND_ROOM;}
+  if (tnoun(obj)) {*firstobj=first_noun; return OBJ_KIND_NOUN;}
+  if (tcreat(obj)) {*firstobj=first_creat; return OBJ_KIND_CREATURE;}
+  return -1;
 }
 
 long lookup_objflag(int id, int t, char *ofs)
@@ -1322,13 +1333,11 @@ static long calcindex(integer obj, integer objbase, int ocnt, int base)
 
 rbool have_objattr(rbool prop,integer obj,int id)
 {
-  int t;
+  int t, firstobj;
   char ofs;
 
-  if (troom(obj)) t=OBJ_KIND_ROOM;
-  else if (tnoun(obj)) t=OBJ_KIND_NOUN;
-  else if (tcreat(obj)) t=OBJ_KIND_CREATURE;
-  else return 0;
+  t=obj_kind_of(obj,&firstobj);
+  if (t<0) return 0;
   if (prop)
     return (lookup_objprop(id,t)>=0);
   else 
@@ -1343,10 +1352,8 @@ rbool op_objflag(int op, integer obj, int id)
   int t, firstobj;
   char ofs;
 
-  if (troom(obj)) {t=OBJ_KIND_ROOM;firstobj=first_room;}
-  else if (tnoun(obj)) {t=OBJ_KIND_NOUN;firstobj=first_noun;}
-  else if (tcreat(obj)) {t=OBJ_KIND_CREATURE;firstobj=first_creat;}
-  else return 0;
+  t=obj_kind_of(obj,&firstobj);
+  if (t<0) return 0;
 
   index=calcindex(obj,firstobj,num_oattrs(t,1),lookup_objflag(id,t,&ofs));
   if (index==-1) return 0;
@@ -1359,10 +1366,8 @@ long op_objprop(int op, int obj, int id, long val)
   /* op: OBJPROP_GET or OBJPROP_SET */
   int index, t, firstobj;
 
-  if (troom(obj)) {t=OBJ_KIND_ROOM;firstobj=first_room;}
-  else if (tnoun(obj)) {t=OBJ_KIND_NOUN;firstobj=first_noun;}
-  else if (tcreat(obj)) {t=OBJ_KIND_CREATURE;firstobj=first_creat;}
-  else return 0;
+  t=obj_kind_of(obj,&firstobj);
+  if (t<0) return 0;
 
   index=calcindex(obj,firstobj,num_oattrs(t,0),lookup_objprop(id,t));
   if (index==-1) return 0;
