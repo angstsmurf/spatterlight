@@ -81,8 +81,11 @@ Left as upstream has them, and built by nothing here: `upstream/`
 (the command-line front end `main.c`, `myth.c`, `passwd.c`, and the
 converters `gfxlink.c`, `gfxlink2.c`, `hintlink.c`, `sndlink.c` and
 `xtract*.c`, which expect `emu/` on the include path), `MakeDist.bat`
-and `Glk/glk_readme.txt`. `glk.c` builds only with `GARGLK` defined, as in
-Spatterlight and Gargoyle.
+and the Glk port's old notes, `glk_readme.txt`. Two of upstream's documents
+there are still of use: `tech.txt` describes the `.mag`, `.gfx` and `.hnt`
+formats that the loaders build, and `games.txt` lists the releases with
+their undo values and patches (`Glk/glk_gameid.c` is built from it).
+`glk.c` builds only with `GARGLK` defined, as in Spatterlight and Gargoyle.
 
 Headers, as of the hygiene pass of November 2026 (`make -C test
 check-headers` checks the first rule):
@@ -106,7 +109,8 @@ check-headers` checks the first rule):
   `ms_status()`, `ms_is_running()`).
 
 `test/` has the headless test suite: `make -C test check`, or
-`test/run_tests.sh`. Before the games, `check` compiles every source with
+`test/run_tests.sh`, with the walkthroughs it plays in `test/scripts/`
+and the undo scripts in `test/undo/`. Before the games, `check` compiles every source with
 `-Werror`, the Glk front end as for Spatterlight and as for Gargoyle, and
 checks that the Xcode project and `test/Makefile` list every source
 (`make -C test check-sources` on its own); `make -C test appcheck`

@@ -12,7 +12,7 @@
 #   - the sha256 of the --gfxcheck report (every picture decoded, every
 #     animation run to its end)
 #
-#   - the sha256 of the transcript of a walkthrough from ../Scripts, played
+#   - the sha256 of the transcript of a walkthrough from scripts/, played
 #     with the seed the script names (text, "[pic NAME]" lines and, for
 #     the Magnetic Windows games, the "[exits ...]" lines of the exits
 #     the game reports for the compass and the "[carried: ...]",
@@ -89,7 +89,7 @@ if [ "$1" = "--row" ]; then
 	summary=$(tail -1 "$row.gfxcheck")
 	newplay=-
 	if [ -n "$script" ] && [ "$script" != - ]; then
-		newplay=$({ ./mt --gfx-off --exits --items --orig "$found" < "../Scripts/$script"
+		newplay=$({ ./mt --gfx-off --exits --items --orig "$found" < "scripts/$script"
 			./mt --hotspots --orig "$found"; } 2> /dev/null | sha)
 		summary="$summary; $script played"
 	fi

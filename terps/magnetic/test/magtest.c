@@ -26,7 +26,7 @@
  *                "[carried: 164=pear ...]", and the number of rooms the
  *                game has marked as visited when it changes.
  *   --gfx-off    leave a Magnetic Windows game's graphics off at the start,
- *                as the interpreter that recorded Scripts/ *.rec did; those
+ *                as the interpreter that recorded test/scripts/ *.rec did; those
  *                scripts type GRAPHICS themselves.
  *
  * Without --gfxcheck/--hints the game runs with a fixed random seed, or the
@@ -98,14 +98,14 @@ type8 ms_getchar(type8 trans)
 			buf[--len] = 0;
 		if (buf[0] == '#')
 		{
-			/* Scripts/ *.rec put the seed on the line after "#seed". */
+			/* test/scripts/ *.rec put the seed on the line after "#seed". */
 			unsigned long seed;
 			char next[64];
 			if (sscanf(buf, "#seed %lu", &seed) == 1 ||
 			    (!strcmp(buf, "#seed") && fgets(next, sizeof(next), stdin) &&
 			     sscanf(next, "%lu", &seed) == 1))
 			{
-				/* The interpreter that recorded Scripts/ *.rec seeded
+				/* The interpreter that recorded test/scripts/ *.rec seeded
 				   before the input call stirred the generator; ours
 				   stirs first and then asks for input. One step makes
 				   up the difference, and with it the recorded random

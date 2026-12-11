@@ -153,7 +153,7 @@ static const struct
 };
 
 /* Clear this before ms_init() to leave the flag as the story file has it.
-   Scripts/ *.rec were recorded that way and type GRAPHICS themselves. */
+   test/scripts/ *.rec were recorded that way and type GRAPHICS themselves. */
 type8 ms_graphics_at_start = 1;
 
 static void ms_graphics_on_at_start(type8 have_gfx)
