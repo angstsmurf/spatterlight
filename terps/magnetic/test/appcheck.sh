@@ -230,6 +230,8 @@ for commit in "$@"; do
 		fi
 		echo "$name $game $result: $(wc -l < "$new.log" | tr -d ' ') messages," \
 			"$(grep -c -E 'mouse click|click link' "$new.txt") clicks"
+		# The logs run to hundreds of megabytes; keep them only to look into.
+		[ "$result" = SAME ] && rm -f "$old.log" "$new.log" "$old.norm" "$new.norm"
 	done
 done
 exit $status
