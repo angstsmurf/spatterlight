@@ -225,14 +225,9 @@ gms_status_redraw (void)
   if (gms_window.status)
     {
       /*
-       * Rearrange the status window, without changing its actual arrangement
-       * in any way.  This is a hack to work round incorrect window repainting
-       * in Xglk; it forces a complete repaint of affected windows on Glk
-       * window resize and arrange events, and works in part because Xglk
-       * doesn't check for actual arrangement changes in any way before
-       * invalidating its windows.  The hack should be harmless to Glk
-       * libraries other than Xglk, moreover, we're careful to activate it
-       * only on resize and arrange events.
+       * Rearrange the status window to the arrangement it has: Xglk then
+       * repaints it, which it otherwise fails to do on resize and arrange
+       * events.  It is harmless elsewhere.
        */
       gms_window_resize (gms_window.status, winmethod_Above | winmethod_Fixed,
                          gms_compass_status_rows (), NULL);

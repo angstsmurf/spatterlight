@@ -107,16 +107,8 @@ typedef gms_rgb_t *gms_rgbref_t;
 static const gms_rgb_t GMS_LUMINANCE_WEIGHTS = { 299, 587, 114 };
 
 /*
- * Graphics timeout; we like an update call after this period (ms).
- *
- * Setting this value is tricky.  We'd like it to be the shortest possible
- * consistent with getting other stuff done, say 10ms.  However, Xglk has
- * a granularity of 50ms on checking for timeouts, as it uses a 1/20s
- * timeout on X select.  This means that the shortest timeout we'll ever
- * get from Xglk will be 50ms, so there's no point in setting this shorter
- * than that.  With luck, other Glk libraries will be more efficient than
- * this, and can give us higher timer resolution; we'll set 50ms here, and
- * hope that no other Glk library is worse.
+ * The timer interval (ms) while a picture is painted or animated: Xglk
+ * gives no finer than 50ms, and shorter gets little done between ticks.
  */
 static const glui32 GMS_GRAPHICS_TIMEOUT = 50;
 
@@ -169,18 +161,42 @@ static const int GMS_GRAPHICS_FIT_ATTEMPTS = 10;
 static const int GMS_GRAPHICS_MERGED_COLOURS = 0xff;
 
 /*
- * The current picture bitmap being displayed, its width, height, palette,
- * animation flag, and picture id.  A picture has 16 colours, but one with a
- * palette for each line (see ms_line_palettes()) is given a palette of all
- * the colours of its lines, so there is room for 256 (of which it uses at
- * most GMS_GRAPHICS_MERGED_COLOURS).
+ * The picture being displayed (its size and name are in gms_picture, which
+ * the other files read):
+ *   bitmap, palette, animated  the game's picture, copied.  A picture has
+ *       16 colours, but one with a palette for each line (see
+ *       ms_line_palettes()) is given a palette of all the colours of its
+ *       lines, so there is room for 256 (of which it uses at most
+ *       GMS_GRAPHICS_MERGED_COLOURS).
+ *   id, crc  the last picture passed to ms_extract, for graphics restarts,
+ *       and its bitmap's CRC, to see that a picture is the same again.
+ *   new_picture, repaint, active  set on a new picture, set on resize or
+ *       arrange events, and whether the background repaint is running.
+ *   off_screen, on_screen  the frame to paint and the frame last painted
+ *       (see gms_graphics_timeout()), malloc'ed.
+ *   gamma, color_count  the gamma table entry and the number of palette
+ *       colours the picture uses, set on the first timeout for a new
+ *       picture.
  */
 enum { GMS_PALETTE_SIZE = 256, GMS_PICTURE_PALETTE_SIZE = 16 };
-static type8 *gms_graphics_bitmap = NULL;
+struct gms_current_picture {
+  type8 *bitmap;
+  type16 palette[GMS_PALETTE_SIZE];
+  type8 animated;
+  type32 id;
+  glui32 crc;
+  int new_picture, repaint, active;
+  type8 *off_screen, *on_screen;
+  gms_gammaref_t gamma;
+  int color_count;
+};
+static struct gms_current_picture gms_current = {
+  .bitmap = NULL, .animated = FALSE, .id = 0, .crc = 0,
+  .new_picture = FALSE, .repaint = FALSE, .active = FALSE,
+  .off_screen = NULL, .on_screen = NULL,
+  .gamma = GMS_GAMMA_TABLE, .color_count = GMS_PALETTE_SIZE
+};
 struct gms_picture_shown gms_picture = { 0, 0, "" };
-static type16 gms_graphics_palette[GMS_PALETTE_SIZE]; /* = { 0, ... }; */
-static type8 gms_graphics_animated = FALSE;
-static type32 gms_graphics_picture = 0;
 
 /*
  * A title shown before the game that is no picture of the graphics file,
@@ -189,40 +205,9 @@ static type32 gms_graphics_picture = 0;
  */
 rgbsurf_t gms_title_surface = { 0, 0, NULL };
 
-/*
- * Flags set on new picture, and on resize or arrange events, and a flag
- * to indicate whether background repaint is stopped or active.
- */
-static int gms_graphics_new_picture = FALSE,
-           gms_graphics_repaint = FALSE,
-           gms_graphics_active = FALSE;
-
 /* Flag to try to monitor the state of interpreter graphics. */
 static int gms_graphics_interpreter = FALSE;
 
-/*
- * Pointer to the two graphics buffers, one the frame to paint and the
- * other the frame last painted (see gms_graphics_timeout()).  These are
- * temporary graphics malloc'ed memory, and should be free'd on exit.
- */
-static type8 *gms_graphics_off_screen = NULL,
-             *gms_graphics_on_screen = NULL;
-
-/*
- * Pointer to the current active gamma table entry.  Because of the way
- * it's queried, this may not be NULL, otherwise we risk a race, with
- * admittedly a very low probability, with the updater.  So, it's init-
- * ialized instead to the gamma table.  The real value in use is inserted
- * on the first picture update timeout call for a new picture.
- */
-static gms_gammaref_t gms_graphics_current_gamma = GMS_GAMMA_TABLE;
-
-/*
- * The number of colors used in the palette by the current picture.  This
- * value is also at risk of a race with the updater, so it too has a mild
- * lie for a default value.
- */
-static int gms_graphics_color_count = GMS_PALETTE_SIZE;
 
 
 /*
@@ -279,7 +264,7 @@ gms_graphics_close (void)
 glui32
 gms_graphics_timer_interval (void)
 {
-  return gms_graphics_active ? GMS_GRAPHICS_TIMEOUT : 0;
+  return gms_current.active ? GMS_GRAPHICS_TIMEOUT : 0;
 }
 
 
@@ -294,9 +279,9 @@ gms_graphics_start (void)
   if (gms_option.graphics)
     {
       /* If not running, start the updating "thread". */
-      if (!gms_graphics_active)
+      if (!gms_current.active)
         {
-          gms_graphics_active = TRUE;
+          gms_current.active = TRUE;
           gms_timer_arrange ();
         }
     }
@@ -312,9 +297,9 @@ void
 gms_graphics_stop (void)
 {
   /* If running, stop the updating "thread". */
-  if (gms_graphics_active)
+  if (gms_current.active)
     {
-      gms_graphics_active = FALSE;
+      gms_current.active = FALSE;
       gms_timer_arrange ();
     }
 }
@@ -350,7 +335,7 @@ gms_graphics_paint (void)
   if (gms_option.graphics && gms_graphics_are_displayed ())
     {
       /* Set the repaint flag, and start graphics. */
-      gms_graphics_repaint = TRUE;
+      gms_current.repaint = TRUE;
       gms_graphics_start ();
     }
 }
@@ -377,7 +362,7 @@ gms_graphics_restart (void)
        * don't get here unless graphics are displayed, and graphics aren't
        * displayed until there's a valid picture loaded, and ms_showpic
        * only loads a picture after it's called ms_extract and set the
-       * picture id into gms_graphics_picture.
+       * picture id into gms_current.id.
        *
        * The bitmap and other picture stuff can be ignored because it's
        * the precise same stuff as we already have in picture details
@@ -390,18 +375,18 @@ gms_graphics_restart (void)
        * holding a bitmap (and we should be; how else could the graphics
        * animation flag be set?...).
        */
-      if (gms_graphics_animated && gms_graphics_bitmap)
+      if (gms_current.animated && gms_current.bitmap)
         {
           type8 animated;
           type16 width, height, palette[GMS_PALETTE_SIZE];
 
           /* Extract the bitmap into dummy variables. */
-          ms_extract (gms_graphics_picture, &width, &height,
+          ms_extract (gms_current.id, &width, &height,
                                palette, &animated);
         }
 
       /* Set the new picture flag, and start graphics. */
-      gms_graphics_new_picture = TRUE;
+      gms_current.new_picture = TRUE;
       gms_graphics_start ();
     }
 }
@@ -1396,11 +1381,11 @@ gms_graphics_prepare_picture (long picture_size)
 {
   type8 *off_screen;
 
-  free (gms_graphics_off_screen);
+  free (gms_current.off_screen);
   off_screen = gms_malloc (picture_size * sizeof (*off_screen));
-  memcpy (off_screen, gms_graphics_bitmap,
+  memcpy (off_screen, gms_current.bitmap,
           picture_size * sizeof (*off_screen));
-  gms_graphics_off_screen = off_screen;
+  gms_current.off_screen = off_screen;
 
   /*
    * If the picture is animated, apply the first animation frames now.
@@ -1408,7 +1393,7 @@ gms_graphics_prepare_picture (long picture_size)
    * displayed image (in type2 animation cases, perhaps _all_ of the
    * first displayed image).
    */
-  if (gms_graphics_animated)
+  if (gms_current.animated)
     gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height);
 
   /*
@@ -1416,17 +1401,17 @@ gms_graphics_prepare_picture (long picture_size)
    * off-screen buffer, and pre-convert all the picture palette colors into
    * their corresponding Glk colors.
    */
-  gms_graphics_current_gamma =
+  gms_current.gamma =
       gms_graphics_select_gamma (off_screen,
                                  gms_picture.width, gms_picture.height,
-                                 gms_graphics_palette);
-  gms_graphics_convert_palette (gms_graphics_palette,
-                                gms_graphics_current_gamma, gms_paint.palette);
+                                 gms_current.palette);
+  gms_graphics_convert_palette (gms_current.palette,
+                                gms_current.gamma, gms_paint.palette);
 
   /* Save the color count for possible queries later. */
   gms_graphics_count_colors (off_screen,
                              gms_picture.width, gms_picture.height,
-                             &gms_graphics_color_count, NULL);
+                             &gms_current.color_count, NULL);
 }
 
 /*
@@ -1443,9 +1428,9 @@ gms_graphics_start_paint (long picture_size)
                                  gms_picture.width, gms_picture.height,
                                  &gms_paint.x_offset, &gms_paint.y_offset);
 
-  free (gms_graphics_on_screen);
-  gms_graphics_on_screen =
-      gms_malloc (picture_size * sizeof (*gms_graphics_on_screen));
+  free (gms_current.on_screen);
+  gms_current.on_screen =
+      gms_malloc (picture_size * sizeof (*gms_current.on_screen));
 
   gms_graphics_clear_and_border (gms_window.graphics,
                                  gms_paint.x_offset, gms_paint.y_offset,
@@ -1463,13 +1448,13 @@ gms_graphics_start_paint (long picture_size)
 static int
 gms_graphics_next_frame (long picture_size)
 {
-  type8 *off_screen = gms_graphics_off_screen;
+  type8 *off_screen = gms_current.off_screen;
 
   /*
    * Reset the off-screen buffer to a copy of the base picture.  This is
    * the correct state for applying animation frames.
    */
-  memcpy (off_screen, gms_graphics_bitmap,
+  memcpy (off_screen, gms_current.bitmap,
           picture_size * sizeof (*off_screen));
   if (gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height))
     return TRUE;
@@ -1480,7 +1465,7 @@ gms_graphics_next_frame (long picture_size)
    * after the animation has ended would show the wrong thing.  Put back the
    * final frame, which the on-screen buffer still holds.
    */
-  memcpy (off_screen, gms_graphics_on_screen,
+  memcpy (off_screen, gms_current.on_screen,
           picture_size * sizeof (*off_screen));
   return FALSE;
 }
@@ -1505,7 +1490,7 @@ gms_graphics_timeout (void)
   long picture_size;
 
   /* Ignore the call if the current graphics state is inactive. */
-  if (!gms_graphics_active)
+  if (!gms_current.active)
     return;
   assert (gms_window.graphics);
 
@@ -1516,10 +1501,10 @@ gms_graphics_timeout (void)
    * since it prevents unnecessary paints where we are receiving consecutive
    * Glk arrange or redraw events.
    */
-  if (gms_graphics_repaint)
+  if (gms_current.repaint)
     {
       gms_paint.deferred_repaint = TRUE;
-      gms_graphics_repaint = FALSE;
+      gms_current.repaint = FALSE;
       gms_paint.ignore_counter = GMS_GRAPHICS_REPAINT_WAIT - 1;
       return;
     }
@@ -1541,27 +1526,27 @@ gms_graphics_timeout (void)
     }
 
   picture_size = gms_picture.width * gms_picture.height;
-  if (gms_graphics_new_picture)
+  if (gms_current.new_picture)
     gms_graphics_prepare_picture (picture_size);
-  if (gms_graphics_new_picture || gms_paint.deferred_repaint)
+  if (gms_current.new_picture || gms_paint.deferred_repaint)
     {
       gms_graphics_start_paint (picture_size);
-      gms_graphics_new_picture = FALSE;
+      gms_current.new_picture = FALSE;
       gms_paint.deferred_repaint = FALSE;
     }
 
   gms_graphics_paint_everything (gms_window.graphics, gms_paint.palette,
-                                 gms_graphics_off_screen,
+                                 gms_current.off_screen,
                                  gms_paint.x_offset, gms_paint.y_offset,
                                  gms_picture.width, gms_picture.height);
-  memcpy (gms_graphics_on_screen, gms_graphics_off_screen,
-          picture_size * sizeof (*gms_graphics_on_screen));
+  memcpy (gms_current.on_screen, gms_current.off_screen,
+          picture_size * sizeof (*gms_current.on_screen));
 
   /*
    * If animated, and if animations are enabled, wait for the next frame;
    * otherwise there's no more to be done until something restarts us.
    */
-  if (gms_option.animation && gms_graphics_animated
+  if (gms_option.animation && gms_current.animated
       && gms_graphics_next_frame (picture_size))
     gms_paint.ignore_counter = GMS_GRAPHICS_ANIMATION_WAIT - 1;
   else
@@ -1581,19 +1566,19 @@ gms_graphics_store_picture (const type8 *bitmap, type16 width, type16 height,
 {
   long picture_bytes = width * height * sizeof (*bitmap);
 
-  free (gms_graphics_bitmap);
-  gms_graphics_bitmap = gms_malloc (picture_bytes);
-  memcpy (gms_graphics_bitmap, bitmap, picture_bytes);
+  free (gms_current.bitmap);
+  gms_current.bitmap = gms_malloc (picture_bytes);
+  memcpy (gms_current.bitmap, bitmap, picture_bytes);
   gms_picture.width = width;
   gms_picture.height = height;
-  memset (gms_graphics_palette, 0, sizeof (gms_graphics_palette));
-  memcpy (gms_graphics_palette, palette,
+  memset (gms_current.palette, 0, sizeof (gms_current.palette));
+  memcpy (gms_current.palette, palette,
           GMS_PICTURE_PALETTE_SIZE * sizeof (*palette));
   if (ms_line_palettes ())
-    gms_graphics_merge_line_palettes (gms_graphics_bitmap, width, height,
+    gms_graphics_merge_line_palettes (gms_current.bitmap, width, height,
                                       ms_line_palettes (),
-                                      gms_graphics_palette);
-  gms_graphics_animated = animated;
+                                      gms_current.palette);
+  gms_current.animated = animated;
 }
 
 
@@ -1623,8 +1608,6 @@ gms_graphics_store_picture (const type8 *bitmap, type16 width, type16 height,
 void
 ms_showpic (type32 picture, type8 mode)
 {
-  static glui32 current_crc = 0;  /* CRC of the current picture */
-
   type8 *bitmap, animated;
   type16 width, height, palette[GMS_PALETTE_SIZE];
   long picture_bytes;
@@ -1661,7 +1644,7 @@ ms_showpic (type32 picture, type8 mode)
     return;
 
   /* Note the last thing passed to ms_extract, in case of graphics restarts. */
-  gms_graphics_picture = picture;
+  gms_current.id = picture;
 
   /*
    * Keep the name of a Magnetic Windows picture for looking up clicks on
@@ -1685,7 +1668,7 @@ ms_showpic (type32 picture, type8 mode)
    */
   if (width == gms_picture.width
       && height == gms_picture.height
-      && crc == current_crc
+      && crc == gms_current.crc
       && gms_option.graphics && gms_graphics_are_displayed ())
     return;
 
@@ -1698,7 +1681,7 @@ ms_showpic (type32 picture, type8 mode)
   gms_graphics_store_picture (bitmap, width, height, palette, animated);
 
   /* Retain the new picture CRC. */
-  current_crc = crc;
+  gms_current.crc = crc;
 
   /*
    * If graphics are enabled, ensure the window is displayed, set the
@@ -1714,7 +1697,7 @@ ms_showpic (type32 picture, type8 mode)
        */
       if (gms_graphics_open ())
         {
-          gms_graphics_new_picture = TRUE;
+          gms_current.new_picture = TRUE;
           gms_graphics_start ();
         }
     }
@@ -1730,7 +1713,7 @@ ms_showpic (type32 picture, type8 mode)
 int
 gms_graphics_picture_is_available (void)
 {
-  return gms_graphics_bitmap != NULL;
+  return gms_current.bitmap != NULL;
 }
 
 
@@ -1751,7 +1734,7 @@ gms_graphics_get_picture_details (int *width, int *height, int *is_animated)
       if (height)
         *height = gms_picture.height;
       if (is_animated)
-        *is_animated = gms_graphics_animated;
+        *is_animated = gms_current.animated;
 
       return TRUE;
     }
@@ -1786,8 +1769,8 @@ gms_graphics_get_rendering_details (const char **gamma, int *color_count,
        */
       if (gamma)
         {
-          assert (gms_graphics_current_gamma);
-          *gamma = gms_graphics_current_gamma->level;
+          assert (gms_current.gamma);
+          *gamma = gms_current.gamma->level;
         }
 
       /*
@@ -1796,11 +1779,11 @@ gms_graphics_get_rendering_details (const char **gamma, int *color_count,
        * the prior picture.
        */
       if (color_count)
-        *color_count = gms_graphics_color_count;
+        *color_count = gms_current.color_count;
 
       /* Return graphics active flag. */
       if (is_active)
-        *is_active = gms_graphics_active;
+        *is_active = gms_current.active;
 
       return TRUE;
     }
@@ -1831,13 +1814,13 @@ gms_graphics_interpreter_enabled (void)
 void
 gms_graphics_cleanup (void)
 {
-  free (gms_graphics_bitmap);
-  gms_graphics_bitmap = NULL;
-  free (gms_graphics_off_screen);
-  gms_graphics_off_screen = NULL;
-  free (gms_graphics_on_screen);
-  gms_graphics_on_screen = NULL;
+  free (gms_current.bitmap);
+  gms_current.bitmap = NULL;
+  free (gms_current.off_screen);
+  gms_current.off_screen = NULL;
+  free (gms_current.on_screen);
+  gms_current.on_screen = NULL;
 
-  gms_graphics_animated = FALSE;
-  gms_graphics_picture = 0;
+  gms_current.animated = FALSE;
+  gms_current.id = 0;
 }
