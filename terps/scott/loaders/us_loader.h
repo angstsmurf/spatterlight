@@ -20,7 +20,6 @@
 
 #include "scott_defines.h"
 
-GameIDType FreeGameResources(void);
 
 GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int dict_start);
 

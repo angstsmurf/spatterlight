@@ -354,11 +354,6 @@ static GameIDType HulkUKSpecificParsing(uint8_t *ptr, uint8_t *endptr, GameInfo 
     return info.gameID;
 }
 
-GameIDType FreeGameResources(void) {
-    FreeDatabase();
-    return UNKNOWN_GAME;
-}
-
 /* Top-level parser for US-format SAGA binary game files.
 
    Parses the file sequentially: header, dictionary, rooms, messages,
@@ -375,28 +370,33 @@ GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int d
 
     ptr = LoadHeader(ptr, length, info, dict_start);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     ptr = ParseDictionary(ptr, endptr);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     ptr = ParseRooms(ptr, endptr, GameHeader.NumRooms);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     ptr = ParseMessages(ptr, endptr, GameHeader.NumMessages);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     /* Parse items */
     ptr = ParseItems(ptr, endptr, GameHeader.NumItems, 2);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     /* Skip item strings lookup table */
@@ -405,7 +405,8 @@ GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int d
     /* Parse actions */
     ptr = ParseActions(ptr, data, length, GameHeader.NumActions, 0);
     if (ptr == NULL || ptr >= endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     /* Skip room descriptions lookup table */
@@ -415,7 +416,8 @@ GameIDType LoadBinaryDatabase(uint8_t *data, size_t length, GameInfo info, int d
 
     ptr = ParseRoomConnections(ptr, endptr, GameHeader.NumRooms, 2);
     if (ptr == NULL || ptr > endptr) {
-        return FreeGameResources();
+        FreeDatabase();
+        return UNKNOWN_GAME;
     }
 
     /* The dict_start parameter is only set if we are

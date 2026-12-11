@@ -280,33 +280,43 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
 /* MARK: dictionary */
 
     ptr = data + info.start_of_dictionary;
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     /* Nouns come first */
     if (ReadWordLists(ptr, endptr, info.word_length, info.number_of_nouns,
-            info.number_of_verbs, NOUNS_FIRST, SYNONYM_STAR) == NULL)
-        return FreeGameResources();
+            info.number_of_verbs, NOUNS_FIRST, SYNONYM_STAR) == NULL) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
 /* MARK: rooms */
 
     ptr = data + info.start_of_room_descriptions;
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     ptr = ParseRooms(ptr, endptr, GameHeader.NumRooms);
 
 /* MARK: messages */
 
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     ptr = ParseMessages(ptr, endptr, GameHeader.NumMessages);
 
 /* MARK: items */
 
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     ptr = ParseItems(ptr, endptr, GameHeader.NumItems, 1);
 
@@ -314,17 +324,23 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
 
     ptr += 0x90;
 
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     ptr = ParseActions(ptr, data, length, GameHeader.NumActions, 1);
-    if (ptr == NULL)
-        return FreeGameResources();
+    if (ptr == NULL) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
     ptr += 0x32;
 
-    if (ptr >= endptr)
-        return FreeGameResources();
+    if (ptr >= endptr) {
+        FreeDatabase();
+        return UNKNOWN_GAME;
+    }
 
 /* MARK: room connections */
 
