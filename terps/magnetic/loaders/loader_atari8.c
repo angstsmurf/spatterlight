@@ -102,7 +102,6 @@ static const struct atari_game atari_games[] = {
 	    D1 | 0x1A410, D1 | 0x1B190, D1 | 0x1C510, 0,
 	    D1 | 0x1CE90, 0 } },
 };
-#define ATARI_GAME_COUNT (sizeof(atari_games) / sizeof(atari_games[0]))
 
 /* Pictures */
 
@@ -294,7 +293,7 @@ static const struct atari_game *game_of_first_disk(const type8 *image)
 	type8 block[BLOCK];
 	size_t g;
 
-	for (g = 0; g < ATARI_GAME_COUNT; g++)
+	for (g = 0; g < LDR_COUNT(atari_games); g++)
 	{
 		ldr_descramble(image + (atari_games[g].code1 & OFFSET_MASK), block, BLOCK, 0);
 		if (!memcmp(block, "\x49\xFA\xFF\xFE", 4) || !memcmp(block + 2, "\x49\xFA\xFF\xFE", 4))

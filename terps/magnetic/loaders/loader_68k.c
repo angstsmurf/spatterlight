@@ -445,13 +445,12 @@ static const struct
 	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST }, { "ipf", ATARI_ST }, { "stx", ATARI_ST },
 	{ "dsk", MAC }, { "img", MAC }, { "image", MAC }, { "ovr", MAC },
 };
-#define KIND_COUNT (sizeof(kinds) / sizeof(kinds[0]))
 
 static int amiga_name_matches(const char *path)
 {
 	size_t i;
 
-	for (i = 0; i < KIND_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(kinds); i++)
 		if (ldr_has_extension(path, kinds[i].extension))
 			return 1;
 	return 0;
@@ -491,7 +490,7 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 	int machine = -1;
 	struct stat info;
 
-	for (i = 0; i < KIND_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(kinds); i++)
 		if (ldr_has_extension(path, kinds[i].extension))
 			machine = kinds[i].machine;
 
@@ -545,7 +544,7 @@ static const struct amiga_game *find_disk(const char *path, struct ldr_buf *disk
 	}
 	else
 	{
-		for (kind = 0; kind < KIND_COUNT && !g; kind++)
+		for (kind = 0; kind < LDR_COUNT(kinds) && !g; kind++)
 		{
 			count = ldr_list_files(dir, kinds[kind].extension, &list);
 			for (i = 0; i < count && !g; i++)
@@ -751,7 +750,7 @@ static int amiga_image(const type8 *data, size_t size, const char **ifid,
 	if (size > MAX_DISK_SIZE || (size >= sizeof(loose_mark) &&
 		!memcmp(data, loose_mark, sizeof(loose_mark))))
 		return 0;
-	for (i = 0; i < sizeof(machines) / sizeof(machines[0]) && !g; i++)
+	for (i = 0; i < LDR_COUNT(machines) && !g; i++)
 	{
 		struct ldr_buf disk = LDR_BUF_INIT;
 		type8 *program;

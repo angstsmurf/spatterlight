@@ -57,7 +57,6 @@ static void add_l2(struct ldr_buf *b, type32 v)
 static const char *const number_names[] = {
 	"ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVEN", "EIGHT", "NINE"
 };
-#define NUMBER_COUNT (sizeof(number_names) / sizeof(number_names[0]))
 
 void mw_rset_free(struct rset *r)
 {
@@ -79,7 +78,7 @@ static int parse_set_name(const char *base, char *prefix, int *number)
 		up[i] = (char)toupper((unsigned char)base[i]);
 	if (len > 4 && !strcmp(up + len - 4, ".RSC"))
 		up[len -= 4] = 0;
-	for (i = 0; i < NUMBER_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(number_names); i++)
 	{
 		size_t n = strlen(number_names[i]);
 
@@ -159,7 +158,7 @@ static int rset_load(const char *dir, const char *prefix, struct rset *r,
 	int number, found = 0;
 
 	memset(r, 0, sizeof(*r));
-	for (number = 0; number < (int)NUMBER_COUNT; number++)
+	for (number = 0; number < (int)LDR_COUNT(number_names); number++)
 	{
 		char *path = find_member(dir, prefix, number);
 
@@ -255,7 +254,6 @@ const struct mw_game mw_games[4] = {
 	{ "Fish!", "MAGNETIC-5", "fcode", "ftext", "findex", "fwtab",
 	  0x124C4, 0x14E17, 0xE48, 0x2098, 0x10000, 0x2A00, 0x583A, 0 },
 };
-#define MW_GAME_COUNT (sizeof(mw_games) / sizeof(mw_games[0]))
 
 static const struct rsc_entry *find_sized(const struct rset *r, const char *name, type32 size)
 {
@@ -268,7 +266,7 @@ static const struct mw_game *identify(const struct rset *r, const struct rsc_ent
 {
 	type32 i;
 
-	for (i = 0; i < MW_GAME_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(mw_games); i++)
 	{
 		const struct mw_game *g = &mw_games[i];
 
@@ -744,7 +742,7 @@ static type32 tune_tempo(const char *name)
 	};
 	size_t i;
 
-	for (i = 0; i < sizeof(tempos) / sizeof(tempos[0]); i++)
+	for (i = 0; i < LDR_COUNT(tempos); i++)
 		if (!strcmp(name, tempos[i].name))
 			return tempos[i].tempo;
 	return 120;

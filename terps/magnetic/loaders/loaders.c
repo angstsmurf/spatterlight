@@ -16,13 +16,12 @@ static const struct ms_loader *const loaders[] = {
 	&ms_loader_msdos,
 	&ms_loader_c64, &ms_loader_cpc, &ms_loader_atari8, &ms_loader_apple2, &ms_loader_archimedes,
 };
-#define LOADER_COUNT (sizeof(loaders) / sizeof(loaders[0]))
 
 int ms_original_name_matches(const char *path)
 {
 	size_t i;
 
-	for (i = 0; i < LOADER_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(loaders); i++)
 		if (loaders[i]->name_matches(path))
 			return 1;
 	return 0;
@@ -33,7 +32,7 @@ int ms_load_original(const char *path, struct ms_loaded_game *game,
 {
 	size_t i;
 
-	for (i = 0; i < LOADER_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(loaders); i++)
 	{
 		int result;
 
@@ -50,7 +49,7 @@ int ms_identify_original(const char *path, char *ifid, size_t ifid_size,
 {
 	size_t i;
 
-	for (i = 0; i < LOADER_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(loaders); i++)
 	{
 		int result = loaders[i]->identify(path, ifid, ifid_size, game_path,
 			game_path_size, title);
@@ -66,7 +65,7 @@ int ms_identify_image(const void *data, size_t size, const char **ifid,
 {
 	size_t i;
 
-	for (i = 0; i < LOADER_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(loaders); i++)
 		if (loaders[i]->image && loaders[i]->image(data, size, ifid, title))
 			return 1;
 	return 0;

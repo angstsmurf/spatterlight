@@ -101,7 +101,6 @@ static const struct apple_game apple_games[] = {
 	  { 0x0B, 0xE, 1, 57344, 0, 0 }, { 0x19, 0xE, 1, 37120, 0, 0 }, { 0x08, 0x2, 0, 7680, 1, 0 },
 	  "62400c4100146308", 0, 0 },
 };
-#define APPLE_GAME_COUNT (sizeof(apple_games) / sizeof(apple_games[0]))
 
 /* Disk images */
 
@@ -344,7 +343,7 @@ static const struct apple_game *game_of_volume(int volume, int *side)
 {
 	size_t g;
 
-	for (g = 0; g < APPLE_GAME_COUNT; g++)
+	for (g = 0; g < LDR_COUNT(apple_games); g++)
 		if (volume >= apple_games[g].volume && volume < apple_games[g].volume + apple_games[g].disks + apple_games[g].extra)
 		{
 			*side = volume - apple_games[g].volume;

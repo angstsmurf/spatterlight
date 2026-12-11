@@ -94,7 +94,6 @@ static const struct arc_game arc_games[] = {
 	{ "Fish!", "MAGNETIC-5", "Fish!", 3, 0x2300,
 	  "6608f055225f225f", "a8e7fffe41ec????a406aadf7fff", 8, { 0 } },
 };
-#define ARC_GAME_COUNT (sizeof(arc_games) / sizeof(arc_games[0]))
 
 /* The disk */
 
@@ -228,7 +227,7 @@ static void scan_directory(struct arc_disk *d, type32 indicator, const char *nam
 	if (d->game || (found & (1u << FILE_CODE | 1u << FILE_STRING2 | 1u << FILE_STRING1)) !=
 		(1u << FILE_CODE | 1u << FILE_STRING2 | 1u << FILE_STRING1))
 		return;
-	for (g = 0; g < ARC_GAME_COUNT; g++)
+	for (g = 0; g < LDR_COUNT(arc_games); g++)
 		if (!strcasecmp(name, arc_games[g].directory) &&
 			(arc_games[g].version == 0 || (found & 1u << FILE_DICT)))
 		{

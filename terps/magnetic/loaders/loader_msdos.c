@@ -120,7 +120,6 @@ static const struct dos_game dos_games[] = {
 	  '1', { 0x7E, 0x02, 0x01, 0x04, 0x03, 0x80, 0x05, 0x07 },
 	  0, 0x3600, 0x4420, { 0x40F6, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
 };
-#define DOS_GAME_COUNT (sizeof(dos_games) / sizeof(dos_games[0]))
 
 /* Files */
 
@@ -233,7 +232,7 @@ static const struct dos_game *find_game(const char *dir, const char *only_prefix
 {
 	size_t i;
 
-	for (i = 0; i < DOS_GAME_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(dos_games); i++)
 	{
 		const struct dos_game *g = &dos_games[i];
 		type8 header[8];

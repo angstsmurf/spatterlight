@@ -79,7 +79,6 @@ static const struct c64_game c64_games[] = {
 	  { 0, 1, 2, 3, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
 	    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 } },
 };
-#define C64_GAME_COUNT (sizeof(c64_games) / sizeof(c64_games[0]))
 
 /* Disk images */
 
@@ -89,7 +88,7 @@ static const struct c64_game *game_of_image(const type8 *image)
 
 	if (image[0] != 'M' || image[1] != 'S')
 		return 0;
-	for (i = 0; i < C64_GAME_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(c64_games); i++)
 		if (!memcmp(image + 0x1EB, c64_games[i].word, 4))
 			return &c64_games[i];
 	return 0;

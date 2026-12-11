@@ -92,7 +92,6 @@ static const struct cpc_game cpc_games[] = {
 	  0, "a8e7fffe41ec????a406aadf7fff", 8,
 	  "294f????a400????f7bef1fba62c" },
 };
-#define CPC_GAME_COUNT (sizeof(cpc_games) / sizeof(cpc_games[0]))
 
 /* Disk images */
 
@@ -210,7 +209,7 @@ static const struct cpc_game *game_of_disk(const struct cpc_disk *d)
 	size_t g;
 	type32 i;
 
-	for (g = 0; g < CPC_GAME_COUNT; g++)
+	for (g = 0; g < LDR_COUNT(cpc_games); g++)
 	{
 		unsigned found = 0;
 

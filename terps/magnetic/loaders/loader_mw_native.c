@@ -63,7 +63,6 @@ static const struct mw_amiga_game
 	{ "guild", &mw_games[2] },
 	{ "fish", &mw_games[3] },
 };
-#define AMIGA_GAME_COUNT (sizeof(mw_amiga_games) / sizeof(mw_amiga_games[0]))
 
 #define ADF_SIZE 901120
 #define MAX_DISK_SIZE 2000000
@@ -152,7 +151,7 @@ static const struct mw_amiga_game *mw_amiga_game_of(const char *path, struct ldr
 
 	if (!read_disk(path, disk))
 		return 0;
-	for (i = 0; i < AMIGA_GAME_COUNT; i++)
+	for (i = 0; i < LDR_COUNT(mw_amiga_games); i++)
 	{
 		snprintf(name, sizeof(name), "%s.2", mw_amiga_games[i].set);
 		if (disk_has_file(disk, name))

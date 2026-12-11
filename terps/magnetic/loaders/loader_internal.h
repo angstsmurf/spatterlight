@@ -175,6 +175,9 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
    data that changes during play. */
 #define PAWN_UNDO_SIZE 0x3C00
 
+/* The number of elements of the array a. */
+#define LDR_COUNT(a) (sizeof(a) / sizeof((a)[0]))
+
 /* A GEMDOS program, as the Atari ST runs and Magnetic Windows' native
    code is: a header of LDR_PROGRAM_HEADER bytes, starting with
    LDR_PROGRAM_MAGIC and then the sizes of its text, data and bss, and
