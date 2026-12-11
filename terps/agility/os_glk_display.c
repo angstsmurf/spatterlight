@@ -519,7 +519,7 @@ agt_clrscr (void)
        * the point where it is dismissed (the game, instructions, or info is
        * about to be shown), so collapse it back to the normal status line.
        */
-      if (gagt_title_in_grid)
+      if (gagt_title_owns_grid ())
         gagt_title_collapse ();
 
       /* Update the apparent (virtual) window x position. */

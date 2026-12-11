@@ -237,18 +237,6 @@ struct gagt_paragraph_s
 extern winid_t gagt_main_window, gagt_status_window;
 
 /*
- * State for showing the title screen in the (temporarily enlarged) status
- * grid window, so it can be animated the way the original runner did: the
- * box of RUNF and MRUN growing out from the middle, or Cosmoserve 97's
- * title typed in.  While gagt_title_in_grid is set, the title "owns" the
- * grid and the normal status line is suppressed; gagt_title_paint repaints
- * it on resize/redraw.
- * See the gagt_title_* functions in os_glk_title.c.
- */
-extern int gagt_title_in_grid;
-extern int gagt_title_animating;
-
-/*
  * Transcript stream and input log.  These are NULL if there is no current
  * collection of these strings.
  */
@@ -352,7 +340,16 @@ void gagt_header_string (const char *message);
 int gagt_delays_enabled (void);
 void gagt_delay_resume (void);
 
-/* os_glk_title.c */
+/*
+ * os_glk_title.c: the title screen, shown in the (temporarily enlarged)
+ * status grid window, so it can be animated the way the original runner
+ * did: the box of RUNF and MRUN growing out from the middle, or Cosmoserve
+ * 97's title typed in.  While gagt_title_owns_grid(), the normal status
+ * line is suppressed; gagt_title_paint repaints the title on resize and
+ * redraw, except while gagt_title_is_animating().
+ */
+int gagt_title_owns_grid (void);
+int gagt_title_is_animating (void);
 void gagt_title_paint (void);
 void gagt_title_box_closed (void);
 void gagt_title_collapse (void);

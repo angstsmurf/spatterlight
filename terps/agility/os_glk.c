@@ -54,9 +54,6 @@
 winid_t gagt_main_window = NULL,
         gagt_status_window = NULL;
 
-int gagt_title_in_grid = FALSE;
-int gagt_title_animating = FALSE;
-
 strid_t gagt_transcript_stream = NULL,
         gagt_inputlog_stream = NULL;
 strid_t gagt_readlog_stream = NULL;

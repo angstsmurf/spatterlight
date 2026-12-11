@@ -43,25 +43,49 @@ gagt_title_shown_live (void)
 }
 
 /*
- * Saved copy of the title screen lines, kept while the title occupies the
- * grid window so it can be repainted on resize/redraw.
+ * The title shown in the status grid window.
+ *
+ * lines, line_length and line_count are a saved copy of the title screen,
+ * kept while the title occupies the grid so it can be repainted on resize
+ * and redraw.  The box fields say where in those lines the box of a boxed
+ * title (agt_titlebox()) is, so that it and its shadow can be painted in
+ * their colours: the box's top left corner and its size, counting the
+ * frame but not the shadow.  While in_grid is set, the title "owns" the
+ * grid and the normal status line is suppressed; animating is set while it
+ * is being drawn frame by frame, when a redraw must leave it alone.
  */
-static glui32 **gagt_title_lines = NULL;
-static int *gagt_title_line_length = NULL;
-static int gagt_title_line_count = 0;
+static struct {
+  glui32 **lines;
+  int *line_length;
+  int line_count;
+
+  int boxed;
+  int box_left, box_top, box_width, box_height;
+  glui32 box_fg, box_bg;
+
+  int in_grid;
+  int animating;
+} gagt_title = { NULL, NULL, 0, FALSE, 0, 0, 0, 0, 0, 0, FALSE, FALSE };
+
 
 /*
- * Where in those lines the box of a boxed title (agt_titlebox()) is, so
- * that it and its shadow can be painted in their colours: the box's top
- * left corner and its size, counting the frame but not the shadow.
+ * gagt_title_owns_grid()
+ * gagt_title_is_animating()
+ *
+ * Whether the title occupies the status grid, and whether it is being
+ * animated there.
  */
-static int gagt_title_boxed = FALSE;
-static int gagt_title_box_left = 0,
-           gagt_title_box_top = 0,
-           gagt_title_box_width = 0,
-           gagt_title_box_height = 0;
-static glui32 gagt_title_box_fg = 0,
-              gagt_title_box_bg = 0;
+int
+gagt_title_owns_grid (void)
+{
+  return gagt_title.in_grid;
+}
+
+int
+gagt_title_is_animating (void)
+{
+  return gagt_title.animating;
+}
 
 /*
  * gagt_title_line_is_blank()
@@ -73,8 +97,8 @@ gagt_title_line_is_blank (int row)
 {
   int i;
 
-  for (i = 0; i < gagt_title_line_length[row]; i++)
-    if (gagt_title_lines[row][i] != ' ')
+  for (i = 0; i < gagt_title.line_length[row]; i++)
+    if (gagt_title.lines[row][i] != ' ')
       return FALSE;
   return TRUE;
 }
@@ -89,15 +113,29 @@ gagt_title_free (void)
 {
   int row;
 
-  for (row = 0; row < gagt_title_line_count; row++)
-    free (gagt_title_lines[row]);
-  free (gagt_title_lines);
-  free (gagt_title_line_length);
+  for (row = 0; row < gagt_title.line_count; row++)
+    free (gagt_title.lines[row]);
+  free (gagt_title.lines);
+  free (gagt_title.line_length);
 
-  gagt_title_lines = NULL;
-  gagt_title_line_length = NULL;
-  gagt_title_line_count = 0;
-  gagt_title_boxed = FALSE;
+  gagt_title.lines = NULL;
+  gagt_title.line_length = NULL;
+  gagt_title.line_count = 0;
+  gagt_title.boxed = FALSE;
+}
+
+/*
+ * gagt_title_alloc()
+ *
+ * Allocate the arrays for a saved title of count lines; the lines
+ * themselves are allocated by the caller.
+ */
+static void
+gagt_title_alloc (int count)
+{
+  gagt_title.lines = gagt_malloc (count * sizeof (*gagt_title.lines));
+  gagt_title.line_length =
+      gagt_malloc (count * sizeof (*gagt_title.line_length));
 }
 
 /*
@@ -118,9 +156,7 @@ gagt_title_capture (void)
        line = gagt_get_next_page_line (line))
     count++;
 
-  gagt_title_lines = gagt_malloc (count * sizeof (*gagt_title_lines));
-  gagt_title_line_length =
-      gagt_malloc (count * sizeof (*gagt_title_line_length));
+  gagt_title_alloc (count);
 
   row = 0;
   for (line = gagt_get_first_page_line (); line;
@@ -128,21 +164,21 @@ gagt_title_capture (void)
     {
       int len = line->buffer.length;
 
-      gagt_title_lines[row] = gagt_malloc ((len > 0 ? len : 1)
+      gagt_title.lines[row] = gagt_malloc ((len > 0 ? len : 1)
                                            * sizeof (glui32));
-      memcpy (gagt_title_lines[row], line->buffer.data,
+      memcpy (gagt_title.lines[row], line->buffer.data,
               len * sizeof (glui32));
-      gagt_title_line_length[row] = len;
+      gagt_title.line_length[row] = len;
       row++;
     }
-  gagt_title_line_count = row;
+  gagt_title.line_count = row;
 
   /* Trim trailing blank lines so the grid is sized to the visible title. */
-  while (gagt_title_line_count > 0
-         && gagt_title_line_is_blank (gagt_title_line_count - 1))
+  while (gagt_title.line_count > 0
+         && gagt_title_line_is_blank (gagt_title.line_count - 1))
     {
-      gagt_title_line_count--;
-      free (gagt_title_lines[gagt_title_line_count]);
+      gagt_title.line_count--;
+      free (gagt_title.lines[gagt_title.line_count]);
     }
 
   /* The title is now saved, so discard it from the output buffers. */
@@ -171,18 +207,18 @@ gagt_title_part (int row, int column)
 {
   int right, bottom;
 
-  if (!gagt_title_boxed)
+  if (!gagt_title.boxed)
     return GAGT_TITLE_PLAIN;
 
-  right = gagt_title_box_left + gagt_title_box_width - 1;
-  bottom = gagt_title_box_top + gagt_title_box_height - 1;
+  right = gagt_title.box_left + gagt_title.box_width - 1;
+  bottom = gagt_title.box_top + gagt_title.box_height - 1;
 
-  if (row >= gagt_title_box_top && row <= bottom
-      && column >= gagt_title_box_left && column <= right)
+  if (row >= gagt_title.box_top && row <= bottom
+      && column >= gagt_title.box_left && column <= right)
     return GAGT_TITLE_BOX;
-  if (column == right + 1 && row > gagt_title_box_top && row <= bottom)
+  if (column == right + 1 && row > gagt_title.box_top && row <= bottom)
     return GAGT_TITLE_SHADOW;
-  if (row == bottom + 1 && column > gagt_title_box_left && column <= right + 1)
+  if (row == bottom + 1 && column > gagt_title.box_left && column <= right + 1)
     return GAGT_TITLE_SHADOW;
   return GAGT_TITLE_PLAIN;
 }
@@ -200,7 +236,7 @@ gagt_title_colour (int part)
   switch (part)
     {
     case GAGT_TITLE_BOX:
-      garglk_set_zcolors (gagt_title_box_fg, gagt_title_box_bg);
+      garglk_set_zcolors (gagt_title.box_fg, gagt_title.box_bg);
       break;
     case GAGT_TITLE_SHADOW:
       garglk_set_zcolors (GAGT_TITLE_SHADOW_COLOUR, zcolor_Default);
@@ -229,11 +265,11 @@ gagt_title_paint (void)
   glk_window_clear (gagt_status_window);
   glk_set_style (style_Normal);
 
-  for (row = 0; row < gagt_title_line_count; row++)
+  for (row = 0; row < gagt_title.line_count; row++)
     {
       part = GAGT_TITLE_PLAIN;
       glk_window_move_cursor (gagt_status_window, 0, row);
-      for (i = 0; i < gagt_title_line_length[row]; i++)
+      for (i = 0; i < gagt_title.line_length[row]; i++)
         {
           int here = gagt_title_part (row, i);
 
@@ -242,7 +278,7 @@ gagt_title_paint (void)
               gagt_title_colour (here);
               part = here;
             }
-          glk_put_char_uni (gagt_title_lines[row][i]);
+          glk_put_char_uni (gagt_title.lines[row][i]);
         }
       if (part != GAGT_TITLE_PLAIN)
         gagt_title_colour (GAGT_TITLE_PLAIN);
@@ -314,12 +350,12 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
   int top, left, step, i, skipped;
 
   /* Find the top left corner of the box in the saved lines. */
-  for (top = 0; top < gagt_title_line_count; top++)
+  for (top = 0; top < gagt_title.line_count; top++)
     if (!gagt_title_line_is_blank (top))
       break;
-  if (top == gagt_title_line_count)
+  if (top == gagt_title.line_count)
     return;
-  for (left = 0; gagt_title_lines[top][left] == ' '; left++)
+  for (left = 0; gagt_title.lines[top][left] == ' '; left++)
     ;
 
   /* Take the typed text back out of the box, and draw what remains. */
@@ -331,9 +367,9 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
         {
           int column = left + steps[step].column + i;
 
-          if (row < gagt_title_line_count
-              && column < gagt_title_line_length[row])
-            gagt_title_lines[row][column] = ' ';
+          if (row < gagt_title.line_count
+              && column < gagt_title.line_length[row])
+            gagt_title.lines[row][column] = ' ';
         }
     }
   gagt_title_paint ();
@@ -346,7 +382,7 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
       if (!skipped)
         skipped = !gagt_title_wait (steps[step].delay);
 
-      if (row >= gagt_title_line_count)
+      if (row >= gagt_title.line_count)
         continue;
 
       if (!skipped)
@@ -359,9 +395,9 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
         {
           int column = left + steps[step].column + i;
 
-          if (column >= gagt_title_line_length[row])
+          if (column >= gagt_title.line_length[row])
             break;
-          gagt_title_lines[row][column] = (unsigned char) steps[step].text[i];
+          gagt_title.lines[row][column] = (unsigned char) steps[step].text[i];
           if (!skipped)
             glk_put_char (steps[step].text[i]);
         }
@@ -383,8 +419,8 @@ gagt_title_type (const gagt_title_step_t *steps, int count)
 static void
 gagt_title_show_grid (void)
 {
-  gagt_title_in_grid = TRUE;
-  gagt_status_set_height (gagt_title_line_count);
+  gagt_title.in_grid = TRUE;
+  gagt_status_set_height (gagt_title.line_count);
 }
 
 /*
@@ -395,28 +431,31 @@ gagt_title_show_grid (void)
 static const glui32 GAGT_TITLE_CREDIT_MS = 1250;
 
 /*
- * gagt_title_type_grid()
+ * gagt_title_animate()
  *
- * Show the just-built title box in the status grid window, and fill it in
- * as the game's own interpreter did: type the title of Cosmoserve 97, or
- * print the names of the authors of Shades of Gray (title_credit[]).
+ * Run an animation of the title in the grid, with redraws told to leave
+ * the grid alone until it is done.
  */
 static void
-gagt_title_type_grid (void)
+gagt_title_animate (void (*animation) (void))
+{
+  gagt_title.animating = TRUE;
+  animation ();
+  gagt_title.animating = FALSE;
+}
+
+/*
+ * gagt_title_type_credits()
+ *
+ * The animation of gagt_title_type_grid(): Cosmoserve 97's title, or the
+ * game's credits, typed in.
+ */
+static void
+gagt_title_type_credits (void)
 {
   gagt_title_step_t credits[MAX_TITLE_CREDITS];
   int i;
 
-  gagt_title_capture ();
-
-  if (gagt_title_line_count == 0)
-    {
-      gagt_title_free ();
-      return;
-    }
-
-  gagt_title_show_grid ();
-  gagt_title_animating = TRUE;
   if (title_anim == TITLE_COSMOS97)
     gagt_title_type (GAGT_COSMOS97_TITLE,
                      sizeof (GAGT_COSMOS97_TITLE)
@@ -432,7 +471,28 @@ gagt_title_type_grid (void)
         }
       gagt_title_type (credits, title_credits);
     }
-  gagt_title_animating = FALSE;
+}
+
+/*
+ * gagt_title_type_grid()
+ *
+ * Show the just-built title box in the status grid window, and fill it in
+ * as the game's own interpreter did: type the title of Cosmoserve 97, or
+ * print the names of the authors of Shades of Gray (title_credit[]).
+ */
+static void
+gagt_title_type_grid (void)
+{
+  gagt_title_capture ();
+
+  if (gagt_title.line_count == 0)
+    {
+      gagt_title_free ();
+      return;
+    }
+
+  gagt_title_show_grid ();
+  gagt_title_animate (gagt_title_type_credits);
 }
 
 /*
@@ -461,7 +521,7 @@ gagt_title_box_closed (void)
 void
 gagt_title_collapse (void)
 {
-  gagt_title_in_grid = FALSE;
+  gagt_title.in_grid = FALSE;
   gagt_title_free ();
 
   glk_window_clear (gagt_status_window);
@@ -492,6 +552,18 @@ gagt_title_collapse (void)
  * (79 - width) / 2 columns in, and a row down if it is at most 12 rows tall.
  */
 static const glui32 GAGT_TITLE_FRAME_MS = 40;
+
+/* The box's frame, in the PC's code page 437 line drawing, and shadow. */
+enum {
+  GAGT_FRAME_TOP_LEFT = 0x2552,      /* CP437 0xD5 */
+  GAGT_FRAME_TOP_RIGHT = 0x2555,     /* CP437 0xB8 */
+  GAGT_FRAME_BOTTOM_LEFT = 0x2558,   /* CP437 0xD4 */
+  GAGT_FRAME_BOTTOM_RIGHT = 0x255B,  /* CP437 0xBE */
+  GAGT_FRAME_HORIZONTAL = 0x2550,    /* CP437 0xCD */
+  GAGT_FRAME_VERTICAL = 0x2502,      /* CP437 0xB3 */
+  GAGT_SHADOW_BOTTOM = 0x2580,       /* CP437 0xDF, upper half block */
+  GAGT_SHADOW_RIGHT = 0x2588         /* CP437 0xDB, full block */
+};
 
 /*
  * The text colours of the PC: the COLORS line names them, and the box is in
@@ -555,8 +627,8 @@ gagt_title_box_colours (const char *colors)
       word += length;
     }
 
-  gagt_title_box_fg = GAGT_TITLE_COLOURS[fg].rgb;
-  gagt_title_box_bg = GAGT_TITLE_COLOURS[bg].rgb;
+  gagt_title.box_fg = GAGT_TITLE_COLOURS[fg].rgb;
+  gagt_title.box_bg = GAGT_TITLE_COLOURS[bg].rgb;
 }
 
 /*
@@ -595,11 +667,30 @@ gagt_title_put_line (int row, int column, const char *line)
 
   unicode = gagt_malloc ((length + 1) * sizeof (glui32));
   gagt_cp_to_uni (text, unicode);
-  for (i = 0; i < length && column + i < gagt_title_line_length[row]; i++)
-    gagt_title_lines[row][column + i] = unicode[i];
+  for (i = 0; i < length && column + i < gagt_title.line_length[row]; i++)
+    gagt_title.lines[row][column + i] = unicode[i];
 
   free (unicode);
   free (text);
+}
+
+/*
+ * gagt_title_frame_char()
+ *
+ * The character at a column and row of an empty frame with the given
+ * corners (inclusive).
+ */
+static glui32
+gagt_title_frame_char (int column, int row,
+                       int left, int top, int right, int bottom)
+{
+  if (row == top)
+    return column == left ? GAGT_FRAME_TOP_LEFT
+           : column == right ? GAGT_FRAME_TOP_RIGHT : GAGT_FRAME_HORIZONTAL;
+  if (row == bottom)
+    return column == left ? GAGT_FRAME_BOTTOM_LEFT
+           : column == right ? GAGT_FRAME_BOTTOM_RIGHT : GAGT_FRAME_HORIZONTAL;
+  return (column == left || column == right) ? GAGT_FRAME_VERTICAL : ' ';
 }
 
 /*
@@ -619,17 +710,8 @@ gagt_title_draw_frame (int left, int top, int right, int bottom)
     {
       glk_window_move_cursor (gagt_status_window, left, row);
       for (column = left; column <= right; column++)
-        {
-          glui32 c;
-
-          if (row == top)
-            c = column == left ? 0x2552 : column == right ? 0x2555 : 0x2550;
-          else if (row == bottom)
-            c = column == left ? 0x2558 : column == right ? 0x255B : 0x2550;
-          else
-            c = (column == left || column == right) ? 0x2502 : ' ';
-          glk_put_char_uni (c);
-        }
+        glk_put_char_uni (gagt_title_frame_char (column, row,
+                                                 left, top, right, bottom));
     }
   gagt_title_colour (GAGT_TITLE_PLAIN);
   glk_set_window (gagt_main_window);
@@ -644,11 +726,11 @@ gagt_title_draw_frame (int left, int top, int right, int bottom)
 static void
 gagt_title_explode (void)
 {
-  int left = gagt_title_box_left, top = gagt_title_box_top,
-      right = left + gagt_title_box_width - 1,
-      bottom = top + gagt_title_box_height - 1,
-      half = (gagt_title_box_width - 2) / 2,
-      rise = (gagt_title_box_height - 2) / 2,
+  int left = gagt_title.box_left, top = gagt_title.box_top,
+      right = left + gagt_title.box_width - 1,
+      bottom = top + gagt_title.box_height - 1,
+      half = (gagt_title.box_width - 2) / 2,
+      rise = (gagt_title.box_height - 2) / 2,
       frames, frame;
 
   /* The first frame is two or three columns wide, the last the full box. */
@@ -724,36 +806,29 @@ agt_titlebox (char *title[], int tail)
   rows = top + height + 1;
 
   /* Build the finished title: box, text and shadow. */
-  gagt_title_lines = gagt_malloc (rows * sizeof (*gagt_title_lines));
-  gagt_title_line_length = gagt_malloc (rows * sizeof (int));
+  gagt_title_alloc (rows);
   for (row = 0; row < rows; row++)
     {
       int length = left + width + 1;
 
-      gagt_title_lines[row] = gagt_malloc (length * sizeof (glui32));
+      gagt_title.lines[row] = gagt_malloc (length * sizeof (glui32));
       for (i = 0; i < length; i++)
-        gagt_title_lines[row][i] = ' ';
-      gagt_title_line_length[row] = length;
+        gagt_title.lines[row][i] = ' ';
+      gagt_title.line_length[row] = length;
     }
-  gagt_title_line_count = rows;
+  gagt_title.line_count = rows;
 
-  for (i = left; i < left + width; i++)
-    {
-      gagt_title_lines[top][i] = 0x2550;
-      gagt_title_lines[top + height - 1][i] = 0x2550;
-      gagt_title_lines[top + height][i + 1] = 0x2580;
-    }
   for (row = top; row < top + height; row++)
     {
-      gagt_title_lines[row][left] = 0x2502;
-      gagt_title_lines[row][left + width - 1] = 0x2502;
+      for (i = left; i < left + width; i++)
+        gagt_title.lines[row][i] =
+            gagt_title_frame_char (i, row, left, top,
+                                   left + width - 1, top + height - 1);
       if (row > top)
-        gagt_title_lines[row][left + width] = 0x2588;
+        gagt_title.lines[row][left + width] = GAGT_SHADOW_RIGHT;
     }
-  gagt_title_lines[top][left] = 0x2552;
-  gagt_title_lines[top][left + width - 1] = 0x2555;
-  gagt_title_lines[top + height - 1][left] = 0x2558;
-  gagt_title_lines[top + height - 1][left + width - 1] = 0x255B;
+  for (i = left + 1; i <= left + width; i++)
+    gagt_title.lines[top + height][i] = GAGT_SHADOW_BOTTOM;
 
   for (i = first; i < last; i++)
     gagt_title_put_line (top + 1 + (colors ? 2 : 1) + i - first,
@@ -761,16 +836,14 @@ agt_titlebox (char *title[], int tail)
                                      - gagt_title_text_length (title[i])) / 2,
                          title[i]);
 
-  gagt_title_boxed = TRUE;
-  gagt_title_box_left = left;
-  gagt_title_box_top = top;
-  gagt_title_box_width = width;
-  gagt_title_box_height = height;
+  gagt_title.boxed = TRUE;
+  gagt_title.box_left = left;
+  gagt_title.box_top = top;
+  gagt_title.box_width = width;
+  gagt_title.box_height = height;
   gagt_title_box_colours (colors ? title[0] : "");
 
   gagt_title_show_grid ();
-  gagt_title_animating = TRUE;
-  gagt_title_explode ();
-  gagt_title_animating = FALSE;
+  gagt_title_animate (gagt_title_explode);
   return TRUE;
 }

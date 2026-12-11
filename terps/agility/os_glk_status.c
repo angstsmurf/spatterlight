@@ -185,7 +185,7 @@ gagt_status_update (void)
   assert (gagt_status_window);
 
   /* While the title screen owns the grid window, leave it untouched. */
-  if (gagt_title_in_grid)
+  if (gagt_title_owns_grid ())
     return;
 
   glk_window_get_size (gagt_status_window, &width, &height);
@@ -340,9 +340,9 @@ gagt_status_redraw (void)
            * alone, so an arrange event (including the one from growing the
            * window) doesn't paint the whole title at once.
            */
-          if (gagt_title_in_grid)
+          if (gagt_title_owns_grid ())
             {
-              if (!gagt_title_animating)
+              if (!gagt_title_is_animating ())
                 gagt_title_paint ();
             }
           else
