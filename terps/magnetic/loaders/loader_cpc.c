@@ -604,52 +604,49 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
 /* The Pawn has its pictures in file 4, after 29 little-endian offsets to
    them. In the later games file 4 is 32 such offsets, into file 5 if the
    top byte is set and else into file 7. */
+struct gfx_context
+{
+	struct ldr_buf file[3];
+	type32 slots;
+	int pawn;
+};
+
+static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
+{
+	const struct gfx_context *c = context;
+	type32 offset;
+	const struct ldr_buf *from;
+
+	if (slot >= c->slots)
+		return 0;
+	offset = le32(c->file[0].p + 4 * slot);
+	from = c->pawn ? &c->file[0] : offset >> 24 ? &c->file[1] : &c->file[2];
+	offset &= 0xFFFFFF;
+	return offset < from->len && decode_picture(from->p + offset, from->len - offset, pic);
+}
+
 static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 {
-	struct ldr_buf file[3] = {LDR_BUF_INIT, LDR_BUF_INIT, LDR_BUF_INIT};
-	type32 slot, slots, pictures = 0;
-	int pawn = s->game->version == 0;
+	struct gfx_context c = { {LDR_BUF_INIT, LDR_BUF_INIT, LDR_BUF_INIT}, 0, 0 };
+	int ok;
 
-	if (!read_file(s, 4, &file[0]))
+	c.pawn = s->game->version == 0;
+	if (!read_file(s, 4, &c.file[0]))
 		return 0;
-	if (!pawn)
+	if (!c.pawn)
 	{
-		read_file(s, 5, &file[1]);
-		read_file(s, 7, &file[2]);
+		read_file(s, 5, &c.file[1]);
+		read_file(s, 7, &c.file[2]);
 	}
-	slots = pawn ? 29 : LDR_MAPI_SLOTS;
-	if (file[0].len < 4 * slots)
-		slots = 0;
+	c.slots = c.pawn ? 29 : LDR_MAPI_SLOTS;
+	if (c.file[0].len < 4 * c.slots)
+		c.slots = 0;
 
-	ldr_mapi_begin(out);
-	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
-	{
-		struct ldr_picture pic;
-		int ok = 0;
-
-		if (slot < slots)
-		{
-			type32 offset = le32(file[0].p + 4 * slot);
-			const struct ldr_buf *from = pawn ? &file[0] : offset >> 24 ? &file[1] : &file[2];
-
-			offset &= 0xFFFFFF;
-			ok = offset < from->len &&
-				decode_picture(from->p + offset, from->len - offset, &pic);
-		}
-		ldr_mapi_slot(out, slot);
-		if (ok)
-		{
-			ldr_add_mapi_picture(out, &pic);
-			free(pic.pixels);
-			pictures++;
-		}
-		else
-			ldr_add_mapi_blank(out);
-	}
-	ldr_buf_free(&file[0]);
-	ldr_buf_free(&file[1]);
-	ldr_buf_free(&file[2]);
-	return ldr_mapi_end(out, pictures);
+	ok = ldr_build_mapi(out, decode_slot, &c);
+	ldr_buf_free(&c.file[0]);
+	ldr_buf_free(&c.file[1]);
+	ldr_buf_free(&c.file[2]);
+	return ok;
 }
 
 /* Entry points */

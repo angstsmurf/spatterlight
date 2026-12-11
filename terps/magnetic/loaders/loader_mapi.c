@@ -218,6 +218,28 @@ void ldr_add_mapi_blank(struct ldr_buf *out)
 	ldr_add_mapi_picture(out, &pic);
 }
 
+int ldr_build_mapi(struct ldr_buf *out, ldr_slot_decoder decode, void *context)
+{
+	type32 slot, pictures = 0;
+
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
+	{
+		struct ldr_picture pic;
+
+		ldr_mapi_slot(out, slot);
+		if (decode(context, slot, &pic))
+		{
+			ldr_add_mapi_picture(out, &pic);
+			free(pic.pixels);
+			pictures++;
+		}
+		else
+			ldr_add_mapi_blank(out);
+	}
+	return ldr_mapi_end(out, pictures);
+}
+
 void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 	type32 height)
 {

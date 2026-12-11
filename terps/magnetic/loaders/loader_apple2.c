@@ -710,30 +710,28 @@ static int decode_picture(const struct apple_set *s, type8 track, type8 sector, 
 
 /* Builds the picture file: "MaPi", its size, the offsets of 32 pictures
    and the pictures. Returns 0 if there are none. */
+struct gfx_context
+{
+	const struct apple_set *s;
+	type8 tracks[DIRECTORY_ENTRIES], sectors[DIRECTORY_ENTRIES];
+};
+
+static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
+{
+	const struct gfx_context *c = context;
+
+	return slot < PIC_COUNT && decode_picture(c->s, c->tracks[DIRECTORY_FIRST + slot],
+		c->sectors[DIRECTORY_FIRST + slot], pic);
+}
+
 static int build_gfx(const struct apple_set *s, struct ldr_buf *out)
 {
-	type8 tracks[DIRECTORY_ENTRIES], sectors[DIRECTORY_ENTRIES];
-	type32 slot, pictures = 0;
+	struct gfx_context c;
 
-	if (s->game->version != 3 || !read_directory(s, tracks, sectors))
+	c.s = s;
+	if (s->game->version != 3 || !read_directory(s, c.tracks, c.sectors))
 		return 0;
-	ldr_mapi_begin(out);
-	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
-	{
-		struct ldr_picture pic;
-
-		ldr_mapi_slot(out, slot);
-		if (slot < PIC_COUNT && decode_picture(s, tracks[DIRECTORY_FIRST + slot],
-			sectors[DIRECTORY_FIRST + slot], &pic))
-		{
-			ldr_add_mapi_picture(out, &pic);
-			free(pic.pixels);
-			pictures++;
-		}
-		else
-			ldr_add_mapi_blank(out);
-	}
-	return ldr_mapi_end(out, pictures);
+	return ldr_build_mapi(out, decode_slot, &c);
 }
 
 /* Entry points */

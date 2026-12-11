@@ -162,6 +162,13 @@ int ldr_mapi_end(struct ldr_buf *out, type32 pictures);
 void ldr_add_mapi_picture(struct ldr_buf *out, const struct ldr_picture *pic);
 void ldr_add_mapi_blank(struct ldr_buf *out);
 
+/* Builds a whole MaPi file in out from decoded pictures: decode() is
+   asked for the picture of each slot and returns 1 with pic filled in
+   (its pixels malloc'ed, freed here) or 0 for a blank. Returns as
+   ldr_mapi_end. */
+typedef int (*ldr_slot_decoder)(void *context, type32 slot, struct ldr_picture *pic);
+int ldr_build_mapi(struct ldr_buf *out, ldr_slot_decoder decode, void *context);
+
 /* Ends the picture just added with a palette for each of its lines:
    palettes is height times 16 big-endian words, 0x0RGB as in a picture's
    header. emu_media.c finds them by the four bytes "LPal" they are followed

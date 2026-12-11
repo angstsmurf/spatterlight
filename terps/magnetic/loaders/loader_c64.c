@@ -625,36 +625,37 @@ static int is_picture(const struct c64_files *files, type32 number)
 }
 
 /* Builds a MaPi file: see loader_msdos.c. */
+struct gfx_context
+{
+	const struct c64_disks *d;
+	const struct c64_files *files;
+};
+
+static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
+{
+	const struct gfx_context *c = context;
+	struct ldr_buf data = LDR_BUF_INIT;
+	int which = c->d->game->order[slot], ok = 0;
+	type32 i;
+
+	for (i = 0; i < c->files->count && which >= 0 && !ok; i++)
+		if (is_picture(c->files, i) && which-- == 0)
+		{
+			add_file(c->files, i, -1, &data);
+			ok = data.len && decode_picture(data.p, data.len, c->d->game->version, pic);
+		}
+	ldr_buf_free(&data);
+	return ok;
+}
+
 static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
 	struct ldr_buf *out)
 {
-	type32 slot, i, pictures = 0;
+	struct gfx_context c;
 
-	ldr_mapi_begin(out);
-	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
-	{
-		struct ldr_buf data = LDR_BUF_INIT;
-		struct ldr_picture pic;
-		int which = d->game->order[slot], ok = 0;
-
-		for (i = 0; i < files->count && which >= 0 && !ok; i++)
-			if (is_picture(files, i) && which-- == 0)
-			{
-				add_file(files, i, -1, &data);
-				ok = data.len && decode_picture(data.p, data.len, d->game->version, &pic);
-			}
-		ldr_buf_free(&data);
-		ldr_mapi_slot(out, slot);
-		if (ok)
-		{
-			ldr_add_mapi_picture(out, &pic);
-			free(pic.pixels);
-			pictures++;
-		}
-		else
-			ldr_add_mapi_blank(out);
-	}
-	return ldr_mapi_end(out, pictures);
+	c.d = d;
+	c.files = files;
+	return ldr_build_mapi(out, decode_slot, &c);
 }
 
 /* Entry points */

@@ -550,28 +550,18 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	return 1;
 }
 
+static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
+{
+	const struct atari_set *s = context;
+	type32 left = 0;
+	const type8 *p = slot < TABLE_PICTURES ? at(s, s->game->pictures[slot], &left) : 0;
+
+	return p && decode_picture(p, left, pic);
+}
+
 static int build_gfx(const struct atari_set *s, struct ldr_buf *out)
 {
-	type32 slot, pictures = 0;
-
-	ldr_mapi_begin(out);
-	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
-	{
-		struct ldr_picture pic;
-		type32 left = 0;
-		const type8 *p = slot < TABLE_PICTURES ? at(s, s->game->pictures[slot], &left) : 0;
-
-		ldr_mapi_slot(out, slot);
-		if (p && decode_picture(p, left, &pic))
-		{
-			ldr_add_mapi_picture(out, &pic);
-			free(pic.pixels);
-			pictures++;
-		}
-		else
-			ldr_add_mapi_blank(out);
-	}
-	return ldr_mapi_end(out, pictures);
+	return ldr_build_mapi(out, decode_slot, (void *)s);
 }
 
 /* Entry points */

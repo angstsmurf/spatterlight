@@ -512,72 +512,71 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
    picture numbers and a zero, then the pictures. A number without a
    picture gets a single black pixel, since the emulator doesn't check.
    *has_title is set to whether TITLE_SLOT has a picture. */
+struct gfx_context
+{
+	struct ldr_buf index, disk[2];
+	int title_at_start, has_title;
+};
+
+static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
+{
+	struct gfx_context *c = context;
+	type32 i;
+	int ok = 0;
+
+	/* A picture on both disks is the same on both. */
+	for (i = 0; i < 2 && !ok; i++)
+	{
+		type32 offset = le32(c->index.p + 4 * (slot + LDR_MAPI_SLOTS * i));
+
+		if (offset == 0xFFFFFFFF && slot == TITLE_SLOT && i == 0 && c->title_at_start &&
+			le32(c->index.p + 4 * (slot + LDR_MAPI_SLOTS)) == 0xFFFFFFFF)
+			offset = 0;
+		if (offset < c->disk[i].len)
+			ok = decode_picture(c->disk[i].p + offset, c->disk[i].len - offset, pic);
+	}
+	if (ok && slot == TITLE_SLOT)
+		c->has_title = 1;
+	return ok;
+}
+
 static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 	int *has_title)
 {
-	struct ldr_buf index = LDR_BUF_INIT, disk[2] = {LDR_BUF_INIT, LDR_BUF_INIT};
+	struct gfx_context c = { LDR_BUF_INIT, {LDR_BUF_INIT, LDR_BUF_INIT}, 1, 0 };
 	char *path;
-	type32 slot, i, pictures = 0;
-	int title_at_start = 1;
+	type32 slot, i;
+	int ok;
 
 	*has_title = 0;
 
-	if (!(path = find_file(dir, prefix, '4')) || !ldr_append_file(&index, path) ||
-		index.len < LDR_MAPI_SLOTS * 8)
+	if (!(path = find_file(dir, prefix, '4')) || !ldr_append_file(&c.index, path) ||
+		c.index.len < LDR_MAPI_SLOTS * 8)
 	{
 		free(path);
-		ldr_buf_free(&index);
+		ldr_buf_free(&c.index);
 		return 0;
 	}
 	free(path);
 	for (i = 0; i < 2; i++)
 		if ((path = find_file(dir, 0, (char)('1' + i))))
 		{
-			ldr_append_file(&disk[i], path);
+			ldr_append_file(&c.disk[i], path);
 			free(path);
 		}
 
 	/* The Guild of Thieves' title picture is the first one in
 	   DISK1.PIX but has no index entry. */
 	for (slot = 0; slot < LDR_MAPI_SLOTS; slot++)
-		if (le32(index.p + 4 * slot) == 0)
-			title_at_start = 0;
+		if (le32(c.index.p + 4 * slot) == 0)
+			c.title_at_start = 0;
 
-	ldr_mapi_begin(out);
-	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
-	{
-		struct ldr_picture pic;
-		int ok = 0;
-
-		/* A picture on both disks is the same on both. */
-		for (i = 0; i < 2 && !ok; i++)
-		{
-			type32 offset = le32(index.p + 4 * (slot + LDR_MAPI_SLOTS * i));
-
-			if (offset == 0xFFFFFFFF && slot == TITLE_SLOT && i == 0 && title_at_start &&
-				le32(index.p + 4 * (slot + LDR_MAPI_SLOTS)) == 0xFFFFFFFF)
-				offset = 0;
-			if (offset < disk[i].len)
-				ok = decode_picture(disk[i].p + offset, disk[i].len - offset, &pic);
-		}
-		ldr_mapi_slot(out, slot);
-		if (ok)
-		{
-			ldr_add_mapi_picture(out, &pic);
-			free(pic.pixels);
-			pictures++;
-			if (slot == TITLE_SLOT)
-				*has_title = 1;
-		}
-		else
-		{
-			ldr_add_mapi_blank(out);
-		}
-	}
-	ldr_buf_free(&index);
-	ldr_buf_free(&disk[0]);
-	ldr_buf_free(&disk[1]);
-	return ldr_mapi_end(out, pictures);
+	ok = ldr_build_mapi(out, decode_slot, &c);
+	*has_title = c.has_title;
+	ldr_buf_free(&c.index);
+	ldr_buf_free(&c.disk[0]);
+	ldr_buf_free(&c.disk[1]);
+	return ok;
 }
 
 /* Entry points */
