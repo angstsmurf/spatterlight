@@ -16,7 +16,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "dos_images.h"
 #include "scott.h"
 #include "scott_display.h"
 #include "scott_database.h"
@@ -27,8 +26,6 @@
 #define READSTRING_BUFFER_SIZE 1024
 
 #define HULK_DOS_ID 703
-#define HULK_DOS_WIDTH 280
-#define HULK_DOS_HEIGHT 158
 
 /* Read a double-quoted string from a ScottFree plaintext database file.
    Handles escaped quotes (""), backtick-to-quote conversion, and
@@ -226,8 +223,8 @@ static int LoadTrailer(FILE *f)
 
    Reads the header, actions, word pairs (verb/noun dictionary), rooms
    with exits, messages, items with locations, then the version/adventure
-   number trailer. Returns SCOTTFREE on success, HULK_US if the DOS Hulk
-   images are found, or UNKNOWN_GAME on parse failure. The caller
+   number trailer. Returns SCOTTFREE on success, HULK_US if the trailer
+   marks the DOS release of Hulk, or UNKNOWN_GAME on parse failure. The caller
    closes f.
 
    The file format is the standard Scott Adams plain-text format as
@@ -271,12 +268,9 @@ GameIDType LoadDatabase(FILE *f)
         extra = 0;
     }
 
-    if (extra == HULK_DOS_ID && LoadDOSImages()) {
-        CurrentSys = SYS_MSDOS;
-        ImageWidth = HULK_DOS_WIDTH;
-        ImageHeight = HULK_DOS_HEIGHT;
+    /* DetectGame looks for its pictures */
+    if (extra == HULK_DOS_ID)
         return HULK_US;
-    }
     return SCOTTFREE;
 }
 

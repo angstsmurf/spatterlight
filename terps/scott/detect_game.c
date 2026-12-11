@@ -19,6 +19,7 @@
 
 #include "common_file_utils.h"
 #include "detect_game.h"
+#include "dos_images.h"
 #include "game_dispatch.h"
 #include "scott_game_info.h"
 #include "scottfree_loader.h"
@@ -164,6 +165,10 @@ GameIDType DetectGame(const char *file_name)
 
     /* Try the ScottFree plaintext format first */
     GameIDType detectedGame = LoadDatabase(f);
+    /* The DOS release of Hulk is a plain-text database with its
+       pictures in files beside it. Without them it is played as text. */
+    if (detectedGame == HULK_US && !LoadDOSImages())
+        detectedGame = SCOTTFREE;
 
     size_t result = 0;
     if (detectedGame == UNKNOWN_GAME) {

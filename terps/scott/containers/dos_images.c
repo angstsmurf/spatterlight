@@ -18,6 +18,7 @@
 
 #include "sagagraphics.h"
 #include "scott.h"
+#include "scott_display.h"
 
 #include "dos_images.h"
 
@@ -49,9 +50,13 @@ static const char *DOSFilenames[] =
 
 /* clang-format on */
 
+#define HULK_DOS_WIDTH 280
+#define HULK_DOS_HEIGHT 158
+
 /* Load all DOS-format image files into a linked list of USImage nodes.
    Parses each filename to determine image type (room, room object,
-   inventory object) and index number from the naming convention. */
+   inventory object) and index number from the naming convention. If
+   any is found, sets the system and the picture size. */
 int LoadDOSImages(void)
 {
     size_t datasize;
@@ -80,5 +85,10 @@ int LoadDOSImages(void)
             AddImage(usage, index, SYS_MSDOS, data, datasize);
         }
     }
-    return found != 0;
+    if (!found)
+        return 0;
+    CurrentSys = SYS_MSDOS;
+    ImageWidth = HULK_DOS_WIDTH;
+    ImageHeight = HULK_DOS_HEIGHT;
+    return 1;
 }
