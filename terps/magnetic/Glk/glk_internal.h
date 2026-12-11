@@ -156,6 +156,8 @@ void
 gms_fatal (const char *string);
 void *
 gms_malloc (size_t size);
+void *
+gms_calloc (size_t count, size_t size);
 int
 gms_strncasecmp (const char *s1, const char *s2, size_t n);
 int

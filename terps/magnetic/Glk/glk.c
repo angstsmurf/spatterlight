@@ -147,9 +147,10 @@ gms_fatal (const char *string)
 
 /*
  * gms_malloc()
+ * gms_calloc()
  * gms_realloc()
  *
- * Non-failing malloc and realloc; call gms_fatal and exit if memory
+ * Non-failing malloc, calloc and realloc; call gms_fatal and exit if memory
  * allocation fails.
  */
 void *
@@ -158,6 +159,21 @@ gms_malloc (size_t size)
   void *pointer;
 
   pointer = malloc (size);
+  if (!pointer)
+    {
+      gms_fatal ("GLK: Out of system memory");
+      glk_exit ();
+    }
+
+  return pointer;
+}
+
+void *
+gms_calloc (size_t count, size_t size)
+{
+  void *pointer;
+
+  pointer = calloc (count, size);
   if (!pointer)
     {
       gms_fatal ("GLK: Out of system memory");

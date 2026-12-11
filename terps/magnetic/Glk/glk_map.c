@@ -60,42 +60,45 @@ static glui32 gms_map_paper = 0x00ffffff,
 
 
 /*
- * The levels drawn, from the bottom up, for finding the room at a click:
- * the panes that are up.
+ * The panes:
+ *   shown, border  for each level whether its pane is up, and its border
+ *       (one of the GMS_MAP_ACTION_BORDER_* actions).
+ *   order  the levels in the order their panes are stacked, bottom up.
+ *   level  the level the player was on when the level change actions last
+ *       ran, -1 before the first time.
+ *   layers, layer_count  the levels drawn, from the bottom up, for finding
+ *       the room at a click: the panes that are up.
  */
-static int gms_map_layers[GMS_MAP_LEVELS + 1], gms_map_layer_count = 0;
+static struct {
+  type8 shown[GMS_MAP_LEVELS], border[GMS_MAP_LEVELS],
+        order[GMS_MAP_LEVELS];
+  int level;
+  int layers[GMS_MAP_LEVELS + 1], layer_count;
+} gms_map_panes = { .level = -1, .layer_count = 0 };
 
 /*
- * The panes: for each level whether its pane is up, and its border (one of
- * the GMS_MAP_ACTION_BORDER_* actions); the levels in the order their panes
- * are stacked, from the bottom up; and the level the player was on when the
- * level change actions last ran, -1 before the first time.
+ * The view:
+ *   x, y, width, height  where the sheet's origin falls in the window, in
+ *       pixels, and the window's size.  A point u of the sheet is at
+ *       x + u * zoom / GMS_MAP_TILE.
+ *   zoom  how many pixels wide a tile is drawn.  At GMS_MAP_TILE the map is
+ *       as the original draws it, and at twice that each of its pixels is
+ *       doubled.  Zoomed out the tiles are empty boxes; see gms_map_tile().
+ *   follow, followed  while following, the player's room is kept in the
+ *       middle (as far as the sheet's edges allow); a pan stops that until
+ *       the player goes to another room.  followed is the room the view
+ *       last followed.
+ *   center_x, center_y  the point of the sheet in the middle of the view.
  */
-static type8 gms_map_pane_shown[GMS_MAP_LEVELS],
-             gms_map_pane_border[GMS_MAP_LEVELS],
-             gms_map_pane_order[GMS_MAP_LEVELS];
-static int gms_map_pane_level = -1;
-
-/*
- * Where the sheet's origin falls in the window, in pixels, and the window's
- * size.  A point u of the sheet is at gms_map_x + u * gms_map_zoom /
- * GMS_MAP_TILE: gms_map_zoom is how many pixels wide a tile is drawn.  At
- * GMS_MAP_TILE the map is as the original draws it, and at twice that each
- * of its pixels is doubled.  Zoomed out the tiles are empty boxes; see
- * gms_map_tile().
- */
-static int gms_map_x = 0, gms_map_y = 0,
-           gms_map_width = 0, gms_map_height = 0;
-static int gms_map_zoom = GMS_MAP_TILE;
-
-/*
- * The view: while following, the player's room is kept in the middle (as
- * far as the sheet's edges allow); a pan stops that until the player goes
- * to another room.  The point of the sheet in the middle of the view, and
- * the room the view last followed.
- */
-static int gms_map_follow = TRUE, gms_map_followed = 0;
-static int gms_map_center_x = 0, gms_map_center_y = 0;
+static struct {
+  int x, y, width, height;
+  int zoom;
+  int follow, followed;
+  int center_x, center_y;
+} gms_map_view = {
+  .x = 0, .y = 0, .width = 0, .height = 0, .zoom = GMS_MAP_TILE,
+  .follow = TRUE, .followed = 0, .center_x = 0, .center_y = 0
+};
 
 /*
  * The pan and zoom buttons, as Scarier's map has them (see
@@ -112,12 +115,18 @@ enum {
   GMS_MAP_BTN_SIZE = 14, GMS_MAP_BTN_PAD = 3, GMS_MAP_BTN_ALPHA = 230,
   GMS_MAP_CHROME_H = 20
 };
-static int gms_map_chrome_h = 0;
+/*
+ * The strip's height, 0 without buttons, and the buttons that can be used
+ * now, a bit for each.
+ */
+static struct {
+  int h;
+  unsigned int enabled;
+} gms_map_chrome = { 0, 0 };
 
 /* The top of the row of buttons, in the strip at the bottom. */
 #define GMS_MAP_BTN_TOP \
-  (gms_map_height - GMS_MAP_BTN_PAD - GMS_MAP_BTN_SIZE)
-static unsigned int gms_map_chrome_enabled = 0;
+  (gms_map_view.height - GMS_MAP_BTN_PAD - GMS_MAP_BTN_SIZE)
 
 /*
  * The surface being drawn, and the one the window shows.  The second has no
@@ -267,7 +276,7 @@ gms_map_room_seen (int room)
 static int
 gms_map_scale (int length)
 {
-  long scaled = (long) length * gms_map_zoom;
+  long scaled = (long) length * gms_map_view.zoom;
 
   /* Rounded down for negative lengths too, so that no pixel is drawn twice. */
   if (scaled < 0)
@@ -285,13 +294,13 @@ gms_map_scale (int length)
 static int
 gms_map_px (int x)
 {
-  return gms_map_x + gms_map_scale (x);
+  return gms_map_view.x + gms_map_scale (x);
 }
 
 static int
 gms_map_py (int y)
 {
-  return gms_map_y + gms_map_scale (y);
+  return gms_map_view.y + gms_map_scale (y);
 }
 
 
@@ -353,7 +362,7 @@ gms_map_text (const char *text, size_t length, int x, int y)
   gms_map_area_height = font->h + 1;
 
   /* Zoomed out, letters would be a smudge: the map shows only the boxes. */
-  if (gms_map_measuring || gms_map_zoom < GMS_MAP_TILE)
+  if (gms_map_measuring || gms_map_view.zoom < GMS_MAP_TILE)
     return;
   gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, gms_map_paper);
 
@@ -488,7 +497,7 @@ gms_map_bitmap (const char *name, int x, int y, glui32 color)
   gms_map_area_height = height;
 
   /* Zoomed out, the pictures can't be made smaller and stay readable. */
-  if (gms_map_measuring || gms_map_zoom < GMS_MAP_TILE)
+  if (gms_map_measuring || gms_map_view.zoom < GMS_MAP_TILE)
     return TRUE;
 
   /* Each run of set bits in each row. */
@@ -612,7 +621,7 @@ gms_map_tile (int tile, int x, int y, int here)
   int left = gms_map_px (x), top = gms_map_py (y),
       right = gms_map_px (x + GMS_MAP_TILE),
       bottom = gms_map_py (y + GMS_MAP_TILE),
-      line = gms_map_zoom > GMS_MAP_TILE ? gms_map_zoom / GMS_MAP_TILE : 1;
+      line = gms_map_view.zoom > GMS_MAP_TILE ? gms_map_view.zoom / GMS_MAP_TILE : 1;
   const rgbsurf_t *surface = &gms_map_surface;
 
   /*
@@ -631,8 +640,8 @@ gms_map_tile (int tile, int x, int y, int here)
       here = FALSE;
     }
 
-  if (left >= gms_map_width || right <= 0
-      || top >= gms_map_height || bottom <= 0)
+  if (left >= gms_map_view.width || right <= 0
+      || top >= gms_map_view.height || bottom <= 0)
     return;
 
   /*
@@ -640,7 +649,7 @@ gms_map_tile (int tile, int x, int y, int here)
    * room is an empty box, as one without a tile is.
    */
   snprintf (name, sizeof (name), "map%d", tile);
-  if (gms_map_zoom >= GMS_MAP_TILE)
+  if (gms_map_view.zoom >= GMS_MAP_TILE)
     data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &length);
   if (!data || length < 6 + 3 * GMS_MAP_TILE
       || gms_map_word (data) != GMS_MAP_TILE
@@ -858,7 +867,7 @@ gms_map_pane_restack (int level, int front)
 
   for (from = 0; from < GMS_MAP_LEVELS; from++)
     {
-      if (gms_map_pane_order[from] == level)
+      if (gms_map_panes.order[from] == level)
         break;
     }
   if (from == GMS_MAP_LEVELS)
@@ -866,10 +875,10 @@ gms_map_pane_restack (int level, int front)
 
   to = front ? GMS_MAP_LEVELS - 1 : 0;
   for (; from < to; from++)
-    gms_map_pane_order[from] = gms_map_pane_order[from + 1];
+    gms_map_panes.order[from] = gms_map_panes.order[from + 1];
   for (; from > to; from--)
-    gms_map_pane_order[from] = gms_map_pane_order[from - 1];
-  gms_map_pane_order[to] = level;
+    gms_map_panes.order[from] = gms_map_panes.order[from - 1];
+  gms_map_panes.order[to] = level;
 }
 
 
@@ -909,21 +918,21 @@ gms_map_level_actions (const gms_map_tables_t *t, int room, int level,
         {
         case GMS_MAP_ACTION_SHOW:
         case GMS_MAP_ACTION_HIDE:
-          gms_map_pane_shown[target] = action == GMS_MAP_ACTION_SHOW;
+          gms_map_panes.shown[target] = action == GMS_MAP_ACTION_SHOW;
           break;
         case GMS_MAP_ACTION_SHOW_OTHERS:
         case GMS_MAP_ACTION_HIDE_OTHERS:
           for (index = 0; index < GMS_MAP_LEVELS; index++)
             {
               if (index != target)
-                gms_map_pane_shown[index] = action == GMS_MAP_ACTION_SHOW_OTHERS;
+                gms_map_panes.shown[index] = action == GMS_MAP_ACTION_SHOW_OTHERS;
             }
           break;
         case GMS_MAP_ACTION_BORDER_THIN:
         case GMS_MAP_ACTION_BORDER_FANCY:
         case GMS_MAP_ACTION_BORDER_NONE:
           if (gms_map_pane_exists (t, room, target))
-            gms_map_pane_border[target] = action;
+            gms_map_panes.border[target] = action;
           break;
         case GMS_MAP_ACTION_TO_FRONT:
         case GMS_MAP_ACTION_TO_BACK:
@@ -945,7 +954,7 @@ gms_map_enter_level (const gms_map_tables_t *t, int room, int level)
 {
   int index;
 
-  if (gms_map_pane_level == -1)
+  if (gms_map_panes.level == -1)
     {
       /*
        * A pane is up, and has the thin border, until an action says
@@ -954,9 +963,9 @@ gms_map_enter_level (const gms_map_tables_t *t, int room, int level)
        */
       for (index = 0; index < GMS_MAP_LEVELS; index++)
         {
-          gms_map_pane_shown[index] = TRUE;
-          gms_map_pane_border[index] = GMS_MAP_ACTION_BORDER_THIN;
-          gms_map_pane_order[index] = index;
+          gms_map_panes.shown[index] = TRUE;
+          gms_map_panes.border[index] = GMS_MAP_ACTION_BORDER_THIN;
+          gms_map_panes.order[index] = index;
         }
       for (index = 0; index < GMS_MAP_LEVELS; index++)
         {
@@ -965,10 +974,10 @@ gms_map_enter_level (const gms_map_tables_t *t, int room, int level)
             gms_map_level_actions (t, room, index, TRUE);
         }
     }
-  gms_map_pane_level = level;
+  gms_map_panes.level = level;
 
   gms_map_level_actions (t, room, level, FALSE);
-  gms_map_pane_shown[level] = TRUE;
+  gms_map_panes.shown[level] = TRUE;
   gms_map_pane_restack (level, TRUE);
 }
 
@@ -1089,7 +1098,7 @@ gms_map_layer (const gms_map_tables_t *t, int level, int room)
 
   if (gms_map_pane_extent (t, level, &left, &top, &right, &bottom))
     {
-      gms_map_border (gms_map_pane_border[level], left, top, right, bottom);
+      gms_map_border (gms_map_panes.border[level], left, top, right, bottom);
       gms_map_fill (left, top, right - left, bottom - top, gms_map_paper);
     }
 
@@ -1145,7 +1154,7 @@ gms_map_shown_extent (const gms_map_tables_t *t, int room, int *left, int *top, 
     {
       int bounds[4], edges[4], have = FALSE;
 
-      if (!gms_map_pane_shown[pane]
+      if (!gms_map_panes.shown[pane]
           || !gms_map_pane_exists (t, room, pane))
         continue;
 
@@ -1176,12 +1185,12 @@ gms_map_shown_extent (const gms_map_tables_t *t, int room, int *left, int *top, 
        * A border is in the view only where what is shown comes near it:
        * the margin added for it is cut back to the pane and its border.
        */
-      if ((gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_FANCY
-           || gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_THIN)
+      if ((gms_map_panes.border[pane] == GMS_MAP_ACTION_BORDER_FANCY
+           || gms_map_panes.border[pane] == GMS_MAP_ACTION_BORDER_THIN)
           && gms_map_pane_extent (t, pane, &edges[0], &edges[1], &edges[2],
                                   &edges[3]))
         {
-          int margin = gms_map_pane_border[pane]
+          int margin = gms_map_panes.border[pane]
                        == GMS_MAP_ACTION_BORDER_FANCY
                        ? GMS_MAP_BORDER_FANCY : 3;
 
@@ -1235,18 +1244,18 @@ gms_map_frame_axis (int lo, int hi, int size, int *center, int back, int fwd)
   if (offset >= first)
     offset = first;
   else
-    gms_map_chrome_enabled |= 1u << back;
+    gms_map_chrome.enabled |= 1u << back;
   if (offset <= last)
     offset = last;
   else
-    gms_map_chrome_enabled |= 1u << fwd;
+    gms_map_chrome.enabled |= 1u << fwd;
 
   /*
    * Only when an end stopped it: turning pixels back into the sheet's
    * units rounds, and would otherwise creep at each drawing.
    */
   if (offset == first || offset == last)
-    *center = (size / 2 - offset) * GMS_MAP_TILE / gms_map_zoom;
+    *center = (size / 2 - offset) * GMS_MAP_TILE / gms_map_view.zoom;
   return offset;
 }
 
@@ -1264,7 +1273,7 @@ gms_map_paint (void)
   int left = 0, top = 0, right = 0, bottom = 0;
   int room_x, room_y;
 
-  gms_map_layer_count = 0;
+  gms_map_panes.layer_count = 0;
 
   if (!gms_map_load_tables (&t) || !t.tiles)
     return;
@@ -1277,7 +1286,7 @@ gms_map_paint (void)
   level = t.levels[room - 1];
   if (level >= GMS_MAP_LEVELS)
     return;
-  if (level != gms_map_pane_level)
+  if (level != gms_map_panes.level)
     gms_map_enter_level (&t, room, level);
 
   /*
@@ -1289,23 +1298,23 @@ gms_map_paint (void)
   if (!gms_map_shown_extent (&t, room, &left, &top, &right, &bottom))
     return;
 
-  if (room != gms_map_followed)
+  if (room != gms_map_view.followed)
     {
-      gms_map_followed = room;
-      gms_map_follow = TRUE;
+      gms_map_view.followed = room;
+      gms_map_view.follow = TRUE;
     }
-  if (gms_map_follow)
+  if (gms_map_view.follow)
     {
-      gms_map_center_x = room_x + GMS_MAP_TILE / 2;
-      gms_map_center_y = room_y + GMS_MAP_TILE / 2;
+      gms_map_view.center_x = room_x + GMS_MAP_TILE / 2;
+      gms_map_view.center_y = room_y + GMS_MAP_TILE / 2;
     }
 
-  gms_map_x = gms_map_frame_axis (left, right, gms_map_width,
-                                  &gms_map_center_x,
+  gms_map_view.x = gms_map_frame_axis (left, right, gms_map_view.width,
+                                  &gms_map_view.center_x,
                                   GMS_MAP_BTN_PAN_L, GMS_MAP_BTN_PAN_R);
-  gms_map_y = gms_map_frame_axis (top, bottom,
-                                  gms_map_height - gms_map_chrome_h,
-                                  &gms_map_center_y,
+  gms_map_view.y = gms_map_frame_axis (top, bottom,
+                                  gms_map_view.height - gms_map_chrome.h,
+                                  &gms_map_view.center_y,
                                   GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D);
 
   /*
@@ -1314,13 +1323,13 @@ gms_map_paint (void)
    */
   for (index = 0; index < GMS_MAP_LEVELS; index++)
     {
-      int pane = gms_map_pane_order[index];
+      int pane = gms_map_panes.order[index];
 
-      if (!gms_map_pane_shown[pane]
+      if (!gms_map_panes.shown[pane]
           || !gms_map_pane_exists (&t, room, pane))
         continue;
       gms_map_layer (&t, pane, room);
-      gms_map_layers[gms_map_layer_count++] = pane;
+      gms_map_panes.layers[gms_map_panes.layer_count++] = pane;
     }
 }
 
@@ -1356,9 +1365,9 @@ gms_map_buttons (int kinds[GMS_MAP_BTN_COUNT], int lefts[GMS_MAP_BTN_COUNT])
   };
   int count, index, x = GMS_MAP_BTN_PAD;
 
-  if (gms_map_chrome_h == 0)
+  if (gms_map_chrome.h == 0)
     return 0;
-  count = gms_map_chrome_enabled & GMS_MAP_PAN_BITS ? GMS_MAP_BTN_COUNT : 2;
+  count = gms_map_chrome.enabled & GMS_MAP_PAN_BITS ? GMS_MAP_BTN_COUNT : 2;
   for (index = 0; index < count; index++)
     {
       kinds[index] = order[index];
@@ -1486,12 +1495,12 @@ gms_map_draw_buttons (void)
   count = gms_map_buttons (kinds, lefts);
   for (index = 0; index < count; index++)
     gms_map_draw_button (kinds[index], lefts[index],
-                         gms_map_chrome_enabled >> kinds[index] & 1);
+                         gms_map_chrome.enabled >> kinds[index] & 1);
   for (index = 0; index < count; index++)
     {
-      int on = gms_map_chrome_enabled >> kinds[index] & 1;
+      int on = gms_map_chrome.enabled >> kinds[index] & 1;
       int next_on = index + 1 < count
-                    && (gms_map_chrome_enabled >> kinds[index + 1] & 1);
+                    && (gms_map_chrome.enabled >> kinds[index + 1] & 1);
       int x0 = lefts[index], x1 = x0 + GMS_MAP_BTN_SIZE - 1;
       int from = index > 0 ? x0 + 1 : x0;
 
@@ -1540,7 +1549,7 @@ gms_map_zoom_by (int steps)
 
   for (index = 0; index < GMS_MAP_ZOOM_COUNT - 1; index++)
     {
-      if (GMS_MAP_ZOOMS[index] >= gms_map_zoom)
+      if (GMS_MAP_ZOOMS[index] >= gms_map_view.zoom)
         break;
     }
   index += steps;
@@ -1549,9 +1558,9 @@ gms_map_zoom_by (int steps)
   if (index > GMS_MAP_ZOOM_COUNT - 1)
     index = GMS_MAP_ZOOM_COUNT - 1;
   zoom = GMS_MAP_ZOOMS[index];
-  if (zoom == gms_map_zoom)
+  if (zoom == gms_map_view.zoom)
     return FALSE;
-  gms_map_zoom = zoom;
+  gms_map_view.zoom = zoom;
   return TRUE;
 }
 
@@ -1567,17 +1576,17 @@ gms_map_zoom_by (int steps)
 static void
 gms_map_press (int button)
 {
-  int dx = gms_map_width / 4,
-      dy = (gms_map_height - gms_map_chrome_h) / 4;
+  int dx = gms_map_view.width / 4,
+      dy = (gms_map_view.height - gms_map_chrome.h) / 4;
 
-  if (!(gms_map_chrome_enabled >> button & 1))
+  if (!(gms_map_chrome.enabled >> button & 1))
     return;
   if (dx < 16)
     dx = 16;
   if (dy < 16)
     dy = 16;
-  dx = dx * GMS_MAP_TILE / gms_map_zoom;
-  dy = dy * GMS_MAP_TILE / gms_map_zoom;
+  dx = dx * GMS_MAP_TILE / gms_map_view.zoom;
+  dy = dy * GMS_MAP_TILE / gms_map_view.zoom;
 
   switch (button)
     {
@@ -1591,15 +1600,15 @@ gms_map_press (int button)
     case GMS_MAP_BTN_PAN_R:
     case GMS_MAP_BTN_PAN_U:
     case GMS_MAP_BTN_PAN_D:
-      gms_map_follow = FALSE;
+      gms_map_view.follow = FALSE;
       if (button == GMS_MAP_BTN_PAN_L)
-        gms_map_center_x -= dx;
+        gms_map_view.center_x -= dx;
       else if (button == GMS_MAP_BTN_PAN_R)
-        gms_map_center_x += dx;
+        gms_map_view.center_x += dx;
       else if (button == GMS_MAP_BTN_PAN_U)
-        gms_map_center_y -= dy;
+        gms_map_view.center_y -= dy;
       else
-        gms_map_center_y += dy;
+        gms_map_view.center_y += dy;
       break;
     }
   gms_map_update (FALSE);
@@ -1690,9 +1699,9 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
   if (!gms_map_load_tables (&t))
     return FALSE;
 
-  for (layer = gms_map_layer_count - 1; layer >= 0; layer--)
+  for (layer = gms_map_panes.layer_count - 1; layer >= 0; layer--)
     {
-      int level = gms_map_layers[layer], index;
+      int level = gms_map_panes.layers[layer], index;
       int left = 0, top = 0, right = 0, bottom = 0;
 
       for (index = 1; index <= t.rooms; index++)
@@ -1788,21 +1797,21 @@ gms_map_update (int lost)
 
   for (index = 0; index < count; index++)
     pixels[index] = gms_map_paper;
-  gms_map_surface.w = gms_map_width = width;
-  gms_map_surface.h = gms_map_height = height;
+  gms_map_surface.w = gms_map_view.width = width;
+  gms_map_surface.h = gms_map_view.height = height;
   gms_map_surface.px = pixels;
 
   /*
    * The buttons and their strip, where they can be clicked; gms_map_paint()
    * adds the pan buttons that have somewhere to go.
    */
-  gms_map_chrome_h = glk_gestalt (gestalt_MouseInput, wintype_Graphics)
+  gms_map_chrome.h = glk_gestalt (gestalt_MouseInput, wintype_Graphics)
                      && height > GMS_MAP_CHROME_H ? GMS_MAP_CHROME_H : 0;
-  gms_map_chrome_enabled = 0;
-  if (gms_map_zoom < GMS_MAP_ZOOMS[GMS_MAP_ZOOM_COUNT - 1])
-    gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_IN;
-  if (gms_map_zoom > GMS_MAP_ZOOMS[0])
-    gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_OUT;
+  gms_map_chrome.enabled = 0;
+  if (gms_map_view.zoom < GMS_MAP_ZOOMS[GMS_MAP_ZOOM_COUNT - 1])
+    gms_map_chrome.enabled |= 1u << GMS_MAP_BTN_ZOOM_IN;
+  if (gms_map_view.zoom > GMS_MAP_ZOOMS[0])
+    gms_map_chrome.enabled |= 1u << GMS_MAP_BTN_ZOOM_OUT;
 
   gms_map_paint ();
   gms_map_draw_buttons ();

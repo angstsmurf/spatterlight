@@ -819,13 +819,9 @@ ms_showhints (struct ms_hint * hints)
   crc = gms_get_buffer_crc (hints, hint_count * sizeof (*hints));
   if (crc != current_crc || !is_initialized)
     {
-      int bytes;
-
       /* Allocate new cursors, and set all to zero initial state. */
       free (gms_hint_cursor);
-      bytes = hint_count * sizeof (*gms_hint_cursor);
-      gms_hint_cursor = gms_malloc (bytes);
-      memset (gms_hint_cursor, 0, bytes);
+      gms_hint_cursor = gms_calloc (hint_count, sizeof (*gms_hint_cursor));
 
       /*
        * Retain the hints CRC, for later comparisons, and set is_initialized
