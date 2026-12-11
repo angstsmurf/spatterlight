@@ -195,6 +195,79 @@ static void ms_graphics_on_at_start(type8 have_gfx)
 	}
 }
 
+/* Takes the sizes of the game's parts from its header. Returns 0 if the
+   header can't be right. */
+static int game_sizes(const struct ms_mag_header *h)
+{
+	type32 strings_size = h->string1 + h->string2;
+
+	emu_game.version = h->version;
+	emu_game.string_size = h->string1;
+	emu_game.undo_size = h->undo_size;
+	emu_game.undo_pc = h->undo_pc;
+
+	if (emu_game.version > 5 || strings_size < h->string1)
+		return 0;
+	if ((emu_game.version < 4) && (h->code < 65536))
+		emu_game.mem_size = 65536;
+	else
+		emu_game.mem_size = h->code;
+	if (emu_game.version == 5)
+	{
+		/* 68000 code that runs on m68k.c: see native_setup(). All of its
+		   memory is kept for undo and restart. */
+		if (h->code > 0x800000)
+			return 0;
+		emu_game.mem_size = NATIVE_BASE + h->code + NATIVE_SPARE;
+		emu_game.undo_size = emu_game.mem_size;
+	}
+
+	/* Some C libraries don't like malloc(0), so make
+	   sure that undo_size is always positive. */
+	if (emu_game.undo_size == 0)
+		emu_game.undo_size = 8;
+	return 1;
+}
+
+/* Allocates the game's memory, strings, restart copy, dictionary and undo
+   buffers. Returns 0 if out of memory, with some of them allocated. */
+static int game_alloc(const struct ms_mag_header *h)
+{
+	return (emu_game.code = malloc(emu_game.mem_size)) &&
+		(emu_game.strings = malloc(h->string1 + h->string2)) &&
+		(emu_game.restart = malloc(emu_game.undo_size)) &&
+		(!h->dict || (emu_game.dict = malloc(h->dict))) &&
+		undo_alloc();
+}
+
+/* Reads the code, strings and dictionary that follow the header, turning
+   the graphics on as ms_graphics_on_at_start() says before the code is
+   copied for restarts. Returns 0 if the story is too short. */
+static int game_read(struct ms_stream *fp, const struct ms_mag_header *h,
+	type8 have_gfx)
+{
+	type32 strings_size = h->string1 + h->string2;
+
+	if (emu_game.version == 5)
+	{
+		memset(emu_game.code, 0, emu_game.mem_size);
+		if (ms_stream_read(fp, emu_game.code + NATIVE_BASE, h->code) != h->code)
+			return 0;
+		native_setup();
+	}
+	else if (ms_stream_read(fp, emu_game.code, h->code) != h->code)
+		return 0;
+	ms_graphics_on_at_start(have_gfx);
+	memcpy(emu_game.restart, emu_game.code, emu_game.undo_size);	/* fast restarts */
+	if (ms_stream_read(fp, emu_game.strings, strings_size) != strings_size)
+		return 0;
+	if (h->dict && ms_stream_read(fp, emu_game.dict, h->dict) != h->dict)
+		return 0;
+	emu_game.dict_length = h->dict;
+	emu_game.decode_table = emu_game.strings + h->decode;
+	return 1;
+}
+
 /* Loads a game from its story, graphics, hint and sound sources and resets
    the emulator. Takes ownership of all four streams: the story and hint
    streams are closed before returning, and the graphics and sound streams
@@ -205,8 +278,6 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 {
 	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h;
-	type32 dict_size, strings_size, code_size;
-	type8 ok = MS_INIT_FAILED;
 
 	ms_stop();
 	undo_clear();
@@ -220,58 +291,10 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 
 	ms_freemem();
 	native_amiga = 0;
-	emu_game.version = h.version;
-	code_size = h.code;
-	emu_game.string_size = h.string1;
-	strings_size = h.string1 + h.string2;
-	dict_size = h.dict;
-	emu_game.undo_size = h.undo_size;
-	emu_game.undo_pc = h.undo_pc;
-
-	if (emu_game.version > 5 || strings_size < h.string1)
+	if (!game_sizes(&h))
 		goto fail;
-	if ((emu_game.version < 4) && (code_size < 65536))
-		emu_game.mem_size = 65536;
-	else
-		emu_game.mem_size = code_size;
-	if (emu_game.version == 5)
-	{
-		/* 68000 code that runs on m68k.c: see native_setup(). All of its
-		   memory is kept for undo and restart. */
-		if (code_size > 0x800000)
-			goto fail;
-		emu_game.mem_size = NATIVE_BASE + code_size + NATIVE_SPARE;
-		emu_game.undo_size = emu_game.mem_size;
-	}
-
-	/* Some C libraries don't like malloc(0), so make
-	   sure that undo_size is always positive. */
-	if (emu_game.undo_size == 0)
-		emu_game.undo_size = 8;
-
-	if (!(emu_game.code = malloc(emu_game.mem_size)) || !(emu_game.strings = malloc(strings_size)) ||
-			!(emu_game.restart = malloc(emu_game.undo_size)) || (dict_size &&
-			!(emu_game.dict = malloc(dict_size))))
+	if (!game_alloc(&h) || !game_read(fp, &h, ms_stream_is_open(gfx)))
 		goto fail_free;
-	if (!undo_alloc())
-		goto fail_free;
-	if (emu_game.version == 5)
-	{
-		memset(emu_game.code, 0, emu_game.mem_size);
-		if (ms_stream_read(fp, emu_game.code + NATIVE_BASE, code_size) != code_size)
-			goto fail_free;
-		native_setup();
-	}
-	else if (ms_stream_read(fp, emu_game.code, code_size) != code_size)
-		goto fail_free;
-	ms_graphics_on_at_start(ms_stream_is_open(gfx));
-	memcpy(emu_game.restart, emu_game.code, emu_game.undo_size);	/* fast restarts */
-	if (ms_stream_read(fp, emu_game.strings, strings_size) != strings_size)
-		goto fail_free;
-	if (dict_size && ms_stream_read(fp, emu_game.dict, dict_size) != dict_size)
-		goto fail_free;
-	emu_game.dict_length = dict_size;
-	emu_game.decode_table = emu_game.strings + h.decode;
 	ms_stream_close(fp);
 
 	reset_cpu();
@@ -297,7 +320,7 @@ fail:
 	ms_stream_close(gfx);
 	ms_stream_close(hnt);
 	ms_stream_close(snd);
-	return ok;
+	return MS_INIT_FAILED;
 }
 
 /* zero all registers and flags and load the game */
