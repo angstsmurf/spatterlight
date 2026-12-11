@@ -226,10 +226,13 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
 
 #undef opt
 
+#define MAX_CFG_TOKENS 50
+
 /* Returns false if it there are too many tokens on the line */
 static rbool parse_config_line(char *buff, rbool lastpass)
 {
-  char *opt[50], *p;
+  /* Up to MAX_CFG_TOKENS+1 entries are set, and then the NULL after them */
+  char *opt[MAX_CFG_TOKENS+2], *p;
   int optc;
   
   optc=0;
@@ -237,7 +240,7 @@ static rbool parse_config_line(char *buff, rbool lastpass)
   for(p=buff;*p;p++) {
     if (isspace(*p)) {  /* Whitespace */
       if (opt[optc]!=NULL) {/*... which means this is the first whitespace */
-	if (optc==50) return 0; /* Too many */
+	if (optc==MAX_CFG_TOKENS) return 0; /* Too many */
 	opt[++optc]=NULL;
       }
       *p=0;
@@ -291,7 +294,7 @@ void read_game_config(fc_type fc, rbool lastpass)
    belong anywhere else. (Maybe in agility.h, but I don't want to further 
    clutter that already quite cluttered file with something as peripheral
    as this) */
-/* OPT file format:  the .OPT file consists of 14 bytes. They are:
+/* OPT file format:  the .OPT file consists of OPT_SIZE (14) bytes. They are:
    0  Screen size(0=43/50 rows, 1=25 rows)
    1  Status line(1=top, 0=none, -1=bottom)
    2  Unknown, always seems to be 0
@@ -315,7 +318,7 @@ void read_opt(fc_type fc)
   have_opt=0;
   optfile=openfile(fc,fOPT,NULL,0); 
   if (filevalid(optfile,fOPT)) {
-    if (!binread(optfile,opt_data,14,1,&errstr)) 
+    if (!binread(optfile,opt_data,OPT_SIZE,1,&errstr)) 
       fatal("Invalid OPT file.");
     have_opt=1;
     readclose(optfile);
@@ -517,13 +520,13 @@ descr_line *read_ttl(fc_type fc)
   return buff;
 }
 
-void free_ttl(descr_line *title)
+void free_line_list(descr_line *lines)
 {
   int i;
-  if (title==NULL) return;
-  for(i=0;title[i]!=NULL;i++)
-    rfree(title[i]);
-  rfree(title);
+  if (lines==NULL) return;
+  for(i=0;lines[i]!=NULL;i++)
+    rfree(lines[i]);
+  rfree(lines);
 }
 
 
@@ -702,15 +705,6 @@ descr_line *read_ins(fc_type fc)
   return txt;
 }
 
-
-void free_ins(descr_line *instr)
-{
-  int i;
-  if (instr==NULL) return;
-  for(i=0;instr[i]!=NULL;i++)
-    rfree(instr[i]);
-  rfree(instr);
-}
 
 
 

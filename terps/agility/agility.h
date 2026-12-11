@@ -665,9 +665,10 @@ extern word flag_noun[MAX_FLAG_NOUN],*globalnoun;
 extern word pix_name[MAX_PIX];
 extern filename *pictlist,*pixlist,*fontlist,*songlist;
 
-extern uchar opt_data[14];  /* Contents of OPT file. For the format of this
-			       block, see the comments to read_opt() in
-			       agtread.c */
+#define OPT_SIZE 14
+extern uchar opt_data[OPT_SIZE];  /* Contents of OPT file. For the format
+				     of this block, see the comments to
+				     read_opt() in auxfile.c */
 
 /* These are built by reinit_dict */
 
@@ -1018,7 +1019,6 @@ rbool readagt(fc_type fc, rbool diag);
 void free_all_agtread(void); /* Cleans up everything allocated in agtread
 			      should only be called at the very end of
 			      the program */
-void free_ttl(descr_line *title);
 
 
 /* ------------------------------------------------------------------- */
@@ -1055,15 +1055,14 @@ typedef struct {
 #define CFG_STORED 4     /* Stored in the game file (agtout lists it) */
 extern const cfg_flag_def cfg_flags[];  /* Ends with a NULL name */
 
-descr_line *read_ttl(fc_type fc); /* This returns the title. The return string
-				      must be freed with free_ttl() and not
-				      with free_descr */
-void free_ttl(descr_line *title);
+/* read_ttl and read_ins return NULL-terminated arrays of separately
+   allocated lines: free them with free_line_list(), not free_descr() */
+descr_line *read_ttl(fc_type fc);
+void free_line_list(descr_line *lines);
 
 void read_voc(fc_type fc);
 
 descr_line *read_ins(fc_type fc);
-void free_ins(descr_line *instr);
 rbool open_ins_file(fc_type fc, rbool report_error);
 char *read_ins_line(void); /* Reuses buffer, so return value should be copied
 			  if it needs to be used past the next call to

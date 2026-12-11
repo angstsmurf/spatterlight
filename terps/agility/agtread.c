@@ -809,9 +809,15 @@ static int translate_vnum(int vnum)
 }
 
 
-#define CREC_SIZE (FRS_CMD)
+/* The longest Amiga command, in tokens */
+#define AM_MAX_CMD_TOKENS 100
 
 static long badtokcnt;
+
+/* The size of a DA6 code file, in words */
+#define DA6_WORDS_15 5000
+#define DA6_WORDS_16 10000
+#define DA6_WORDS_ME 20000
 
 static void read_da5(fc_type fc)
 {
@@ -826,12 +832,12 @@ static void read_da5(fc_type fc)
     /* Amiga commands come in two sizes: 30 tokens (128-byte records,
        as Crusade's Compile writes) or 100 (268 bytes, as Oklib's
        Revenge and Humongous Cave have).  The record size tells. */
-    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*100,"command",last_cmd,
-			  NULL);
+    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*AM_MAX_CMD_TOKENS,
+			  "command",last_cmd,NULL);
     MAX_CMD_SIZE=(recsize-2-3*FLD(SL_WORD))/2;
-    if (MAX_CMD_SIZE>100) MAX_CMD_SIZE=100;
+    if (MAX_CMD_SIZE>AM_MAX_CMD_TOKENS) MAX_CMD_SIZE=AM_MAX_CMD_TOKENS;
   } else
-  buffopen(fc,fDA5,CREC_SIZE,"command",last_cmd,NULL);
+  buffopen(fc,fDA5,FRS_CMD,"command",last_cmd,NULL);
 
   if (aver>=AGT15F) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
     else cmd_ptr=NULL;
@@ -907,10 +913,11 @@ static void read_da6(fc_type fc)
   fullname=formal_name(fc,fDA6);
   if (DIAG) rprintf("Reading code file %s (size:%ld)\n",fullname,fsize);
 
-  if (aver==AGT15F && fsize==20000) aver=AGT16;
-  if (aver>=AGTME10) cfile_size=20000;
-  else if (aver==AGT16) cfile_size=10000;
-  else cfile_size=5000;
+  /* The code file holds a fixed number of 16-bit words */
+  if (aver==AGT15F && fsize==2*DA6_WORDS_16) aver=AGT16;
+  if (aver>=AGTME10) cfile_size=DA6_WORDS_ME;
+  else if (aver==AGT16) cfile_size=DA6_WORDS_16;
+  else cfile_size=DA6_WORDS_15;
 
   if (fsize!=2*cfile_size)
     bad_code_file(0,fullname);

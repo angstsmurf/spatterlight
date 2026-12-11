@@ -268,7 +268,7 @@ static void print_title(fc_type fc)
   if (agx_file)
     free_descr(buff);
   else 
-    free_ttl(buff);
+    free_line_list(buff);
 
   print_credits(height,had_title);
 }

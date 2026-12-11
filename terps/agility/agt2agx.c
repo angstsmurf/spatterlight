@@ -126,11 +126,11 @@ static void copy_misc(fc_type fc)
   
   txt=read_ttl(fc);
   write_descr(&title_ptr,txt);
-  free_ttl(txt);
+  free_line_list(txt);
 
   txt=read_ins(fc);
   write_descr(&ins_ptr,txt);
-  free_ins(txt);
+  free_line_list(txt);
 }
 
 

@@ -1045,9 +1045,9 @@ static void agx_read_blocks(index_rec *index, rbool nonstandard)
   dict=read_block(NULL,&index[AGX_BLK_DICTINDEX],FT_DICTPTR);
 
   have_opt=(index[AGX_BLK_OPT].numrec!=0);
-  for(i=0;i<14;i++) opt_data[i]=0;
+  for(i=0;i<OPT_SIZE;i++) opt_data[i]=0;
   if (have_opt) {
-    if (index[AGX_BLK_OPT].numrec>14) index[AGX_BLK_OPT].numrec=14;
+    if (index[AGX_BLK_OPT].numrec>OPT_SIZE) index[AGX_BLK_OPT].numrec=OPT_SIZE;
     read_block(opt_data,&index[AGX_BLK_OPT],FT_BYTE);
   }
 
@@ -1350,7 +1350,7 @@ static void agx_finish_index(void)
   gindex[AGX_BLK_FLAGTABLE].numrec= ( flagtable ? FLAG_NUM+1 : 0 );
 
   /* These may also be zero (?) */
-  gindex[AGX_BLK_OPT].numrec= have_opt ? 14 : 0;
+  gindex[AGX_BLK_OPT].numrec= have_opt ? OPT_SIZE : 0;
   gindex[AGX_BLK_FLAGNOUN].numrec=MAX_FLAG_NOUN;
 
   agx_compute_index(); /* This time it will be complete except for

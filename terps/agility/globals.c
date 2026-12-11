@@ -79,7 +79,7 @@ slist *userprep;
 word flag_noun[MAX_FLAG_NOUN],*globalnoun;
 word pix_name[MAX_PIX];
 filename *pictlist,*pixlist,*fontlist,*songlist;
-uchar opt_data[14];
+uchar opt_data[OPT_SIZE];
 slist *auxsyn;
 slist *preplist;
 uchar *verbflag;
