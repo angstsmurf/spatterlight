@@ -374,18 +374,6 @@ static int pic_visible_depth(int paper)
 
 /* --- The engines ---------------------------------------------------------- */
 
-static int vises_draw(uchar loc, uchar *scr, int *paper)
-{
-    *paper = 0;
-    return vises_render(loc, scr);
-}
-
-static int strumpf_draw(uchar loc, uchar *scr, int *paper)
-{
-    *paper = 0;
-    return strumpf_render(loc, scr);
-}
-
 /* An engine draws location `loc`'s picture into `scr`, a ZX_SCREEN_SIZE
  * display file, and sets *paper to the paper the picture starts on;
  * render() returns 0 if the location has no picture. The picture fills
@@ -398,8 +386,8 @@ static const struct picture_engine {
     int height;
     int framed;
 } engines[] = {
-    { vises_detect, vises_draw, VISES_PIC_H, 0 },
-    { strumpf_detect, strumpf_draw, STRUMPF_PIC_H, 1 },
+    { vises_detect, vises_render, VISES_PIC_H, 0 },
+    { strumpf_detect, strumpf_render, STRUMPF_PIC_H, 1 },
     { NULL, ill_render_location, 0, 0 },
 };
 

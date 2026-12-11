@@ -8,8 +8,9 @@
 #define VISES_PIC_H 96	/* the pictures fill the top 12 character rows */
 
 int vises_detect(void);			/* the game has the engine */
-int vises_render(int pic, uchar *scr);	/* draw picture `pic` into a 6912-byte
-					   Spectrum screen; 0 if there is none */
+/* Draw picture `pic` into `scr`, a ZX_SCREEN_SIZE Spectrum screen, on
+ * paper 0 (*paper); 0 if there is none. */
+int vises_render(uchar pic, uchar *scr, int *paper);
 void vises_reset(void);			/* forget the engine's state */
 
 #endif

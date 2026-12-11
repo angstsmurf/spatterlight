@@ -10,7 +10,8 @@
 #define STRUMPF_PIC_H 96	/* the frame and picture fill the top 12 rows */
 
 int strumpf_detect(void);	/* the game draws its pictures this way */
-int strumpf_render(uchar loc, uchar *scr);	/* into a 6912-byte Spectrum
-						   screen; 0 if not a picture */
+/* Draw location `loc`'s picture into `scr`, a ZX_SCREEN_SIZE Spectrum
+ * screen, on paper 0 (*paper); 0 if not a picture. */
+int strumpf_render(uchar loc, uchar *scr, int *paper);
 
 #endif /* UNQUILL_STRUMPF_H */

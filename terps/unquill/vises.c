@@ -841,12 +841,13 @@ int vises_detect(void)
 	&& !memcmp(&zxmemory[V_DISPATCH], sig, sizeof sig);
 }
 
-int vises_render(int pic, uchar *scr)
+int vises_render(uchar pic, uchar *scr, int *paper)
 {
+    *paper = 0;
     load_memory();
     if (vstate_valid)
 	memcpy(&vm[0xFFBE], vstate, sizeof vstate);
-    if (pic < 0 || pic >= record_count())
+    if (pic >= record_count())
 	return 0;
 
     /* 0xF7B2: the outer call's set-up. */
@@ -860,7 +861,7 @@ int vises_render(int pic, uchar *scr)
     wr(VATTR, 0x2C);
     wrw(SYSIY, 0x5C3A);
     wr(NESTED, 0);
-    wr(PICNUM, (uchar)pic);
+    wr(PICNUM, pic);
     flagsp = VFLAGS;
 
     draw_record();

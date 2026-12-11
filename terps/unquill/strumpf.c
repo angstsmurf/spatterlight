@@ -105,13 +105,14 @@ static void strumpf_frame(uchar *scr)
 
 /* Draw location `loc`'s picture and its frame into `scr`, a ZX_SCREEN_SIZE
  * display file, the rest of which is cleared. A location with no picture
- * shows an empty black box, as the game leaves it. Returns 0 if the game
- * doesn't draw pictures this way. */
-int strumpf_render(uchar loc, uchar *scr)
+ * shows an empty black box, as the game leaves it. *paper is 0, black.
+ * Returns 0 if the game doesn't draw pictures this way. */
+int strumpf_render(uchar loc, uchar *scr, int *paper)
 {
     ushort table = strumpf_table(), p;
     int y, x, n, row, col;
 
+    *paper = 0;
     if (!table || loc >= nloc)
 	return 0;
     memset(scr, 0, ZX_SCREEN_SIZE);
