@@ -177,7 +177,7 @@ static int search_raw(const uchar *flat, size_t len, uchar *img,
  * Wolfman's go from 0x0E10, the runner starting at 0x0E48; Dracula's parts
  * from 0x0708 and 0x055E. Such a run of records is kept apart, and when it
  * ends it is tried at each address that puts a database at CPC_DB. */
-struct tape
+struct cpc_tape_state
 {
     uchar *img, *run;
     unsigned run_len;
@@ -192,14 +192,14 @@ struct tape
     int rec_binary, rec_last, have_header;
 };
 
-static void tape_found(struct tape *t)
+static void tape_found(struct cpc_tape_state *t)
 {
     t->count++;
     if (t->found(t->ctx, t->img))
 	t->stop = 1;
 }
 
-static void tape_try_run(struct tape *t)
+static void tape_try_run(struct cpc_tape_state *t)
 {
     unsigned at, len;
 
@@ -242,7 +242,7 @@ static size_t bytes_from_bit(uchar *out, const uchar *data, size_t bit,
  * of Prison Blues: 1667 and 1825 T) holds that zero bit as its first data
  * bit: drop the ones before it and it, into t->fix. Returns 0 if nothing is
  * left. */
-static int tape_sync_fix(struct tape *t, const struct tzx_block *b,
+static int tape_sync_fix(struct cpc_tape_state *t, const struct tzx_block *b,
 			 const uchar **data, size_t *dlen)
 {
     size_t bit = 0, nbits = b->dlen * 8;
@@ -262,7 +262,7 @@ static int tape_sync_fix(struct tape *t, const struct tzx_block *b,
 
 /* Keep a data block's 256-byte segments, and the block whole, for the
  * loaders of their own that search_raw() looks through. */
-static void tape_keep(struct tape *t, const uchar *data, size_t dlen)
+static void tape_keep(struct cpc_tape_state *t, const uchar *data, size_t dlen)
 {
     size_t i;
 
@@ -277,7 +277,8 @@ static void tape_keep(struct tape *t, const uchar *data, size_t dlen)
  * turbo block: the header's 256 bytes and CRC, then the pilot ones, the
  * zero bit and the data's sync byte 0x16, at any bit. That data block is
  * put in t->tail and its length returned; otherwise 0. */
-static size_t tape_header(struct tape *t, const uchar *data, size_t dlen)
+static size_t tape_header(struct cpc_tape_state *t,
+			  const uchar *data, size_t dlen)
 {
     const uchar *h = data + 1;
     size_t bit = 259 * 8, nbits = dlen * 8, ones = 0, n;
@@ -311,7 +312,8 @@ static size_t tape_header(struct tape *t, const uchar *data, size_t dlen)
 
 /* A record's data block (sync 0x16), after its header: put in the image,
  * which is tried after a file's last record. */
-static void tape_record(struct tape *t, const uchar *data, size_t dlen)
+static void tape_record(struct cpc_tape_state *t,
+			const uchar *data, size_t dlen)
 {
     size_t i;
 
@@ -326,7 +328,8 @@ static void tape_record(struct tape *t, const uchar *data, size_t dlen)
 }
 
 /* One data block, from its sync byte. */
-static void tape_block(struct tape *t, const uchar *data, size_t dlen)
+static void tape_block(struct cpc_tape_state *t,
+		       const uchar *data, size_t dlen)
 {
     size_t i, n;
 
@@ -355,7 +358,7 @@ static void tape_block(struct tape *t, const uchar *data, size_t dlen)
 int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 {
     size_t pos = 10;
-    struct tape t;
+    struct cpc_tape_state t;
     struct tzx_block b;
 
     if (end < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)

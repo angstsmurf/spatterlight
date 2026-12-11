@@ -986,7 +986,7 @@ static int screen_sized(size_t len)
 
 /* What zx_tape_image() knows as it reads a tape. Programs (BASIC loaders)
  * are numbered from 1, as zx_tape_walk counts them. */
-struct tape
+struct zx_tape_state
 {
     uchar *img;			/* the 64K Spectrum memory assembled */
     uchar *owner;		/* which program loaded each byte, from 1 */
@@ -1026,7 +1026,7 @@ struct tape
 
 /* A PROGRAM header: a new loader. Returns 0 if it starts the part after
  * the wanted one, where the reading stops. */
-static int tape_program(struct tape *t, int prog)
+static int tape_program(struct zx_tape_state *t, int prog)
 {
     t->curpart = prog < 255 ? prog : 255;
     if (t->stop && t->curpart == t->stop)
@@ -1042,7 +1042,7 @@ static int tape_program(struct tape *t, int prog)
 }
 
 /* The BASIC loader itself: what it LOADs, POKEs and reads by machine code. */
-static void tape_loader(struct tape *t, const uchar *p, size_t len,
+static void tape_loader(struct zx_tape_state *t, const uchar *p, size_t len,
 			size_t vars)
 {
     t->loads = zx_basic_code_loads(p, len, vars, t->want, &t->nwant);
@@ -1055,7 +1055,7 @@ static void tape_loader(struct tape *t, const uchar *p, size_t len,
 
 /* The CODE block `payload` as the loader leaves it: inverted, if it is
  * the block the loader inverts. The copy lives as long as `t`. */
-static const uchar *tape_unflip(struct tape *t, const uchar *payload,
+static const uchar *tape_unflip(struct zx_tape_state *t, const uchar *payload,
 				size_t paylen, ushort addr)
 {
     uchar *copy;
@@ -1071,14 +1071,15 @@ static const uchar *tape_unflip(struct tape *t, const uchar *payload,
 }
 
 /* Put `n` bytes at `addr` in the image, as the current program's. */
-static void tape_put(struct tape *t, ushort addr, const uchar *p, size_t n)
+static void tape_put(struct zx_tape_state *t, ushort addr, const uchar *p,
+		     size_t n)
 {
     memcpy(t->img + addr, p, n);
     memset(t->owner + addr, t->curpart, n);
 }
 
 /* A standard CODE block, whose header says `addr`. */
-static void tape_code_block(struct tape *t, const uchar *payload,
+static void tape_code_block(struct zx_tape_state *t, const uchar *payload,
 			    size_t paylen, ushort addr)
 {
     size_t n = paylen, sigoff, k;
@@ -1159,7 +1160,7 @@ static void tape_code_block(struct tape *t, const uchar *payload,
 }
 
 /* A data block, after a header of type `type` (-1 if none) with `addr`. */
-static void tape_data(struct tape *t, const struct zx_tape_walk *w)
+static void tape_data(struct zx_tape_state *t, const struct zx_tape_walk *w)
 {
     const uchar *payload = w->payload;
     size_t paylen = w->paylen;
@@ -1201,7 +1202,7 @@ static void tape_data(struct tape *t, const struct zx_tape_walk *w)
 
 /* Make t->img the game, once the tape is read. Returns 0 if no database is
  * found in it. */
-static int tape_image(struct tape *t)
+static int tape_image(struct zx_tape_state *t)
 {
     int i;
 
@@ -1239,7 +1240,7 @@ static int tape_image(struct tape *t)
 /* Set CHARS in the image of a tape read as its loaders would: the POKEs of
  * the programs from the wanted part's first up to `charsby`, the one that
  * loaded the database, then failing a font there, a short block's code. */
-static void tape_set_chars(struct tape *t, int charsby)
+static void tape_set_chars(struct zx_tape_state *t, int charsby)
 {
     int p = t->part > 1 ? t->partprog[t->part - 2] + 1 : 1;
 
@@ -1286,7 +1287,7 @@ static void tape_set_chars(struct tape *t, int charsby)
 int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 		  uchar *img, struct zx_tape_game *game)
 {
-    struct tape *t = calloc(1, sizeof *t);
+    struct zx_tape_state *t = calloc(1, sizeof *t);
     struct zx_tape_walk w;
     int kind, found = -1;
     int charsby = 1;		/* the program that loaded the database */
