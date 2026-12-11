@@ -1021,130 +1021,135 @@ static void fix_answer(char *s)
 }
 
 
-static char linebuffer[81];
-static int bhold;
-static int linenum;
-static rbool unexpected_eof;
+/* The DA1 line reader: the file, its last line, and whether that line is
+   held back to be read again (by isbool and isnum, which only look). */
+static struct {
+  genfile fd;
+  char line[81];
+  int hold;
+  int linenum;
+  rbool unexpected_eof;
+} da1;
 
-static void read_line(genfile fd,char *typestr)
-/* Read a line into buffer, unless bhold=1 in which case we want
+static void read_line(char *typestr)
+/* Read a line into buffer, unless da1.hold is set, in which case we want
    to use the last line read */
 {
-  if (bhold==0)
+  if (da1.hold==0)
     { 
-      readln(fd,linebuffer,80);
-      if (linebuffer[0]==0 && texteof(fd)) {
-	unexpected_eof=1;
-	strcpy(linebuffer,">End Of File<");} 
-      else chop_newline(linebuffer);
-      linenum++;
+      readln(da1.fd,da1.line,80);
+      if (da1.line[0]==0 && texteof(da1.fd)) {
+	da1.unexpected_eof=1;
+	strcpy(da1.line,">End Of File<");} 
+      else chop_newline(da1.line);
+      da1.linenum++;
     }
   if (debug_da1 && typestr!=NULL) 
     {
-      rprintf("%s %4d:%s",typestr,linenum,linebuffer);
-      if (bhold) rprintf("     *");
+      rprintf("%s %4d:%s",typestr,da1.linenum,da1.line);
+      if (da1.hold) rprintf("     *");
       writeln("");
     }
-  bhold=0;
+  da1.hold=0;
 }
 
 
 static void report(char *s)
 {
-  if (DIAG) rprintf("REPORT:%s at %d\n",s,linenum);
+  if (DIAG) rprintf("REPORT:%s at %d\n",s,da1.linenum);
 }
 
-static int isbool(genfile fd)
+static int isbool(void)
 {
-  read_line(fd,NULL);
-  bhold=1;
-  return (strncasecmp(linebuffer,"TRUE",4)==0 ||
-	  strncasecmp(linebuffer,"FALSE",5)==0);
+  read_line(NULL);
+  da1.hold=1;
+  return (strncasecmp(da1.line,"TRUE",4)==0 ||
+	  strncasecmp(da1.line,"FALSE",5)==0);
 }
 
-static int isnum(genfile fd)
+static int isnum(void)
 {
   char *errstr;
 
-  read_line(fd,NULL);
-  bhold=1;
-  strtol(linebuffer,&errstr,10);
+  read_line(NULL);
+  da1.hold=1;
+  strtol(da1.line,&errstr,10);
   while (*errstr=='\n' || *errstr=='\r') errstr++;
   if (debug_da1)
-    rprintf("NUMCHK: %s==>%c\n",linebuffer,*errstr);
+    rprintf("NUMCHK: %s==>%c\n",da1.line,*errstr);
   return (*errstr=='\0');
 }
 
-static rbool readrbool(genfile fd)
+static rbool readrbool(void)
 {
-  read_line(fd,"BOOL");
-  return (strncasecmp(linebuffer,"TRUE",4)==0);
+  read_line("BOOL");
+  return (strncasecmp(da1.line,"TRUE",4)==0);
 }
 
 
-static long readnum(genfile fd)
+static long readnum(void)
 {
-  read_line(fd,"NUM ");
-  return strtol(linebuffer,NULL,10);
+  read_line("NUM ");
+  return strtol(da1.line,NULL,10);
 }
 
 
-static void readptr(genfile fd,descr_ptr *desc)
+static void readptr(descr_ptr *desc)
 {
-  read_line(fd,"PTR ");
-  desc->start=strtol(linebuffer,NULL,10);
-  read_line(fd,"LEN");
-  desc->size=strtol(linebuffer,NULL,10);
+  read_line("PTR ");
+  desc->start=strtol(da1.line,NULL,10);
+  read_line("LEN");
+  desc->size=strtol(da1.line,NULL,10);
 }
 
 
-static void readjunk(genfile fd)
+static void readjunk(void)
 {
-  read_line(fd,"JUNK");
+  read_line("JUNK");
 }
 
-static void readtext(genfile fd,tline s)
+static void readtext(tline s)
 {
-  read_line(fd,"TEXT");
-  strncpy((char*)s,linebuffer,80);
+  read_line("TEXT");
+  strncpy((char*)s,da1.line,80);
   s[80]=0;
 }
 
-static long readfname(genfile fd)
+static long readfname(void)
 {
-  read_line(fd,"FILE");
-  return new_str(linebuffer,0,0);
+  read_line("FILE");
+  return new_str(da1.line,0,0);
   /* Copy filename string to static string space and return index */
 }
 
-static word readdict(genfile fd)
+static word readdict(void)
 {
-  read_line(fd,"DICT");
-  return add_dict(linebuffer);
+  read_line("DICT");
+  return add_dict(da1.line);
 }
 
 
-static slist readslist(genfile fd)  /* Read in synonym list line */
+static slist readslist(void)  /* Read in synonym list line */
 {
   slist start_ptr;
-  char nbuff[sizeof(linebuffer)]; /* add_dict() keeps 48 characters */
+  char nbuff[sizeof(da1.line)]; /* add_dict() keeps 48 characters */
   int j,k;
 
   start_ptr=synptr;
-  read_line(fd,"SYN ");
+  read_line("SYN ");
 /* Need to see if it is none or * terminated.  */
-  for(j=0;linebuffer[j]!=0 && linebuffer[j]!='*';j++);
-  linebuffer[j]=0;
+  for(j=0;da1.line[j]!=0 && da1.line[j]!='*';j++);
+  da1.line[j]=0;
   k=0;
-  for(j=0;linebuffer[j]!=0;j++) 
-    if (rspace(linebuffer[j]) && k>0) 
+  for(j=0;da1.line[j]!=0;j++) 
+    if (rspace(da1.line[j]) && k>0) 
       {
 	nbuff[k]=0;
 	addsyn(add_dict(nbuff));
 	k=0;
       }
-    else if (!rspace(linebuffer[j]))
-      nbuff[k++]=linebuffer[j];
+    else if (!rspace(da1.line[j]))
+      nbuff[k++]=da1.line[j];
   if (k>0) {
     nbuff[k]=0;
     addsyn(add_dict(nbuff));
@@ -1366,106 +1371,107 @@ static void deduce_sizes(fc_type fc, rbool diag)
 #define DA1_READ_OK 0      /* The file read as the current aver */
 #define DA1_IS_DUTCH (-1)  /* Same aver again, now with dutch_agt set */
 
-static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
-/* Returns new aver value to try, DA1_IS_DUTCH, or DA1_READ_OK. */
-/* diag determines if noun inside info will be read */
-/* VER values: 1=Small
-               2=Large
-	       3=Master's Edition
-	       4="Soggy Large", with a larger last_room
-*/
-/* AVER values: see agility.h for the current values */
-/* NOTE:  This routine is allowed to set *ver*, but is not allowed to 
-   change *aver*; should it be neccessary to change *aver*, then the routine
-   should return the new *aver* value.  
-  (The only exception to this is in the very beginning-- and that may get
-     changed) 
-  [This is done to allow the user to force a version number]
-*/ 
-{
-  int i;
+/* The DA1 reader is in sections, read in turn.  Each returns 0 to go on
+   to the next, or else what try_read_da1 returns: an aver to try instead,
+   or DA1_IS_DUTCH. */
 
+/* Game settings, counts of rooms, nouns, creatures and metacommands, and
+   the introduction.  Tells Master's Edition and AGT 1.0 files apart. */
+static int da1_read_header(void)
+{
   MAX_CMD_SIZE=30;
   maxpict=maxpix=maxfont=maxsong=0;
-  linenum=0;bhold=0;
+  da1.linenum=0;da1.hold=0;
   game_sig=0;
-  unexpected_eof=0;
+  da1.unexpected_eof=0;
 
-  if (aver==0 && isbool(fda1)) aver=AGTMAST;
+  if (aver==0 && isbool()) aver=AGTMAST;
  /* From this point on can assume ME detected */
 
   freeze_mode=0;  /* The default values */
   if (aver>=AGTME10) {  /* 2 rbool */
-    debug_mode=readrbool(fda1); /* DEBUG */ 
+    debug_mode=readrbool(); /* DEBUG */ 
     if (aver>=AGTME15) {
-      if (!isbool(fda1)) aver=AGTME10;
-      else freeze_mode=readrbool(fda1); } /* FREEZE */ 
+      if (!isbool()) aver=AGTME10;
+      else freeze_mode=readrbool(); } /* FREEZE */ 
     ver=3;
   }
 
-  start_room=readnum(fda1);  
-  treas_room=readnum(fda1);
-  if (aver!=AGT10) resurrect_room=readnum(fda1);
+  start_room=readnum();  
+  treas_room=readnum();
+  if (aver!=AGT10) resurrect_room=readnum();
     else resurrect_room=start_room; 
   if (aver>=AGTME10) {  /* 4 int */ 
-    score_mode=readnum(fda1);  /* Score option */
-    statusmode=readnum(fda1);  /* Status option */
-    start_time=readnum(fda1); /* Starting time */
-    delta_time=readnum(fda1); /* Delta_time */
+    score_mode=readnum();  /* Score option */
+    statusmode=readnum();  /* Status option */
+    start_time=readnum(); /* Starting time */
+    delta_time=readnum(); /* Delta_time */
   } else
     {
       statusmode=STATUS_SCORE_MOVES; score_mode=0;
       start_time=delta_time=0;
     }
-  max_lives=readnum(fda1);
-  if (aver!=AGT10) max_score=readnum(fda1);
+  max_lives=readnum();
+  if (aver!=AGT10) max_score=readnum();
     else max_score=0;
-  maxroom=readnum(fda1);
-  maxnoun=readnum(fda1);
-  maxcreat=readnum(fda1);
-  if (aver>=AGTME10) numglobal=readnum(fda1);/* # of global nouns? */
+  maxroom=readnum();
+  maxnoun=readnum();
+  maxcreat=readnum();
+  if (aver>=AGTME10) numglobal=readnum();/* # of global nouns? */
     else numglobal=0;
-  last_cmd=readnum(fda1);
-  readjunk(fda1);  /* Number of items being carried */
-  readjunk(fda1);  /* Number of items being worn */
-  if (isbool(fda1)) return AGT10; /* AGT v1.0 */
+  last_cmd=readnum();
+  readjunk();  /* Number of items being carried */
+  readjunk();  /* Number of items being worn */
+  if (isbool()) return AGT10; /* AGT v1.0 */
        /* From this point on, can assume AGT v1.0 is detected. */
-  readptr(fda1,&intro_ptr);
+  readptr(&intro_ptr);
+  return 0;
+}
 
-  deduce_sizes(fc,diag);
+/* Flag nouns, and in the Master's Edition global nouns. */
+static void da1_read_flag_nouns(void)
+{
+  int i;
 
   if (aver>=AGTME10)  {     
        
-    (void)readdict(fda1);  /* ?!?! Not sure what this is */  
+    (void)readdict();  /* ?!?! Not sure what this is */  
 
     report("Reading global and flag nouns");
 
     for(i=0;i<MAX_FLAG_NOUN;i++) 
-      flag_noun[i]=readdict(fda1);  /* Read in flag nouns; may be NONE */  
+      flag_noun[i]=readdict();  /* Read in flag nouns; may be NONE */  
     for(;i<32;i++)
-      readjunk(fda1);
+      readjunk();
     
     for(i=0;i<numglobal;i++)
-      globalnoun[i]=readdict(fda1);  /* Global nouns */
+      globalnoun[i]=readdict();  /* Global nouns */
   } else if (aver>=AGT15) {
 
-    (void)readdict(fda1);
+    (void)readdict();
 
     report("Reading flag nouns");
     for(i=0;i<MAX_FLAG_NOUN;i++)
-      flag_noun[i]=readdict(fda1);
+      flag_noun[i]=readdict();
   } else
     for(i=0;i<MAX_FLAG_NOUN;i++)
       flag_noun[i]=0;
+}
+
+/* Questions and answers: their text before the Master's Edition 1.5,
+   description pointers from it on. */
+static void da1_read_questions(void)
+{
+  int i;
 
   report("Reading questions and junk");
   
   if (aver<AGTME15 && aver!=AGT10) {
     for(i=0;i<MaxQuestion;i++)
       {
-	readtext(fda1,question[i]); /* Question[i]== question #(i+1) */
+	readtext(question[i]); /* Question[i]== question #(i+1) */
 	chop_newline(question[i]);
-	readtext(fda1,answer[i]);
+	readtext(answer[i]);
 	fix_answer(answer[i]);
       }
   } else if (aver>=AGTME15) {
@@ -1474,24 +1480,31 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
        answers, which means that there are 100 questions here. */
     for(i=0;i<MaxQuestion;i++) 
       {
-	readptr(fda1,&quest_ptr[i]);
-	readptr(fda1,&ans_ptr[i]);
+	readptr(&quest_ptr[i]);
+	readptr(&ans_ptr[i]);
       }
   }
+}
 
-  if (!isbool(fda1)) {  /* Something is wrong... */
+/* Whether there are metacommands; the line must be a boolean, or the
+   file is some other version. */
+static int da1_read_have_meta(void)
+{
+  int i;
+
+  if (!isbool()) {  /* Something is wrong... */
     if (aver==AGTMAST)
       return AGTME10;
     else if (aver!=AGTCOS && aver!=AGT15 && aver!=AGT15F) return AGTCOS;
     else return AGT15;
   }
   report("Reading have_meta");
-  have_meta=readrbool(fda1);
+  have_meta=readrbool();
 
   if (have_meta) {
     for(i=0;i<=last_obj;i++) {  /* i.e. iterate over all objects */
-      readjunk(fda1);
-      readjunk(fda1);
+      readjunk();
+      readjunk();
     }
   } 
 
@@ -1499,6 +1512,14 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
      even if there are no metacommands. The only way to determine
      if there are really metacommands is to check last_cmd */  
   if (aver>=AGTME10 && last_cmd==0) have_meta=0;
+  return 0;
+}
+
+/* Verb synonyms.  An early file with something other than a number
+   after them is Dutch, and is read again from the start. */
+static int da1_read_synonyms(void)
+{
+  int i;
 
   report("Reading synonyms");
 
@@ -1507,12 +1528,12 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
   addsyn(-1); /* Put an end-of-list marker in place */
 
   for(i=0;i<VERB_VIEW;i++)
-    synlist[i]=readslist(fda1);   /* May read <none> */
+    synlist[i]=readslist();   /* May read <none> */
 
   if (aver>=AGTME10) { /* Unknown verbs */
-    synlist[VERB_VIEW]=readslist(fda1);
+    synlist[VERB_VIEW]=readslist();
     synlist[VERB_AFTER]=synlist[VERB_THROW];
-    synlist[VERB_THROW]=readslist(fda1);
+    synlist[VERB_THROW]=readslist();
   }
 
   if (aver==AGT183) {
@@ -1532,8 +1553,8 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
        and 57 in DA5 (which therefore numbers DUMMY_VERB1 58, not 56),
        and two fewer dummy verbs.  What the two are is unknown: every
        Amiga game seen leaves their synonym lines "none". */
-    readjunk(fda1);
-    readjunk(fda1);
+    readjunk();
+    readjunk();
   }
 
   report("Starting dummy verbs"); 
@@ -1541,39 +1562,47 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     /* 48 dummy verbs, listed in pairs (DUMMY_VERBi+1, DUMMY_VERBi+25);
        DUMMY_VERB49 and 50 keep the empty list. */
     for(i=0;i<AM_AGT_DUMMY_VERBS/2;i++) {
-      synlist[i+BASE_VERB]=readslist(fda1);
-      synlist[i+BASE_VERB+AM_AGT_DUMMY_VERBS/2]=readslist(fda1);
+      synlist[i+BASE_VERB]=readslist();
+      synlist[i+BASE_VERB+AM_AGT_DUMMY_VERBS/2]=readslist();
     }
   } else
   for(i=0;i<AGT_DUMMY_VERBS/2;i++) {
     if (i!=0 || aver<AGTME10) 
-      synlist[i+BASE_VERB]=readslist(fda1);
-    synlist[i+BASE_VERB+AGT_DUMMY_VERBS/2]=readslist(fda1);
+      synlist[i+BASE_VERB]=readslist();
+    synlist[i+BASE_VERB+AGT_DUMMY_VERBS/2]=readslist();
     }
   if (aver>=AGTME10) {
-    synlist[BASE_VERB]=readslist(fda1);
+    synlist[BASE_VERB]=readslist();
     for(i=0;i<AGT_SUBROUTINES;i++)
-      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist(fda1);
+      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist();
   }
   /* The Dutch runtime has extra verbs here, where the description pointers
      (all numbers) would otherwise start.  Start over if we find them. */
   if (dutch_agt)
     for(i=0;i<DUTCH_EXTRA_VERBS;i++)
-      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist(fda1);
+      synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist();
   else if (aver<AGT15) {
-    read_line(fda1,NULL);
-    bhold=1;
-    if (!unexpected_eof && linebuffer[0]!='-' 
-	&& !(linebuffer[0]>='0' && linebuffer[0]<='9')) {
+    read_line(NULL);
+    da1.hold=1;
+    if (!da1.unexpected_eof && da1.line[0]!='-' 
+	&& !(da1.line[0]>='0' && da1.line[0]<='9')) {
       dutch_agt=1;
       return DA1_IS_DUTCH;
     }
   }
+  return 0;
+}
+
+/* Description pointers: error messages, messages, rooms, nouns and
+   creatures.  Where they run out tells the early versions apart. */
+static int da1_read_descptrs(void)
+{
+  int i;
 
   report("Reading DESC ptrs"); 
   if (aver>=AGT15)
     for(i=0;i<NUM_ERR;i++) 
-      readptr(fda1,&err_ptr[i]); /* Read in "standard" error messages. */
+      readptr(&err_ptr[i]); /* Read in "standard" error messages. */
   else /* Otherwise need to initialize them to nothing */
     for(i=0;i<NUM_ERR;i++)
       { err_ptr[i].start=0;err_ptr[i].size=-1;}
@@ -1581,51 +1610,59 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
   report("Reading messages");
   if (DIAG) rprintf("  MSGS:1..%ld [%ld]\n",last_message,last_message);
   for(i=0;i<last_message;i++)  
-    readptr(fda1,&msg_ptr[i]);
+    readptr(&msg_ptr[i]);
 
   report("Reading room descs");
   for(i=0;i<=maxroom-first_room;i++) {
-    readptr(fda1,&room_ptr[i]);
-    readptr(fda1,&help_ptr[i]);
-    readptr(fda1,&special_ptr[i]);
+    readptr(&room_ptr[i]);
+    readptr(&help_ptr[i]);
+    readptr(&special_ptr[i]);
   }
 
   report("Reading noun descs");
   for(i=0;i<=maxnoun-first_noun;i++) {
-    readptr(fda1,&noun_ptr[i]);
-    readptr(fda1,&push_ptr[i]);
-    readptr(fda1,&pull_ptr[i]);
-    readptr(fda1,&text_ptr[i]);
-    readptr(fda1,&turn_ptr[i]);
-    readptr(fda1,&play_ptr[i]);
+    readptr(&noun_ptr[i]);
+    readptr(&push_ptr[i]);
+    readptr(&pull_ptr[i]);
+    readptr(&text_ptr[i]);
+    readptr(&turn_ptr[i]);
+    readptr(&play_ptr[i]);
     }
 
   report("Reading creatures");
   if (maxcreat>=first_creat) {
     for(i=0;i<=maxcreat-first_creat;i++) {
-      readptr(fda1,&creat_ptr[i]);
+      readptr(&creat_ptr[i]);
       if (aver!=0 && aver<=AGTCLASS) {
 	ask_ptr[i].start=talk_ptr[i].start=0;
 	ask_ptr[i].size=talk_ptr[i].size=-1;
       }
       else{
-	readptr(fda1,&talk_ptr[i]);
-	readptr(fda1,&ask_ptr[i]);
+	readptr(&talk_ptr[i]);
+	readptr(&ask_ptr[i]);
 	if (aver==0 && (talk_ptr[i].size==0 || ask_ptr[i].size==0 ||
-			unexpected_eof)) return AGT135;
+			da1.unexpected_eof)) return AGT135;
       }
     }
   }
-  if (aver==AGT135 && unexpected_eof) return AGT12;
+  if (aver==AGT135 && da1.unexpected_eof) return AGT12;
+  return 0;
+}
+
+/* The Master's Edition's picture, PIX, sound and font files, and its
+   user strings. */
+static int da1_read_media(void)
+{
+  int i;
 
   if (aver>=AGTME10)
     {
-      if (aver>=AGTME155 && !isnum(fda1)) return AGTME15;
+      if (aver>=AGTME155 && !isnum()) return AGTME15;
 
-      maxpict=rangefix(readnum(fda1)); /* Number of pictures */
-      maxpix=rangefix(readnum(fda1)); /* Numper of PIXs */
-      maxsong=rangefix(readnum(fda1)); /* Number of sounds */
-      maxfont=rangefix(readnum(fda1)); /* Number of fonts. */
+      maxpict=rangefix(readnum()); /* Number of pictures */
+      maxpix=rangefix(readnum()); /* Numper of PIXs */
+      maxsong=rangefix(readnum()); /* Number of sounds */
+      maxfont=rangefix(readnum()); /* Number of fonts. */
 
       if (maxpix>MAX_PIX) {
 	rprintf("Invalid MAXPIX value?!?\n");
@@ -1638,39 +1675,77 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
       t_fontlist=rmalloc(sizeof(long)*maxfont);
 
       for(i=0;i<maxpict;i++) 
-	t_pictlist[i]=readfname(fda1); /* picture file names */
+	t_pictlist[i]=readfname(); /* picture file names */
       for(i=0;i<maxpix;i++) 
-	pix_name[i]=readdict(fda1); /* PIX names */
+	pix_name[i]=readdict(); /* PIX names */
       for(i=0;i<maxpix;i++) 
-	t_pixlist[i]=readfname(fda1); /* PIX filenames */
+	t_pixlist[i]=readfname(); /* PIX filenames */
       for(i=0;i<maxsong;i++) 
-	t_songlist[i]=readfname(fda1); /* Sound filenames */
+	t_songlist[i]=readfname(); /* Sound filenames */
       for(i=0;i<maxfont;i++) 
-	t_fontlist[i]=readfname(fda1); /* Font filenames */
+	t_fontlist[i]=readfname(); /* Font filenames */
 
       for(i=0;i<MAX_USTR;i++) 
-	readtext(fda1,userstr[i]); /* This is just a guess-- should be 
+	readtext(userstr[i]); /* This is just a guess-- should be 
 				 tested. */
     } else {
       for(i=0;i<MAX_PIX;i++) pix_name[i]=0;
       maxpict=maxpix=maxsong=maxfont=0;
     }
-  if ((aver==AGT135 || aver==0) && isnum(fda1)) return AGT183;
+  return 0;
+}
+
+/* AGT 1.83's status line and clock settings, after the pointers. */
+static int da1_read_183_trailer(void)
+{
+  if ((aver==AGT135 || aver==0) && isnum()) return AGT183;
   if (aver==AGT183) {
     long tval;
-    tval=readnum(fda1);  /* Needs to be translated */
+    tval=readnum();  /* Needs to be translated */
     if (tval>=1 && tval<=4)
       statusmode=agt18_statmode[tval-1];
     else statusmode=STATUS_SCORE_MOVES;
-    tval=readnum(fda1);       /* Hours */
-    start_time=readnum(fda1); /* Minutes */
+    tval=readnum();       /* Hours */
+    start_time=readnum(); /* Minutes */
     tval+=start_time/60; start_time=(start_time%60)+100*tval;
-    if (readrbool(fda1) && start_time<1200) 
+    if (readrbool() && start_time<1200) 
       start_time+=1200;
-    milltime_mode=readrbool(fda1); /* Military time */
-    delta_time=readnum(fda1);
+    milltime_mode=readrbool(); /* Military time */
+    delta_time=readnum();
   }
-  if (DIAG) rprintf("Read in  %d lines\n",linenum);
+  return 0;
+}
+
+static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
+/* Returns new aver value to try, DA1_IS_DUTCH, or DA1_READ_OK. */
+/* diag determines if noun inside info will be read */
+/* VER values: 1=Small
+               2=Large
+	       3=Master's Edition
+	       4="Soggy Large", with a larger last_room
+*/
+/* AVER values: see agility.h for the current values */
+/* NOTE:  This routine is allowed to set *ver*, but is not allowed to 
+   change *aver*; should it be neccessary to change *aver*, then the routine
+   should return the new *aver* value.  
+  (The only exception to this is in the very beginning-- and that may get
+     changed) 
+  [This is done to allow the user to force a version number]
+*/ 
+{
+  int result;
+
+  da1.fd=fda1;
+  if ((result=da1_read_header())!=0) return result;
+  deduce_sizes(fc,diag);
+  da1_read_flag_nouns();
+  da1_read_questions();
+  if ((result=da1_read_have_meta())!=0) return result;
+  if ((result=da1_read_synonyms())!=0) return result;
+  if ((result=da1_read_descptrs())!=0) return result;
+  if ((result=da1_read_media())!=0) return result;
+  if ((result=da1_read_183_trailer())!=0) return result;
+  if (DIAG) rprintf("Read in  %d lines\n",da1.linenum);
   return DA1_READ_OK;
 }
 
