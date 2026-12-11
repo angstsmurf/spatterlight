@@ -17,6 +17,7 @@
 #include <string.h>
 #include "defs.h"
 #include "m68k.h"
+#include "ms_bytes.h"
 
 /* The longest block of strings read in one piece */
 #define MAX_STRING_SIZE	 0xFF00
@@ -89,12 +90,33 @@ extern struct emu_cpu emu_cpu;
 extern struct emu_game emu_game;
 extern struct emu_room emu_room;
 
-type32 read_l(type8 *ptr);
-type32 read_l2(type8 *ptr);
-type16 read_w2(type8 *ptr);
-type16 read_w(type8 *ptr);
-void write_l(type8 *ptr, type32 val);
-void write_w(type8 *ptr, type16 val);
+/* The game's numbers are big-endian; the graphics and hints files'
+   little-endian. */
+static inline type32 read_l(const type8 *ptr)
+{
+	return be32(ptr);
+}
+
+static inline type16 read_w(const type8 *ptr)
+{
+	return (type16)be16(ptr);
+}
+
+static inline type16 read_w2(const type8 *ptr)
+{
+	return (type16)le16(ptr);
+}
+
+static inline void write_l(type8 *ptr, type32 val)
+{
+	put_be32(ptr, val);
+}
+
+static inline void write_w(type8 *ptr, type16 val)
+{
+	put_be16(ptr, val);
+}
+
 type32 rand_emu(void);
 void reset_cpu(void);
 /* The registers as read_reg() and write_reg() number them, and the operand

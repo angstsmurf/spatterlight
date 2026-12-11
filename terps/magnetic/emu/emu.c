@@ -86,44 +86,6 @@ type8 *effective(type32 ptr)
 	return &(emu_game.code[ptr]);
 }
 
-type32 read_l(type8 * ptr)
-{
-	return (type32) ((type32) ptr[0] << 24 | (type32) ptr[1] << 16 | (type32) ptr[2] << 8 | (type32) ptr[3]);
-}
-
-type16 read_w(type8 * ptr)
-{
-	return (type16) (ptr[0] << 8 | ptr[1]);
-}
-
-void write_l(type8 * ptr, type32 val)
-{
-	ptr[3] = (type8) val;
-	val >>= 8;
-	ptr[2] = (type8) val;
-	val >>= 8;
-	ptr[1] = (type8) val;
-	val >>= 8;
-	ptr[0] = (type8) val;
-}
-
-void write_w(type8 * ptr, type16 val)
-{
-	ptr[1] = (type8) val;
-	val >>= 8;
-	ptr[0] = (type8) val;
-}
-
-type32 read_l2(type8 * ptr)
-{
-	return ((type32) ptr[1] << 24 | (type32) ptr[0] << 16 | (type32) ptr[3] << 8 | (type32) ptr[2]);
-}
-
-type16 read_w2(type8 * ptr)
-{
-	return (type16) (ptr[1] << 8 | ptr[0]);
-}
-
 /* Standard rand - for equal cross-platform behaviour */
 
 void ms_seed(type32 seed)
@@ -467,9 +429,9 @@ static type32 arg_read(const type8 *ptr, type8 size)
 	case SIZE_BYTE:
 		return ptr[0];
 	case SIZE_WORD:
-		return read_w((type8 *)ptr);
+		return read_w(ptr);
 	case SIZE_LONG:
-		return read_l((type8 *)ptr);
+		return read_l(ptr);
 	}
 	return 0;
 }
@@ -498,9 +460,9 @@ static type32 arg_read_signed(const type8 *ptr, type8 size)
 	case SIZE_BYTE:
 		return (type32)(type32s)(type8s)ptr[0];
 	case SIZE_WORD:
-		return (type32)(type32s)(type16s)read_w((type8 *)ptr);
+		return (type32)(type32s)(type16s)read_w(ptr);
 	case SIZE_LONG:
-		return read_l((type8 *)ptr);
+		return read_l(ptr);
 	}
 	return 0;
 }

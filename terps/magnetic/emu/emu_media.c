@@ -23,6 +23,12 @@
 #include <ctype.h>
 #include "emu_internal.h"
 
+/* Two little-endian words, the high word first. */
+static type32 read_l2(const type8 *ptr)
+{
+	return le16(ptr) << 16 | le16(ptr + 2);
+}
+
 /* Room for an MS-DOS picture (640x400), the largest there is */
 #define MAX_PICTURE_SIZE 0x40000
 #define MAX_MUSIC_SIZE	 0x4E20

@@ -22,7 +22,6 @@
 
 #include <time.h>
 #include "emu_internal.h"
-#include "ms_bytes.h"
 
 type8 ms_stream_is_open(const struct ms_stream *s)
 {

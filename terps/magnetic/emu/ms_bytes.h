@@ -33,6 +33,12 @@ static inline type32 be32(const type8 *p)
 	return (be16(p) << 16) | be16(p + 2);
 }
 
+static inline void put_be16(type8 *p, type32 v)
+{
+	p[0] = (type8)(v >> 8);
+	p[1] = (type8)v;
+}
+
 static inline void put_be32(type8 *p, type32 v)
 {
 	p[0] = (type8)(v >> 24);
