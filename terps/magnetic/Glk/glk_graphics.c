@@ -1329,45 +1329,70 @@ gms_graphics_animate (type8 off_screen[], type16 width, type16 height)
 
 
 /*
- * gms_graphics_paint_everything()
- *
- * Paint the whole off-screen buffer into the graphics window, one Glk
- * rectangle fill for each picture pixel.
- */
-static void
-gms_graphics_paint_everything (winid_t glk_window, glui32 palette[],
-                              type8 off_screen[], int x_offset,
-                              int y_offset, type16 width, type16 height)
-{
-  type8   pixel;      /* Reference pixel color */
-  int   x, y;
-
-  for (y = 0; y < height; y++)
-  {
-    for (x = 0; x < width; x ++)
-      {
-        pixel = off_screen[ y * width + x ];
-        glk_window_fill_rect (glk_window,
-                              palette[ pixel ],
-                              x * gms_graphics.pixel + x_offset,
-                              y * gms_graphics.pixel + y_offset,
-                              gms_graphics.pixel, gms_graphics.pixel);
-      }
-  }
-}
-
-/*
  * The state gms_graphics_timeout() keeps between calls: the picture's
  * palette converted to Glk colours, where the picture sits in the window,
- * whether a repaint is waiting for a resize to settle, and how many more
- * timeouts to let pass before painting again.
+ * whether a repaint is waiting for a resize to settle, how many more
+ * timeouts to let pass before painting again, and the frame last painted
+ * in Glk colours, whose px is NULL when the window may not hold it.
  */
 static struct {
   glui32 palette[GMS_PALETTE_SIZE];
   int x_offset, y_offset;
   int deferred_repaint;
   int ignore_counter;
-} gms_paint = { { 0 }, 0, 0, FALSE, 0 };
+  rgbsurf_t shown;
+} gms_paint = { { 0 }, 0, 0, FALSE, 0, { 0, 0, NULL } };
+
+/* Forget the frame last painted, as the window no longer shows it. */
+static void
+gms_graphics_forget_shown (void)
+{
+  free (gms_paint.shown.px);
+  gms_paint.shown.px = NULL;
+}
+
+/*
+ * gms_graphics_paint_rect()
+ * gms_graphics_paint_everything()
+ *
+ * Paint the off-screen buffer into the graphics window, as few Glk
+ * rectangle fills as rgbsurf_send_rects() finds, each picture pixel
+ * gms_graphics.pixel square.  Rows that have not changed since the frame
+ * last painted are left alone, so an animation frame sends only what
+ * moved.
+ */
+static void
+gms_graphics_paint_rect (void *context, unsigned int color, int x, int y,
+                         int width, int height)
+{
+  int pixel = gms_graphics.pixel;
+
+  (void) context;
+  glk_window_fill_rect (gms_window.graphics, color,
+                        x * pixel + gms_paint.x_offset,
+                        y * pixel + gms_paint.y_offset,
+                        width * pixel, height * pixel);
+}
+
+static void
+gms_graphics_paint_everything (const type8 off_screen[],
+                               type16 width, type16 height)
+{
+  rgbsurf_t now;
+  long index, size = (long) width * height;
+
+  now.w = width;
+  now.h = height;
+  now.px = gms_malloc (size * sizeof (*now.px));
+  for (index = 0; index < size; index++)
+    now.px[index] = gms_paint.palette[off_screen[index]];
+
+  rgbsurf_send_rects (&now, gms_paint.shown.px ? &gms_paint.shown : NULL,
+                      gms_graphics_paint_rect, NULL);
+
+  gms_graphics_forget_shown ();
+  gms_paint.shown = now;
+}
 
 /*
  * gms_graphics_prepare_picture()
@@ -1431,6 +1456,7 @@ gms_graphics_start_paint (long picture_size)
   free (gms_current.on_screen);
   gms_current.on_screen =
       gms_malloc (picture_size * sizeof (*gms_current.on_screen));
+  gms_graphics_forget_shown ();
 
   gms_graphics_clear_and_border (gms_window.graphics,
                                  gms_paint.x_offset, gms_paint.y_offset,
@@ -1535,9 +1561,7 @@ gms_graphics_timeout (void)
       gms_paint.deferred_repaint = FALSE;
     }
 
-  gms_graphics_paint_everything (gms_window.graphics, gms_paint.palette,
-                                 gms_current.off_screen,
-                                 gms_paint.x_offset, gms_paint.y_offset,
+  gms_graphics_paint_everything (gms_current.off_screen,
                                  gms_picture.width, gms_picture.height);
   memcpy (gms_current.on_screen, gms_current.off_screen,
           picture_size * sizeof (*gms_current.on_screen));
@@ -1820,6 +1844,7 @@ gms_graphics_cleanup (void)
   gms_current.off_screen = NULL;
   free (gms_current.on_screen);
   gms_current.on_screen = NULL;
+  gms_graphics_forget_shown ();
 
   gms_current.animated = FALSE;
   gms_current.id = 0;
