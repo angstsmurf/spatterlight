@@ -92,6 +92,17 @@ gagt_malloc (size_t size)
   return pointer;
 }
 
+/* Close *stream, if open, and set it to NULL. */
+void
+gagt_close_stream (strid_t *stream)
+{
+  if (*stream)
+    {
+      glk_stream_close (*stream, NULL);
+      *stream = NULL;
+    }
+}
+
 void *
 gagt_realloc (void *ptr, size_t size)
 {

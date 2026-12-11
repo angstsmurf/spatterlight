@@ -142,8 +142,7 @@ gagt_readlog_next_line (char *buffer, glui32 length)
   if (chars > 0)
     return chars;
 
-  glk_stream_close (gagt_readlog_stream, NULL);
-  gagt_readlog_stream = NULL;
+  gagt_close_stream (&gagt_readlog_stream);
   return 0;
 }
 

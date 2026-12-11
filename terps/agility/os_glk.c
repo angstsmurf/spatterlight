@@ -538,21 +538,9 @@ gagt_main (void)
   gagt_status_cleanup ();
 
   /* Close any open transcript, input log, and/or read log. */
-  if (gagt_transcript_stream)
-    {
-      glk_stream_close (gagt_transcript_stream, NULL);
-      gagt_transcript_stream = NULL;
-    }
-  if (gagt_inputlog_stream)
-    {
-      glk_stream_close (gagt_inputlog_stream, NULL);
-      gagt_inputlog_stream = NULL;
-    }
-  if (gagt_readlog_stream)
-    {
-      glk_stream_close (gagt_readlog_stream, NULL);
-      gagt_readlog_stream = NULL;
-    }
+  gagt_close_stream (&gagt_transcript_stream);
+  gagt_close_stream (&gagt_inputlog_stream);
+  gagt_close_stream (&gagt_readlog_stream);
 }
 
 

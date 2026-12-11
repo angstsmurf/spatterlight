@@ -263,6 +263,7 @@ extern int gagt_replacement_enabled,
 void gagt_fatal (const char *string);
 void *gagt_malloc (size_t size);
 void *gagt_realloc (void *ptr, size_t size);
+void gagt_close_stream (strid_t *stream);
 int gagt_uni_isspace (glui32 c);
 int gagt_uni_isalpha (glui32 c);
 int gagt_uni_ispunct (glui32 c);
