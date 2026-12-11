@@ -578,8 +578,9 @@ static int ReadRoomDescs(uint8_t **ptr, const GameInfo *info, int compressed)
        dark-move death. Stopping short of it would leave Rooms[NumRooms].Text
        uninitialised, and Look() would read a wild pointer the first time the
        player dies. */
+    uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumRooms; ct++) {
-        Rooms[ct].Text = DecompressText(*ptr, ct);
+        Rooms[ct].Text = DecompressText(&text, entire_file + file_length);
         if (Rooms[ct].Text == NULL)
             return 0;
         Rooms[ct].Text[0] = tolower(Rooms[ct].Text[0]);
@@ -596,8 +597,9 @@ static int ReadMessages(uint8_t **ptr, int compressed)
         return 1;
     }
 
+    uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumMessages; ct++) {
-        Messages[ct] = DecompressText(*ptr, ct);
+        Messages[ct] = DecompressText(&text, entire_file + file_length);
         debug_print("Message %d: \"%s\"\n", ct, Messages[ct]);
         if (Messages[ct] == NULL)
             return 0;
@@ -633,9 +635,10 @@ static void ParseItemDotAutoGet(int index)
    NUL-terminated strings, and extract their auto-get words. */
 static void ReadItemDescs(uint8_t **ptr, int compressed)
 {
+    uint8_t *text = *ptr;
     for (int ct = 0; ct <= GameHeader.NumItems; ct++) {
         if (compressed) {
-            Items[ct].Text = DecompressText(*ptr, ct);
+            Items[ct].Text = DecompressText(&text, entire_file + file_length);
             Items[ct].AutoGet = NULL;
             if (Items[ct].Text != NULL && Items[ct].Text[0] != '.') {
                 debug_print("Item %d: %s\n", ct, Items[ct].Text);

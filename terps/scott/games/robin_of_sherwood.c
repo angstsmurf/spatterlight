@@ -351,7 +351,9 @@ static int LoadSherwoodRoomDescs(int c64)
         return 0;
 
     do {
-        rp->Text = DecompressText(ptr, ct);
+        rp->Text = DecompressText(&ptr, entire_file + file_length);
+        if (rp->Text == NULL)
+            return 0;
         *(rp->Text) = tolower(*(rp->Text));
         ct++;
         if (ct == 11) {

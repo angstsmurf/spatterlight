@@ -21,6 +21,6 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-char *DecompressText(uint8_t *source, int stringindex);
+char *DecompressText(uint8_t **source, const uint8_t *end);
 
 #endif /* decompress_text_h */

@@ -931,7 +931,7 @@ void LoadExtraSeasOfBloodData(int c64)
 
     ptr = SeekToPos(offset);
     for (int i = 0; i < NUM_BATTLE_MESSAGES; i++) {
-        battle_messages[i] = ptr ? DecompressText(ptr, i) : "";
+        battle_messages[i] = ptr ? DecompressText(&ptr, entire_file + file_length) : "";
     }
 
 /* MARK: Extra image data */

@@ -20,22 +20,29 @@
 
 #include "decompress_text.h"
 #include "scott.h"
-#include "detect_game.h"
 
 #define DECOMPRESS_BUF_SIZE 256
 
 /* Decompress a 5-bit packed string from the Robin of Sherwood / Seas of Blood
    text encoding.
 
-   Strings are stored back-to-back. Each starts with a length/flags byte:
-   bits 0–6 give the byte offset to the next string, and bit 6 (inverted)
-   is the initial capitalize flag. The payload is a stream of 5-bit character
-   codes packed 8 characters per 5 bytes, indexed into the alphabet below.
+   Strings are stored back-to-back. Each starts with a length byte: bits
+   0-6 give the offset to the next string. Bit 7 is not part of it; what it
+   means is not known. Bit 6 clear also means that the first letter is a
+   capital. That is so for every string shorter than 64 bytes in the games;
+   the only longer ones (0xC0, one in each Robin of Sherwood release) start
+   with a small letter.
+
+   *source is moved on to the next string, whether or not this one could be
+   read, and nothing at or past end is read. Returns NULL on invalid data.
+
+   The payload is a stream of 5-bit character codes packed 8 characters
+   per 5 bytes, indexed into the alphabet below.
    Code 0x1C (→ '\x01') is a sentence-break sentinel that capitalizes the
    next letter. Code 0x1F falls past the 31-char alphabet onto its NUL
    terminator, ending the string. Periods and commas auto-insert a trailing
    space (and periods also set the capitalize flag). */
-char *DecompressText(uint8_t *source, int stringindex)
+char *DecompressText(uint8_t **sourceptr, const uint8_t *end)
 {
     /* 5-bit lookup: indices 0–30 map to printable characters;
        index 28 (0x1C) is the capitalize sentinel '\x01';
@@ -45,19 +52,17 @@ char *DecompressText(uint8_t *source, int stringindex)
     uint8_t decompressed[DECOMPRESS_BUF_SIZE];
     int idx = 0;
 
-    /* Skip past preceding strings using each one's length byte */
-    for (int i = 0; i < stringindex; i++) {
-        source += *source & 0x7F;
-        if (source >= entire_file + file_length)
-            return NULL;
-    }
+    uint8_t *source = *sourceptr;
+    if (source >= end)
+        return NULL;
+    *sourceptr = source + (*source & 0x7F);
 
     /* Bit 6 clear means the first letter should be capitalized */
     int capitalize = ((*source & 0x40) == 0);
     source++;
 
     do {
-        if (source + 4 >= entire_file + file_length)
+        if (source + 4 >= end)
             return NULL;
 
         /* Pack 5 bytes (40 bits) into a uint64 for easy 5-bit extraction */
