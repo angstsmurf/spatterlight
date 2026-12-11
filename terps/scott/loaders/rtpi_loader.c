@@ -265,6 +265,11 @@ static int LoadRTPIGraphicsFromDSK(const uint8_t *dsk, size_t size, const ti99_d
     return 1;
 }
 
+/* Unread bytes between the items and the actions, and between the
+   actions and the room connections */
+#define RTPI_GAP_BEFORE_ACTIONS 0x90
+#define RTPI_GAP_BEFORE_CONNECTIONS 0x32
+
 /* Load all game data (dictionary, rooms, messages, items, actions,
    room connections) from the GROM data for Return to Pirate's Isle.
 
@@ -322,7 +327,7 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
 
 /* MARK: actions */
 
-    ptr += 0x90;
+    ptr += RTPI_GAP_BEFORE_ACTIONS;
 
     if (ptr >= endptr) {
         FreeDatabase();
@@ -335,7 +340,7 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
         return UNKNOWN_GAME;
     }
 
-    ptr += 0x32;
+    ptr += RTPI_GAP_BEFORE_CONNECTIONS;
 
     if (ptr >= endptr) {
         FreeDatabase();
@@ -416,7 +421,14 @@ static uint8_t *CutOutGromHeaders(uint8_t *grom) {
 /* GameInfo describing the GROM layout. The offsets are raw byte
    positions within the GROM file. Graphics data is handled
    separately via LoadRTPIGraphics, so the image-related fields
-   are all zero. */
+   are all zero. The counts of rooms, items and so on are in the
+   header that DetectRTPI() builds.
+
+   Only the dictionary and the room descriptions are found by their
+   offset. The rest is read in sequence, with the gaps below, because
+   the disk releases move the sections by different amounts (messages
+   at 0x4380, actions at 0x4F69, connections at 0x60FB). The offsets
+   after the room descriptions are the cartridge's, for reference. */
 static const GameInfo rtpi_info = {
     .Title = "Return to Pirate's Isle",
     .gameID = RETURN_TO_PIRATES_ISLE,
@@ -424,14 +436,7 @@ static const GameInfo rtpi_info = {
     .subtype = ENGLISH,
     .dictionary = FOUR_LETTER_UNCOMPRESSED,
 
-    .number_of_items = 71,
-    .number_of_actions = 277,
-    .number_of_words = 104,
-    .number_of_rooms = 26,
-    .max_carried = 10,
     .word_length = 4,
-    .number_of_messages = 89,
-
     .number_of_verbs = 103,
     .number_of_nouns = 105,
 
