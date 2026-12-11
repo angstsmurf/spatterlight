@@ -62,6 +62,18 @@ gms_compass_is_shown (void)
 
 
 /*
+ * gms_compass_status_rows()
+ *
+ * Return the height the status window needs, with or without the compass.
+ */
+glui32
+gms_compass_status_rows (void)
+{
+  return gms_compass_is_shown () ? GMS_COMPASS_ROWS : 1;
+}
+
+
+/*
  * gms_compass_links_possible()
  *
  * Return TRUE if the compass directions can be hyperlinks.
@@ -87,13 +99,12 @@ gms_compass_arrange (void)
   if (!gms_window.status)
     return;
 
-  wanted = gms_compass_is_shown () ? GMS_COMPASS_ROWS : 1;
+  wanted = gms_compass_status_rows ();
   glk_window_get_size (gms_window.status, &width, &height);
   if (height != wanted)
     {
-      glk_window_set_arrangement (glk_window_get_parent (gms_window.status),
-                                  winmethod_Above | winmethod_Fixed,
-                                  wanted, gms_window.status);
+      gms_window_resize (gms_window.status, winmethod_Above | winmethod_Fixed,
+                         wanted, gms_window.status);
     }
 }
 

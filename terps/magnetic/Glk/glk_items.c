@@ -50,6 +50,18 @@ gms_items_possible (void)
  * window, and to GMS_ITEMS_WIDTH characters when a third is more than that.
  * Called when the window opens and when the windows are rearranged.
  */
+static glui32
+gms_items_width_for (glui32 total)
+{
+  glui32 width = total / 3;
+
+  if (width > GMS_ITEMS_WIDTH)
+    width = GMS_ITEMS_WIDTH;
+  if (width < 1)
+    width = 1;
+  return width;
+}
+
 void
 gms_items_fit (void)
 {
@@ -60,11 +72,7 @@ gms_items_fit (void)
 
   glk_window_get_size (gms_window.main, &main_width, NULL);
   glk_window_get_size (gms_window.items, &items_width, NULL);
-  width = (main_width + items_width) / 3;
-  if (width > GMS_ITEMS_WIDTH)
-    width = GMS_ITEMS_WIDTH;
-  if (width < 1)
-    width = 1;
+  width = gms_items_width_for (main_width + items_width);
 
   /*
    * The sizes read back are rounded, so a difference of one character is
@@ -73,9 +81,8 @@ gms_items_fit (void)
   if (width + 1 < gms_items_width || width > gms_items_width + 1)
     {
       gms_items_width = width;
-      glk_window_set_arrangement (glk_window_get_parent (gms_window.items),
-                                  winmethod_Right | winmethod_Fixed,
-                                  width, gms_window.items);
+      gms_window_resize (gms_window.items, winmethod_Right | winmethod_Fixed,
+                         width, gms_window.items);
     }
 }
 
@@ -113,11 +120,7 @@ gms_items_split (int tall)
 static void
 gms_items_close (void)
 {
-  if (gms_window.items)
-    {
-      glk_window_close (gms_window.items, NULL);
-      gms_window.items = NULL;
-    }
+  gms_window_close (&gms_window.items);
 }
 
 
@@ -144,11 +147,7 @@ gms_items_arrange (void)
           glui32 width;
 
           glk_window_get_size (gms_window.main, &width, NULL);
-          width /= 3;
-          if (width > GMS_ITEMS_WIDTH)
-            width = GMS_ITEMS_WIDTH;
-          if (width < 1)
-            width = 1;
+          width = gms_items_width_for (width);
           gms_items_width = width;
           gms_window.items = glk_window_open (gms_items_split
                                                 (gms_option.items_tall),

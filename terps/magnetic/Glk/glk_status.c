@@ -223,8 +223,6 @@ gms_status_redraw (void)
 {
   if (gms_window.status)
     {
-      winid_t parent;
-
       /*
        * Rearrange the status window, without changing its actual arrangement
        * in any way.  This is a hack to work round incorrect window repainting
@@ -235,11 +233,8 @@ gms_status_redraw (void)
        * libraries other than Xglk, moreover, we're careful to activate it
        * only on resize and arrange events.
        */
-      parent = glk_window_get_parent (gms_window.status);
-      glk_window_set_arrangement (parent,
-                                  winmethod_Above | winmethod_Fixed,
-                                  gms_compass_is_shown ()
-                                  ? GMS_COMPASS_ROWS : 1, NULL);
+      gms_window_resize (gms_window.status, winmethod_Above | winmethod_Fixed,
+                         gms_compass_status_rows (), NULL);
 
       gms_status_update ();
     }

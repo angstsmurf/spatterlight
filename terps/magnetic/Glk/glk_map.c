@@ -166,8 +166,7 @@ gms_map_arrange (void)
     }
   else if (gms_window.map)
     {
-      glk_window_close (gms_window.map, NULL);
-      gms_window.map = NULL;
+      gms_window_close (&gms_window.map);
 
       free (gms_map_surface.px);
       free (gms_map_shown.px);

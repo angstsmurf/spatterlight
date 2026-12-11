@@ -211,8 +211,7 @@ gms_hint_open (void)
                                               100, wintype_TextBuffer, 0);
       if (!gms_window.hint_text)
         {
-          glk_window_close (gms_window.hint_menu, NULL);
-          gms_window.hint_menu = NULL;
+          gms_window_close (&gms_window.hint_menu);
           return FALSE;
         }
     }
@@ -233,10 +232,8 @@ gms_hint_close (void)
     {
       assert (gms_window.hint_text);
 
-      glk_window_close (gms_window.hint_menu, NULL);
-      gms_window.hint_menu = NULL;
-      glk_window_close (gms_window.hint_text, NULL);
-      gms_window.hint_text = NULL;
+      gms_window_close (&gms_window.hint_menu);
+      gms_window_close (&gms_window.hint_text);
     }
 }
 
@@ -462,13 +459,10 @@ gms_hint_arrange_windows (int requested_lines, glui32 * width, glui32 * height)
 {
   if (gms_hint_windows_available ())
     {
-      winid_t parent;
-
       /* Resize the hint menu window to fit the current hint. */
-      parent = glk_window_get_parent (gms_window.hint_menu);
-      glk_window_set_arrangement (parent,
-                                  winmethod_Above | winmethod_Fixed,
-                                  requested_lines, NULL);
+      gms_window_resize (gms_window.hint_menu,
+                         winmethod_Above | winmethod_Fixed,
+                         requested_lines, NULL);
 
       /* Measure, and return the size of the hint menu window. */
       glk_window_get_size (gms_window.hint_menu, width, height);

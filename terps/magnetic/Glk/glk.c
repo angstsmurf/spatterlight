@@ -66,6 +66,37 @@ static const char * const GMS_INPUT_PROMPT = ">";
 /*---------------------------------------------------------------------*/
 
 /*
+ * gms_window_resize()
+ *
+ * Give a window a new size, by its arrangement in the pair window that
+ * holds it: method and size are as for glk_window_open(), and key is the
+ * window the size is that of.
+ */
+void
+gms_window_resize (winid_t window, glui32 method, glui32 size, winid_t key)
+{
+  glk_window_set_arrangement (glk_window_get_parent (window), method, size,
+                              key);
+}
+
+
+/*
+ * gms_window_close()
+ *
+ * Close a window, if open, and forget it.
+ */
+void
+gms_window_close (winid_t *window)
+{
+  if (*window)
+    {
+      glk_window_close (*window, NULL);
+      *window = NULL;
+    }
+}
+
+
+/*
  * gms_fatal()
  *
  * Fatal error handler.  The function returns, expecting the caller to
@@ -94,12 +125,12 @@ gms_fatal (const char *string)
   if (gms_window.hint_menu)
     {
       glk_cancel_char_event (gms_window.hint_menu);
-      glk_window_close (gms_window.hint_menu, NULL);
+      gms_window_close (&gms_window.hint_menu);
     }
   if (gms_window.hint_text)
     {
       glk_cancel_char_event (gms_window.hint_text);
-      glk_window_close (gms_window.hint_text, NULL);
+      gms_window_close (&gms_window.hint_text);
     }
 
   /* Print a message indicating the error. */
@@ -1582,8 +1613,7 @@ gms_load_game (struct gms_game_files *files, struct ms_title_screen *title,
   /* Look for a complete failure to load the game. */
   if (status == MS_INIT_FAILED)
     {
-      if (gms_window.status)
-        glk_window_close (gms_window.status, NULL);
+      gms_window_close (&gms_window.status);
       ms_freemem ();
       gms_startup_error ("Can't load game '", gms_gamefile, "'", error);
     }

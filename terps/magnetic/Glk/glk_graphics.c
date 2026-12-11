@@ -264,11 +264,7 @@ gms_graphics_open (void)
 void
 gms_graphics_close (void)
 {
-  if (gms_window.graphics)
-    {
-      glk_window_close (gms_window.graphics, NULL);
-      gms_window.graphics = NULL;
-    }
+  gms_window_close (&gms_window.graphics);
 }
 
 
@@ -1009,18 +1005,15 @@ gms_graphics_fit_window (type16 height, int *pixel_size,
       glui32 target_height = height * *pixel_size + GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING + GMS_VERTICAL_PADDING;
       if (*window_height != target_height)
         {
-          winid_t parent = glk_window_get_parent (gms_window.graphics);
-
           /* Resize, then verify the text buffer kept at least 4 rows. Glk has
            * no "pixels per line" query, so if the text buffer came out too
            * short we shrink the graphics target and retry. Bounded so a
            * degenerate window can't loop forever. */
           for (int attempt = 0; attempt < 10; attempt++)
             {
-              glk_window_set_arrangement (parent,
-                                          winmethod_Above | winmethod_Fixed,
-                                          target_height,
-                                          gms_window.graphics);
+              gms_window_resize (gms_window.graphics,
+                                 winmethod_Above | winmethod_Fixed,
+                                 target_height, gms_window.graphics);
               if (!gms_window.main)
                 break;
               glui32 main_cols, main_rows;
@@ -1049,10 +1042,10 @@ gms_graphics_fit_window (type16 height, int *pixel_size,
               if (fit < *pixel_size)
                 {
                   gms_graphics.pixel = *pixel_size = fit;
-                  glk_window_set_arrangement (glk_window_get_parent (gms_window.graphics),
-                                              winmethod_Above | winmethod_Fixed,
-                                              height * *pixel_size + extra,
-                                              gms_window.graphics);
+                  gms_window_resize (gms_window.graphics,
+                                     winmethod_Above | winmethod_Fixed,
+                                     height * *pixel_size + extra,
+                                     gms_window.graphics);
                   glk_window_get_size (gms_window.graphics,
                                        window_width, window_height);
                 }
@@ -1082,9 +1075,9 @@ gms_graphics_unfit_window (void)
   if (gms_graphics_usual_pixel != 0)
     gms_graphics.pixel = gms_graphics_usual_pixel;
   if (gms_window.graphics && gms_graphics.height_pixels == 0)
-    glk_window_set_arrangement (glk_window_get_parent (gms_window.graphics),
-                                winmethod_Above | winmethod_Proportional,
-                                gms_graphics.proportion, gms_window.graphics);
+    gms_window_resize (gms_window.graphics,
+                       winmethod_Above | winmethod_Proportional,
+                       gms_graphics.proportion, gms_window.graphics);
 }
 #endif
 

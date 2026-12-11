@@ -180,6 +180,10 @@ void
 gms_redraw_all (void);
 int
 gms_confirm (const char *prompt);
+void
+gms_window_resize (winid_t window, glui32 method, glui32 size, winid_t key);
+void
+gms_window_close (winid_t *window);
 
 /* glk_gameid.c */
 glui32
@@ -283,6 +287,8 @@ enum { GMS_COMPASS_CELL_COUNT
          = sizeof (GMS_COMPASS_CELLS) / sizeof (GMS_COMPASS_CELLS[0]) };
 int
 gms_compass_is_shown (void);
+glui32
+gms_compass_status_rows (void);
 int
 gms_compass_links_possible (void);
 void
