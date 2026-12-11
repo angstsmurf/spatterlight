@@ -50,13 +50,18 @@ static glui32 background_colour;
 /* RGB colour of the dice, set by setup_battle_screen() */
 static glui32 dice_colour;
 
-#define NUM_BATTLE_MESSAGES 33
-#define ENEMY_TABLE_SIZE 126
+#define NUM_BATTLE_MESSAGES 32
+
+/* Enemy lookup table: 4-byte entries (item index, strike, stamina, boatflag),
+   terminated by 0xFF. Loaded from game data in LoadExtraSeasOfBloodData(). */
+#define ENEMY_RECORD_SIZE 4
+#define MAX_ENEMIES 31
+#define ENEMY_TABLE_END_MARKER 0xff
+/* With room for the end marker */
+#define ENEMY_TABLE_SIZE (MAX_ENEMIES * ENEMY_RECORD_SIZE + 1)
 
 /* Combat messages */
 static const char *battle_messages[NUM_BATTLE_MESSAGES];
-/* Enemy lookup table: 4-byte entries (item index, strike, stamina, boatflag),
-   terminated by 0xFF. Loaded from game data in LoadExtraSeasOfBloodData(). */
 static uint8_t enemy_table[ENEMY_TABLE_SIZE];
 uint8_t *blood_image_data;
 
@@ -412,9 +417,11 @@ static void blood_battle(void)
 static int get_enemy_stats(int *strike, int *stamina, int *boatflag)
 {
     int enemy, i = 0;
-    while (i < 124) {
+    while (i + ENEMY_RECORD_SIZE < ENEMY_TABLE_SIZE) {
         enemy = enemy_table[i];
-        if (Items[enemy].Location == MyLoc) {
+        if (enemy == ENEMY_TABLE_END_MARKER)
+            break;
+        if (enemy <= GameHeader.NumItems && Items[enemy].Location == MyLoc) {
             i++;
             *strike = enemy_table[i++];
             *stamina = enemy_table[i++];
@@ -425,7 +432,7 @@ static int get_enemy_stats(int *strike, int *stamina, int *boatflag)
 
             return enemy;
         }
-        i = i + 4;
+        i = i + ENEMY_RECORD_SIZE;
     }
     return 0;
 }
@@ -900,17 +907,18 @@ static void PatchDropHelmet(void)
    messages. Data offsets differ between the C64 and ZX Spectrum versions. */
 void LoadExtraSeasOfBloodData(int c64)
 {
+    const uint8_t *end = entire_file + file_length;
+
 /* MARK: Enemy table */
 
+    /* Without a table there are no enemies, and so no battles */
+    memset(enemy_table, ENEMY_TABLE_END_MARKER, ENEMY_TABLE_SIZE);
+
     int offset = file_baseline_offset + ((c64 == 1) ? 0x3fee: 0x47b7);
-
     uint8_t *ptr = SeekToPos(offset);
-
-    int ct;
-
-    for (ct = 0; ct < 124; ct++) {
+    for (int ct = 0; ptr != NULL && ct < ENEMY_TABLE_SIZE - 1 && ptr < end; ct++) {
         enemy_table[ct] = *(ptr++);
-        if (enemy_table[ct] == 0xff)
+        if (enemy_table[ct] == ENEMY_TABLE_END_MARKER)
             break;
     }
 
@@ -922,9 +930,8 @@ void LoadExtraSeasOfBloodData(int c64)
     offset = file_baseline_offset + ((c64 == 1) ? 0x82f6 : 0x71da);
 
     ptr = SeekToPos(offset);
-
-    for (int i = 0; i < 32; i++) {
-        battle_messages[i] = DecompressText(ptr, i);
+    for (int i = 0; i < NUM_BATTLE_MESSAGES; i++) {
+        battle_messages[i] = ptr ? DecompressText(ptr, i) : "";
     }
 
 /* MARK: Extra image data */
@@ -935,21 +942,21 @@ void LoadExtraSeasOfBloodData(int c64)
 
     int data_length = 2010;
 
-    blood_image_data = MemAlloc(data_length);
-
     ptr = SeekToPos(offset);
+    if (ptr != NULL && ptr + data_length <= end) {
+        blood_image_data = MemAlloc(data_length);
+        memcpy(blood_image_data, ptr, data_length);
 
-    memcpy(blood_image_data, ptr, data_length);
-
-    /* Initialize the TaylorDraw engine with the image data.
-       The callback DrawObjectImages is invoked during room rendering. */
-    taylor_draw_config config = {
-        .data = blood_image_data,
-        .end = blood_image_data + data_length,
-        .flags = TAYLOR_OLDER,
-        .draw_objects = DrawObjectImages,
-    };
-    InitTaylor(&config);
+        /* Initialize the TaylorDraw engine with the image data.
+           The callback DrawObjectImages is invoked during room rendering. */
+        taylor_draw_config config = {
+            .data = blood_image_data,
+            .end = blood_image_data + data_length,
+            .flags = TAYLOR_OLDER,
+            .draw_objects = DrawObjectImages,
+        };
+        InitTaylor(&config);
+    }
 
 /* MARK: System messages */
 
