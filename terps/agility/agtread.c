@@ -1193,9 +1193,9 @@ static int soggy_test(fc_type fc)
 }
 
 
-static void deduce_sizes(fc_type fc, rbool diag)
-     /* If diag is true, we will also allocate space for 
-	noun inside information; this is used by agtout */
+/* Guess ver, unless it was forced, from the counts of rooms, nouns and
+   creatures. */
+static void deduce_ver(fc_type fc)
 {
   if (ver==0) {
     ver=1;
@@ -1220,7 +1220,12 @@ static void deduce_sizes(fc_type fc, rbool diag)
       agtwarn("No nouns or creatures: unable to determine version."
               "\nAssuming AGT Small",0);
   }
-  
+}
+
+/* Set the limits that follow from ver and aver: object numbering, counts
+   of questions, messages and error messages, string lengths. */
+static void set_version_limits(void)
+{
   if (aver<AGTME15) 
     MaxQuestion=25; 
   else
@@ -1291,14 +1296,15 @@ static void deduce_sizes(fc_type fc, rbool diag)
   oflag_cnt=0; oprop_cnt=0;
   propstr=NULL; propstr_size=0;
   vartable=NULL;  flagtable=NULL; 
+}
 
-
-
-/* Now to allocate space for all of the 'immortal' data structures */
-/* We do this all at once to avoid fragmentation; all of the following
-   will be around for the life of the program (unless we restart) and so
-   should be allocated first */
-
+/* Allocate space for all of the 'immortal' data structures.  We do this
+   all at once to avoid fragmentation; all of the following will be around
+   for the life of the program (unless we restart) and so should be
+   allocated first.  If diag is true, we will also allocate space for noun
+   inside information; this is used by agtout */
+static void alloc_game_arrays(rbool diag)
+{
   synlist=rmalloc(sizeof(slist)*TOTAL_VERB);
   comblist=NULL; /* The original AGT didn't support multi-word verbs */
   num_comb=0;
@@ -1357,6 +1363,13 @@ static void deduce_sizes(fc_type fc, rbool diag)
   reinit_dict(); /* The dictionary grows dynamically so we want to 
 		    allocate it AFTER we have allocated all the permenent
 		    things */
+}
+
+static void deduce_sizes(fc_type fc, rbool diag)
+{
+  deduce_ver(fc);
+  set_version_limits();
+  alloc_game_arrays(diag);
 }
 
 
@@ -1751,25 +1764,30 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
 
 
 
+/* The arrays try_read_da1 allocates (or new_str grows, for static_str),
+   which a restart frees.  Not all of them are allocated in every
+   version; the rest stay NULL. */
+#define DA1_ARRAYS(X) \
+  X(static_str) X(synlist) X(command) X(globalnoun) \
+  X(userstr) X(sub_name) X(err_ptr) X(msg_ptr) \
+  X(question) X(answer) X(quest_ptr) X(ans_ptr) \
+  X(room) X(room_ptr) X(help_ptr) X(special_ptr) X(room_inside) \
+  X(noun) X(noun_ptr) X(push_ptr) X(pull_ptr) X(text_ptr) \
+  X(turn_ptr) X(play_ptr) X(noun_inside) \
+  X(creature) X(creat_ptr) X(ask_ptr) X(talk_ptr) X(creat_inside) \
+  X(t_pictlist) X(t_pixlist) X(t_songlist) X(t_fontlist)
+
 static void set_da1_null(void)
 /* Set pointers that are malloc'd by try_read_da1 to NULL, to clear
  the way for free_da1_stuff to recover them */
 {
-  static_str=NULL;ss_end=ss_size=0;
-  command=NULL; cmd_ptr=NULL; synlist=NULL;
-  userstr=NULL; sub_name=NULL; globalnoun=NULL; err_ptr=NULL;
-  quest_ptr=ans_ptr=NULL;
-  question=answer=NULL;
-  msg_ptr=room_ptr=help_ptr=special_ptr=NULL;
-  noun_ptr=push_ptr=pull_ptr=text_ptr=turn_ptr=play_ptr=NULL; 
-  room_inside=noun_inside=creat_inside=NULL;
-  creat_ptr=ask_ptr=talk_ptr=NULL;
+#define X(p) p=NULL;
+  DA1_ARRAYS(X)
+#undef X
+  ss_end=ss_size=0;
+  cmd_ptr=NULL;
   pictlist=pixlist=fontlist=songlist=NULL;
-  room=NULL;noun=NULL;creature=NULL;command=NULL;
-  t_pictlist=t_pixlist=t_fontlist=t_songlist=NULL;
 }
-
-
 
 static void free_da1_stuff(void)
      /* Free all data structures malloc'd by try_read_da1 */
@@ -1778,18 +1796,10 @@ static void free_da1_stuff(void)
      /* Recall that rfree() is a macro that sets its argument to NULL */
      /* after freeing it */
 {
-  rfree(static_str);ss_end=ss_size=0;
-  rfree(userstr);rfree(sub_name);rfree(globalnoun);rfree(err_ptr);
-  rfree(synlist);
-  rfree(quest_ptr);rfree(ans_ptr);
-  rfree(question);rfree(answer);
-  rfree(msg_ptr);rfree(room_ptr);rfree(help_ptr);rfree(special_ptr);
-  rfree(noun_ptr);rfree(push_ptr);rfree(pull_ptr);rfree(text_ptr);
-  rfree(room_inside);rfree(noun_inside);rfree(creat_inside);
-  rfree(turn_ptr);rfree(play_ptr);
-  rfree(creat_ptr);rfree(ask_ptr);rfree(talk_ptr);
-  rfree(t_pictlist);rfree(t_pixlist);rfree(t_songlist);rfree(t_fontlist);
-  rfree(room);rfree(noun);rfree(creature);rfree(command);
+#define X(p) rfree(p);
+  DA1_ARRAYS(X)
+#undef X
+  ss_end=ss_size=0;
   free_dict();
 }
 
