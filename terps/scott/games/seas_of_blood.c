@@ -23,6 +23,7 @@
  *  Created by Petter Sjölund on 2022-01-08.
  */
 
+#include <limits.h>
 #include <stdarg.h>
 #include <stdlib.h>
 #include <string.h>
@@ -78,8 +79,16 @@ static uint8_t *blood_image_data;
 /* Dice rendering parameters, computed from the available window size */
 static glui32 dice_pixel_size, dice_x_offset, dice_y_offset;
 
-static int get_enemy_stats(int *strike, int *stamina, int *boatflag);
-static void battle_loop(int strike, int stamina, int boatflag);
+/* The enemy in a battle. In a boat battle (boatflag) strike and stamina are
+   those of the enemy ship and its crew. */
+typedef struct {
+    int strike;
+    int stamina;
+    int boatflag;
+} Enemy;
+
+static int get_enemy_stats(Enemy *enemy);
+static void battle_loop(Enemy *enemy);
 static void swap_stamina_and_crew_strength(void);
 static void blood_battle(void);
 
@@ -165,11 +174,12 @@ static void DrawObjectImages(uint8_t x, uint8_t y)
 
 /* Remove ugly bright tiles behind sarcophagus
  (only visible with ZX Spectrum palette) */
-static void PatchCryptImage(void) {
-    imagebuffer[8 * IRMAK_IMGWIDTH + 18][IRMAK_CELL_ATTR] = imagebuffer[8 * IRMAK_IMGWIDTH + 18][IRMAK_CELL_ATTR] & ~BRIGHT_FLAG;
-    imagebuffer[8 * IRMAK_IMGWIDTH + 17][IRMAK_CELL_ATTR] = imagebuffer[8 * IRMAK_IMGWIDTH + 17][IRMAK_CELL_ATTR] & ~BRIGHT_FLAG;
-    imagebuffer[8 * IRMAK_IMGWIDTH + 9][IRMAK_CELL_ATTR] = imagebuffer[8 * IRMAK_IMGWIDTH + 9][IRMAK_CELL_ATTR] & ~BRIGHT_FLAG;
-    imagebuffer[8 * IRMAK_IMGWIDTH + 10][IRMAK_CELL_ATTR] = imagebuffer[8 * IRMAK_IMGWIDTH + 10][IRMAK_CELL_ATTR] & ~BRIGHT_FLAG;
+static void PatchCryptImage(void)
+{
+    /* The cells in row 8 */
+    static const int columns[] = { 9, 10, 17, 18 };
+    for (size_t i = 0; i < sizeof columns / sizeof columns[0]; i++)
+        imagebuffer[8 * IRMAK_IMGWIDTH + columns[i]][IRMAK_CELL_ATTR] &= ~BRIGHT_FLAG;
 }
 
 /* Renders the room image for the current location. The room background is
@@ -386,15 +396,14 @@ static void setup_battle_screen(int boatflag)
    battle windows and restores the normal game display. */
 static void blood_battle(void)
 {
-    int enemy, strike, stamina, boatflag;
-    enemy = get_enemy_stats(&strike, &stamina, &boatflag);
-    if (enemy == 0) {
+    Enemy enemy;
+    if (get_enemy_stats(&enemy) == 0) {
         fprintf(stderr, "Seas of blood battle called with no enemy in location?\n");
         return;
     }
-    setup_battle_screen(boatflag);
-    battle_loop(strike, stamina, boatflag);
-    if (boatflag)
+    setup_battle_screen(enemy.boatflag);
+    battle_loop(&enemy);
+    if (enemy.boatflag)
         swap_stamina_and_crew_strength(); /* Restore stamina/crew strength to their original counters */
     close_dice_windows();
     glk_window_close(BattleRight, NULL);
@@ -411,25 +420,22 @@ static void blood_battle(void)
    If boatflag is set, swaps stamina and crew strength counters so that
    combat damage applies to crew strength instead. Returns the enemy item
    index, or 0 if no enemy is found. */
-static int get_enemy_stats(int *strike, int *stamina, int *boatflag)
+static int get_enemy_stats(Enemy *enemy)
 {
-    int enemy, i = 0;
-    while (i + ENEMY_RECORD_SIZE < ENEMY_TABLE_SIZE) {
-        enemy = enemy_table[i];
-        if (enemy == ENEMY_TABLE_END_MARKER)
+    for (int i = 0; i + ENEMY_RECORD_SIZE < ENEMY_TABLE_SIZE; i += ENEMY_RECORD_SIZE) {
+        int item = enemy_table[i];
+        if (item == ENEMY_TABLE_END_MARKER)
             break;
-        if (enemy <= GameHeader.NumItems && Items[enemy].Location == MyLoc) {
-            i++;
-            *strike = enemy_table[i++];
-            *stamina = enemy_table[i++];
-            *boatflag = enemy_table[i];
-            if (*boatflag) {
+        if (item <= GameHeader.NumItems && Items[item].Location == MyLoc) {
+            enemy->strike = enemy_table[i + 1];
+            enemy->stamina = enemy_table[i + 2];
+            enemy->boatflag = enemy_table[i + 3];
+            if (enemy->boatflag) {
                 swap_stamina_and_crew_strength(); /* Switch stamina - crew strength */
             }
 
-            return enemy;
+            return item;
         }
-        i = i + ENEMY_RECORD_SIZE;
     }
     return 0;
 }
@@ -451,47 +457,28 @@ static void draw_rect(winid_t win, int32_t x, int32_t y, int32_t width, int32_t 
    out in the background colour. The number parameter is 0-based (0=1 pip). */
 static void draw_graphical_dice(winid_t win, int number)
 {
+    /* The pips of each face, as x and y on the 8 x 8 grid */
+    static const struct {
+        int count;
+        uint8_t xy[6][2];
+    } faces[6] = {
+        { 1, { { 4, 4 } } },
+        { 2, { { 2, 6 }, { 6, 2 } } },
+        { 3, { { 2, 6 }, { 4, 4 }, { 6, 2 } } },
+        { 4, { { 2, 6 }, { 6, 2 }, { 2, 2 }, { 6, 6 } } },
+        { 5, { { 2, 6 }, { 6, 2 }, { 2, 2 }, { 6, 6 }, { 4, 4 } } },
+        { 6, { { 2, 6 }, { 6, 2 }, { 2, 2 }, { 2, 4 }, { 6, 4 }, { 6, 6 } } },
+    };
+
     /* Die body: two overlapping rectangles */
     draw_rect(win, 1, 2, 7, 5, dice_colour);
     draw_rect(win, 2, 1, 5, 7, dice_colour);
 
-    switch (number + 1) {
-    case 1:
-        draw_rect(win, 4, 4, 1, 1, background_colour);
-        break;
-    case 2:
-        draw_rect(win, 2, 6, 1, 1, background_colour);
-        draw_rect(win, 6, 2, 1, 1, background_colour);
-        break;
-    case 3:
-        draw_rect(win, 2, 6, 1, 1, background_colour);
-        draw_rect(win, 4, 4, 1, 1, background_colour);
-        draw_rect(win, 6, 2, 1, 1, background_colour);
-        break;
-    case 4:
-        draw_rect(win, 2, 6, 1, 1, background_colour);
-        draw_rect(win, 6, 2, 1, 1, background_colour);
-        draw_rect(win, 2, 2, 1, 1, background_colour);
-        draw_rect(win, 6, 6, 1, 1, background_colour);
-        break;
-    case 5:
-        draw_rect(win, 2, 6, 1, 1, background_colour);
-        draw_rect(win, 6, 2, 1, 1, background_colour);
-        draw_rect(win, 2, 2, 1, 1, background_colour);
-        draw_rect(win, 6, 6, 1, 1, background_colour);
-        draw_rect(win, 4, 4, 1, 1, background_colour);
-        break;
-    case 6:
-        draw_rect(win, 2, 6, 1, 1, background_colour);
-        draw_rect(win, 6, 2, 1, 1, background_colour);
-        draw_rect(win, 2, 2, 1, 1, background_colour);
-        draw_rect(win, 2, 4, 1, 1, background_colour);
-        draw_rect(win, 6, 4, 1, 1, background_colour);
-        draw_rect(win, 6, 6, 1, 1, background_colour);
-        break;
-    default:
-        break;
-    }
+    if (number < 0 || number > 5)
+        return;
+    for (int i = 0; i < faces[number].count; i++)
+        draw_rect(win, faces[number].xy[i][0], faces[number].xy[i][1], 1, 1,
+            background_colour);
 }
 
 /* Updates both dice displays: clears the graphics windows, redraws the
@@ -560,47 +547,42 @@ static void update_result(int our_turn, int strike, int stamina, int boatflag)
     }
 }
 
-/* Clears the dice sum line in both battle panels, then redraws their borders. */
-static void clear_result(void)
+/* Blanks a row of both battle panels from column 11, at most max_blanks
+   columns of it and never the right border (column width - 2: in a narrow
+   panel, more blanks would wrap onto the next row), then redraws the
+   borders. */
+static void clear_panel_row(glui32 row, int max_blanks)
 {
-    winid_t win = Top;
-
-    glui32 width;
+    winid_t panels[2] = { Top, BattleRight };
     for (int j = 0; j < 2; j++) {
+        winid_t win = panels[j];
+        glui32 width;
         glk_window_get_size(win, &width, 0);
         glk_stream_set_current(glk_window_get_stream(win));
 
-        glk_window_move_cursor(win, 11, 1);
-        /* Up to the right border (column width - 2), as clear_stamina()
-           does: in a narrow panel, ten blanks would wrap onto the next row */
-        for (int i = 0; i < 10 && 11 + i < (int)width - 2; i++)
+        glk_window_move_cursor(win, 11, row);
+        for (int i = 0; i < max_blanks && 11 + i < (int)width - 2; i++)
             glk_put_string(" ");
         draw_border(win);
-        win = BattleRight;
     }
+}
+
+/* Clears the dice sum in both battle panels. Ten columns: the rest of the
+   row is the player's "YOU". */
+static void clear_result(void)
+{
+    clear_panel_row(1, 10);
 }
 
 /* Clears the stamina/crew strength value line in both panels before updating. */
 static void clear_stamina(void)
 {
-    winid_t win = Top;
-
-    glui32 width;
-    for (int j = 0; j < 2; j++) {
-        glk_window_get_size(win, &width, 0);
-        glk_stream_set_current(glk_window_get_stream(win));
-
-        glk_window_move_cursor(win, 11, 5);
-        for (int i = 0; i < (int)width - 13; i++)
-            glk_put_string(" ");
-        draw_border(win);
-        win = BattleRight;
-    }
+    clear_panel_row(5, INT_MAX);
 }
 
 /* Handles window resize during combat. Tears down and rebuilds the entire
    battle UI, then restores the current stats and borders. */
-static void RearrangeBattleDisplay(int strike, int stamina, int boatflag)
+static void RearrangeBattleDisplay(const Enemy *enemy)
 {
     UpdateSettings();
     glk_cancel_char_event(Top);
@@ -608,13 +590,13 @@ static void RearrangeBattleDisplay(int strike, int stamina, int boatflag)
     glk_window_close(BattleRight, NULL);
     close_dice_windows();
     SeasOfBloodRoomImage();
-    setup_battle_screen(boatflag);
-    update_result(0, strike, stamina, boatflag);
-    update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
+    setup_battle_screen(enemy->boatflag);
+    update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
     draw_border(Top);
     draw_border(BattleRight);
-    redraw_static_text(Top, boatflag);
-    redraw_static_text(BattleRight, boatflag);
+    redraw_static_text(Top, enemy->boatflag);
+    redraw_static_text(BattleRight, enemy->boatflag);
     glk_request_char_event(Top);
 }
 
@@ -626,10 +608,10 @@ static void RearrangeBattleDisplay(int strike, int stamina, int boatflag)
    only, not allowed at sea (location 1)).
 
    Returns VICTORY, LOSS, DRAW, or FLEE. */
-static int roll_dice(int strike, int stamina, int boatflag)
+static int roll_dice(const Enemy *enemy)
 {
     clear_result();
-    redraw_static_text(BattleRight, boatflag);
+    redraw_static_text(BattleRight, enemy->boatflag);
 
     glk_request_timer_events(60);
     int rolls = 0;
@@ -656,14 +638,14 @@ static int roll_dice(int strike, int stamina, int boatflag)
             if (their_dice_stopped) {
                 glk_request_timer_events(60);
                 their_dice_stopped = 0;
-                print_sum(our_turn, their_result, strike);
+                print_sum(our_turn, their_result, enemy->strike);
                 our_turn = 1;
                 glk_cancel_char_event(Top);
                 glk_stream_set_current(glk_window_get_stream(Bottom));
                 SOBPrint(Bottom, "\n");
                 glk_window_clear(Bottom);
                 glk_put_string("Your throw\n<ENTER> to stop dice");
-                if (!boatflag)
+                if (!enemy->boatflag)
                     glk_put_string("    <X> to run");
                 glk_request_char_event(Top);
             } else if (our_turn == 0) {
@@ -681,9 +663,9 @@ static int roll_dice(int strike, int stamina, int boatflag)
             if (our_turn == 0 && rolls == enemy_rolls) {
                 SOBPrint(Bottom, "\n");
                 glk_window_clear(Bottom);
-                their_result = left_dice + right_dice + strike;
+                their_result = left_dice + right_dice + enemy->strike;
                 SOBPrint(Bottom, "Their result: %d + %d + %d = %d\n", left_dice,
-                    right_dice, strike, their_result);
+                    right_dice, enemy->strike, their_result);
                 glk_request_timer_events(1000);
                 their_dice_stopped = 1;
             }
@@ -711,7 +693,7 @@ static int roll_dice(int strike, int stamina, int boatflag)
             }
         }
         if (event.type == evtype_Arrange) {
-            RearrangeBattleDisplay(strike, stamina, boatflag);
+            RearrangeBattleDisplay(enemy);
         }
     }
     return BATTLE_ERROR;
@@ -719,7 +701,7 @@ static int roll_dice(int strike, int stamina, int boatflag)
 
 /* Waits for the player to press ENTER during combat, while still handling
    window resize events to keep the battle display intact. */
-static void BattleHitEnter(int strike, int stamina, int boatflag)
+static void BattleHitEnter(const Enemy *enemy)
 {
     glk_request_char_event(Bottom);
     event_t ev;
@@ -735,7 +717,7 @@ static void BattleHitEnter(int strike, int stamina, int boatflag)
         }
 
         if (ev.type == evtype_Arrange) {
-            RearrangeBattleDisplay(strike, stamina, boatflag);
+            RearrangeBattleDisplay(enemy);
         }
 
     } while (result == 0);
@@ -749,7 +731,7 @@ static void BattleHitEnter(int strike, int stamina, int boatflag)
      [1-5]  = player hit messages,   [17-21] = boat: player hit
      [6-10] = enemy hit messages,    [22-26] = boat: enemy hit
      [11-15]= draw messages,         [27-31] = boat: draw */
-static void battle_loop(int strike, int stamina, int boatflag)
+static void battle_loop(Enemy *enemy)
 {
     /* AUTOWIN is defined by the headless and scene test builds
        (Makefile.headless, test/pictures/Makefile), which cannot throw dice. */
@@ -758,10 +740,10 @@ static void battle_loop(int strike, int stamina, int boatflag)
     ClearBitFlag(6);
     return;
 #endif
-    update_result(0, strike, stamina, boatflag);
-    update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
+    update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
     do {
-        int result = roll_dice(strike, stamina, boatflag);
+        int result = roll_dice(enemy);
         glk_cancel_char_event(Top);
         SOBPrint(Bottom, "\n");
         glk_window_clear(Bottom);
@@ -773,23 +755,23 @@ static void battle_loop(int strike, int stamina, int boatflag)
 
             if (Counters[3] <= 0) {
                 SOBPrint(Bottom, "%s",
-                    boatflag ? "THE BANSHEE HAS BEEN SUNK!"
+                    enemy->boatflag ? "THE BANSHEE HAS BEEN SUNK!"
                              : "YOU HAVE BEEN KILLED!");
                 Counters[3] = 0;
                 SetBitFlag(6);
                 Counters[7] = 0;
             } else {
-                SOBPrint(Bottom, "%s", battle_messages[1 + erkyrath_random() % 5 + 16 * boatflag]);
+                SOBPrint(Bottom, "%s", battle_messages[1 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
             }
         } else if (result == VICTORY) {
             /* Enemy takes 2 stamina damage */
-            stamina -= 2;
-            if (stamina <= 0) {
+            enemy->stamina -= 2;
+            if (enemy->stamina <= 0) {
                 glk_put_string("YOU HAVE WON!");
                 ClearBitFlag(6);
-                stamina = 0;
+                enemy->stamina = 0;
             } else {
-                SOBPrint(Bottom, "%s", battle_messages[6 + erkyrath_random() % 5 + 16 * boatflag]);
+                SOBPrint(Bottom, "%s", battle_messages[6 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
             }
         } else if (result == FLEE) {
             SetBitFlag(6);
@@ -797,23 +779,23 @@ static void battle_loop(int strike, int stamina, int boatflag)
             return;
         } else {
             /* Draw — no damage dealt */
-            SOBPrint(Bottom, "%s", battle_messages[11 + erkyrath_random() % 5 + 16 * boatflag]);
+            SOBPrint(Bottom, "%s", battle_messages[11 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
         }
 
-        if (Counters[3] > 0 && stamina > 0) {
+        if (Counters[3] > 0 && enemy->stamina > 0) {
             glk_put_string("\n\n<ENTER> to roll dice");
-            if (!boatflag)
+            if (!enemy->boatflag)
                 glk_put_string("    <X> to run");
         }
 
-        update_result(0, strike, stamina, boatflag);
-        update_result(1, PLAYER_STRIKE, Counters[3], boatflag);
+        update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
+        update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
 
-        BattleHitEnter(strike, stamina, boatflag);
+        BattleHitEnter(enemy);
         SOBPrint(Bottom, "\n\n");
         glk_window_clear(Bottom);
 
-    } while (stamina > 0 && Counters[3] > 0);
+    } while (enemy->stamina > 0 && Counters[3] > 0);
 }
 
 /* Swaps Counters[3] (stamina) and Counters[7] (crew strength) so that the
