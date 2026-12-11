@@ -163,6 +163,79 @@ gagt_picture_find (const char *name, int *screen_w, int *screen_h)
 /*  Decoding                                                           */
 /*---------------------------------------------------------------------*/
 
+/* The PCX header: 128 bytes, little-endian words. */
+enum {
+  PCX_MAGIC_AT = 0,           /* PCX_MAGIC */
+  PCX_ENCODING = 2,           /* 1: run-length */
+  PCX_BITS_PER_PIXEL = 3,
+  PCX_XMIN = 4, PCX_YMIN = 6, PCX_XMAX = 8, PCX_YMAX = 10,
+  PCX_EGA_PALETTE = 16,       /* 16 RGB triples */
+  PCX_PLANES = 65,
+  PCX_BYTES_PER_LINE = 66,    /* Of one plane */
+  PCX_SCREEN_WIDTH = 70, PCX_SCREEN_HEIGHT = 72,
+  PCX_HEADER_SIZE = 128
+};
+#define PCX_MAGIC 0x0A
+#define PCX_VGA_PALETTE_MARK 0x0C   /* Before the 768 bytes at the end */
+#define PCX_PALETTE_SIZE 768
+
+static int
+gagt_pcx_word (const unsigned char *data, int offset)
+{
+  return data[offset] | data[offset + 1] << 8;
+}
+
+/* Run-length decode one row of every plane, need bytes, into line; a short
+   file leaves the rest zero.  Advances *p. */
+static void
+gagt_pcx_unpack_row (const unsigned char **p, const unsigned char *end,
+                     unsigned char *line, int need)
+{
+  int got = 0;
+
+  while (got < need && *p < end)
+    {
+      int c = *(*p)++;
+      if ((c & 0xC0) == 0xC0)
+        {
+          int count = c & 0x3F;
+          if (*p == end)
+            break;
+          c = *(*p)++;
+          while (count-- > 0 && got < need)
+            line[got++] = c;
+        }
+      else
+        line[got++] = c;
+    }
+  if (got < need)
+    memset (line + got, 0, need - got);
+}
+
+/* The 768-byte RGB palette: VGA's at the end of the file (grey if it is
+   missing), black and white for CGA, the header's 16 colours for EGA. */
+static void
+gagt_pcx_palette (const unsigned char *data, long length, int bpp,
+                  int planes, unsigned char *palette)
+{
+  int i;
+
+  memset (palette, 0, PCX_PALETTE_SIZE);
+  if (bpp == 8 && length >= PCX_PALETTE_SIZE + 1
+      && data[length - PCX_PALETTE_SIZE - 1] == PCX_VGA_PALETTE_MARK)
+    memcpy (palette, data + length - PCX_PALETTE_SIZE, PCX_PALETTE_SIZE);
+  else if (bpp == 8)
+    for (i = 0; i < 256; i++)
+      palette[i * 3] = palette[i * 3 + 1] = palette[i * 3 + 2] = i;
+  else if (planes == 1)
+    {
+      /* CGA high resolution: black and white */
+      palette[3] = palette[4] = palette[5] = 0xFF;
+    }
+  else
+    memcpy (palette, data + PCX_EGA_PALETTE, 48);
+}
+
 /*
  * Decode a PCX file to one byte per pixel and a 768-byte RGB palette:
  * 8 bits in one plane with the palette at the end, or 1 bit in up to four
@@ -177,13 +250,14 @@ gagt_pcx_decode (const unsigned char *data, long length,
   const unsigned char *p, *end;
   unsigned char *pixels, *line;
 
-  if (length < 129 || data[0] != 0x0A || data[2] != 1)
+  if (length < PCX_HEADER_SIZE + 1 || data[PCX_MAGIC_AT] != PCX_MAGIC
+      || data[PCX_ENCODING] != 1)
     return NULL;
-  bpp = data[3];
-  w = (data[8] | data[9] << 8) - (data[4] | data[5] << 8) + 1;
-  h = (data[10] | data[11] << 8) - (data[6] | data[7] << 8) + 1;
-  planes = data[65];
-  bpl = data[66] | data[67] << 8;
+  bpp = data[PCX_BITS_PER_PIXEL];
+  w = gagt_pcx_word (data, PCX_XMAX) - gagt_pcx_word (data, PCX_XMIN) + 1;
+  h = gagt_pcx_word (data, PCX_YMAX) - gagt_pcx_word (data, PCX_YMIN) + 1;
+  planes = data[PCX_PLANES];
+  bpl = gagt_pcx_word (data, PCX_BYTES_PER_LINE);
   if (w <= 0 || h <= 0 || w > GAGT_MAX_DIMENSION || h > GAGT_MAX_DIMENSION)
     return NULL;
   if (!((bpp == 8 && planes == 1) || (bpp == 1 && planes >= 1 && planes <= 4)))
@@ -200,30 +274,11 @@ gagt_pcx_decode (const unsigned char *data, long length,
       return NULL;
     }
 
-  p = data + 128;
+  p = data + PCX_HEADER_SIZE;
   end = data + length;
   for (y = 0; y < h; y++)
     {
-      int need = bpl * planes, got = 0;
-
-      while (got < need && p < end)
-        {
-          int c = *p++;
-          if ((c & 0xC0) == 0xC0)
-            {
-              int count = c & 0x3F;
-              if (p == end)
-                break;
-              c = *p++;
-              while (count-- > 0 && got < need)
-                line[got++] = c;
-            }
-          else
-            line[got++] = c;
-        }
-      if (got < need)
-        memset (line + got, 0, need - got);
-
+      gagt_pcx_unpack_row (&p, end, line, bpl * planes);
       if (bpp == 8)
         memcpy (pixels + (size_t) y * w, line, w);
       else
@@ -234,20 +289,7 @@ gagt_pcx_decode (const unsigned char *data, long length,
     }
   free (line);
 
-  memset (palette, 0, 768);
-  if (bpp == 8 && length >= 769 && data[length - 769] == 0x0C)
-    memcpy (palette, data + length - 768, 768);
-  else if (bpp == 8)
-    for (x = 0; x < 256; x++)
-      palette[x * 3] = palette[x * 3 + 1] = palette[x * 3 + 2] = x;
-  else if (planes == 1)
-    {
-      /* CGA high resolution: black and white */
-      palette[3] = palette[4] = palette[5] = 0xFF;
-    }
-  else
-    memcpy (palette, data + 16, 48);
-
+  gagt_pcx_palette (data, length, bpp, planes, palette);
   *width = w;
   *height = h;
   return pixels;
@@ -333,6 +375,66 @@ gagt_bmp_write (int fd, int w, int h,
   return filesize;
 }
 
+/* A PCX file says what screen it was saved from; believe it over the
+   extension's 640x350 when it is one of the EGA or VGA screens. */
+static void
+gagt_picture_screen_for (const unsigned char *data, long length,
+                         int *screen_w, int *screen_h)
+{
+  int hs, vs;
+
+  if (*screen_w != 640 || *screen_h != 350
+      || length < PCX_SCREEN_HEIGHT + 2 || data[PCX_MAGIC_AT] != PCX_MAGIC)
+    return;
+  hs = gagt_pcx_word (data, PCX_SCREEN_WIDTH);
+  vs = gagt_pcx_word (data, PCX_SCREEN_HEIGHT);
+  if ((hs == 320 && vs == 200) || (hs == 640 && vs == 200)
+      || (hs == 640 && vs == 480))
+    {
+      *screen_w = hs;
+      *screen_h = vs;
+    }
+}
+
+/* How a w x h picture drawn for a screen_w x screen_h screen (0 x 0:
+   unknown) is shown: its pixel's height over its width with the screen
+   filling 4:3, points per pixel across, the whole number of device pixels
+   each pixel becomes across, and the stretched bitmap's height. */
+typedef struct {
+  double aspect, points;
+  int scale_x, out_h;
+} gagt_geometry_t;
+
+static gagt_geometry_t
+gagt_picture_geometry (int w, int h, int screen_w, int screen_h)
+{
+  gagt_geometry_t g;
+
+  if (screen_w > 0 && w <= screen_w && h <= screen_h)
+    {
+      g.aspect = (3.0 * screen_w) / (4.0 * screen_h);
+      g.points = (double) GAGT_SCREEN_WIDTH / screen_w;
+    }
+  else
+    {
+      g.aspect = 1.0;
+      g.points = 1.0;
+    }
+
+  /* Two device pixels to the point, at least one to the pixel */
+  g.scale_x = (int) (2.0 * g.points + 0.5);
+  if (g.scale_x < 1)
+    g.scale_x = 1;
+  while (g.scale_x > 1 && (long) w * g.scale_x > GAGT_MAX_DIMENSION)
+    g.scale_x--;
+  g.out_h = (int) (h * g.aspect * g.scale_x + 0.5);
+  if (g.out_h < 1)
+    g.out_h = 1;
+  if (g.out_h > GAGT_MAX_DIMENSION)
+    g.out_h = GAGT_MAX_DIMENSION;
+  return g;
+}
+
 /*
  * Decode the file, correct its shape for the screen it was drawn for and
  * register it with glkimp.  Fills in the entry's resource and size.
@@ -341,10 +443,10 @@ static int
 gagt_picture_load (gagt_picture_t *picture)
 {
   char *path, bmppath[1024];
-  unsigned char *data, *pixels, *stretched, palette[768];
+  unsigned char *data, *pixels, *stretched, palette[PCX_PALETTE_SIZE];
   long length, bmplength;
-  int screen_w = 0, screen_h = 0, w, h, scale_x, out_h, fd;
-  double aspect, points;
+  int screen_w = 0, screen_h = 0, w, h, fd;
+  gagt_geometry_t g;
 
   path = gagt_picture_find (picture->name, &screen_w, &screen_h);
   if (!path)
@@ -354,19 +456,7 @@ gagt_picture_load (gagt_picture_t *picture)
   if (!data)
     return FALSE;   /* rmalloc'd: rfree() it */
 
-  /* A PCX file says what screen it was saved from; believe it when it is
-     one of the EGA or VGA screens. */
-  if (screen_w == 640 && screen_h == 350 && length > 74 && data[0] == 0x0A)
-    {
-      int hs = data[70] | data[71] << 8, vs = data[72] | data[73] << 8;
-      if ((hs == 320 && vs == 200) || (hs == 640 && vs == 200)
-          || (hs == 640 && vs == 480))
-        {
-          screen_w = hs;
-          screen_h = vs;
-        }
-    }
-
+  gagt_picture_screen_for (data, length, &screen_w, &screen_h);
   pixels = gagt_pcx_decode (data, length, &w, &h, palette);
   rfree (data);
   if (!pixels)
@@ -376,31 +466,8 @@ gagt_picture_load (gagt_picture_t *picture)
   if (screen_w == 640 && screen_h == 200 && w <= 320)
     screen_w = 320;
 
-  if (screen_w > 0 && w <= screen_w && h <= screen_h)
-    {
-      /* A pixel's height over its width, with the screen filling 4:3 */
-      aspect = (3.0 * screen_w) / (4.0 * screen_h);
-      points = (double) GAGT_SCREEN_WIDTH / screen_w;
-    }
-  else
-    {
-      aspect = 1.0;
-      points = 1.0;
-    }
-
-  /* Two device pixels to the point, at least one to the pixel */
-  scale_x = (int) (2.0 * points + 0.5);
-  if (scale_x < 1)
-    scale_x = 1;
-  while (scale_x > 1 && (long) w * scale_x > GAGT_MAX_DIMENSION)
-    scale_x--;
-  out_h = (int) (h * aspect * scale_x + 0.5);
-  if (out_h < 1)
-    out_h = 1;
-  if (out_h > GAGT_MAX_DIMENSION)
-    out_h = GAGT_MAX_DIMENSION;
-
-  stretched = gagt_picture_stretch (pixels, w, h, scale_x, out_h);
+  g = gagt_picture_geometry (w, h, screen_w, screen_h);
+  stretched = gagt_picture_stretch (pixels, w, h, g.scale_x, g.out_h);
   free (pixels);
   if (!stretched)
     return FALSE;
@@ -413,7 +480,7 @@ gagt_picture_load (gagt_picture_t *picture)
       free (stretched);
       return FALSE;
     }
-  bmplength = gagt_bmp_write (fd, w * scale_x, out_h, palette, stretched);
+  bmplength = gagt_bmp_write (fd, w * g.scale_x, g.out_h, palette, stretched);
   free (stretched);
   if (bmplength == 0)
     {
@@ -423,8 +490,8 @@ gagt_picture_load (gagt_picture_t *picture)
 
   picture->resno = gli_add_resource_from_path (GAGT_PICT_USAGE, bmppath,
                                                0, (glui32) bmplength);
-  picture->width = (int) (w * points + 0.5);
-  picture->height = (int) (h * aspect * points + 0.5);
+  picture->width = (int) (w * g.points + 0.5);
+  picture->height = (int) (h * g.aspect * g.points + 0.5);
   return picture->resno != 0;
 }
 

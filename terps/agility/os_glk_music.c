@@ -88,14 +88,17 @@ static int gagt_song_count = 0;
 static schanid_t gagt_channel = NULL;
 static int gagt_channel_tried = FALSE;
 
-static int gagt_song_playing = FALSE;     /* Started, and not yet ended */
-static int gagt_song_paused = FALSE;      /* SuspendSong */
-static int gagt_song_repeat = FALSE;      /* RepeatSong, not yet ended */
-static glui32 gagt_song_resno = 0;        /* The one playing */
-
-/* The notify value of the latest play, so that the end of a song that has
-   since been stopped or replaced is not taken for the end of this one. */
-static glui32 gagt_song_generation = 0;
+/* The song in the channel. */
+static struct {
+  int playing;             /* Started, and not yet ended */
+  int paused;              /* SuspendSong */
+  int repeat;              /* RepeatSong, not yet ended */
+  glui32 resno;            /* The one playing */
+  /* The notify value of the latest play, so that the end of a song that
+     has since been stopped or replaced is not taken for the end of this
+     one. */
+  glui32 generation;
+} gagt_now = { FALSE, FALSE, FALSE, 0, 0 };
 
 
 /*---------------------------------------------------------------------*/
@@ -292,25 +295,32 @@ gagt_song_channel (void)
   return gagt_channel;
 }
 
+/* A new notify value, so that no end of an earlier play matches. */
+static void
+gagt_song_new_generation (void)
+{
+  gagt_now.generation = (gagt_now.generation % 0xfffff) + 1;
+}
+
 static void
 gagt_song_start (glui32 resno)
 {
-  gagt_song_generation = (gagt_song_generation % 0xfffff) + 1;
-  gagt_song_resno = resno;
-  gagt_song_paused = FALSE;
-  gagt_song_playing = glk_schannel_play_ext (gagt_channel, resno, 1,
-                                             gagt_song_generation) != 0;
-  if (!gagt_song_playing)
-    gagt_song_repeat = FALSE;
+  gagt_song_new_generation ();
+  gagt_now.resno = resno;
+  gagt_now.paused = FALSE;
+  gagt_now.playing = glk_schannel_play_ext (gagt_channel, resno, 1,
+                                            gagt_now.generation) != 0;
+  if (!gagt_now.playing)
+    gagt_now.repeat = FALSE;
 }
 
 static void
 gagt_song_stop (void)
 {
-  if (gagt_channel && gagt_song_playing)
+  if (gagt_channel && gagt_now.playing)
     glk_schannel_stop (gagt_channel);
-  gagt_song_playing = gagt_song_paused = gagt_song_repeat = FALSE;
-  gagt_song_generation = (gagt_song_generation % 0xfffff) + 1;
+  gagt_now.playing = gagt_now.paused = gagt_now.repeat = FALSE;
+  gagt_song_new_generation ();
 }
 
 /*
@@ -322,12 +332,12 @@ gagt_song_stop (void)
 void
 gagt_music_notify (const event_t *event)
 {
-  if (!gagt_song_playing || event->val2 != gagt_song_generation)
+  if (!gagt_now.playing || event->val2 != gagt_now.generation)
     return;
-  if (gagt_song_repeat && sound_on && gagt_channel)
-    gagt_song_start (gagt_song_resno);
+  if (gagt_now.repeat && sound_on && gagt_channel)
+    gagt_song_start (gagt_now.resno);
   else
-    gagt_song_playing = gagt_song_repeat = FALSE;
+    gagt_now.playing = gagt_now.repeat = FALSE;
 }
 
 int
@@ -346,12 +356,12 @@ musiccmd (int cmd, int song)
       gagt_output_flush ();
       if (!gagt_song_load (cmd == MUSIC_REPEAT_OWN ? gagt_song_own () : song, &resno))
         return 0;
-      gagt_song_repeat = cmd != 1;
+      gagt_now.repeat = cmd != MUSIC_PLAY;
       gagt_song_start (resno);
       return 0;
 
     case MUSIC_END_REPEAT:
-      gagt_song_repeat = FALSE;
+      gagt_now.repeat = FALSE;
       return 0;
 
     case MUSIC_STOP:
@@ -359,18 +369,18 @@ musiccmd (int cmd, int song)
       return 0;
 
     case MUSIC_SUSPEND:
-      if (gagt_song_playing && !gagt_song_paused)
+      if (gagt_now.playing && !gagt_now.paused)
         {
           glk_schannel_pause (gagt_channel);
-          gagt_song_paused = TRUE;
+          gagt_now.paused = TRUE;
         }
       return 0;
 
     case MUSIC_RESUME:
-      if (gagt_song_playing && gagt_song_paused)
+      if (gagt_now.playing && gagt_now.paused)
         {
           glk_schannel_unpause (gagt_channel);
-          gagt_song_paused = FALSE;
+          gagt_now.paused = FALSE;
         }
       return 0;
 
@@ -394,7 +404,7 @@ musiccmd (int cmd, int song)
       return 0;
 
     case MUSIC_IS_PLAYING:
-      return gagt_song_playing ? -1 : 0;
+      return gagt_now.playing ? -1 : 0;
 
     case MUSIC_SOUND_IS_ON:
       return sound_on && gagt_song_channel () ? -1 : 0;
