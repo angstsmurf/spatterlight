@@ -39,6 +39,7 @@
 #include "detect_game.h"
 #include "scott_input.h"
 #include "scott_actions.h"
+#include "scott_opcodes.h"
 #include "scott_display.h"
 #include "taylordraw.h"
 #include "randomness.h"
@@ -66,15 +67,69 @@ static const char *battle_messages[NUM_BATTLE_MESSAGES];
 static uint8_t enemy_table[ENEMY_TABLE_SIZE];
 static uint8_t *blood_image_data;
 
-/* Battle outcome constants */
+/* The game's counters and bit flags */
+#define STAMINA_COUNTER 3
+#define PROVISIONS_COUNTER 5
+#define LOG_COUNTER 6
+#define CREW_STRENGTH_COUNTER 7
+/* Set when a battle is lost or run from, cleared when it is won */
+#define BATTLE_LOST_FLAG 6
+
+/* On the Banshee there is nowhere to run to */
+#define ROOM_BANSHEE 1
+/* Its picture gets PatchCryptImage() */
+#define ROOM_CRYPT 13
+/* The loose plank: some Spectrum versions have no text for it */
+#define PLANK_ITEM 125
+
 /* The player's skill and the crew's strike never change */
 #define PLAYER_STRIKE 9
+/* What the loser of a round loses */
+#define DAMAGE_PER_LOSS 2
+
+/* The battle messages come in groups of five, one group for each outcome,
+   with the boat battle's groups 16 further on */
+#define LOSS_MESSAGES 1
+#define VICTORY_MESSAGES 6
+#define DRAW_MESSAGES 11
+#define MESSAGES_PER_GROUP 5
+#define BOAT_MESSAGES_OFFSET 16
+
+/* Battle outcome constants */
 
 #define VICTORY 0
 #define LOSS 1
 #define DRAW 2
 #define FLEE 3
 #define BATTLE_ERROR 99
+
+/* The battle display: the status window, PANEL_ROWS high, is split into a
+   text panel for each side and a dice window for each die. In each panel:
+   the dice on row 1 (sum from column 6), their numbers on row 2, the
+   strike on row 4 and the stamina on row 5, values from column 11. */
+#define PANEL_ROWS 7
+#define PANEL_TEXT_COLUMN 2
+#define PANEL_SUM_COLUMN 6
+#define PANEL_VALUE_COLUMN 11
+#define PANEL_DICE_ROW 1
+#define PANEL_NUMBERS_ROW 2
+#define PANEL_STRIKE_ROW 4
+#define PANEL_STAMINA_ROW 5
+/* The sum is cleared this far: the rest of the row is the player's "YOU" */
+#define PANEL_SUM_WIDTH 10
+
+/* The dice roll a step every DICE_STEP_MS. The enemy's stop by themselves
+   after ENEMY_MIN_ROLLS steps and up to ENEMY_EXTRA_ROLLS more, then their
+   result stays on the screen for RESULT_PAUSE_MS before ours roll. */
+#define DICE_STEP_MS 60
+#define RESULT_PAUSE_MS 1000
+#define ENEMY_MIN_ROLLS 20
+#define ENEMY_EXTRA_ROLLS 10
+
+#define C64_DICE_COLOUR 0x2724c4
+#define ZX_DICE_COLOUR 0xff0000
+/* U+2680, the die face with one pip; the others follow it */
+#define UNICODE_DIE_FACE_ONE 0x2680
 
 /* Dice rendering parameters, computed from the available window size */
 static glui32 dice_pixel_size, dice_x_offset, dice_y_offset;
@@ -93,8 +148,7 @@ static void swap_stamina_and_crew_strength(void);
 static void blood_battle(void);
 
 /* Displays the player's character sheet, mirroring the Fighting Fantasy
-   adventure sheet format. Player skill and crew strike are fixed at 9.
-   Game counters: [3]=stamina, [5]=provisions, [6]=log, [7]=crew strength. */
+   adventure sheet format. Player skill and crew strike are fixed at 9. */
 void AdventureSheet(void)
 {
     glk_stream_set_current(glk_window_get_stream(Bottom));
@@ -103,37 +157,43 @@ void AdventureSheet(void)
     Output("SKILL      :");
     OutputNumber(PLAYER_STRIKE);
     Output("      STAMINA      :");
-    OutputNumber(Counters[3]);
+    OutputNumber(Counters[STAMINA_COUNTER]);
     Output("\nLOG        :");
-    OutputNumber(Counters[6]);
-    if (Counters[6] < 10)
+    OutputNumber(Counters[LOG_COUNTER]);
+    if (Counters[LOG_COUNTER] < 10)
         Output("      PROVISIONS   :");
     else
         Output("     PROVISIONS   :"); /* one less space for 2-digit numbers */
-    OutputNumber(Counters[5]);
+    OutputNumber(Counters[PROVISIONS_COUNTER]);
     Output("\nCREW STRIKE:");
     OutputNumber(PLAYER_STRIKE);
     Output("      CREW STRENGTH:");
-    OutputNumber(Counters[7]);
+    OutputNumber(Counters[CREW_STRENGTH_COUNTER]);
     Output("\n\n * * * * * * * * * * * * * * * * * * * * *\n\n");
     ListInventory(0);
     Output("\n");
     glk_set_style(style_Normal);
 }
 
-/* Handles Seas of Blood-specific action codes triggered by the game engine.
-     0 = no-op
-     1 = increment the log (tracking voyage progress)
-     2 = initiate combat with an enemy at the current location */
+/* Seas of Blood's action codes (opcode 89 with an argument) */
+enum {
+    BLOOD_NOTHING = 0,
+    /* increment the log (tracking voyage progress) */
+    BLOOD_ADVANCE_LOG = 1,
+    /* initiate combat with an enemy at the current location */
+    BLOOD_BATTLE = 2,
+};
+
+/* Handles Seas of Blood-specific action codes triggered by the game engine */
 void BloodAction(int p)
 {
     switch (p) {
-    case 0:
+    case BLOOD_NOTHING:
         break;
-    case 1:
-        Counters[6]++;
+    case BLOOD_ADVANCE_LOG:
+        Counters[LOG_COUNTER]++;
         break;
-    case 2:
+    case BLOOD_BATTLE:
         Look();
         Output("You are attacked \n");
         Output("<HIT ENTER> \n");
@@ -196,7 +256,7 @@ void SeasOfBloodRoomImage(void)
     if (should_draw_object_images)
         DrawObjectImages(-1,-1);
 
-    if (MyLoc == 13)
+    if (MyLoc == ROOM_CRYPT)
         PatchCryptImage();
 
     if (Graphics != NULL)
@@ -292,22 +352,22 @@ static void draw_border(winid_t win)
 static void redraw_static_text(winid_t win, int boatflag)
 {
     glk_stream_set_current(glk_window_get_stream(win));
-    glk_window_move_cursor(win, 2, 4);
+    glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STRIKE_ROW);
 
     if (boatflag) {
         glk_put_string("STRIKE  :\n");
-        glk_window_move_cursor(win, 2, 5);
+        glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STAMINA_ROW);
         glk_put_string("CRW STR :");
     } else {
         glk_put_string("SKILL   :\n");
-        glk_window_move_cursor(win, 2, 5);
+        glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STAMINA_ROW);
         glk_put_string("STAMINA :");
     }
 
     if (win == BattleRight) {
         glui32 width;
         glk_window_get_size(BattleRight, &width, 0);
-        glk_window_move_cursor(BattleRight, width - 6, 1);
+        glk_window_move_cursor(BattleRight, width - 6, PANEL_DICE_ROW);
         glk_put_string("YOU");
     }
 }
@@ -352,13 +412,13 @@ static void setup_battle_screen(int boatflag)
        the main text window), so open one for the duration of the battle.
        blood_battle() closes it again. */
     if (Top == Bottom) {
-        Top = glk_window_open(Bottom, winmethod_Above | winmethod_Fixed, 7,
+        Top = glk_window_open(Bottom, winmethod_Above | winmethod_Fixed, PANEL_ROWS,
             wintype_TextGrid, GLK_STATUS_ROCK);
         if (Top == NULL)
             Top = Bottom;
     }
     winid_t parent = glk_window_get_parent(Top);
-    glk_window_set_arrangement(parent, winmethod_Above | winmethod_Fixed, 7, Top);
+    glk_window_set_arrangement(parent, winmethod_Above | winmethod_Fixed, PANEL_ROWS, Top);
 
     glk_window_clear(Top);
     glk_window_clear(Bottom);
@@ -386,7 +446,7 @@ static void setup_battle_screen(int boatflag)
         glk_window_clear(RightDiceWin);
     }
 
-    dice_colour = PaletteHasC64Colours() ? 0x2724c4 : 0xff0000;
+    dice_colour = PaletteHasC64Colours() ? C64_DICE_COLOUR : ZX_DICE_COLOUR;
 
     redraw_battle_screen(boatflag);
 }
@@ -500,15 +560,15 @@ static void update_dice(int our_turn, int left_dice, int right_dice)
 
     winid_t win = our_turn ? BattleRight : Top;
 
-    glk_window_move_cursor(win, 2, 1);
+    glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_DICE_ROW);
 
     glk_stream_set_current(glk_window_get_stream(win));
 
-    glk_put_char_uni(0x2680 + left_dice);
+    glk_put_char_uni(UNICODE_DIE_FACE_ONE + left_dice);
     glk_put_char('+');
-    glk_put_char_uni(0x2680 + right_dice);
+    glk_put_char_uni(UNICODE_DIE_FACE_ONE + right_dice);
 
-    glk_window_move_cursor(win, 2, 2);
+    glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_NUMBERS_ROW);
     SOBPrint(win, "%d %d", left_dice + 1, right_dice + 1);
 }
 
@@ -518,12 +578,12 @@ static void print_sum(int our_turn, int sum, int strike)
     winid_t win = our_turn ? BattleRight : Top;
     glk_stream_set_current(glk_window_get_stream(win));
 
-    glk_window_move_cursor(win, 6, 1);
+    glk_window_move_cursor(win, PANEL_SUM_COLUMN, PANEL_DICE_ROW);
 
     SOBPrint(win, "+ %d = %d", strike, sum);
 
     glk_stream_set_current(glk_window_get_stream(BattleRight));
-    glk_window_move_cursor(BattleRight, 6, 1);
+    glk_window_move_cursor(BattleRight, PANEL_SUM_COLUMN, PANEL_DICE_ROW);
     SOBPrint(BattleRight, "+ %d = ", PLAYER_STRIKE);
 }
 
@@ -534,20 +594,20 @@ static void update_result(int our_turn, int strike, int stamina, int boatflag)
     winid_t win = our_turn ? BattleRight : Top;
     glk_stream_set_current(glk_window_get_stream(win));
 
-    glk_window_move_cursor(win, 2, 4);
+    glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STRIKE_ROW);
 
     if (boatflag) {
         SOBPrint(win, "STRIKE  : %d\n", strike);
-        glk_window_move_cursor(win, 2, 5);
+        glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STAMINA_ROW);
         SOBPrint(win, "CRW STR : %d", stamina);
     } else {
         SOBPrint(win, "SKILL   : %d\n", strike);
-        glk_window_move_cursor(win, 2, 5);
+        glk_window_move_cursor(win, PANEL_TEXT_COLUMN, PANEL_STAMINA_ROW);
         SOBPrint(win, "STAMINA : %d", stamina);
     }
 }
 
-/* Blanks a row of both battle panels from column 11, at most max_blanks
+/* Blanks a row of both battle panels from PANEL_VALUE_COLUMN, at most max_blanks
    columns of it and never the right border (column width - 2: in a narrow
    panel, more blanks would wrap onto the next row), then redraws the
    borders. */
@@ -560,24 +620,23 @@ static void clear_panel_row(glui32 row, int max_blanks)
         glk_window_get_size(win, &width, 0);
         glk_stream_set_current(glk_window_get_stream(win));
 
-        glk_window_move_cursor(win, 11, row);
-        for (int i = 0; i < max_blanks && 11 + i < (int)width - 2; i++)
+        glk_window_move_cursor(win, PANEL_VALUE_COLUMN, row);
+        for (int i = 0; i < max_blanks && PANEL_VALUE_COLUMN + i < (int)width - 2; i++)
             glk_put_string(" ");
         draw_border(win);
     }
 }
 
-/* Clears the dice sum in both battle panels. Ten columns: the rest of the
-   row is the player's "YOU". */
+/* Clears the dice sum in both battle panels */
 static void clear_result(void)
 {
-    clear_panel_row(1, 10);
+    clear_panel_row(PANEL_DICE_ROW, PANEL_SUM_WIDTH);
 }
 
 /* Clears the stamina/crew strength value line in both panels before updating. */
 static void clear_stamina(void)
 {
-    clear_panel_row(5, INT_MAX);
+    clear_panel_row(PANEL_STAMINA_ROW, INT_MAX);
 }
 
 /* Handles window resize during combat. Tears down and rebuilds the entire
@@ -592,7 +651,7 @@ static void RearrangeBattleDisplay(const Enemy *enemy)
     SeasOfBloodRoomImage();
     setup_battle_screen(enemy->boatflag);
     update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
-    update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[STAMINA_COUNTER], enemy->boatflag);
     draw_border(Top);
     draw_border(BattleRight);
     redraw_static_text(Top, enemy->boatflag);
@@ -605,7 +664,7 @@ static void RearrangeBattleDisplay(const Enemy *enemy)
    The enemy's dice animate on a timer and stop automatically after a random
    number of rolls. The player then sees their dice animate and presses
    ENTER to stop them. The player may also press X to flee (land combat
-   only, not allowed at sea (location 1)).
+   only, not on board the Banshee (ROOM_BANSHEE)).
 
    Returns VICTORY, LOSS, DRAW, or FLEE. */
 static int roll_dice(const Enemy *enemy)
@@ -613,7 +672,7 @@ static int roll_dice(const Enemy *enemy)
     clear_result();
     redraw_static_text(BattleRight, enemy->boatflag);
 
-    glk_request_timer_events(60);
+    glk_request_timer_events(DICE_STEP_MS);
     int rolls = 0;
     int our_turn = 0;
     int left_dice = 1 + erkyrath_random() % 6;
@@ -623,20 +682,20 @@ static int roll_dice(const Enemy *enemy)
     int their_dice_stopped = 0;
 
     event_t event;
-    int enemy_rolls = 20 + erkyrath_random() % 10;
+    int enemy_rolls = ENEMY_MIN_ROLLS + erkyrath_random() % ENEMY_EXTRA_ROLLS;
     glk_cancel_char_event(Top);
     glk_request_char_event(Top);
 
     glk_stream_set_current(glk_window_get_stream(Bottom));
     glk_put_string("Their throw");
 
-    int delay = 60;
+    int delay = DICE_STEP_MS;
 
     while (1) {
         glk_select(&event);
         if (event.type == evtype_Timer) {
             if (their_dice_stopped) {
-                glk_request_timer_events(60);
+                glk_request_timer_events(DICE_STEP_MS);
                 their_dice_stopped = 0;
                 print_sum(our_turn, their_result, enemy->strike);
                 our_turn = 1;
@@ -666,7 +725,7 @@ static int roll_dice(const Enemy *enemy)
                 their_result = left_dice + right_dice + enemy->strike;
                 SOBPrint(Bottom, "Their result: %d + %d + %d = %d\n", left_dice,
                     right_dice, enemy->strike, their_result);
-                glk_request_timer_events(1000);
+                glk_request_timer_events(RESULT_PAUSE_MS);
                 their_dice_stopped = 1;
             }
         }
@@ -685,7 +744,7 @@ static int roll_dice(const Enemy *enemy)
                 } else {
                     return DRAW;
                 }
-            } else if (MyLoc != 1 && (event.val1 == 'X' || event.val1 == 'x')) {
+            } else if (MyLoc != ROOM_BANSHEE && (event.val1 == 'X' || event.val1 == 'x')) {
                 MyLoc = SavedRoom;
                 return FLEE;
             } else {
@@ -725,23 +784,30 @@ static void BattleHitEnter(const Enemy *enemy)
 }
 
 /* Main combat loop. Repeats dice rounds until one side's stamina reaches 0,
-   or the player flees. Each loss deals 2 stamina damage.
-   BitFlag 6 is the "battle lost" flag used by the game engine.
+   or the player flees. Each loss deals 2 stamina damage (DAMAGE_PER_LOSS).
+   BATTLE_LOST_FLAG is the "battle lost" flag used by the game engine.
    Battle messages are organized in groups of 5, offset by 16 for boat combat:
-     [1-5]  = player hit messages,   [17-21] = boat: player hit
-     [6-10] = enemy hit messages,    [22-26] = boat: enemy hit
-     [11-15]= draw messages,         [27-31] = boat: draw */
+     [1-5]  = player hit messages,   [17-21] = boat: player hit (LOSS_MESSAGES)
+     [6-10] = enemy hit messages,    [22-26] = boat: enemy hit (VICTORY_MESSAGES)
+     [11-15]= draw messages,         [27-31] = boat: draw (DRAW_MESSAGES) */
+/* One of the five messages of a group, chosen at random */
+static const char *battle_message(int group, int boatflag)
+{
+    return battle_messages[group + erkyrath_random() % MESSAGES_PER_GROUP
+        + BOAT_MESSAGES_OFFSET * boatflag];
+}
+
 static void battle_loop(Enemy *enemy)
 {
     /* AUTOWIN is defined by the headless and scene test builds
        (Makefile.headless, test/pictures/Makefile), which cannot throw dice. */
 #ifdef AUTOWIN
     glk_put_string("YOU HAVE WON!");
-    ClearBitFlag(6);
+    ClearBitFlag(BATTLE_LOST_FLAG);
     return;
 #endif
     update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
-    update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
+    update_result(1, PLAYER_STRIKE, Counters[STAMINA_COUNTER], enemy->boatflag);
     do {
         int result = roll_dice(enemy);
         glk_cancel_char_event(Top);
@@ -751,61 +817,61 @@ static void battle_loop(Enemy *enemy)
         glk_stream_set_current(glk_window_get_stream(Bottom));
         if (result == LOSS) {
             /* Player takes 2 stamina (or crew strength) damage */
-            Counters[3] -= 2;
+            Counters[STAMINA_COUNTER] -= DAMAGE_PER_LOSS;
 
-            if (Counters[3] <= 0) {
+            if (Counters[STAMINA_COUNTER] <= 0) {
                 SOBPrint(Bottom, "%s",
                     enemy->boatflag ? "THE BANSHEE HAS BEEN SUNK!"
                              : "YOU HAVE BEEN KILLED!");
-                Counters[3] = 0;
-                SetBitFlag(6);
-                Counters[7] = 0;
+                Counters[STAMINA_COUNTER] = 0;
+                SetBitFlag(BATTLE_LOST_FLAG);
+                Counters[CREW_STRENGTH_COUNTER] = 0;
             } else {
-                SOBPrint(Bottom, "%s", battle_messages[1 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
+                SOBPrint(Bottom, "%s", battle_message(LOSS_MESSAGES, enemy->boatflag));
             }
         } else if (result == VICTORY) {
             /* Enemy takes 2 stamina damage */
-            enemy->stamina -= 2;
+            enemy->stamina -= DAMAGE_PER_LOSS;
             if (enemy->stamina <= 0) {
                 glk_put_string("YOU HAVE WON!");
-                ClearBitFlag(6);
+                ClearBitFlag(BATTLE_LOST_FLAG);
                 enemy->stamina = 0;
             } else {
-                SOBPrint(Bottom, "%s", battle_messages[6 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
+                SOBPrint(Bottom, "%s", battle_message(VICTORY_MESSAGES, enemy->boatflag));
             }
         } else if (result == FLEE) {
-            SetBitFlag(6);
+            SetBitFlag(BATTLE_LOST_FLAG);
             MyLoc = SavedRoom;
             return;
         } else {
             /* Draw — no damage dealt */
-            SOBPrint(Bottom, "%s", battle_messages[11 + erkyrath_random() % 5 + 16 * enemy->boatflag]);
+            SOBPrint(Bottom, "%s", battle_message(DRAW_MESSAGES, enemy->boatflag));
         }
 
-        if (Counters[3] > 0 && enemy->stamina > 0) {
+        if (Counters[STAMINA_COUNTER] > 0 && enemy->stamina > 0) {
             glk_put_string("\n\n<ENTER> to roll dice");
             if (!enemy->boatflag)
                 glk_put_string("    <X> to run");
         }
 
         update_result(0, enemy->strike, enemy->stamina, enemy->boatflag);
-        update_result(1, PLAYER_STRIKE, Counters[3], enemy->boatflag);
+        update_result(1, PLAYER_STRIKE, Counters[STAMINA_COUNTER], enemy->boatflag);
 
         BattleHitEnter(enemy);
         SOBPrint(Bottom, "\n\n");
         glk_window_clear(Bottom);
 
-    } while (enemy->stamina > 0 && Counters[3] > 0);
+    } while (enemy->stamina > 0 && Counters[STAMINA_COUNTER] > 0);
 }
 
-/* Swaps Counters[3] (stamina) and Counters[7] (crew strength) so that the
-   battle system's damage to Counters[3] actually affects crew strength
+/* Swaps Counters[STAMINA_COUNTER] (stamina) and Counters[CREW_STRENGTH_COUNTER] (crew strength) so that the
+   battle system's damage to Counters[STAMINA_COUNTER] actually affects crew strength
    during ship combat. Called before and after ship battles. */
 static void swap_stamina_and_crew_strength(void)
 {
-    uint8_t temp = Counters[7];
-    Counters[7] = Counters[3];
-    Counters[3] = temp;
+    uint8_t temp = Counters[CREW_STRENGTH_COUNTER];
+    Counters[CREW_STRENGTH_COUNTER] = Counters[STAMINA_COUNTER];
+    Counters[STAMINA_COUNTER] = temp;
 }
 
 /* Map platform-specific system messages to the engine's canonical
@@ -858,42 +924,64 @@ static void MapBloodSysMessages(int c64)
          Some Spectrum versions are missing strings
          for the last object (the plank.)
          */
-        ReplaceItemText(&Items[125], "A loose plank");
-        Items[125].AutoGet = "PLAN";
+        ReplaceItemText(&Items[PLANK_ITEM], "A loose plank");
+        Items[PLANK_ITEM].AutoGet = "PLAN";
     }
 }
 
-/* Dropping the helmet destroys it (action code 89xx = destroy
-   item). If you wear then drop it, it works correctly (action code
-   80xx = move to current room). This appears to be an original bug,
-   so we patch the action table to use "move to room" instead.
-   Action indices differ between the Spectrum and C64 versions. */
+/* Dropping the helmet destroys it (OP_DESTROY_ITEM_2). If you wear then
+   drop it, it works correctly (OP_DROP_ITEM: move to current room). This
+   appears to be an original bug, so we patch the action table to use
+   "move to room" instead. Action indices differ between the Spectrum and
+   C64 versions. */
+#define DROP_HELMET_ACTION_ZX 154
+#define DROP_HELMET_ACTION_C64 156
+/* The action's first pair of opcodes: destroy the helmet, then clear a flag.
+   The patch makes it drop the helmet instead. */
+#define DESTROY_HELMET (OP_DESTROY_ITEM_2 * VOCAB_MULTIPLIER + OP_CLEAR_FLAG)
+#define DROP_HELMET (OP_DROP_ITEM * VOCAB_MULTIPLIER + OP_CLEAR_FLAG)
+
 static void PatchDropHelmet(void)
 {
-    if (Actions[154].Opcode[0] == 8910) {
-        /* Spectrum */
-        debug_print("Patching DROP HELMET!\n");
-        Actions[154].Opcode[0] = 8010;
-    } else if (Actions[156].Opcode[0] == 8910) {
-        /* C64 */
-        debug_print("Patching DROP HELMET!\n");
-        Actions[156].Opcode[0] = 8010;
+    static const int actions[] = { DROP_HELMET_ACTION_ZX, DROP_HELMET_ACTION_C64 };
+    for (size_t i = 0; i < sizeof actions / sizeof actions[0]; i++) {
+        if (actions[i] <= GameHeader.NumActions
+            && Actions[actions[i]].Opcode[0] == DESTROY_HELMET) {
+            debug_print("Patching DROP HELMET!\n");
+            Actions[actions[i]].Opcode[0] = DROP_HELMET;
+            return;
+        }
     }
 }
 
 /* Loads game-specific data that isn't part of the standard Scott Adams
    format: enemy stats, battle messages, object image data, and system
    messages. Data offsets differ between the C64 and ZX Spectrum versions. */
+/* Where the data that is not in the Scott Adams format starts, from the
+   file's baseline */
+typedef struct {
+    int enemy_table;
+    int battle_messages;
+    int object_images;
+} BloodDataOffsets;
+
+static const BloodDataOffsets zx_offsets = { 0x47b7, 0x71da, 0x3b10 };
+static const BloodDataOffsets c64_offsets = { 0x3fee, 0x82f6, 0x5299 };
+
+/* The object pictures are this long */
+#define OBJECT_IMAGE_DATA_LENGTH 2010
+
 void LoadExtraSeasOfBloodData(int c64)
 {
     const uint8_t *end = entire_file + file_length;
+    const BloodDataOffsets *offsets = (c64 == 1) ? &c64_offsets : &zx_offsets;
 
 /* MARK: Enemy table */
 
     /* Without a table there are no enemies, and so no battles */
     memset(enemy_table, ENEMY_TABLE_END_MARKER, ENEMY_TABLE_SIZE);
 
-    int offset = file_baseline_offset + ((c64 == 1) ? 0x3fee: 0x47b7);
+    int offset = file_baseline_offset + offsets->enemy_table;
     uint8_t *ptr = SeekToPos(offset);
     for (int ct = 0; ptr != NULL && ct < ENEMY_TABLE_SIZE - 1 && ptr < end; ct++) {
         enemy_table[ct] = *(ptr++);
@@ -906,7 +994,7 @@ void LoadExtraSeasOfBloodData(int c64)
     /* 32 compressed text strings for combat flavour text, organized in
        groups of 5 for player-hit, enemy-hit, and draw outcomes (personal
        and ship variants). See battle_loop() for indexing. */
-    offset = file_baseline_offset + ((c64 == 1) ? 0x82f6 : 0x71da);
+    offset = file_baseline_offset + offsets->battle_messages;
 
     ptr = SeekToPos(offset);
     for (int i = 0; i < NUM_BATTLE_MESSAGES; i++) {
@@ -917,9 +1005,9 @@ void LoadExtraSeasOfBloodData(int c64)
 
     /* Object sprite image data (2010 bytes) used by the TaylorDraw engine
        to render item images overlaid on room backgrounds. */
-    offset = file_baseline_offset + ((c64 == 1) ? 0x5299: 0x3b10);
+    offset = file_baseline_offset + offsets->object_images;
 
-    int data_length = 2010;
+    int data_length = OBJECT_IMAGE_DATA_LENGTH;
 
     ptr = SeekToPos(offset);
     if (ptr != NULL && ptr + data_length <= end) {
