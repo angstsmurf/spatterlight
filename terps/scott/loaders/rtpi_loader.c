@@ -36,6 +36,7 @@
 #include "rtpi_graphics.h"
 #include "rtpi_loader.h"
 #include "ti99_disk.h"
+#include "minmax.h"
 
 #define NUM_GROM_BANKS        5
 #define GROM_BANK_SIZE              0x2000
@@ -66,7 +67,7 @@
    boundary. */
 static void AddGromImage(USImageType usage, int index, uint16_t offset, uint16_t size, uint8_t *grom) {
 
-    if (offset >= GROM_SIZE)
+    if ((size_t)offset + size > GROM_SIZE)
         Fatal("Bad image data\n");
 
     uint8_t *imagedata = MemAlloc(size);
@@ -576,6 +577,15 @@ static uint8_t *load_rtpi_zip_payload(uint8_t *data, size_t datalength) {
     size_t grom_length;
     uint8_t *grom_data = extract_file_from_zip_data(data, datalength, "g.bin", &grom_length);
 
+    /* The code below reads the whole GROM_SIZE, so a short g.bin is
+       padded with zeros. */
+    if (grom_data && grom_length < GROM_SIZE) {
+        uint8_t *padded = MemCalloc(GROM_SIZE);
+        memcpy(padded, grom_data, grom_length);
+        free(grom_data);
+        grom_data = padded;
+    }
+
     /* If g.bin is not present, this may be the MAME zip format which
        splits the GROM across NUM_GROM_BANKS bank files (g3–g7). */
     if (!grom_data) {
@@ -589,7 +599,7 @@ static uint8_t *load_rtpi_zip_payload(uint8_t *data, size_t datalength) {
                 free(grom_data);
                 return NULL;
             }
-            memcpy(grom_data + GROM_BANK_SIZE * i, bank, bank_length);
+            memcpy(grom_data + GROM_BANK_SIZE * i, bank, MIN(bank_length, GROM_BANK_SIZE));
             free(bank);
         }
     }
