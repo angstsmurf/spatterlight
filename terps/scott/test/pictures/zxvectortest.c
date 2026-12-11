@@ -65,14 +65,15 @@ size_t file_length = 0;
 GameInfo *Game = NULL;
 Header GameHeader;
 
-/* VectorState normally lives in graphics/vector_common.c, which drags in the whole
-   Apple/Atari vector subsystem; we only need this one global. */
+/* VectorState and vector_image_shown normally live in graphics/vector_common.c,
+   which drags in the whole Apple/Atari vector subsystem; we only need these
+   two globals. */
 VectorStateType VectorState = NO_VECTOR_IMAGE;
+int vector_image_shown = -1;
 
 void Fatal(const char *msg) { fprintf(stderr, "Fatal: %s\n", msg); exit(1); }
 
-/* Unity-include the renderer (provides HowarthPictures, VectorState lives in
-   vector_common.c which we link). */
+/* Unity-include the renderer (provides HowarthPictures) */
 #include "line_drawing.c"
 
 static int render_dir(const char *dir) {

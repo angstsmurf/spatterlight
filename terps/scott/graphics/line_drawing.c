@@ -42,7 +42,6 @@ typedef struct {
 } pixel_to_draw;
 
 static VectorOpList pixels_to_draw = VECTOR_OPLIST(pixel_to_draw);
-int vector_image_shown = -1;
 
 /* Pixels emitted per slow-draw tick. Pairs with the 20 ms timer interval
  * used by DrawHowarthVectorPicture — change in step with it. */

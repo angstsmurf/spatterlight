@@ -28,6 +28,8 @@
 #define HOWARTH_VECTOR_DELAY 20
 
 VectorStateType VectorState = NO_VECTOR_IMAGE;
+/* The picture on screen, so that it is not drawn again, or -1 */
+int vector_image_shown = -1;
 
 void DrawSomeVectorPixels(int from_start) {
     if (CurrentSys == SYS_APPLE2) {

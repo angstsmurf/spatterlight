@@ -47,7 +47,6 @@ void FreeDiskImage(void);
    Globals owned by modules we don't link (bitmap drawing / interpreter core). */
 uint8_t *screenmem = NULL;       /* common_sagadraw/apple2draw.c */
 uint8_t *descrambletable = NULL; /* common_sagadraw/apple2draw.c */
-int vector_image_shown = -1;     /* graphics/line_drawing.c */
 const char *game_file = NULL;    /* scott.c */
 USImage *USImages = NULL;        /* sagagraphics.c (image list head) */
 int CurrentSys, ImageWidth, ImageHeight;
