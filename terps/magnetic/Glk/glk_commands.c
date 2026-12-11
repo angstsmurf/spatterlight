@@ -25,231 +25,145 @@ gms_command_undo (const char *argument)
 
 
 /*
- * gms_command_script()
+ * gms_say_on_or_off()
  *
- * Turn game output scripting (logging) on and off.
+ * Say that a setting can be "on", or "off".
+ */
+static void
+gms_say_on_or_off (const char *name)
+{
+  gms_normal_string (name);
+  gms_normal_string (" can be ");
+  gms_standout_string ("on");
+  gms_normal_string (", or ");
+  gms_standout_string ("off");
+  gms_normal_string (".\n");
+}
+
+
+/*
+ * A stream the player turns on and off with a "glk" command: the
+ * transcript, the input log and the read log.  name is how messages speak
+ * of it, and off_name how the message for turning it off does.  usage and
+ * mode are for the file the player is asked for; echo makes the stream the
+ * main window's echo stream while it is open.
+ */
+typedef struct {
+  const char *name, *off_name;
+  strid_t *stream;
+  glui32 usage, mode;
+  int echo;
+} gms_stream_command_t;
+
+static const gms_stream_command_t GMS_SCRIPT = {
+  "Glk transcript", "Glk transcript", &gms_stream.transcript,
+  fileusage_Transcript | fileusage_TextMode, filemode_WriteAppend, TRUE
+};
+
+static const gms_stream_command_t GMS_INPUTLOG = {
+  "Glk input logging", "Glk input log", &gms_stream.inputlog,
+  fileusage_InputRecord | fileusage_BinaryMode, filemode_WriteAppend, FALSE
+};
+
+static const gms_stream_command_t GMS_READLOG = {
+  "Glk read log", "Glk read log", &gms_stream.readlog,
+  fileusage_InputRecord | fileusage_BinaryMode, filemode_Read, FALSE
+};
+
+
+/*
+ * gms_command_stream()
+ *
+ * Carry out a command that opens or closes a stream.
+ */
+static void
+gms_command_stream (const gms_stream_command_t *command, const char *argument)
+{
+  assert (argument);
+
+  if (gms_strcasecmp (argument, "on") == 0)
+    {
+      if (*command->stream)
+        {
+          gms_normal_string (command->name);
+          gms_normal_string (" is already on.\n");
+          return;
+        }
+
+      *command->stream = gms_open_prompted_stream (command->usage,
+                                                   command->mode);
+      if (!*command->stream)
+        {
+          char message[64];
+
+          snprintf (message, sizeof (message), "%s failed.\n", command->name);
+          gms_standout_string (message);
+          return;
+        }
+
+      if (command->echo)
+        glk_window_set_echo_stream (gms_window.main, *command->stream);
+
+      gms_normal_string (command->name);
+      gms_normal_string (" is now on.\n");
+    }
+
+  else if (gms_strcasecmp (argument, "off") == 0)
+    {
+      if (!*command->stream)
+        {
+          gms_normal_string (command->name);
+          gms_normal_string (" is already off.\n");
+          return;
+        }
+
+      glk_stream_close (*command->stream, NULL);
+      *command->stream = NULL;
+
+      if (command->echo)
+        glk_window_set_echo_stream (gms_window.main, NULL);
+
+      gms_normal_string (command->off_name);
+      gms_normal_string (" is now off.\n");
+    }
+
+  else if (strlen (argument) == 0)
+    {
+      gms_normal_string (command->name);
+      gms_normal_string (" is ");
+      gms_normal_string (*command->stream ? "on" : "off");
+      gms_normal_string (".\n");
+    }
+
+  else
+    gms_say_on_or_off (command->name);
+}
+
+
+/*
+ * gms_command_script()
+ * gms_command_inputlog()
+ * gms_command_readlog()
+ *
+ * Turn game output scripting (logging) on and off, turn game input logging
+ * on and off, and set the game input log, to read input from a file.
  */
 static void
 gms_command_script (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      frefid_t fileref;
-
-      if (gms_stream.transcript)
-        {
-          gms_normal_string ("Glk transcript is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_Transcript
-                                              | fileusage_TextMode,
-                                              filemode_WriteAppend, 0);
-      if (!fileref)
-        {
-          gms_standout_string ("Glk transcript failed.\n");
-          return;
-        }
-
-      gms_stream.transcript = glk_stream_open_file (fileref,
-                                                     filemode_WriteAppend, 0);
-      glk_fileref_destroy (fileref);
-      if (!gms_stream.transcript)
-        {
-          gms_standout_string ("Glk transcript failed.\n");
-          return;
-        }
-
-      glk_window_set_echo_stream (gms_window.main, gms_stream.transcript);
-
-      gms_normal_string ("Glk transcript is now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_stream.transcript)
-        {
-          gms_normal_string ("Glk transcript is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gms_stream.transcript, NULL);
-      gms_stream.transcript = NULL;
-
-      glk_window_set_echo_stream (gms_window.main, NULL);
-
-      gms_normal_string ("Glk transcript is now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk transcript is ");
-      gms_normal_string (gms_stream.transcript ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk transcript can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_command_stream (&GMS_SCRIPT, argument);
 }
 
-
-/*
- * gms_command_inputlog()
- *
- * Turn game input logging on and off.
- */
 static void
 gms_command_inputlog (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      frefid_t fileref;
-
-      if (gms_stream.inputlog)
-        {
-          gms_normal_string ("Glk input logging is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
-                                              | fileusage_BinaryMode,
-                                              filemode_WriteAppend, 0);
-      if (!fileref)
-        {
-          gms_standout_string ("Glk input logging failed.\n");
-          return;
-        }
-
-      gms_stream.inputlog = glk_stream_open_file (fileref,
-                                                   filemode_WriteAppend, 0);
-      glk_fileref_destroy (fileref);
-      if (!gms_stream.inputlog)
-        {
-          gms_standout_string ("Glk input logging failed.\n");
-          return;
-        }
-
-      gms_normal_string ("Glk input logging is now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_stream.inputlog)
-        {
-          gms_normal_string ("Glk input logging is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gms_stream.inputlog, NULL);
-      gms_stream.inputlog = NULL;
-
-      gms_normal_string ("Glk input log is now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk input logging is ");
-      gms_normal_string (gms_stream.inputlog ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk input logging can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_command_stream (&GMS_INPUTLOG, argument);
 }
 
-
-/*
- * gms_command_readlog()
- *
- * Set the game input log, to read input from a file.
- */
 static void
 gms_command_readlog (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      frefid_t fileref;
-
-      if (gms_stream.readlog)
-        {
-          gms_normal_string ("Glk read log is already on.\n");
-          return;
-        }
-
-      fileref = glk_fileref_create_by_prompt (fileusage_InputRecord
-                                              | fileusage_BinaryMode,
-                                              filemode_Read, 0);
-      if (!fileref)
-        {
-          gms_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      if (!glk_fileref_does_file_exist (fileref))
-        {
-          glk_fileref_destroy (fileref);
-          gms_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      gms_stream.readlog = glk_stream_open_file (fileref, filemode_Read, 0);
-      glk_fileref_destroy (fileref);
-      if (!gms_stream.readlog)
-        {
-          gms_standout_string ("Glk read log failed.\n");
-          return;
-        }
-
-      gms_normal_string ("Glk read log is now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_stream.readlog)
-        {
-          gms_normal_string ("Glk read log is already off.\n");
-          return;
-        }
-
-      glk_stream_close (gms_stream.readlog, NULL);
-      gms_stream.readlog = NULL;
-
-      gms_normal_string ("Glk read log is now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk read log is ");
-      gms_normal_string (gms_stream.readlog ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk read log can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_command_stream (&GMS_READLOG, argument);
 }
 
 
@@ -335,14 +249,7 @@ gms_toggle (const gms_toggle_t *toggle, const char *argument)
     }
 
   else
-    {
-      gms_normal_string (toggle->name);
-      gms_normal_string (" can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+    gms_say_on_or_off (toggle->name);
 }
 
 

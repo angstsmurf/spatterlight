@@ -17,6 +17,34 @@ static const type8 GMS_FILE_SUCCESS = 0,
 
 
 /*
+ * gms_open_prompted_stream()
+ *
+ * Ask the player for a file and open it.  A file to be read must exist.
+ * Returns NULL if the player cancels or the file can't be opened.
+ */
+strid_t
+gms_open_prompted_stream (glui32 usage, glui32 mode)
+{
+  frefid_t fileref;
+  strid_t stream;
+
+  fileref = glk_fileref_create_by_prompt (usage, mode, 0);
+  if (!fileref)
+    return NULL;
+
+  if (mode == filemode_Read && !glk_fileref_does_file_exist (fileref))
+    {
+      glk_fileref_destroy (fileref);
+      return NULL;
+    }
+
+  stream = glk_stream_open_file (fileref, mode, 0);
+  glk_fileref_destroy (fileref);
+  return stream;
+}
+
+
+/*
  * ms_save_file ()
  * ms_load_file ()
  *
@@ -33,26 +61,16 @@ ms_save_file (const char *name, type8 * ptr, type16 size)
   /* If there is no name, use Glk to prompt for one, and save. */
   if (!name)
     {
-      frefid_t fileref;
       strid_t stream;
 
-      fileref = glk_fileref_create_by_prompt (fileusage_SavedGame,
-                                              filemode_Write, 0);
-      if (!fileref)
-        return GMS_FILE_ERROR;
-
-      stream = glk_stream_open_file (fileref, filemode_Write, 0);
+      stream = gms_open_prompted_stream (fileusage_SavedGame, filemode_Write);
       if (!stream)
-        {
-          glk_fileref_destroy (fileref);
-          return GMS_FILE_ERROR;
-        }
+        return GMS_FILE_ERROR;
 
       /* Write game state. */
       glk_put_buffer_stream (stream, (char *)ptr, size);
 
       glk_stream_close (stream, NULL);
-      glk_fileref_destroy (fileref);
     }
 
   else
@@ -106,41 +124,20 @@ ms_load_file (const char *name, type8 * ptr, type16 size)
   /* If there is no name, use Glk to prompt for one, and load. */
   if (!name)
     {
-      frefid_t fileref;
       strid_t stream;
 
-      fileref = glk_fileref_create_by_prompt (fileusage_SavedGame,
-                                              filemode_Read, 0);
-      if (!fileref)
-        return GMS_FILE_ERROR;
-
-      /*
-       * Reject the file reference if we're expecting to read from it, and
-       * the referenced file doesn't exist.
-       */
-      if (!glk_fileref_does_file_exist (fileref))
-        {
-          glk_fileref_destroy (fileref);
-          return GMS_FILE_ERROR;
-        }
-
-      stream = glk_stream_open_file (fileref, filemode_Read, 0);
+      stream = gms_open_prompted_stream (fileusage_SavedGame, filemode_Read);
       if (!stream)
-        {
-          glk_fileref_destroy (fileref);
-          return GMS_FILE_ERROR;
-        }
+        return GMS_FILE_ERROR;
 
       /* Restore saved game data. */
       if (glk_get_buffer_stream (stream, (char *)ptr, size) != size)
         {
           glk_stream_close (stream, NULL);
-          glk_fileref_destroy (fileref);
           return GMS_FILE_ERROR;
         }
 
       glk_stream_close (stream, NULL);
-      glk_fileref_destroy (fileref);
     }
 
   else

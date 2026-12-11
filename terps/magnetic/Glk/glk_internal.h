@@ -210,6 +210,8 @@ gms_title_music_stop (void);
 #endif
 
 /* glk_files.c */
+strid_t
+gms_open_prompted_stream (glui32 usage, glui32 mode);
 char *
 gms_sound_filename (const char *text_file);
 void
