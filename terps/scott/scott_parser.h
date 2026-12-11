@@ -48,6 +48,12 @@ typedef enum {
     FLICKER
 } extra_command;
 
+/* The parser's own words (the extra_command codes) are numbered after the
+   game's dictionary, which holds words 0 to GameHeader.NumWords */
+int ExtraWord(extra_command code);
+int IsExtraWord(int word);
+extra_command ExtraWordCode(int word);
+
 int GetInput(int *vb, int *no);
 void FreeCommands(void);
 glui32 *ToUnicode(const char *string);

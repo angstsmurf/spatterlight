@@ -848,6 +848,21 @@ typedef struct {
     int use_header_word_length;
 } SearchSpec;
 
+int ExtraWord(extra_command code)
+{
+    return GameHeader.NumWords + code;
+}
+
+int IsExtraWord(int word)
+{
+    return word > GameHeader.NumWords;
+}
+
+extra_command ExtraWordCode(int word)
+{
+    return (extra_command)(word - GameHeader.NumWords);
+}
+
 /* Map ListId to actual pointers and lengths (lengths when
  * dynamic are provided at call) */
 static int GetListAndLength(ListId id, const char ***plist)
@@ -960,12 +975,12 @@ static int FindVerbOrNoun(const char *word, const SearchSpec *order, int list_si
 
             case L_EXTRACMD:
                 if (idx > 0 && idx < NUM_EXTRA_COMMANDS && ExtraCommandsKey[idx])
-                    return ExtraCommandsKey[idx] + GameHeader.NumWords;
+                    return ExtraWord(ExtraCommandsKey[idx]);
                 break;
 
             case L_EXTRANOUN:
                 if (idx > 0 && idx < NUM_EXTRA_NOUNS && ExtraNounsKey[idx])
-                    return ExtraNounsKey[idx] + GameHeader.NumWords;
+                    return ExtraWord(ExtraNounsKey[idx]);
                 break;
         }
     }
@@ -1105,7 +1120,7 @@ static Command *CommandFromStrings(int index, Command *previous)
             } else {
                 verbindex = previous->verbwordindex;
             }
-            int after_all = (list == ExtraNouns && verb - GameHeader.NumWords == ALL);
+            int after_all = (list == ExtraNouns && verb == ExtraWord(ALL));
             return CreateCommandStruct(lastverb, verb, verbindex, i,
                 SkipTrailingWords(i, after_all), previous);
         } else {
@@ -1139,7 +1154,7 @@ static Command *CommandFromStrings(int index, Command *previous)
     if (IsNounList(list)) {
         /* It is a noun */
 
-        int after_all = (list == ExtraNouns && noun - GameHeader.NumWords == ALL);
+        int after_all = (list == ExtraNouns && noun == ExtraWord(ALL));
         /* If we found a noun where a verb was expected, check
            again to see if it matches a verb as well */
         if (found_noun_at_verb_position) {
@@ -1163,7 +1178,7 @@ static Command *CommandFromStrings(int index, Command *previous)
 
     if (list == Verbs && found_noun_at_verb_position) {
         /* It is a verb */
-        int after_all = (verb - GameHeader.NumWords == ALL);
+        int after_all = (verb == ExtraWord(ALL));
         return CreateCommandStruct(noun, verb, i - 1, i,
             SkipTrailingWords(i, after_all), previous);
     }
@@ -1188,13 +1203,13 @@ static int CreateAllCommands(Command *command)
 
     Command *next = command->next;
     /* Check if the ALL command is followed by EXCEPT */
-    while (next && next->verb == GameHeader.NumWords + EXCEPT) {
+    while (next && next->verb == ExtraWord(EXCEPT)) {
         const char *word = CharWords[next->nounwordindex];
         /* The item's own word, or a synonym of it */
         int noun = WhichWord(word, Nouns, GameHeader.WordLength,
             GameHeader.NumWords + 1);
         /* ALL EXCEPT IT */
-        if (next->noun == GameHeader.NumWords + IT)
+        if (next->noun == ExtraWord(IT))
             noun = lastnoun;
         for (int i = 0; i <= GameHeader.NumItems; i++) {
             if (exceptioncount >= MAX_ITEM_LIMIT || !Items[i].AutoGet)
@@ -1315,17 +1330,15 @@ int GetInput(int *vb, int *no)
     int vw = CurrentCommand->verbwordindex;
     GameFixCommand(CurrentCommand, (vw >= 0 && vw < WordsInInput) ? CharWords[vw] : "");
 
-    /* We use NumWords + verb for our extra commands
-       such as UNDO and TRANSCRIPT */
-    if (CurrentCommand->verb > GameHeader.NumWords) {
+    /* The parser's own verbs, such as UNDO and TRANSCRIPT */
+    if (IsExtraWord(CurrentCommand->verb)) {
         if (!PerformExtraCommand(0)) {
             CreateErrorMessage(sys[I_DONT_UNDERSTAND], NULL, NULL);
         }
         return 1;
-        /* And NumWords + noun for our extra nouns */
-        /* such as ALL */
-    } else if (CurrentCommand->noun > GameHeader.NumWords) {
-        CurrentCommand->noun -= GameHeader.NumWords;
+        /* and its own nouns, such as ALL */
+    } else if (IsExtraWord(CurrentCommand->noun)) {
+        CurrentCommand->noun = ExtraWordCode(CurrentCommand->noun);
         if (CurrentCommand->noun == ALL) {
             if (CurrentCommand->verb != TAKE && CurrentCommand->verb != DROP) {
                 CreateErrorMessage(sys[CANT_USE_ALL], NULL, NULL);

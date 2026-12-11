@@ -351,17 +351,17 @@ void GameFixCommand(Command *command, const char *verbword)
        switching gets confused, because the game lists FALLEN and LASSEN
        both as verbs and as nouns. */
     if ((CurrentGame == GREMLINS_GERMAN || CurrentGame == GREMLINS_GERMAN_C64)
-        && command->verb - GameHeader.NumWords == ALL && command->noun == GERMAN_FALLEN_NOUN) {
+        && command->verb == ExtraWord(ALL) && command->noun == GERMAN_FALLEN_NOUN) {
         command->verb = DROP;
-        command->noun = ALL + GameHeader.NumWords;
+        command->noun = ExtraWord(ALL);
     }
 
     /* RESTORE and RESTART in Robin of Sherwood, which would otherwise be
        understood as REST, a synonym of WAIT */
     if (BaseGame(CurrentGame) == ROBIN_OF_SHERWOOD && command->verb == SHERWOOD_REST_VERB) {
         if (xstrncasecmp(verbword, "restore", strlen("restore")) == 0)
-            command->verb = GameHeader.NumWords + RESTORE;
+            command->verb = ExtraWord(RESTORE);
         else if (xstrncasecmp(verbword, "restart", strlen("restart")) == 0)
-            command->verb = GameHeader.NumWords + RESTART;
+            command->verb = ExtraWord(RESTART);
     }
 }

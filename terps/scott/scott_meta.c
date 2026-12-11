@@ -186,11 +186,11 @@ int PerformExtraCommand(int extra_stop_time)
 {
     Command command = *CurrentCommand;
     int verb = command.verb;
-    if (verb > GameHeader.NumWords)
-        verb -= GameHeader.NumWords;
+    if (IsExtraWord(verb))
+        verb = ExtraWordCode(verb);
     int noun = command.noun;
-    if (noun > GameHeader.NumWords)
-        noun -= GameHeader.NumWords;
+    if (IsExtraWord(noun))
+        noun = ExtraWordCode(noun);
     else if (noun) {
         int newnoun = FindExtraNoun(CurrentCommand->nounwordindex);
         if (newnoun)
