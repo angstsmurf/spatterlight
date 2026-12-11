@@ -23,6 +23,7 @@
 #include <stdarg.h>
 #include <ctype.h>
 #include <errno.h>
+#include <setjmp.h>
 #include "agility.h"
 
 
@@ -256,6 +257,34 @@ char *concdup(const char *s1,const char *s2)
 /* Character utilities: Do character translation                        */
 /*----------------------------------------------------------------------*/
 
+/* The PC --> ASCII conversion table. This converts the 8th-bit
+   PC characters to their nearest ASCII equivalent. */
+const char trans_ibm[]=
+"CueaaaaceeeiiiAA"   /* 80 */
+"E@@ooouuyOUc$$pf"   /* 90 */
+"aiounNao?....!<>"   /* A0 */
+"###|++|+++|\\/++\\"   /* B0 */
+"\\+++-+||\\/+++=+="   /* C0 */
+"+=+++++++//@@@@@"   /* D0 */
+"abGpSsmtFTOd.fe^"   /* E0 */
+"=+><fj/=***/n2# ";  /* F0 */
+
+/* fixchar[] cleans description text as agtread.c and read_ttl() load it;
+   trans_ascii[] translates what the interpreter prints */
+void build_fixchar(void)
+{
+  int i;
+  for(i=0;i<256;i++) {
+    if (i=='\r' || i=='\n') fixchar[i]=' ';
+    else if (i=='\\' && bold_mode) fixchar[i]=FORMAT_CODE;
+    else if (i>=0x80 && fix_ascii_flag)
+      fixchar[i]=trans_ibm[i & 0x7f];
+    else if (i==0)  /* Fix color and blink codes */
+      fixchar[i]=FORMAT_CODE;  
+    else fixchar[i]=i;
+  }
+}
+
 void build_trans_ascii(void)
 {
   int i;
@@ -263,6 +292,62 @@ void build_trans_ascii(void)
   for(i=0;i<256;i++)
     trans_ascii[i]= (!fix_ascii_flag || i<0x80) ? i : trans_ibm[i&0x7f];  
   trans_ascii[0xFF]=0xFF; /* Preserve format character */
+}
+
+
+/* ------------------------------------------------------------------- */
+/* Warning and error functions                                         */
+/* ------------------------------------------------------------------- */
+
+void agtwarn(const char *s,int elev)
+{
+  if (ERR_LEVEL>=elev) 
+    rprintf("Warning: %s\n",s);
+}
+
+void agtnwarn(const char *s,int n,int elev)
+{
+  if (ERR_LEVEL>=elev) 
+    rprintf("Warning: %s%d.\n",s,n);
+}
+
+/* If non-NULL, fatal() recovers via longjmp() instead of exit().  This lets
+   the AGT reader be used in-process (e.g. by Spatterlight's importer, to
+   compute a game's IFID directly from its .D$$/.DA1 files) without a malformed
+   game taking down the host process.  The interactive interpreter never sets
+   this, so its behaviour is unchanged.  See agtifid.c. */
+jmp_buf *agt_fatal_jmp = NULL;
+
+void fatal(const char *s)
+{
+  static rbool in_fatal=0;
+
+  if (agt_fatal_jmp)
+    longjmp(*agt_fatal_jmp, 1);  /* recoverable: bail back to the caller */
+  /* The allocators call fatal() too; if printing the message runs out of
+     memory, don't recurse. */
+  if (in_fatal) exit(EXIT_FAILURE);
+  in_fatal=1;
+  /* Should really change this so it uses only low-level primitives,
+     instead of rprintf (which depends on writestr, etc.) */
+  rprintf("Fatal error: %s\n",s);
+  close_interface();
+  exit(EXIT_FAILURE);
+}
+
+/* fatal() with a formatted message. The buffer is static: under
+   agt_fatal_jmp nothing allocated here could be freed. */
+void fatalf(const char *fmt, ...)
+{
+  static char msg[1024];
+  va_list args;
+
+  if (agt_fatal_jmp)
+    longjmp(*agt_fatal_jmp, 1);
+  va_start(args,fmt);
+  vsnprintf(msg,sizeof(msg),fmt,args);
+  va_end(args);
+  fatal(msg);
 }
 
 

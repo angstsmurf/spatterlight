@@ -704,24 +704,3 @@ descr_line *read_ins(fc_type fc)
   }
   return txt;
 }
-
-
-
-
-/* Character translation routines, used by agtread.c and read_ttl() */
-void build_fixchar(void)
-{
-  int i;
-  for(i=0;i<256;i++) {
-    if (i=='\r' || i=='\n') fixchar[i]=' ';
-    else if (i=='\\' && bold_mode) fixchar[i]=FORMAT_CODE;
-    else if (i>=0x80 && fix_ascii_flag)
-      fixchar[i]=trans_ibm[i & 0x7f];
-    else if (i==0)  /* Fix color and blink codes */
-      fixchar[i]=FORMAT_CODE;  
-    else fixchar[i]=i;
-  }
-}
-
-
-

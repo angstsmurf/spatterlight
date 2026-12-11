@@ -982,7 +982,7 @@ void fatalf(const char *fmt, ...) AGT_PRINTF(1, 2);
 
 #include <setjmp.h>
 /* When non-NULL, fatal() longjmps here instead of calling exit(); see
-   gamedata.c and agtifid.c.  Lets the reader run safely in-process. */
+   util.c and agtifid.c.  Lets the reader run safely in-process. */
 extern jmp_buf *agt_fatal_jmp;
 
 long new_str(char *buff,int max_leng,rbool pasc);

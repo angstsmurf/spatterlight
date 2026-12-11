@@ -117,3 +117,49 @@ short *dbgcntptr;
 uchar trans_ascii[256];
 rbool rm_acct;
 long rfree_cnt, ralloc_cnt;
+
+
+/* ------------------------------------------------------------------- */
+/* Starting values for the options above                               */
+/* ------------------------------------------------------------------- */
+
+void init_flags(void)
+{
+  rm_trap=1;
+  DIAG=def_DIAG; interp_arg=def_interp_arg;
+  debug_da1=def_debug_da1; RAW_CMD_OUT=def_RAW_CMD_OUT;
+  ERR_LEVEL=def_ERR_LEVEL;
+  irun_mode=0;
+  fix_ascii_flag=fix_ascii;
+  descr_maxmem=DESCR_BUFFSIZE;
+  bold_mode=0;
+  dbg_nomsg=0; /* Print out MSG arguments to metacommands */
+  debug_mode=0;
+  dbgflagptr=NULL;
+  dbgvarptr=NULL;
+  dbgcntptr=NULL;
+  no_auxsyn=0;
+  BATCH_MODE=make_test=0;
+  font_status=0;
+}
+
+/* init_flags() for the tools that read a game without playing it (agt2agx,
+   agt_ifid): no auxiliary synonyms, no character-set translation, and every
+   purity setting left "undecided" (2) for the game's config file to settle
+   or to be written to the AGX file as it is. */
+void init_converter_flags(void)
+{
+  init_flags();
+  no_auxsyn=1;
+  fix_ascii_flag=0;  /* We don't want to translate the character
+			set when we're converting files */
+
+  /* Mark all of the purity settings as "undecided" */
+  PURE_ANSWER=PURE_TIME=PURE_ROOMTITLE=2;
+  PURE_AND=PURE_METAVERB=PURE_SYN=PURE_NOUN=PURE_ADJ=2;
+  PURE_DUMMY=PURE_SUBNAME=PURE_PROSUB=PURE_HOSTILE=2;
+  PURE_GETHOSTILE=PURE_DISAMBIG=PURE_ALL=2;
+  irun_mode=verboseflag=2;
+
+  build_trans_ascii();
+}
