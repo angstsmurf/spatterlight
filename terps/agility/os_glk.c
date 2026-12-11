@@ -370,6 +370,32 @@ gagt_parse_option (const char *option)
 }
 
 
+/*
+ * Complain that the game can't start, in the main window, and exit:
+ * message, then any quoted file name, then any system error.
+ */
+static void
+gagt_startup_error (const char *message, const char *file, const char *error)
+{
+  if (gagt_status_window)
+    glk_window_close (gagt_status_window, NULL);
+  gagt_header_string ("Glk AGiliTy Error\n\n");
+  gagt_normal_string (message);
+  if (file)
+    {
+      gagt_normal_string (file);
+      gagt_normal_char ('\'');
+    }
+  if (error)
+    {
+      gagt_normal_string (": ");
+      gagt_normal_string (error);
+    }
+  gagt_normal_char ('\n');
+  gagt_exit ();
+}
+
+
 /* The game file's name, without its folder, for the window title. */
 static void
 gagt_set_story_name (const char *gamefile)
@@ -495,12 +521,7 @@ gagt_main (void)
   if (!gagt_gamefile)
     {
       assert (gagt_game_message);
-      if (gagt_status_window)
-        glk_window_close (gagt_status_window, NULL);
-      gagt_header_string ("Glk AGiliTy Error\n\n");
-      gagt_normal_string (gagt_game_message);
-      gagt_normal_char ('\n');
-      gagt_exit ();
+      gagt_startup_error (gagt_game_message, NULL, NULL);
     }
 
   /*
@@ -510,21 +531,8 @@ gagt_main (void)
   fc = init_file_context (gagt_gamefile, fDA1);
   errno = 0;
   if (!(fileexist (fc, fAGX) || fileexist (fc, fDA1)))
-    {
-      if (gagt_status_window)
-        glk_window_close (gagt_status_window, NULL);
-      gagt_header_string ("Glk AGiliTy Error\n\n");
-      gagt_normal_string ("Can't find or open game '");
-      gagt_normal_string (gagt_gamefile);
-      gagt_normal_char ('\'');
-      if (errno != 0)
-        {
-          gagt_normal_string (": ");
-          gagt_normal_string (strerror (errno));
-        }
-      gagt_normal_char ('\n');
-      gagt_exit ();
-    }
+    gagt_startup_error ("Can't find or open game '", gagt_gamefile,
+                        errno != 0 ? strerror (errno) : NULL);
 
   /*
    * Run the game interpreter in AGiliTy.  run_game() releases the file
