@@ -11,20 +11,21 @@
 //
 //  atari8_palette.h
 //
-//  The Atari 8-bit palette used by c64a8draw.c, indexed by the colour
-//  register value (hue in the high nibble, luminance in the low).
+//  The Atari 8-bit palette used by c64a8draw.c and Magnetic's
+//  loader_atari8.c, indexed by the colour register value (hue in the high
+//  nibble, luminance in the low).
 //
-//  The GTIA ignores bit 0 of the luminance outside the GTIA modes, so
-//  c64a8draw.c only looks up even entries. The hand-picked overrides are in
-//  c64a8draw.c.
+//  The GTIA ignores bit 0 of the luminance outside the GTIA modes, so both
+//  only look up even entries. The hand-picked overrides are in c64a8draw.c
+//  and are for the SAGA pictures only.
 //
 
 #ifndef atari8_palette_h
 #define atari8_palette_h
 
-#include "glk.h"
+#include <stdint.h>
 
-static const glui32 ataricolors[] = {
+static const uint32_t ataricolors[] = {
     /*   0 */ 0x000000, 0x111111, 0x222222, 0x333333, 0x444444, 0x555555, 0x666666, 0x777777,
     /*   8 */ 0x888888, 0x999999, 0xaaaaaa, 0xbbbbbb, 0xcccccc, 0xdddddd, 0xeeeeee, 0xffffff,
     /*  16 */ 0x1a0700, 0x2b1800, 0x3c2900, 0x4d3a00, 0x5e4b00, 0x6f5c00, 0x806d00, 0x917e09,

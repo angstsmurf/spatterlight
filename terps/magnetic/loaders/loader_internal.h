@@ -195,6 +195,10 @@ struct ldr_picture
 	type8 *pixels;        /* one byte each, 0-15 */
 };
 
+/* A palette entry from red, green and blue of 0 to max, each rounded to
+   the nearest of the emulator's eight levels. */
+type16 ldr_palette_entry(type32 red, type32 green, type32 blue, type32 max);
+
 /* A MaPi file: "MaPi", its size, the offsets of LDR_MAPI_SLOTS pictures
    and a zero, then the pictures. ldr_mapi_begin starts one in out;
    ldr_mapi_slot is called before the picture of each slot is added (and

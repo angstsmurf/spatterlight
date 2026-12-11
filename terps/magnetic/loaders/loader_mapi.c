@@ -168,6 +168,17 @@ static void write_symbol(void *ctx, type32 sym)
 	put_symbol(&e->w, e->tree, sym);
 }
 
+static type32 channel_level(type32 c, type32 max)
+{
+	return (c * 7 + max / 2) / max;
+}
+
+type16 ldr_palette_entry(type32 red, type32 green, type32 blue, type32 max)
+{
+	return (type16)(channel_level(red, max) << 8 |
+		channel_level(green, max) << 4 | channel_level(blue, max));
+}
+
 /* Appends a picture as a MaPi record: left edge at 2, right edge at 4,
    height at 6, the palette at 0x1C, the number of the tree's root at 0x3C,
    the tree at 0x42, then the bit stream. */

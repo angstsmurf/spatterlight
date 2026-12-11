@@ -554,7 +554,7 @@ static int unpack_picture(const type8 *data, type32 len, int version,
 	return 1;
 }
 
-/* The C64's colours in the emulator's three bits a channel, rounded. */
+/* The C64's colours in the emulator's three bits a channel. */
 static void c64_picture_palette(type16 palette[16])
 {
 	type32 i;
@@ -563,10 +563,8 @@ static void c64_picture_palette(type16 palette[16])
 	{
 		type32 rgb = c64_palette[i];
 
-		palette[i] = (type16)
-			(((((rgb >> 20) & 0x3FF) * 7 + 511) / 1023) << 8 |
-			 ((((rgb >> 10) & 0x3FF) * 7 + 511) / 1023) << 4 |
-			 (((rgb & 0x3FF) * 7 + 511) / 1023));
+		palette[i] = ldr_palette_entry(rgb >> 20 & 0x3FF, rgb >> 10 & 0x3FF,
+			rgb & 0x3FF, 0x3FF);
 	}
 }
 

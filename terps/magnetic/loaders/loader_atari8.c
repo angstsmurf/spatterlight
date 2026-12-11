@@ -35,12 +35,17 @@
  *   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
  *   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
  *   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * The colours are not dMagnetic's: they come from MAME's palette in
+ * common_sagadraw/atari8_palette.h (GPL 2 or later), as for the Atari
+ * SAGA pictures.
  */
 
 #include <stdlib.h>
 #include <string.h>
 
 #include "loader_internal.h"
+#include "../../common_sagadraw/atari8_palette.h"
 
 #define ATR_SIZE 133136
 #define BLOCK 256
@@ -109,34 +114,14 @@ static const struct atari_game atari_games[] = {
 #define ATARI_HEIGHT 152
 #define ATARI_BYTES (ATARI_WIDTH / 4 * ATARI_HEIGHT)
 
-/* The darkest and brightest shade of each of the Atari's 16 hues, 10
-   bits each of red, green and blue. */
-static const type32 atari_hues[16][2] = {
-	{ 0x00000000, 0x3E6F9BE6 }, { 0x10420000, 0x3FFFFEAA },
-	{ 0x11419010, 0x3FFE6AAE }, { 0x1751F030, 0x3FFDAB42 },
-	{ 0x12817000, 0x3FFCAB7A }, { 0x124000D8, 0x3FFCAB7A },
-	{ 0x120031B1, 0x39AB6BFF }, { 0x0141E205, 0x336D3BFF },
-	{ 0x02C071E5, 0x34ED1BFF }, { 0x07429169, 0x302EBBFF },
-	{ 0x0004B165, 0x31EF6BFF }, { 0x00048000, 0x336FFF36 },
-	{ 0x05840000, 0x2F2FFE69 }, { 0x0B035000, 0x3CAFFEAE },
-	{ 0x1183A024, 0x3F6F3AFA }, { 0x1001A008, 0x3FFDAA59 },
-};
-
 /* An Atari colour, hue in the high and brightness in the low four bits,
-   as 0x0RGB of 3 bits each. */
+   as a palette entry, from MAME's palette like the SAGA pictures. The
+   GTIA ignores bit 0 of the brightness in the picture's mode. */
 static type16 atari_colour(type8 c)
 {
-	type16 rgb = 0;
-	int shift;
+	type32 rgb = ataricolors[c & 0xFE];
 
-	for (shift = 20; shift >= 0; shift -= 10)
-	{
-		type32 dark = atari_hues[c >> 4][0] >> shift & 0x3FF;
-		type32 bright = atari_hues[c >> 4][1] >> shift & 0x3FF;
-
-		rgb = (type16)(rgb << 4 | (dark + (bright - dark) * (c & 15) / 16) >> 7);
-	}
-	return rgb;
+	return ldr_palette_entry(rgb >> 16 & 0xFF, rgb >> 8 & 0xFF, rgb & 0xFF, 0xFF);
 }
 
 /* Decodes a picture of 160 x 152 pixels in four colours, drawn twice as

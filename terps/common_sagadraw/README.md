@@ -7,7 +7,7 @@ and `terps/comprehend`. 1447 lines:
 |---|---|---|
 | `apple2draw.c/.h` | Apple II SAGA images: RLE decode into a hi-res page, scrambled images, the artifact-colour line renderer with flip | scott, plus |
 | `c64a8draw.c/.h` | C64 and Atari 8-bit SAGA images: RLE decode, colour mapping, `enum c64a8_variant` | scott, plus |
-| `atari8_palette.h` | the 256-entry Atari 8-bit palette, unmodified | c64a8draw |
+| `atari8_palette.h` | the 256-entry Atari 8-bit palette, unmodified | c64a8draw, magnetic `loader_atari8.c` |
 | `pcdraw.c/.h` | DOS `.PAK` CGA images | scott, plus |
 | `gm_vector.c/.h` | Graphics Magician cursor, line and brush code, 6502 write for write | scott `apple2_vector_draw.c`, comprehend |
 | `gm_artifact.c/.h` | NTSC artifact colours for hi-res and double hi-res lines, `gm_apple2_palette` | apple2draw, comprehend |

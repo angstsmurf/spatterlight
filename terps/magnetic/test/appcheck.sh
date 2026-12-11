@@ -135,7 +135,9 @@ build() {
 	local commit=$1 dir=$2 src d f sources=() includes=()
 	rm -rf "$dir"
 	mkdir -p "$dir/src" "$dir/MacOS" "$dir/Frameworks"
-	git -C "$repo" archive "$commit" terps/magnetic terps/common_utils | tar -x -C "$dir/src" || return 1
+	# The Atari 8-bit loader takes its palette from common_sagadraw.
+	git -C "$repo" archive "$commit" terps/magnetic terps/common_utils \
+		terps/common_sagadraw | tar -x -C "$dir/src" || return 1
 	src=$dir/src/terps/magnetic
 	# The folders were Generic/ and Glk/ before 79f53282d.
 	for d in Generic emu loaders Glk; do
