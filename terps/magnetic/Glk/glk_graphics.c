@@ -144,6 +144,7 @@ struct gms_graphics_size gms_graphics = {
  * of shading fade, and 10 pixels of padding above and below image.
  */
 static const glui32 GMS_GRAPHICS_DEFAULT_BACKGROUND = 0x00ffffff,
+                    GMS_GRAPHICS_DEFAULT_INK = 0x00000000,
                     GMS_GRAPHICS_BORDER_COLOR = 0x00000000;
 static const int GMS_GRAPHICS_BORDER = 1,
                  GMS_GRAPHICS_SHADING = 2,
@@ -740,6 +741,29 @@ gms_graphics_select_gamma (type8 bitmap[], type16 width, type16 height,
 
 
 /*
+ * gms_main_colours()
+ *
+ * The main window's colours: the background of its Normal style in *paper,
+ * and the text colour in *ink unless ink is NULL.  Glk offers no way to get
+ * a window's colours directly.  If either can't be measured, they are white
+ * and black.
+ */
+void
+gms_main_colours (glui32 *paper, glui32 *ink)
+{
+  if (!glk_style_measure (gms_window.main,
+                          style_Normal, stylehint_BackColor, paper)
+      || (ink && !glk_style_measure (gms_window.main,
+                                     style_Normal, stylehint_TextColor, ink)))
+    {
+      *paper = GMS_GRAPHICS_DEFAULT_BACKGROUND;
+      if (ink)
+        *ink = GMS_GRAPHICS_DEFAULT_INK;
+    }
+}
+
+
+/*
  * gms_graphics_clear_and_border()
  *
  * Clear the graphics window, and border and shade the area where the
@@ -755,21 +779,8 @@ gms_graphics_clear_and_border (winid_t glk_window, int x_offset, int y_offset,
   int index;
   assert (glk_window);
 
-  /*
-   * Try to detect the background color of the main window, by getting the
-   * background for Normal style (Glk offers no way to directly get a window's
-   * background color).  If we can get it, we'll match the graphics window
-   * background to it.  If we can't, we'll default the color to white.
-   */
-  if (!glk_style_measure (gms_window.main,
-                          style_Normal, stylehint_BackColor, &background))
-    {
-      /*
-       * Unable to get the main window background, so assume, and default
-       * graphics to white.
-       */
-      background = GMS_GRAPHICS_DEFAULT_BACKGROUND;
-    }
+  /* The graphics window's background matches the main window's. */
+  gms_main_colours (&background, NULL);
 
   /*
    * Set the graphics window background to match the main window background,
@@ -1558,6 +1569,35 @@ gms_graphics_timeout (void)
 }
 
 /*
+ * gms_graphics_store_picture()
+ *
+ * Save the picture details for the update code.  Here we take a complete
+ * local copy of the bitmap, since the interpreter core may reuse part of
+ * its memory for animations.
+ */
+static void
+gms_graphics_store_picture (const type8 *bitmap, type16 width, type16 height,
+                            const type16 *palette, type8 animated)
+{
+  long picture_bytes = width * height * sizeof (*bitmap);
+
+  free (gms_graphics_bitmap);
+  gms_graphics_bitmap = gms_malloc (picture_bytes);
+  memcpy (gms_graphics_bitmap, bitmap, picture_bytes);
+  gms_picture.width = width;
+  gms_picture.height = height;
+  memset (gms_graphics_palette, 0, sizeof (gms_graphics_palette));
+  memcpy (gms_graphics_palette, palette,
+          GMS_PICTURE_PALETTE_SIZE * sizeof (*palette));
+  if (ms_line_palettes ())
+    gms_graphics_merge_line_palettes (gms_graphics_bitmap, width, height,
+                                      ms_line_palettes (),
+                                      gms_graphics_palette);
+  gms_graphics_animated = animated;
+}
+
+
+/*
  * ms_showpic()
  *
  * Called by the main interpreter when it wants us to display a picture.
@@ -1655,24 +1695,7 @@ ms_showpic (type32 picture, type8 mode)
    * graphics is on, set the flags, and start the background graphics update.
    */
 
-  /*
-   * Save the picture details for the update code.  Here we take a complete
-   * local copy of the bitmap, since the interpreter core may reuse part of
-   * its memory for animations.
-   */
-  free (gms_graphics_bitmap);
-  gms_graphics_bitmap = gms_malloc (picture_bytes);
-  memcpy (gms_graphics_bitmap, bitmap, picture_bytes);
-  gms_picture.width = width;
-  gms_picture.height = height;
-  memset (gms_graphics_palette, 0, sizeof (gms_graphics_palette));
-  memcpy (gms_graphics_palette, palette,
-          GMS_PICTURE_PALETTE_SIZE * sizeof (*palette));
-  if (ms_line_palettes ())
-    gms_graphics_merge_line_palettes (gms_graphics_bitmap, width, height,
-                                      ms_line_palettes (),
-                                      gms_graphics_palette);
-  gms_graphics_animated = animated;
+  gms_graphics_store_picture (bitmap, width, height, palette, animated);
 
   /* Retain the new picture CRC. */
   current_crc = crc;

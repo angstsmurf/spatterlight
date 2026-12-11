@@ -1725,7 +1725,8 @@ gms_load_game (struct gms_game_files *files, struct ms_title_screen *title,
 static void
 gms_print_banner (int load_status)
 {
-  gms_header_string ("\nMagnetic Scrolls Interpreter, version 2.4.0\n");
+  gms_header_string ("\nMagnetic Scrolls Interpreter, version "
+                     GMS_INTERPRETER_VERSION "\n");
   gms_banner_string ("Written by Niclas Karlsson\n"
                      "Glk interface by Simon Baldwin\n\n");
 

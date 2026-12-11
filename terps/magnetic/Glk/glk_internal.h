@@ -139,6 +139,10 @@ struct gms_reported_room {
 
 
 /* glk.c */
+/* The interpreter's version, as the banner and an unnamed game's status
+   line give it; GMS_PORT_VERSION is the Glk port's, which "glk version"
+   gives, and Gargoyle is told "Magnetic 2.3" (glkunix_startup_code). */
+#define GMS_INTERPRETER_VERSION "2.4.0"
 extern const glui32 GMS_PORT_VERSION;
 extern struct gms_windows gms_window;
 extern struct gms_streams gms_stream;
@@ -237,6 +241,8 @@ void
 gms_graphics_close (void);
 glui32
 gms_graphics_timer_interval (void);
+void
+gms_main_colours (glui32 *paper, glui32 *ink);
 void
 gms_graphics_stop (void);
 int

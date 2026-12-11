@@ -119,7 +119,8 @@ gms_status_update (void)
            */
           game_name = gms_gameid_get_game_name ();
           glk_put_string (game_name ? (char *) game_name
-                                    : "Glk Magnetic version 2.4.0");
+                                    : "Glk Magnetic version "
+                                      GMS_INTERPRETER_VERSION);
         }
 
       gms_compass_draw (width, height);

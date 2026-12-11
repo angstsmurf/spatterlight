@@ -1782,14 +1782,7 @@ gms_map_update (int lost)
   if (!pixels)
     return;
 
-  if (!glk_style_measure (gms_window.main,
-                          style_Normal, stylehint_BackColor, &paper)
-      || !glk_style_measure (gms_window.main,
-                             style_Normal, stylehint_TextColor, &ink))
-    {
-      paper = 0x00ffffff;
-      ink = 0x00000000;
-    }
+  gms_main_colours (&paper, &ink);
   gms_map_paper = paper & 0x00ffffff;
   gms_map_ink = ink & 0x00ffffff;
 
