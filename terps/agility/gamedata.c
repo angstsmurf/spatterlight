@@ -59,7 +59,7 @@ const prop_struct attrlist[NUM_ATTR]={
   n(lockable),n(edible),n(wearable),n(drinkable),n(poisonous),n(light),
   n(shootable),nc(isglobal),
   /* This is writable again */
-  rnc(seen),
+  rnc(seen),  /* ATTR_SEEN */
   nc(proper) /* This is not writable */
 };
 

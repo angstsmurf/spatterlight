@@ -22,6 +22,17 @@
 #include "classicsave.h"
 
 
+/* A classic save always holds flags 0..CLASSIC_MAX_FLAG. */
+#define CLASSIC_MAX_FLAG 255
+
+/* The small runtime (nouns from 200) keeps counters and variables 0..25,
+   the big one (nouns from 300) 0..50 (declare.pa3). */
+static int classic_max_var(void)
+{
+  return (first_noun < 300) ? 25 : 50;
+}
+
+
 /*-------------------------------------------------------------------*/
 /*  The game's name and size, as the runtime checks them              */
 /*-------------------------------------------------------------------*/
@@ -145,12 +156,10 @@ char *classic_save_text(long *len)
   out(w, "%d", count_at(LOC_WORN));
   out_bool(w, verboseflag, "verbose", "brief");
   out(w, "%d", loc + first_room);
-  for (i = 0; i <= 255; i++)
+  for (i = 0; i <= CLASSIC_MAX_FLAG; i++)
     out_bool(w, i <= FLAG_NUM && flag[i], "TRUE", "FALSE");
-  /* The small runtime (nouns from 200) keeps counters and variables
-     0..25, the big one (nouns from 300) 0..50 (declare.pa3).  A counter
-     that is off is -1 in AGiliTy and 0 in the original. */
-  nvars = (first_noun < 300) ? 25 : 50;
+  /* A counter that is off is -1 in AGiliTy and 0 in the original. */
+  nvars = classic_max_var();
   for (i = 0; i <= nvars; i++)
     out(w, "%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
   for (i = 0; i <= nvars; i++)
@@ -297,11 +306,11 @@ rbool classic_restore_text(const char *text, long len)
   in_num(r);                               /* items worn */
   verboseflag = in_bool(r, "verbose");
   room_no = (int)in_num(r);
-  for (i = 0; i <= 255; i++) {
+  for (i = 0; i <= CLASSIC_MAX_FLAG; i++) {
     int b = in_bool(r, "TRUE");
     if (i <= FLAG_NUM) flag[i] = b;
   }
-  nvars = (first_noun < 300) ? 25 : 50;
+  nvars = classic_max_var();
   for (i = 0; i <= nvars; i++) {
     long c = in_num(r);
     if (i <= CNT_NUM) agt_counter[i] = (c > 0) ? (short)c : -1;

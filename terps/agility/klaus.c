@@ -130,12 +130,9 @@ void klaus_watch(const char *s)
    folder, so another copy of the game elsewhere never sees it. */
 static void part_file_name(char *buf, size_t cap)
 {
-  unsigned long hash = 0x811C9DC5UL;
-  const char *p;
+  const char *folder = game_folder(hold_fc);
 
-  for (p = game_folder(hold_fc); *p; p++)
-    hash = ((hash ^ (uchar)*p) * 0x01000193UL) & 0xFFFFFFFFUL;
-  snprintf(buf, cap, "agility-part-%08lx", hash);
+  snprintf(buf, cap, "agility-part-%08lx", fnv1a(folder, strlen(folder)));
 }
 
 static rbool part_write(const char *text, long len)

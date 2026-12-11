@@ -207,6 +207,11 @@ typedef enum {
 /* Number of built in properties and attributes. */
 #define NUM_PROP 14
 #define NUM_ATTR 26
+/* A game may set proplist[0..NUM_WPROP-1], attrlist[0..NUM_WATTR-1] and
+   attrlist[ATTR_SEEN] (gamedata.c); the rest are read-only. */
+#define NUM_WPROP 6
+#define NUM_WATTR 6
+#define ATTR_SEEN 24
 
 
 /* 
@@ -1144,7 +1149,8 @@ char *rstrdup(const char *s);
 /* String utilities */
 
 char *concdup(const char *s1,const char *s2); /* Concacate and duplicate */
-char *rstrncpy(char *dest,const char *src,int max); 
+char *rstrncpy(char *dest,const char *src,int max);
+unsigned long fnv1a(const void *data, size_t len); /* 32-bit FNV-1a hash */ 
   /* Copy at most max-1 characters */
 rbool match_str(const char **pstr,const char *match);
 

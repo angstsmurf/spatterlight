@@ -250,7 +250,7 @@ void putstate(uchar *gs) /* Restores games state. */
 
   init_vals();
   skip_descr=0; /* If we set this to 1, restore it to its original state */
-/* Now do some simple consistancy checking on major variables */
+/* Now do some simple consistency checking on major variables */
   if (loc>maxroom || loc<0 || turncnt<0 || 
       curr_lives<0 || curr_lives>max_lives) {
     fatal("Save file inconsistent.");
@@ -276,7 +276,7 @@ void savegame(void)
   if (klaus_save()) return;  /* Kept for Klaustrophobia's next part */
   gs=getstate(NULL);
   if (gs==NULL) {
-    writeln("Insufficiant memory to support SAVE.");
+    writeln("Insufficient memory to support SAVE.");
     return;
   }
   savefile=get_user_file(AGT_SAVE);

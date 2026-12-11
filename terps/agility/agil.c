@@ -421,7 +421,7 @@ static rbool end_answer(const char *s)
   }
   if (strncasecmp(s,"UNDO",4)==0) {
     if (!can_undo || undo_state==NULL) {
-      writeln("Insufficiant memory to support UNDO");
+      writeln("Insufficient memory to support UNDO");
       return 0;
     }
     putstate(undo_state);
@@ -953,10 +953,10 @@ static fc_type setup_game(fc_type fc)
   if (maxroom<first_room) {close_game();exit(EXIT_SUCCESS);}
   set_statline();
   if (can_save==0) {
-    writeln("[Insufficiant memory to support SAVE, RESTORE, or UNDO]");
+    writeln("[Insufficient memory to support SAVE, RESTORE, or UNDO]");
   }
   else if (undo_state==NULL) 
-    writeln("[Insufficiant memory to support UNDO]");
+    writeln("[Insufficient memory to support UNDO]");
   do_look=do_autoverb=1;
   newroom();  
   rm_acct=1; /* Turn on memory allocation accounting */

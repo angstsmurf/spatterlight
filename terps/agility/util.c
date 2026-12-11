@@ -199,6 +199,17 @@ void r_free(void *p)
 /* rnstrncpy copies src to dest, copying at most (max-1) characters.
    Unlike ANSI strncpy, it doesn't fill extra space will nulls and 
    it always puts a terminating null. */
+/* The 32-bit FNV-1a hash of len bytes (klaus.c, klausend.c). */
+unsigned long fnv1a(const void *data, size_t len)
+{
+  const uchar *p = data;
+  unsigned long hash = 0x811C9DC5UL;
+
+  while (len-- > 0)
+    hash = ((hash ^ *p++) * 0x01000193UL) & 0xFFFFFFFFUL;
+  return hash;
+}
+
 char *rstrncpy(char *dest,const char *src,int max)
 {
   int i;

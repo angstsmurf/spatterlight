@@ -16,7 +16,15 @@
 #include "exec.h"
 
 
-rbool list_line=0;  /* See interp.h */
+static rbool list_line=0;  /* Set by print_obj; see take_list_line */
+
+rbool take_list_line(void)
+{
+  rbool r=list_line;
+
+  list_line=0;
+  return r;
+}
 
 
 /* ------------------------------------------------------------------- */
@@ -1125,9 +1133,6 @@ int show_contents(int obj)
 /*   attributes. */
 
 
-#define NUM_WPROP 6
-#define NUM_WATTR 6
-
 
 static void *compute_addr(int obj, int prop, const prop_struct *ptable)
 {
@@ -1198,7 +1203,7 @@ void setattr(int obj, int prop, rbool val)
 {
   rbool *paddr;
 
-  if (prop>=NUM_WATTR && prop!=24) {
+  if (prop>=NUM_WATTR && prop!=ATTR_SEEN) {
     writeln("GAME ERROR: Read-only or non-existant attribute.");
     return;
   }

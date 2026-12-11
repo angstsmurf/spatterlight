@@ -207,7 +207,6 @@ void klaus_endgame(long turns, long base)
   int len[NSTRINGS];
   uchar *exe, *img;
   long n, img_len, num[2];
-  unsigned long hash;
   const uchar *p;
   long i;
 
@@ -217,10 +216,7 @@ void klaus_endgame(long turns, long base)
     rfree(exe);
     return;
   }
-  hash = 0x811C9DC5UL;
-  for (i = 0; i < n; i++)
-    hash = ((hash ^ exe[i]) * 0x01000193UL) & 0xFFFFFFFFUL;
-  img = (hash == EXE_HASH) ? exepack_unpack(exe, n, &img_len) : NULL;
+  img = (fnv1a(exe, n) == EXE_HASH) ? exepack_unpack(exe, n, &img_len) : NULL;
   rfree(exe);
   if (img == NULL) return;
   if (find_strings(img, img_len, str, len) != NSTRINGS

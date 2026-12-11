@@ -1311,7 +1311,7 @@ static rbool swap_iobj_to_dobj(void)
 void v_undo(void)
 {
   if (undo_state==NULL) {
-    writeln("There is insufficiant memory to support UNDO");
+    writeln("There is insufficient memory to support UNDO");
     ip=-1;
     return;
   }

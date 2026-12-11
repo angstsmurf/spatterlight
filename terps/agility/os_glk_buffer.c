@@ -307,8 +307,7 @@ agt_newline (void)
       line->keeps_hyphen = FALSE;
 
       /* The interpreter flags the lines of its object lists. */
-      line->is_list_item = list_line;
-      list_line = FALSE;
+      line->is_list_item = take_list_line ();
 
       /* For now, default the remaining page buffer fields for the line. */
       line->paragraph = NULL;
