@@ -24,6 +24,7 @@
 
 #include "unquill.h"
 #include "input.h"
+#include "partflow.h"
 #include "play.h"
 #include "savefile.h"
 #include "screen.h"
@@ -108,7 +109,7 @@ static void print_meta_help(void)
     for (k = 0; k < NMETA; k++)
     {
 	if (!meta_words[k].help
-	    || (meta_words[k].id == META_PART && tape_parts < 2))
+	    || (meta_words[k].id == META_PART && parts_now.count < 2))
 	    continue;
 	glk_printf("  #%-10s %s", meta_words[k].name, meta_words[k].help);
 	if (k + 1 < NMETA && !meta_words[k + 1].help)
@@ -167,15 +168,15 @@ int handle_meta(const char *line, uchar *desc)
 	estop = 1;	/* glk_main restarts the game */
 	return LINE_LEAVE;
     case META_PART:
-	if (tape_parts < 2)
+	if (parts_now.count < 2)
 	    glk_printf("\nThere is only one part here.\n");
-	else if (meta_number < 1 || meta_number > tape_parts)
-	    glk_printf("\nThis is part %d of %d.\n", tape_part, tape_parts);
+	else if (meta_number < 1 || meta_number > parts_now.count)
+	    glk_printf("\nThis is part %d of %d.\n", parts_now.part, parts_now.count);
 	else
 	{
 	    glk_printf("\nStart part %d? ", meta_number);
 	    if (yesno() != 'Y') return LINE_AGAIN;
-	    part_wanted = meta_number;
+	    parts_now.wanted = meta_number;
 	    return LINE_LEAVE;
 	}
 	return LINE_AGAIN;

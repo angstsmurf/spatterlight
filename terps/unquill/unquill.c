@@ -263,6 +263,7 @@ glkunix_argumentlist_t glkunix_arguments[] = {
 static char dbver_option = 0;
 
 static int report_wanted = 0;	/* -i was given */
+static int start_part = 1;	/* -p: the part to start at */
 
 /* Say how to run UnQuill, from glkunix_arguments. The Glk library then
  * ends without a window. */
@@ -310,7 +311,7 @@ int glkunix_startup_code(glkunix_startup_t *data)
 	case 'i': report_wanted = 1; break;
 	case 'l': dbver = dbver_option = DB_LATER; break;
 	case 't': dump_wanted = 1; break;
-	case 'p': tape_part = atoi(optarg); break;
+	case 'p': start_part = atoi(optarg); break;
 	default: return usage(data->argv[0]);
 	}
     }
@@ -390,14 +391,14 @@ static void parse_header(ushort zxptr)
 	sysbase = udgbase + 168;
 }
 
-/* Read the game file and its database; `quiet`: without telling the
- * player what was loaded. */
-static void load_database(int quiet)
+/* Read part `part` of the game file and its database; `quiet`: without
+ * telling the player what was loaded. parts_now says which part it was. */
+static void load_database(int part, int quiet)
 {
     struct loaded game;
     ushort db;
 
-    load_file(&game, infile, inname, tape_part);
+    load_file(&game, infile, inname, part);
     loaded_install(&game);
     if (!quiet)
 	loaded_tell(&game);
@@ -411,7 +412,7 @@ static void load_database(int quiet)
     learn_words();	/* to join words broken at a row's end */
 }
 
-/* Load the game anew, from the file now in infile, ready to run. */
+/* Load part parts_now.part of the file now in infile anew, ready to run. */
 static void reset_part(int quiet)
 {
     dbver = dbver_option;
@@ -420,7 +421,7 @@ static void reset_part(int quiet)
     vises_reset();
     wedge_reset();
     glyphs_forget();
-    load_database(quiet);
+    load_database(parts_now.part, quiet);
 }
 
 void reset_database(void)
@@ -438,7 +439,7 @@ void reload_database(void)
 /* Start part n of the game's tape. */
 void load_tape_part(int n)
 {
-    tape_part = n;
+    parts_now.part = n;
     rewind(infile);
     reload_database();
 }
@@ -461,7 +462,7 @@ void open_main_window(void)
 void unquill_load(void)
 {
     open_main_window();
-    load_database(0);
+    load_database(start_part, 0);
 }
 
 /* For -i: one line about each part of the game file, as the loader and
@@ -469,7 +470,7 @@ void unquill_load(void)
  * memory is hashed from mem_base up. */
 static void report_parts(void)
 {
-    int n, parts = tape_parts;
+    int n, parts = parts_now.count;
     size_t len;
     const uchar *scr;
 
@@ -478,7 +479,7 @@ static void report_parts(void)
 	if (n > 1)
 	{
 	    /* as load_tape_part(n) would, without a word */
-	    tape_part = n;
+	    parts_now.part = n;
 	    rewind(infile);
 	    reset_part(1);
 	    show_zx_loadscreen();
@@ -488,7 +489,7 @@ static void report_parts(void)
 	    len = sizeof zxmemory - mem_base;
 	scr = loaded_screen();
 	glk_printf("part %d/%d %s arch %s base %04x size %04x dbver %d\n",
-		   tape_part, tape_parts, parts_medium,
+		   parts_now.part, parts_now.count, parts_now.medium,
 		   arch_tag(arch),
 		   mem_base, mem_size, dbver);
 	glk_printf(" header udg %04x sys %04x vocab %04x dict %04x"

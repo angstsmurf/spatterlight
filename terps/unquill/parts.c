@@ -67,6 +67,7 @@
 
 #include "unquill.h"
 #include "input.h"
+#include "partflow.h"
 #include "parts.h"
 #include "play.h"
 #include "screen.h"
@@ -264,8 +265,8 @@ static unsigned long logic_hash(void)
  * for the later parts on one tape. */
 static void part_name(char *buf, size_t cap)
 {
-    if (tape_part > 1)
-	snprintf(buf, cap, "%s#%d", base_name(inname), tape_part);
+    if (parts_now.part > 1)
+	snprintf(buf, cap, "%s#%d", base_name(inname), parts_now.part);
     else
 	snprintf(buf, cap, "%s", base_name(inname));
 }
@@ -282,7 +283,7 @@ static int is_other_part(const char *from)
     if (strncmp(from, base, n) || (from[n] && from[n] != '#'))
 	return is_later_part(from, base) || is_later_part(base, from);
     rest = from + n;
-    return (*rest ? atoi(rest + 1) : 1) != tape_part;
+    return (*rest ? atoi(rest + 1) : 1) != parts_now.part;
 }
 
 /* After the position, the original runner's 0x102 bytes, a save file has
@@ -412,7 +413,7 @@ int part_kept(void)
 	skipped = strdup(inname);
 	if (skipped)
 	{
-	    skipped_part = tape_part;
+	    skipped_part = parts_now.part;
 	    kept = 1;
 	}
     }
@@ -579,7 +580,7 @@ char *part_skipped(int *part)
 {
     char *path = skipped;
 
-    if (!path || (!strcmp(path, inname) && skipped_part == tape_part))
+    if (!path || (!strcmp(path, inname) && skipped_part == parts_now.part))
 	return NULL;
     *part = skipped_part;
     skipped = NULL;
@@ -600,7 +601,7 @@ char *first_part(void)
 	return NULL;
     returned = 1;
     path = first_of(inname);
-    if (!path && tape_part > 1)
+    if (!path && parts_now.part > 1)
 	path = strdup(inname);
     return path;
 }

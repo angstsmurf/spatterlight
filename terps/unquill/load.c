@@ -25,6 +25,7 @@
 #include "decompressz80.h"
 #include "load.h"
 #include "loaders.h"
+#include "partflow.h"
 #include "play.h"
 #include "quillhdr.h"
 #include "wedge.h"
@@ -443,9 +444,9 @@ void loaded_install(const struct loaded *game)
     mem_size = game->mem_size;
     if (game->dbver >= 0)
 	dbver = game->dbver;
-    tape_parts = game->parts;
-    tape_part = game->part;
-    parts_medium = game->medium;
+    parts_now.count = game->parts;
+    parts_now.part = game->part;
+    parts_now.medium = game->medium;
     loadscreen_keep(game->screen);
     for (i = 0; i < game->wedges; i++)
 	wedge_file(game->wedge[i].name, game->part, game->wedge[i].prg,

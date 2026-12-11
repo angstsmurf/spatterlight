@@ -43,7 +43,7 @@ struct loaded
 void load_file(struct loaded *game, FILE *f, const char *name, int part);
 
 /* Make the game read the one played: zxmemory, arch, mem_base, mem_size,
- * dbver where the file decides it, tape_part(s), parts_medium, the loading
+ * dbver where the file decides it, parts_now (partflow.h), the loading
  * screen and the wedge files. */
 void loaded_install(const struct loaded *game);
 

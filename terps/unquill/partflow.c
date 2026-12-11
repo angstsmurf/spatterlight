@@ -99,6 +99,8 @@ int handoff_load_wanted(void)
 	   || (!in_process_table && !player_loaded++);
 }
 
+struct parts_now parts_now = { .part = 1, .count = 1, .medium = "tape" };
+
 /* The game file's name, when a later part's file replaced the one given on
  * the command line: ours to free. */
 static char *owned_name = NULL;
@@ -106,11 +108,11 @@ static char *owned_name = NULL;
 /* Start the part #part asked for. Returns 0 if it asked for none. */
 static int load_wanted_part(void)
 {
-    int n = part_wanted;
+    int n = parts_now.wanted;
 
     if (!n)
 	return 0;
-    part_wanted = 0;
+    parts_now.wanted = 0;
     glk_put_string("\n");
     load_tape_part(n);
     return 1;
@@ -124,12 +126,12 @@ static int offer_next_part(void)
     int answer;
 
     glk_printf("\n[The %s holds part %d of %d next. Load it?] ",
-	       parts_medium, tape_part + 1, tape_parts);
+	       parts_now.medium, parts_now.part + 1, parts_now.count);
     answer = end_game_prompt();
     if (answer == END_AGAIN)
     {
 	glk_put_string("\n");
-	load_tape_part(tape_part + 1);
+	load_tape_part(parts_now.part + 1);
     }
     return answer;
 }
@@ -155,7 +157,7 @@ static int open_part(char *next, int part)
     infile = f;
     free(owned_name);
     inname = owned_name = next;
-    tape_part = part;
+    parts_now.part = part;
     reload_database();
     return 1;
 }
@@ -168,7 +170,7 @@ static int start_part(char *next, int part)
     if (strcmp(next, inname))
 	return open_part(next, part);
     free(next);
-    glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_medium);
+    glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_now.medium);
     load_tape_part(part);
     return 1;
 }
@@ -206,7 +208,7 @@ static char *named_part(int *part)
     files = part_files(&count);
     if (!files)
     {
-	if (n == tape_part || n > tape_parts)
+	if (n == parts_now.part || n > parts_now.count)
 	    return NULL;
 	*part = n;
 	return strdup(inname);
@@ -215,7 +217,7 @@ static char *named_part(int *part)
     {
 	here = parts_in(files[i]);
 	if (n <= before + here
-	    && (strcmp(files[i], inname) || n - before != tape_part))
+	    && (strcmp(files[i], inname) || n - before != parts_now.part))
 	{
 	    path = files[i];
 	    files[i] = NULL;
@@ -243,10 +245,10 @@ static int load_next_part(void)
 	return 0;
     if ((next = named_part(&part)) != NULL)
 	return start_part(next, part);
-    if (tape_part < tape_parts)
+    if (parts_now.part < parts_now.count)
     {
-	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_medium);
-	load_tape_part(tape_part + 1);
+	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_now.medium);
+	load_tape_part(parts_now.part + 1);
 	return 1;
     }
 
@@ -278,7 +280,7 @@ static int after_play(void)
 	return GAME_NEW;
     if (load_next_part())	/* it loads the position kept for it */
 	return GAME_NEW;
-    if (tape_part < tape_parts)
+    if (parts_now.part < parts_now.count)
     {
 	switch (offer_next_part())
 	{

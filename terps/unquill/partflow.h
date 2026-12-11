@@ -9,6 +9,16 @@
 /* partflow.c */
 void run_game(void);		/* play until the player quits */
 
+/* The parts of the game's tape or disk, and the one played. */
+struct parts_now
+{
+    int part;			/* the part loaded, from 1 */
+    int count;			/* how many parts the tape or disk holds */
+    const char *medium;		/* "tape" or "disk": what holds them */
+    int wanted;			/* the part #part asked for, or 0 */
+};
+extern struct parts_now parts_now;
+
 /* Handing the position from one part of a game to the next. */
 extern int in_process_table;	/* set by playgame() while it runs */
 void handoff_reset(void);	/* a new game */

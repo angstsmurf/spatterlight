@@ -115,8 +115,6 @@ extern uchar zxmemory[0x10000];
 extern ushort mem_base;		/* the first address loaded */
 extern ushort mem_size;		/* how many bytes were loaded */
 #define MEM_END ((size_t)mem_base + mem_size)	/* and after the last */
-extern int tape_part, tape_parts, part_wanted;
-extern const char *parts_medium;
 extern char *inname;		/* the game file's name */
 extern FILE *infile;		/* the game file */
 

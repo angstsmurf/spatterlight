@@ -40,7 +40,3 @@ uchar ramsaved;
 uchar estop;
 char xpos = 0;
 
-int tape_part = 1;	/* which part of a tape with several is loaded */
-int tape_parts = 1;	/* how many parts the game's tape holds */
-const char *parts_medium = "tape";	/* or "disk": what holds them */
-int part_wanted;	/* the part #part asked for, or 0 */
