@@ -513,9 +513,7 @@ static void
 gagt_title_show_grid (void)
 {
   gagt_title_in_grid = TRUE;
-  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                              winmethod_Above | winmethod_Fixed,
-                              gagt_title_line_count, NULL);
+  gagt_status_set_height (gagt_title_line_count);
 }
 
 /*
@@ -579,9 +577,7 @@ gagt_title_collapse (void)
   gagt_title_free ();
 
   glk_window_clear (gagt_status_window);
-  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                              winmethod_Above | winmethod_Fixed,
-                              gagt_extended_status_enabled ? 2 : 1, NULL);
+  gagt_status_set_height (gagt_status_normal_height ());
 
   gagt_status_redraw ();
 }

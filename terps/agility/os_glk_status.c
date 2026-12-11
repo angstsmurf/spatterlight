@@ -67,6 +67,50 @@ agt_statline (const char *cp_string)
 
 
 /*
+ * gagt_status_normal_height()
+ * gagt_status_set_height()
+ *
+ * The status grid's height outside the title screen: two lines with the
+ * extended status display, one without.  gagt_status_set_height() fixes the
+ * grid at the given number of rows; it does nothing without a status window.
+ */
+glui32
+gagt_status_normal_height (void)
+{
+  return gagt_extended_status_enabled ? 2 : 1;
+}
+
+void
+gagt_status_set_height (glui32 rows)
+{
+  if (gagt_status_window)
+    glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
+                                winmethod_Above | winmethod_Fixed,
+                                rows, NULL);
+}
+
+
+/*
+ * gagt_status_blank_row()
+ *
+ * Fill a status row with reverse-video spaces, leaving the cursor at its
+ * start and the status window current.
+ */
+static void
+gagt_status_blank_row (glui32 width, glui32 row)
+{
+  glui32 index;
+
+  glk_window_move_cursor (gagt_status_window, 0, row);
+  glk_set_window (gagt_status_window);
+  glk_set_style (style_User1);
+  for (index = 0; index < width; index++)
+    glk_put_char (' ');
+  glk_window_move_cursor (gagt_status_window, 0, row);
+}
+
+
+/*
  * gagt_status_update_extended()
  *
  * Helper for gagt_status_update() and gagt_status_in_delay().  This function
@@ -82,21 +126,16 @@ gagt_status_update_extended (void)
   glk_window_get_size (gagt_status_window, &width, &height);
   if (height > 1)
     {
-      glui32 index;
+      static const char waiting[] = "Waiting... ";
       int exit;
 
       /* Clear the second status line only. */
-      glk_window_move_cursor (gagt_status_window, 0, 1);
-      glk_set_window (gagt_status_window);
-      glk_set_style (style_User1);
-      for (index = 0; index < width; index++)
-        glk_put_char (' ');
+      gagt_status_blank_row (width, 1);
 
       /*
        * Check bits in the compass rose, and print out exit names from
        * the exitname[] array.
        */
-      glk_window_move_cursor (gagt_status_window, 0, 1);
       glk_put_string ("  Exits: ");
       for (exit = 0; exit < (int) (sizeof (exitname) / sizeof (exitname[0])); exit++)
         {
@@ -111,8 +150,8 @@ gagt_status_update_extended (void)
       if (gagt_inside_delay)
         {
           glk_window_move_cursor (gagt_status_window,
-                                  width - strlen ("Waiting... "), 1);
-          glk_put_string ("Waiting... ");
+                                  width - strlen (waiting), 1);
+          glk_put_string ((char *) waiting);
         }
 
       glk_set_window (gagt_main_window);
@@ -143,7 +182,6 @@ static void
 gagt_status_update (void)
 {
   glui32 width, height;
-  glui32 index;
   assert (gagt_status_window);
 
   /* While the title screen owns the grid window, leave it untouched. */
@@ -154,13 +192,7 @@ gagt_status_update (void)
   if (height > 0)
     {
       glk_window_clear (gagt_status_window);
-      glk_window_move_cursor (gagt_status_window, 0, 0);
-      glk_set_window (gagt_status_window);
-
-      glk_set_style (style_User1);
-      for (index = 0; index < width; index++)
-        glk_put_char (' ');
-      glk_window_move_cursor (gagt_status_window, 0, 0);
+      gagt_status_blank_row (width, 0);
 
       /* Call print_statline() to refresh status line buffer contents. */
       print_statline ();
@@ -282,8 +314,6 @@ gagt_status_redraw (void)
       if (gagt_status_window)
         {
           glui32 width, height;
-          winid_t parent;
-
           /*
            * Measure the status window, and update the interpreter's
            * status_width variable.
@@ -302,10 +332,7 @@ gagt_status_redraw (void)
            * Glk libraries other than Xglk, moreover, we're careful to
            * activate it only on resize and arrange events.
            */
-          parent = glk_window_get_parent (gagt_status_window);
-          glk_window_set_arrangement (parent,
-                                      winmethod_Above | winmethod_Fixed,
-                                      height, NULL);
+          gagt_status_set_height (height);
 
           /*
            * If the title screen is occupying the grid, repaint it rather

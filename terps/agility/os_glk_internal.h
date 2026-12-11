@@ -288,6 +288,8 @@ void gagt_cp_to_uni (const unsigned char *from_string, glui32 *to_string);
 void gagt_iso_to_cp (const unsigned char *from_string, unsigned char *to_string);
 
 /* os_glk_status.c */
+glui32 gagt_status_normal_height (void);
+void gagt_status_set_height (glui32 rows);
 void gagt_status_notify (void);
 void gagt_status_redraw (void);
 void gagt_status_in_delay (int inside_delay);

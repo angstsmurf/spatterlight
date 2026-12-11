@@ -230,7 +230,7 @@ init_interface (int argc, char *argv[])
    * Create a status window, with one or two lines as selected by user
    * options or flags.  We can live without a status window if we have to.
    */
-  status_height = gagt_extended_status_enabled ? 2 : 1;
+  status_height = gagt_status_normal_height ();
   glk_stylehint_set (wintype_TextGrid, style_User1, stylehint_ReverseColor, 1);
   gagt_status_window = glk_window_open (gagt_main_window,
                                         winmethod_Above | winmethod_Fixed,

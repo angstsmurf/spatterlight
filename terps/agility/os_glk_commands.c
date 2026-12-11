@@ -476,10 +476,8 @@ static int
 gagt_statusline_set (int value)
 {
   /* Expand the status window to a second line, or shrink it to one. */
-  glk_window_set_arrangement (glk_window_get_parent (gagt_status_window),
-                              winmethod_Above | winmethod_Fixed,
-                              value ? 2 : 1, NULL);
   gagt_extended_status_enabled = value;
+  gagt_status_set_height (gagt_status_normal_height ());
   return TRUE;
 }
 
