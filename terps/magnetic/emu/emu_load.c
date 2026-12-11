@@ -103,13 +103,12 @@ void ms_freemem(void)
 	if (emu_game.dict)
 		free(emu_game.dict);
 	undo_clear();
-	emu_room.exits_last.have = emu_room.exits_top.have = 0;
+	emu_room.exits_last.have = 0;
 	emu_room.picture_room = emu_room.picture_wanted = emu_room.picture_shown = 0;
-	if (undo_top)
-		free(undo_top);
+	undo_free();
 	if (emu_game.restart)
 		free(emu_game.restart);
-	emu_game.code = emu_game.string = emu_game.string2 = emu_game.string3 = emu_game.dict = undo_top = emu_game.restart = 0;
+	emu_game.code = emu_game.string = emu_game.string2 = emu_game.string3 = emu_game.dict = emu_game.restart = 0;
 	media_free();
 	char_out_reset();
 	hints_free();
@@ -246,10 +245,8 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	if (emu_game.undo_size == 0)
 		emu_game.undo_size = 8;
 
-	emu_game.separate_dict = (type8)((dict_size != 0L) ? 1 : 0);
-
 	if (!(emu_game.code = malloc(emu_game.mem_size)) || !(emu_game.string2 = malloc(string2_size)) ||
-			!(emu_game.restart = malloc(emu_game.undo_size)) || (emu_game.separate_dict &&
+			!(emu_game.restart = malloc(emu_game.undo_size)) || (dict_size &&
 			!(emu_game.dict = malloc(dict_size))))
 		goto fail_free;
 	if (emu_game.string_size > MAX_STRING_SIZE)
@@ -263,7 +260,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 		if (!(emu_game.string = malloc(emu_game.string_size)))
 			goto fail_free;
 	}
-	if (!(undo_top = malloc(emu_game.undo_size)))
+	if (!undo_alloc())
 		goto fail_free;
 	if (emu_game.version == 5)
 	{
@@ -290,9 +287,9 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	}
 	if (ms_stream_read(fp, emu_game.string2, string2_size) != string2_size)
 		goto fail_free;
-	if (emu_game.separate_dict && ms_stream_read(fp, emu_game.dict, dict_size) != dict_size)
+	if (dict_size && ms_stream_read(fp, emu_game.dict, dict_size) != dict_size)
 		goto fail_free;
-	emu_game.dict_length = emu_game.separate_dict ? dict_size : 0;
+	emu_game.dict_length = dict_size;
 	dec = h.decode;
 	if (dec >= emu_game.string_size)
 		emu_game.decode_table = emu_game.string2 + dec - emu_game.string_size;

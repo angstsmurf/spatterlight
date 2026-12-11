@@ -59,8 +59,9 @@ struct emu_game
 	   string_size bytes, string2, and the decoding table in it */
 	type8 *string, *string2, *string3, *decode_table;
 	type32 string_size;
-	/* The dictionary, if the game has a separate one */
-	type8 separate_dict, *dict;
+	/* The dictionary, if the game has a separate one; otherwise 0 and
+	   the dictionary is in the code */
+	type8 *dict;
 	type32 dict_length;
 	/* The object property table, as the game gives it with line A */
 	type16 properties, fp_size;
@@ -73,9 +74,8 @@ struct emu_game
 /* emu.c: what the front end was told of the player's room */
 struct emu_room
 {
-	/* The exits packet the game last sent, and the one of the undo level
-	   at the top */
-	struct undo_exits exits_last, exits_top;
+	/* The exits packet the game last sent */
+	struct undo_exits exits_last;
 	/* A room's picture comes with its description, so going back to a
 	   room the game no longer describes (brief mode), or undoing a move,
 	   leaves the picture of the room before up. Then the game is asked
@@ -167,8 +167,8 @@ void do_line_a(type8 call);
 /* item_stale: the item windows to ask the game for again. */
 enum { STALE_CARRIED = 1, STALE_ROOM = 2, STALE_BOTH = STALE_CARRIED | STALE_ROOM };
 extern type8 item_stale;
-extern type8 request_code, request_data[16];
-extern type16 request_length;
+type8 request_pending(void);
+type8 take_request(type8 *data, type16 *length);
 void item_reset(void);
 void item_name_char(type8 c);
 void item_packet(int first, type16 value, const type8 *icon);
@@ -180,7 +180,8 @@ void items_changed(type32 which);
 void room_exits_report(const type8 *exits, type8 count, type8 room);
 
 /* emu_undo.c */
-extern type8 *undo_top;
+type8 undo_alloc(void);
+void undo_free(void);
 void undo_clear(void);
 void save_undo(void);
 type8 ms_undo(void);
@@ -231,7 +232,6 @@ type8 media_picture_version(void);
 type16 media_picture_count(void);
 void media_picture_name(type16 pic, char name[9]);
 type8 *ms_extract2(const char *name, type16 *w, type16 *h, type16 *pal, type8 *is_anim);
-type8 *sound_extract(const char *name, type32 *length, type16 *tempo);
 void media_free(void);
 
 /* emu_hints.c: the hints read, or 0 */

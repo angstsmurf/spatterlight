@@ -90,7 +90,7 @@ static type8 item_request(type8 *data, type16 *length)
 {
 	*length = 0;
 	/* Only a Magnetic Windows game knows of requests */
-	if (emu_game.version < 4 || native_amiga)
+	if (!ms_is_magwin())
 		return 0;
 	if (item_naming)
 	{
@@ -146,7 +146,7 @@ type8 game_request(type8 *data, type16 *length)
 	if (kind)
 		return kind;
 	emu_room.picture_wanted = 0;
-	if (emu_room.picture_shown || !room || emu_game.version < 4 || native_amiga)
+	if (emu_room.picture_shown || !room || !ms_is_magwin())
 	{
 		emu_room.picture_shown = 0;
 		return 0;
@@ -272,13 +272,10 @@ type8 ms_item_name(type16 item, char *name, type16 size)
 	return 0;
 }
 
-/* Byte 4 of a room's record has bit 4 set once the player has been there.
-   The bit means something else for other things, so byte 6 is checked to
-   see that it is a room. */
 /* A request for the game that is not a line of text: see ms_request() in
    defs.h. It is handed over by the next read of the keyboard. */
-type8 request_code = 0, request_data[16];
-type16 request_length = 0;
+static type8 request_code = 0, request_data[16];
+static type16 request_length = 0;
 
 type8 ms_request(type8 request, const type8 *data, type16 length)
 {
@@ -291,6 +288,29 @@ type8 ms_request(type8 request, const type8 *data, type16 length)
 	return 1;
 }
 
+type8 request_pending(void)
+{
+	return request_code;
+}
+
+/* Hands over the request, if there is one, and forgets it: returns its
+   code and copies its data (up to 16 bytes) to data, or returns 0. */
+type8 take_request(type8 *data, type16 *length)
+{
+	type8 code = request_code;
+
+	if (!code)
+		return 0;
+	*length = request_length;
+	if (request_length)
+		memcpy(data, request_data, request_length);
+	request_code = 0;
+	return code;
+}
+
+/* Byte 4 of a room's record has bit 4 set once the player has been there.
+   The bit means something else for other things, so byte 6 is checked to
+   see that it is a room. */
 type8 ms_room_visited(type16 room)
 {
 	type32 p = object_record(room);

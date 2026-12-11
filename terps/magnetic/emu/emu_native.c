@@ -340,7 +340,7 @@ int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
 	for (;;)
 	{
 		c = ms_getchar(1);
-		if (request_code)
+		if (request_pending())
 			break;
 		if (c == 1)
 			return 0;
@@ -362,12 +362,12 @@ int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
 		if (length < 255)
 			line[length++] = c;
 	}
-	if (request_code)
+	if (request_pending())
 	{
-		kind = request_code;
-		length = request_length;
-		memcpy(line, request_data, length);
-		request_code = 0;
+		type16 size;
+
+		kind = take_request(line, &size);
+		length = size;
 	}
 	else
 		length++; /* the end of the line */

@@ -942,13 +942,11 @@ static type16s find_name_in_sndheader(const char *name)
 	return -1;
 }
 
-type8 *sound_extract(const char *name, type32 * length, type16 * tempo)
+static type8 *sound_extract(const char *name, type32 * length, type16 * tempo)
 {
 	type32 offset = 0;
-	type16s header_pos = -1;
+	type16s header_pos = find_name_in_sndheader(name);
 
-	if (header_pos < 0)
-		header_pos = find_name_in_sndheader(name);
 	if (header_pos < 0)
 		return 0;
 

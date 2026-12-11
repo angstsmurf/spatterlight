@@ -31,12 +31,26 @@ static struct undo_level
 	struct undo_exits exits;
 	type16 room_exits[256];
 } undo_levels[UNDO_LEVELS];
-type8 *undo_top = 0;
+static type8 *undo_top = 0;
 static type8 undo_have_top = 0;
 static struct undo_cpu undo_top_cpu;
+static struct undo_exits undo_top_exits;
 static type16 undo_top_room_exits[256];
 static int undo_first = 0, undo_count = 0;
 static type32 undo_bytes = 0;
+
+/* The copy of the game's memory, undo_size bytes, made with the game. */
+type8 undo_alloc(void)
+{
+	return (undo_top = malloc(emu_game.undo_size)) != 0;
+}
+
+void undo_free(void)
+{
+	free(undo_top);
+	undo_top = 0;
+	undo_top_exits.have = 0;
+}
 
 /* Forgets every state kept for undo. */
 void undo_clear(void)
@@ -180,7 +194,7 @@ void save_undo(void)
 			level->diff = diff;
 			level->size = size;
 			level->cpu = undo_top_cpu;
-			level->exits = emu_room.exits_top;
+			level->exits = undo_top_exits;
 			memcpy(level->room_exits, undo_top_room_exits,
 				sizeof(level->room_exits));
 			undo_count++;
@@ -191,7 +205,7 @@ void save_undo(void)
 	}
 	memcpy(undo_top, emu_game.code, emu_game.undo_size);
 	undo_top_cpu = saved;
-	emu_room.exits_top = emu_room.exits_last;
+	undo_top_exits = emu_room.exits_last;
 	memcpy(undo_top_room_exits, room_exits, sizeof(room_exits));
 	undo_have_top = 1;
 }

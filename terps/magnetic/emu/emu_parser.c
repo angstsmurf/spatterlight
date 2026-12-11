@@ -57,7 +57,7 @@ static void dict_lookup(void)
 	longest = 0;		/* 30e2 */
 	set_apostrophe(0);	/* apostroph */
 
-	while ((c = emu_game.separate_dict ? emu_game.dict[doff] : effective(doff)[0]) != DICT_NO_WORD)
+	while ((c = emu_game.dict ? emu_game.dict[doff] : effective(doff)[0]) != DICT_NO_WORD)
 	{
 		if (c >= 0x80)
 		{
@@ -128,7 +128,7 @@ static void dict_lookup(void)
 			set_input_pos(word_start());
 			flag = matchlen = 0;
 			word++;
-			if (emu_game.separate_dict)
+			if (emu_game.dict)
 				while (emu_game.dict[doff++] < 0x80);
 			else
 				while (effective(doff++)[0] < 0x80);
@@ -145,7 +145,7 @@ static void dict_lookup(void)
 		{
 			if (c == 0x0b)
 			{
-				if (emu_game.separate_dict)
+				if (emu_game.dict)
 					tmp16 = read_w(&emu_game.dict[dtab + read_w(effective(output + 2)) * 2]);
 				else
 					tmp16 = read_w(effective(dtab + read_w(effective(output + 2)) * 2));
@@ -270,9 +270,9 @@ static void do_findprop(void)
    for a line, else the kind of request; see game_request()). */
 static void line_a_read_line(void)
 {
-	type8 l1c;
+	type8 l1c, code;
 	type8 *str;
-	type16 tmp16;
+	type16 tmp16, length;
 	type32 tmp32;
 
 	tmp32 = read_reg(REG_A1, SIZE_LONG);
@@ -296,7 +296,7 @@ static void line_a_read_line(void)
 	do
 	{
 		l1c = ms_getchar(1);
-		if (request_code)
+		if (request_pending())
 			break;
 		if (!l1c)
 		{
@@ -324,19 +324,15 @@ static void line_a_read_line(void)
 		}
 	}
 	while (l1c != '\n' && tmp16 < 256);
-	if (request_code)
+	if ((code = take_request(str, &length)) != 0)
 	{
 		/* As the original interpreters do it: the data goes to
 		   (A1) with its last byte cleared, A1 is moved past it
 		   and D1 has the kind of request, where 0 is a line. */
-		if (request_length)
-		{
-			memcpy(str, request_data, request_length);
-			str[request_length - 1] = 0;
-		}
-		write_reg(REG_A1, SIZE_LONG, tmp32 + request_length);
-		write_reg(REG_D1, SIZE_LONG, request_code);
-		request_code = 0;
+		if (length)
+			str[length - 1] = 0;
+		write_reg(REG_A1, SIZE_LONG, tmp32 + length);
+		write_reg(REG_D1, SIZE_LONG, code);
 		return;
 	}
 	write_reg(REG_A1, SIZE_LONG, tmp32 + tmp16 - 1);
