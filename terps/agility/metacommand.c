@@ -319,12 +319,12 @@ static rbool decode_args(int ipc,op_rec *oprec)
    in its command, scan_metacommand which grammar it was matching.
    scan_metacommand treats a call much like RedirectTo.
 
-    run_metacommand hits a DoSubroutine token; exec_instr has saved the
-      subroutine id in subcall_arg.
-    run_metacommand does push_subcall, saving cnum, ip and fail_addr,
-      and returns META_SUBCALL to scan_metacommand.
+    run_metacommand hits a DoSubroutine token and does push_subcall,
+      saving cnum, ip, fail_addr and the subroutine id, and returns
+      META_SUBCALL to scan_metacommand.
     scan_metacommand saves its grammar in the same entry with
-      push_subcall_grammar and starts scanning SUBROUTINEnn.
+      push_subcall_grammar and starts scanning SUBROUTINEnn, nn the id
+      from the entry.
 
     Many tokens are executed.
 
@@ -343,6 +343,7 @@ static rbool decode_args(int ipc,op_rec *oprec)
 typedef struct {
     /* run_metacommand state */
   short cnum, ip, failaddr;
+  integer subid;  /* The subroutine called: 1 for SUBROUTINE1 */
     /* scan_metacommand state */
   integer mactor, mdobj, miobj;
   word mprep;
@@ -369,7 +370,7 @@ static void clear_subcalls(void)
 }
 
 
-static rbool push_subcall(int cnum, int ipc, int failaddr)
+static rbool push_subcall(int cnum, int ipc, int failaddr, integer subid)
 {
   subcall_rec *newstack;
 
@@ -385,6 +386,7 @@ static rbool push_subcall(int cnum, int ipc, int failaddr)
   substack[subcnt-1].cnum=cnum;
   substack[subcnt-1].ip=ipc;
   substack[subcnt-1].failaddr=failaddr;
+  substack[subcnt-1].subid=subid;
   return 1;
 }
 
@@ -524,12 +526,11 @@ static special_result special_token(const op_rec *tok, int cnum, int *ipc,
     if (tracing()) debug_newline(tok->op,0);
     return SPECIAL_NEXT; /* OR: skip further processing */
   case ACT_DoSubroutine:
-    if (!push_subcall(cnum,*ipc,*fail_addr)) {
+    if (!push_subcall(cnum,*ipc,*fail_addr,tok->arg1)) {
       writeln("GAME ERROR: Subroutine stack overflow.");
       *result=META_END_TURN;
       return SPECIAL_EXIT;
     }
-    subcall_arg=tok->arg1;
     if (tracing()) debugout("--> Call\n");
     *result=META_SUBCALL;
     return SPECIAL_EXIT;
@@ -1121,7 +1122,7 @@ static rbool scan_redirect(scan_state *sc, int redir_offset,
 static void scan_subcall(scan_state *sc)
 {
   push_subcall_grammar(sc);
-  sc->vcode=verb_code(sub_name[subcall_arg-1]);
+  sc->vcode=verb_code(sub_name[substack[subcnt-1].subid-1]);
   sc->actor=sc->dobj=sc->iobj=0; sc->prep=0;
 
   /* In MARS, we *don't* go back to the top */

@@ -28,8 +28,8 @@ typedef struct {
 
 
 
-/* The noun exec() keeps between calls; close_game() frees it. */
-extern parse_rec *save_lnoun;
+/* Forget the command AGAIN would repeat; close_game() calls it. */
+void again_free(void);
 
 /* The following determines if we are doing disambiguation
    or actually executing a verb */
@@ -48,10 +48,6 @@ extern rbool was_metaverb; /* Was the verb that just executed a metaverb? */
 	     to execute: SAVE, RESTORE, RESTART, QUIT, SCRIPT, UNSCRIPT,
 	     NOTIFY, SCORE, etc. */
 extern integer oldloc;  /* Save old location for NO_BLOCK_HOSTILE purposes */
-
-/* This is a hack to pass the subroutine number from exec_token
-   back to scan_metacommand when a DoSubroutine is done */
-extern integer subcall_arg; 
 
 /* This fixes a bug in the original AGT spec, causing "actor, verb ..."
    commands to misfire if there is more than one creature of the same

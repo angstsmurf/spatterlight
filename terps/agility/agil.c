@@ -977,7 +977,7 @@ static void close_game(void)
     but why take chances? */
   free_all_agtread();
   rfree(restart_state);rfree(undo_state);
-  rfree(pictable);rfree(save_lnoun);
+  rfree(pictable);again_free();
   rfree(verbptr);rfree(verbend);
   rfree(agt_counter);rfree(agt_var);
   free_creat_fix();

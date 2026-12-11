@@ -87,5 +87,4 @@ rbool beforecmd;
 rbool supress_debug;
 rbool was_metaverb;
 integer oldloc;
-integer subcall_arg;
 integer *creat_fix;
