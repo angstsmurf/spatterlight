@@ -560,16 +560,14 @@ void do_line_a(type8 call)
 
 		case 13: /* A0EA A1=write_dictword(A1,D1=output_mode) */
 			ptr = (type16)read_reg(REG_A1, SIZE_WORD);
-			tmp32 = read_reg(REG_D3, SIZE_BYTE);
-			write_reg(REG_D3, SIZE_BYTE, read_reg(REG_D1, SIZE_BYTE));
 			do
 			{
 				l1c = emu_game.dict[ptr++];
-				char_out(l1c);
+				char_out(l1c, read_reg(REG_D1, SIZE_BYTE) != 0,
+					read_reg(REG_D2, SIZE_BYTE) != 0);
 			}
 			while (l1c < 0x80);
 			write_reg(REG_A1, SIZE_WORD, ptr);
-			write_reg(REG_D3, SIZE_BYTE, tmp32);
 			break;
 
 		case 14: /* A0EB [3037 - j] */
@@ -626,7 +624,9 @@ void do_line_a(type8 call)
 			break;
 
 		case 22:
-			char_out((type8)read_reg(REG_D1, SIZE_BYTE));	/* A0F3 */
+			/* A0F3 */
+			char_out((type8)read_reg(REG_D1, SIZE_BYTE), read_reg(REG_D3, SIZE_BYTE) != 0,
+				read_reg(REG_D2, SIZE_BYTE) != 0);
 			break;
 
 		case 23: /* D7=Save_(filename A0) D1 bytes starting from A1  A0F4 */
@@ -652,7 +652,7 @@ void do_line_a(type8 call)
 			break;
 
 		case 27: /* write string [D0] [2999] A0F8 */
-			write_string();
+			write_string(read_reg(REG_D3, SIZE_BYTE) != 0, read_reg(REG_D2, SIZE_BYTE) != 0);
 			break;
 
 		case 28: /* Z,D0=Get_inventory_item(D0) [2a9e] A0F9 */

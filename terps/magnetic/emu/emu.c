@@ -1638,7 +1638,8 @@ static void ops_f0_ff(void)
 	if (emu_game.version == 0)
 	{
 		/* hardcoded jump */
-		char_out((type8)read_reg(REG_D1, SIZE_BYTE));
+		char_out((type8)read_reg(REG_D1, SIZE_BYTE), read_reg(REG_D3, SIZE_BYTE) != 0,
+			read_reg(REG_D2, SIZE_BYTE) != 0);
 	}
 	else if (emu_game.version == 1)
 	{

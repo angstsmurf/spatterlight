@@ -6,29 +6,37 @@
 
 #include "emu_internal.h"
 
-static type8 lastchar = 0;
+/* What char_out() and write_string() keep between calls. */
+static struct
+{
+	type8 lastchar;	/* the last character written */
+	type8 big;	/* the next letter is a capital */
+	type8 period;	/* after punctuation, a letter gets a space first */
+	type8 pipe;	/* before version 3, '|' drops the next character */
+	type32 offset;	/* where an unfinished string goes on */
+	type8 mask;
+} text_state;
+
 static const char undo_ok[] = "\n[Previous turn undone.]";
 static const char undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
 
 /* Forget the last character written, as for a new game. */
 void char_out_reset(void)
 {
-	lastchar = 0;
+	text_state.lastchar = 0;
 }
 
 /* [35c4] */
 
-void char_out(type8 c)
+void char_out(type8 c, int channel, int no_plural)
 {
-	static type8 big = 0, period = 0, pipe = 0;
-
 	if (c == 0xff)
 	{
-		big = 1;
+		text_state.big = 1;
 		return;
 	}
 	c &= 0x7f;
-	if (read_reg(REG_D3, SIZE_BYTE))
+	if (channel)
 	{
 		if (c == '_' || c == '@')
 			c = ' ';
@@ -44,55 +52,55 @@ void char_out(type8 c)
 		c = '\n';
 	if (c == '@')
 	{
-		if (read_reg(REG_D2, SIZE_BYTE))
+		if (no_plural)
 			return;
 		else
 			c = 's';
 	}
 	if (emu_game.version < 3 && c == '~')
 	{
-		lastchar = '~';
+		text_state.lastchar = '~';
 		c = '\n';
 	}
 	if (((c >= 'A') && (c <= 'Z')) || ((c >= 'a') && (c <= 'z')))
 	{
-		if (big)
+		if (text_state.big)
 		{
 			c &= 0xdf;
-			big = 0;
+			text_state.big = 0;
 		}
-		if (period)
-			char_out(' ');
+		if (text_state.period)
+			char_out(' ', channel, no_plural);
 	}
-	period = 0;
+	text_state.period = 0;
 	if (emu_game.version < 4)
 	{
 		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
-			big = 1;
+			text_state.big = 1;
 		else if (c == '"')
-			big = 0;
+			text_state.big = 0;
 	}
 	else
 	{
-		if ((c == ' ') && (lastchar == '\n'))
+		if ((c == ' ') && (text_state.lastchar == '\n'))
 			return;
 		if ((c == '.') || (c == '?') || (c == '!') || (c == '\n'))
-			big = 1;
+			text_state.big = 1;
 		else if (c == '"')
-			big = 0;
+			text_state.big = 0;
 	}
-	if (((c == ' ') || (c == '\n')) && (c == lastchar))
+	if (((c == ' ') || (c == '\n')) && (c == text_state.lastchar))
 		return;
 	if (emu_game.version < 3)
 	{
-		if (pipe)
+		if (text_state.pipe)
 		{
-			pipe = 0;
+			text_state.pipe = 0;
 			return;
 		}
 		if (c == '|')
 		{
-			pipe = 1;
+			text_state.pipe = 1;
 			return;
 		}
 	}
@@ -101,23 +109,21 @@ void char_out(type8 c)
 		if (c == '~')
 		{
 			c = '\n';
-			if (lastchar != '\n')
-				char_out('\n');
+			if (text_state.lastchar != '\n')
+				char_out('\n', channel, no_plural);
 		}
 	}
-	lastchar = c;
+	text_state.lastchar = c;
 	if (c == '_')
 		c = ' ';
 	if ((c == '.') || (c == ',') || (c == ';') || (c == ':') || (c == '!') || (c == '?'))
-		period = 1;
+		text_state.period = 1;
 	ms_putchar(c);
 }
 
 
-void write_string(void)
+void write_string(int channel, int no_plural)
 {
-	static type32 offset_bak;
-	static type8 mask_bak;
 	type8 c, b, mask;
 	type16 ptr;
 	type32 offset;
@@ -141,8 +147,8 @@ void write_string(void)
 	}
 	else
 	{
-		offset = offset_bak;
-		mask = mask_bak;
+		offset = text_state.offset;
+		mask = text_state.mask;
 	}
 	do
 	{
@@ -170,10 +176,10 @@ void write_string(void)
 			}
 		}
 		c &= 0x7f;
-		if (c && ((c != 0x40) || (lastchar != 0x20)))
-			char_out(c);
+		if (c && ((c != 0x40) || (text_state.lastchar != 0x20)))
+			char_out(c, channel, no_plural);
 	}
-	while (c && ((c != 0x40) || (lastchar != 0x20)));
+	while (c && ((c != 0x40) || (text_state.lastchar != 0x20)));
 	emu_cpu.cflag = c ? 0xff : 0;
 	if (c)
 	{
@@ -199,8 +205,8 @@ void write_string(void)
 				}
 			}
 		}
-		offset_bak = offset;
-		mask_bak = mask;
+		text_state.offset = offset;
+		text_state.mask = mask;
 	}
 }
 

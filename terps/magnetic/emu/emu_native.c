@@ -404,28 +404,25 @@ static int native_read_line(void)
 static void native_print(int message)
 {
 	type8 *block = native_block();
-	type32 d2 = read_reg(REG_D2, SIZE_LONG), d3 = read_reg(REG_D3, SIZE_LONG);
-	type8 c;
-
 	/* Output to 2 is collected for a window's title and 0xff is
 	   thrown away; anything else is the text window. */
-	write_reg(REG_D2, SIZE_BYTE, block[NB_NO_PLURAL]);
-	write_reg(REG_D3, SIZE_BYTE, block[NB_OUTPUT] == 2 || block[NB_OUTPUT] == 0xff);
+	int channel = block[NB_OUTPUT] == 2 || block[NB_OUTPUT] == 0xff;
+	int no_plural = block[NB_NO_PLURAL];
+	type8 c;
+
 	if (!message || native_long(NB_MESSAGE) >= 0x800)
 	{
 		c = message ? block[NB_MESSAGE + 3] : block[NB_CHAR];
 		/* 0x7f: the next letter is a capital */
-		char_out((type8)((c & 0x7f) == 0x7f ? 0xff : c));
+		char_out((type8)((c & 0x7f) == 0x7f ? 0xff : c), channel, no_plural);
 	}
 	else
 	{
 		write_reg(REG_D0, SIZE_WORD, native_long(NB_MESSAGE));
 		emu_cpu.cflag = block[NB_GO_ON] ? 0xff : 0;
-		write_string();
+		write_string(channel, no_plural);
 		block[NB_GO_ON] = emu_cpu.cflag;
 	}
-	write_reg(REG_D2, SIZE_LONG, d2);
-	write_reg(REG_D3, SIZE_LONG, d3);
 }
 
 /* Calls 2 and 3: loads or saves the memory the block gives. */

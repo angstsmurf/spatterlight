@@ -151,8 +151,12 @@ type32 read_reg(int i, int s);
 void write_reg(int i, int s, type32 val);
 
 /* emu_text.c */
-void char_out(type8 c);
-void write_string(void);
+/* Writes a character of the game's text: to the status line or the
+   window title if channel isn't 0, else to the text window. no_plural
+   makes '@' print nothing rather than 's'. The line-A calls take them
+   from D3 and D2. */
+void char_out(type8 c, int channel, int no_plural);
+void write_string(int channel, int no_plural);
 type16 output_text(const char *text);
 void output_number(type16 number);
 void char_out_reset(void);
