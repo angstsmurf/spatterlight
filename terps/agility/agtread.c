@@ -278,13 +278,99 @@ static void convert_agt_descr(uchar *s)
 }
 
 
-void open_descr(fc_type fc)
+/* Guess from a sample of description lines whether they are plain text.
+   *alpha and *cnt are what the DIAG line prints: the answer, then the
+   non-blank count, or 0 when the word test settled it. */
+static rbool descr_looks_plain(int *alpha_out, int *cnt_out)
 {
   char *errstr;
   long i;
-  int alpha,cnt;
+  int alpha=0, cnt=0;
   char buff[82];  /* signed, as the tline it replaces: the test below
 		     skips lines with high-bit bytes */
+  int wp, we;
+
+  /* Throw away the first line; if it is missing, so is the next one */
+  binread(fd_desc,buff,DESC_REC,1,&errstr);
+  while(cnt<300)
+    {
+      if (!binread(fd_desc,buff,DESC_REC,1,&errstr)) /* EOF */
+	{
+	  writeln("");
+	  agtwarn("EOF while analyzing descriptions",0);
+	  rprintf("......assuming type ");
+	  break;
+	}
+      if (buff[0]>0 && buff[1]!=' ' && buff[1]>0) /* To avoid "banner" 
+						     lines */
+	{
+	  for(i=1;i<=buff[0];i++)
+	    {
+	      if (buff[i]>='A' && buff[i]<='z') alpha++;
+	      if (buff[i]!=' ') cnt++;
+	    }
+	}
+    }
+  /* Position-shifted letters are mostly still letters, so the count
+     above can go either way: it takes The Tomb of the Ancient Pharaohs
+     for plain text and the Atari ST Sir Ramic Hobbs for encrypted.
+     Common English words under each reading settle it when they can. */
+  count_descr_words(&wp,&we);
+  if (wp!=we) {
+    *alpha_out=(wp>we); *cnt_out=0;
+    return wp>we;
+  }
+  *alpha_out=(3*cnt<4*alpha); *cnt_out=cnt;
+  return 3*cnt<4*alpha;
+}
+
+/* Set encrypt_desc. A plain-text AGT135 game is taken to be AGT12. */
+static void detect_descr_encryption(void)
+{
+  int alpha=0,cnt=0;
+
+  if (am_agt)
+    encrypt_desc=0;  /* Complemented, not encrypted; am_repack undoes it */
+  else if (aver>AGT135 || aver==AGTCOS)
+    encrypt_desc=1;
+  else if (descr_looks_plain(&alpha,&cnt)) {
+    encrypt_desc=0;
+    if (aver==AGT135) aver=AGT12;
+  }
+  else encrypt_desc=1;
+  if (DIAG) {
+    if (encrypt_desc) rprintf(" [encrypted]\n"); 
+    else rprintf("  [plaintext: %d/%d]\n",alpha,cnt);}
+}
+
+/* Read the whole description file into mem_descr, repack the ST and Amiga
+   layouts to tlines and decode every line to a C string */
+static void load_descr_into_memory(void)
+{
+  char *errstr;
+  long i;
+
+  binseek(fd_desc,0);
+  mem_descr=rmalloc(am_agt ? desc_size/80*81 : desc_size);
+  binread(fd_desc,mem_descr,desc_size,1,&errstr);
+  if (errstr!=NULL) fatal(errstr);
+  if (am_agt) {
+    desc_size=desc_size/80;
+    am_repack((uchar*)mem_descr,desc_size);
+    desc_size*=sizeof(tline);
+  }
+  if (st_agt) {
+    desc_size=desc_size/82;
+    st_repack((uchar*)mem_descr,desc_size);
+    desc_size*=sizeof(tline);
+  }
+  for(i=0;i<desc_size;i+=sizeof(tline)) 
+    convert_agt_descr((uchar*)(mem_descr+i)); 
+}
+
+void open_descr(fc_type fc)
+{
+  char *errstr;
 
   fd_desc=readopen(fc,fDSS,&errstr);
   if (errstr!=NULL)  fatal(errstr);
@@ -295,78 +381,10 @@ void open_descr(fc_type fc)
     rprintf("Opened file %s (size:%ld)\n",s,desc_size);
     rfree(s);
   }
-
-/* <Sigh> Now need to figure out if the input is encoded. Do this by
-     reading a few random lines and seeing if they "look" encoded */
-  alpha=cnt=0; 
-  if (am_agt)
-    encrypt_desc=0;  /* Complemented, not encrypted; am_repack undoes it */
-  else if (aver>AGT135 || aver==AGTCOS)
-    encrypt_desc=1;
-  else {
-    binread(fd_desc,buff,DESC_REC,1,&errstr); /* Throw away first line */
-    while(cnt<300)
-      {
-	if (!binread(fd_desc,buff,DESC_REC,1,&errstr)) /* EOF */
-	  {
-	    writeln("");
-	    agtwarn("EOF while analyzing descriptions",0);
-	    rprintf("......assuming type ");
-	    break;
-	  }
-	if (buff[0]>0 && buff[1]!=' ' && buff[1]>0) /* To avoid "banner" 
-						       lines */
-	  {
-	    for(i=1;i<=buff[0];i++)
-	      {
-		if (buff[i]>='A' && buff[i]<='z') alpha++;
-		if (buff[i]!=' ') cnt++;
-	      }
-	  }
-      }
-    {
-      /* Position-shifted letters are mostly still letters, so the count
-	 above can go either way: it takes The Tomb of the Ancient Pharaohs
-	 for plain text and the Atari ST Sir Ramic Hobbs for encrypted.
-	 Common English words under each reading settle it when they can. */
-      int wp, we;
-      count_descr_words(&wp,&we);
-      if (wp!=we) { alpha=(wp>we); cnt=0; }
-      else alpha=(3*cnt<4*alpha);
-    }
-    if (alpha) {
-      encrypt_desc=0;
-      if (aver==AGT135) aver=AGT12;
-    }
-    else encrypt_desc=1;
-  }
-  if (DIAG) {
-    if (encrypt_desc) rprintf(" [encrypted]\n"); 
-    else rprintf("  [plaintext: %d/%d]\n",alpha,cnt);}
-
+  detect_descr_encryption();
   mem_descr=NULL;
-  if (desc_size<=descr_maxmem) {
-    /* This is where we need to read the data in and convert it:
-       encrypted Pascal strings --> plaintext C strings */   
-    binseek(fd_desc,0);
-    mem_descr=rmalloc(am_agt ? desc_size/80*81 : desc_size);
-    /* Read in the whole file */
-    binread(fd_desc,mem_descr,desc_size,1,&errstr);
-    if (errstr!=NULL) fatal(errstr);
-    if (am_agt) {
-      desc_size=desc_size/80;
-      am_repack((uchar*)mem_descr,desc_size);
-      desc_size*=sizeof(tline);
-    }
-    if (st_agt) {
-      desc_size=desc_size/82;
-      st_repack((uchar*)mem_descr,desc_size);
-      desc_size*=sizeof(tline);
-    }
-    for(i=0;i<desc_size;i+=sizeof(tline)) 
-      convert_agt_descr((uchar*)(mem_descr+i)); 
-    /* Decode and convert to C string */
-  }
+  if (desc_size<=descr_maxmem)
+    load_descr_into_memory();
 }
 
 
@@ -833,9 +851,13 @@ static void read_da5(fc_type fc)
   if (DIAG)
     rprintf("     Internal:%ld\n",c.bp);
   buffclose();
+}
 
- /* Now to read in DA6 for versions that have it */
-  if (aver>=AGT15F) read_da6(fc);
+/* Translate every command's opcodes into AGiliTy's own numbering */
+static void translate_commands(void)
+{
+  long i;
+
   check_cmd_version();  /* This uses the opcodes to check gamefile
 		       version information and change it if neccesary. */
   build_cmd_table();   /* Create the command translation table for
@@ -1920,13 +1942,9 @@ static rbool read_da1(fc_type fc, rbool diag)
 /* Miscellaneous routines to tie up loose ends and clean up afterwards.    */
 /*-------------------------------------------------------------------------*/
 
-static void finish_read(rbool cleanup)
-/* cleanup=0 means it will leave cmd_ptr, 1=it cleans up cmd_ptr */
-/*  The only reason to set cleanup==0 is if we are writing a diagnostic
-    program of some sort */
+/* Interpreter settings implied by the game's AGT version */
+static void apply_version_quirks(void)
 {
-  int i;
-
   if (agt_is_18x()) {
     intro_first=1;
     max_lives=1;
@@ -1947,29 +1965,38 @@ static void finish_read(rbool cleanup)
   if (aver>=AGT15)
     box_title=1;
   else box_title=0;
+}
 
- /* Compute max_score if it isn't already computed */
-  if (max_score==0) {
-    for(i=0;i<room_count();i++)
-      if (!room[i].unused) max_score+=room[i].points;
-    for(i=0;i<noun_count();i++)
-      if (!noun[i].unused) max_score+=noun[i].points;
-    for(i=0;i<creat_count();i++)
-      if (!creature[i].unused) max_score+=creature[i].points;
-  }
+/* The sum of every object's points, unless the game gave max_score */
+static void compute_max_score(void)
+{
+  int i;
 
-  if (cleanup) rfree(cmd_ptr); 
+  if (max_score!=0) return;
+  for(i=0;i<room_count();i++)
+    if (!room[i].unused) max_score+=room[i].points;
+  for(i=0;i<noun_count();i++)
+    if (!noun[i].unused) max_score+=noun[i].points;
+  for(i=0;i<creat_count();i++)
+    if (!creature[i].unused) max_score+=creature[i].points;
+}
+
+/* Turn the offsets into static_str into pointers, and free the offset
+   arrays */
+static void resolve_static_strings(void)
+{
+  int i;
+
   if (ss_end>0)
     static_str=rrealloc(static_str,sizeof(char)*ss_end);
 
- /* Now convert string handles into honest pointers */
-  for(i=0;i<=maxroom-first_room;i++)
+  for(i=0;i<room_count();i++)
     room[i].name=static_str+room_name[i];
-  for(i=0;i<=maxnoun-first_noun;i++) {
+  for(i=0;i<noun_count();i++) {
     noun[i].shortdesc=static_str+noun_sdesc[i];
     noun[i].position=static_str+noun_pos[i];
   }
-  for(i=0;i<=maxcreat-first_creat;i++)
+  for(i=0;i<creat_count();i++)
     creature[i].shortdesc=static_str+creat_sdesc[i];
 
   if (aver>=AGTME10) {
@@ -1988,42 +2015,58 @@ static void finish_read(rbool cleanup)
       fontlist[i]=static_str+t_fontlist[i];
   }
 
- /* Free the various temporary arrays */
   rfree(room_name);rfree(noun_sdesc);rfree(noun_pos);rfree(creat_sdesc);
   rfree(t_pictlist);rfree(t_pixlist);rfree(t_songlist);rfree(t_fontlist);
+}
 
-  /* Reallocate questions and answers to only use the space that they need */
-  if (!RAW_CMD_OUT && top_quest<MaxQuestion) {
-    MaxQuestion=top_quest; /* top_quest is computed by fixcmd */
-    if (top_quest==0) 
-      {rfree(question);rfree(answer);rfree(quest_ptr);rfree(ans_ptr);}
-    else {
-      if (question!=NULL) 
-	question=rrealloc(question,top_quest*sizeof(tline));
-      if (answer!=NULL)
-	answer=rrealloc(answer,top_quest*sizeof(tline));
-      if (quest_ptr!=NULL)
-	quest_ptr=rrealloc(quest_ptr,top_quest*sizeof(descr_ptr));
-      if (ans_ptr!=NULL)
-	ans_ptr=rrealloc(ans_ptr,top_quest*sizeof(descr_ptr));
-    }
+/* Shrink the questions and answers to the ones the commands use
+   (top_quest is computed by fixcmd) */
+static void trim_questions(void)
+{
+  if (RAW_CMD_OUT || top_quest>=MaxQuestion) return;
+  MaxQuestion=top_quest;
+  if (top_quest==0) 
+    {rfree(question);rfree(answer);rfree(quest_ptr);rfree(ans_ptr);}
+  else {
+    if (question!=NULL) 
+      question=rrealloc(question,top_quest*sizeof(tline));
+    if (answer!=NULL)
+      answer=rrealloc(answer,top_quest*sizeof(tline));
+    if (quest_ptr!=NULL)
+      quest_ptr=rrealloc(quest_ptr,top_quest*sizeof(descr_ptr));
+    if (ans_ptr!=NULL)
+      ans_ptr=rrealloc(ans_ptr,top_quest*sizeof(descr_ptr));
   }
+}
 
-  /* Set the flag number for nouns mentioned in the flag_noun list */
-  {
-    int flagnum=1;
-    for(i=0;i<MAX_FLAG_NOUN;i++) {
-      if(flag_noun[i]!=0) {
-        int j;
-        for(j=0;j<=maxnoun-first_noun;j++) {
-          if(noun[j].name==flag_noun[i])
-            noun[j].flagnum=flagnum;
-        }
-        flagnum++;
+/* Set the flag number for nouns mentioned in the flag_noun list */
+static void assign_flag_nouns(void)
+{
+  int i, j;
+  int flagnum=1;
+
+  for(i=0;i<MAX_FLAG_NOUN;i++) {
+    if(flag_noun[i]!=0) {
+      for(j=0;j<noun_count();j++) {
+        if(noun[j].name==flag_noun[i])
+          noun[j].flagnum=flagnum;
       }
+      flagnum++;
     }
   }
+}
 
+static void finish_read(rbool cleanup)
+/* cleanup=0 means it will leave cmd_ptr, 1=it cleans up cmd_ptr */
+/*  The only reason to set cleanup==0 is if we are writing a diagnostic
+    program of some sort */
+{
+  apply_version_quirks();
+  compute_max_score();
+  if (cleanup) rfree(cmd_ptr); 
+  resolve_static_strings();
+  trim_questions();
+  assign_flag_nouns();
   cmds_syns_canon();
 }
 
@@ -2095,6 +2138,10 @@ rbool readagt(fc_type fc, rbool diag)
   read_da3(fc); 
   read_da4(fc); 
   read_da5(fc);
+  if (have_meta) {
+    if (aver>=AGT15F) read_da6(fc);  /* The code file */
+    translate_commands();
+  }
   read_voc(fc);
   read_opt(fc);
   finish_read(!diag);
