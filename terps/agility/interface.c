@@ -34,17 +34,28 @@
 /* musiccmd() is in os_glk_music.c */
 
 
-static char linebuff[100];
-static int lp;  /* Line pointer */
-static rbool savenl=0;
 /* Used for paragraph filling: how writestr() last ended a line */
 enum { FILL_NONE=0,
        FILL_WRAPPED=1,  /* it wrapped a line */
        FILL_SPACES=2 }; /* it wrapped only because of excess spaces,
 			   which were discarded, and has issued the
 			   new-line already */
-static rbool needfill;  /* FILL_ */
-static rbool quotemode=0; 
+
+#define LINEBUFF_SIZE 100
+#define WRITE_COLLECT_MAX 90  /* writestr() stops collecting a segment
+				 here; a tab may add TAB_SIZE more */
+#define DEBUG_FLUSH_AT 80     /* debugout() flushes past this */
+
+/* The line being assembled by writestr() and debugout() */
+static struct {
+  char buff[LINEBUFF_SIZE];
+  int lp;           /* Characters in buff */
+  rbool savenl;     /* A wrapped line's new-line is held back, for
+		       writestr() to turn into a space if the next line
+		       starts with a letter or digit */
+  rbool needfill;   /* FILL_ */
+  rbool quotemode;  /* textbox(): truncate instead of wrapping */
+} out;
 
 
 void debugout(const char *s)
@@ -53,28 +64,28 @@ void debugout(const char *s)
 
   if (DEBUG_OUT) fputs(s,debugfile);
   else {
-    lp=0;
+    out.lp=0;
     for(;*s!=0;s++) {
-      if (curr_x+lp>=screen_width || lp>80) {
-	if (lp+curr_x>=screen_width)
-	  lp=screen_width-curr_x-1;
-	linebuff[lp]=0;
-	agt_puts(linebuff);
+      if (curr_x+out.lp>=screen_width || out.lp>DEBUG_FLUSH_AT) {
+	if (out.lp+curr_x>=screen_width)
+	  out.lp=screen_width-curr_x-1;
+	out.buff[out.lp]=0;
+	agt_puts(out.buff);
 	agt_newline();
-	lp=0;
+	out.lp=0;
       }
       if (*s=='\n') 
-	{linebuff[lp]=0;
-	 agt_puts(linebuff);
+	{out.buff[out.lp]=0;
+	 agt_puts(out.buff);
 	 agt_newline();
-	 lp=0;}
+	 out.lp=0;}
       else if (*s=='\t') 
-	{for(i=0;i<3;i++) linebuff[lp++]=' ';}
-      else if (*s>=0 && *s<=9) linebuff[lp++]=' ';
-      else linebuff[lp++]=*s;
+	{for(i=0;i<TAB_SIZE;i++) out.buff[out.lp++]=' ';}
+      else if (*s>=0 && *s<=9) out.buff[out.lp++]=' ';
+      else out.buff[out.lp++]=*s;
     }
-    linebuff[lp]=0;
-    agt_puts(linebuff);
+    out.buff[out.lp]=0;
+    agt_puts(out.buff);
   }
 }
 
@@ -199,8 +210,8 @@ void agt_par(rbool b)
 /* be treated as though each line were a new paragraph */
 {
   par_fill_on=b;
-  if (b==0 && savenl) agt_newline();
-  savenl=0;needfill=FILL_NONE;
+  if (b==0 && out.savenl) agt_newline();
+  out.savenl=0;out.needfill=FILL_NONE;
 }
 
 /* This handles the various format code. They all show up after
@@ -224,6 +235,88 @@ static void run_format_code(uchar c)
 
 #define format_code(c) ((c>0 && c<=LAST_TEXTCODE)||((uchar)c==FORMAT_CODE))  
 
+/* Collect s from i into out.buff until the line is full, a new-line or a
+   format code, or the end; returns the index it stopped at */
+static int collect_segment(const char *s, int i)
+{
+  int j;
+  char c;
+
+  for(;s[i]!=0 && out.lp<WRITE_COLLECT_MAX && curr_x+out.lp<screen_width;i++)
+    if (s[i]=='\t') 
+      for(j=0;j<TAB_SIZE && curr_x+out.lp<screen_width;j++)
+	out.buff[out.lp++]=' ';
+    else if (format_code(s[i])) {out.buff[out.lp++]=' ';break;}  /* Color code */
+    else if (s[i]=='\r') { /* New format code */
+      if (s[i+1]==0) continue; /* Bogus format code */
+      if ( ((uchar)s[i+1])<FMT_CODE_CNT) break;
+      c=(char)xlat_format_code((uchar)s[++i]);
+      if (c!=0) out.buff[out.lp++]=c;
+    }
+    else if (s[i]=='\n') { break;}
+    else out.buff[out.lp++]=s[i];
+
+  out.buff[out.lp]=0;
+  return i;
+}
+
+/* How much of out.buff to print now, s[i] being where collecting
+   stopped: up to the last space, unless it stopped at a break */
+static int choose_break(const char *s, int i)
+{
+  int endmark;
+
+  /* Backtrack to last space; in case of formatting codes, we should
+     already have one */
+  endmark=out.lp;
+    
+  if (!isspace(s[i]) && !format_code(s[i]) && s[i]!=0)
+    {/* If we aren't conveniently at a break...*/
+      do {    /* Find last space */
+	endmark--;
+      } while(endmark>0 && !isspace(out.buff[endmark]));
+    }
+
+  if (endmark==0 && !isspace(out.buff[endmark])) { /* Can't find a break */
+    if (curr_x+out.lp<screen_width)  /* Not a line break */
+      endmark=out.lp; /* Break at end; it doesn't matter that much */
+    else  /* We _need_ a line break but are having trouble finding one */ 
+      if (curr_x>0)  /* already stuff on this line printed previously */
+	endmark=0;  /* i.e. print out nothing; move it to next line */
+      else   /* We have a single word that is longer than our line */
+	endmark=screen_width;   /* Give up */
+  }
+  return endmark;
+}
+
+/* Act on the break or format code at s[i]; returns the index past it */
+static int apply_format_code(const char *s, int i)
+{
+  if ((unsigned char)s[i]==FORMAT_CODE) { 
+    i++;
+    if (bold_mode)  /* Translate as BOLD toggle */
+      {
+	if (textbold)
+	  agt_textcolor(AGT_DE_EMPHASIS);  /* Turn bold off */
+	else agt_textcolor(AGT_EMPHASIS); /* Turn bold on */
+	textbold=!textbold;
+      }
+    else /* translate as BLACK */
+      agt_textcolor(AGT_BLACK);
+  }
+  else if (s[i]>0 && s[i]<=LAST_TEXTCODE) 
+    agt_textcolor(s[i++]);
+  else if (s[i]=='\r') {
+    run_format_code((uchar)s[i+1]);
+    i+=2;
+  }
+  else if (s[i]=='\n') {
+    i+=1;
+    agt_newline();
+  }
+  return i;
+}
+
 void writestr(const char *s)
 {
   int i, j;
@@ -231,122 +324,72 @@ void writestr(const char *s)
   int endmark, old_x;
 
   klaus_watch(s);
-  if (savenl) {
+  if (out.savenl) {
     assert(par_fill_on);
     if (!isalnum(s[0])) agt_newline();
     else agt_puts(" "); 
     /* If combining two lines, insert a space between them. */
   }
-  savenl=0;
-  i=0;lp=0;
+  out.savenl=0;
+  i=0;out.lp=0;
 
   while(s[i]!=0) {
-    for(;s[i]!=0 && lp<90 && curr_x+lp<screen_width;i++)
-      if (s[i]=='\t') 
-	for(j=0;j<TAB_SIZE && curr_x+lp<screen_width;j++) linebuff[lp++]=' ';
-      else if (format_code(s[i])) {linebuff[lp++]=' ';break;}  /* Color code */
-      else if (s[i]=='\r') { /* New format code */
-	if (s[i+1]==0) continue; /* Bogus format code */
-	if ( ((uchar)s[i+1])<FMT_CODE_CNT) break;
-	c=(char)xlat_format_code((uchar)s[++i]);
-	if (c!=0) linebuff[lp++]=c;
-      }
-      else if (s[i]=='\n') { break;}
-      else linebuff[lp++]=s[i];
+    i=collect_segment(s,i);
+    endmark=choose_break(s,i);
 
-    linebuff[lp]=0;
-
-    /* Backtrack to last space; in case of formatting codes, we should
-     already have one */
-    endmark=lp;
-    
-    if (!isspace(s[i]) && !format_code(s[i]) && s[i]!=0)
-      {/* If we aren't conveniently at a break...*/
-	do {    /* Find last space */
-	  endmark--;
-	} while(endmark>0 && !isspace(linebuff[endmark]));
-      }
-
-    if (endmark==0 && !isspace(linebuff[endmark])) { /* Can't find a break */
-      if (curr_x+lp<screen_width)  /* Not a line break */
-	endmark=lp; /* Break at end; it doesn't matter that much */
-      else  /* We _need_ a line break but are having trouble finding one */ 
-	if (curr_x>0)  /* already stuff on this line printed previously */
-	  endmark=0;  /* i.e. print out nothing; move it to next line */
-	else   /* We have a single word that is longer than our line */
-	  endmark=screen_width;   /* Give up */
-    }
-
-    c=linebuff[endmark];
-    linebuff[endmark]=0;
+    c=out.buff[endmark];
+    out.buff[endmark]=0;
     old_x=curr_x;
 
-    agt_puts(linebuff);
+    agt_puts(out.buff);
 
-    linebuff[endmark]=c;
+    out.buff[endmark]=c;
 
-    if (old_x+lp>=screen_width)
+    if (old_x+out.lp>=screen_width)
       /* Need to insert line break and skip any spaces */
       {
-	if (!quotemode) agt_newline(); 
+	if (!out.quotemode) agt_newline(); 
 	else return; /* In quote mode, just truncate */
 
 	/* Now set up beginning of next line: skip over whitespace */
-	while(endmark<lp && isspace(linebuff[endmark])) 
+	while(endmark<out.lp && isspace(out.buff[endmark])) 
 	  endmark++;  /* Eliminate EOL whitespace */
-	if (endmark==lp) {/* Nothing left; eliminate whitespace at beginning
-			    of next line */
+	if (endmark==out.lp) {/* Nothing left; eliminate whitespace at
+				 beginning of next line */
 	  while(isspace(s[i]) && s[i]!='\r') i++;
-	  lp=endmark=0;
+	  out.lp=endmark=0;
 	}
-	needfill=FILL_WRAPPED;
-	if (endmark==lp && s[i]==0) {
-	  needfill=FILL_SPACES;
+	out.needfill=FILL_WRAPPED;
+	if (endmark==out.lp && s[i]==0) {
+	  out.needfill=FILL_SPACES;
 	  return; /* If only spaces left, don't print them */
 	}
       }
 
-    /* Now copy remaining text */
-    for(j=0;endmark<lp;j++,endmark++) linebuff[j]=linebuff[endmark];
-    lp=j;
+    /* Carry the unprinted rest over to the next line */
+    for(j=0;endmark<out.lp;j++,endmark++) out.buff[j]=out.buff[endmark];
+    out.lp=j;
 
-    /* Now to deal with format codes */
-    if ((unsigned char)s[i]==FORMAT_CODE) { 
-      i++;
-      if (bold_mode)  /* Translate as BOLD toggle */
-	{
-	  if (textbold)
-	    agt_textcolor(AGT_DE_EMPHASIS);  /* Turn bold off */
-	  else agt_textcolor(AGT_EMPHASIS); /* Turn bold on */
-	  textbold=!textbold;
-	}
-      else /* translate as BLACK */
-	agt_textcolor(AGT_BLACK);
-    }
-    else if (s[i]>0 && s[i]<=LAST_TEXTCODE) 
-      agt_textcolor(s[i++]);
-    else if (s[i]=='\r') {
-      run_format_code((uchar)s[i+1]);
-      i+=2;
-    }
-    else if (s[i]=='\n') {
-      i+=1;
-      agt_newline();
-    }
+    i=apply_format_code(s,i);
   }
 }
 
 
+/* A string of n spaces, to be rfree()d */
+static char *spaces(int n)
+{
+  char *p=rmalloc(n+1);
+  memset(p,' ',n);
+  p[n]=0;
+  return p;
+}
+
 void writeln(const char *s)
 {
-  int i,pad;
   char *padstr;
 
   if (center_on && (int)strlen(s)+curr_x<screen_width) {
-    pad=(screen_width-strlen(s))/2;
-    padstr=rmalloc((pad+1)*sizeof(char));
-    for(i=0;i<pad;i++) padstr[i]=' ';
-    padstr[i]=0;
+    padstr=spaces((screen_width-strlen(s))/2);
     agt_puts(padstr);
     rfree(padstr);
   }
@@ -358,12 +401,12 @@ void writeln(const char *s)
      with text or nontext), *unless* we are version magx, in which case
      the game author presumably knew what they were doing, so honor their
      wishes. */
-  if (par_fill_on && needfill==FILL_WRAPPED)
+  if (par_fill_on && out.needfill==FILL_WRAPPED)
     if (agt_is_magx()) agt_newline();
-    else savenl=1;
-  else if (needfill!=FILL_SPACES)
+    else out.savenl=1;
+  else if (out.needfill!=FILL_SPACES)
     agt_newline();
-  needfill=FILL_NONE;
+  out.needfill=FILL_NONE;
 }
  
 
@@ -415,13 +458,10 @@ void print_statline(void)
 
 void padout(int padleng)
 {
-  int i;
   char *pstr;
   
   if (padleng<=0) return;
-  pstr=rmalloc(padleng+1);
-  for(i=0;i<padleng;i++) pstr[i]=' ';
-  pstr[padleng]=0;
+  pstr=spaces(padleng);
   writestr(pstr);
   rfree(pstr);
 }
@@ -454,7 +494,7 @@ void textbox(char *(txt[]),int len,unsigned long flags)
   }
 
   agt_makebox(width,len,flags&~(TB_BOLD|TB_CENTER));
-  quotemode=1;  /* So newlines will cause truncation rather than a 
+  out.quotemode=1;  /* So newlines will cause truncation rather than a 
 		   real newline */
   for(i=0;i<len;i++) {
     padwidth=width-linewidth[i]; /* Amount of padding we need */
@@ -465,7 +505,7 @@ void textbox(char *(txt[]),int len,unsigned long flags)
     if (i!=len-1) agt_qnewline();
   }
   agt_endbox();
-  quotemode=0; /* Back to normal */
+  out.quotemode=0; /* Back to normal */
   rfree(linewidth);
 
   agt_textcolor(AGT_NORMAL);
