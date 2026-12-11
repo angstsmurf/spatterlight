@@ -340,8 +340,36 @@ typedef struct {
   winid_t *window;
   glui32 event_type;        /* evtype_MouseInput or evtype_Hyperlink */
   int (*click) (const event_t *event, char *command, size_t size);
-  int enabled, requested;
+  int (*enabled) (void);
 } gms_click_source_t;
+
+/* Whether a source takes clicks for this line read */
+static int
+gms_map_clickable (void)
+{
+  return gms_window.map != NULL
+         && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
+}
+
+static int
+gms_picture_clickable (void)
+{
+  return gms_tables.hotspots && gms_window.graphics
+         && gms_graphics_are_displayed ()
+         && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
+}
+
+static int
+gms_compass_clickable (void)
+{
+  return gms_compass_is_shown () && gms_compass_links_possible ();
+}
+
+static int
+gms_items_clickable (void)
+{
+  return gms_window.items && gms_compass_links_possible ();
+}
 
 static int
 gms_click_picture_event (const event_t *event, char *command, size_t size)
@@ -367,40 +395,94 @@ gms_click_item_event (const event_t *event, char *command, size_t size)
   return gms_click_item (event->val1, command, size);
 }
 
+static const gms_click_source_t GMS_CLICK_SOURCES[] = {
+  { &gms_window.map, evtype_MouseInput, gms_click_map_event, gms_map_clickable },
+  { &gms_window.graphics, evtype_MouseInput, gms_click_picture_event,
+    gms_picture_clickable },
+  { &gms_window.status, evtype_Hyperlink, gms_click_compass_event,
+    gms_compass_clickable },
+  { &gms_window.items, evtype_Hyperlink, gms_click_item_event,
+    gms_items_clickable },
+};
+enum { GMS_CLICK_SOURCE_COUNT
+         = sizeof (GMS_CLICK_SOURCES) / sizeof (GMS_CLICK_SOURCES[0]) };
+
 /* Ask for, or stop asking for, the click events of a source. */
 static void
-gms_click_request (gms_click_source_t *source)
+gms_click_request (const gms_click_source_t *source)
 {
   if (source->event_type == evtype_MouseInput)
     glk_request_mouse_event (*source->window);
   else
     glk_request_hyperlink_event (*source->window);
-  source->requested = TRUE;
 }
 
 static void
-gms_click_cancel (gms_click_source_t *source)
+gms_click_cancel (const gms_click_source_t *source)
 {
   if (source->event_type == evtype_MouseInput)
     glk_cancel_mouse_event (*source->window);
   else
     glk_cancel_hyperlink_event (*source->window);
-  source->requested = FALSE;
 }
+
+/* Longer than any command a click types */
+#define GMS_CLICK_COMMAND_SIZE 80
 
 static int gms_quiet_request = FALSE;
 static char gms_held_input[256] = "";
 
+/*
+ * Ends the line read after a click, leaving the click's command in buffer.
+ * A click that types no command, while clicks are echoed, is a quiet
+ * request: what was typed is held for the next line read.  Returns whether
+ * the click is still one, and clears *echo for a quiet request.
+ */
+static int
+gms_read_line_clicked (char *buffer, size_t size, int *echo)
+{
+  /*
+   * Cancelling stores what was typed so far in the buffer, so the
+   * command is built in a second one and copied over afterwards.
+   */
+  char command[GMS_CLICK_COMMAND_SIZE];
+  event_t cancelled;
+  int clicked = TRUE;
+
+  snprintf (command, sizeof (command), "%s", buffer);
+  glk_cancel_line_event (gms_window.main, &cancelled);
+  if (!command[0] && *echo)
+    {
+      size_t typed = cancelled.val1 < size - 1 ? cancelled.val1 : size - 1;
+
+      if (typed >= sizeof (gms_held_input))
+        typed = sizeof (gms_held_input) - 1;
+      memcpy (gms_held_input, buffer, typed);
+      gms_held_input[typed] = '\0';
+      gms_quiet_request = TRUE;
+      clicked = FALSE;
+      *echo = FALSE;
+    }
+  snprintf (buffer, size, "%s", command);
+  return clicked;
+}
+
+/* Writes the line read in the input style, as Glk would have echoed it. */
+static void
+gms_echo_line (const char *line)
+{
+  glk_set_style (style_Input);
+  glk_put_string ((char *) line);
+  glk_set_style (style_Normal);
+  glk_put_char ('\n');
+}
+
 static void
 gms_read_line (char *buffer, size_t size)
 {
-  gms_click_source_t sources[] = {
-    { &gms_window.map, evtype_MouseInput, gms_click_map_event, 0, 0 },
-    { &gms_window.graphics, evtype_MouseInput, gms_click_picture_event, 0, 0 },
-    { &gms_window.status, evtype_Hyperlink, gms_click_compass_event, 0, 0 },
-    { &gms_window.items, evtype_Hyperlink, gms_click_item_event, 0, 0 },
-  };
-  const int count = sizeof (sources) / sizeof (sources[0]);
+  const gms_click_source_t *sources = GMS_CLICK_SOURCES;
+  const int count = GMS_CLICK_SOURCE_COUNT;
+  int enabled[GMS_CLICK_SOURCE_COUNT], requested[GMS_CLICK_SOURCE_COUNT];
   int index, echo = FALSE, clicked = FALSE;
   event_t event;
 
@@ -410,16 +492,12 @@ gms_read_line (char *buffer, size_t size)
   gms_map_update (FALSE);
   gms_map_blink (TRUE);
 
-  sources[0].enabled = gms_window.map != NULL
-                       && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
-  sources[1].enabled = gms_tables.hotspots && gms_window.graphics
-                       && gms_graphics_are_displayed ()
-                       && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
-  sources[2].enabled = gms_compass_is_shown ()
-                       && gms_compass_links_possible ();
-  sources[3].enabled = gms_window.items && gms_compass_links_possible ();
   for (index = 0; index < count; index++)
-    echo |= sources[index].enabled;
+    {
+      enabled[index] = sources[index].enabled ();
+      requested[index] = FALSE;
+      echo |= enabled[index];
+    }
   echo = echo && glk_gestalt (gestalt_LineInputEcho, 0);
 
   if (echo)
@@ -431,8 +509,11 @@ gms_read_line (char *buffer, size_t size)
   for (;;)
     {
       for (index = 0; index < count; index++)
-        if (sources[index].enabled && !sources[index].requested)
-          gms_click_request (&sources[index]);
+        if (enabled[index] && !requested[index])
+          {
+            gms_click_request (&sources[index]);
+            requested[index] = TRUE;
+          }
 
       glk_select (&event);
 
@@ -451,12 +532,12 @@ gms_read_line (char *buffer, size_t size)
         case evtype_Hyperlink:
           for (index = 0; index < count; index++)
             {
-              gms_click_source_t *source = &sources[index];
+              const gms_click_source_t *source = &sources[index];
 
-              if (source->enabled && source->event_type == event.type
+              if (enabled[index] && source->event_type == event.type
                   && event.win == *source->window)
                 {
-                  source->requested = FALSE;
+                  requested[index] = FALSE;
                   clicked = source->click (&event, buffer, size);
                   break;
                 }
@@ -471,30 +552,7 @@ gms_read_line (char *buffer, size_t size)
   gms_map_blink (FALSE);
 
   if (clicked)
-    {
-      /*
-       * Cancelling stores what was typed so far in the buffer, so the
-       * command is built in a second one and copied over afterwards.
-       */
-      char command[80];
-      event_t cancelled;
-
-      snprintf (command, sizeof (command), "%s", buffer);
-      glk_cancel_line_event (gms_window.main, &cancelled);
-      if (!command[0] && echo)
-        {
-          size_t typed = cancelled.val1 < size - 1 ? cancelled.val1 : size - 1;
-
-          if (typed >= sizeof (gms_held_input))
-            typed = sizeof (gms_held_input) - 1;
-          memcpy (gms_held_input, buffer, typed);
-          gms_held_input[typed] = '\0';
-          gms_quiet_request = TRUE;
-          clicked = FALSE;
-          echo = FALSE;
-        }
-      snprintf (buffer, size, "%s", command);
-    }
+    clicked = gms_read_line_clicked (buffer, size, &echo);
   else
     {
       assert (event.val1 <= size - 1);
@@ -502,16 +560,11 @@ gms_read_line (char *buffer, size_t size)
     }
 
   for (index = 0; index < count; index++)
-    if (sources[index].requested)
+    if (requested[index])
       gms_click_cancel (&sources[index]);
 
   if (echo || clicked)
-    {
-      glk_set_style (style_Input);
-      glk_put_string (buffer);
-      glk_set_style (style_Normal);
-      glk_put_char ('\n');
-    }
+    gms_echo_line (buffer);
   if (echo || gms_quiet_request)
     glk_set_echo_line_event (gms_window.main, 1);
 }
