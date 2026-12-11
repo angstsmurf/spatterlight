@@ -67,7 +67,7 @@ static void d_listroom(void)
   writeln("       ROOM");
   writeln("      ------");
   writeln("");
-  for(i=0;i<=maxroom-first_room;i++) {
+  for(i=0;i<room_count();i++) {
     print_objid(i+first_room);
     writeln("");
   }

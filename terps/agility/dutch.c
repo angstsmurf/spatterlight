@@ -344,7 +344,7 @@ void dutch_print_score(long score, long turns)
   char s[160];
   int i,rmcnt,totroom;
 
-  for(rmcnt=totroom=0,i=0;i<=maxroom-first_room;i++)
+  for(rmcnt=totroom=0,i=0;i<room_count();i++)
     if (!room[i].unused) {
       totroom++;
       if (room[i].seen) rmcnt++;

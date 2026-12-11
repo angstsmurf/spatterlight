@@ -662,7 +662,7 @@ static int init(void)
   for(i=0;i<=VAR_NUM;i++)
     agt_var[i]=0;
 
-  for(i=0;i<=maxnoun-first_noun;i++) {
+  for(i=0;i<noun_count();i++) {
     if (noun[i].position==NULL || noun[i].position[0]=='\0') 
       noun[i].pos_prep=0;
     else noun[i].pos_prep=-1;

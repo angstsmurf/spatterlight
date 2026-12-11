@@ -159,11 +159,11 @@ static void info_out(void)
   printf("\nStatistics:\n");
   printf("  Static String Size: %6ld    Syntbl Size: %6ld\n",
 	 ss_end,((long)synptr)*sizeof(word));
-  if (maxcreat>=first_creat) creatcnt=maxcreat-first_creat+1;
+  if (maxcreat>=first_creat) creatcnt=creat_count();
      else creatcnt=0;
   printf("  Data size-- Room: %5ld   Noun: %5ld    Creat: %5ld\n",
-       sizeof(room_rec)*(long)(maxroom-first_room+1), 
-	 sizeof(noun_rec)*(long)(maxnoun-first_noun+1),
+       sizeof(room_rec)*(long)room_count(), 
+	 sizeof(noun_rec)*(long)noun_count(),
 	 sizeof(creat_rec)*(long)creatcnt);
   tmp=cmdsize();
   printf("      Commands: Headers: %5ld   Text: %5ld     Total: %5ld\n",
@@ -173,8 +173,8 @@ static void info_out(void)
 	 dictstrptr,dictstrsize,dp*sizeof(char*)+dictstrptr);
   printf("\n");
   printf("  Num of Objs-- Room: %3d/%3d   Noun: %3d/%3d  Creat: %3d/%3d\n",
-	 maxroom-first_room+1, first_noun-first_room,
-	 maxnoun-first_noun+1, first_creat-first_noun, 
+	 room_count(), first_noun-first_room,
+	 noun_count(), first_creat-first_noun, 
 	 creatcnt, last_obj-first_creat+1);
   printf("      Message: %3ld/%3ld    Cmd: %4ld/%4ld\n",
 	 last_message,msgcnt(ver,aver), last_cmd,cmdcnt(ver,aver));  
@@ -273,7 +273,7 @@ static void rooms_out(void)
   long i,j;
 
   printf("\nRoom List:");
-  for(i=0;i<maxroom-first_room+1;i++)
+  for(i=0;i<room_count();i++)
     {
       if (room[i].unused) continue;
       printf("\nROOM %ld:%-15s",i+first_room,room[i].name);
@@ -317,7 +317,7 @@ static void nouns_out(void)
   long i;
 
   printf("\n\nNoun List:");
-  for(i=0;i<maxnoun-first_noun+1;i++)
+  for(i=0;i<noun_count();i++)
     {
       if (noun[i].unused) continue;
       printf("\n\nNOUN %ld:%s %s",i+first_noun,dict[noun[i].adj],
@@ -383,7 +383,7 @@ static void creat_out(void)
 {
   int i;
   printf("\n\nCreature List:");
-  for(i=0;i<maxcreat-first_creat+1;i++)
+  for(i=0;i<creat_count();i++)
     {
       if (creature[i].unused) continue;
       printf("\nCREATURE: %d:%s %s",i+first_creat,

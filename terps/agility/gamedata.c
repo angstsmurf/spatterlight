@@ -1247,13 +1247,13 @@ long objextsize(char op)
 
   /* op=0 for flags, =1 for props */
   if (op==0)
-    return num_rflags*rangefix(maxroom-first_room+1)
-      +num_nflags*rangefix(maxnoun-first_noun+1)
-      +num_cflags*rangefix(maxcreat-first_creat+1);
+    return num_rflags*rangefix(room_count())
+      +num_nflags*rangefix(noun_count())
+      +num_cflags*rangefix(creat_count());
   else
-    return num_rprops*rangefix(maxroom-first_room+1)
-      +num_nprops*rangefix(maxnoun-first_noun+1)
-      +num_cprops*rangefix(maxcreat-first_creat+1);
+    return num_rprops*rangefix(room_count())
+      +num_nprops*rangefix(noun_count())
+      +num_cprops*rangefix(creat_count());
 }
 
 long lookup_objflag(int id, int t, char *ofs)

@@ -146,12 +146,12 @@ static long walk_state(int mode)
   bp+=state_block(mode,flag,FT_BYTE,FLAG_NUM+1,bp);
   bp+=state_block(mode,agt_counter,FT_INT16,CNT_NUM+1,bp);
   bp+=state_block(mode,agt_var,FT_INT32,VAR_NUM+1,bp);
-  bp+=state_array(mode,room,sizeof(room_rec),rangefix(maxroom-first_room+1),
+  bp+=state_array(mode,room,sizeof(room_rec),rangefix(room_count()),
 		  fi_saveroom,bp);
-  bp+=state_array(mode,noun,sizeof(noun_rec),rangefix(maxnoun-first_noun+1),
+  bp+=state_array(mode,noun,sizeof(noun_rec),rangefix(noun_count()),
 		  fi_savenoun,bp);
   bp+=state_array(mode,creature,sizeof(creat_rec),
-		  rangefix(maxcreat-first_creat+1),fi_savecreat,bp);
+		  rangefix(creat_count()),fi_savecreat,bp);
   if (userstr!=NULL)
     bp+=state_array(mode,userstr,sizeof(tline),MAX_USTR,fi_saveustr,bp);
   /* The size has always counted these two, present or not */

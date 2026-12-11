@@ -904,7 +904,7 @@ void print_score(void)
   if (score_mode<4 || score_mode==6 || score_mode==7) {
     rmcnt=0;
     totroom=0;
-    for(i=0;i<=maxroom-first_room;i++)
+    for(i=0;i<room_count();i++)
       if (!room[i].unused) {
 	if (room[i].seen) rmcnt++;
 	/* Should really compute this once at the beginning, but */

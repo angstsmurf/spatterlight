@@ -110,7 +110,7 @@ static long classic_score_adjustment(void)
   int i;
 
   adj = tscore - objscore;
-  for (i = 0; i <= maxroom - first_room; i++)
+  for (i = 0; i < room_count(); i++)
     if (room[i].seen) adj -= room[i].points;
   return adj;
 }
@@ -153,7 +153,7 @@ char *classic_save_text(long *len)
     out(w, "%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
   for (i = 0; i <= nvars; i++)
     out(w, "%ld", i <= VAR_NUM ? (long)agt_var[i] : 0L);
-  for (i = 0; i <= maxroom - first_room; i++) {
+  for (i = 0; i < room_count(); i++) {
     out_bool(w, room[i].seen, "has", "has not");
     out(w, "%d", count_at(i + first_room));
     for (d = 0; d < NUM_DIRS; d++)
@@ -308,7 +308,7 @@ rbool classic_restore_text(const char *text, long len)
     long v = in_num(r);
     if (i <= VAR_NUM) agt_var[i] = v;
   }
-  for (i = 0; i <= maxroom - first_room; i++) {
+  for (i = 0; i < room_count(); i++) {
     room[i].seen = in_bool(r, "has");
     in_num(r);                             /* nouns inside */
     for (d = 0; d < NUM_DIRS; d++)
@@ -347,7 +347,7 @@ rbool classic_restore_text(const char *text, long len)
   }
 
   loc = room_no - first_room;
-  if (loc < 0 || loc > maxroom - first_room) loc = 0;
+  if (loc < 0 || loc >= room_count()) loc = 0;
   /* A restore at the first prompt would otherwise keep the new game's
      pending state: NewLife true (games test it to set themselves up), the
      first-visit flags, and a look and autoverb still to run. */
@@ -355,7 +355,7 @@ rbool classic_restore_text(const char *text, long len)
   do_look = do_autoverb = 0;
   init_vals();                            /* contents lists, objscore=0 */
   tscore = adj;
-  for (i = 0; i <= maxroom - first_room; i++)
+  for (i = 0; i < room_count(); i++)
     if (room[i].seen) tscore += room[i].points;
   return !r->short_text;
 }

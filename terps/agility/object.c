@@ -234,24 +234,24 @@ void init_vals(void)
   cmd_saveable=0;
   last_he=last_she=last_it=0;
   totwt=totsize=0;
-  for(i=0;i<=maxroom-first_room;i++)
+  for(i=0;i<room_count();i++)
     room[i].contents=0;
   player_contents=player_worn=0;
-  for(i=0;i<=maxnoun-first_noun;i++) {
+  for(i=0;i<noun_count();i++) {
     if (player_has(i+first_noun)) totwt+=noun[i].weight;
     if (noun[i].location==LOC_PLAYER) totsize+=noun[i].size;
     noun[i].something_pos_near_noun=0;
     noun[i].contents=noun[i].next=0;
   }
-  for(i=0;i<=maxcreat-first_creat;i++) 
+  for(i=0;i<creat_count();i++) 
     creature[i].contents=creature[i].next=0;
-  for(i=0;i<=maxnoun-first_noun;i++) {
+  for(i=0;i<noun_count();i++) {
     add_object(noun[i].location,i+first_noun);
     if (noun[i].nearby_noun>=first_noun && 
 	noun[i].nearby_noun<=maxnoun)
       noun[noun[i].nearby_noun-first_noun].something_pos_near_noun=1;
   }
-  for(i=0;i<=maxcreat-first_creat;i++)
+  for(i=0;i<creat_count();i++)
     add_object(creature[i].location,i+first_creat);
   objscore=0; /* Will need to recompute this ... */
 }
@@ -1222,12 +1222,12 @@ void init_creat_fix(void)
 {
   int i,j;
 
-  creat_fix=rmalloc(rangefix(maxcreat-first_creat+1)*sizeof(integer));
-  for(i=0;i<maxcreat-first_creat+1;i++)
+  creat_fix=rmalloc(rangefix(creat_count())*sizeof(integer));
+  for(i=0;i<creat_count();i++)
     creat_fix[i]=i+first_creat;  
-  for(i=0;i<maxcreat-first_creat+1;i++)
+  for(i=0;i<creat_count();i++)
     if (creat_fix[i]==i+first_creat)  /* That is, it hasn't changed. */
-      for(j=i+1;j<maxcreat-first_creat+1;j++)
+      for(j=i+1;j<creat_count();j++)
 	if (creature[i].name==creature[j].name &&
 	    creature[i].adj==creature[j].adj)
 	  creat_fix[j]=i+first_creat;  /* That is, j --> i */  

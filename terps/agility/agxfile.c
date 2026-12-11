@@ -680,9 +680,9 @@ static void correct_synlist(void)
 
 static void set_roomdesc(file_info fi[])
 {
-  fi[0].ptr=help_ptr=rmalloc(sizeof(descr_ptr)*(maxroom-first_room+1));
-  fi[1].ptr=room_ptr=rmalloc(sizeof(descr_ptr)*(maxroom-first_room+1));
-  fi[2].ptr=special_ptr=rmalloc(sizeof(descr_ptr)*(maxroom-first_room+1));
+  fi[0].ptr=help_ptr=rmalloc(sizeof(descr_ptr)*room_count());
+  fi[1].ptr=room_ptr=rmalloc(sizeof(descr_ptr)*room_count());
+  fi[2].ptr=special_ptr=rmalloc(sizeof(descr_ptr)*room_count());
 }
 
 static void wset_roomdesc(file_info fi[])
@@ -694,12 +694,12 @@ static void wset_roomdesc(file_info fi[])
 
 static void set_noundesc(file_info *fi)
 {
-  fi[0].ptr=noun_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
-  fi[1].ptr=text_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
-  fi[2].ptr=turn_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
-  fi[3].ptr=push_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
-  fi[4].ptr=pull_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
-  fi[5].ptr=play_ptr=rmalloc(sizeof(descr_ptr)*(maxnoun-first_noun+1));
+  fi[0].ptr=noun_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  fi[1].ptr=text_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  fi[2].ptr=turn_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  fi[3].ptr=push_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  fi[4].ptr=pull_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
+  fi[5].ptr=play_ptr=rmalloc(sizeof(descr_ptr)*noun_count());
 }
 
 static void wset_noundesc(file_info *fi)
@@ -714,9 +714,9 @@ static void wset_noundesc(file_info *fi)
 
 static void set_creatdesc(file_info *fi)
 {
-  fi[0].ptr=creat_ptr=rmalloc(sizeof(descr_ptr)*(maxcreat-first_creat+1));  
-  fi[1].ptr=talk_ptr=rmalloc(sizeof(descr_ptr)*(maxcreat-first_creat+1));  
-  fi[2].ptr=ask_ptr=rmalloc(sizeof(descr_ptr)*(maxcreat-first_creat+1));   
+  fi[0].ptr=creat_ptr=rmalloc(sizeof(descr_ptr)*creat_count());  
+  fi[1].ptr=talk_ptr=rmalloc(sizeof(descr_ptr)*creat_count());  
+  fi[2].ptr=ask_ptr=rmalloc(sizeof(descr_ptr)*creat_count());   
 }
 
 static void wset_creatdesc(file_info *fi)
@@ -1323,9 +1323,9 @@ static void agx_finish_index(void)
   /* Block 12 is taken care of elsewhere (in write_command) */
 
   gindex[AGX_BLK_GAMEINFO].numrec=1; 
-  gindex[AGX_BLK_ROOM].numrec=rangefix(maxroom-first_room+1);
-  gindex[AGX_BLK_NOUN].numrec=rangefix(maxnoun-first_noun+1);
-  gindex[AGX_BLK_CREATURE].numrec=rangefix(maxcreat-first_creat+1);
+  gindex[AGX_BLK_ROOM].numrec=rangefix(room_count());
+  gindex[AGX_BLK_NOUN].numrec=rangefix(noun_count());
+  gindex[AGX_BLK_CREATURE].numrec=rangefix(creat_count());
   gindex[AGX_BLK_CMDHEAD].numrec=last_cmd;
   gindex[AGX_BLK_ERRMSG].numrec=NUM_ERR;
   gindex[AGX_BLK_MESSAGE].numrec=last_message;

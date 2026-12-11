@@ -567,6 +567,12 @@ extern integer oprop_cnt, oflag_cnt; /* Size of flag and property tables */
 extern integer maxroom, maxnoun, maxcreat;
 extern long MaxQuestion;
 extern integer first_room, first_noun, first_creat, last_obj;
+
+/* How many rooms, nouns and creatures the game has. A damaged file can make
+   these negative; wrap them in rangefix() where that matters. */
+static inline int room_count(void) { return maxroom-first_room+1; }
+static inline int noun_count(void) { return maxnoun-first_noun+1; }
+static inline int creat_count(void) { return maxcreat-first_creat+1; }
 extern long last_message, last_cmd;
 extern long numglobal; /* Number of global nouns */
 extern long maxpict, maxpix, maxfont, maxsong;

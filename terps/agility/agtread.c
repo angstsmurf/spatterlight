@@ -520,7 +520,7 @@ static void read_da2(fc_type fc)
   rec_cursor c;
   room_rec *r;
 
-  numroom=maxroom-first_room+1;
+  numroom=room_count();
   if (numroom<0) return;
   room_name=rmalloc(numroom*sizeof(long));
 
@@ -602,7 +602,7 @@ static void read_da3(fc_type fc)
   rec_cursor c;
   noun_rec *n;
 
-  numnoun=maxnoun-first_noun+1;
+  numnoun=noun_count();
   if (numnoun<0) return;
   noun_sdesc=rmalloc(numnoun*sizeof(long));
   noun_pos=rmalloc(numnoun*sizeof(long));
@@ -680,7 +680,7 @@ static void read_da4(fc_type fc)
   rec_cursor c;
   creat_rec *cr;
 
-  numcreat=maxcreat-first_creat+1;
+  numcreat=creat_count();
   if (numcreat<=0) return;
   creat_sdesc=rmalloc(numcreat*sizeof(long));
 
@@ -1393,30 +1393,30 @@ static void alloc_game_arrays(rbool diag)
   msg_ptr=rmalloc((last_message)*sizeof(descr_ptr));
 
   if (maxroom>=first_room) {
-    room=rmalloc((maxroom-first_room+1)*sizeof(room_rec)); 
-    room_ptr=rmalloc((maxroom-first_room+1)*sizeof(descr_ptr));
-    help_ptr=rmalloc((maxroom-first_room+1)*sizeof(descr_ptr));
-    special_ptr=rmalloc((maxroom-first_room+1)*sizeof(descr_ptr));
-    if (diag) room_inside=rmalloc((maxroom-first_room+1)*sizeof(integer));
+    room=rmalloc(room_count()*sizeof(room_rec)); 
+    room_ptr=rmalloc(room_count()*sizeof(descr_ptr));
+    help_ptr=rmalloc(room_count()*sizeof(descr_ptr));
+    special_ptr=rmalloc(room_count()*sizeof(descr_ptr));
+    if (diag) room_inside=rmalloc(room_count()*sizeof(integer));
   }
     
   if (maxnoun>=first_noun) {
-    noun=rmalloc((maxnoun-first_noun+1)*sizeof(noun_rec));
-    noun_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    push_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    pull_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    text_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    turn_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    play_ptr=rmalloc((maxnoun-first_noun+1)*sizeof(descr_ptr));
-    if (diag) noun_inside=rmalloc((maxnoun-first_noun+1)*sizeof(integer));
+    noun=rmalloc(noun_count()*sizeof(noun_rec));
+    noun_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    push_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    pull_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    text_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    turn_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    play_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
+    if (diag) noun_inside=rmalloc(noun_count()*sizeof(integer));
   }
 
   if (maxcreat>=first_creat) {
-    creature=rmalloc((maxcreat-first_creat+1)*sizeof(creat_rec));
-    creat_ptr=rmalloc((maxcreat-first_creat+1)*sizeof(descr_ptr));
-    ask_ptr=rmalloc((maxcreat-first_creat+1)*sizeof(descr_ptr));
-    talk_ptr=rmalloc((maxcreat-first_creat+1)*sizeof(descr_ptr));
-    if (diag) creat_inside=rmalloc((maxcreat-first_creat+1)*sizeof(integer));
+    creature=rmalloc(creat_count()*sizeof(creat_rec));
+    creat_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
+    ask_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
+    talk_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
+    if (diag) creat_inside=rmalloc(creat_count()*sizeof(integer));
   }
 
   if (aver>=AGTME10) {
@@ -1695,14 +1695,14 @@ static int da1_read_descptrs(void)
     readptr(&msg_ptr[i]);
 
   report("Reading room descs");
-  for(i=0;i<=maxroom-first_room;i++) {
+  for(i=0;i<room_count();i++) {
     readptr(&room_ptr[i]);
     readptr(&help_ptr[i]);
     readptr(&special_ptr[i]);
   }
 
   report("Reading noun descs");
-  for(i=0;i<=maxnoun-first_noun;i++) {
+  for(i=0;i<noun_count();i++) {
     readptr(&noun_ptr[i]);
     readptr(&push_ptr[i]);
     readptr(&pull_ptr[i]);
@@ -1713,7 +1713,7 @@ static int da1_read_descptrs(void)
 
   report("Reading creatures");
   if (maxcreat>=first_creat) {
-    for(i=0;i<=maxcreat-first_creat;i++) {
+    for(i=0;i<creat_count();i++) {
       readptr(&creat_ptr[i]);
       if (aver!=0 && aver<=AGTCLASS) {
 	ask_ptr[i].start=talk_ptr[i].start=0;
@@ -1950,11 +1950,11 @@ static void finish_read(rbool cleanup)
 
  /* Compute max_score if it isn't already computed */
   if (max_score==0) {
-    for(i=0;i<maxroom-first_room+1;i++)
+    for(i=0;i<room_count();i++)
       if (!room[i].unused) max_score+=room[i].points;
-    for(i=0;i<maxnoun-first_noun+1;i++)
+    for(i=0;i<noun_count();i++)
       if (!noun[i].unused) max_score+=noun[i].points;
-    for(i=0;i<maxcreat-first_creat+1;i++)
+    for(i=0;i<creat_count();i++)
       if (!creature[i].unused) max_score+=creature[i].points;
   }
 
