@@ -71,9 +71,9 @@ gagt_string_t gagt_current_buffer = { NULL, NULL, 0, 0 };
  */
 static void
 gagt_string_append (gagt_stringref_t buffer, glui32 *string,
-                    glui32 packed_attributes)
+                    unsigned char packed_attributes)
 {
-  int length, bytes;
+  int length, elements;
 
   /*
    * Find the size we'll need from the line buffer to add this string,
@@ -82,21 +82,23 @@ gagt_string_append (gagt_stringref_t buffer, glui32 *string,
   length = gagt_strlen_uni (string);
   if (length == 0)
     return;
-  for (bytes = buffer->allocation;
-       bytes < (buffer->length + length) * (int) sizeof (glui32); )
-    bytes = bytes == 0 ? 1 : bytes << 1;
+  for (elements = buffer->allocation;
+       elements < buffer->length + length; )
+    elements = elements == 0 ? 1 : elements << 1;
 
-  if (bytes > buffer->allocation)
+  if (elements > buffer->allocation)
     {
-      buffer->data = gagt_realloc (buffer->data, bytes);
-      buffer->attributes = gagt_realloc (buffer->attributes, bytes);
+      buffer->data = gagt_realloc (buffer->data,
+                                   elements * sizeof (*buffer->data));
+      buffer->attributes = gagt_realloc (buffer->attributes,
+                                         elements * sizeof (*buffer->attributes));
 
-      buffer->allocation = bytes;
+      buffer->allocation = elements;
     }
 
   /* Add string to the line buffer, and store packed text attributes. */
-  memcpy (buffer->data + buffer->length, string, length * sizeof(glui32));
-  memset (buffer->attributes + buffer->length, packed_attributes, length * sizeof(glui32));
+  memcpy (buffer->data + buffer->length, string, length * sizeof (glui32));
+  memset (buffer->attributes + buffer->length, packed_attributes, length);
 
   buffer->length += length;
 }
@@ -105,7 +107,8 @@ static void
 gagt_string_transfer (gagt_stringref_t from, gagt_stringref_t to)
 {
   *to = *from;
-  from->data = from->attributes = NULL;
+  from->data = NULL;
+  from->attributes = NULL;
   from->allocation = from->length = 0;
 }
 
@@ -114,7 +117,8 @@ gagt_string_free (gagt_stringref_t buffer)
 {
   free (buffer->data);
   free (buffer->attributes);
-  buffer->data = buffer->attributes = NULL;
+  buffer->data = NULL;
+  buffer->attributes = NULL;
   buffer->allocation = buffer->length = 0;
 }
 
@@ -149,7 +153,7 @@ gagt_get_string_outdent (const gagt_stringref_t buffer)
 
   outdent = 0;
   for (index = buffer->length - 1;
-       index >= 0 && buffer->data[index] == 32; index--)
+       index >= 0 && gagt_uni_isspace (buffer->data[index]); index--)
     outdent++;
 
   return outdent;
@@ -230,7 +234,7 @@ gagt_output_delete (void)
  * agt_puts()
  *
  * Buffer the string passed in into our current single line buffer.  The
- * function converts to ISO 8859 Latin-1 encoding before buffering.
+ * function converts from IBM code page 437 to Unicode before buffering.
  */
 void
 agt_puts (const char *cp_string)
@@ -239,7 +243,7 @@ agt_puts (const char *cp_string)
 
   if (!BATCH_MODE)
     {
-      glui32 *iso_string;
+      glui32 *uni_string;
       unsigned char packed;
       int length;
 
@@ -248,12 +252,13 @@ agt_puts (const char *cp_string)
       curr_x += length;
 
       /*
-       * Convert the buffer from IBM cp 437 to Unicode, and add string and packed text attributes to the current line buffer.
+       * Convert the buffer from IBM cp 437 to Unicode, and add string and
+       * packed text attributes to the current line buffer.
        */
-      iso_string = gagt_malloc ((length + 1) * sizeof(glui32));
-      gagt_cp_to_uni ((const unsigned char *)cp_string, (glui32 *)iso_string);
+      uni_string = gagt_malloc ((length + 1) * sizeof (glui32));
+      gagt_cp_to_uni ((const unsigned char *)cp_string, uni_string);
       packed = gagt_pack_current_attributes ();
-      gagt_string_append (&gagt_current_buffer, iso_string, packed);
+      gagt_string_append (&gagt_current_buffer, uni_string, packed);
 
       /* Add the string to any script file. */
       if (script_on) {
@@ -263,7 +268,7 @@ agt_puts (const char *cp_string)
         free (script_string);
       }
 
-      free (iso_string);
+      free (uni_string);
       gagt_debug ("agt_puts", "string='%s'", cp_string);
     }
 }

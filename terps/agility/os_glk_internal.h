@@ -161,10 +161,10 @@ typedef enum {
  * null terminator -- not needed since we retain length.
  */
 typedef struct {
-  glui32 *data;        /* Buffered character data. */
-  glui32 *attributes;  /* Parallel character attributes, packed. */
-  int allocation;             /* Bytes allocated to each of the above. */
-  int length;                 /* Amount of data actually buffered. */
+  glui32 *data;               /* Buffered character data, UTF-32. */
+  unsigned char *attributes;  /* Parallel character attributes, packed. */
+  int allocation;             /* Elements allocated to each of the above. */
+  int length;                 /* Elements actually buffered. */
 } gagt_string_t;
 typedef gagt_string_t * gagt_stringref_t;
 

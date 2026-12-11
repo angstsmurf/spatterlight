@@ -84,7 +84,8 @@ gagt_display_provide_help_hint (glui32 current_style)
  * The function handles a flag to coerce fixed width font.
  */
 static glui32
-gagt_display_text_element (glui32 *string, glui32 *attributes,
+gagt_display_text_element (const glui32 *string,
+                           const unsigned char *attributes,
                            int length, glui32 current_style, int fixed_width)
 {
   int marker, index;
@@ -174,7 +175,7 @@ gagt_display_line (const gagt_lineref_t line, glui32 current_style,
     }
 
   /* Display this line segment. */
-  set_style = gagt_display_text_element ((glui32 *)line->buffer.data + start,
+  set_style = gagt_display_text_element (line->buffer.data + start,
                                          line->buffer.attributes + start,
                                          length, current_style, fixed_width);
 
@@ -323,7 +324,7 @@ gagt_display_auto (void)
 
   /* Output any help hint and unterminated line from the line buffer. */
   style = gagt_display_provide_help_hint (style);
-  gagt_display_text_element ((glui32 *)gagt_current_buffer.data,
+  gagt_display_text_element (gagt_current_buffer.data,
                                      gagt_current_buffer.attributes,
                                      gagt_current_buffer.length, style, FALSE);
 }
