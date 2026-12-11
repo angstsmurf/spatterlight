@@ -72,6 +72,14 @@ void sb_putc(strbuf *sb, char c)
     sb->buf[sb->len++] = c;
 }
 
+/* Put c into sb before the character at `at`, which may be its length. */
+void sb_insert(strbuf *sb, size_t at, char c)
+{
+    sb_putc(sb, c);	/* grow sb by one */
+    memmove(sb->buf + at + 1, sb->buf + at, sb->len - 1 - at);
+    sb->buf[at] = c;
+}
+
 /* cap.text as a C string, to print. Its NUL is not counted in its length,
  * so more can be added after it. */
 static const char *cap_text_cstr(void)

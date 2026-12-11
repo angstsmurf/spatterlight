@@ -16,6 +16,7 @@ typedef struct
 } strbuf;
 
 void sb_putc(strbuf *sb, char c);
+void sb_insert(strbuf *sb, size_t at, char c);	/* before sb->buf[at] */
 
 /* A description being captured, or a message laid out as one. */
 typedef struct

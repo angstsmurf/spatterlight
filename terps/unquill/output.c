@@ -144,10 +144,7 @@ static void pad_resolve(void)
     }
     cap.text.buf[at] = '\n';
     if (pad.blank)
-    {
-	sb_putc(&cap.text, '\n');	/* grow cap.text.buf by one, and open a gap at `at` */
-	memmove(cap.text.buf + at + 1, cap.text.buf + at, cap.text.len - 1 - at);
-    }
+	sb_insert(&cap.text, at, '\n');	/* a blank line */
 }
 
 /* A character reached cap.text.buf's row at column `col`; `wrapped` if it filled
