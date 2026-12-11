@@ -18,7 +18,7 @@
 #include "scott_c64detect.h"
 #include "sagagraphics.h"
 
-GameIDType handle_all_in_one(uint8_t **database, size_t *datasize, c64rec c64_registry);
+GameIDType handle_all_in_one(uint8_t **database, size_t *datasize, const c64rec *record);
 int DrawMiniC64(USImage *img);
 
 /* The C64 palette the pictures are drawn in */

@@ -204,7 +204,7 @@ static const c64rec c64_registry[] = {
 };
 /* clang-format off */
 
-static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec entry);
+static GameIDType ProcessC64(uint8_t **sf, size_t *extent, const c64rec *record);
 
 /* Savage Island stores picture data in separate files on the D64 image.
    These buffers hold the extracted picture files so they can be appended
@@ -231,13 +231,13 @@ static GameIDType SavageIslandMenu(uint8_t **sf, size_t *extent, int recindex)
     int choice = SelectGameFromMenu(
         "This disk image contains two games. Select one.", titles, 2);
 
-    c64rec rec = c64_registry[recindex + choice];
+    const c64rec *rec = &c64_registry[recindex + choice];
     size_t length;
-    uint8_t *file = di_get_file_named(*sf, *extent, &length, rec.appendfile);
+    uint8_t *file = di_get_file_named(*sf, *extent, &length, rec->appendfile);
 
     if (file != NULL) {
-        if (rec.chk == 0xc361) {
-            if (rec.switches != NULL) {
+        if (rec->chk == 0xc361) {
+            if (rec->switches != NULL) {
                 savage_island_appendix_1 = di_get_file_named(
                     *sf, *extent, &savage_island_appendix_1_length, "SI1PC1");
                 savage_island_appendix_2 = di_get_file_named(
@@ -254,7 +254,7 @@ static GameIDType SavageIslandMenu(uint8_t **sf, size_t *extent, int recindex)
         savage_island_appendix_2_length = AppendixPayloadLength(savage_island_appendix_2_length);
         return ProcessC64(sf, extent, rec);
     } else {
-        fprintf(stderr, "SCOTT: DetectC64() Failed loading file %s\n", rec.appendfile);
+        fprintf(stderr, "SCOTT: DetectC64() Failed loading file %s\n", rec->appendfile);
         return UNKNOWN_GAME;
     }
 }
@@ -308,7 +308,7 @@ static GameIDType RunDiskMenu(uint8_t **sf, size_t *extent, const char *intro,
     free(*sf);
     *sf = file;
     *extent = length;
-    return ProcessC64(sf, extent, c64_registry[first_rec + choice]);
+    return ProcessC64(sf, extent, &c64_registry[first_rec + choice]);
 }
 
 /* Prompt the user to choose from the six Mysterious Adventures games on
@@ -652,10 +652,10 @@ static int ExtractT64File(uint8_t **sf, size_t *extent)
    it and load the database, or pass an all-in-one file to
    handle_all_in_one(). If the database does not load, the file goes to
    ProcessC64() a second time, as the other records do. */
-static GameIDType LoadC64T64US(uint8_t **sf, size_t *extent, c64rec rec)
+static GameIDType LoadC64T64US(uint8_t **sf, size_t *extent, const c64rec *rec)
 {
     ProcessC64(sf, extent, rec);
-    if (rec.id == VOODOO_CASTLE_US || rec.id == PIRATE_US)
+    if (rec->id == VOODOO_CASTLE_US || rec->id == PIRATE_US)
         return handle_all_in_one(sf, extent, rec);
     GameIDType result = LoadBinaryDatabase(*sf, *extent, *Game, 0);
     if (result != UNKNOWN_GAME) {
@@ -669,22 +669,22 @@ static GameIDType LoadC64T64US(uint8_t **sf, size_t *extent, c64rec rec)
    decompress it if need be and load it, or pass an all-in-one file to
    handle_all_in_one() in c64_small.c. If the database does not load,
    the disk goes to ProcessC64(), as the other records do. */
-static GameIDType LoadC64USDisk(uint8_t **sf, size_t *extent, c64rec rec)
+static GameIDType LoadC64USDisk(uint8_t **sf, size_t *extent, const c64rec *rec)
 {
     size_t newlength;
-    uint8_t *database_file = di_get_file_named(*sf, *extent, &newlength, rec.appendfile);
+    uint8_t *database_file = di_get_file_named(*sf, *extent, &newlength, rec->appendfile);
     if (database_file == NULL) {
         fprintf(stderr, "SCOTT: DetectC64() Could not find database in D64\n");
         return UNKNOWN_GAME;
     }
 
-    if (rec.decompress_iterations)
+    if (rec->decompress_iterations)
         ProcessC64(&database_file, &newlength, rec);
 
     /* At least two C64 S.A.G.A. games (Pirate Adventure and Voodoo
        Castle) have no separate database file: the interpreter, the
        pictures and the database are all in one file. */
-    if (rec.imgoffset && rec.imgoffset < newlength) {
+    if (rec->imgoffset && rec->imgoffset < newlength) {
         /* On success database_file is the database alone, which
            replaces the disk image, as for an all-in-one .t64 */
         GameIDType aio = handle_all_in_one(&database_file, &newlength, rec);
@@ -701,7 +701,7 @@ static GameIDType LoadC64USDisk(uint8_t **sf, size_t *extent, c64rec rec)
     GameIDType result = LoadBinaryDatabase(database_file, newlength, *Game, 0);
     /* An unpacked program may hold the interpreter in front
        of the database, which SAGA.DB loads to $8030. */
-    if (result == UNKNOWN_GAME && rec.decompress_iterations && newlength > 2) {
+    if (result == UNKNOWN_GAME && rec->decompress_iterations && newlength > 2) {
         long dbstart = 0x8030 - READ_LE_UINT16(database_file);
         if (dbstart > 0 && (size_t)dbstart < newlength) {
             newlength -= dbstart;
@@ -760,28 +760,18 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                 if (!ExtractT64File(sf, extent))
                     return UNKNOWN_GAME;
                 if (c64_registry[i].type == TYPE_T64_US)
-                    return LoadC64T64US(sf, extent, c64_registry[i]);
+                    return LoadC64T64US(sf, extent, &c64_registry[i]);
                 break;
             case TYPE_US:
-                return LoadC64USDisk(sf, extent, c64_registry[i]);
+                return LoadC64USDisk(sf, extent, &c64_registry[i]);
             default:
                 break;
             }
-            return ProcessC64(sf, extent, c64_registry[i]);
+            return ProcessC64(sf, extent, &c64_registry[i]);
         }
     }
     return UNKNOWN_GAME;
 }
-
-/* Decompress a C64 game file, load its database, and set up graphics.
-
-   Many C64 adventure releases were packed with one or more layers of
-   compression (CruelCrunch, PUCrunch, Exomizer, etc.). This function
-   runs the unp64 decompressor for the number of iterations specified
-   in the registry entry (passing switches on a specific iteration if
-   needed), then identifies the game dictionary, loads the database via
-   TryLoading, appends any Savage Island picture data, relocates
-   graphics blocks via CopyData, and initializes the drawing system. */
 
 /* The Danish Crackers release of Claymorgue has fourteen damaged bytes
    that every other release has intact: three in the system messages, three
@@ -812,7 +802,7 @@ static void RepairDanishCrackersClaymorgue(uint8_t *data, size_t length)
 /* Move the picture data of the unpacked program to where the drawing
    code expects it, using the copy fields of the record, and the two
    games that need more. */
-static void RelocateC64Graphics(uint8_t **sf, size_t *extent, c64rec record)
+static void RelocateC64Graphics(uint8_t **sf, size_t *extent, const c64rec *record)
 {
     /* The copy offsets of the Claymorgue records are those of a program
        loaded at $0800. Some releases load it elsewhere. */
@@ -822,26 +812,26 @@ static void RelocateC64Graphics(uint8_t **sf, size_t *extent, c64rec record)
        Gremlins preserves a $1000-byte block that would otherwise be lost
        across the CopyData reallocation, and rewrites it at a shifted
        offset. */
-    if (CurrentGame == GREMLINS_C64 && record.copysource == 0xc801) {
+    if (CurrentGame == GREMLINS_C64 && record->copysource == 0xc801) {
         if (*extent >= 0xd801 + 0x1000) {
             uint8_t overlap[0x1000];
             memcpy(overlap, *sf + 0xd801, 0x1000);
-            size_t newSize = CopyData(record.copydest, record.copysource, sf, *extent, record.copysize);
+            size_t newSize = CopyData(record->copydest, record->copysource, sf, *extent, record->copysize);
             if (newSize >= 0xc774 + 0x1000) {
                 *extent = newSize;
                 memcpy(*sf + 0xc774, overlap, 0x1000);
             }
         }
-    } else if (record.copysource != 0) {
-        size_t newSize = CopyData(record.copydest + shift, record.copysource + shift,
-            sf, *extent, record.copysize);
+    } else if (record->copysource != 0) {
+        size_t newSize = CopyData(record->copydest + shift, record->copysource + shift,
+            sf, *extent, record->copysize);
         if (newSize) {
             *extent = newSize;
         }
     }
 
     /* Claymorgue has extra image data that needs copying to a high offset */
-    if (CurrentGame == CLAYMORGUE_C64 && record.copysource == 0x855) {
+    if (CurrentGame == CLAYMORGUE_C64 && record->copysource == 0x855) {
         size_t newSize = CopyData(0x1531a + shift, 0x2002 + shift, sf, *extent, 0x2000);
         if (newSize) {
             *extent = newSize;
@@ -849,34 +839,44 @@ static void RelocateC64Graphics(uint8_t **sf, size_t *extent, c64rec record)
     }
 }
 
-static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec record)
+/* Decompress a C64 game file, load its database, and set up graphics.
+
+   Many C64 adventure releases were packed with one or more layers of
+   compression (CruelCrunch, PUCrunch, Exomizer, etc.). This function
+   runs the unp64 decompressor for the number of iterations specified
+   in the registry entry (passing switches on a specific iteration if
+   needed), then identifies the game dictionary, loads the database via
+   TryLoading, appends any Savage Island picture data, relocates
+   graphics blocks via CopyData, and initializes the drawing system. */
+
+static GameIDType ProcessC64(uint8_t **sf, size_t *extent, const c64rec *record)
 {
     size_t length = *extent;
 
-    C64DecompressIterations(sf, &length, record.decompress_iterations,
-        record.switches, record.parameter);
+    C64DecompressIterations(sf, &length, record->decompress_iterations,
+        record->switches, record->parameter);
 
-    if (record.id == CLAYMORGUE_C64
-        && (record.chk == 0x5592 || record.chk == 0x10a5 || record.chk == 0xf8c2))
+    if (record->id == CLAYMORGUE_C64
+        && (record->chk == 0x5592 || record->chk == 0x10a5 || record->chk == 0xf8c2))
         RepairDanishCrackersClaymorgue(*sf, length);
 
     *extent = length;
 
     /* US-format games are loaded by the caller, not here */
-    if (record.type == TYPE_US || record.type == TYPE_T64_US) {
-        return record.id;
+    if (record->type == TYPE_US || record->type == TYPE_T64_US) {
+        return record->id;
     }
 
     /* Look up the full GameInfo entry in the master games[] table */
     for (int i = 0; games[i].Title != NULL; i++) {
-        if (games[i].gameID == record.id) {
+        if (games[i].gameID == record->id) {
             *Game = games[i];
             break;
         }
     }
 
     if (Game->Title == NULL) {
-        debug_print("ProcessC64: game %d is not in the table\n", record.id);
+        debug_print("ProcessC64: game %d is not in the table\n", record->id);
         return UNKNOWN_GAME;
     }
 
@@ -903,7 +903,7 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, c64rec record)
     /* If the game uses tile-based graphics (unlike the Mysterious Adventures)
        we need to initialize them here. */
     if (!(Game->subtype & MYSTERIOUS))
-        SagaGraphicsSetup(record.imgoffset);
+        SagaGraphicsSetup(record->imgoffset);
 
     return CurrentGame;
 }

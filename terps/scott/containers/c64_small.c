@@ -346,9 +346,9 @@ static void PrependDarknessImage(void)
    cutoff becomes the game database (returned via *sf / *extent), while
    the image data before the cutoff is extracted into USImages through
    the interpreter's picture tables. */
-GameIDType handle_all_in_one(uint8_t **sf, size_t *extent, c64rec c64_registry)
+GameIDType handle_all_in_one(uint8_t **sf, size_t *extent, const c64rec *record)
 {
-    size_t cutoff = c64_registry.imgoffset;
+    size_t cutoff = record->imgoffset;
     if (cutoff == 0 || cutoff >= *extent) {
         return UNKNOWN_GAME;
     }
