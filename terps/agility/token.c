@@ -164,6 +164,23 @@ static long *stack=NULL;
 static int sp=0; /* Stack pointer */
 static int stacksize=0; /* Actual space allocated to the stack */
 
+void set_userstr(int i, const char *s)
+{
+  rstrncpy(userstr[i],s,sizeof(tline));
+}
+
+void read_userstr(int i)
+{
+  char *tmpstr;
+  int j;
+
+  tmpstr=agt_readline(INPUT_USERSTR);
+  j=strlen(tmpstr)-1;
+  if (j>0 && tmpstr[j]=='\n') tmpstr[j]=0;
+  set_userstr(i,tmpstr);
+  rfree(tmpstr);
+}
+
 void init_stack(void)
 {
   rfree(stack);
@@ -724,7 +741,7 @@ static rbool act_vars(int opc, int arg1, int arg2)
     case ACT_PopProp: setprop(arg1,arg2,pop_stack());break;
       /* Goto and OnFailGoto are handled by run_metacommand; EndDisambig
 	 and XRedirect further down, with the ending tokens */
-    case ACT_CopyString: rstrncpy(userstr[arg1-1],userstr[arg2-1],81);break; 
+    case ACT_CopyString: set_userstr(arg1-1,userstr[arg2-1]);break;
     case ACT_UpcaseString: setcase(userstr[arg1-1],1); break;
     case ACT_DowncaseString: setcase(userstr[arg1-1],0);break;
     case ACT_TurnObjFlagON: op_objflag(OBJFLAG_SET,arg1,arg2);break;
@@ -772,19 +789,10 @@ static rbool act_media(int opc, int arg1, int arg2)
 /* Every other action: messages, input, and the rest. */
 static void act_misc(int opc, int arg1, int arg2)
 {
-  int i; char *tmpstr;
-
   switch(opc)
     {
     case ACT_PrintVariableMessage:msgout(agt_var[arg1],1);break;
-    case ACT_GetString:
-      tmpstr=agt_readline(INPUT_USERSTR);
-      i=strlen(tmpstr)-1;
-      if (i>0 && tmpstr[i]=='\n') tmpstr[i]=0;
-      strncpy(userstr[arg1-1],tmpstr,80);
-      userstr[arg1-1][80]=0;
-      rfree(tmpstr);
-      break;
+    case ACT_GetString: read_userstr(arg1-1); break;
     case ACT_KillPlayer:deadflag=1;break;
     case ACT_RandomMessage:msgout(get_random(arg1,arg2),1);break;
     case ACT_ShowContents:show_contents(arg1);break;

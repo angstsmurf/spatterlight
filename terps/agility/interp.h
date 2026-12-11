@@ -345,6 +345,8 @@ long read_number(void);
 /* --------------------------------------------------------------------	*/
 void init_stack(void);  /* Set up expression stack */
 void clear_stack(void);  /* Set stack back to empty state */
+void set_userstr(int i, const char *s);  /* User string i+1 = s, cut to fit */
+void read_userstr(int i);  /* User string i+1 = a line the player types */
 
 /* --------------------------------------------------------------------	*/
 /* In RANDOM.C 							        */

@@ -7,6 +7,7 @@
 /*       AGT Interpreter                                           */
 
 #include <ctype.h>
+#include <stddef.h>
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
@@ -79,6 +80,18 @@ static void d_listroom(void)
 		       location column */
 	    
 
+/* One line of d_listnoun or d_listcreat: obj, then [its location] */
+static void d_listline(int obj, int location, const char *open)
+{
+  int len;
+
+  len=SEPLENG-print_objid(obj);
+  if (len>0) padout(len);
+  writestr(open);
+  print_objid(location);
+  writeln("]");
+}
+
 static void d_listnoun(void)
 {
   int i;
@@ -93,33 +106,20 @@ static void d_listnoun(void)
   print_objid(loc);
   writeln("]");  
 
-  nounloop(i) {
-    len=print_objid(i+first_noun);
-    len=SEPLENG-len;
-    if (len>0) padout(len);
-    writestr("[");
-    print_objid(noun[i].location);
-    writeln("]");
-  }  
+  nounloop(i)
+    d_listline(i+first_noun,noun[i].location,"[");
 }
 
 static void d_listcreat(void)
 {
   int i;
-  int len;
 
   writestr("        CREATURE ");padout(SEPLENG-11);writeln("     LOCATION ");
   writestr("       ----------");padout(SEPLENG-11);writeln("    ----------");
   writeln("");
 
-  creatloop(i) {
-    len=print_objid(i+first_creat);
-    len=SEPLENG-len;
-    if (len>0) padout(len);
-    writestr("    [");
-    print_objid(creature[i].location);
-    writeln("]");    
-  }
+  creatloop(i)
+    d_listline(i+first_creat,creature[i].location,"    [");
 }
 
 
@@ -133,69 +133,78 @@ static void writetbl(const char *s,int width)
 }
 
 
-static void var_edit(int vtype)
-/* vtype=0 for variable, 1 for counter, 2 for flag */
+typedef enum { VE_VAR, VE_CNT, VE_FLAG } var_edit_type;
+
+static const struct {
+  const char *title;
+  const char *prompt;
+  int width;  /* Of one entry in the table */
+} var_edit_info[]={
+  {"Variables","Variable to change",20},
+  {"Counters (-1 means the counter is off)","Counter to change",20},
+  {"Flags ( f=false [OFF]  and t=true [ON] )","Flag to toggle",5}
+};
+
+static void var_edit(var_edit_type vtype)
 {
   long n;
   int i;
   int imax;
-  char sbuff[30];
+  char sbuff[40];  /* "[Cnt%d]=%ld (-1 means it's off)" */
 
-  switch (vtype) 
-    {
-    case 0: imax=VAR_NUM;break;
-    case 1: imax=CNT_NUM;break;
-    case 2: imax=FLAG_NUM;break;
-    default: writeln("INTERNAL ERROR: Invalid vtype.");
-      return;
-    }
+  imax=(vtype==VE_VAR) ? VAR_NUM : (vtype==VE_CNT) ? CNT_NUM : FLAG_NUM;
 
   for(;;) {
     agt_clrscr();
     writeln("");
-    switch (vtype) {
-      case 0:writeln("Variables");break;
-      case 1:writeln("Counters (-1 means the counter is off)");break;
-      case 2:writeln("Flags ( f=false [OFF]  and t=true [ON] )");break;
-      }
+    writeln(var_edit_info[vtype].title);
     writeln("");
     for(i=0;i<=imax;i++) {
       switch (vtype) {
-	case 0:snprintf(sbuff,sizeof(sbuff),"[Var%3d]=%4ld",i,(long)agt_var[i]);break;
-	case 1:snprintf(sbuff,sizeof(sbuff),"[Cnt%3d]=%4ld",i,(long)agt_counter[i]);break;
-	case 2:snprintf(sbuff,sizeof(sbuff),"%3d%c",i,flag[i]?'t':'f');break;
+	case VE_VAR:
+	  snprintf(sbuff,sizeof(sbuff),"[Var%3d]=%4ld",i,(long)agt_var[i]);
+	  break;
+	case VE_CNT:
+	  snprintf(sbuff,sizeof(sbuff),"[Cnt%3d]=%4ld",i,(long)agt_counter[i]);
+	  break;
+	case VE_FLAG:
+	  snprintf(sbuff,sizeof(sbuff),"%3d%c",i,flag[i]?'t':'f');
+	  break;
 	}
-      writetbl(sbuff,(vtype==2)? 5 : 20);
+      writetbl(sbuff,var_edit_info[vtype].width);
     }
     writeln("");writeln("");
     for(;;) {
-      switch (vtype) {
-	case 0:writestr("Variable to change");break;
-	case 1:writestr("Counter to change");break;
-	case 2:writestr("Flag to toggle");break;
-	}
+      writestr(var_edit_info[vtype].prompt);
       writestr(" (-1 to quit): ");
       i=read_number();
       if (i<0) return;
-      if (i<=imax) {
-	if (vtype!=2) {
-	  if (vtype==0)
-      snprintf(sbuff,sizeof(sbuff),"[Var%d]=%ld",i,(long)agt_var[i]);
-	  else snprintf(sbuff,sizeof(sbuff),"[Cnt%d]=%ld (-1 means it's off)",
-		       i,(long)agt_counter[i]);
-	  writestr(sbuff);
-	  writestr("; new value = ");
-	  n=read_number();
-	  if (vtype==0) 
-	    agt_var[i]=n;
-	  else 
-	    if (n<-1 || n>(((long)1)<<15)-1 ) 
-	      writeln("Invalid value for a counter.");
-	    else agt_counter[i]=n;
-	} else flag[i]=!flag[i];
-	break;       
-      } else 
+      if (i>imax) {
 	writeln("Invalid index.");
+	continue;
+      }
+      switch (vtype) {
+      case VE_VAR:
+	snprintf(sbuff,sizeof(sbuff),"[Var%d]=%ld",i,(long)agt_var[i]);
+	writestr(sbuff);
+	writestr("; new value = ");
+	agt_var[i]=read_number();
+	break;
+      case VE_CNT:
+	snprintf(sbuff,sizeof(sbuff),"[Cnt%d]=%ld (-1 means it's off)",
+		 i,(long)agt_counter[i]);
+	writestr(sbuff);
+	writestr("; new value = ");
+	n=read_number();
+	if (n<-1 || n>(((long)1)<<15)-1 ) 
+	  writeln("Invalid value for a counter.");
+	else agt_counter[i]=n;
+	break;
+      case VE_FLAG:
+	flag[i]=!flag[i];
+	break;
+      }
+      break;
     }
   }
 }
@@ -203,9 +212,8 @@ static void var_edit(int vtype)
 /* Routines to edit user strings */
 static void edit_str(void)
 {
-  int i,j;
+  int i;
   char buff[10];
-  char *tmpstr;
 
   if (MAX_USTR==0 || userstr==NULL) {
     writeln("This game doesn't contain any user strings");
@@ -225,11 +233,7 @@ static void edit_str(void)
     if (i==0) return;
     if (i>0 && i<=MAX_USTR) {
       writeln("Enter new string:");
-      tmpstr=agt_readline(INPUT_USERSTR);
-      j=strlen(tmpstr)-1;
-      if (j>0 && tmpstr[j]=='\n') tmpstr[j]=0;
-      strncpy(userstr[i-1],tmpstr,80);
-      userstr[i-1][80]=0;
+      read_userstr(i-1);
     } else writeln("Invalid string number");
   }
 }
@@ -247,7 +251,7 @@ static void next_col(void)
     padout(10);
 }
 
-static void writeattr(char *attrname,rbool attrval)
+static void writeattr(const char *attrname,rbool attrval)
 {
   writestr(attrname);
   padout(15-strlen(attrname));
@@ -255,7 +259,7 @@ static void writeattr(char *attrname,rbool attrval)
   next_col();
 }
 
-static void writegender(char *gendername, uchar genderval)
+static void writegender(const char *gendername, uchar genderval)
 {
   writestr(gendername);
   padout(15-strlen(gendername)-3);
@@ -268,7 +272,7 @@ static void writegender(char *gendername, uchar genderval)
   next_col();
 }
 
-static void writeprop(char *propname,int obj)
+static void writeprop(const char *propname,int obj)
 {
   writestr(propname);
   writestr(" [");
@@ -285,7 +289,7 @@ static int writedir(int index,int dir,int obj)
   return strlen(sbuff);
 }
 
-static void writenum(char *propname,int n)
+static void writenum(const char *propname,int n)
 {
   char sbuff[20];
 
@@ -294,7 +298,7 @@ static void writenum(char *propname,int n)
   writeln(sbuff);
 }
    
-static void writeflags(char *flagname, agt_ulong flags)
+static void writeflags(const char *flagname, agt_ulong flags)
 {
   int i;
   char sbuff[5];
@@ -474,11 +478,53 @@ static void room_edit(int i)
 }
 
 
-#define tog(x) {x=!x;break;}
+/* noun_edit's yes/no fields, in the order they are numbered: field n
+   is noun_attr[n-1]. The table shows them down three columns. */
+static const struct {
+  const char *label;
+  size_t offset;  /* Of an rbool (or uchar) in noun_rec */
+} noun_attr[]={
+  {" 1.*Pushable:",offsetof(noun_rec,pushable)},
+  {" 2.*Pullable:",offsetof(noun_rec,pullable)},
+  {" 3.*Turnable:",offsetof(noun_rec,turnable)},
+  {" 4.*Playable:",offsetof(noun_rec,playable)},
+  {" 5.*Readable:",offsetof(noun_rec,readable)},
+  {" 6.*Wearable:",offsetof(noun_rec,wearable)},
+  {" 7.*Closable:",offsetof(noun_rec,closable)},
+  {" 8.*Lockable:",offsetof(noun_rec,lockable)},
+  {" 9.*Light:",offsetof(noun_rec,light)},
+  {"10.*Plural:",offsetof(noun_rec,plural)},
+  {"11. Movable:",offsetof(noun_rec,movable)},
+  {"12.*Shootable:",offsetof(noun_rec,shootable)},
+  {"13. On:",offsetof(noun_rec,on)},
+  {"14.*Edible:",offsetof(noun_rec,edible)},
+  {"15.*Drinkable:",offsetof(noun_rec,drinkable)},
+  {"16.*Poisonous:",offsetof(noun_rec,poisonous)},
+  {"17. Open:",offsetof(noun_rec,open)},
+  {"18. Locked:",offsetof(noun_rec,locked)},
+  {"19.*Win Game:",offsetof(noun_rec,win)},
+  {"20.*Global:",offsetof(noun_rec,isglobal)},
+  {"21.*Proper:",offsetof(noun_rec,proper)}
+};
+#define NUM_NOUN_ATTR ((int)(sizeof(noun_attr)/sizeof(noun_attr[0])))
+#define NOUN_ATTR_COLS 3
+#define NOUN_ATTR_ROWS ((NUM_NOUN_ATTR+NOUN_ATTR_COLS-1)/NOUN_ATTR_COLS)
+_Static_assert(sizeof(rbool)==1 && sizeof(((noun_rec*)0)->plural)==1,
+	       "noun_attr fields are one byte");
+
+static uchar *noun_attr_field(int i, int n)
+{
+  return (uchar*)&noun[i]+noun_attr[n].offset;
+}
+
+static void toggle(rbool *b)
+{
+  *b=!*b;
+}
 
 static void noun_edit(int i)
 {
-  int n;
+  int n, row, col;
 
   for(;;) {
     agt_clrscr();
@@ -489,30 +535,15 @@ static void noun_edit(int i)
     /* writeln("");*/
     writeprop("      Location=",noun[i].location);
     writeln("");
-    attrcol=0;attrwidth=3;
-    writeattr(" 1.*Pushable:",noun[i].pushable);
-     writeattr(" 8.*Lockable:",noun[i].lockable);
-     writeattr("15.*Drinkable:",noun[i].drinkable);
-    writeattr(" 2.*Pullable:",noun[i].pullable);
-     writeattr(" 9.*Light:",noun[i].light);
-     writeattr("16.*Poisonous:",noun[i].poisonous);
-    writeattr(" 3.*Turnable:",noun[i].turnable);
-     writeattr("10.*Plural:",noun[i].plural);
-     writeattr("17. Open:",noun[i].open);
-    writeattr(" 4.*Playable:",noun[i].playable);
-     writeattr("11. Movable:",noun[i].movable);
-     writeattr("18. Locked:",noun[i].locked);
-    writeattr(" 5.*Readable:",noun[i].readable);    
-     writeattr("12.*Shootable:",noun[i].shootable);
-     writeattr("19.*Win Game:",noun[i].win);
-    writeattr(" 6.*Wearable:",noun[i].wearable);        
-     writeattr("13. On:",noun[i].on);
-     writeattr("20.*Global:",noun[i].isglobal);
-    writeattr(" 7.*Closable:",noun[i].closable);
-     writeattr("14.*Edible:",noun[i].edible); 
-     writeattr("21.*Proper:",noun[i].proper);
+    attrcol=0;attrwidth=NOUN_ATTR_COLS;
+    for(row=0;row<NOUN_ATTR_ROWS;row++)
+      for(col=0;col<NOUN_ATTR_COLS;col++) {
+	n=col*NOUN_ATTR_ROWS+row;
+	if (n<NUM_NOUN_ATTR)
+	  writeattr(noun_attr[n].label,*noun_attr_field(i,n));
+      }
 
-    writeln("");
+  writeln("");
     writenum("22. Shots  =",noun[i].num_shots);
     writenum("23. Points =",noun[i].points);
     writenum("24. Weight =",noun[i].weight);
@@ -528,30 +559,12 @@ static void noun_edit(int i)
     writestr("Field to change (0 to exit)? ");
     n=read_number();
     if (n==0) return;
+    if (n>=1 && n<=NUM_NOUN_ATTR) {
+      toggle(noun_attr_field(i,n-1));
+      continue;
+    }
     switch (n) 
       {
-      case 1:tog(noun[i].pushable); /* tog() macro includes break */
-      case 2:tog(noun[i].pullable);
-      case 3:tog(noun[i].turnable);
-      case 4:tog(noun[i].playable);
-      case 5:tog(noun[i].readable);
-      case 6:tog(noun[i].wearable);
-      case 7:tog(noun[i].closable);
-      case 8:tog(noun[i].lockable);
-      case 9:tog(noun[i].light);
-      case 10:tog(noun[i].plural);
-      case 11:tog(noun[i].movable);
-      case 12:tog(noun[i].shootable);
-      case 13:tog(noun[i].on);
-      case 14:tog(noun[i].edible);
-      case 15:tog(noun[i].drinkable);
-      case 16:tog(noun[i].poisonous);
-      case 17:tog(noun[i].open);
-      case 18:tog(noun[i].locked);
-      case 19:tog(noun[i].win);
-      case 20:tog(noun[i].isglobal);
-      case 21:tog(noun[i].proper);
-
       case 22:noun[i].num_shots=readval("Shots =",AGT_NUM);break;
       case 23:noun[i].points=readval("Points =",AGT_NUM);break;
       case 24:noun[i].weight=readval("Weight =",AGT_NUM);break;
@@ -603,11 +616,11 @@ static void creat_edit(int i)
     if (n==0) return;
     switch (n) 
       {
-      case 1:tog(creature[i].hostile);
-      case 2:tog(creature[i].groupmemb);
+      case 1:toggle(&creature[i].hostile);break;
+      case 2:toggle(&creature[i].groupmemb);break;
       case 3:creature[i].gender=readgender();break;
-      case 4:tog(creature[i].isglobal);
-      case 5:tog(creature[i].proper);
+      case 4:toggle(&creature[i].isglobal);break;
+      case 5:toggle(&creature[i].proper);break;
       case 6:creature[i].weapon=readval("Weapon =",AGT_ITEM|AGT_NONE);break;
       case 7:creature[i].points=readval("Points =",AGT_NUM);break;
       case 8:creature[i].threshold=readval("Threshold =",AGT_NUM);break;
@@ -715,9 +728,9 @@ void get_debugcmd(void)
       case 8:d_listroom();break;
       case 9:d_listnoun();break;
       case 10:d_listcreat();break;
-      case 11:var_edit(2);break;
-      case 12:var_edit(0);break;
-      case 13:var_edit(1);break;
+      case 11:var_edit(VE_FLAG);break;
+      case 12:var_edit(VE_VAR);break;
+      case 13:var_edit(VE_CNT);break;
       default:writeln("Not a valid option");
       }
     writeln("");
