@@ -12,6 +12,7 @@
  *  Created by Petter Sjölund on 2022-01-10.
  */
 
+#include "closeups.h"
 #include "sysmess_maps.h"
 #include "gremlins.h"
 #include "scott_database.h"
@@ -20,7 +21,6 @@
 #include "sagadraw.h"
 #include "scott.h"
 #include "detect_game.h"
-#include "scott_meta.h"
 #include "scott_display.h"
 
 #define GREMLINS_ANIMATION_RATE 670
@@ -445,9 +445,6 @@ void LoadExtraSpanishGremlinsC64Data(void)
 
 void GremlinsAction(void)
 {
-    DrawImage(68); /* Mogwai */
-    showing_closeup = 1;
-    Display(Bottom, "\n%s\n", sys[HIT_ENTER]);
-    HitEnter();
-    Look();
+    ShowCloseupWith(68, /* Mogwai */
+        CLOSEUP_NEWLINE_BEFORE | CLOSEUP_NEWLINE_AFTER | CLOSEUP_THEN_LOOK);
 }

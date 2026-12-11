@@ -14,7 +14,6 @@
 
 #include "closeups.h"
 #include "scott.h"
-#include "scott_meta.h"
 #include "scott_actions.h"
 #include "scott_display.h"
 #include "adventureland.h"
@@ -29,36 +28,15 @@ void AdventurelandDarkness(void)
 
 void AdventurelandAction(int p)
 {
-    int image = 0;
-    switch (p) {
-    case 1:
-        /* BOOM */
-        image = 36;
-        break;
-    case 2:
-        /* Genie */
-        image = 34;
-        break;
-    case 3:
-        /* Dragon */
-        image = 33;
-        break;
-    case 4:
-        /* White Ox */
-        image = 35;
-        break;
-    default:
+    static const int closeups[] = {
+        36, /* 1: BOOM */
+        34, /* 2: Genie */
+        33, /* 3: Dragon */
+        35, /* 4: White Ox */
+    };
+    if (p < 1 || p > (int)(sizeof closeups / sizeof closeups[0])) {
         fprintf(stderr, "Adventureland: Unsupported action parameter %d!\n", p);
         return;
     }
-    /* The original shows nothing, and does not wait for a key, when
-       pictures are switched off. */
-    if (!GraphicsEnabled() && !closeups_without_graphics)
-        return;
-    DrawImage(image);
-    Output("\n");
-    Output(sys[HIT_ENTER]);
-    showing_closeup = 1;
-    HitEnter();
-    return;
+    ShowCloseupWith(closeups[p - 1], CLOSEUP_NEWLINE_BEFORE | CLOSEUP_ONLY_WITH_GRAPHICS);
 }

@@ -14,6 +14,7 @@
 
 #include <ctype.h>
 
+#include "closeups.h"
 #include "decompress_text.h"
 #include "sagagraphics.h"
 #include "game_specific.h"
@@ -23,7 +24,6 @@
 #include "scott.h"
 #include "detect_game.h"
 #include "uk_loader.h"
-#include "scott_meta.h"
 #include "scott_display.h"
 
 /* Sub-image table for the 63 procedurally assembled forest locations
@@ -87,10 +87,7 @@ void SherwoodAction(int p)
         break;
     case 1:
         /* Herne the Hunter close-up, then place him at the waterfall cave */
-        DrawImage(0);
-        Display(Bottom, "\n%s\n", sys[HIT_ENTER]);
-        showing_closeup = 1;
-        HitEnter();
+        ShowCloseupWith(0, CLOSEUP_NEWLINE_BEFORE | CLOSEUP_NEWLINE_AFTER);
         Items[ITEM_HERNE].Location = ROOM_HERNES_CAVE;
         Look();
         break;

@@ -75,49 +75,22 @@ void HulkLook(void)
 
 void DrawHulkImage(int p)
 {
-    int image = 0;
-    switch (p) {
-    case 85:
-        /* Hulk lifts dome */
-        image = 34;
-        break;
-    case 86:
-        /* Gas turns Hulk into Banner */
-        image = 35;
-        break;
-    case 83:
-        /* Chair breaks */
-        image = 36;
-        break;
-    case 84:
-        /* Banner becomes Hulk */
-        image = 37;
-        break;
-    case 87:
-        /* Victory: Chief Examiner and gems */
-        image = 38;
-        break;
-    case 88:
-        /* Hulk thinks about Nightmare */
-        image = 39;
-        break;
-    case 89:
-        /* Hulk digs */
-        image = 40;
-        break;
-    case 82:
-        /* Banner looks into mirror */
-        image = 41;
-        break;
-    case 81:
-        /* Hulk looks into mirror */
-        image = 42;
-        break;
-    default:
+    enum { FIRST_OPCODE = 81 };
+    static const int closeups[] = {
+        42, /* 81: Hulk looks into mirror */
+        41, /* 82: Banner looks into mirror */
+        36, /* 83: Chair breaks */
+        37, /* 84: Banner becomes Hulk */
+        34, /* 85: Hulk lifts dome */
+        35, /* 86: Gas turns Hulk into Banner */
+        38, /* 87: Victory: Chief Examiner and gems */
+        39, /* 88: Hulk thinks about Nightmare */
+        40, /* 89: Hulk digs */
+    };
+    int index = p - FIRST_OPCODE;
+    if (index < 0 || index >= (int)(sizeof closeups / sizeof closeups[0])) {
         fprintf(stderr, "Unhandled image number %d!\n", p);
-        break;
+        return;
     }
-
-    if (image != 0)
-        ShowCloseup(image);
+    ShowCloseup(closeups[index]);
 }

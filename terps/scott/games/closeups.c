@@ -19,14 +19,33 @@
 #include "scott_display.h"
 #include "closeups.h"
 
-/* Draw a close-up image and wait for a key press. The room image is
-   redrawn after that. */
+/* Prompt for a key press under a close-up that has been drawn. The room
+   image is redrawn after that. */
+void WaitAfterCloseup(int how)
+{
+    showing_closeup = 1;
+    if (how & CLOSEUP_NEWLINE_BEFORE)
+        Output("\n");
+    Output(sys[HIT_ENTER]);
+    if (how & CLOSEUP_NEWLINE_AFTER)
+        Output("\n");
+    HitEnter();
+    if (how & CLOSEUP_THEN_LOOK)
+        Look();
+}
+
+/* Draw a close-up image and wait for a key press */
+void ShowCloseupWith(int image, int how)
+{
+    if ((how & CLOSEUP_ONLY_WITH_GRAPHICS) && !GraphicsEnabled() && !closeups_without_graphics)
+        return;
+    DrawImage(image);
+    WaitAfterCloseup(how);
+}
+
 void ShowCloseup(int image)
 {
-    DrawImage(image);
-    showing_closeup = 1;
-    Output(sys[HIT_ENTER]);
-    HitEnter();
+    ShowCloseupWith(image, 0);
 }
 
 void ShowUSCloseup(int image, int offset) {

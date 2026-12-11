@@ -12,6 +12,7 @@
  *  The animations and special opcodes of Secret Mission.
  */
 
+#include "closeups.h"
 #include "sagagraphics.h"
 #include "game_specific.h"
 #include "scott.h"
@@ -111,9 +112,7 @@ void SecretAction(int p)
         } else if (IsPresent(ITEM_VISITOR_ID) && !IsPresent(ITEM_MAINTENANCE_ID) && !IsPresent(ITEM_SABOTEUR_ID)) {
             DrawImage(28); /* "Visitor" label */
         }
-        showing_closeup = 1;
-        Output(sys[HIT_ENTER]);
-        HitEnter();
+        WaitAfterCloseup(0);
         break;
     case 3: /* Screen rolls down */
     case 4:
