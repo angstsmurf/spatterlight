@@ -25,9 +25,6 @@
 #include <ctype.h>
 #include <setjmp.h>
 
-/* Allocate the AGT reader's global storage here, exactly as agt2agx.c and
-   exec.c do, so this can be linked without exec.o / the interpreter core. */
-#define global
 #include "agility.h"
 
 #include "agtifid.h"

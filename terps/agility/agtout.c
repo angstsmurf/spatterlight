@@ -17,19 +17,18 @@
 /*  printf calls by  fprintf calls. */ 
 
 #include <ctype.h>
-#define global
 #include "agility.h"
 
-/* These are for the sake of the disassembler */
+/* disassemble.c shows the current noun, object and actor, which belong
+   to the interpreter (interp.h, globals_interp.c); agtout has none. */
 integer dobj=0, iobj=0, actor=0;
 
 
-
 rbool printmsg, printdict, sortflag;
-global rbool dbg_msgrange; /* Print the range of messages for
+static rbool dbg_msgrange; /* Print the range of messages for
 			     RandomMessage (only checked if
 			     dbg_nomsg isn't set) */
-global rbool quick_rndmsg; /* Don't give RandomMessage special treatment. */
+static rbool quick_rndmsg; /* Don't give RandomMessage special treatment. */
 
 static long msgcnt(int game_ver,int game_aver)
 {

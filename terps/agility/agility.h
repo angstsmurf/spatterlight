@@ -46,16 +46,7 @@
 /* Platform-specific configuration info */
 #include "config.h"
 
-/* ------------------------------------------------------------------- */
-/* This is a preprocessor trick to ensure that space is only allocated
-   for global variables once.  'global' should only be defined in one
-   source file; for all of the other modules, it will be converted to
-   extern by the following lines */ 
-/* ------------------------------------------------------------------- */
-#ifndef global    /* Don't touch this */
-#define global extern
-#define global_defined_agtread
-#endif
+/* The variables below are defined in globals.c */
 
 
 /* ------------------------------------------------------------------- */
@@ -485,22 +476,22 @@ typedef file_context_rec *fc_type;
 /* ------------------------------------------------------------------- */
 /* Flags used internally by the interpreter and reading routines */
 
-global uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
-global int ERR_LEVEL;
+extern uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
+extern int ERR_LEVEL;
 
-global rbool agx_file;  /* Are we reading an AGX file? */
+extern rbool agx_file;  /* Are we reading an AGX file? */
 extern rbool dutch_agt; /* Dutch-translated runtime (see dutch.h);
 			   defined in agtread.c, which detects it */
-global rbool have_opt;      /* Do we have an OPT file? */
-global rbool skip_descr; /* Causes read_filerec() to skip over description
+extern rbool have_opt;      /* Do we have an OPT file? */
+extern rbool skip_descr; /* Causes read_filerec() to skip over description
 			   pointers without actually reading them in.
 			   Used to support RESTORE for multi-part games
 			   such as Klaustrophobia */
-global rbool no_auxsyn; /* Prevents building of auxsyn and preplist 
+extern rbool no_auxsyn; /* Prevents building of auxsyn and preplist 
 		  synonym lists; used by agt2agx. */
 
 
-global rbool BATCH_MODE, make_test;
+extern rbool BATCH_MODE, make_test;
 /* These indicates we are in testing mode: 
      -- The random number generator should be set to a standard state.
      -- Automatically send output to <gamename>.scr
@@ -513,27 +504,27 @@ global rbool BATCH_MODE, make_test;
 /* ------------------------------------------------------------------- */
 /* Flags reflecting game version and configuration */
 
-global rbool have_meta; /* Do we have any metacommands? */
-global rbool debug_mode, freeze_mode, milltime_mode, bold_mode;
-global uchar score_mode, statusmode;  /* score_mode: see print_score() */
+extern rbool have_meta; /* Do we have any metacommands? */
+extern rbool debug_mode, freeze_mode, milltime_mode, bold_mode;
+extern uchar score_mode, statusmode;  /* score_mode: see print_score() */
 /* statusmode: what the right of the status line shows.  These are the
    Master's Edition codes; agtread.c translates the 1.8x ones. */
 enum { STATUS_SCORE_MOVES=0, STATUS_SCORE_TIME=1, STATUS_MOVES=2,
        STATUS_TIME=3,
        STATUS_NONE=4,  /* 'Trinity style': room name only */
        STATUS_SCORE=5 };
-global rbool intro_first;
-global rbool box_title;
-global rbool mars_fix;
-global rbool fix_ascii_flag;  /* Translate IBM characters? 
+extern rbool intro_first;
+extern rbool box_title;
+extern rbool mars_fix;
+extern rbool fix_ascii_flag;  /* Translate IBM characters? 
 			       Defaults to fix_ascii #define'd above */
-global rbool dbg_nomsg;  /* Causes printing of <msg> arguments by
+extern rbool dbg_nomsg;  /* Causes printing of <msg> arguments by
 			   debug disassembler to be supressed */
 
-global rbool irun_mode;  /* If true, all messages will be in 1st person */
-global rbool verboseflag;
+extern rbool irun_mode;  /* If true, all messages will be in 1st person */
+extern rbool verboseflag;
 
-global int font_status; /* 0=unknown; 1=force fixed font,
+extern int font_status; /* 0=unknown; 1=force fixed font,
 			   2=allow proportional font. */
 
 
@@ -558,39 +549,39 @@ extern rbool MASTERS_OR;
 /* ------------------------------------------------------------------- */
 /*  Variables containing limits and counts of objects  */
 
-global integer FLAG_NUM, CNT_NUM, VAR_NUM;  /* (255, 50, 50) */
-global integer MAX_USTR;  /* Maximum number of user strings (25)  */
-global integer MAX_SUB;   /* Number of subroutines (AGT_SUBROUTINES) */
-global integer DVERB;     /* Number of real dummy_verbs (AGT_DUMMY_VERBS,
+extern integer FLAG_NUM, CNT_NUM, VAR_NUM;  /* (255, 50, 50) */
+extern integer MAX_USTR;  /* Maximum number of user strings (25)  */
+extern integer MAX_SUB;   /* Number of subroutines (AGT_SUBROUTINES) */
+extern integer DVERB;     /* Number of real dummy_verbs (AGT_DUMMY_VERBS,
 			     more in Dutch games) */
-global integer NUM_ERR;  /* For ME is 185 */
+extern integer NUM_ERR;  /* For ME is 185 */
 
 /* Number of objflags and objprops for each type of object */
 /*  The flag counts are for groups of 8 flags. */
-global integer num_rflags, num_nflags, num_cflags; 
-global integer num_rprops, num_nprops, num_cprops;
-global integer oprop_cnt, oflag_cnt; /* Size of flag and property tables */
+extern integer num_rflags, num_nflags, num_cflags; 
+extern integer num_rprops, num_nprops, num_cprops;
+extern integer oprop_cnt, oflag_cnt; /* Size of flag and property tables */
 
-global integer maxroom, maxnoun, maxcreat;
-global long MaxQuestion;
-global integer first_room, first_noun, first_creat, last_obj;
-global long last_message, last_cmd;
-global long numglobal; /* Number of global nouns */
-global long maxpict, maxpix, maxfont, maxsong;
-global long num_prep; /* Number of user-defined prepositions */
-global int num_auxcomb;
-global int num_comb;
+extern integer maxroom, maxnoun, maxcreat;
+extern long MaxQuestion;
+extern integer first_room, first_noun, first_creat, last_obj;
+extern long last_message, last_cmd;
+extern long numglobal; /* Number of global nouns */
+extern long maxpict, maxpix, maxfont, maxsong;
+extern long num_prep; /* Number of user-defined prepositions */
+extern int num_auxcomb;
+extern int num_comb;
 
-global integer exitmsg_base; /* Number added to messages used as 
+extern integer exitmsg_base; /* Number added to messages used as 
 			 "illegal direction" messages */
 
 
 /* ------------------------------------------------------------------- */
 /*   Miscellaneous other variables read in from the game file */
 
-global integer start_room, treas_room, resurrect_room, max_lives;
-global long max_score;
-global integer start_time, delta_time;
+extern integer start_room, treas_room, resurrect_room, max_lives;
+extern long max_score;
+extern integer start_time, delta_time;
 
 /* ver contains the size of the game, aver indicates its version */
 /*  See the #define's below for details */
@@ -611,71 +602,71 @@ typedef struct {
   const char *text;
 } title_credit_t;
 #define MAX_TITLE_CREDITS 8
-global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
+extern int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
 extern title_anim_t title_anim;  /* Set by read_ttl(); defined in auxfile.c */
 extern int title_tail;  /* Set by read_ttl(); defined in auxfile.c */
 extern title_credit_t title_credit[MAX_TITLE_CREDITS];  /* The same */
 extern int title_credits;
-global long game_sig; /* 2-byte quantity used to identify game files */
+extern long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */
-global int vm_size;  /* Size of verb menu */ 
+extern int vm_size;  /* Size of verb menu */ 
 
-global int min_ver;  /* Lowest version of AGiliTy this will run on. */
+extern int min_ver;  /* Lowest version of AGiliTy this will run on. */
 
 /* ------------------------------------------------------------------- */
 /*  Miscellaneous Game Data Structures */
 
 /* All of the following are allocated dynamically */
-global room_rec *room; /* [MAX_ROOM]; */
-global creat_rec *creature; /* [MAX_CREAT]; */
-global noun_rec *noun; /* [MAX_NOUN]; */
-global cmd_rec *command;
+extern room_rec *room; /* [MAX_ROOM]; */
+extern creat_rec *creature; /* [MAX_CREAT]; */
+extern noun_rec *noun; /* [MAX_NOUN]; */
+extern cmd_rec *command;
 
-global unsigned char *objflag; 
-global long *objprop;
+extern unsigned char *objflag; 
+extern long *objprop;
 
 /* Next we have tables linking abstract flag/property values to
    the indices with the objflag/objprop arrays. */
-global attrdef_rec *attrtable; 
-global propdef_rec *proptable;
-global vardef_rec *vartable; /* For itemized variables */
-global flagdef_rec *flagtable;
+extern attrdef_rec *attrtable; 
+extern propdef_rec *proptable;
+extern vardef_rec *vartable; /* For itemized variables */
+extern flagdef_rec *flagtable;
 
 /* Output strings associated with various property values. */
 /*    See propdef_rec */
-global char **propstr;
-global long propstr_size;
+extern char **propstr;
+extern long propstr_size;
 
-global tline *userstr; /*[MAX_USTR];*/
-global word *sub_name;  /* [MAX_SUB] Dictionary id's of all subroutines */
+extern tline *userstr; /*[MAX_USTR];*/
+extern word *sub_name;  /* [MAX_SUB] Dictionary id's of all subroutines */
 
 /* Verb information */
-global verbentry_rec *verbinfo; /* Verb information */
-global short *verbptr,*verbend; /* [TOTAL_VERB] */
-global slist *synlist;  /* [MAX_VERBS+1];*/
-global slist *comblist; /* Global combination list */
-global word *old_agt_verb; /* List of non-canonical verb synonyms in the
+extern verbentry_rec *verbinfo; /* Verb information */
+extern short *verbptr,*verbend; /* [TOTAL_VERB] */
+extern slist *synlist;  /* [MAX_VERBS+1];*/
+extern slist *comblist; /* Global combination list */
+extern word *old_agt_verb; /* List of non-canonical verb synonyms in the
 			      original AGT; these are not allowed to be
 			      expanded as dummy verbs. */
 
 
-global slist *userprep; /* Array of user-defined prepositions */
+extern slist *userprep; /* Array of user-defined prepositions */
 
-global word flag_noun[MAX_FLAG_NOUN],*globalnoun;
-global word pix_name[MAX_PIX];
-global filename *pictlist,*pixlist,*fontlist,*songlist;
+extern word flag_noun[MAX_FLAG_NOUN],*globalnoun;
+extern word pix_name[MAX_PIX];
+extern filename *pictlist,*pixlist,*fontlist,*songlist;
 
-global uchar opt_data[14];  /* Contents of OPT file. For the format of this
+extern uchar opt_data[14];  /* Contents of OPT file. For the format of this
 			       block, see the comments to read_opt() in
 			       agtread.c */
 
 /* These are built by reinit_dict */
 
-global slist *auxsyn; /* [TOTAL_VERB]  Built-in synonym list */
-global slist *preplist;  /* [TOTAL_VERB] */
-global uchar *verbflag;  /* [TOTAL_VERB]  Verb flags; see below */
-global slist *auxcomb; /* Built-in combination lists (for multi-word
+extern slist *auxsyn; /* [TOTAL_VERB]  Built-in synonym list */
+extern slist *preplist;  /* [TOTAL_VERB] */
+extern uchar *verbflag;  /* [TOTAL_VERB]  Verb flags; see below */
+extern slist *auxcomb; /* Built-in combination lists (for multi-word
 			  verbs) */
 
 
@@ -683,62 +674,62 @@ global slist *auxcomb; /* Built-in combination lists (for multi-word
 /*  Description Pointers   */
 
 
-global descr_ptr intro_ptr;
-global descr_ptr title_ptr, ins_ptr; /* Only defined if agx_file is true */
-global descr_ptr *err_ptr; /* [NUM_ERR];*/
+extern descr_ptr intro_ptr;
+extern descr_ptr title_ptr, ins_ptr; /* Only defined if agx_file is true */
+extern descr_ptr *err_ptr; /* [NUM_ERR];*/
 
-global descr_ptr *msg_ptr; /* [MAX_MSG];*/
-global descr_ptr *help_ptr, *room_ptr, *special_ptr; /*[ROOM] */
-global descr_ptr *noun_ptr, *text_ptr, *turn_ptr, /* [NOUN] */
+extern descr_ptr *msg_ptr; /* [MAX_MSG];*/
+extern descr_ptr *help_ptr, *room_ptr, *special_ptr; /*[ROOM] */
+extern descr_ptr *noun_ptr, *text_ptr, *turn_ptr, /* [NOUN] */
             *push_ptr, *pull_ptr, *play_ptr;
-global descr_ptr *talk_ptr, *ask_ptr, *creat_ptr; /* [CREAT] */
+extern descr_ptr *talk_ptr, *ask_ptr, *creat_ptr; /* [CREAT] */
 
-global descr_ptr *quest_ptr, *ans_ptr; /* [MAX_QUEST] */
-global tline *question, *answer; /* [MAX_QUEST] */
+extern descr_ptr *quest_ptr, *ans_ptr; /* [MAX_QUEST] */
+extern tline *question, *answer; /* [MAX_QUEST] */
 
 
 /* ------------------------------------------------------------------------ */
 /* Dynamically allocated data blocks (which are pointed to from elsewhere)  */
 
-global char **dict;  /* dict[n] points to the nth dictionary word */
-global long dp;  /* Dictionary pointer: number of words in dict */
+extern char **dict;  /* dict[n] points to the nth dictionary word */
+extern long dp;  /* Dictionary pointer: number of words in dict */
 
 #define DICT_INIT 12*1024 /* Starting size of dictstr */
 #define DICT_GRAN 1024  /* Granularity of dictstr size requests 
 			   must be at least 4. */
-global char *dictstr;  /* Pointer to memory block containing dict words */
-global long dictstrptr, dictstrsize;
+extern char *dictstr;  /* Pointer to memory block containing dict words */
+extern long dictstrptr, dictstrsize;
    /* dictstrptr points to the first unused byte in dictstr.
       dictstrsize points to the end of the space currently allocated for
          dictstr.
    */
 
-global char *static_str; /*Static string space */
-global long ss_end; /* Pointer to end of used space in above */
-global long ss_size; /* Current size of static string space */
+extern char *static_str; /*Static string space */
+extern long ss_end; /* Pointer to end of used space in above */
+extern long ss_size; /* Current size of static string space */
 
-global word *syntbl;  /* Synonym list space */
-global slist synptr; /* Points to end of used space */
-global long syntbl_size; /* Long so we can catch overflows */
+extern word *syntbl;  /* Synonym list space */
+extern slist synptr; /* Points to end of used space */
+extern long syntbl_size; /* Long so we can catch overflows */
 
-global long descr_maxmem;
-global char *mem_descr; /* Copy of descriptor in memory */
+extern long descr_maxmem;
+extern char *mem_descr; /* Copy of descriptor in memory */
 
 
 /* ------------------------------------------------------------------------ */
 /*  Data structures used internally by agtread.c   */
 
 /*The following are all set to NULL after agtread finishes. */
-global long *cmd_ptr; /* ME only;Points to cmd start locs in gamefile.*/
-global long *room_name,*noun_sdesc,*noun_pos,*creat_sdesc;
-global long *t_pictlist, *t_pixlist, *t_songlist, *t_fontlist;
+extern long *cmd_ptr; /* ME only;Points to cmd start locs in gamefile.*/
+extern long *room_name,*noun_sdesc,*noun_pos,*creat_sdesc;
+extern long *t_pictlist, *t_pixlist, *t_songlist, *t_fontlist;
 
 /* These are only used by agtout (to allow the AGT reading routines to 
    pass back the count of nouns inside the given object) */
-global integer *room_inside, *noun_inside, *creat_inside;
+extern integer *room_inside, *noun_inside, *creat_inside;
    
 /* This is used to translate ASCII codes */
-global uchar fixchar[256];
+extern uchar fixchar[256];
 
 
 
@@ -992,7 +983,7 @@ extern const opdef cond_def[], act_def[], end_def[], illegal_def;
 extern const prop_struct proplist[NUM_PROP];
 extern const prop_struct attrlist[NUM_ATTR];
 
-global words *verblist; /* List of prexisting words, intialized by init_dict */
+extern words *verblist; /* List of prexisting words, intialized by init_dict */
 extern const fix_array FIX_LIST[];
 extern const char *exitname[NUM_DIRS+1];
 extern const char *verstr[], *averstr[];
@@ -1071,9 +1062,9 @@ void build_fixchar(void);
 /*   tracing and by agtout to produce the metacommand output).         */
 /* ------------------------------------------------------------------- */
 
-global rbool *dbgflagptr;
-global long *dbgvarptr;
-global short  *dbgcntptr;
+extern rbool *dbgflagptr;
+extern long *dbgvarptr;
+extern short  *dbgcntptr;
 
 void dbgprintf(const char *fmt,...);
 void debugout(const char *s);
@@ -1106,7 +1097,7 @@ void print_tos(void); /* Called by the disassembler; in either TOKEN.C
 /*   and buffered file I/O.					       */
 /* ------------------------------------------------------------------- */
 
-global uchar trans_ascii[256];  /* Table to translate ascii values read
+extern uchar trans_ascii[256];  /* Table to translate ascii values read
 				   in from file */
 
 void build_trans_ascii(void); /* Set up the above table. */
@@ -1120,8 +1111,8 @@ void rprintf(const char *fmt, ...); /* General output routine, mainly used
 /* Memory management variables and routines */
 
 extern rbool rm_trap; /* Trap memory allocation failures? */
-global rbool rm_acct; /* Turn on rmem accounting, to locate memory leaks */
-global long rfree_cnt, ralloc_cnt; /* # of allocs/frees since acct turned on */
+extern rbool rm_acct; /* Turn on rmem accounting, to locate memory leaks */
+extern long rfree_cnt, ralloc_cnt; /* # of allocs/frees since acct turned on */
 void *rmalloc(long size);
 void r_free(void *p);
 #define rfree(p) (r_free(p),p=NULL) /* Traps errors & catch memory leaks */
@@ -1236,9 +1227,5 @@ char *read_whole_file(FILE *f, long max, long *len); /* rmalloc'd or NULL */
 char *game_folder_read(fc_type fc, const char *file, long *len);
 
 
-#ifdef global_defined_agtread
-#undef global
-#undef global_defined_agtread
-#endif
 
 

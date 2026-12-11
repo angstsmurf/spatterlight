@@ -7,10 +7,7 @@
 /*       AGT Interpreter                                           */
 
 
-#ifndef global    /* Don't touch this */
-#define global extern
-#define global_defined_exec
-#endif
+/* The variables below are defined in globals_interp.c */
 
 
 
@@ -36,30 +33,30 @@ extern parse_rec *save_lnoun;
 
 /* The following determines if we are doing disambiguation
    or actually executing a verb */
-global uchar do_disambig;  /* 0= execution
+extern uchar do_disambig;  /* 0= execution
 		       	      1= disambiguating noun
 		              2= disambiguating object */
 
 
 /* Flags used during turn execution */
-global rbool beforecmd;     /* Only used by 1.8x games */
-global rbool supress_debug; /* Causes debugging info to _not_ be printed
+extern rbool beforecmd;     /* Only used by 1.8x games */
+extern rbool supress_debug; /* Causes debugging info to _not_ be printed
 			      even if debugging is on; used by disambiguator
 			      and to supress ANY commands */
-global rbool was_metaverb; /* Was the verb that just executed a metaverb? */
+extern rbool was_metaverb; /* Was the verb that just executed a metaverb? */
           /* Metaverbs are commands that should not take game time 
 	     to execute: SAVE, RESTORE, RESTART, QUIT, SCRIPT, UNSCRIPT,
 	     NOTIFY, SCORE, etc. */
-global integer oldloc;  /* Save old location for NO_BLOCK_HOSTILE purposes */
+extern integer oldloc;  /* Save old location for NO_BLOCK_HOSTILE purposes */
 
 /* This is a hack to pass the subroutine number from exec_token
    back to scan_metacommand when a DoSubroutine is done */
-global integer subcall_arg; 
+extern integer subcall_arg; 
 
 /* This fixes a bug in the original AGT spec, causing "actor, verb ..."
    commands to misfire if there is more than one creature of the same
    name. */
-global integer *creat_fix;
+extern integer *creat_fix;
 
 
 /* --------------------------------------------------------------------	*/
@@ -265,10 +262,5 @@ int it_contents(integer obj);
 rbool it_lockable(integer obj,word noun);
 rbool it_locked(integer obj, word noun);
 
-
-#ifdef global_defined_exec
-#undef global
-#undef global_defined_exec
-#endif
 
 

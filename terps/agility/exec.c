@@ -9,8 +9,6 @@
    routines run at the end of the turn, and various other functions
    needed by runverb.c and token.c. */
 
-#define global
-
 #include <assert.h>
 #include <ctype.h>
 #include <stdio.h>

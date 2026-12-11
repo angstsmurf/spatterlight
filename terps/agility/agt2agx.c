@@ -8,7 +8,6 @@
 
 #include <ctype.h>
 
-#define global
 #include "agility.h"
 
 

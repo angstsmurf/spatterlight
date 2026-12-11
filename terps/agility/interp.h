@@ -11,10 +11,7 @@
    For the rest of the data structures, see agility.h and
     gamedata.c */
 
-#ifndef global
-#define uagt_defined_global
-#define global extern
-#endif
+/* The variables below are defined in globals_interp.c */
 
 /* --------------------------------------------------------------------	*/
 /* The following are debugging and diagnostic flags. 		       	*/
@@ -23,29 +20,29 @@
 /* interpreter 								*/
 /* --------------------------------------------------------------------	*/
 
-global rbool stable_random;
+extern rbool stable_random;
       /* --Force random numbers to be repeatable. */
 
 
-global rbool debug_parse; /* Prints out long parse diagnostic information
+extern rbool debug_parse; /* Prints out long parse diagnostic information
 		     after the sentence has been parse but before
 		     disambiguation */
-global rbool DEBUG_EXEC_VERB; /* This prints out a line indicating each command
+extern rbool DEBUG_EXEC_VERB; /* This prints out a line indicating each command
 			 that exec_verb() is asked to run */
-global rbool DEBUG_DISAMBIG; /* Print out dismabiguation debugging info */
-global rbool DEBUG_SMSG;    /* Print out STANDARD message info */
+extern rbool DEBUG_DISAMBIG; /* Print out dismabiguation debugging info */
+extern rbool DEBUG_SMSG;    /* Print out STANDARD message info */
 
 #define DEBUG_AGT_CMD flag[0]  /* This sends metacommand execution information
 			to either the screen or debugfile, depending on 
 			whether DEBUG_OUT is true or false. */
 
-global rbool debug_disambig, debug_any; 
+extern rbool debug_disambig, debug_any; 
 	/* These determine if metacommands are traced during disambiguation 
 	 or during the scanning of ANY commands */
 
-global rbool DEBUG_OUT; /* True if debugging output is redirected somewhere
+extern rbool DEBUG_OUT; /* True if debugging output is redirected somewhere
 			other than the screen */
-global FILE *debugfile; /* Where debugging output should be sent */
+extern FILE *debugfile; /* Where debugging output should be sent */
 
 
 /* --------------------------------------------------------------------	*/
@@ -58,7 +55,7 @@ global FILE *debugfile; /* Where debugging output should be sent */
 /* The following are defined (and described) in agil.c */
 extern rbool PURE_INPUT, PURE_TONE;
 
-global rbool PURE_DOT; /* Treats period as a letter-character and not
+extern rbool PURE_DOT; /* Treats period as a letter-character and not
 		      as punctuation. This should be set automatically
 		      during initialization based on whether any words
 		      in the dictionary have dots. */
@@ -84,13 +81,13 @@ global rbool PURE_DOT; /* Treats period as a letter-character and not
 /*  Variables and Flags related to Metaverbs 				*/
 /* --------------------------------------------------------------------	*/
 
-global rbool notify_flag, listexit_flag, menu_mode;
+extern rbool notify_flag, listexit_flag, menu_mode;
 
-global rbool cmd_saveable; /* set indicates that this command can be repeated
+extern rbool cmd_saveable; /* set indicates that this command can be repeated
 		     with AGAIN. */
-global rbool can_undo;  /* Can we UNDO the last turn? */
+extern rbool can_undo;  /* Can we UNDO the last turn? */
 
-global uchar *restart_state, *undo_state; /* Store old game states for 
+extern uchar *restart_state, *undo_state; /* Store old game states for 
 				     RESTART and UNDO */
 /* What the main loop has been asked to do once the current command is
    over.  Anything but PENDING_NONE also cuts the command short. */
@@ -101,29 +98,29 @@ typedef enum {
   PENDING_NEWGAME,   /* agt_newgame(): run another game (Klaustrophobia) */
   PENDING_QUIT       /* agt_quit() */
 } pending_action;
-global pending_action pending;
+extern pending_action pending;
 
-global rbool do_look;  /* True if we should print a room description */
-global rbool do_autoverb; /* True if we should run the autoexec verb 
+extern rbool do_look;  /* True if we should print a room description */
+extern rbool do_autoverb; /* True if we should run the autoexec verb 
 			  for the current room */
 
 /* The following are used for scripting and logging */
-global rbool script_on;
-global genfile scriptfile;
-global signed char logflag; /* LOG_WRITING and LOG_REPLAYING bits */
+extern rbool script_on;
+extern genfile scriptfile;
+extern signed char logflag; /* LOG_WRITING and LOG_REPLAYING bits */
 enum { LOG_WRITING=1, LOG_REPLAYING=2 };
-global int logdelay; /* -1=wait for keypress, >=0 is numerical delay */
-global genfile log_in, log_out;
+extern int logdelay; /* -1=wait for keypress, >=0 is numerical delay */
+extern genfile log_in, log_out;
 
-global rbool fast_replay; /* If true, don't print MORE prompts. */
+extern rbool fast_replay; /* If true, don't print MORE prompts. */
 
-global rbool sound_on; /* Manipulated by music_cmd; can be used by interface 
+extern rbool sound_on; /* Manipulated by music_cmd; can be used by interface 
 			 to determine if a tone should be made */
 
-global integer *pictable; /* Used to decode picture numbers */
-global fc_type hold_fc; /* Needed to print instructions on demand */
+extern integer *pictable; /* Used to decode picture numbers */
+extern fc_type hold_fc; /* Needed to print instructions on demand */
 
-global unsigned short compass_rose; /* Used to pass compass info to
+extern unsigned short compass_rose; /* Used to pass compass info to
 					the os layer */
 
 
@@ -131,51 +128,51 @@ global unsigned short compass_rose; /* Used to pass compass info to
 /*  Game State					 			*/  
 /* --------------------------------------------------------------------	*/
 
-global rbool quitflag, deadflag, winflag, endflag;
-global rbool first_visit_flag, newlife_flag, room_firstdesc;
+extern rbool quitflag, deadflag, winflag, endflag;
+extern rbool first_visit_flag, newlife_flag, room_firstdesc;
 
-global rbool start_of_turn; /* True if running the command on the first
+extern rbool start_of_turn; /* True if running the command on the first
 			      noun in the list */
-global rbool end_of_turn;  /* True if running command on last noun in 
+extern rbool end_of_turn;  /* True if running command on last noun in 
 			      the list. */
 
-global rbool actor_in_scope; /* Used to determine if the actor was in 
+extern rbool actor_in_scope; /* Used to determine if the actor was in 
 			       scope when the command was originally
 			       given */
 
-global integer loc;   /* Player's location */
-global integer player_contents, player_worn; /* Worn and carried objects*/
+extern integer loc;   /* Player's location */
+extern integer player_contents, player_worn; /* Worn and carried objects*/
 
-global long totwt, totsize; /* Size and wt player is carrying around */
+extern long totwt, totsize; /* Size and wt player is carrying around */
 
-global integer curr_lives; /* Number of lives left. */
+extern integer curr_lives; /* Number of lives left. */
 
-global long tscore, old_score; /* Total score */
-global long objscore;  /* Portion of tscore that comes from the POINTS
+extern long tscore, old_score; /* Total score */
+extern long objscore;  /* Portion of tscore that comes from the POINTS
 			field of nouns and creatures. */
 
-global integer turncnt;  /* Number of turns that have passed */
-global integer curr_time;   /* The time in the game; in the format
+extern integer turncnt;  /* Number of turns that have passed */
+extern integer curr_time;   /* The time in the game; in the format
 			   1243==12:43 */
 
-global rbool *flag; /* AGT Flags */
-global short *agt_counter; /* AGT counters */
-global long *agt_var; /* AGT variables */
+extern rbool *flag; /* AGT Flags */
+extern short *agt_counter; /* AGT counters */
+extern long *agt_var; /* AGT variables */
 
-global long agt_number; /* The number entered by the player */
-global rbool agt_answer; /* Did the player get the answer to the last question
+extern long agt_number; /* The number entered by the player */
+extern rbool agt_answer; /* Did the player get the answer to the last question
 		    right? */
 
-global tline l_stat, r_stat;  /* Left and right parts of status line */
+extern tline l_stat, r_stat;  /* Left and right parts of status line */
                 /* If r_stat is the empty string, l_stat should be 
 		   centered to create a Trinity-like status line */
 
-global rbool nomatch_aware;  /* Does the game use the nomatch extension
+extern rbool nomatch_aware;  /* Does the game use the nomatch extension
 			       to the metacommand format? 
 			       (which allow <none> and ANY to be 
 			       distingused) */
 
-global rbool smart_look;  /* If true, then LOOK <object> will be converted
+extern rbool smart_look;  /* If true, then LOOK <object> will be converted
 			    to EXAMINE. This is set automatically in agil.c,
 			    based on whether the game file uses 
 			    LOOK <object> in any of the metacommands; if it
@@ -188,8 +185,8 @@ global rbool smart_look;  /* If true, then LOOK <object> will be converted
 #define MENU_WIDTH 50
 typedef char menuentry[MENU_WIDTH];
 
-global int  vm_width; /* Width of widest element */
-global menuentry *verbmenu;
+extern int  vm_width; /* Width of widest element */
+extern menuentry *verbmenu;
 
 
 
@@ -216,15 +213,15 @@ typedef struct {
 /*   Unfortunately, they're used in too many different places for this 
      to be practical */
 
-global int vb;
-global integer actor, dobj, iobj;
-global parse_rec *actor_rec, *dobj_rec, *iobj_rec;
-global word prep;
-global parse_rec *curr_creat_rec;
+extern int vb;
+extern integer actor, dobj, iobj;
+extern parse_rec *actor_rec, *dobj_rec, *iobj_rec;
+extern word prep;
+extern parse_rec *curr_creat_rec;
                 /* Creature currently behaving in a hostile way:
 		   used to fill in $c_name$ messages */
 
-global int disambig_score; /* Used to rank objects during disambiguation */
+extern int disambig_score; /* Used to rank objects during disambiguation */
 
 #define DISAMBIG_SUCC 1000   /* Score given to an object that triggers a
 				built-in verb or an action token */
@@ -236,12 +233,12 @@ global int disambig_score; /* Used to rank objects during disambiguation */
 
 #define MAXINPUT 200   /* Max number of words input */
 
-global word input[MAXINPUT];  /* 200 words of input should be enough */
-global words in_text[MAXINPUT];
+extern word input[MAXINPUT];  /* 200 words of input should be enough */
+extern words in_text[MAXINPUT];
         /* The corrospoinding strings, for error reporting purposes */
 
-global short ip,ep;  /* input pointer and error pointer */
-global short ap,vp,np,pp,op; /* Points to first word in actor, verb, noun, 
+extern short ip,ep;  /* input pointer and error pointer */
+extern short ap,vp,np,pp,op; /* Points to first word in actor, verb, noun, 
 			and object resp. */
 
 
@@ -260,8 +257,8 @@ typedef enum{wthe,wmy,wa,wan,wthen,wp,wsc,wand,wc,wits,wall,wundo,wlook,wg,
 	       wtoward, wtowards, wbetween, waround, wupon, wthru,
 	       wby, wover, wup, wdown, 
 	       wabout} wtype;
-global word ext_code[wabout+1];  /* Codes for the above */
-global short last_he, last_she, last_it, last_they;
+extern word ext_code[wabout+1];  /* Codes for the above */
+extern short last_he, last_she, last_it, last_they;
      /* Used for pronoun support */
 
 
@@ -433,9 +430,9 @@ void restart_game(void);
 /* --------------------------------------------------------------------	*/
 /* In OS_<whatever>.C 							*/
 /* --------------------------------------------------------------------	*/
-global volatile int screen_width, status_width;
-global int screen_height;
-global volatile int curr_x;  
+extern volatile int screen_width, status_width;
+extern int screen_height;
+extern volatile int curr_x;  
 
 void init_interface(int argc,char *argv[]);
 void start_interface(fc_type fc);
@@ -520,14 +517,14 @@ int musiccmd(int cmd,int song); /* an agt_music_cmd */
 /* In INTERFACE.C 							*/
 /* --------------------------------------------------------------------	*/
 /* init_interface() (in os_?????.c) is responsible for initializing these */
-global rbool par_fill_on, center_on;
+extern rbool par_fill_on, center_on;
 extern rbool list_line; /* (object.c) The line being written is one entry of an object
 			   list; the front end may keep its line break.
 			   print_obj() (object.c) sets it; the front end
 			   reads and clears it as it ends the line
 			   (agt_newline, os_glk_buffer.c), so it covers
 			   one line only. */
-global rbool textbold;  /* Is the text currently bold? */
+extern rbool textbold;  /* Is the text currently bold? */
 
 void wait_return(void);
 void agt_waitkey(void);
@@ -580,10 +577,6 @@ void set_default_options(void); /* Mandatory first call */
 
 #define tdoor(x) ((x)==-ext_code[wdoor])
 
-#ifdef uagt_defined_global
-#undef global
-#undef uagt_define_global
-#endif
 
 
 
