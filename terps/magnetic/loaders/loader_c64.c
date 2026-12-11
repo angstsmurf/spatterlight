@@ -359,14 +359,12 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	if (ok && !ldr_starts_with_lea(packed.p))
 	{
 		type32 end = be16(packed.p);
+		struct ldr_zero_runs zeros = {0};
 
 		if (end > packed.len)
 			ok = 0;
 		for (i = 2; ok && i < end; i++)
-			if (packed.p[i])
-				ldr_buf_add(mag, packed.p + i, 1);
-			else if (++i < end)
-				ldr_buf_add_zeros(mag, packed.p[i]);
+			ldr_zero_runs_add(&zeros, mag, packed.p[i]);
 		ldr_buf_add_zeros(mag, (SECTOR - (mag->len - MS_MAG_HEADER_SIZE) % SECTOR) % SECTOR);
 	}
 	else if (ok)

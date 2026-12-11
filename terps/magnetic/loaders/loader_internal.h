@@ -160,6 +160,16 @@ int ldr_tree_symbol(struct ldr_bit_reader *r, const struct ldr_tree *t);
    Returns 0 if a symbol is missing. */
 int ldr_tree_triple(struct ldr_bit_reader *r, const struct ldr_tree *t, type8 mask, type8 out[3]);
 
+/* Zero runs, packed as a zero followed by the number of zeros it stands
+   for. The count is at least 1 in every known release; a count of 0
+   gives no zeros, and a zero at the end of the stream is dropped. */
+struct ldr_zero_runs
+{
+	int after_zero;
+};
+
+void ldr_zero_runs_add(struct ldr_zero_runs *z, struct ldr_buf *out, type8 byte);
+
 /* Unpacks a packed game file: a table size, the table, a big-endian
    count of byte triplets, then a bit stream of six-bit symbols. A symbol
    is found by following the tree in the table from node 0, taking the

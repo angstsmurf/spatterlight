@@ -433,7 +433,8 @@ static int add_section(const struct apple_set *s, const struct section *sec, typ
 	type32 start = out->len, at = ((type32)sec->track * SECTORS + (type32)sec->sector) * SECTOR;
 	type32 packed_left = 0, i;
 	const type8 *disk = s->disk[sec->disk];
-	type8 block[SECTOR], last = 0xFF;
+	struct ldr_zero_runs zeros = {0};
+	type8 block[SECTOR];
 	int packed = sec->packed, first = 1;
 
 	if (!sec->length)
@@ -460,14 +461,10 @@ static int add_section(const struct apple_set *s, const struct section *sec, typ
 		first = 0;
 		for (; i < SECTOR; i++)
 		{
-			if (packed && last == 0)
-			{
-				if (block[i] > 1)
-					ldr_buf_add_zeros(out, block[i] - 1u);
-			}
+			if (packed)
+				ldr_zero_runs_add(&zeros, out, block[i]);
 			else
 				ldr_buf_add(out, block + i, 1);
-			last = block[i];
 			if (packed && --packed_left == 0)
 			{
 				packed = 0;

@@ -410,6 +410,21 @@ int ldr_tree_triple(struct ldr_bit_reader *r, const struct ldr_tree *t, type8 ma
 	return 1;
 }
 
+/* Zero runs */
+
+void ldr_zero_runs_add(struct ldr_zero_runs *z, struct ldr_buf *out, type8 byte)
+{
+	if (z->after_zero)
+	{
+		ldr_buf_add_zeros(out, byte);
+		z->after_zero = 0;
+	}
+	else if (byte)
+		ldr_buf_add(out, &byte, 1);
+	else
+		z->after_zero = 1;
+}
+
 /* Packed game files */
 
 int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)

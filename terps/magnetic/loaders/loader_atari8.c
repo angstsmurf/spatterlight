@@ -428,6 +428,7 @@ static int add_code(const struct atari_set *s, struct ldr_buf *mag, type32 *undo
 {
 	const struct atari_game *g = s->game;
 	struct ldr_buf raw = LDR_BUF_INIT;
+	struct ldr_zero_runs zeros = {0};
 	type32 left = 0, number = 0, length, i, start = mag->len;
 	const type8 *p = at(s, g->code1, &left);
 	int ok;
@@ -447,15 +448,7 @@ static int add_code(const struct atari_set *s, struct ldr_buf *mag, type32 *undo
 			raw.len = length;
 	}
 	for (i = 2; ok && i < raw.len; i++)
-	{
-		if (raw.p[i - 1] == 0)
-		{
-			if (raw.p[i] > 1)
-				ldr_buf_add_zeros(mag, raw.p[i] - 1u);
-		}
-		else
-			ldr_buf_add(mag, raw.p + i, 1);
-	}
+		ldr_zero_runs_add(&zeros, mag, raw.p[i]);
 	ldr_buf_free(&raw);
 	*undo_size = mag->len - start;
 	if (!ok || *undo_size >= 0x10000)
