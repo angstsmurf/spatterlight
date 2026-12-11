@@ -507,6 +507,25 @@ static void capture_pop(const Capture *saved)
     cap = *saved;
 }
 
+/* Open the status grid above mainwin if it isn't open. With no rows it is
+ * only there to measure the grid font (describe_end). Given rows, it is
+ * set to that height even if it is already open (status_bar), and it
+ * keeps them: a description doesn't take the line away. */
+static void status_grid(glui32 rows)
+{
+    winid_t parent;
+
+    if (!statuswin)
+    {
+	if (mainwin)
+	    statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
+					rows, wintype_TextGrid, 0);
+    }
+    else if (rows && (parent = glk_window_get_parent(statuswin)))
+	glk_window_set_arrangement(parent, winmethod_Above | winmethod_Fixed,
+				   rows, statuswin);
+}
+
 /* The location's description, captured between describe_begin() and
  * describe_end(), is printed in the buffer when the game describes the
  * location, as the screen shows it: one with graphics characters, or one
@@ -519,9 +538,7 @@ void describe_end(void)
     capture_stop();
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
-    if (!statuswin && mainwin)
-	statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
-				    0, wintype_TextGrid, 0);
+    status_grid(0);
     if (!mainwin)
 	return;
     glk_set_window(mainwin);
@@ -562,12 +579,7 @@ void status_bar(void (*print)(void), int col)
     capture_stop();
     op_column_restore(was);
 
-    if (!statuswin && mainwin)
-	statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
-				    1, wintype_TextGrid, 0);
-    else if (statuswin && glk_window_get_parent(statuswin))
-	glk_window_set_arrangement(glk_window_get_parent(statuswin),
-				   winmethod_Above | winmethod_Fixed, 1, statuswin);
+    status_grid(1);
     if (statuswin)
     {
 	sb_putc(&cap.text, '\0');
