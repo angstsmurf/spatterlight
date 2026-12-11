@@ -353,72 +353,8 @@ gms_icon_png (const type8 *bits, glui32 width, glui32 height,
 }
 
 
-#if defined (SPATTERLIGHT)
-
+/* Spatterlight's temporary file of icons; see gms_resource_append(). */
 static char gms_icon_path[1024];
-
-/*
- * gms_icon_register()
- *
- * Add a PNG to the temporary file, and return its Glk image, or 0.
- */
-static glui32
-gms_icon_register (const type8 *png, glui32 length)
-{
-  long start;
-  FILE *stream;
-  int written;
-
-  if (!gms_icon_path[0])
-    {
-      const char *folder;
-      int descriptor;
-
-      /* glkimp's session folder, which goes when the interpreter exits */
-      gettempdir ();
-      folder = tempdir;
-      if (!folder[0])
-        folder = getenv ("TMPDIR");
-      if (!folder || !folder[0])
-        folder = "/tmp";
-      snprintf (gms_icon_path, sizeof (gms_icon_path),
-                "%s%smagneticiconsXXXXXX.png", folder,
-                folder[strlen (folder) - 1] == '/' ? "" : "/");
-      descriptor = mkstemps (gms_icon_path, 4);
-      if (descriptor < 0)
-        {
-          gms_icon_path[0] = '\0';
-          return 0;
-        }
-      close (descriptor);
-    }
-
-  stream = fopen (gms_icon_path, "ab");
-  if (!stream)
-    return 0;
-  fseek (stream, 0, SEEK_END);
-  start = ftell (stream);
-  written = start >= 0 && fwrite (png, 1, length, stream) == length;
-  if (fclose (stream) != 0 || !written)
-    return 0;
-  return gli_add_resource_from_path (giblorb_ID_Pict, gms_icon_path,
-                                     (glui32) start, length);
-}
-
-#else
-
-/*
- * gms_icon_register()
- *
- * Give a PNG to Gargoyle, and return its Glk image, or 0.
- */
-static glui32
-gms_icon_register (const type8 *png, glui32 length)
-{
-  return garglk_add_resource_from_memory (giblorb_ID_Pict, png, length);
-}
-
-#endif
 
 
 /*
@@ -473,7 +409,10 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
 
           if (png)
             {
-              image = gms_icon_register (png, length);
+              image = gms_resource_append (giblorb_ID_Pict, gms_icon_path,
+                                           sizeof (gms_icon_path),
+                                           "magneticiconsXXXXXX.png",
+                                           png, length, NULL, 0);
               free (png);
             }
         }

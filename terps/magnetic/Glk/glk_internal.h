@@ -210,6 +210,13 @@ gms_title_music_stop (void);
 #endif
 
 /* glk_files.c */
+#if defined (GMS_MUSIC)
+glui32
+gms_resource_append (glui32 usage, char *path, size_t path_size,
+                     const char *pattern,
+                     const type8 *head, glui32 head_length,
+                     const type8 *rest, glui32 rest_length);
+#endif
 strid_t
 gms_open_prompted_stream (glui32 usage, glui32 mode);
 char *

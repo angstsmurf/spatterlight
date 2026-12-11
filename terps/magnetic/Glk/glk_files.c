@@ -166,9 +166,139 @@ ms_load_file (const char *name, type8 * ptr, type16 size)
 }
 
 
+#if defined (GMS_MUSIC)
+
+/*
+ * gms_resource_append()
+ *
+ * Make a Glk resource (a picture or a sound, by usage) of a file in memory,
+ * given as its head and the rest, and return it, or 0.  Spatterlight takes
+ * resources from files, so there the two go to the end of the temporary
+ * file at path, which is made, from pattern, the first time; nothing is
+ * copied, as a title tune runs to megabytes.  Gargoyle takes the file from
+ * memory, in one piece.
+ */
+#if defined (SPATTERLIGHT)
+
+glui32
+gms_resource_append (glui32 usage, char *path, size_t path_size,
+                     const char *pattern,
+                     const type8 *head, glui32 head_length,
+                     const type8 *rest, glui32 rest_length)
+{
+  long start;
+  int written;
+  FILE *stream;
+
+  if (!path[0])
+    {
+      const char *folder;
+      int descriptor;
+
+      /* glkimp's session folder, which goes when the interpreter exits */
+      gettempdir ();
+      folder = tempdir;
+      if (!folder[0])
+        folder = getenv ("TMPDIR");
+      if (!folder || !folder[0])
+        folder = "/tmp";
+      snprintf (path, path_size, "%s%s%s", folder,
+                folder[strlen (folder) - 1] == '/' ? "" : "/", pattern);
+      descriptor = mkstemps (path, 4);
+      if (descriptor < 0)
+        {
+          path[0] = '\0';
+          return 0;
+        }
+      close (descriptor);
+    }
+
+  stream = fopen (path, "ab");
+  if (!stream)
+    return 0;
+  fseek (stream, 0, SEEK_END);
+  start = ftell (stream);
+  written = start >= 0
+            && fwrite (head, 1, head_length, stream) == head_length
+            && (rest_length == 0
+                || fwrite (rest, 1, rest_length, stream) == rest_length);
+  if (fclose (stream) != 0 || !written)
+    return 0;
+  return gli_add_resource_from_path (usage, path, (glui32) start,
+                                     head_length + rest_length);
+}
+
+#else
+
+glui32
+gms_resource_append (glui32 usage, char *path, size_t path_size,
+                     const char *pattern,
+                     const type8 *head, glui32 head_length,
+                     const type8 *rest, glui32 rest_length)
+{
+  type8 *data;
+  glui32 resource;
+
+  (void) path;
+  (void) path_size;
+  (void) pattern;
+  if (rest_length == 0)
+    return garglk_add_resource_from_memory (usage, head, head_length);
+
+  data = malloc (head_length + rest_length);
+  if (!data)
+    return 0;
+  memcpy (data, head, head_length);
+  memcpy (data + head_length, rest, rest_length);
+  resource = garglk_add_resource_from_memory (usage, data,
+                                              head_length + rest_length);
+  free (data);
+  return resource;
+}
+
+#endif
+
+#endif
+
+
 /*---------------------------------------------------------------------*/
 /*  Glk port game file names                                           */
 /*---------------------------------------------------------------------*/
+
+/*
+ * gms_find_sibling()
+ *
+ * Return the path of base with the extension ext (".XXX", in capitals)
+ * added, or with it in lower case if there is none with it in capitals,
+ * or NULL if there is neither.  The caller frees it.
+ */
+static char *
+gms_find_sibling (const char *base, const char *ext)
+{
+  size_t length = strlen (base), ext_length = strlen (ext), index;
+  char *path = gms_malloc (length + ext_length + 1);
+  int lower;
+
+  memcpy (path, base, length);
+  for (lower = 0; lower < 2; lower++)
+    {
+      FILE *stream;
+
+      for (index = 0; index <= ext_length; index++)
+        path[length + index] = lower ? (char) tolower ((unsigned char) ext[index])
+                                     : ext[index];
+      stream = fopen (path, "rb");
+      if (stream)
+        {
+          fclose (stream);
+          return path;
+        }
+    }
+
+  free (path);
+  return NULL;
+}
+
 
 /*
  * gms_establish_filenames()
@@ -188,8 +318,7 @@ ms_load_file (const char *name, type8 * ptr, type16 size)
 void
 gms_establish_filenames (char *name, char **text, char **graphics, char **hints)
 {
-  char *base, *text_file, *graphics_file, *hints_file;
-  FILE *stream;
+  char *base;
   assert (name && text && graphics && hints);
 
   /* Take a destroyable copy of the input filename. */
@@ -205,93 +334,13 @@ gms_establish_filenames (char *name, char **text, char **graphics, char **hints)
         base[strlen (base) - strlen (".XXX")] = '\0';
     }
 
-  /* Allocate space for the return text file. */
-  text_file = gms_malloc (strlen (base) + strlen (".MAG") + 1);
-
-  /* Form a candidate text file, by adding a .MAG extension. */
-  memcpy (text_file, base, strlen (base) + 1);
-  strncat (text_file, ".MAG", 4);
-  stream = fopen (text_file, "rb");
-  if (!stream)
-    {
-      /* Retry, using a .mag extension instead. */
-      memcpy (text_file, base, strlen (base) + 1);
-      strncat (text_file, ".mag", 4);
-      stream = fopen (text_file, "rb");
-      if (!stream)
-        {
-          /*
-           * No access to a usable game text file.  Return immediately,
-           * without looking for any associated graphics or hints files.
-           */
-          *text = NULL;
-          *graphics = NULL;
-          *hints = NULL;
-
-          free (text_file);
-          free (base);
-          return;
-        }
-    }
-  if (stream)
-    fclose (stream);
-
-  /* Now allocate space for the return graphics file. */
-  graphics_file = gms_malloc (strlen (base) + strlen (".GFX") + 1);
-
-  /* As above, form a candidate graphics file, using a .GFX extension. */
-  memcpy (graphics_file, base, strlen (base) + 1);
-  strncat (graphics_file, ".GFX", 4);
-  stream = fopen (graphics_file, "rb");
-  if (!stream)
-    {
-      /* Retry, using a .gfx extension instead. */
-      memcpy (graphics_file, base, strlen (base) + 1);
-      strncat (graphics_file, ".gfx", 4);
-      stream = fopen (graphics_file, "rb");
-      if (!stream)
-        {
-          /*
-           * No access to any graphics file.  In this case, free memory and
-           * reset graphics file to NULL.
-           */
-          free (graphics_file);
-          graphics_file = NULL;
-        }
-    }
-  if (stream)
-    fclose (stream);
-
-  /* Now allocate space for the return hints file. */
-  hints_file = gms_malloc (strlen (base) + strlen (".HNT") + 1);
-
-  /* As above, form a candidate hints file, using a .HNT extension. */
-  memcpy (hints_file, base, strlen (base) + 1);
-  strncat (hints_file, ".HNT", 4);
-  stream = fopen (hints_file, "rb");
-  if (!stream)
-    {
-      /* Retry, using a .hnt extension instead. */
-      memcpy (hints_file, base, strlen (base) + 1);
-      strncat (hints_file, ".hnt", 4);
-      stream = fopen (hints_file, "rb");
-      if (!stream)
-        {
-          /*
-           * No access to any hints file.  In this case, free memory and
-           * reset hints file to NULL.
-           */
-          free (hints_file);
-          hints_file = NULL;
-        }
-    }
-  if (stream)
-    fclose (stream);
-
-  /* Return the text file, and graphics and hints, which may be NULL. */
-  *text = text_file;
-  *graphics = graphics_file;
-  *hints = hints_file;
+  /*
+   * Without a usable game text file, don't look for the graphics or hints
+   * files; either of those may be missing.
+   */
+  *text = gms_find_sibling (base, ".MAG");
+  *graphics = *text ? gms_find_sibling (base, ".GFX") : NULL;
+  *hints = *text ? gms_find_sibling (base, ".HNT") : NULL;
 
   free (base);
 }
@@ -306,29 +355,16 @@ gms_establish_filenames (char *name, char **text, char **graphics, char **hints)
 char *
 gms_sound_filename (const char *text_file)
 {
-  static const char *const EXTENSIONS[] = { ".SND", ".snd", NULL };
   size_t length = strlen (text_file);
-  char *sound_file;
-  int index;
+  char *base, *sound_file;
 
   if (length < 4 || text_file[length - 4] != '.')
     return NULL;
 
-  sound_file = gms_malloc (length + 1);
-  for (index = 0; EXTENSIONS[index]; index++)
-    {
-      FILE *stream;
-
-      memcpy (sound_file, text_file, length + 1);
-      memcpy (sound_file + length - 4, EXTENSIONS[index], 4);
-      stream = fopen (sound_file, "rb");
-      if (stream)
-        {
-          fclose (stream);
-          return sound_file;
-        }
-    }
-
-  free (sound_file);
-  return NULL;
+  base = gms_malloc (length - 3);
+  memcpy (base, text_file, length - 4);
+  base[length - 4] = '\0';
+  sound_file = gms_find_sibling (base, ".SND");
+  free (base);
+  return sound_file;
 }

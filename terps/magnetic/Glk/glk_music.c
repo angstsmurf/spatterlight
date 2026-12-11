@@ -17,90 +17,6 @@
 #include "gi_blorb.h"
 
 /*
- * gms_sound_register()
- *
- * Make a Glk sound of a MIDI or WAV file in memory, given as its head and
- * the rest, and return it, or 0.  Spatterlight plays sounds from files, so
- * there the two go to the end of the temporary file at path, which is
- * made, from the pattern, the first time; nothing is copied, as a title
- * tune runs to megabytes.  Gargoyle takes the file from memory, in one
- * piece.
- */
-#if defined (SPATTERLIGHT)
-
-static glui32
-gms_sound_register (char *path, size_t path_size, const char *pattern,
-                    const type8 *head, glui32 head_length,
-                    const type8 *rest, glui32 rest_length)
-{
-  long start;
-  int written;
-  FILE *stream;
-
-  if (!path[0])
-    {
-      const char *folder;
-      int descriptor;
-
-      /* glkimp's session folder, which goes when the interpreter exits */
-      gettempdir ();
-      folder = tempdir;
-      if (!folder[0])
-        folder = getenv ("TMPDIR");
-      if (!folder || !folder[0])
-        folder = "/tmp";
-      snprintf (path, path_size, "%s%s%s", folder,
-                folder[strlen (folder) - 1] == '/' ? "" : "/", pattern);
-      descriptor = mkstemps (path, 4);
-      if (descriptor < 0)
-        {
-          path[0] = '\0';
-          return 0;
-        }
-      close (descriptor);
-    }
-
-  stream = fopen (path, "ab");
-  if (!stream)
-    return 0;
-  fseek (stream, 0, SEEK_END);
-  start = ftell (stream);
-  written = start >= 0
-            && fwrite (head, 1, head_length, stream) == head_length
-            && fwrite (rest, 1, rest_length, stream) == rest_length;
-  if (fclose (stream) != 0 || !written)
-    return 0;
-  return gli_add_resource_from_path (giblorb_ID_Snd, path, (glui32) start,
-                                     head_length + rest_length);
-}
-
-#else
-
-static glui32
-gms_sound_register (char *path, size_t path_size, const char *pattern,
-                    const type8 *head, glui32 head_length,
-                    const type8 *rest, glui32 rest_length)
-{
-  type8 *data = malloc (head_length + rest_length);
-  glui32 sound;
-
-  (void) path;
-  (void) path_size;
-  (void) pattern;
-  if (!data)
-    return 0;
-  memcpy (data, head, head_length);
-  memcpy (data + head_length, rest, rest_length);
-  sound = garglk_add_resource_from_memory (giblorb_ID_Snd, data,
-                                           head_length + rest_length);
-  free (data);
-  return sound;
-}
-
-#endif
-
-
-/*
  * Wonderland has six tunes.  Each is a MIDI file, made into a Glk sound
  * the first time the game asks for it.
  *
@@ -155,9 +71,10 @@ gms_music_make (const type8 *midi_data, type32 length, type16 tempo)
       put_be32 (head + 18, track);
     }
 
-  return gms_sound_register (gms_music_path, sizeof (gms_music_path),
-                             "magneticmusicXXXXXX.mid", head, HEADER + extra,
-                             midi_data + HEADER, length - HEADER);
+  return gms_resource_append (giblorb_ID_Snd,
+                              gms_music_path, sizeof (gms_music_path),
+                              "magneticmusicXXXXXX.mid", head, HEADER + extra,
+                              midi_data + HEADER, length - HEADER);
 }
 
 
@@ -234,10 +151,10 @@ gms_title_music_part (const type8 *wav, type32 from, type32 to)
       header[4 + index] = (type8) (riff >> (8 * index));
       header[40 + index] = (type8) (length >> (8 * index));
     }
-  return gms_sound_register (gms_title_music_path,
-                             sizeof (gms_title_music_path),
-                             "magnetictitleXXXXXX.wav", header,
-                             sizeof (header), wav + from, length);
+  return gms_resource_append (giblorb_ID_Snd, gms_title_music_path,
+                              sizeof (gms_title_music_path),
+                              "magnetictitleXXXXXX.wav", header,
+                              sizeof (header), wav + from, length);
 }
 
 
