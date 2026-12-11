@@ -232,22 +232,18 @@ gagt_title_part (int row, int column)
 static void
 gagt_title_colour (int part)
 {
-#ifdef GARGLK
   switch (part)
     {
     case GAGT_TITLE_BOX:
-      garglk_set_zcolors (gagt_title.box_fg, gagt_title.box_bg);
+      gagt_host_title_colour (gagt_title.box_fg, gagt_title.box_bg);
       break;
     case GAGT_TITLE_SHADOW:
-      garglk_set_zcolors (GAGT_TITLE_SHADOW_COLOUR, zcolor_Default);
+      gagt_host_title_colour (GAGT_TITLE_SHADOW_COLOUR, zcolor_Default);
       break;
     default:
-      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+      gagt_host_title_colour (zcolor_Default, zcolor_Default);
       break;
     }
-#else
-  (void) part;
-#endif
 }
 
 /*

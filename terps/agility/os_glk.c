@@ -370,6 +370,20 @@ gagt_parse_option (const char *option)
 }
 
 
+/* The game file's name, without its folder, for the window title. */
+static void
+gagt_set_story_name (const char *gamefile)
+{
+  const char *s;
+
+  s = strrchr (gamefile, '/');
+  if (!s)
+    s = strrchr (gamefile, '\\');
+  if (s)
+    gagt_host_set_story_name (s + 1);
+}
+
+
 /*
  * gagt_startup_code()
  * gagt_main()
@@ -428,13 +442,7 @@ gagt_startup_code (int argc, char *argv[])
     {
       gagt_gamefile = argv[argv_index];
       gagt_game_message = NULL;
-#ifdef GARGLK
-      char *s;
-      s = strrchr(gagt_gamefile, '\\');
-      if (s) garglk_set_story_name(s+1);
-      s = strrchr(gagt_gamefile, '/');
-      if (s) garglk_set_story_name(s+1);
-#endif /* GARGLK */
+      gagt_set_story_name (gagt_gamefile);
     }
   else
     {
@@ -731,13 +739,9 @@ glkunix_startup_code (glkunix_startup_t * data)
   assert (!gagt_startup_called);
   gagt_startup_called = TRUE;
 
-#ifdef GARGLK
-  garglk_set_program_name("Agility 1.1.2");
-  garglk_set_program_info(
-                  "AGiliTy 1.1.2 by Robert Masenten\n"
-                  "Glk port by Simon Baldwin\n"
-  );
-#endif /* GARGLK */
+  gagt_host_set_program ("Agility 1.1.2",
+                         "AGiliTy 1.1.2 by Robert Masenten\n"
+                         "Glk port by Simon Baldwin\n");
 
   return gagt_startup_code (data->argc, data->argv);
 }

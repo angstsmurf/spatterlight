@@ -73,9 +73,6 @@ extern void garglk_set_program_name (const char *name);
 extern void garglk_set_program_info (const char *info);
 extern void garglk_set_story_name (const char *name);
 extern void garglk_set_zcolors (glui32 fg, glui32 bg);
-#ifndef zcolor_Default
-#define zcolor_Default ((glui32) 0xffffffff)
-#endif
 
 extern glui32 gli_determinism;  /* testing mode: dice and clock repeat */
 extern int gli_sa_delays;       /* the "delays" option: pauses are on */
@@ -101,6 +98,25 @@ extern void gettempdir(void);
 # define gli_determinism 0
 # define gli_sa_delays 1
 # define win_beep_freq(frequency, millisecs) ((void) (frequency), (void) (millisecs))
+#endif
+
+/*
+ * What only a Gargoyle-style library offers (Spatterlight defines GARGLK
+ * too): the window title's program and story names, and z-machine colours
+ * for the boxed title.  Elsewhere these do nothing.
+ */
+#ifndef zcolor_Default
+#define zcolor_Default ((glui32) 0xffffffff)
+#endif
+#ifdef GARGLK
+# define gagt_host_set_program(name, info) \
+    (garglk_set_program_name (name), garglk_set_program_info (info))
+# define gagt_host_set_story_name(name) garglk_set_story_name (name)
+# define gagt_host_title_colour(fg, bg) garglk_set_zcolors (fg, bg)
+#else
+# define gagt_host_set_program(name, info) ((void) (name), (void) (info))
+# define gagt_host_set_story_name(name) ((void) (name))
+# define gagt_host_title_colour(fg, bg) ((void) (fg), (void) (bg))
 #endif
 
 /*
