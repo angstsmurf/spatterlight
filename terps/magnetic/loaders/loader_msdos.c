@@ -369,126 +369,122 @@ static const type8 ega_levels[4] = { 0, 2, 5, 7 };
      is a stipple whatever its value; n + k repeats the last one k times.
 
    Each stipple is XORed with the one two rows above it. */
-static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
+struct pic_stream
 {
 	struct ldr_bit_reader r;
 	struct ldr_tree tree;
-	type32 stipples = 0, state = 0, count = 0;
-	type32 width = 0, height = 0, done = 0, total = 0, ring_pos = 0;
-	type8 left[128], right[128], *ring = 0, last = 0;
+};
 
-	memset(pic, 0, sizeof(*pic));
-	if (len < 4 || data[0] + 3u > len)
+/* The next symbol into *sym. Returns 0 at the end of the data. */
+static int next_symbol(struct pic_stream *st, type32 *sym)
+{
+	int symbol = ldr_tree_symbol(&st->r, &st->tree);
+
+	if (symbol < 0)
 		return 0;
-	tree.nodes = data + 1;
-	tree.size = data[0];
-	tree.flags = 0;
-	ldr_bits_at(&r, data + tree.size + 3, data + len);
-	memset(left, 0, sizeof(left));
-	memset(right, 0, sizeof(right));
+	*sym = (type32)symbol;
+	return 1;
+}
 
-	while (state < 7 || done < total)
+/* The two symbols of a 12-bit size into *size. */
+static int read_size(struct pic_stream *st, type32 *size)
+{
+	type32 high, low;
+
+	if (!next_symbol(st, &high) || !next_symbol(st, &low))
+		return 0;
+	*size = (high & 0x3F) << 6 | (low & 0x3F);
+	return 1;
+}
+
+/* n symbols of four-bit pixels into to. */
+static int read_pixels(struct pic_stream *st, type8 *to, type32 n)
+{
+	type32 i, sym;
+
+	for (i = 0; i < n; i++)
 	{
-		int symbol = ldr_tree_symbol(&r, &tree);
-		type32 sym, repeat = 0;
+		if (!next_symbol(st, &sym))
+			return 0;
+		to[i] = (type8)(sym & 15);
+	}
+	return 1;
+}
 
-		if (symbol < 0)
-			break;
-		sym = (type32)symbol;
+/* The picture itself, into pic->pixels, as far as the data goes. */
+static int read_stipples(struct pic_stream *st, type32 stipples, type32 width,
+	const type8 *left, const type8 *right, struct ldr_picture *pic)
+{
+	type32 total = width * pic->height, done = 0, ring_pos = 0, sym, repeat;
+	type8 *ring = calloc(width, 2), last = 0, x;
 
-		switch (state)
+	if (!ring)
+		return 0;
+	while (done < total && next_symbol(st, &sym))
+	{
+		if (sym < stipples)
 		{
-		case 0:
-			if (sym != 0x77)
-				return 0;
-			state = 1;
-			break;
-		case 1:
-			stipples = sym;
-			state = 2;
-			break;
-		case 2:
-			width = (width << 6) | (sym & 0x3F);
-			if (++count == 2)
-				state = 3;
-			break;
-		case 3:
-			height = (height << 6) | (sym & 0x3F);
-			if (++count == 4)
-			{
-				if (!width || !height || width * 2 > PIC_MAX_WIDTH || height > PIC_MAX_HEIGHT)
-					return 0;
-				total = width * height;
-				ring = calloc(width, 2);
-				pic->pixels = calloc(total, 2);
-				if (!ring || !pic->pixels)
-				{
-					free(ring);
-					free(pic->pixels);
-					pic->pixels = 0;
-					return 0;
-				}
-				count = 0;
-				state = 4;
-			}
-			break;
-		case 4:
-			pic->palette[count] = (type16)((ega_levels[(sym >> 4) & 3] << 8) |
-				(ega_levels[(sym >> 2) & 3] << 4) | ega_levels[sym & 3]);
-			if (++count == 16)
-			{
-				count = 0;
-				state = stipples ? 5 : 7;
-			}
-			break;
-		case 5:
-			left[count] = (type8)(sym & 15);
-			if (++count == stipples)
-			{
-				count = 0;
-				state = 6;
-			}
-			break;
-		case 6:
-			right[count] = (type8)(sym & 15);
-			if (++count == stipples)
-				state = 7;
-			break;
-		case 7:
-			if (sym < stipples)
-			{
-				last = (type8)sym;
-				repeat = 1;
-			}
-			else if (sym == stipples)
-				state = 8;
-			else
-				repeat = sym - stipples;
-			break;
-		case 8:
 			last = (type8)sym;
 			repeat = 1;
-			state = 7;
-			break;
 		}
+		else if (sym > stipples)
+			repeat = sym - stipples;
+		else if (next_symbol(st, &sym))
+		{
+			last = (type8)sym;
+			repeat = 1;
+		}
+		else
+			break;
 		for (; repeat && done < total; repeat--, done++)
 		{
-			type8 x = ring[ring_pos] ^= last;
-
+			x = ring[ring_pos] ^= last;
 			ring_pos = (ring_pos + 1) % (2 * width);
 			pic->pixels[2 * done] = left[x];
 			pic->pixels[2 * done + 1] = right[x];
 		}
 	}
 	free(ring);
-	if (state < 7)
+	return 1;
+}
+
+static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic)
+{
+	struct pic_stream st;
+	type32 sym, stipples, width, height, i;
+	type8 left[128], right[128];
+
+	memset(pic, 0, sizeof(*pic));
+	if (len < 4 || data[0] + 3u > len)
+		return 0;
+	st.tree.nodes = data + 1;
+	st.tree.size = data[0];
+	st.tree.flags = 0;
+	ldr_bits_at(&st.r, data + st.tree.size + 3, data + len);
+	memset(left, 0, sizeof(left));
+	memset(right, 0, sizeof(right));
+
+	if (!next_symbol(&st, &sym) || sym != 0x77 || !next_symbol(&st, &stipples) ||
+		!read_size(&st, &width) || !read_size(&st, &height) ||
+		!width || !height || width * 2 > PIC_MAX_WIDTH || height > PIC_MAX_HEIGHT)
+		return 0;
+	for (i = 0; i < 16; i++)
+	{
+		if (!next_symbol(&st, &sym))
+			return 0;
+		pic->palette[i] = (type16)((ega_levels[(sym >> 4) & 3] << 8) |
+			(ega_levels[(sym >> 2) & 3] << 4) | ega_levels[sym & 3]);
+	}
+	pic->height = height;
+	if (!read_pixels(&st, left, stipples) || !read_pixels(&st, right, stipples) ||
+		!(pic->pixels = calloc(width * height, 2)) ||
+		!read_stipples(&st, stipples, width, left, right, pic))
 	{
 		free(pic->pixels);
-		pic->pixels = 0;
+		memset(pic, 0, sizeof(*pic));
 		return 0;
 	}
 	pic->width = 2 * width;
-	pic->height = height;
 	return 1;
 }
 
