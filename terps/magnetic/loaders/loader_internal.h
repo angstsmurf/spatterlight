@@ -204,6 +204,26 @@ int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
 void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
 	const char *protection, type32 protection_at);
 
+/* The title and IFID of each game, for the loaders' tables. */
+#define LDR_PAWN "The Pawn", "MAGNETIC-1"
+#define LDR_GUILD "The Guild of Thieves", "MAGNETIC-2"
+#define LDR_JINXTER "Jinxter", "MAGNETIC-3"
+#define LDR_CORRUPTION "Corruption", "MAGNETIC-4"
+#define LDR_FISH "Fish!", "MAGNETIC-5"
+#define LDR_MYTH "Myth", "MAGNETIC-6"
+#define LDR_WONDERLAND "Wonderland", "MAGNETIC-7"
+
+/* Patterns for ldr_finish_mag() that the 8-bit and Archimedes releases
+   share: where undo snapshots are taken, and the question about a word of
+   the documentation with the offset of the two bytes to take out. The
+   LDR_PROTECTION ones are a pattern and an offset. */
+#define LDR_UNDO_PAWN "ffb2397cffff"
+#define LDR_UNDO_GUILD "a4003e??f3??303c0003"
+#define LDR_UNDO_JINXTER "2f??700010186710b06c"
+#define LDR_UNDO_CORRUPTION "62400c4100146308"
+#define LDR_PROTECTION_PAWN "0c40????6cf2a406aadf7fff", 6
+#define LDR_PROTECTION "a8e7fffe41ec????a406aadf7fff", 8
+
 /* A place in a program that is changed: count bytes at offset at, which
    must be old[] unless unchecked is set, become new[]. A count of 0 is no
    patch. */

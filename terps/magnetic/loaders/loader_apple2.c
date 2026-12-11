@@ -84,22 +84,22 @@ struct apple_game
 };
 
 static const struct apple_game apple_games[] = {
-	{ "The Pawn", "MAGNETIC-1", 0, 0x68, 1, 0,
+	{ LDR_PAWN, 0, 0x68, 1, 0,
 	  { 0x04, 0x0, 0, 0x10000, 1, 0 }, { 0, 0, 0, 0, 0, 0 }, 0,
 	  { 0x12, 0x0, 0, 0xC000, 0, 0 }, { 0x1E, 0x0, 0, 0xB00, 0, 0 }, { 0, 0, 0, 0, 0, 0 },
-	  "ffb2397cffff", "0c40????6cf2a406aadf7fff", 6 },
-	{ "The Guild of Thieves", "MAGNETIC-2", 1, 0x69, 1, 0,
+	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN },
+	{ LDR_GUILD, 1, 0x69, 1, 0,
 	  { 0x03, 0x9, 0, 0x10000, 1, 1 }, { 0, 0, 0, 0, 0, 0 }, 0,
 	  { 0x12, 0xB, 0, 0xF100, 0, 0 }, { 0x21, 0xC, 0, 0xE00, 0, 0 }, { 0, 0, 0, 0, 0, 0 },
-	  "a4003e??f3??303c0003", "a8e7fffe41ec????a406aadf7fff", 8 },
-	{ "Jinxter", "MAGNETIC-3", 2, 0x70, 2, 0,
+	  LDR_UNDO_GUILD, LDR_PROTECTION },
+	{ LDR_JINXTER, 2, 0x70, 2, 0,
 	  { 0x08, 0x2, 0, 0x3300, 1, 1 }, { 0x00, 0x0, 1, 0xCD00, 1, 0 }, 7,
 	  { 0x0C, 0xC, 1, 57344, 0, 0 }, { 0x1A, 0xC, 1, 24832, 0, 0 }, { 0x06, 0x0, 0, 8704, 1, 0 },
-	  "2f??700010186710b06c", "a8e7fffe41ec????a406aadf7fff", 8 },
-	{ "Corruption", "MAGNETIC-4", 3, 0x72, 2, 1,
+	  LDR_UNDO_JINXTER, LDR_PROTECTION },
+	{ LDR_CORRUPTION, 3, 0x72, 2, 1,
 	  { 0x04, 0x0, 0, 0x4200, 1, 0 }, { 0x00, 0x0, 1, 0xBE00, 1, 0 }, 2,
 	  { 0x0B, 0xE, 1, 57344, 0, 0 }, { 0x19, 0xE, 1, 37120, 0, 0 }, { 0x08, 0x2, 0, 7680, 1, 0 },
-	  "62400c4100146308", 0, 0 },
+	  LDR_UNDO_CORRUPTION, 0, 0 },
 };
 
 /* Disk images */

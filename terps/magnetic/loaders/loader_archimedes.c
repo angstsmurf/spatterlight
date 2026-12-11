@@ -81,18 +81,18 @@ struct arc_game
 };
 
 static const struct arc_game arc_games[] = {
-	{ "The Pawn", "MAGNETIC-1", "Pawn", 0, 0x3600,
-	  "ffb2397cffff", "0c40????6cf2a406aadf7fff", 6, { 0 } },
-	{ "The Guild of Thieves", "MAGNETIC-2", "GUILD", 1, 0x5000,
-	  "a4003e??f3??303c0003", "a8e7fffe41ec????a406aadf7fff", 8, { 0 } },
-	{ "Jinxter", "MAGNETIC-3", "Jinxter", 2, 0x2C00,
-	  "2f1e700010186710b06c", "a8e7fffe41ec????a406aadf7fff", 8,
+	{ LDR_PAWN, "Pawn", 0, 0x3600,
+	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, { 0 } },
+	{ LDR_GUILD, "GUILD", 1, 0x5000,
+	  LDR_UNDO_GUILD, LDR_PROTECTION, { 0 } },
+	{ LDR_JINXTER, "Jinxter", 2, 0x2C00,
+	  "2f1e700010186710b06c", LDR_PROTECTION,
 	  { 16, 21, 22, 11, 0, 6, 3, 15, 24, 7, 12, 13, 1, 28, 26, 17,
 	    23, 9, 4, 18, 25, 20, 10, 8, 19, 14, 2 } },
-	{ "Corruption", "MAGNETIC-4", "Corruption", 3, 0x2100,
-	  "62400c4100146308", 0, 0, { 0 } },
-	{ "Fish!", "MAGNETIC-5", "Fish!", 3, 0x2300,
-	  "6608f055225f225f", "a8e7fffe41ec????a406aadf7fff", 8, { 0 } },
+	{ LDR_CORRUPTION, "Corruption", 3, 0x2100,
+	  LDR_UNDO_CORRUPTION, 0, 0, { 0 } },
+	{ LDR_FISH, "Fish!", 3, 0x2300,
+	  "6608f055225f225f", LDR_PROTECTION, { 0 } },
 };
 
 /* The disk */

@@ -79,17 +79,17 @@ struct cpc_game
 };
 
 static const struct cpc_game cpc_games[] = {
-	{ "The Pawn", "MAGNETIC-1", "PAWN", 0,
-	  "ffb2397cffff", "0c40????6cf2a406aadf7fff", 6, 0 },
-	{ "The Guild of Thieves", "MAGNETIC-2", "GUILD", 1,
-	  "a4003e??f3??303c0003", "a8e7fffe41ec????a406aadf7fff", 8, 0 },
-	{ "Jinxter", "MAGNETIC-3", "JINX", 2,
-	  0, "a8e7fffe41ec????a406aadf7fff", 8,
+	{ LDR_PAWN, "PAWN", 0,
+	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, 0 },
+	{ LDR_GUILD, "GUILD", 1,
+	  LDR_UNDO_GUILD, LDR_PROTECTION, 0 },
+	{ LDR_JINXTER, "JINX", 2,
+	  0, LDR_PROTECTION,
 	  "a400????f7bff1fba62c" },
-	{ "Corruption", "MAGNETIC-4", "CORR", 3,
-	  "62400c4100146308", 0, 0, 0 },
-	{ "Fish!", "MAGNETIC-5", "FILE", 3,
-	  0, "a8e7fffe41ec????a406aadf7fff", 8,
+	{ LDR_CORRUPTION, "CORR", 3,
+	  LDR_UNDO_CORRUPTION, 0, 0, 0 },
+	{ LDR_FISH, "FILE", 3,
+	  0, LDR_PROTECTION,
 	  "294f????a400????f7bef1fba62c" },
 };
 

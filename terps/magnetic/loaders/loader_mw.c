@@ -245,13 +245,13 @@ const struct rsc_entry *mw_rset_find(const struct rset *r, const char *name, typ
 
 /* From XtractMW. */
 const struct mw_game mw_games[4] = {
-	{ "Wonderland", "MAGNETIC-7", "code", "text", "index", "wtab",
+	{ LDR_WONDERLAND, "code", "text", "index", "wtab",
 	  0x1523C, 0x13C2C, 0x103A, 0x2FA0, 0x10000, 0x3900, 0x75F2, 0x6778 },
-	{ "Corruption", "MAGNETIC-4", "ccode", "ctext", "cindex", "cwtab",
+	{ LDR_CORRUPTION, "ccode", "ctext", "cindex", "cwtab",
 	  0x12560, 0x161C3, 0xF4C, 0x1D88, 0x10000, 0x2500, 0x6624, 0 },
-	{ "The Guild of Thieves", "MAGNETIC-2", "gcode", "gtext", "gindex", "gwtab",
+	{ LDR_GUILD, "gcode", "gtext", "gindex", "gwtab",
 	  0x107F8, 0xF394, 0xDA0, 0x2070, 0xE000, 0x3400, 0x6528, 0 },
-	{ "Fish!", "MAGNETIC-5", "fcode", "ftext", "findex", "fwtab",
+	{ LDR_FISH, "fcode", "ftext", "findex", "fwtab",
 	  0x124C4, 0x14E17, 0xE48, 0x2098, 0x10000, 0x2A00, 0x583A, 0 },
 };
 
