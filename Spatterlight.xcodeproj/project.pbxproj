@@ -494,6 +494,8 @@
 		AC710000000000000000B11F /* os_glk_specials.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A020 /* os_glk_specials.c */; };
 		AC710000000000000000B116 /* os_glk_display.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A016 /* os_glk_display.c */; };
 		AC710000000000000000B117 /* os_glk_title.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A017 /* os_glk_title.c */; };
+		AC710000000000000000B120 /* os_glk_delay.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A021 /* os_glk_delay.c */; };
+		AC710000000000000000B121 /* os_glk_box.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A022 /* os_glk_box.c */; };
 		AC710000000000000000B118 /* os_glk_commands.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A018 /* os_glk_commands.c */; };
 		AC710000000000000000B119 /* os_glk_input.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A019 /* os_glk_input.c */; };
 		AC710000000000000000B11A /* os_glk_files.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01A /* os_glk_files.c */; };
@@ -2668,6 +2670,8 @@
 		AC710000000000000000A020 /* os_glk_specials.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_specials.c; sourceTree = "<group>"; };
 		AC710000000000000000A016 /* os_glk_display.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_display.c; sourceTree = "<group>"; };
 		AC710000000000000000A017 /* os_glk_title.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_title.c; sourceTree = "<group>"; };
+		AC710000000000000000A021 /* os_glk_delay.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_delay.c; sourceTree = "<group>"; };
+		AC710000000000000000A022 /* os_glk_box.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_box.c; sourceTree = "<group>"; };
 		AC710000000000000000A018 /* os_glk_commands.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_commands.c; sourceTree = "<group>"; };
 		AC710000000000000000A019 /* os_glk_input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_input.c; sourceTree = "<group>"; };
 		AC710000000000000000A01A /* os_glk_files.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_files.c; sourceTree = "<group>"; };
@@ -5323,6 +5327,8 @@
 				AC710000000000000000A020 /* os_glk_specials.c */,
 				AC710000000000000000A016 /* os_glk_display.c */,
 				AC710000000000000000A017 /* os_glk_title.c */,
+				AC710000000000000000A021 /* os_glk_delay.c */,
+				AC710000000000000000A022 /* os_glk_box.c */,
 				AC710000000000000000A018 /* os_glk_commands.c */,
 				AC710000000000000000A019 /* os_glk_input.c */,
 				AC710000000000000000A01A /* os_glk_files.c */,
@@ -9346,6 +9352,8 @@
 				AC710000000000000000B11F /* os_glk_specials.c in Sources */,
 				AC710000000000000000B116 /* os_glk_display.c in Sources */,
 				AC710000000000000000B117 /* os_glk_title.c in Sources */,
+				AC710000000000000000B120 /* os_glk_delay.c in Sources */,
+				AC710000000000000000B121 /* os_glk_box.c in Sources */,
 				AC710000000000000000B118 /* os_glk_commands.c in Sources */,
 				AC710000000000000000B119 /* os_glk_input.c in Sources */,
 				AC710000000000000000B11A /* os_glk_files.c in Sources */,

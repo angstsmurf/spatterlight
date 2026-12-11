@@ -19,141 +19,12 @@
  */
 
 /*
- * os_glk_title.c -- Delays (agt_delay), the animated title screens drawn in
- * the status grid (agt_titlebox), and box drawing (agt_makebox and friends).
+ * os_glk_title.c -- The title screens: saved and repainted in the status
+ * grid, typed in or exploded there as the games' own runners did
+ * (agt_titlebox).
  */
 
 #include "os_glk_internal.h"
-
-
-/*---------------------------------------------------------------------*/
-/*  Glk port delay functions                                           */
-/*---------------------------------------------------------------------*/
-
-/* Number of milliseconds in a second (traditionally, 1000). */
-static const int GAGT_MS_PER_SEC = 1000;
-
-/*
- * Number of milliseconds to timeout.  Because of jitter in the way Glk
- * generates timeouts, it's worthwhile implementing a delay using a number
- * of shorter timeouts.  This minimizes inaccuracies in the actual delay.
- */
-static const glui32 GAGT_DELAY_TIMEOUT = 50;
-
-/* The character key that can be pressed to cancel, and suspend, delays. */
-static const char GAGT_DELAY_SUSPEND = ' ';
-
-/*
- * Flag to temporarily turn off all delays.  This is set when the user
- * cancels a delay with a keypress, and remains set until the next time
- * that AGiliTy requests user input.  This way, games that call agt_delay()
- * sequentially don't require multiple keypresses to jump out of delay
- * sections.
- */
-static int gagt_delays_suspended = FALSE;
-
-
-/*
- * gagt_delays_enabled()
- *
- * Return TRUE if game delays may be shown at all: Glk has timers, delays
- * are not turned off, and we are not in fast replay or batch mode.
- */
-static int
-gagt_delays_enabled (void)
-{
-  return glk_gestalt (gestalt_Timer, 0)
-         && gagt_delay_mode != DELAY_OFF
-         && !fast_replay && !BATCH_MODE;
-}
-
-
-/*
- * agt_delay()
- *
- * Delay for the specified number of seconds.  The delay can be canceled
- * by a user keypress.
- */
-void
-agt_delay (int seconds)
-{
-  glui32 milliseconds, delayed;
-  int delay_completed;
-
-  /*
-   * Do nothing if delays are off, if a zero or negative delay was
-   * specified, or if delays are currently temporarily suspended.
-   */
-  if (!gagt_delays_enabled ()
-      || seconds <= 0 || gagt_delays_suspended)
-    return;
-
-  /* Flush any pending buffered output, and refresh status to show waiting. */
-  gagt_output_flush ();
-  gagt_status_in_delay (TRUE);
-
-  /* Calculate the number of milliseconds to delay. */
-  milliseconds = (seconds * GAGT_MS_PER_SEC)
-                 / (gagt_delay_mode == DELAY_SHORT ? 2 : 1);
-
-  /* Request timer events, and let a keypress cancel the delay. */
-  glk_request_char_event (gagt_main_window);
-  glk_request_timer_events (GAGT_DELAY_TIMEOUT);
-
-  /*
-   * Implement the delay using a sequence of shorter Glk timeouts, with an
-   * option to cancel the delay with a keypress.
-   */
-  delay_completed = TRUE;
-  for (delayed = 0; delayed < milliseconds; delayed += GAGT_DELAY_TIMEOUT)
-    {
-      event_t event;
-
-      /* Wait for the next timeout, or a character. */
-      gagt_event_wait_2 (evtype_CharInput, evtype_Timer, &event);
-      if (event.type == evtype_CharInput)
-        {
-          /*
-           * If suspend requested, stop the delay, and set the delay
-           * suspension flag, and a note that the delay loop didn't complete.
-           * Otherwise, reissue the character input request.
-           */
-          if (event.val1 == GAGT_DELAY_SUSPEND)
-            {
-              gagt_delays_suspended = TRUE;
-              delay_completed = FALSE;
-              break;
-            }
-          else
-            glk_request_char_event (gagt_main_window);
-        }
-    }
-
-  /* Cancel any pending character input, and timer events. */
-  if (delay_completed)
-    glk_cancel_char_event (gagt_main_window);
-  glk_request_timer_events (0);
-
-  /* Clear the waiting indicator. */
-  gagt_status_in_delay (FALSE);
-
-  gagt_debug ("agt_delay", "seconds=%d [%lu mS] -> %s", seconds, milliseconds,
-              delay_completed ? "completed" : "canceled");
-}
-
-
-/*
- * gagt_delay_resume()
- *
- * Unsuspend delays.  This function should be called by agt_input() and
- * agt_getkey(), to re-enable delays when the interpreter next requests
- * user input.
- */
-void
-gagt_delay_resume (void)
-{
-  gagt_delays_suspended = FALSE;
-}
 
 
 /*
@@ -565,6 +436,23 @@ gagt_title_type_grid (void)
 }
 
 /*
+ * gagt_title_box_closed()
+ *
+ * Called by agt_endbox() for a title box.  The titles of Cosmoserve 97 and
+ * Shades of Gray are filled in, in the status grid window, as their
+ * interpreters did.  Other titles in a box were printed all at once (or
+ * come here only when agt_titlebox() leaves them), so they are left for
+ * the normal deferred flush.
+ */
+void
+gagt_title_box_closed (void)
+{
+  if (title_anim != TITLE_STILL
+      && gagt_status_window && gagt_title_shown_live ())
+    gagt_title_type_grid ();
+}
+
+/*
  * gagt_title_collapse()
  *
  * Dismiss a title shown in the grid: discard the saved lines, shrink the
@@ -885,176 +773,4 @@ agt_titlebox (char *title[], int tail)
   gagt_title_explode ();
   gagt_title_animating = FALSE;
   return TRUE;
-}
-
-
-/*---------------------------------------------------------------------*/
-/*  Glk port box drawing functions                                     */
-/*---------------------------------------------------------------------*/
-
-/* Saved details of any current box dimensions and flags. */
-static unsigned long gagt_box_flags = 0;
-static int gagt_box_busy = FALSE,
-           gagt_box_width = 0,
-           gagt_box_height = 0,
-           gagt_box_startx = 0;
-
-
-/*
- * gagt_box_rule()
- * gagt_box_position()
- *
- * Draw a line at the top or bottom of a box, and position the cursor
- * with a box indent.
- */
-static void
-gagt_box_rule (int width)
-{
-  char *ruler;
-
-  /* Write a +--...--+ ruler to delimit a box. */
-  ruler = gagt_malloc (width + 2 + 1);
-  memset (ruler + 1, '-', width);
-  ruler[0] = ruler[width + 1] = '+';
-  ruler[width + 2] = '\0';
-  agt_puts (ruler);
-  free (ruler);
-}
-
-static void
-gagt_box_position (int indent)
-{
-  char *spaces;
-
-  /* Write a newline before the indent. */
-  agt_newline ();
-
-  /* Write the indent to the start of box text. */
-  spaces = gagt_malloc (indent + 1);
-  memset (spaces, ' ', indent);
-  spaces[indent] = '\0';
-  agt_puts (spaces);
-  free (spaces);
-}
-
-
-/*
- * agt_makebox()
- * agt_qnewline()
- * agt_endbox()
- *
- * Start a box of given width, height, and with given flags.  Write a new
- * line in the box.  And end the box.
- */
-void
-agt_makebox (int width, int height, unsigned long flags)
-{
-  assert (!gagt_box_busy);
-
-  gagt_box_busy = TRUE;
-  gagt_box_flags = flags;
-  gagt_box_width = width;
-  gagt_box_height = height;
-
-  /* If no centering requested, set the indent to zero. */
-  if (gagt_box_flags & TB_NOCENT)
-    gagt_box_startx = 0;
-  else
-    {
-      int centering_width;
-
-      /*
-       * Calculate the indent for centering, adding 4 characters for borders.
-       * Here, since screen_width is artificial, we'll center off status_width
-       * if it is less than screen width, otherwise we'll center by using
-       * screen_width.  The reason for shrinking to screen_width is that if
-       * we don't, we could drive curr_x to beyond screen_width with our box
-       * indentations, and that confuses AGiliTy.
-       */
-      if (status_width < screen_width)
-        centering_width = status_width;
-      else
-        centering_width = screen_width;
-      if (gagt_box_flags & TB_BORDER)
-        gagt_box_startx = (centering_width - gagt_box_width - 4) / 2;
-      else
-        gagt_box_startx = (centering_width - gagt_box_width) / 2;
-
-      /* If the box turns out wider than the window, abandon centering. */
-      if (gagt_box_startx < 0)
-        gagt_box_startx = 0;
-    }
-
-  /*
-   * When in a box, we'll coerce fixed width font by setting it in the AGT
-   * font attributes.  This ensures that the box displays as accurately as
-   * we're able to achieve.
-   */
-  gagt_coerce_fixed_font (TRUE);
-
-  /* Position the cursor for the box, and if bordered, write the rule. */
-  gagt_box_position (gagt_box_startx);
-  if (gagt_box_flags & TB_BORDER)
-    {
-      gagt_box_rule (gagt_box_width + 2);
-      gagt_box_position (gagt_box_startx);
-      agt_puts ("| ");
-    }
-
-  gagt_debug ("agt_makebox", "width=%d, height=%d, flags=0x%lx",
-              width, height, flags);
-}
-
-void
-agt_qnewline (void)
-{
-  assert (gagt_box_busy);
-
-  /* Write box characters for the current and next line. */
-  if (gagt_box_flags & TB_BORDER)
-    {
-      agt_puts (" |");
-      gagt_box_position (gagt_box_startx);
-      agt_puts ("| ");
-    }
-  else
-    gagt_box_position (gagt_box_startx);
-
-  gagt_debug ("agt_qnewline", "");
-}
-
-void
-agt_endbox (void)
-{
-  assert (gagt_box_busy);
-
-  /* Finish off the current box. */
-  if (gagt_box_flags & TB_BORDER)
-    {
-      agt_puts (" |");
-      gagt_box_position (gagt_box_startx);
-      gagt_box_rule (gagt_box_width + 2);
-    }
-  agt_newline ();
-
-  /* An extra newline here improves the appearance. */
-  agt_newline ();
-
-  /* Back to allowing proportional font output again. */
-  gagt_coerce_fixed_font (FALSE);
-
-  /*
-   * The titles of Cosmoserve 97 and Shades of Gray are filled in, in the
-   * status grid window, as their interpreters did.  Other titles in a box
-   * were printed all at once (or come here only when agt_titlebox() leaves
-   * them), so they are left for the normal deferred flush.
-   */
-  if ((gagt_box_flags & TB_TTL) && title_anim != TITLE_STILL
-      && gagt_status_window && gagt_title_shown_live ())
-    gagt_title_type_grid ();
-
-  gagt_box_busy = FALSE;
-  gagt_box_flags = gagt_box_width = gagt_box_startx = 0;
-
-  gagt_debug ("agt_endbox", "");
 }

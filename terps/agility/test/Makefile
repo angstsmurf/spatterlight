@@ -36,7 +36,7 @@ ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
            classicsave klaus klausend dutch
 GLKPORT  = os_glk os_glk_util os_glk_charset os_glk_status os_glk_style \
            os_glk_buffer os_glk_paragraph os_glk_hints os_glk_hyphen \
-           os_glk_specials os_glk_display os_glk_title \
+           os_glk_specials os_glk_display os_glk_delay os_glk_title os_glk_box \
            os_glk_commands os_glk_input os_glk_files os_glk_pictures \
            os_glk_music
 HEADERS  = $(wildcard $(AGT)/*.h)

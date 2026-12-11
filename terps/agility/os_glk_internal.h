@@ -34,7 +34,9 @@
  *   os_glk_hyphen.c    which line-end hyphens are kept when lines join
  *   os_glk_specials.c  interpreter paragraphs shown in the port's own words
  *   os_glk_display.c   output of the analysed page, agt_clrscr
- *   os_glk_title.c     delays, the title screen and box drawing
+ *   os_glk_delay.c     agt_delay, cut short by a keypress
+ *   os_glk_title.c     the title screen, animated in the status grid
+ *   os_glk_box.c       box drawing (agt_makebox, agt_endbox)
  *   os_glk_commands.c  "glk ..." command escapes and abbreviations
  *   os_glk_input.c     agt_input, agt_getkey and the event wait loop
  *   os_glk_files.c     the file prompts (get_user_file)
@@ -346,9 +348,13 @@ void gagt_normal_string (const char *message);
 void gagt_normal_char (char c);
 void gagt_header_string (const char *message);
 
-/* os_glk_title.c */
+/* os_glk_delay.c */
+int gagt_delays_enabled (void);
 void gagt_delay_resume (void);
+
+/* os_glk_title.c */
 void gagt_title_paint (void);
+void gagt_title_box_closed (void);
 void gagt_title_collapse (void);
 
 /* os_glk_commands.c */
