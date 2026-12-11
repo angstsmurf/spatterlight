@@ -164,9 +164,7 @@ static void amiga_load_save(struct m68k *cpu, int load)
 		if (load)
 		{
 			failed = ms_load_file(file, emu_game.code + address, (type16)length);
-			if (!failed)
-				room_exits_clear();
-			item_stale = 3;
+			after_load(failed);
 		}
 		else
 			failed = ms_save_file(file, emu_game.code + address, (type16)length);

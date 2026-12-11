@@ -304,6 +304,26 @@ void room_exits_clear(void)
 	memset(room_exits, 0, sizeof(room_exits));
 }
 
+/* After the game has loaded a saved game, or failed to: the exits known
+   were of the game left, and the side windows need asking again. */
+void after_load(type8 failed)
+{
+	if (!failed)
+		room_exits_clear();
+	item_stale = 3;
+}
+
+/* The game says a side window is out of date: which is 2 for the carried
+   items, 3 for the room's; anything else is ignored. */
+void items_changed(type32 which)
+{
+	if (which == 2 || which == 3)
+	{
+		item_stale |= (type8)(which == 2 ? 1 : 2);
+		ms_itemschanged((type8)(which == 2 ? MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
+	}
+}
+
 /* Adds an exits packet: count pairs of a direction and a room, then the
    picture byte. The exits to the sides add up over the visits, and up and
    down are those of the latest packet, as in the original front end. */

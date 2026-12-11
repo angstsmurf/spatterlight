@@ -118,6 +118,8 @@ static inline void write_w(type8 *ptr, type16 val)
 }
 
 type32 rand_emu(void);
+type8 rand_byte(void);
+type32 rand_below(type32 n);
 void reset_cpu(void);
 /* The registers as read_reg() and write_reg() number them, and the operand
    sizes they and the decoder (opsize) use. */
@@ -156,6 +158,8 @@ void item_packet(int first, type16 value, const type8 *icon);
 type8 game_request(type8 *data, type16 *length);
 extern type16 room_exits[256];
 void room_exits_clear(void);
+void after_load(type8 failed);
+void items_changed(type32 which);
 void room_exits_report(const type8 *exits, type8 count, type8 room);
 
 /* emu_undo.c */

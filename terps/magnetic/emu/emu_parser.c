@@ -470,7 +470,7 @@ void do_line_a(type8 call)
 {
 	type8 l1c;
 	const char *str;
-	type16 ptr, ptr2, tmp16;
+	type16 ptr, ptr2;
 	type32 tmp32;
 
 	if ((call < 0xdd) || (emu_game.version < 4 && call < 0xe4) || (emu_game.version < 2 && call < 0xed))
@@ -509,12 +509,8 @@ void do_line_a(type8 call)
 			/* Magnetic Windows: d1 = 2 or 3 says that the carried items or
 			   the room items window is out of date (d0 = the object that
 			   moved). */
-			if (emu_game.version == 4 && (read_reg(REG_D1, SIZE_LONG) == 2 || read_reg(REG_D1, SIZE_LONG) == 3))
-			{
-				item_stale |= (type8)(read_reg(REG_D1, SIZE_LONG) == 2 ? 1 : 2);
-				ms_itemschanged((type8)(read_reg(REG_D1, SIZE_LONG) == 2 ?
-					MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
-			}
+			if (emu_game.version == 4)
+				items_changed(read_reg(REG_D1, SIZE_LONG));
 			break;
 
 		case 4:	/* A0E1 Read from keyboard to (A1), status in D1 (0 for ok) */
@@ -647,20 +643,16 @@ void do_line_a(type8 call)
 			str = (emu_game.version < 4) ? (const char *)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
 			l1c = ms_load_file(str, effective(read_reg(REG_A1, SIZE_WORD)),
 				(type16)read_reg(REG_D1, SIZE_WORD));
-			if (!l1c)
-				room_exits_clear();	/* they were of the game left */
+			after_load(l1c);
 			write_reg(REG_D7, SIZE_BYTE, l1c);
-			item_stale = 3;
 			break;
 
 		case 25: /* D1=Random(0..D1-1) [3748] A0F6 */
-			l1c = (type8)read_reg(REG_D1, SIZE_BYTE);
-			write_reg(REG_D1, SIZE_WORD, rand_emu() % (l1c ? l1c : 1));
+			write_reg(REG_D1, SIZE_WORD, rand_below(read_reg(REG_D1, SIZE_BYTE)));
 			break;
 
 		case 26: /* D0=Random(0..255) [3742] A0F7 */
-			tmp16 = (type16)rand_emu();
-			write_reg(REG_D0, SIZE_BYTE, tmp16 + (tmp16 >> 8));
+			write_reg(REG_D0, SIZE_BYTE, rand_byte());
 			break;
 
 		case 27: /* write string [D0] [2999] A0F8 */

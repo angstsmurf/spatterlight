@@ -103,6 +103,20 @@ type32 rand_emu(void)
 	return rseed & 0x7fffffffL;
 }
 
+/* A0F7's random byte: the two low bytes of a number added. */
+type8 rand_byte(void)
+{
+	type32 r = rand_emu();
+
+	return (type8)(r + (r >> 8));
+}
+
+/* A0F6's random number from 0 to n - 1, or 0 if n is 0. */
+type32 rand_below(type32 n)
+{
+	return rand_emu() % (n ? n : 1);
+}
+
 
 type8 ms_is_running(void)
 {

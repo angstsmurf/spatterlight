@@ -430,9 +430,7 @@ static void native_load_save(int load)
 	else if (load)
 	{
 		result = ms_load_file(0, emu_game.code + address, (type16)length);
-		if (!result)
-			room_exits_clear();
-		item_stale = 3;
+		after_load(result);
 	}
 	else
 		result = ms_save_file(0, emu_game.code + address, (type16)length);
@@ -487,12 +485,7 @@ static int native_call(int number)
 		return native_read_line();
 
 	case 8:	/* A side window is out of date */
-		if (native_long(0x38) == 2 || native_long(0x38) == 3)
-		{
-			item_stale |= (type8)(native_long(0x38) == 2 ? 1 : 2);
-			ms_itemschanged((type8)(native_long(0x38) == 2 ?
-				MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
-		}
+		items_changed(native_long(0x38));
 		break;
 
 	case 9:	/* Command packet */
@@ -546,21 +539,15 @@ static int native_hook(struct m68k *cpu, int vector)
 		/* As A0F7 and A0F6 in do_line_a() */
 		if (cpu->opcode == NATIVE_RANDOM_WORD)
 		{
-			type32 high = rand_emu(), low;
+			type32 high = rand_byte();
 
-			high = (high + (high >> 8)) & 0xff;
-			low = rand_emu();
-			low = (low + (low >> 8)) & 0xff;
-			cpu->d[0] = (cpu->d[0] & 0xffff0000) | high << 8 | low;
+			cpu->d[0] = (cpu->d[0] & 0xffff0000) | high << 8 | rand_byte();
 			cpu->pc += 2;
 			return 1;
 		}
 		if (cpu->opcode == NATIVE_RANDOM_RANGE)
 		{
-			type32 range = cpu->d[1] & 0xff;
-
-			cpu->d[1] = (cpu->d[1] & 0xffff0000) |
-				rand_emu() % (range ? range : 1);
+			cpu->d[1] = (cpu->d[1] & 0xffff0000) | rand_below(cpu->d[1] & 0xff);
 			cpu->pc += 2;
 			return 1;
 		}
