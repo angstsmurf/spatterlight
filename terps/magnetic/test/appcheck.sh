@@ -24,7 +24,8 @@
 # Results, per commit and game:
 #   SAME       the same messages in the same order
 #   REORDERED  the same messages, some in another order
-#   DIFF       the logs differ; see the files named
+#   DIFF       the logs differ; see the files named (.norm is the .log
+#              with the temp files named in order)
 # A commit before 79f53282d checked against one after it gives REORDERED,
 # because mouse input is now requested from the map before the picture.
 #
@@ -152,6 +153,9 @@ build() {
 			esac
 		done
 	done
+	# The CPC loader reads its disks with common_utils' since fb68179d8.
+	f=$dir/src/terps/common_utils/dsk_image.c
+	[ -f "$f" ] && sources+=("$f")
 	clang -O0 -g -w -DGARGLK -DSPATTERLIGHT -DMAGNETIC_GLKUNIX \
 		"${includes[@]}" -I"$repo/glkimp" "${sources[@]}" "$repo/glkimp/main.c" \
 		-L"$glkimp" -lglkimp "${rpaths[@]}" -o "$dir/MacOS/magnetic" || return 1
@@ -166,6 +170,28 @@ drive() {
 	rm -rf "$out.home"
 	python3 -I "$test_dir/protodrive.py" "$out.log" --timers "$terp" "$game" \
 		"$out.home" "$@" > "$out.txt" 2>&1
+}
+
+# normal LOG: LOG with the session's temp files (music, icons) named in
+# the order they come, for mkstemps makes their names, and the resource
+# numbers glkimp makes from them, different in every run.
+normal() {
+	python3 -I -c '
+import sys
+temp = "/NSIRD_magnetic_".encode().hex()
+names = {}
+lines = open(sys.argv[1]).read().split("\n")
+for line in lines:
+	f = line.split(" ")
+	if len(f) > 6 and temp in f[6]:
+		names.setdefault(f[1], "temp%d" % len(names))
+for line in lines:
+	f = line.split(" ")
+	if len(f) > 6 and temp in f[6]:
+		f[6] = "path"
+	f = [names.get(x, x) if i == 1 else x for i, x in enumerate(f)]
+	print(" ".join(f))
+' "$1"
 }
 
 [ $# -gt 0 ] || set -- HEAD
@@ -188,13 +214,15 @@ for commit in "$@"; do
 				"$work/$name-$game-$side" "${script[@]}"
 		done
 		old=$work/$name-$game-old new=$work/$name-$game-new
-		if cmp -s "$old.log" "$new.log" && cmp -s "$old.txt" "$new.txt"; then
+		normal "$old.log" > "$old.norm"
+		normal "$new.log" > "$new.norm"
+		if cmp -s "$old.norm" "$new.norm" && cmp -s "$old.txt" "$new.txt"; then
 			result=SAME
 		elif cmp -s "$old.txt" "$new.txt" &&
-			cmp -s <(sort "$old.log") <(sort "$new.log"); then
+			cmp -s <(sort "$old.norm") <(sort "$new.norm"); then
 			result=REORDERED
 		else
-			result="DIFF ($old.log/.txt vs $new.log/.txt)"
+			result="DIFF ($old.norm/.txt vs $new.norm/.txt)"
 			status=1
 		fi
 		echo "$name $game $result: $(wc -l < "$new.log" | tr -d ' ') messages," \
