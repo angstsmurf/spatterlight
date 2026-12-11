@@ -208,6 +208,14 @@ long pop_expr_stack(void)
 }
 
 
+/* Texts used by more than one metacommand.  DivideVariable and the stack's
+   divide and modulo share one wording; ComputeRemainder has its own. */
+static const char MSG_DIV_ZERO[]="GAME ERROR: Division by zero.";
+static char MSG_NO_STDMSG[]  /* sysmsg takes char * */
+  ="GAME ERROR: Standard message not defined.";
+static const char MSG_SEE_PICTURE[]="Would you like to see the picture?";
+static const char MSG_YES_OR_NO[]="Yes or no? ";
+
 /* The stack opcodes, in their order from ACT_AddStack */
 enum { STACK_ADD, STACK_SUB, STACK_MULT, STACK_DIV, STACK_MOD };
 
@@ -224,11 +232,11 @@ static void op_stack(int opnum)
       break;
     case STACK_DIV: 
       if (n2!=0) n1=n1/n2; 
-      else writeln("GAME ERROR: Division by zero.");
+      else writeln(MSG_DIV_ZERO);
       break;
     case STACK_MOD: 
       if (n2!=0) n1=n1%n2; 
-      else writeln("GAME ERROR: Division by zero.");
+      else writeln(MSG_DIV_ZERO);
       break;
     default: writeln("INTERNAL ERROR: Invalid stack operation.");
     }
@@ -250,13 +258,6 @@ void print_tos(void)
 /* METACOMMAND ROUTINES  */
 /*  Functions for scanning and decoding of metacommands */
 /* ------------------------------------------------------------------- */
-
-/* Texts used by more than one metacommand.  The two division-by-zero
-   errors are worded differently in the original, and are kept apart. */
-static char MSG_NO_STDMSG[]  /* sysmsg takes char * */
-  ="GAME ERROR: Standard message not defined.";
-static const char MSG_SEE_PICTURE[]="Would you like to see the picture?";
-static const char MSG_YES_OR_NO[]="Yes or no? ";
 
 /* Where an item is for Together: like AGT 1.7's location(), an item
    inside an open container counts as being where the container is. */
@@ -689,7 +690,7 @@ static rbool act_vars(int opc, int arg1, int arg2)
     case ACT_DivideVariable:
       if (arg2==0) {
 	if (!PURE_ERROR)
-	  writeln("GAME ERROR: Division by zero.");
+	  writeln(MSG_DIV_ZERO);
       } else agt_var[arg1]/=arg2;
       break;
     case ACT_ComputeRemainder:
