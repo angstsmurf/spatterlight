@@ -383,19 +383,26 @@ static void ReadTI99ExplicitActions(const DATAHEADER *dh)
    game file.  The TI-99/4A uses a non-standard 7-bit character mapping:
    '\\' is blank, '|' followed by a non-space triggers a form feed,
    and ')' without a preceding '(' becomes '@'. */
+enum {
+    TI99_TITLE_OFFSET = 0x80,
+    TI99_TITLE_ROWS = 24,
+    TI99_TITLE_COLS = 40,
+};
+
 static uint8_t *LoadTitleScreen(void)
 {
-    char screen_buf[3074];
+    /* Each row and its newline, and a NUL */
+    char screen_buf[TI99_TITLE_ROWS * (TI99_TITLE_COLS + 1) + 1];
     int write_pos = 0;
 
     uint8_t *endptr = entire_file + file_length;
-    uint8_t *src = entire_file + 0x80 + file_baseline_offset;
+    uint8_t *src = entire_file + TI99_TITLE_OFFSET + file_baseline_offset;
     if (src >= endptr)
         return NULL;
 
     int in_parens = 0;
-    for (int lines = 0; lines < 24; lines++) {
-        for (int i = 0; i < 40; i++) {
+    for (int lines = 0; lines < TI99_TITLE_ROWS; lines++) {
+        for (int i = 0; i < TI99_TITLE_COLS; i++) {
             if (src >= endptr)
                 return NULL;
             char ch = *(src++) & 0x7f;
@@ -422,8 +429,6 @@ static uint8_t *LoadTitleScreen(void)
                 break;
             }
             screen_buf[write_pos++] = ch;
-            if (write_pos >= 3072)
-                return NULL;
         }
         screen_buf[write_pos++] = '\n';
     }

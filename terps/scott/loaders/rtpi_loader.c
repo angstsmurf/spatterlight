@@ -91,6 +91,25 @@ static void AddGromImage(USImageType usage, int index, uint16_t offset, uint16_t
 
 #define LAST_IMAGE_SIZE 0x72
 
+/* The room images that span a GROM bank header, whose sizes the offset
+   table can't give */
+static const struct {
+    int image;
+    size_t size;
+} split_room_images[] = {
+    { 17, 0x183 },
+    { 22, 0xf7 },
+    { 26, 0xdd4 },
+};
+
+static size_t SplitRoomImageSize(int image)
+{
+    for (size_t i = 0; i < sizeof split_room_images / sizeof split_room_images[0]; i++)
+        if (split_room_images[i].image == image)
+            return split_room_images[i].size;
+    return 0;
+}
+
 /* Build a linked list of USImage structs from the GROM data. Room
    images come first (24 rooms + 9 extra scenes), followed by 7 item
    overlay images. Image sizes are generally computed from the gap
@@ -124,17 +143,8 @@ static void LoadRTPIGraphics(uint16_t *room_image_offsets, uint16_t item_image_o
             usage = IMG_ROOM_OBJ;
         }
 
-        size_t size;
-
-        /* Some images span GROM bank headers, so their sizes can't be computed
-         from the offset table and must be hardcoded. */
-        if (i == 17) {
-            size = 0x183;
-        } else if (i == 22) {
-            size = 0xf7;
-        } else if (i == 26) {
-            size = 0xdd4;
-        } else {
+        size_t size = SplitRoomImageSize(i);
+        if (size == 0) {
             /* Normal case: walk forward to the next entry whose offset
                is >= ours and use the gap as the size. If we run out of
                room entries, fall back to the first item image offset. */

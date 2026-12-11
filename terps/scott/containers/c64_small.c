@@ -394,7 +394,6 @@ GameIDType HandleAllInOne(uint8_t **sf, size_t *extent, const c64rec *record)
     return CurrentGame;
 }
 
-/* Standard Commodore 64 color palette (16 colors, RGB) */
 /* Decode and draw an RLE-compressed multicolor bitmap.
    Returns a pointer past the consumed data, or NULL on error.
 
@@ -534,7 +533,7 @@ int DrawMiniC64(USImage *img) {
        padding that was allocated based on the gap to the next image. */
     size_t actual_size = result - img->imagedata;
     if (actual_size < img->datasize) {
-        img->imagedata = MemRealloc(img->imagedata, actual_size);;
+        img->imagedata = MemRealloc(img->imagedata, actual_size);
         img->datasize = actual_size;
     }
    return 1;

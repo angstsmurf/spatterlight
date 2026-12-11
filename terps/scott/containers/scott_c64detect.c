@@ -799,6 +799,22 @@ static void RepairDanishCrackersClaymorgue(uint8_t *data, size_t length)
     }
 }
 
+/* The two records that need more than their one copy are told apart by
+   its source address */
+enum {
+    /* The CruelCrunch Gremlins: the copy would lose the $1000 bytes at
+       $d801, so they are saved first and written back at $c774 */
+    GREMLINS_CRUEL_COPYSOURCE = 0xc801,
+    GREMLINS_SAVED_BLOCK = 0xd801,
+    GREMLINS_SAVED_BLOCK_DEST = 0xc774,
+    GREMLINS_SAVED_BLOCK_SIZE = 0x1000,
+    /* Claymorgue: $2000 more bytes of picture data are copied high */
+    CLAYMORGUE_COPYSOURCE = 0x855,
+    CLAYMORGUE_EXTRA_SOURCE = 0x2002,
+    CLAYMORGUE_EXTRA_DEST = 0x1531a,
+    CLAYMORGUE_EXTRA_SIZE = 0x2000,
+};
+
 /* Move the picture data of the unpacked program to where the drawing
    code expects it, using the copy fields of the record, and the two
    games that need more. */
@@ -812,14 +828,14 @@ static void RelocateC64Graphics(uint8_t **sf, size_t *extent, const c64rec *reco
        Gremlins preserves a $1000-byte block that would otherwise be lost
        across the CopyData reallocation, and rewrites it at a shifted
        offset. */
-    if (CurrentGame == GREMLINS_C64 && record->copysource == 0xc801) {
-        if (*extent >= 0xd801 + 0x1000) {
-            uint8_t overlap[0x1000];
-            memcpy(overlap, *sf + 0xd801, 0x1000);
+    if (CurrentGame == GREMLINS_C64 && record->copysource == GREMLINS_CRUEL_COPYSOURCE) {
+        if (*extent >= GREMLINS_SAVED_BLOCK + GREMLINS_SAVED_BLOCK_SIZE) {
+            uint8_t overlap[GREMLINS_SAVED_BLOCK_SIZE];
+            memcpy(overlap, *sf + GREMLINS_SAVED_BLOCK, GREMLINS_SAVED_BLOCK_SIZE);
             size_t newSize = CopyData(record->copydest, record->copysource, sf, *extent, record->copysize);
-            if (newSize >= 0xc774 + 0x1000) {
+            if (newSize >= GREMLINS_SAVED_BLOCK_DEST + GREMLINS_SAVED_BLOCK_SIZE) {
                 *extent = newSize;
-                memcpy(*sf + 0xc774, overlap, 0x1000);
+                memcpy(*sf + GREMLINS_SAVED_BLOCK_DEST, overlap, GREMLINS_SAVED_BLOCK_SIZE);
             }
         }
     } else if (record->copysource != 0) {
@@ -831,8 +847,9 @@ static void RelocateC64Graphics(uint8_t **sf, size_t *extent, const c64rec *reco
     }
 
     /* Claymorgue has extra image data that needs copying to a high offset */
-    if (CurrentGame == CLAYMORGUE_C64 && record->copysource == 0x855) {
-        size_t newSize = CopyData(0x1531a + shift, 0x2002 + shift, sf, *extent, 0x2000);
+    if (CurrentGame == CLAYMORGUE_C64 && record->copysource == CLAYMORGUE_COPYSOURCE) {
+        size_t newSize = CopyData(CLAYMORGUE_EXTRA_DEST + shift, CLAYMORGUE_EXTRA_SOURCE + shift,
+            sf, *extent, CLAYMORGUE_EXTRA_SIZE);
         if (newSize) {
             *extent = newSize;
         }
