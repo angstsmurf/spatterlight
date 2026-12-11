@@ -647,9 +647,12 @@ static uint8_t *load_rtpi_disk_payload(uint8_t *data, size_t datalength) {
 
    On success, all game data structures are populated and the
    function returns RETURN_TO_PIRATES_ISLE. On failure (missing
-   files, bad data) it returns UNKNOWN_GAME. */
+   files, bad data) it returns UNKNOWN_GAME. The caller owns data
+   in both cases. */
 GameIDType DetectRTPI(uint8_t *data, size_t datalength) {
-    int is_disk = !memcmp(entire_file, "PIRATE", 6) || !memcmp(entire_file, "ADV*RPI*CM", 10) || !memcmp(entire_file, "RTNPIRAT", 8);
+    int is_disk = (datalength >= 6 && !memcmp(data, "PIRATE", 6))
+        || (datalength >= 10 && !memcmp(data, "ADV*RPI*CM", 10))
+        || (datalength >= 8 && !memcmp(data, "RTNPIRAT", 8));
 
     uint8_t *grom_data = is_disk ? load_rtpi_disk_payload(data, datalength)
                                  : load_rtpi_zip_payload(data, datalength);
@@ -686,10 +689,8 @@ GameIDType DetectRTPI(uint8_t *data, size_t datalength) {
     PrintHeaderInfo(raw_header, &hdr);
 
     /* Parse all game data from the GROM, then set up the TI-99/4A
-       colour table. The original zip data is freed here since
-       it's no longer needed once the GROM has been loaded. */
+       colour table. */
     if (LoadRTPI(grom_data, GROM_FLAT_SIZE, rtpi_info) == RETURN_TO_PIRATES_ISLE) {
-        free(data);
         free(grom_data);
         SetupRTPIColors();
         return RETURN_TO_PIRATES_ISLE;

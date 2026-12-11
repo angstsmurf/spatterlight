@@ -125,8 +125,12 @@ GameIDType DetectTI994A(void)
 {
     if (IsRTPICandidate()) {
         GameIDType result = DetectRTPI(entire_file, file_length);
-        if (result == RETURN_TO_PIRATES_ISLE)
+        if (result == RETURN_TO_PIRATES_ISLE) {
+            /* Everything is copied out of the file by now */
+            free(entire_file);
+            entire_file = NULL;
             return result;
+        }
     }
 
     /* Locate the header by searching for a known byte sequence that
