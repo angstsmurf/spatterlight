@@ -27,6 +27,7 @@
 
 
 #include <assert.h>
+#include <ctype.h>
 #include <stdio.h>
 
 #include "agility.h"
@@ -63,6 +64,123 @@ static int ambig_flag=AMBIG_NONE;
 static const int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock */
 		   239,239,239,239, /* look, examine, change_locations, read */
 		   123,125}; /* eat, drink */
+
+
+/*-------------------------------------------------------------------*/
+/* Tokeniser: Split input into words and look them up in dictionary  */
+/*-------------------------------------------------------------------*/
+
+static rbool noise_word(word w)
+{
+  if (w==ext_code[wthe] || w==ext_code[wa] || w==ext_code[wan]) return 1;
+  if (w==ext_code[wmy]) return 1;
+  if (agt_is_18x() && w==ext_code[wis]) return 1;
+  return 0;
+}
+
+
+static rbool check_dot(char *prevtext, int prevcnt, char *lookahead)
+     /* This routine is devoted to trying to figure out whether
+	  we should treat '.' as punctuation or as a letter. */
+     /* It returns true if '.' should be treated as punctuation. */
+     /* prevtext=the current word, as far as it has been parsed.
+	  prevcnt=the number of letters in prevtext 
+	  [which is *not* 0 terminated] */
+     /* lookahead=the rest of the current input line *after* the period. */
+{
+  int i, endword, restcnt;
+
+  if (!PURE_DOT) return 1;  /* No words with periods in them, so it must
+			       be punctuation. */
+  /*  We just start scanning the dictionary to see if any of them
+      are possible matches, looking ahead as neccessary. */
+
+  /* Find the next unambiguous word end. This ignores possible
+     word ends caused by periods. */
+  for(endword=0;lookahead[endword]!=0;endword++)
+    if (isspace(lookahead[endword]) ||
+	lookahead[endword]==',' || lookahead[endword]==';')
+      break;
+
+  for(i=0;i<dp;i++) {
+    if (i==ext_code[wp]) continue; /* Ignore matches with the word ".". */
+
+    /* If it doesn't contain a '.' at the right location, there is no 
+       point in continuing. */
+    restcnt=strlen(dict[i]);
+    if (restcnt<=prevcnt || dict[i][prevcnt]!='.') continue;
+
+    /* Now make sure the previous characters are correct */
+    if (strncasecmp(prevtext,dict[i],prevcnt)!=0) continue;
+    
+    /* Finally, compare the trailing text. This is complicated by
+     the fact that the trailing text could itself contain ambiguous '.'s */
+    restcnt-=prevcnt+1; /* Number of characters in dict entry after '.' */
+    if (restcnt>endword) continue; /* Dictionary entry is longer than
+				       following text */
+    
+    /* Check to see if the dictionary entry can be found in the lookahead 
+       buffer */
+    if (strncasecmp(lookahead,dict[i]+prevcnt+1,restcnt)!=0) continue;
+
+    if (restcnt==endword) return 0; /* We have a match */
+    /* At this point, we know that restcnt<endword and the dictionary
+       entry matches as far as restcnt. */
+    /* endword ignores '.', though, so it could be we have a match
+       but are missing it because it is period-terminated. Check this. */
+    if (lookahead[restcnt]=='.')  return 0; 
+
+    /* Otherwise, no match... try again with the next word... */
+  }
+  return 1; /* No matches: treat it as punctuation. */
+}
+
+
+void tokenise(char *buff)
+/* Convert input string into vocabulary codes */
+/* 0 here denotes an unrecognized word and -1 marks the end. */
+{
+  int ipc,j, k;
+  rbool punctuation;
+
+  j=0;ipc=0;
+  /* k=0; k is the character pointer */
+  for(k=0;;k++) {
+    /* If PURE_DOT is set, then there are periods in some of the dictionary
+       words, so '.' could be a letter or punctuation-- we have to examine
+       context to figure out which. */
+    if (buff[k]=='.' && PURE_DOT) 
+      punctuation=check_dot(in_text[ipc],j,buff+k+1);
+    else 
+      punctuation=(buff[k]==',' || buff[k]==';' || buff[k]=='.');
+    if (buff[k]!=0 && !isspace(buff[k]) && !punctuation) {
+	if (j<WORD_LENG-1) 
+	  in_text[ipc][j++]=buff[k];
+    } else if (j>0)  /* End of word: add it to input */
+      {
+	in_text[ipc][j]=0;
+	input[ipc]=search_dict(in_text[ipc]);
+	if (input[ipc]==-1) input[ipc]=0;
+	else if (input[ipc]==0) input[ipc]=ext_code[w_any]; /* _Real_ 'ANY' */
+        if (!noise_word(input[ipc])) ipc+=1; 
+	     /* i.e. if not one of the four ignored words, advance */
+	j=0;
+      } /* If j=0 and not punct, then no new word; just skip the whitespace */
+    if (punctuation) {
+      in_text[ipc][0]=buff[k];in_text[ipc][1]=0;
+      input[ipc]=search_dict(in_text[ipc]);
+      if (input[ipc]==-1) input[ipc]=0;
+      j=0;ipc++;    
+    }
+    if (ipc>=MAXINPUT-1) {
+      writeln("Too many words in input; ignoring rest of line.");
+      break;
+    }
+    if (buff[k]==0) break;
+  } 
+  input[ipc]=-1;
+  in_text[ipc][0]=0;
+}
 
 
 /*-------------------------------------------------------------------*/
@@ -1447,29 +1565,6 @@ static int parse_cmd(void)
   return check_parsed_cmd();
 }
 
-
-static void v_undo(void) 
-{
-  if (undo_state==NULL) {
-    writeln("There is insufficiant memory to support UNDO");
-    ip=-1;
-    return;
-  }
-  if (can_undo==0) {
-    if (newlife_flag)
-      writeln("You can't UNDO on the first turn.");
-    else writeln("You can only UNDO one turn.");
-    ip=-1;
-    return;
-  }
-  writeln("");
-  writeln("UNDOing a turn...");
-  can_undo=0;
-  putstate(undo_state);
-  ip=1;
-  set_statline();
-  return;
-}
 
 /* OOPS <word>, alone on a line, puts word in place of the one the last
    parse error was about (ep) and parses that line again */

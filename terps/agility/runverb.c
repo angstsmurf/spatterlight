@@ -1307,6 +1307,31 @@ static rbool swap_iobj_to_dobj(void)
 }
 
 
+/* UNDO: put back the state from before the last line of commands */
+void v_undo(void)
+{
+  if (undo_state==NULL) {
+    writeln("There is insufficiant memory to support UNDO");
+    ip=-1;
+    return;
+  }
+  if (can_undo==0) {
+    if (newlife_flag)
+      writeln("You can't UNDO on the first turn.");
+    else writeln("You can only UNDO one turn.");
+    ip=-1;
+    return;
+  }
+  writeln("");
+  writeln("UNDOing a turn...");
+  can_undo=0;
+  putstate(undo_state);
+  ip=1;
+  set_statline();
+  return;
+}
+
+
 /* What run_system_verb did */
 enum { SYSVERB_NONE, SYSVERB_DONE, SYSVERB_PENDING };
 

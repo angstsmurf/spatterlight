@@ -312,6 +312,7 @@ void run_game(fc_type fc);
 /* --------------------------------------------------------------------	*/
 rbool parse(void);  /* Returns true unless there is ambiguity */
 char *menu_cmd(void);  /* A typed command line to run, or NULL */
+void tokenise(char *buff);  /* The line into input[] and in_text[] */
 
 
 /* --------------------------------------------------------------------	*/
@@ -406,6 +407,7 @@ void free_creat_fix(void);
 /* --------------------------------------------------------------------	*/
 int check_obj(parse_rec *act, int verbid, 
 	       parse_rec *donum, word prep, parse_rec *ionum);
+void v_undo(void);
 
 
 /* --------------------------------------------------------------------	*/
