@@ -74,7 +74,7 @@
  * by matching against it. Its pictures are c16 to c41.
  *
  * Corruption for the ST (the disk says 1.9, the game 1.0) is on a disk of
- * its own layout that only an .ipf image holds: see ms_disk_files(). Its
+ * its own layout that only an .ipf image holds: see own_disk_files(). Its
  * program is Huffman coded, with a second file after it as on the Amiga,
  * and is otherwise like Jinxter's; the pictures are the Amiga's. Fish!
  * 1.0 for the ST, from a Pasti (.stx) image, is on such a disk too, and
@@ -208,30 +208,30 @@ static type8 *loose_read(const struct ldr_buf *disk, const char *name, type32 *l
    as many as are in use and then -1: file n is what is between offset n
    and the next. The program on track 0 loads file 0 and starts it, and
    that loads the game, files 1 and 29. The rest are the pictures. */
-#define MS_TRACKS 79
-#define MS_SECTORS 5
-#define MS_SECTOR_SIZE 1024
-#define MS_FIRST_ID 172
-#define MS_SIZE (MS_TRACKS * MS_SECTORS * MS_SECTOR_SIZE)
-#define MS_TABLE 64
+#define OWN_TRACKS 79
+#define OWN_SECTORS 5
+#define OWN_SECTOR_SIZE 1024
+#define OWN_FIRST_ID 172
+#define OWN_SIZE (OWN_TRACKS * OWN_SECTORS * OWN_SECTOR_SIZE)
+#define OWN_TABLE 64
 
-struct ms_tracks
+struct own_disk
 {
 	type8 *bytes;
-	type8 have[MS_TRACKS * MS_SECTORS];
+	type8 have[OWN_TRACKS * OWN_SECTORS];
 };
 
-static int ms_sector(void *context, int track, int side, const type8 *id,
+static int own_disk_sector(void *context, int track, int side, const type8 *id,
 	const type8 *data, size_t length)
 {
-	struct ms_tracks *t = context;
-	int number = id[2] - (track + MS_FIRST_ID);
+	struct own_disk *t = context;
+	int number = id[2] - (track + OWN_FIRST_ID);
 
-	if (side == 0 && track >= 1 && track <= MS_TRACKS && length == MS_SECTOR_SIZE &&
-		number >= 0 && number < MS_SECTORS)
+	if (side == 0 && track >= 1 && track <= OWN_TRACKS && length == OWN_SECTOR_SIZE &&
+		number >= 0 && number < OWN_SECTORS)
 	{
-		number += (MS_TRACKS - track) * MS_SECTORS;
-		memcpy(t->bytes + number * MS_SECTOR_SIZE, data, length);
+		number += (OWN_TRACKS - track) * OWN_SECTORS;
+		memcpy(t->bytes + number * OWN_SECTOR_SIZE, data, length);
 		t->have[number] = 1;
 	}
 	return 1;
@@ -239,9 +239,9 @@ static int ms_sector(void *context, int track, int side, const type8 *id,
 
 /* If the buffer holds an .ipf or .stx image of such a disk, puts its files
    there instead, as loose files named by their numbers, and returns 1. */
-static int ms_disk_files(struct ldr_buf *disk)
+static int own_disk_files(struct ldr_buf *disk)
 {
-	struct ms_tracks t;
+	struct own_disk t;
 	struct ldr_buf files;
 	type32 n, from, to;
 	char name[12];
@@ -249,20 +249,20 @@ static int ms_disk_files(struct ldr_buf *disk)
 
 	memset(&t, 0, sizeof(t));
 	memset(&files, 0, sizeof(files));
-	if (!(t.bytes = malloc(MS_SIZE)))
+	if (!(t.bytes = malloc(OWN_SIZE)))
 		return 0;
-	complete = st_disk_ipf_sectors(disk->p, disk->len, ms_sector, &t) ||
-		st_disk_stx_sectors(disk->p, disk->len, ms_sector, &t);
-	for (n = 0; n < MS_TRACKS * MS_SECTORS; n++)
+	complete = st_disk_ipf_sectors(disk->p, disk->len, own_disk_sector, &t) ||
+		st_disk_stx_sectors(disk->p, disk->len, own_disk_sector, &t);
+	for (n = 0; n < OWN_TRACKS * OWN_SECTORS; n++)
 		complete = complete && t.have[n];
 	if (complete)
 	{
 		ldr_buf_add(&files, loose_mark, sizeof(loose_mark));
-		for (n = 0; n + 1 < MS_TABLE; n++)
+		for (n = 0; n + 1 < OWN_TABLE; n++)
 		{
 			from = be32(t.bytes + 4 * n);
 			to = be32(t.bytes + 4 * n + 4);
-			if (from < 4 * MS_TABLE || from >= to || to > MS_SIZE)
+			if (from < 4 * OWN_TABLE || from >= to || to > OWN_SIZE)
 				break;
 			snprintf(name, sizeof(name), "%u", (unsigned)n);
 			ldr_buf_add(&files, name, (type32)strlen(name) + 1);
@@ -288,7 +288,7 @@ static int is_loose(const struct ldr_buf *disk)
 		!memcmp(disk->p, loose_mark, sizeof(loose_mark));
 }
 
-static type8 *disk_read(const struct ldr_buf *disk, const struct amiga_game *g,
+static type8 *disk_read(const struct ldr_buf *disk, const struct m68k_game *g,
 	const char *name, type32 *length)
 {
 	const char *slash;
@@ -307,7 +307,7 @@ static type8 *disk_read(const struct ldr_buf *disk, const struct amiga_game *g,
 /* Parts of the Mac program are stored with every bit inverted, and the
    program puts them right when it starts: a list of pairs of first
    address and end, counted from the base, that ends with -1. */
-static int invert_parts(type8 *p, type32 length, const struct amiga_game *g)
+static int invert_parts(type8 *p, type32 length, const struct m68k_game *g)
 {
 	type32 at, from, to;
 
@@ -327,7 +327,7 @@ static int invert_parts(type8 *p, type32 length, const struct amiga_game *g)
    after it, as the front file, which is the program that is started, does
    in memory. The header is the front file's, changed to count all of it.
    Frees the program if that fails. */
-static type8 *join_parts(const struct ldr_buf *disk, const struct amiga_game *g,
+static type8 *join_parts(const struct ldr_buf *disk, const struct m68k_game *g,
 	type8 *program, type32 *length)
 {
 	type32 front_length = 0, back_length = 0, memory, total;
@@ -374,7 +374,7 @@ static type8 *join_parts(const struct ldr_buf *disk, const struct amiga_game *g,
 
 /* Reads the game's program from the disk, unscrambled. Returns 0 if the
    disk hasn't got one that every patch fits. */
-static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *g)
+static type8 *read_program(const struct ldr_buf *disk, const struct m68k_game *g)
 {
 	type32 length, i;
 	type8 *p;
@@ -446,7 +446,7 @@ static const struct
 	{ "dsk", MAC }, { "img", MAC }, { "image", MAC }, { "ovr", MAC },
 };
 
-static int amiga_name_matches(const char *path)
+static int m68k_name_matches(const char *path)
 {
 	size_t i;
 
@@ -459,30 +459,30 @@ static int amiga_name_matches(const char *path)
 /* Finds which game the image in disk is, an image of a disk of the
    machine, or the tracks of one if tracks is 1 (an .ipf or .stx image).
    Frees the image if it is none. */
-static const struct amiga_game *open_image(int machine, int tracks,
+static const struct m68k_game *open_image(int machine, int tracks,
 	struct ldr_buf *disk, type8 **program)
 {
 	size_t i;
 
 	if (tracks)
 	{
-		if (disk->failed || !ms_disk_files(disk))
+		if (disk->failed || !own_disk_files(disk))
 			disk->failed = 1;
 	}
 	else if (machine == ATARI_ST)
 		ldr_disk_unpack_msa(disk);
 	if (!disk->failed &&
 		((machine != AMIGA && is_loose(disk)) || ldr_disk_valid(machine, disk)))
-		for (i = 0; i < amiga_game_count; i++)
-			if (amiga_games[i].machine == machine &&
-				(*program = read_program(disk, &amiga_games[i])))
-				return &amiga_games[i];
+		for (i = 0; i < m68k_game_count; i++)
+			if (m68k_games[i].machine == machine &&
+				(*program = read_program(disk, &m68k_games[i])))
+				return &m68k_games[i];
 	ldr_buf_free(disk);
 	return 0;
 }
 
 /* Reads the image at path and finds which game it is. */
-static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk,
+static const struct m68k_game *open_disk(const char *path, struct ldr_buf *disk,
 	type8 **program)
 {
 	size_t i;
@@ -508,12 +508,12 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 		char *dir = ldr_folder_of(path, &is_dir);
 
 		ldr_buf_add(disk, loose_mark, sizeof(loose_mark));
-		for (i = 0; dir && i < amiga_game_count; i++)
-			if (amiga_games[i].machine == MAC &&
-				same_name(ldr_base_name(path), amiga_games[i].program))
+		for (i = 0; dir && i < m68k_game_count; i++)
+			if (m68k_games[i].machine == MAC &&
+				same_name(ldr_base_name(path), m68k_games[i].program))
 			{
-				loose_add(disk, dir, amiga_games[i].program);
-				loose_add(disk, dir, amiga_games[i].pictures[0]);
+				loose_add(disk, dir, m68k_games[i].program);
+				loose_add(disk, dir, m68k_games[i].pictures[0]);
 			}
 		free(dir);
 	}
@@ -526,10 +526,10 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 
 /* The same for a file or a folder: the first image of a folder that is a
    game. Writes the image's path if game_path isn't 0. */
-static const struct amiga_game *find_disk(const char *path, struct ldr_buf *disk,
+static const struct m68k_game *find_disk(const char *path, struct ldr_buf *disk,
 	type8 **program, char *game_path, size_t game_path_size)
 {
-	const struct amiga_game *g = 0;
+	const struct m68k_game *g = 0;
 	char *dir, **list = 0;
 	size_t count, i;
 	int is_dir;
@@ -561,7 +561,7 @@ static const struct amiga_game *find_disk(const char *path, struct ldr_buf *disk
    patches and with the interpreter's block where its own header was, the
    memory it expects to be clear after it, and two string sections of two
    bytes that nothing reads, as the game's text is in the program. */
-static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf *out)
+static int build_mag(const struct m68k_game *g, type8 *program, struct ldr_buf *out)
 {
 	type32 image = LDR_PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
 	type32 bss = be32(program + 10);
@@ -610,7 +610,7 @@ static int is_picture(const type8 *p, type32 length)
    picture gets a single black pixel, since the emulator doesn't check.
    The title, if there is one, gets the palettes of its lines from the
    program. Returns 0 if there are no pictures. */
-static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
+static int build_gfx(const struct m68k_game *g, const struct ldr_buf *disk,
 	const type8 *program, struct ldr_buf *out)
 {
 	type32 slot, length, pictures = 0;
@@ -665,11 +665,11 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 
 /* Entry points */
 
-static int amiga_load(const char *path, struct ms_loaded_game *game,
+static int m68k_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct ldr_buf disk, mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
-	const struct amiga_game *g;
+	const struct m68k_game *g;
 	type8 *program;
 	int ok;
 
@@ -720,11 +720,11 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	return ok;
 }
 
-static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
+static int m68k_identify(const char *path, char *ifid, size_t ifid_size,
 	char *game_path, size_t game_path_size, const char **title)
 {
 	struct ldr_buf disk;
-	const struct amiga_game *g;
+	const struct m68k_game *g;
 	type8 *program;
 
 	if (!(g = find_disk(path, &disk, &program, game_path, game_path_size)))
@@ -739,12 +739,12 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 /* Every game is on one disk. Which machine's it is, is told by what is on
    it, as a name would tell it: an .ipf or .stx image (an ST's) by its
    first bytes, the others by which machine's disk it can be read as. */
-static int amiga_image(const type8 *data, size_t size, const char **ifid,
+static int m68k_image(const type8 *data, size_t size, const char **ifid,
 	const char **title)
 {
 	static const int machines[] = { AMIGA, ATARI_ST, MAC };
 	int tracks = size >= 4 && (!memcmp(data, "CAPS", 4) || !memcmp(data, "RSY", 4));
-	const struct amiga_game *g = 0;
+	const struct m68k_game *g = 0;
 	size_t i;
 
 	if (size > MAX_DISK_SIZE || (size >= sizeof(loose_mark) &&
@@ -772,5 +772,5 @@ static int amiga_image(const type8 *data, size_t size, const char **ifid,
 }
 
 const struct ms_loader ms_loader_68k = {
-	amiga_name_matches, amiga_load, amiga_identify, amiga_image
+	m68k_name_matches, m68k_load, m68k_identify, m68k_image
 };

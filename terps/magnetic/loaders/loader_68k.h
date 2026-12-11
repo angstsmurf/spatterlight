@@ -10,7 +10,7 @@
 #include <stddef.h>
 #include "defs.h"
 
-enum { PACK_ICE = 2, PACK_MAC };
+enum { PACK_NONE, PACK_HUFFMAN, PACK_ICE, PACK_MAC };
 
 struct ldr_patch;
 
@@ -21,7 +21,7 @@ struct amiga_title
 	int music;      /* the program plays a tune: see amiga_music.h */
 };
 
-struct amiga_game
+struct m68k_game
 {
 	const char *title, *ifid;
 	int machine;
@@ -42,7 +42,7 @@ struct amiga_game
 	type32 front_size, front_kept;
 	const char *back;
 	type32 back_size;
-	int packed;              /* the program's file is Huffman coded (1)
+	int packed;              /* the program's file is Huffman coded (PACK_HUFFMAN)
 	                            or packed with Pack-Ice (PACK_ICE) or
 	                            as the Mac's Pawn is (PACK_MAC) */
 	type32 back_overlap;     /* bytes of the program's end that the back
@@ -57,8 +57,8 @@ struct amiga_game
 	const struct amiga_title *amiga_title;
 };
 
-extern const struct amiga_game amiga_games[];
-extern const size_t amiga_game_count;
+extern const struct m68k_game m68k_games[];
+extern const size_t m68k_game_count;
 
 /* unpack_68k.c. Each frees what it is given, and returns 0 if it can't. */
 type8 *unpack_68k_program(type8 *packed, type32 *length);
