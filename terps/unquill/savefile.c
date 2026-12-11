@@ -229,15 +229,48 @@ static int load_part(void)
     return 1;
 }
 
+/* What read_save found. */
+enum { SAVE_SPECTRUM, SAVE_C64, SAVE_SHORT, SAVE_BAD };
+
+/* Read a save file from str into buf, which holds C64_SAVE_LEN + 1 bytes,
+ * and close str. A Spectrum file is SAVE_FILE_LEN bytes, followed perhaps
+ * by where it was saved: *origin and from (cap bytes), see parts.c. In a
+ * C64 game a file that isn't one may be the C64 runtime's, if it is that
+ * long and no longer. */
+static int read_save(strid_t str, uchar *buf, int *origin, char *from,
+		     size_t cap)
+{
+    glui32 got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    int kind;
+
+    *origin = SAVED_UNKNOWN;
+    if (got < SAVE_FILE_LEN)
+	kind = SAVE_SHORT;
+    else if (save_file_fits(buf))
+    {
+	*origin = save_origin_read(str, from, cap);
+	kind = SAVE_SPECTRUM;
+    }
+    else if (arch == ARCH_C64)
+    {
+	got += glk_get_buffer_stream(str, (char *)buf + SAVE_FILE_LEN,
+				     C64_SAVE_LEN + 1 - SAVE_FILE_LEN);
+	kind = got == C64_SAVE_LEN && c64_save_fits(buf) ? SAVE_C64 : SAVE_BAD;
+    }
+    else
+	kind = SAVE_BAD;
+    glk_stream_close(str, NULL);
+    return kind;
+}
+
 void loadgame(void)
 {
     uchar buf[C64_SAVE_LEN + 1];
     char from[256];
     frefid_t fref;
     strid_t str;
-    glui32 got;
     int origin;
-	/* input_count when the player last cancelled the file dialog. */
+    /* input_count when the player last cancelled the file dialog. */
     static unsigned long cancelled_at = (unsigned long)-1;
 
     opch32('\n');
@@ -271,40 +304,26 @@ void loadgame(void)
 	glk_put_string("Could not open the save file.\n");
 	return;
     }
-    got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
-    if (got == SAVE_FILE_LEN && arch == ARCH_C64 && !save_file_fits(buf))
+    switch (read_save(str, buf, &origin, from, sizeof from))
     {
-	/* A C64 runtime's file, if it is that long and no longer. */
-	got += glk_get_buffer_stream(str, (char *)buf + SAVE_FILE_LEN,
-				     C64_SAVE_LEN + 1 - SAVE_FILE_LEN);
-	glk_stream_close(str, NULL);
-	if (got == C64_SAVE_LEN && c64_save_fits(buf))
-	{
-	    c64_save_unpack(buf);
-	    return;
-	}
-	not_suitable();
-	return;
-    }
-    origin = got == SAVE_FILE_LEN ? save_origin_read(str, from, sizeof from)
-				  : SAVED_UNKNOWN;
-    glk_stream_close(str, NULL);
-    if (got < SAVE_FILE_LEN)
-    {
+    case SAVE_SHORT:
 	glk_put_string("Read error on the save file.\n");
-	return;
-    }
-    if (!save_file_fits(buf))
-    {
+	break;
+    case SAVE_BAD:
 	not_suitable();
-	return;
-    }
-    unpack_state(buf + 3);
+	break;
+    case SAVE_C64:
+	c64_save_unpack(buf);
+	break;
+    case SAVE_SPECTRUM:
+	unpack_state(buf + 3);
 	/* The runner loads a position saved in any game; say whose it was. */
-    if (origin == SAVED_ELSEWHERE)
-    {
-	glk_put_string("[This position was saved in ");
-	glk_put_string(from);
-	glk_put_string(".]\n");
+	if (origin == SAVED_ELSEWHERE)
+	{
+	    glk_put_string("[This position was saved in ");
+	    glk_put_string(from);
+	    glk_put_string(".]\n");
+	}
+	break;
     }
 }
