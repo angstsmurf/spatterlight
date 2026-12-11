@@ -1029,6 +1029,7 @@
 		C36797D52EF0415B008A6A0D /* apple2draw.h in Headers */ = {isa = PBXBuildFile; fileRef = C36797CE2EF0415B008A6A0D /* apple2draw.h */; };
 		C36797D72EF0415B008A6A0D /* c64a8draw.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797D12EF0415B008A6A0D /* c64a8draw.c */; };
 		C36797D82EF0415B008A6A0D /* pcdraw.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797D32EF0415B008A6A0D /* pcdraw.c */; };
+		C3109FD62798B19F00854ED0 /* pixelruns.c in Sources */ = {isa = PBXBuildFile; fileRef = C3109FD72798B19F00854ED0 /* pixelruns.c */; };
 		C36797D92EF0415B008A6A0D /* apple2draw.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797CF2EF0415B008A6A0D /* apple2draw.c */; };
 		C36797DA2EF0515E008A6A0D /* libsagagraphics.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C36797CA2EF040F7008A6A0D /* libsagagraphics.a */; };
 		C36797DD2EF0516A008A6A0D /* libsagagraphics.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C36797CA2EF040F7008A6A0D /* libsagagraphics.a */; };
@@ -3765,6 +3766,8 @@
 		C36797D02EF0415B008A6A0D /* c64a8draw.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = c64a8draw.h; sourceTree = "<group>"; };
 		C36797D12EF0415B008A6A0D /* c64a8draw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = c64a8draw.c; sourceTree = "<group>"; };
 		C36797D32EF0415B008A6A0D /* pcdraw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = pcdraw.c; sourceTree = "<group>"; };
+		C3109FD72798B19F00854ED0 /* pixelruns.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = pixelruns.c; sourceTree = "<group>"; };
+		C3109FD82798B19F00854ED0 /* pixelruns.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pixelruns.h; sourceTree = "<group>"; };
 		C36797E02EF0B43A008A6A0D /* c64a8scott.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = c64a8scott.h; sourceTree = "<group>"; };
 		C36797E12EF0B43A008A6A0D /* c64a8scott.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = c64a8scott.c; sourceTree = "<group>"; };
 		C36797E42EF0B884008A6A0D /* sagadraw_glue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sagadraw_glue.h; sourceTree = "<group>"; };
@@ -7049,6 +7052,8 @@
 				C3CA11ECC0DE000000000011 /* sagadraw_host.h */,
 				C3F27EF02EF6037B00B7D716 /* pcdraw.h */,
 				C36797D32EF0415B008A6A0D /* pcdraw.c */,
+				C3109FD82798B19F00854ED0 /* pixelruns.h */,
+				C3109FD72798B19F00854ED0 /* pixelruns.c */,
 			);
 			path = common_sagadraw;
 			sourceTree = "<group>";
@@ -10002,6 +10007,7 @@
 			files = (
 				C36797D72EF0415B008A6A0D /* c64a8draw.c in Sources */,
 				C36797D82EF0415B008A6A0D /* pcdraw.c in Sources */,
+				C3109FD62798B19F00854ED0 /* pixelruns.c in Sources */,
 				C36797D92EF0415B008A6A0D /* apple2draw.c in Sources */,
 				C3CA11ECC0DE000000000007 /* gm_artifact.c in Sources */,
 			);

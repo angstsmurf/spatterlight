@@ -26,6 +26,7 @@
 #include "loaddatabase.h"
 #include "c64a8draw.h"
 #include "pcdraw.h"
+#include "pixelruns.h"
 #include "sagadraw_glue.h"
 #include "stdraw.h"
 
@@ -197,58 +198,14 @@ int ImageNumberFromName(const char *name)
     return (name[2] - '0') * 10 + name[3] - '0';
 }
 
-/* Pictures are drawn a pixel at a time, mostly left to right in runs
-   of one colour. Each fill_rect is a round trip to the window server,
-   so a run is collected here and sent as a single rectangle. */
-static struct {
-    glui32 color;
-    glsi32 x, y;
-    glui32 width, height;
-} pending_run;
-
-/* Send the run collected so far to the graphics window. Must be called
-   before anything else draws to or clears the window, and when a
+/* The pixels of a picture are sent as rectangles (pixelruns.c). Must be
+   flushed before anything else draws to or clears the window, and when a
    picture is finished. */
+static PixelRuns pixel_runs;
+
 static void FlushPixels(void)
 {
-    if (pending_run.width == 0)
-        return;
-    if (Graphics != NULL) {
-        blank_window = NULL;
-        glk_window_fill_rect(Graphics, pending_run.color, pending_run.x,
-            pending_run.y, pending_run.width, pending_run.height);
-    }
-    pending_run.width = 0;
-}
-
-static void FillRun(glui32 color, glsi32 x, glsi32 y, glui32 width, glui32 height)
-{
-    if (width == 0 || height == 0)
-        return;
-
-    glsi32 right = x + (glsi32)width;
-    glsi32 pending_right = pending_run.x + (glsi32)pending_run.width;
-
-    /* A rectangle of the same colour on the same row that touches or
-       overlaps the collected run covers the same pixels when joined to
-       it. Anything else is drawn after the run, keeping the order. */
-    if (pending_run.width != 0 && color == pending_run.color
-        && y == pending_run.y && height == pending_run.height
-        && x <= pending_right && right >= pending_run.x) {
-        if (x < pending_run.x)
-            pending_run.x = x;
-        if (right > pending_right)
-            pending_right = right;
-        pending_run.width = (glui32)(pending_right - pending_run.x);
-        return;
-    }
-
-    FlushPixels();
-    pending_run.color = color;
-    pending_run.x = x;
-    pending_run.y = y;
-    pending_run.width = width;
-    pending_run.height = height;
+    PixelRunsFlush(&pixel_runs, Graphics);
 }
 
 void PutDoublePixel(glsi32 xpos, glsi32 ypos, int32_t color) {
@@ -280,7 +237,9 @@ void PutPixelWithWidth(glsi32 xpos, glsi32 ypos, int32_t color, int pixelwidth)
     }
     ypos += y_offset;
 
-    FillRun(pal[color], xpos, ypos, pixel_size * pixelwidth, pixel_size);
+    if (Graphics != NULL)
+        blank_window = NULL;
+    PixelRunsFill(&pixel_runs, Graphics, pal[color], xpos, ypos, pixel_size * pixelwidth, pixel_size);
 }
 
 void SetColor(int32_t index, glui32 color)

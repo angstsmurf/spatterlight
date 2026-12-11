@@ -140,6 +140,7 @@ EXTRACT_SRCS := extract_images.c extract_stubs.c \
     $(SCOTT)/games/*.c $(SCOTT)/ti994a/*.c)) \
   $(TERPS)/common_sagadraw/apple2draw.c $(TERPS)/common_sagadraw/c64a8draw.c \
   $(TERPS)/common_sagadraw/pcdraw.c $(TERPS)/common_sagadraw/gm_artifact.c \
+  $(TERPS)/common_sagadraw/pixelruns.c \
   $(TERPS)/common_sagadraw/gm_vector.c \
   $(TERPS)/common_utils/memory_allocation.c $(TERPS)/common_utils/common_file_utils.c \
   $(TERPS)/common_utils/companion_search.c \

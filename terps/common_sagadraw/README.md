@@ -1,7 +1,7 @@
 # terps/common_sagadraw
 
 The picture renderers shared by `terps/scott` (`graphics/`, `containers/`), `terps/plus`
-and `terps/comprehend`. 1447 lines:
+and `terps/comprehend`. 1816 lines:
 
 | File | What | Used by |
 |---|---|---|
@@ -9,6 +9,7 @@ and `terps/comprehend`. 1447 lines:
 | `c64a8draw.c/.h` | C64 and Atari 8-bit SAGA images: RLE decode, colour mapping, `enum c64a8_variant` | scott, plus |
 | `atari8_palette.h` | the 256-entry Atari 8-bit palette, unmodified | c64a8draw, magnetic `loader_atari8.c` |
 | `pcdraw.c/.h` | DOS `.PAK` CGA images | scott, plus |
+| `pixelruns.c/.h` | the pixels of a bitmap picture joined into runs along a row and runs stacked into blocks, so one `glk_window_fill_rect` covers many | scott `sagagraphics.c`, plus `graphics.c` |
 | `gm_vector.c/.h` | Graphics Magician cursor, line and brush code, 6502 write for write | scott `apple2_vector_draw.c`, comprehend |
 | `gm_artifact.c/.h` | NTSC artifact colours for hi-res and double hi-res lines, `gm_apple2_palette` | apple2draw, comprehend |
 | `gm_hires.h` | page size, rows, columns, `gm_row_address`, `gm_row_from_offset` | all of the above, scott, comprehend |
