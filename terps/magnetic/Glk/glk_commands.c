@@ -44,29 +44,28 @@ gms_say_on_or_off (const char *name)
 /*
  * A stream the player turns on and off with a "glk" command: the
  * transcript, the input log and the read log.  name is how messages speak
- * of it, and off_name how the message for turning it off does.  usage and
- * mode are for the file the player is asked for; echo makes the stream the
- * main window's echo stream while it is open.
+ * of it.  usage and mode are for the file the player is asked for; echo
+ * makes the stream the main window's echo stream while it is open.
  */
 typedef struct {
-  const char *name, *off_name;
+  const char *name;
   strid_t *stream;
   glui32 usage, mode;
   int echo;
 } gms_stream_command_t;
 
 static const gms_stream_command_t GMS_SCRIPT = {
-  "Glk transcript", "Glk transcript", &gms_stream.transcript,
+  "Glk transcript", &gms_stream.transcript,
   fileusage_Transcript | fileusage_TextMode, filemode_WriteAppend, TRUE
 };
 
 static const gms_stream_command_t GMS_INPUTLOG = {
-  "Glk input logging", "Glk input log", &gms_stream.inputlog,
+  "Glk input logging", &gms_stream.inputlog,
   fileusage_InputRecord | fileusage_BinaryMode, filemode_WriteAppend, FALSE
 };
 
 static const gms_stream_command_t GMS_READLOG = {
-  "Glk read log", "Glk read log", &gms_stream.readlog,
+  "Glk read log", &gms_stream.readlog,
   fileusage_InputRecord | fileusage_BinaryMode, filemode_Read, FALSE
 };
 
@@ -123,7 +122,7 @@ gms_command_stream (const gms_stream_command_t *command, const char *argument)
       if (command->echo)
         glk_window_set_echo_stream (gms_window.main, NULL);
 
-      gms_normal_string (command->off_name);
+      gms_normal_string (command->name);
       gms_normal_string (" is now off.\n");
     }
 
