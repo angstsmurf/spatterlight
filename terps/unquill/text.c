@@ -52,7 +52,7 @@ void text_char(uchar c)
  * `last` is the printable character before it but a space, or 0. */
 static int c64_row_wrap(ushort addr, uchar last)
 {
-    int used = (xpos == 0 && !op_linefeed) ? 40 : xpos, word = 0;
+    int used = (xpos == 0 && !op_linefeeds()) ? 40 : xpos, word = 0;
     uchar c;
 
     if (ends_sentence(last) || last == 0)

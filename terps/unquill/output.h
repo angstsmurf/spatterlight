@@ -44,7 +44,7 @@ void op_pad_row(void);		/* spaces to the row's end */
 void raw_log(char ch);		/* see UNQUILL_RAWLOG */
 void raw_log_mark(const char *what);	/* see UNQUILL_RAWLOG */
 
-extern int op_linefeed;		/* the line feeds opch32() last printed in a row */
+int op_linefeeds(void);		/* the line feeds opch32() last printed in a row */
 void pad_reset(void);		/* forget the rows padded with spaces */
 
 /* Where opch32() is on the row, and what it last printed, to be put back

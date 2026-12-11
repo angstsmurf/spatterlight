@@ -21,18 +21,37 @@
 #include "settings.h"
 #include "words.h"
 
-/* What opch32() last printed: a space, and how many line feeds in a row. */
-static int op_space = 0;
-int op_linefeed = 0;
+/* What opch32() last printed, and what it holds back. The padding (pad)
+ * and the row's end (edge) have structs of their own, below. */
+static struct {
+    int space;		/* the last character was a space */
+    int linefeed;	/* how many line feeds in a row it last printed */
+    /* A text that starts at column 0 by xpos but goes on from text already
+     * on the row: its leading space separates the two, so it is printed.
+     * Set by oneitem(), cleared by the next character. */
+    int keep_space;
+    /* A space printed outside a captured description, held back until the
+     * next character: a backspace and a letter may take it back. */
+    int space_held;
 
-/* A text that starts at column 0 by xpos but goes on from text already on
- * the row: its leading space separates the two, so it is printed. Set by
- * oneitem(), cleared by the next character. */
-static int op_keep_space = 0;
+    char prev, prev2, prev3;	/* the last three characters, for a backspace */
+    int back_over_space;	/* a backspace after a word and a space */
+
+    /* The letters of the word being printed, across rows. */
+    char word[SCREEN_COLS_MAX];
+    int word_len;
+    int word_compound;	/* after a hyphen: "skull-and" */
+    int word_double;	/* after "--" */
+} op;
+
+int op_linefeeds(void)
+{
+    return op.linefeed;
+}
 
 struct column op_column_save(void)
 {
-    struct column c = { xpos, op_space, op_linefeed, op_keep_space };
+    struct column c = { xpos, op.space, op.linefeed, op.keep_space };
 
     return c;
 }
@@ -40,27 +59,27 @@ struct column op_column_save(void)
 void op_column_restore(struct column c)
 {
     xpos = c.xpos;
-    op_space = c.space;
-    op_linefeed = c.linefeed;
-    op_keep_space = c.keep_space;
+    op.space = c.space;
+    op.linefeed = c.linefeed;
+    op.keep_space = c.keep_space;
 }
 
 void op_at_line_start(void)
 {
     xpos = 0;
-    op_space = 0;
-    op_linefeed = 1;
+    op.space = 0;
+    op.linefeed = 1;
 }
 
 void op_at_column(int col)
 {
     xpos = (char)col;
-    op_space = op_linefeed = 0;
+    op.space = op.linefeed = 0;
 }
 
 void op_text_from_column_0(void)
 {
-    op_keep_space = xpos != 0;
+    op.keep_space = xpos != 0;
     xpos = 0;
 }
 
@@ -251,10 +270,6 @@ static struct {
     int double_dash;	/* "--" came before the word */
 } edge;
 
-/* A space printed outside a captured description, held back until the
- * next character: a backspace and a letter may take it back (opch32). */
-static int op_space_held = 0;
-
 /* Print the hyphen held at the row's end, as edge.hyphen and what came
  * after it say, and leave it decided. */
 static void edge_flush_hyphen(void)
@@ -296,9 +311,9 @@ static void edge_flush_hyphen(void)
  * the letters after it finish the word listed, and then the letters. */
 void op_flush(void)
 {
-    if (op_space_held)
+    if (op.space_held)
     {
-	op_space_held = 0;
+	op.space_held = 0;
 	put_ch(' ');
     }
     if (!edge.holding)
@@ -322,21 +337,11 @@ static void op_put(char ch)
     else if (ch == ' ' && !cap.on)
     {
 	op_flush();
-	op_space_held = 1;
+	op.space_held = 1;
     }
     else
 	put_ch(ch);
 }
-
-/* The last two characters opch32() was given, for a backspace. */
-static char op_prev = 0, op_prev2 = 0, op_prev3 = 0;
-static int op_back_over_space = 0;
-
-/* The letters of the word opch32() is printing, across rows. */
-static char op_word[SCREEN_COLS_MAX];
-static int op_word_len = 0;
-static int op_word_compound = 0;	/* after a hyphen: "skull-and" */
-static int op_word_double = 0;	/* after "--" */
 
 /* A word broken with a hyphen at the row's end ("draw-" "bridge"), or a
  * column before it with a space after it (L'occhio del condor's "CON- "
@@ -378,14 +383,14 @@ static void edge_end_held(char ch, int swallow)
  * it; if so, hold it back with the word, until the next row's word ends. */
 static int edge_hold_hyphen(char ch)
 {
-    if (ch != '-' || !op_word_len || runner.wraps || edge.holding
+    if (ch != '-' || !op.word_len || runner.wraps || edge.holding
 	|| (xpos != SCREEN_COLS - 1 && xpos != SCREEN_COLS - 2))
 	return 0;
-    memcpy(edge.word_end, op_word, op_word_len);
-    edge.word_end_len = op_word_len;
+    memcpy(edge.word_end, op.word, op.word_len);
+    edge.word_end_len = op.word_len;
     edge.hyphen = xpos == SCREEN_COLS - 1 ? 1 : 2;
-    edge.compound = op_word_compound;
-    edge.double_dash = op_word_double;
+    edge.compound = op.word_compound;
+    edge.double_dash = op.word_double;
     edge.holding = 1;
     return 1;
 }
@@ -400,11 +405,11 @@ static int op_back_over(char ch)
 {
     int taken = 0;
 
-    if (op_back_over_space && ch != ' ' && ch != '\n' && ch != 8)
+    if (op.back_over_space && ch != ' ' && ch != '\n' && ch != 8)
     {
-	if (op_space_held)
+	if (op.space_held)
 	{
-	    op_space_held = 0;
+	    op.space_held = 0;
 	    taken = 1;
 	}
 	else if (cap.on && !edge.holding && cap.text.len
@@ -415,11 +420,11 @@ static int op_back_over(char ch)
 	    taken = 1;
 	}
     }
-    op_back_over_space = ch == 8 && op_prev == ' ' && op_prev2 != ' '
-	&& op_prev2 != '\n' && op_prev2 != 0;
-    op_prev3 = op_prev2;
-    op_prev2 = op_prev;
-    op_prev = ch;
+    op.back_over_space = ch == 8 && op.prev == ' ' && op.prev2 != ' '
+	&& op.prev2 != '\n' && op.prev2 != 0;
+    op.prev3 = op.prev2;
+    op.prev2 = op.prev;
+    op.prev = ch;
     return taken;
 }
 
@@ -427,20 +432,20 @@ static int op_back_over(char ch)
  * for the row's end. */
 static void op_track_words(char ch)
 {
-    if (is_word_char(ch) && !op_word_len)
+    if (is_word_char(ch) && !op.word_len)
     {
-	op_word_compound = op_prev2 == '-';
-	op_word_double = op_prev2 == '-' && op_prev3 == '-';
+	op.word_compound = op.prev2 == '-';
+	op.word_double = op.prev2 == '-' && op.prev3 == '-';
     }
-    if (is_word_char(ch) && op_word_len < SCREEN_COLS_MAX)
-	op_word[op_word_len++] = ch;
+    if (is_word_char(ch) && op.word_len < SCREEN_COLS_MAX)
+	op.word[op.word_len++] = ch;
     else if (ch != 8)
-	op_word_len = 0;
+	op.word_len = 0;
 
     if (!is_letter(ch) || xpos == 0)
     {
 	edge.left_len = 0;
-	edge.left_before = is_letter(ch) ? op_prev2 : ch;
+	edge.left_before = is_letter(ch) ? op.prev2 : ch;
     }
     if (is_letter(ch) && edge.left_len < SCREEN_COLS_MAX)
 	edge.left[edge.left_len++] = ch;
@@ -478,8 +483,8 @@ static void op_row_end(char ch)
  * can be taken back, it prints nothing. */
 void opch32(char ch)
 {
-    int space = op_space;
-    int linefeed = op_linefeed;
+    int space = op.space;
+    int linefeed = op.linefeed;
     int col = xpos;
     int hyphen_edge, swallow;
 
@@ -497,11 +502,11 @@ void opch32(char ch)
 	space = 0;
 
     if (!(space && ch == ' ') && !(linefeed && ch == '\n')
-	&& !(xpos == 0 && ch == ' ' && !op_keep_space
+	&& !(xpos == 0 && ch == ' ' && !op.keep_space
 	     && (!runner.wraps || linefeed))
 	&& !hyphen_edge && !swallow && ch != 8)
 	op_put(ch);
-    op_keep_space = 0;
+    op.keep_space = 0;
     op_track_words(ch);
 
     /* a backspace leaves the count of spaces alone */
@@ -539,8 +544,8 @@ void opch32(char ch)
     }
     if (col >= 0)
 	pad_track(ch, col, 0);
-    op_space = space;
-    op_linefeed = linefeed;
+    op.space = space;
+    op.linefeed = linefeed;
 }
 
 /* The rest of the row, as padding. To probe(), graphics on either side of
@@ -595,8 +600,8 @@ void opgfx(uchar ch)
 	op_flush();
 	glk_put_char_uni(u);
     }
-    op_space = 0;
-    op_linefeed = 0;
+    op.space = 0;
+    op.linefeed = 0;
     if (xpos == SCREEN_COLS - 1)
     {
 	put_ch(' ');	/* the line wraps here, as opch32() does it */
