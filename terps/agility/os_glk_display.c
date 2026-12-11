@@ -75,6 +75,21 @@ gagt_display_provide_help_hint (glui32 current_style)
 
 
 /*
+ * gagt_put_run()
+ *
+ * Send string[start..end) to Glk in the current style, if it is not empty.
+ * The page display and the special paragraphs both collect a run of
+ * characters this way until the style changes.
+ */
+void
+gagt_put_run (const glui32 *string, int start, int end)
+{
+  if (end > start)
+    glk_put_buffer_uni ((glui32 *) string + start, end - start);
+}
+
+
+/*
  * gagt_display_text_element()
  *
  * Display an element of a buffer string using matching packed attributes.
@@ -121,7 +136,7 @@ gagt_display_text_element (const glui32 *string,
       style = gagt_select_style (&attribute_set);
       if (style != set_style)
         {
-          glk_put_buffer_uni ((glui32 *) string + marker, index - marker);
+          gagt_put_run (string, marker, index);
           marker = index;
           glk_set_style (style);
           set_style = style;
@@ -129,8 +144,7 @@ gagt_display_text_element (const glui32 *string,
     }
 
   /* Output any remaining delayed characters. */
-  if (marker < length)
-    glk_put_buffer_uni ((glui32 *) string + marker, length - marker);
+  gagt_put_run (string, marker, length);
 
   return set_style;
 }

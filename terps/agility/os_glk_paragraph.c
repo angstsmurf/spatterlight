@@ -141,6 +141,70 @@ gagt_find_blank_line_block_end (const gagt_lineref_t begin)
 
 
 /*
+ * gagt_line_is_far_indented()
+ *
+ * Is the line indented by more than a quarter of the screen width?  Lines
+ * that far in say nothing about the shape of a paragraph.
+ */
+static int
+gagt_line_is_far_indented (const gagt_lineref_t line)
+{
+  return line->indent > screen_width / 4;
+}
+
+
+/*
+ * gagt_find_titled_paragraph_end()
+ *
+ * Helper for gagt_find_paragraph_end(), for a second line indented more
+ * than the first.  This may indicate a title line, followed by normal
+ * indented paragraphing.  In this case, use the second line indentation
+ * as the reference, and begin searching at the next line.  This finds
+ *
+ * ksjdkfjask ksadf
+ *     kajskd fksjkfj jfkj jfkslaj fksjlfj jkjskjlfa j fjksal
+ * sjkkdjf sj fkjkajkdlfj lsjak dfjk djkfjskl dklf alks dfll
+ * fjksja jkj dksja kjdk kaj dskfj aksjdf aksjd kfjaks fjks
+ *
+ * and
+ *
+ * asdfj kjsdf kjs
+ *     akjsdkj fkjs kdjfa lskjdl fjalsj dlfjksj kdj fjkd jlsjd
+ *     jalksj jfk slj lkfjsa lkjd lfjlaks dlfkjals djkj alsjd
+ *     kj jfksj fjksjl alkjs dlkjf lakjsd fkjas ldkj flkja fsd
+ */
+static gagt_lineref_t
+gagt_find_titled_paragraph_end (const gagt_lineref_t second_line)
+{
+  gagt_lineref_t third_line;
+
+  /*
+   * See if we have a third buffer line to look at.  If we don't, or if
+   * we do but it's blank, the paragraph ends here.
+   */
+  third_line = gagt_get_next_page_line (second_line);
+  if (!third_line || third_line->is_blank)
+    return second_line;
+
+  /* As in gagt_find_paragraph_end(), give up on gross indentation. */
+  if (gagt_line_is_far_indented (second_line)
+      || gagt_line_is_far_indented (third_line))
+    return gagt_find_blank_line_block_end (third_line);
+
+  /*
+   * If the second line indentation exceeds the third, this is probably
+   * a paragraph with a title line.  In this case, end the paragraph on
+   * a return to the indentation of the second line.  If not, just find
+   * the next blank line.
+   */
+  if (second_line->indent > third_line->indent)
+    return gagt_find_block_end (third_line, second_line->indent);
+
+  return gagt_find_blank_line_block_end (third_line);
+}
+
+
+/*
  * gagt_find_paragraph_end()
  *
  * Find and return the apparent end of a paragraph from the page buffer,
@@ -169,8 +233,8 @@ gagt_find_paragraph_end (const gagt_lineref_t first_line)
    * If either line is grossly indented, forget about trying to infer
    * anything from this, and just break the paragraph on the next blank line.
    */
-  if (first_line->indent > screen_width / 4
-      || second_line->indent > screen_width / 4)
+  if (gagt_line_is_far_indented (first_line)
+      || gagt_line_is_far_indented (second_line))
     {
       return gagt_find_blank_line_block_end (second_line);
     }
@@ -189,59 +253,10 @@ gagt_find_paragraph_end (const gagt_lineref_t first_line)
       return gagt_find_block_end (second_line, first_line->indent);
     }
 
-  /*
-   * If the second line is more indented than the first, this may indicate
-   * a title line, followed by normal indented paragraphing.  In this case,
-   * use the second line indentation as the reference, and begin searching
-   * at the next line.  This finds
-   *
-   * ksjdkfjask ksadf
-   *     kajskd fksjkfj jfkj jfkslaj fksjlfj jkjskjlfa j fjksal
-   * sjkkdjf sj fkjkajkdlfj lsjak dfjk djkfjskl dklf alks dfll
-   * fjksja jkj dksja kjdk kaj dskfj aksjdf aksjd kfjaks fjks
-   *
-   * and
-   *
-   * asdfj kjsdf kjs
-   *     akjsdkj fkjs kdjfa lskjdl fjalsj dlfjksj kdj fjkd jlsjd
-   *     jalksj jfk slj lkfjsa lkjd lfjlaks dlfkjals djkj alsjd
-   *     kj jfksj fjksjl alkjs dlkjf lakjsd fkjas ldkj flkja fsd
-   */
+  /* A second line indented more than the first may follow a title. */
   else if (second_line->indent > first_line->indent)
     {
-      gagt_lineref_t third_line;
-
-      /*
-       * See if we have a third buffer line to look at.  If we don't, or if
-       * we do but it's blank, the paragraph ends here.
-       */
-      third_line = gagt_get_next_page_line (second_line);
-      if (!third_line || third_line->is_blank)
-        {
-          return second_line;
-        }
-
-      /* As above, give up on gross indentation. */
-      if (second_line->indent > screen_width / 4
-          || third_line->indent > screen_width / 4)
-        {
-          return gagt_find_blank_line_block_end (third_line);
-        }
-
-      /*
-       * If the second line indentation exceeds the third, this is probably
-       * a paragraph with a title line.  In this case, end the paragraph on
-       * a return to the indentation of the second line.  If not, just find
-       * the next blank line.
-       */
-      else if (second_line->indent > third_line->indent)
-        {
-          return gagt_find_block_end (third_line, second_line->indent);
-        }
-      else
-        {
-          return gagt_find_blank_line_block_end (third_line);
-        }
+      return gagt_find_titled_paragraph_end (second_line);
     }
 
   /*
@@ -273,7 +288,7 @@ gagt_find_paragraph_end (const gagt_lineref_t first_line)
 static int
 gagt_line_is_wait_prompt (const gagt_lineref_t line)
 {
-  static const char prompt[] = "--- HIT ANY KEY ---";
+  static const char prompt[] = GAGT_WAIT_PROMPT;
 
   return line->real_length == sizeof prompt - 1
          && gagt_strncasecmpuni (line->buffer.data + line->indent,

@@ -101,6 +101,28 @@ static const char *const GAGT_HYPHEN_COMPASS[] = {
   "north", "south", "east", "west", NULL
 };
 
+/* Prefixes long enough to pass for a word, which still join: "dis-". */
+static const char *const GAGT_HYPHEN_PREFIXES[] = {
+  "dis", NULL
+};
+
+/*
+ * Endings of an adverb before an adjective, "recently-built", or of one of
+ * the tens before a unit, "forty-six", given a left half of at least
+ * GAGT_HYPHEN_MIN_ADVERB letters.
+ */
+static const char *const GAGT_HYPHEN_ADVERB_ENDS[] = {
+  "ly", "ty", NULL
+};
+
+/*
+ * A left half shorter than GAGT_HYPHEN_MIN_WORD letters is a prefix, and a
+ * number's right half needs as many to be something counted.  A lone lower
+ * case vowel before the hyphen is a first syllable, "a-" and "round".
+ */
+enum { GAGT_HYPHEN_MIN_WORD = 3, GAGT_HYPHEN_MIN_ADVERB = 5 };
+static const char *const GAGT_HYPHEN_VOWELS = "aeiou";
+
 /* Does left|right match a table entry, with "*" matching any half? */
 static int
 gagt_hyphen_listed (const char *const table[],
@@ -143,6 +165,27 @@ gagt_hyphen_word_in (const char *const table[], const char *word, int prefix)
 }
 
 
+/* Does word end in one of the table's endings? */
+static int
+gagt_hyphen_ends_in (const char *const table[], const char *word)
+{
+  size_t length;
+  int index;
+
+  length = strlen (word);
+  for (index = 0; table[index]; index++)
+    {
+      size_t ending;
+
+      ending = strlen (table[index]);
+      if (length >= ending && strcmp (word + length - ending, table[index]) == 0)
+        return TRUE;
+    }
+
+  return FALSE;
+}
+
+
 /*
  * Copy the length letters at data, lower cased, into half; return FALSE if
  * they do not fit.
@@ -161,13 +204,24 @@ gagt_hyphen_get_half (const glui32 *data, int length, char *half, int size)
   return TRUE;
 }
 
-/* Should the hyphen ending line stay when the line is joined to next_line? */
-static int
-gagt_line_keeps_hyphen (const gagt_lineref_t line,
-                        const gagt_lineref_t next_line)
+/* What the shape of a line break says about its hyphen. */
+typedef enum {
+  GAGT_HYPHEN_JOIN,   /* drop the hyphen and join the halves */
+  GAGT_HYPHEN_KEEP,   /* keep the hyphen */
+  GAGT_HYPHEN_WORDS   /* undecided: ask gagt_hyphen_keep() about the halves */
+} gagt_hyphen_shape_t;
+
+/*
+ * gagt_hyphen_shape()
+ *
+ * Settle the clear cases from the characters either side of the break, in
+ * this order, and otherwise copy the two halves, lower cased, into left and
+ * right (each of size bytes).
+ */
+static gagt_hyphen_shape_t
+gagt_hyphen_shape (const gagt_lineref_t line, const gagt_lineref_t next_line,
+                   char *left, char *right, int size)
 {
-  char left[32], right[32];
-  const char *left_end;
   const glui32 *data, *next_data;
   int hyphen, start, next_start, end, index;
 
@@ -183,14 +237,15 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
   /* A compound that already has a hyphen, "hack-and-", keeps this one. */
   if (start > line->indent + 1 && data[start - 1] == '-'
       && gagt_uni_isalpha (data[start - 2]))
-    return TRUE;
+    return GAGT_HYPHEN_KEEP;
 
   /*
    * So does a letter on its own, "T-shirt" or "t-handle", but a lower case
    * vowel is the first syllable of a word: "a-" and "round".
    */
   if (hyphen - start == 1)
-    return strchr ("aeiou", (int) data[start]) == NULL;
+    return strchr (GAGT_HYPHEN_VOWELS, (int) data[start]) == NULL
+           ? GAGT_HYPHEN_KEEP : GAGT_HYPHEN_JOIN;
 
   /* The right half: the letters starting the next line. */
   next_data = next_line->buffer.data;
@@ -207,29 +262,43 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
    * "Pre-" and "1956".  Characters outside ASCII are left alone.
    */
   if (index == next_start)
-    return next_start < end && next_data[next_start] < 128;
+    return next_start < end && next_data[next_start] < 128
+           ? GAGT_HYPHEN_KEEP : GAGT_HYPHEN_JOIN;
 
   /* More of a compound, "black-" and "and-white", keeps the hyphen too. */
   if (index + 1 < end && next_data[index] == '-'
       && gagt_uni_isalpha (next_data[index + 1]))
-    return TRUE;
+    return GAGT_HYPHEN_KEEP;
 
-  if (!gagt_hyphen_get_half (data + start, hyphen - start,
-                             left, sizeof (left))
+  if (!gagt_hyphen_get_half (data + start, hyphen - start, left, size)
       || !gagt_hyphen_get_half (next_data + next_start, index - next_start,
-                                right, sizeof (right)))
-    return FALSE;
+                                right, size))
+    return GAGT_HYPHEN_JOIN;
 
   /* A capital after a lower case letter starts a word: "Anglo-Saxon". */
   if (gagt_uni_islower (data[hyphen - 1]) && gagt_uni_isupper (next_data[next_start]))
-    return TRUE;
+    return GAGT_HYPHEN_KEEP;
 
+  return GAGT_HYPHEN_WORDS;
+}
+
+/*
+ * gagt_hyphen_keep()
+ *
+ * Does the hyphen between the lower case halves left and right belong to
+ * the word?  The rules are tried in this order, which was settled by
+ * experiment on the games' texts.
+ */
+static int
+gagt_hyphen_keep (const char *left, const char *right)
+{
   /*
    * A word ending is no half of a compound, and neither is a left half too
    * short to be more than a prefix: "un-", "re-", "dis-".
    */
   if (gagt_hyphen_word_in (GAGT_HYPHEN_SUFFIXES, right, FALSE)
-      || strlen (left) < 3 || strcmp (left, "dis") == 0)
+      || strlen (left) < GAGT_HYPHEN_MIN_WORD
+      || gagt_hyphen_word_in (GAGT_HYPHEN_PREFIXES, left, FALSE))
     return FALSE;
 
   if (gagt_hyphen_listed (GAGT_HYPHEN_KEEPS, left, right))
@@ -244,17 +313,31 @@ gagt_line_keeps_hyphen (const gagt_lineref_t line,
    * An adverb before an adjective, "recently-built", "wickedly-dense", or
    * one of the tens before a unit: "forty-six".
    */
-  left_end = left + strlen (left) - 2;
-  if (strlen (left) >= 5
-      && (strcmp (left_end, "ly") == 0 || strcmp (left_end, "ty") == 0))
+  if (strlen (left) >= GAGT_HYPHEN_MIN_ADVERB
+      && gagt_hyphen_ends_in (GAGT_HYPHEN_ADVERB_ENDS, left))
     return TRUE;
 
   /* A number before what it counts: "five-minute", "three-piece". */
   if (gagt_hyphen_word_in (GAGT_HYPHEN_NUMBERS, left, FALSE)
-      && strlen (right) >= 3)
+      && strlen (right) >= GAGT_HYPHEN_MIN_WORD)
     return TRUE;
 
   return FALSE;
+}
+
+/* Should the hyphen ending line stay when the line is joined to next_line? */
+static int
+gagt_line_keeps_hyphen (const gagt_lineref_t line,
+                        const gagt_lineref_t next_line)
+{
+  char left[32], right[32];
+  gagt_hyphen_shape_t shape;
+
+  shape = gagt_hyphen_shape (line, next_line, left, right, sizeof (left));
+  if (shape != GAGT_HYPHEN_WORDS)
+    return shape == GAGT_HYPHEN_KEEP;
+
+  return gagt_hyphen_keep (left, right);
 }
 
 void

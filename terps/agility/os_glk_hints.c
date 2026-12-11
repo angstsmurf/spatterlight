@@ -40,6 +40,25 @@ static const int GAGT_THRESHOLD = 4,
                  GAGT_COMMON_THRESHOLD = 8;
 static const char * const GAGT_COMMON_PUNCTUATION = ".!?";
 
+/*
+ * gagt_line_is_short()
+ * gagt_line_is_long()
+ *
+ * A line whose text, less indentation, takes under half the screen width,
+ * and one that takes over three quarters of it.
+ */
+static int
+gagt_line_is_short (const gagt_lineref_t line)
+{
+  return line->real_length < screen_width / 2;
+}
+
+static int
+gagt_line_is_long (const gagt_lineref_t line)
+{
+  return line->real_length > screen_width * 3 / 4;
+}
+
 
 /*
  * gagt_line_is_standout()
@@ -359,7 +378,7 @@ gagt_is_indented_list (gagt_lineref_t first_line)
       count = 0;
       for (line = first_line;
            line && line->indent == first_line->indent
-           && line->real_length < screen_width / 2;
+           && gagt_line_is_short (line);
            line = gagt_get_next_paragraph_line (line))
         count++;
 
@@ -509,8 +528,7 @@ gagt_hint_title_line (gagt_lineref_t first_line)
        * is more than three quarters width.  If it is, set newline as
        * significant for the first paragraph line.
        */
-      if (first_line->real_length < screen_width / 2
-          && next_line->real_length > screen_width * 3 / 4)
+      if (gagt_line_is_short (first_line) && gagt_line_is_long (next_line))
         {
           gagt_set_font_hint_proportional_newline (first_line);
         }
@@ -540,7 +558,7 @@ gagt_hint_short_paragraph (gagt_lineref_t first_line)
            line; line = gagt_get_next_paragraph_line (line))
         {
           /* Clear flag if this line isn't 'short'. */
-          if (line->real_length >= screen_width / 2)
+          if (!gagt_line_is_short (line))
             {
               all_short = FALSE;
               break;
@@ -702,7 +720,7 @@ gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
    * the paragraph.
    */
   if (gagt_line_is_standout (first_line)
-      || first_line->real_length < screen_width / 2)
+      || gagt_line_is_short (first_line))
     {
       /* Set the first paragraph line for a newline. */
       gagt_set_font_hint_proportional_newline (first_line);

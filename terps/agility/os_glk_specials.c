@@ -57,6 +57,13 @@ typedef const struct gagt_special_s
  * to NULL/zero.  Replacement strings embed style encoding as |x, where x is
  * E(mphasized), S(ubheader), or N(ormal) for convenience.
  */
+/* The replacement for each form of the interpreter information block. */
+#define GAGT_EXECUTED_BY \
+  "This game is being executed by:\n\n" \
+  "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n" \
+  "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n" \
+  "    |EGlk version|N\n"
+
 static gagt_special_t GAGT_SPECIALS[] = {
 
   /* Initial screen AGT game type line. */
@@ -70,10 +77,7 @@ static gagt_special_t GAGT_SPECIALS[] = {
     "AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2",
     "Copyright (C) 1996-99,2001 by Robert Masenten",
     "Glk version"},
-   "This game is being executed by:\n\n"
-   "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n"
-   "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n"
-   "    |EGlk version|N\n"},
+   GAGT_EXECUTED_BY},
 
   /* AGiliTy "information" screen header block. */
   {5,
@@ -88,7 +92,7 @@ static gagt_special_t GAGT_SPECIALS[] = {
 
   /* "HIT ANY KEY" message, usually displayed after a game's introduction. */
   {1,
-   {"--- HIT ANY KEY ---"},
+   {GAGT_WAIT_PROMPT},
   "|E[Press any key...]|N"},
 
   /* Alternative, shrunken version of initial interpreter information block. */
@@ -96,19 +100,13 @@ static gagt_special_t GAGT_SPECIALS[] = {
    {"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
       " Robert Masenten",
     "Glk version"},
-   "This game is being executed by:\n\n"
-   "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n"
-   "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n"
-   "    |EGlk version|N\n"},
+   GAGT_EXECUTED_BY},
 
   /* Alternative, minimal version of initial interpreter information block. */
   {1,
    {"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
       " Robert Masenten"},
-   "This game is being executed by:\n\n"
-   "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n"
-   "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n"
-   "    |EGlk version|N\n"},
+   GAGT_EXECUTED_BY},
 
   /* Lengthy version of the "Created with..." message. */
   {2,
@@ -122,10 +120,7 @@ static gagt_special_t GAGT_SPECIALS[] = {
    {"AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2",
     "Copyright (C) 1996-99,2001 by Robert Masenten",
     "Glk version"},
-   "This game is being executed by:\n\n"
-   "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n"
-   "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n"
-   "    |EGlk version|N\n"},
+   GAGT_EXECUTED_BY},
 
   /*
    * Assorted special verb output messages, with the extra icky quality that
@@ -336,7 +331,7 @@ gagt_display_special (const gagt_specialref_t special, glui32 current_style)
           glui32 style;
 
           /* Flush delayed output accumulated so far, excluding escape. */
-          glk_put_buffer_uni((glui32 *) string + marker, index - marker);
+          gagt_put_run (string, marker, index);
           marker = index + 2;
 
           /* Determine any new text style. */
@@ -370,8 +365,7 @@ gagt_display_special (const gagt_specialref_t special, glui32 current_style)
     }
 
   /* Output any remaining delayed characters. */
-  if (marker < length)
-    glk_put_buffer_uni ((glui32 *) string + marker, length - marker);
+  gagt_put_run (string, marker, length);
 
   free (string);
   return set_style;

@@ -329,11 +329,13 @@ void gagt_assign_font_hints (void);
 void gagt_mark_kept_hyphens (gagt_lineref_t first_line);
 
 /* os_glk_specials.c */
+#define GAGT_WAIT_PROMPT "--- HIT ANY KEY ---"  /* wait_return()'s line */
 void gagt_mark_specials (void);
 glui32 gagt_display_special (const gagt_specialref_t special, glui32 current_style);
 int gagt_special_number (const gagt_specialref_t special);
 
 /* os_glk_display.c */
+void gagt_put_run (const glui32 *string, int start, int end);
 void gagt_display_register_help_request (void);
 void gagt_display_silence_help_hints (void);
 void gagt_styled_string (glui32 style, const char *message);
