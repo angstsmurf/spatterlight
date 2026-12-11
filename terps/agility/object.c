@@ -208,6 +208,41 @@ void add_object(int where,int item)
 }
 
 
+/* Reset the per-game flags and rebuild everything that follows from the
+   object locations: contents lists, carried weight and size, and the
+   something_pos_near_noun marks.  Run at start-up and after every
+   restore. */
+void init_vals(void)
+{
+  int i;
+
+  quitflag=winflag=deadflag=endflag=0;
+  cmd_saveable=0;
+  last_he=last_she=last_it=0;
+  totwt=totsize=0;
+  for(i=0;i<=maxroom-first_room;i++)
+    room[i].contents=0;
+  player_contents=player_worn=0;
+  for(i=0;i<=maxnoun-first_noun;i++) {
+    if (player_has(i+first_noun)) totwt+=noun[i].weight;
+    if (noun[i].location==LOC_PLAYER) totsize+=noun[i].size;
+    noun[i].something_pos_near_noun=0;
+    noun[i].contents=noun[i].next=0;
+  }
+  for(i=0;i<=maxcreat-first_creat;i++) 
+    creature[i].contents=creature[i].next=0;
+  for(i=0;i<=maxnoun-first_noun;i++) {
+    add_object(noun[i].location,i+first_noun);
+    if (noun[i].nearby_noun>=first_noun && 
+	noun[i].nearby_noun<=maxnoun)
+      noun[noun[i].nearby_noun-first_noun].something_pos_near_noun=1;
+  }
+  for(i=0;i<=maxcreat-first_creat;i++)
+    add_object(creature[i].location,i+first_creat);
+  objscore=0; /* Will need to recompute this ... */
+}
+
+
 static void set_location(int item, int newloc)
 /* This routine assumes item is either a noun or a creature */
 {
