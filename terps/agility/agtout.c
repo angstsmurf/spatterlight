@@ -468,23 +468,15 @@ static void cmd_codes_out(integer *clist,int cnt)
   ip=0;endflag=0;
   save_dbg_nomsg=0;  /* Just to silence compiler warnings */
   while(ip<cnt && !endflag) {
-    printf("  %2d:",ip);
     op=OP_CODE(clist[ip]);
     optype=OP_TYPE(clist[ip]);
-    opdata=get_opdef(op);
+    opdata=disasm_op_start(ip,op);
     ip++;
-    if (opdata==&illegal_def) 
-      printf("ILLEGAL %d\n",op);
-    else {
-      if (op>=END_ACT) { /* End codes */
-	 /* Magx games support Goto commands, so we can't stop just
-	    because we hit an end code-- it might be possible to jump
-	    beyond it. */
-	 if (aver<AGX00) endflag=1;  
-	 printf("!");
-      }
-      else if (op<=MAX_COND) printf("?");
-      printf("%s",opdata->opcode);
+    if (opdata!=NULL) {
+      /* Magx games support Goto commands, so we can't stop just
+	 because we hit an end code-- it might be possible to jump
+	 beyond it. */
+      if (op>=END_ACT && aver<AGX00) endflag=1;
       if (op==ACT_RandomMessage && !quick_rndmsg) {
 	save_dbg_nomsg=dbg_nomsg;
 	dbg_nomsg=1;
@@ -535,9 +527,7 @@ void print_tos(void)
 
 static void commands_out(void)
 {
-  int i, v, a;
-  word w;
-  rbool noncanon; /* Header verb-code != verb-word */
+  int i;
 
   printf("\nCommands:\n");
   if (last_cmd==0) {
@@ -546,50 +536,7 @@ static void commands_out(void)
   }
   for(i=0;i<last_cmd;i++)
     {
-  /* Decode dummy verbs */
-      v=verb_code(command[i].verbcmd);
-      w=command[i].verbcmd;
-      noncanon=(w!=syntbl[auxsyn[v]]);
-      if (noncanon && v!=0) {
-	printf("NONCANONICAL HEADER:");
-	printf("  %d:%s instead of %d:%s\n",w,dict[w],syntbl[auxsyn[v]],
-	       dict[syntbl[auxsyn[v]]]);
-      }
-      if (v>=BASE_VERB && v<BASE_VERB+DUMB_VERB && syntbl[synlist[v]]!=0)
-	w=syntbl[synlist[v]];  /* Replace dummy verbs with their first 
-				  synonyms */
-
-      if (command[i].actor>0) {
-	printf("CMD %d: ",i);
-	a=command[i].actor;
-      } else {
-	printf("REDIR: ");
-	a=-command[i].actor;
-      }
-      if (a==2) 
-	printf("anybody, ");
-      else if (a>2) {
-	char *name;
-	name=objname(a);
-	name[0]=toupper(name[0]);
-	printf("%s, ",name);
-	rfree(name);
-      }
-      
-      /* Now to print out the actually command to be matched. */
-      printf("%s",dict[w]);
-      if (noncanon) printf("[%d]",v);
-      printf(" ");
-      if (command[i].noun_adj!=0)
-	printf("%s ",gdict(command[i].noun_adj) );
-      printf("%s",gdict(command[i].nouncmd));
-      if (command[i].noun_obj!=0) printf("[%d]",command[i].noun_obj);
-      printf(" %s ",(ver==3) ? gdict(command[i].prep) : "->");
-      if (command[i].obj_adj!=0)
-	printf("%s ",gdict(command[i].obj_adj) );
-      printf("%s",gdict(command[i].objcmd) );
-      if (command[i].obj_obj!=0) printf("[%d]",command[i].obj_obj);
-
+      cmd_head_out(i,1);
       if (ver==3 ||agx_file) printf(" ===> %lx (%lx) [%d]\n",cmd_ptr[i],
 			 cmd_ptr[i]*2-2,command[i].cmdsize);
       else

@@ -1067,6 +1067,8 @@ global short  *dbgcntptr;
 void dbgprintf(const char *fmt,...);
 void debugout(const char *s);
 int argout(int dtype, int dval, int optype);
+const opdef *disasm_op_start(int ipc, integer opc);
+void cmd_head_out(int i, rbool annotate);
 
 /* The current command's noun, object and actor: interp.h in the
    interpreter, agtout.c for the stand-alone disassembler. */

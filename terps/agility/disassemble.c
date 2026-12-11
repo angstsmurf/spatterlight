@@ -219,26 +219,42 @@ void debug_newline(integer opc, rbool first_nl)
 }
 
 
+/* Print the start of token opc at position ipc of a command: the position,
+   then ILLEGAL and a newline, or the token's name marked ! if it ends the
+   command or ? if it is a condition.  Returns the token's definition, or
+   NULL if it is illegal.  agtout's listing and the runtime trace below
+   both start each token with this. */
+const opdef *disasm_op_start(int ipc, integer opc)
+{
+  const opdef *opdata;
+
+  dbgprintf("  %2d:",ipc);
+  opdata=get_opdef(opc);
+  if (opdata==&illegal_def) {
+    dbgprintf("ILLEGAL %d\n",opc);
+    return NULL;
+  }
+  if (opc>=END_ACT) dbgprintf("!"); /* "Terminal" Actions */
+  else if (opc<=MAX_COND) dbgprintf("?"); /* Condition */
+  dbgprintf("%s",opdata->opcode);
+  return opdata;
+}
+
+
 void debug_cmd_out(int ipc,integer opc,int arg1,int arg2, int optype)
 {
   int j;
   const opdef *opdata;
   rbool save_dbg_nomsg;
 
-  dbgprintf("  %2d:",ipc);
   save_dbg_nomsg=0; /* Just to silence compiler warnings. */
 
-  opdata=get_opdef(opc);
-  if (opdata==&illegal_def)
-    dbgprintf("ILLEGAL %d\n",opc);
-  else {
-    if (opc>=END_ACT) dbgprintf("!"); /* "Terminal" Actions */
-    else if (opc<=MAX_COND) dbgprintf("?"); /* Condition */
+  opdata=disasm_op_start(ipc,opc);
+  if (opdata!=NULL) {
     if (opc==ACT_RandomMessage) { /* RandomMessage needs special handling */
       save_dbg_nomsg=dbg_nomsg;
       dbg_nomsg=1;
     }
-    dbgprintf("%s",opdata->opcode);
     for(j=0;j<opdata->argnum;j++) {
       dbgprintf("\t");
       argout(j==0 ? opdata->arg1 : opdata->arg2 , j==0 ? arg1 : arg2,
@@ -252,14 +268,28 @@ void debug_cmd_out(int ipc,integer opc,int arg1,int arg2, int optype)
 }
 
 
-void debug_head(int i)
+/* Print the head of command i, without a newline: CMD (or REDIR), the
+   actor, and the words the command matches, a dummy verb replaced by its
+   first synonym.  annotate is for agtout's listing: it first prints a
+   NONCANONICAL HEADER line if the header's verb word isn't the verb's
+   canonical one (then giving the verb's number after the word), and
+   gives the numbers of the noun and object where the command names them. */
+void cmd_head_out(int i, rbool annotate)
 {
   int v, w, a;
+  rbool noncanon; /* Header verb-code != verb-word */
 
   v=verb_code(command[i].verbcmd);
+  w=command[i].verbcmd;
+  noncanon=annotate && (w!=syntbl[auxsyn[v]]);
+  if (noncanon && v!=0) {
+    dbgprintf("NONCANONICAL HEADER:");
+    dbgprintf("  %d:%s instead of %d:%s\n",w,dict[w],syntbl[auxsyn[v]],
+	      dict[syntbl[auxsyn[v]]]);
+  }
   if (v>=BASE_VERB && v<BASE_VERB+DUMB_VERB && syntbl[synlist[v]]!=0)
-    w=syntbl[synlist[v]];
-  else w=command[i].verbcmd;
+    w=syntbl[synlist[v]];  /* Replace dummy verbs with their first 
+			      synonyms */
   if (command[i].actor>0) {
     dbgprintf("CMD %d: ",i);
     a=command[i].actor;
@@ -278,15 +308,28 @@ void debug_head(int i)
     rfree(name);
   }
 
-  dbgprintf("%s ", w==0 ? "any" : dict[w]);
+  /* Now the command to be matched */
+  dbgprintf("%s", w==0 ? "any" : dict[w]);
+  if (noncanon) dbgprintf("[%d]",v);
+  dbgprintf(" ");
   if (command[i].noun_adj!=0)
     dbgprintf("%s ",gdict(command[i].noun_adj) );
-  dbgprintf("%s %s ",gdict(command[i].nouncmd),
-	    (ver==3)? gdict(command[i].prep) : "->");
+  dbgprintf("%s",gdict(command[i].nouncmd));
+  if (annotate && command[i].noun_obj!=0)
+    dbgprintf("[%d]",command[i].noun_obj);
+  dbgprintf(" %s ",(ver==3) ? gdict(command[i].prep) : "->");
   if (command[i].obj_adj!=0)
     dbgprintf("%s ",gdict(command[i].obj_adj) );
-  dbgprintf("%s\n",gdict(command[i].objcmd) );
+  dbgprintf("%s",gdict(command[i].objcmd) );
+  if (annotate && command[i].obj_obj!=0)
+    dbgprintf("[%d]",command[i].obj_obj);
+}
 
+
+void debug_head(int i)
+{
+  cmd_head_out(i,0);
+  dbgprintf("\n");
 }
 
 
