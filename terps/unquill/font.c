@@ -12,6 +12,7 @@
 #include "charset.h"
 #include "font.h"
 #include "glyphs.h"
+#include "zxfind.h"
 
 /* --- The game's own character set -------------------------------------- *
  * A later Spectrum game may print in characters of its own. Its runtime
@@ -76,7 +77,7 @@ void font_init(void)
     int a, i, found = 0, half = 0;
 
     zx_font7 = zx_font8 = zx_font_var = 0;
-    zx_chars_start = zx_chars = zword(23606);
+    zx_chars_start = zx_chars = zword(ZX_CHARS);
     if (arch != ARCH_SPECTRUM)
 	return;
     /* A snapshot may hold a stale second copy of the PAUSE 7/8 code (the

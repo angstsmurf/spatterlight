@@ -84,8 +84,7 @@ void load_dsk(struct loading *ld)
 
 	if (zx_font_fits(img, chars))
 	{
-	    img[23606] = chars & 0xFF;
-	    img[23607] = chars >> 8;
+	    zx_set_chars(img, chars);
 	    break;
 	}
     }
@@ -151,8 +150,7 @@ static void trd_set_chars(uchar *img)
     long a = code_find(img, 0x10000, 0x5C00, set, PAT_LEN(set));
     unsigned chars = a < 0 ? 0x3C00 : le16(img + a + 1);
 
-    img[0x5C36] = chars & 0xFF;
-    img[0x5C37] = chars >> 8;
+    zx_set_chars(img, chars);
 }
 
 void load_trd(struct loading *ld)

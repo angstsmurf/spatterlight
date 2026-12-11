@@ -126,6 +126,7 @@ at a fixed address.
 #include "vises.h"
 #include "wedge.h"
 #include "words.h"
+#include "zxfind.h"
 
 __attribute__((noreturn)) void die(const char *fmt, ...)
 {
@@ -354,7 +355,7 @@ static void parse_header(ushort zxptr)
      * its system messages, at a fixed place 0x3DE bytes before the header:
      * 0x6933 in each early game whose snapshot has the variable set (Sub Sunk,
      * Manor of Madness, Herrgard). Shore Leave's tape has 0 there. */
-    udgbase = zword(23675);
+    udgbase = zword(ZX_UDG);
     if (arch == ARCH_SPECTRUM && (udgbase < 0x5C00 || udgbase == 0xFF58))
 	udgbase = dbver > DB_EARLY ? zxptr - 13 - 169 : zxptr - 0x3DE;
     font_init();	/* the font it prints in */

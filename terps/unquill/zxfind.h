@@ -8,6 +8,17 @@
 #include <stddef.h>
 #include <stdint.h>
 
+/* --- Spectrum system variables -------------------------------------------- */
+
+#define ZX_CHARS  23606		/* 0x5C36: the font's address, less 256 */
+#define ZX_VARS   23627		/* 0x5C4B: where BASIC's variables start */
+#define ZX_PROG   23635		/* 0x5C53: where the BASIC program starts */
+#define ZX_UDG    23675		/* 0x5C7B: the user-defined graphics */
+#define ZX_ATTR_P 23693		/* 0x5C8D: the permanent colours */
+
+/* Point CHARS in the 64K `img` at `chars`. */
+void zx_set_chars(uint8_t *img, unsigned chars);
+
 /* --- The database --------------------------------------------------------- */
 
 /* Whether the 12 bytes at p are the Quill database signature: the game's
@@ -117,7 +128,7 @@ int zx_tape_next(struct zx_tape_walk *w);
 int zx_basic_code_loads(const uint8_t *prog, size_t len, size_t vars,
 			long *want, int *nwant);
 
-/* The POKEs of CHARS (23606, 23607) a BASIC program makes: chars[0] the
+/* The POKEs of CHARS (ZX_CHARS and the byte after) a BASIC program makes: chars[0] the
  * low byte, chars[1] the high, each left alone if it makes none. */
 void zx_basic_chars(const uint8_t *prog, size_t len, size_t vars,
 		    int chars[2]);

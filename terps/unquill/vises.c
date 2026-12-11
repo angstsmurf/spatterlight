@@ -27,6 +27,7 @@
 #include "unquill.h"
 #include "vises.h"
 #include "zx_rom_font.h"
+#include "zxfind.h"
 
 #define V_ENTRY    0xF7A9	/* DI; EXX: the engine's entry point */
 #define V_DISPATCH 0xF86F	/* the command dispatcher */
@@ -52,10 +53,8 @@
 #define YOFF   0xFFE4
 
 #define PICNUM 0x5B23	/* the picture number (the Quill's location flag) */
-#define CHARS  0x5C36
 #define COORDX 0x5C7D	/* the ROM's COORDS */
 #define COORDY 0x5C7E
-#define ATTR_P 0x5C8D
 
 /* The engine draws in a copy of memory, not in zxmemory: it writes the
  * screen, PICNUM and its state block, which are the game's memory too, and
@@ -737,7 +736,7 @@ static void command(uchar cmd)
     }
     case 10:
     {
-	int hl = rdw(CHARS);
+	int hl = rdw(ZX_CHARS);
 	uchar n = rd(ix++);
 	while (--n)
 	    hl += 8;
@@ -745,8 +744,8 @@ static void command(uchar cmd)
 	return;
     }
     case 26:
-	wr(CHARS, rd(ix++));
-	wr(CHARS + 1, rd(ix++));
+	wr(ZX_CHARS, rd(ix++));
+	wr(ZX_CHARS + 1, rd(ix++));
 	return;
     case 31:
 	wr(0x5C48, rd(ix++));	/* BORDCR; the border itself is not shown */
@@ -797,7 +796,7 @@ static void draw_record(void)
 	command(cmd);
     }
     if (!rd(NESTED))	/* the outer call ends: the text area's colours */
-	memset(&vm[0x5980], rd(ATTR_P), 384);
+	memset(&vm[0x5980], rd(ZX_ATTR_P), 384);
     for (int i = 0; i < 8; i++)
 	memset(&vm[0x4880 + i * 256], 0, 128);
     memset(&vm[0x5000], 0, 0x800);

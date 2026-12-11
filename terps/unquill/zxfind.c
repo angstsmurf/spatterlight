@@ -581,14 +581,20 @@ void zx_basic_chars(const uchar *prog, size_t len, size_t vars,
 	    if (prog[i] != 0xF4)		/* POKE */
 		continue;
 	    if (!basic_number(prog, &k, end, &addr)
-		|| (addr != 23606 && addr != 23607)
+		|| (addr != ZX_CHARS && addr != ZX_CHARS + 1)
 		|| k >= end || prog[k++] != ','
 		|| !basic_number(prog, &k, end, &v) || v > 255)
 		continue;
-	    chars[addr - 23606] = (int)v;
+	    chars[addr - ZX_CHARS] = (int)v;
 	}
 	at = end;
     }
+}
+
+void zx_set_chars(uchar *img, unsigned chars)
+{
+    img[ZX_CHARS] = chars & 0xFF;
+    img[ZX_CHARS + 1] = chars >> 8;
 }
 
 /* Whether CHARS as `chars` would point at a font in the 64K `img`: in RAM,
@@ -612,10 +618,10 @@ int zx_font_fits(const uchar *img, unsigned chars)
  * was made before the loader ran: CHARS is set as the loader would. */
 void zx_snapshot_chars(uchar *img)
 {
-    unsigned prog = le16(img + 23635), vars = le16(img + 23627), to;
+    unsigned prog = le16(img + ZX_PROG), vars = le16(img + ZX_VARS), to;
     int chars[2] = { -1, -1 };
 
-    if (le16(img + 23606) != 0x3C00 || prog < 0x5C00 || vars <= prog)
+    if (le16(img + ZX_CHARS) != 0x3C00 || prog < 0x5C00 || vars <= prog)
 	return;
     zx_basic_chars(img + prog, vars - prog, vars - prog, chars);
     if (chars[0] < 0 && chars[1] < 0)
@@ -624,8 +630,7 @@ void zx_snapshot_chars(uchar *img)
 	| (unsigned)(chars[0] < 0 ? 0 : chars[0]);
     if (zx_font_fits(img, to))
     {
-	img[23606] = to & 0xFF;
-	img[23607] = to >> 8;
+	zx_set_chars(img, to);
     }
 }
 
@@ -692,13 +697,12 @@ void zx_image_chars(uchar *img)
 {
     unsigned to;
 
-    if (zx_font_fits(img, le16(img + 23606)))
+    if (zx_font_fits(img, le16(img + ZX_CHARS)))
 	return;
     to = zx_code_chars(img + 0x5B00, 0x10000 - 0x5B00, img);
     if (to)
     {
-	img[23606] = to & 0xFF;
-	img[23607] = to >> 8;
+	zx_set_chars(img, to);
     }
 }
 
@@ -1297,7 +1301,7 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	    p = charsby;
 	for (; p <= charsby; p++)
 	{
-	    unsigned lo = t->img[23606], hi = t->img[23607], to;
+	    unsigned lo = t->img[ZX_CHARS], hi = t->img[ZX_CHARS + 1], to;
 
 	    if (t->chars[p][0] >= 0)
 		lo = (unsigned)t->chars[p][0];
@@ -1308,19 +1312,17 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	    to = hi << 8 | lo;
 	    if (to == 0x3C00 || zx_font_fits(t->img, to))
 	    {
-		t->img[23606] = (uchar)lo;
-		t->img[23607] = (uchar)hi;
+		zx_set_chars(t->img, to);
 	    }
 	}
-	for (p = 0; p < nstubs && !zx_font_fits(t->img, le16(t->img + 23606));
+	for (p = 0; p < nstubs && !zx_font_fits(t->img, le16(t->img + ZX_CHARS));
 	     p++)
 	{
 	    unsigned to = zx_code_chars(stub[p], stublen[p], t->img);
 
 	    if (to)
 	    {
-		t->img[23606] = to & 0xFF;
-		t->img[23607] = to >> 8;
+		zx_set_chars(t->img, to);
 	    }
 	}
     }

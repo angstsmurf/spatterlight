@@ -19,6 +19,7 @@
 #include "settings.h"
 #include "text.h"
 #include "words.h"
+#include "zxfind.h"
 
 /* --- The location's description ------------------------------------------ *
  * The location description and the list of objects present are captured and
@@ -132,7 +133,7 @@ uchar plain_attr(void)
 	return zmem(0x801) & 0x0F;
     if (arch == ARCH_CPC)
 	return 0x01;
-    return zmem(23693) & 0x7F;
+    return zmem(ZX_ATTR_P) & 0x7F;
 }
 
 /* The C64 screen's paper: the game sets it, from 0x802, as it starts, and
