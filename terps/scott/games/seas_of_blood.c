@@ -63,7 +63,7 @@ static glui32 dice_colour;
 /* Combat messages */
 static const char *battle_messages[NUM_BATTLE_MESSAGES];
 static uint8_t enemy_table[ENEMY_TABLE_SIZE];
-uint8_t *blood_image_data;
+static uint8_t *blood_image_data;
 
 /* Battle outcome constants */
 /* The player's skill and the crew's strike never change */
@@ -143,7 +143,7 @@ void BloodAction(int p)
    the room image. Set to 1 before drawing the room, cleared after objects
    are drawn. This allows the room drawing code to optionally call
    DrawObjectImages itself at a specific position. */
-int should_draw_object_images;
+static int should_draw_object_images;
 
 /* Draws images for all items present in the current room, overlaid on the
    room image. If x is -1, each item is drawn at its default position from

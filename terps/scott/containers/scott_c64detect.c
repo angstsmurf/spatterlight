@@ -650,13 +650,13 @@ static int ExtractT64File(uint8_t **sf, size_t *extent)
 
 /* A US game on a .t64 tape, which has been extracted from it: decompress
    it and load the database, or pass an all-in-one file to
-   handle_all_in_one(). If the database does not load, the file goes to
+   HandleAllInOne(). If the database does not load, the file goes to
    ProcessC64() a second time, as the other records do. */
 static GameIDType LoadC64T64US(uint8_t **sf, size_t *extent, const c64rec *rec)
 {
     ProcessC64(sf, extent, rec);
     if (rec->id == VOODOO_CASTLE_US || rec->id == PIRATE_US)
-        return handle_all_in_one(sf, extent, rec);
+        return HandleAllInOne(sf, extent, rec);
     GameIDType result = LoadBinaryDatabase(*sf, *extent, *Game, 0);
     if (result != UNKNOWN_GAME) {
         CurrentSys = SYS_C64;
@@ -667,7 +667,7 @@ static GameIDType LoadC64T64US(uint8_t **sf, size_t *extent, const c64rec *rec)
 
 /* A US S.A.G.A. game on a D64: extract the named database file,
    decompress it if need be and load it, or pass an all-in-one file to
-   handle_all_in_one() in c64_small.c. If the database does not load,
+   HandleAllInOne() in c64_small.c. If the database does not load,
    the disk goes to ProcessC64(), as the other records do. */
 static GameIDType LoadC64USDisk(uint8_t **sf, size_t *extent, const c64rec *rec)
 {
@@ -687,7 +687,7 @@ static GameIDType LoadC64USDisk(uint8_t **sf, size_t *extent, const c64rec *rec)
     if (rec->imgoffset && rec->imgoffset < newlength) {
         /* On success database_file is the database alone, which
            replaces the disk image, as for an all-in-one .t64 */
-        GameIDType aio = handle_all_in_one(&database_file, &newlength, rec);
+        GameIDType aio = HandleAllInOne(&database_file, &newlength, rec);
         if (aio == UNKNOWN_GAME) {
             free(database_file);
             return UNKNOWN_GAME;

@@ -46,7 +46,7 @@ struct dictionaryKey {
     int len;
 };
 
-struct dictionaryKey dictKeys[] = {
+static const struct dictionaryKey dictKeys[] = {
     { FOUR_LETTER_UNCOMPRESSED, "AUTO\0GO", 8 },
     { THREE_LETTER_UNCOMPRESSED, "AUT\0GO", 7 },
     { FIVE_LETTER_UNCOMPRESSED, "GO\0\0\0\0*CROSS*RUN", 17 }, /* Claymorgue */

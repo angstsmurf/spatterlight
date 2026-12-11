@@ -15,8 +15,6 @@
 #ifndef hulk_h
 #define hulk_h
 
-#include "scott_defines.h"
-
 void HulkLook(void);
 void HulkReadCloseups(void);
 void DrawHulkImage(int p);

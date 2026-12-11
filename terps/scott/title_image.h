@@ -18,7 +18,6 @@
 #include <stdint.h>
 #include <stddef.h>
 
-#include "decompressz80.h"  /* ZX_SCREEN_SIZE and the SCREEN$ decode helpers */
 
 void DrawTitleImageScott(void);
 void PrintTitleScreenBuffer(void);

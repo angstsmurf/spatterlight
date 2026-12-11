@@ -173,9 +173,9 @@ typedef struct {
     USImageType type;
     int index;
     size_t size;
-} rtpi_image_record;
+} RTPIImageRecord;
 
-static const rtpi_image_record rtpi_disk_image_table[] = {
+static const RTPIImageRecord rtpi_disk_image_table[] = {
     { "PICT//O", IMG_ROOM,     26, 0x167 },
     { "PICT1/O", IMG_ROOM,      1, 0x2d5 },
     { "PICT2/O", IMG_ROOM,      2, 0x21c },
@@ -239,7 +239,7 @@ static int LoadRTPIGraphicsFromDSK(const uint8_t *dsk, size_t size, const ti99_d
 
     /* Walk the known image table and look up each entry on the disk */
     for (int i = 0; rtpi_disk_image_table[i].filename != NULL; i++) {
-        const rtpi_image_record *rec = &rtpi_disk_image_table[i];
+        const RTPIImageRecord *rec = &rtpi_disk_image_table[i];
 
         ti99_object obj;
         if (!TI99LoadObject(dsk, size, files, rec->filename, &obj))
@@ -361,7 +361,7 @@ static GameIDType LoadRTPI(uint8_t *data, size_t length, GameInfo info)
    image starts at offset 0, so we subtract 0x6000 from any address
    greater than or equal to 0x8000, which are in the range the game uses.
    Addresses below 0x8000 are left unchanged. */
-static inline uint16_t adjust_grom_offset(uint16_t offset) {
+static inline uint16_t AdjustGromOffset(uint16_t offset) {
     return (offset >= 0x8000) ? offset - 0x6000 : offset;
 }
 
@@ -465,7 +465,7 @@ static void ReplaceNulsWithNewlines(char *str, size_t length) {
    the split MAME phm3189*.bin files), parse the image offset
    tables, extract title text and tile font, load image data, and
    produce the contiguous GROM buffer. Returns NULL on failure. */
-static uint8_t *load_rtpi_zip_payload(uint8_t *data, size_t datalength) {
+static uint8_t *LoadRTPIZipPayload(uint8_t *data, size_t datalength) {
     size_t rom_length;
 
     /* Try to extract the CPU ROM, accepting either filename variant. */
@@ -488,11 +488,11 @@ static uint8_t *load_rtpi_zip_payload(uint8_t *data, size_t datalength) {
     uint16_t item_image_offsets[NUM_RTPI_ITEM_IMAGES][2];
 
     for (int i = 0; i < NUM_RTPI_ROOM_IMAGES; i++) {
-        room_image_offsets[i] = adjust_grom_offset(READ_BE_UINT16(cpu_rom + ROOM_IMAGES_OFFSET + i * 2));
+        room_image_offsets[i] = AdjustGromOffset(READ_BE_UINT16(cpu_rom + ROOM_IMAGES_OFFSET + i * 2));
     }
     for (int i = 0; i < NUM_RTPI_ITEM_IMAGES; i++) {
         item_image_offsets[i][0] = READ_BE_UINT16(cpu_rom + ITEM_IMAGES_OFFSET + i * ITEM_IMAGE_ENTRY_SIZE);
-        item_image_offsets[i][1] = adjust_grom_offset(READ_BE_UINT16(cpu_rom + ITEM_IMAGES_OFFSET + i * ITEM_IMAGE_ENTRY_SIZE + 2));
+        item_image_offsets[i][1] = AdjustGromOffset(READ_BE_UINT16(cpu_rom + ITEM_IMAGES_OFFSET + i * ITEM_IMAGE_ENTRY_SIZE + 2));
     }
 
     /* Extract the title screen text. */
@@ -544,7 +544,7 @@ static uint8_t *load_rtpi_zip_payload(uint8_t *data, size_t datalength) {
 
 /* Load the disk-image distribution: rebuild the GROM buffer from
    on-disk records and extract title text and tile font. */
-static uint8_t *load_rtpi_disk_payload(uint8_t *data, size_t datalength) {
+static uint8_t *LoadRTPIDiskPayload(uint8_t *data, size_t datalength) {
     uint8_t *grom_data = MemAlloc(GROM_FLAT_SIZE);
     size_t dst_off = DSK_GROM_DST_START;
     size_t src_off = DSK_GROM_SRC_START;
@@ -600,8 +600,8 @@ GameIDType DetectRTPI(uint8_t *data, size_t datalength) {
         || (datalength >= 10 && !memcmp(data, "ADV*RPI*CM", 10))
         || (datalength >= 8 && !memcmp(data, "RTNPIRAT", 8));
 
-    uint8_t *grom_data = is_disk ? load_rtpi_disk_payload(data, datalength)
-                                 : load_rtpi_zip_payload(data, datalength);
+    uint8_t *grom_data = is_disk ? LoadRTPIDiskPayload(data, datalength)
+                                 : LoadRTPIZipPayload(data, datalength);
     if (!grom_data)
         return UNKNOWN_GAME;
 

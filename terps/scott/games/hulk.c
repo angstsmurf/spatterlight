@@ -14,7 +14,6 @@
 
 #include <string.h>
 
-#include "apple2draw.h"
 #include "closeups.h"
 #include "hulk.h"
 #include "sagagraphics.h"

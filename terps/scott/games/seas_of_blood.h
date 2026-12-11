@@ -20,6 +20,5 @@ void SeasOfBloodRoomImage(void);
 void AdventureSheet(void);
 void BloodAction(int p);
 
-extern uint8_t *blood_image_data;
 
 #endif /* seas_of_blood_h */

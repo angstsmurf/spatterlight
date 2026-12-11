@@ -25,7 +25,7 @@
 
 /* Skip over 'count' bytes of data that we don't need to parse
    (e.g. lookup tables). In debug builds, dumps the skipped values. */
-uint8_t *Skip(uint8_t *ptr, int count, uint8_t *eof)
+static uint8_t *Skip(uint8_t *ptr, int count, uint8_t *eof)
 {
 #if (DEBUG_PRINT)
     for (int i = 0; i < count && ptr + i + 1 < eof; i += 2) {

@@ -15,7 +15,7 @@
 #ifndef zxdetect_h
 #define zxdetect_h
 
-#include "scott.h"
+#include "scott_defines.h"
 
 GameIDType DetectZXSpectrum(void);
 

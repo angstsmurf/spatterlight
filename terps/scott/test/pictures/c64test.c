@@ -90,7 +90,7 @@ const uint32_t c64colors[16] = {
 
 /* ---- loader stubs the unity-included c64_small.c references -----------------
    Only DrawMiniC64ImageFromData / DrawSprite are called; the file's loader
-   path (handle_all_in_one) and higher-level DrawMiniC64 are compiled but never
+   path (HandleAllInOne) and higher-level DrawMiniC64 are compiled but never
    run. */
 const GameInfo *Game = NULL;
 PlayedGame Played;

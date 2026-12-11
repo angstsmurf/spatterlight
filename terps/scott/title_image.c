@@ -15,8 +15,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "apple2draw.h"
-#include "decompressz80.h"
 #include "glk.h"
 #include "rtpi_graphics.h"
 #include "us_display.h"

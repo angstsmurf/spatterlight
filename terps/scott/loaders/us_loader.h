@@ -34,6 +34,4 @@ uint8_t *ParseMessages(uint8_t *ptr, uint8_t *endptr, int number_of_messages);
 
 uint8_t *ParseActions(uint8_t *ptr, uint8_t *data, size_t datalength, int number_of_actions, int big_endian);
 
-uint8_t *Skip(uint8_t *ptr, int count, uint8_t *eof);
-
 #endif /* us_loader_h */
