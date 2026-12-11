@@ -79,7 +79,8 @@ GameState LiveState;
 int Options; /* Option flags set */
 
 Command *CurrentCommand = NULL; /* Current node in the parsed command chain */
-GameInfo *Game; /* Metadata for the detected game (from the game database) */
+const GameInfo *Game; /* The detected game's entry in the game database */
+PlayedGame Played; /* Its identity and settings as played */
 MachineType CurrentSys = SYS_UNKNOWN; /* Detected platform (DOS, C64, Spectrum, etc.) */
 
 const char *sys[MAX_SYSMESS]; /* Active system messages (localized prompts, exits, etc.) */
@@ -238,11 +239,11 @@ static void TickLampTimer(void)
             if (IsPresent(LIGHT_SOURCE)) {
                 Output(sys[LIGHT_HAS_RUN_OUT]);
             }
-            if ((Options & PREHISTORIC_LAMP) || (Game->subtype & MYSTERIOUS))
+            if ((Options & PREHISTORIC_LAMP) || (Played.subtype & MYSTERIOUS))
                 Items[LIGHT_SOURCE].Location = DESTROYED;
         } else if (LiveState.light_time < LAMP_WARNING_THRESHOLD) {
             if (IsPresent(LIGHT_SOURCE)) {
-                if ((Options & SCOTTLIGHT) || (Game->subtype & MYSTERIOUS)) {
+                if ((Options & SCOTTLIGHT) || (Played.subtype & MYSTERIOUS)) {
                     Display(Bottom, "%s %d %s\n", sys[LIGHT_RUNS_OUT_IN], LiveState.light_time, sys[TURNS]);
                 } else {
                     if (LiveState.light_time % LAMP_WARNING_INTERVAL == 0)
@@ -291,7 +292,7 @@ void SetUpGame(void)
     else
         SetLayoutStyle(LAYOUT_SPECTRUM);
 
-    if (ZXLoadingScreen != NULL && Game->type != US_VARIANT)
+    if (ZXLoadingScreen != NULL && Played.type != US_VARIANT)
         DrawZXTitleImage();
 
     if (title_screen != NULL && CurrentGame != RETURN_TO_PIRATES_ISLE) {
@@ -317,7 +318,7 @@ one letter.\n\nDo you want to restore previously saved game?\n",
     /* US-variant games use a distinct display style with first-person
        messages and DOS/Apple II graphics. If no graphics are found,
        fall back to plain ScottFree mode. */
-    if (Game->type == US_VARIANT) {
+    if (Played.type == US_VARIANT) {
         if (HasGraphics()) {
             DrawTitleImageScott();
             OpenGraphicsWindow();
@@ -327,7 +328,7 @@ one letter.\n\nDo you want to restore previously saved game?\n",
                 SetLayoutStyle(LAYOUT_PC);
         } else {
             CurrentGame = SCOTTFREE;
-            Game->type = NO_TYPE;
+            Played.type = NO_TYPE;
             game_type = SCOTTFREE;
         }
     }

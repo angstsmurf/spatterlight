@@ -62,7 +62,8 @@ void SetColor(int32_t index, glui32 color) { if (index >= 0 && index < 16) pal[i
 /* Loader globals line_drawing.c reaches into. */
 uint8_t *entire_file = NULL;
 size_t file_length = 0;
-GameInfo *Game = NULL;
+const GameInfo *Game = NULL;
+PlayedGame Played;
 Header GameHeader;
 
 /* VectorState and vector_image_shown normally live in graphics/vector_common.c,

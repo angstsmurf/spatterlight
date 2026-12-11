@@ -197,7 +197,7 @@ static int DeAlkatrazTape(void)
 }
 
 /* Try loading entire_file as each game that uses dictionary type dict_type.
-   On success, copies the matching GameInfo into *Game and returns the result
+   On success, makes the matching GameInfo the one played and returns the result
    of TryLoading(). */
 static GameIDType TryGamesWithDictionary(DictionaryType dict_type, size_t dict_offset)
 {
@@ -205,7 +205,7 @@ static GameIDType TryGamesWithDictionary(DictionaryType dict_type, size_t dict_o
         if (games[i].dictionary == dict_type) {
             GameIDType result = TryLoading(entire_file, file_length, &games[i], dict_offset);
             if (result != UNKNOWN_GAME) {
-                *Game = games[i];
+                UseGameInfo(&games[i]);
                 return result;
             }
         }
@@ -294,7 +294,7 @@ GameIDType DetectZXSpectrum(void)
             dict_type = GetId(entire_file, file_length, &dict_offset);
             if (dict_type != NOT_A_GAME
                 && TryGamesWithDictionary(dict_type, dict_offset) != UNKNOWN_GAME)
-                detectedGame = Game->gameID;
+                detectedGame = CurrentGame;
         }
     }
 

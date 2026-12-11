@@ -510,7 +510,7 @@ static void GameSpecificOpcode(LineState *line)
 {
     int p = 0;
     ACT_DEBUG("Action OP_GAME_SPECIFIC, parameter %d\n", line->param[line->pptr]);
-    if (Game->type == US_VARIANT) {
+    if (Played.type == US_VARIANT) {
         ShowUSCloseup(US_CLOSEUP_IMAGE, 0);
     } else {
         p = NextParam(line);
@@ -597,7 +597,7 @@ static int ExecuteOpcode(int op, LineState *line)
         case OP_LIST_INVENTORY:
             if (!GameInventory())
                 ListInventory(0);
-            if (Game->type == US_VARIANT && HasGraphics()) {
+            if (Played.type == US_VARIANT && HasGraphics()) {
                 UpdateUSInventory();
             }
             StopTime = SKIP_IMPLICIT_TURNS;
@@ -708,7 +708,7 @@ static int ExecuteOpcode(int op, LineState *line)
         case OP_DRAW_IMAGE:
             p = NextParam(line);
             ACT_DEBUG("Draw Hulk image, parameter %d\n", p);
-            if (!GameDrawImageOpcode(p) && Game->type == US_VARIANT) {
+            if (!GameDrawImageOpcode(p) && Played.type == US_VARIANT) {
                 ShowUSCloseup(p, 0);
             }
             break;

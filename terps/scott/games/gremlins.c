@@ -158,7 +158,7 @@ static void AnimateRoadGang(void)
     if (Items[ITEM_GREMLIN_GANG].Location != ROOM_ON_A_ROAD)
         return;
     if (first_frame) {
-        if ((Game->subtype & (LOCALIZED | C64)) == LOCALIZED) {
+        if ((Played.subtype & (LOCALIZED | C64)) == LOCALIZED) {
             DrawImage(25); /* Silhouette 2 of Gremlins  */
         } else {
             DrawImage(75); /* Silhouette 2 of Gremlins  */

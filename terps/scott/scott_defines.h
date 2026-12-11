@@ -279,4 +279,16 @@ typedef struct {
     int start_of_intro_text;
 } GameInfo;
 
+/* The game being played. The table entry in games[] stays const; this
+   starts as a copy of its identity and is what changes while the game is
+   detected and set up: a plain-text database matched as a Mysterious
+   Adventure, a US game played as text when its pictures are missing, a
+   picture table that turns out to be unreadable. */
+typedef struct {
+    GameIDType id;
+    GameType type;
+    int subtype;
+    int number_of_pictures;
+} PlayedGame;
+
 #endif /* scott_defines_h */

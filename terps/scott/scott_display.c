@@ -384,11 +384,11 @@ void DrawRoomImage(void)
 
     int dark = ItIsDark();
 
-    if (dark && Graphics != NULL && (Rooms[MyLoc].Image != NO_IMAGE || Game->type == US_VARIANT)) {
+    if (dark && Graphics != NULL && (Rooms[MyLoc].Image != NO_IMAGE || Played.type == US_VARIANT)) {
         vector_image_shown = -1;
         VectorState = NO_VECTOR_IMAGE;
         glk_request_timer_events(0);
-        if (Game->type == US_VARIANT) {
+        if (Played.type == US_VARIANT) {
             glk_window_clear(Graphics);
             if (!GameDarkRoomImage())
                 DrawUSRoom(0);
@@ -399,7 +399,7 @@ void DrawRoomImage(void)
         return;
     }
 
-    if (Game->type == US_VARIANT) {
+    if (Played.type == US_VARIANT) {
         LookUS();
         return;
     }
@@ -762,7 +762,7 @@ void RedrawAfterArrange(void)
         redraw.last_image_index = lastimg;
         if (redraw.showing_closeup) {
             redraw.draw_image = 1;
-            if (Game->type == US_VARIANT) {
+            if (Played.type == US_VARIANT) {
                 DrawUSRoom(redraw.last_image_index);
                 DrawImageOrVector();
             } else

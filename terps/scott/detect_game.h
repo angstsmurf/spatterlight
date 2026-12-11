@@ -20,6 +20,10 @@
 
 GameIDType DetectGame(const char *file_name);
 
+/* Play the game described by info: point Game at it and copy its identity
+   into Played */
+void UseGameInfo(const GameInfo *info);
+
 /* Path of the game file and the directory it is in, where companion files
    are looked for */
 extern const char *game_file;

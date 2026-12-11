@@ -156,7 +156,7 @@ extern GameState LiveState;
 #define SavedRoom (LiveState.saved_room)
 #define AutoInventory (LiveState.auto_inventory)
 
-#define CurrentGame (Game->gameID)
+#define CurrentGame (Played.id)
 
 void Output(const char *a);
 void Display(winid_t w, const char *fmt, ...)
@@ -173,7 +173,8 @@ void PutUnicodeString(strid_t stream, const char *string);
 void Updates(event_t ev);
 void UpdateSettings(void);
 
-extern GameInfo *Game;
+extern const GameInfo *Game;
+extern PlayedGame Played;
 /* The game database; scott_database.c */
 extern Header GameHeader;
 extern Room *Rooms;

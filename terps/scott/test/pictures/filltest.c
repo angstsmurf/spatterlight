@@ -51,6 +51,7 @@ const char *game_file = NULL;    /* scott.c */
 USImage *USImages = NULL;        /* sagagraphics.c (image list head) */
 int CurrentSys, ImageWidth, ImageHeight;
 void *Game;
+PlayedGame Played; /* scott.c: CurrentGame */
 
 void Fatal(const char *x) {
 	fprintf(stderr, "Fatal: %s\n", x);

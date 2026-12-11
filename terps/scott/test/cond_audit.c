@@ -171,7 +171,7 @@ static int OpcodeArgs(int op, ArgKind kinds[2])
         return 1;
     case OP_GAME_SPECIFIC:
         /* Takes no argument in the US releases; see PerformLine(). */
-        if (Game->type == US_VARIANT)
+        if (Played.type == US_VARIANT)
             return 0;
         kinds[0] = ARG_OTHER;
         return 1;

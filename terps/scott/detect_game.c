@@ -127,10 +127,23 @@ static GameIDType (*const detectors[])(const char *file_name) = {
    subtype flags, or 0 if it is not one.
    Checks the current Game pointer first, then falls back to matching header
    values against the game database (for .dat plaintext format). */
+/* Games without an entry in games[], the plain-text and US databases, are
+   described by this empty one */
+static const GameInfo no_game_info = { 0 };
+
+void UseGameInfo(const GameInfo *info)
+{
+    Game = info;
+    Played.id = info->gameID;
+    Played.type = info->type;
+    Played.subtype = info->subtype;
+    Played.number_of_pictures = info->number_of_pictures;
+}
+
 static int MysteriousSubtype(void)
 {
-    if (Game && (Game->subtype & MYSTERIOUS) != 0)
-        return Game->subtype;
+    if ((Played.subtype & MYSTERIOUS) != 0)
+        return Played.subtype;
     /* The .dat entries first: a database can have the same counts as the
        release it was not converted from (the Circus .dat carries the
        Spectrum data, and the C64 Circus has the same header) */
@@ -183,7 +196,7 @@ GameIDType DetectGame(const char *file_name)
 
     SetParserLanguage(PARSER_ENGLISH);
 
-    Game = MemCalloc(sizeof(GameInfo));
+    UseGameInfo(&no_game_info);
 
     /* Try the ScottFree plaintext format first */
     GameIDType detectedGame = LoadDatabase(f);
@@ -210,7 +223,6 @@ GameIDType DetectGame(const char *file_name)
 
         if (detectedGame == UNKNOWN_GAME) {
             FreeLoadedFile();
-            free(Game);
             Game = NULL;
             return UNKNOWN_GAME;
         }
@@ -218,7 +230,7 @@ GameIDType DetectGame(const char *file_name)
 
     if (detectedGame == HULK_US || detectedGame == RETURN_TO_PIRATES_ISLE) {
         CurrentGame = detectedGame;
-        Game->type = US_VARIANT;
+        Played.type = US_VARIANT;
     }
 
     if (detectedGame == SCOTTFREE || detectedGame == TI994A)
@@ -228,14 +240,13 @@ GameIDType DetectGame(const char *file_name)
     if (mysterious) {
         /* A plain-text .dat has no table entry of its own, so tell the
            interpreter what the header matched */
-        if (Game)
-            Game->subtype |= mysterious;
+        Played.subtype |= mysterious;
         Options = Options | SCOTTLIGHT | PREHISTORIC_LAMP;
         ImageWidth = 255;
         ImageHeight = 95;
     }
 
-    if (detectedGame == SCOTTFREE || detectedGame == TI994A || Game->type == US_VARIANT)
+    if (detectedGame == SCOTTFREE || detectedGame == TI994A || Played.type == US_VARIANT)
         return detectedGame;
 
     GameSetup(detectedGame);

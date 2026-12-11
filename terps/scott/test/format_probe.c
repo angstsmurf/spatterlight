@@ -292,7 +292,7 @@ void glk_main(void)
        (they are BaseGame() now); the goldens keep them. */
     const char *typename = "none";
     if (Game) {
-        switch (Game->type) {
+        switch (Played.type) {
         case US_VARIANT:
             typename = "us";
             break;
@@ -324,7 +324,7 @@ void glk_main(void)
     printf("game       %s\n", (Game && Game->Title) ? Game->Title : "-");
     printf("variant    sys=%s type=%s subtype=%d\n",
         (unsigned)CurrentSys < 9 ? sysnames[CurrentSys] : "?",
-        typename, Game ? (int)Game->subtype : 0);
+        typename, Game ? (int)Played.subtype : 0);
     printf("header     items=%d actions=%d words=%d rooms=%d maxcarry=%d start=%d "
            "treasures=%d wordlen=%d light=%d messages=%d treasureroom=%d\n",
         GameHeader.NumItems, GameHeader.NumActions, GameHeader.NumWords,

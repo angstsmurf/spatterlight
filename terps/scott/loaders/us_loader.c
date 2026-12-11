@@ -105,7 +105,7 @@ static uint8_t *LoadHeader(uint8_t *data, size_t length, GameInfo info, int dict
             return NULL;
         if (!IdentifyUSGame(data, &CurrentGame))
             return NULL;
-        Game->type = US_VARIANT;
+        Played.type = US_VARIANT;
         ptr = Skip(data, US_PREAMBLE_SIZE, data + length);
     }
 

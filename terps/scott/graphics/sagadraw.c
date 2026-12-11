@@ -289,7 +289,7 @@ static void ReadTiles(uint8_t *pos)
 static void EnterTextOnlyMode(const char *why)
 {
     fprintf(stderr, "SagaSetup: %s. Entering text-only mode.\n", why);
-    Game->number_of_pictures = 0;
+    Played.number_of_pictures = 0;
 }
 
 /* Main graphics initialisation entry point. Reads the tile font
@@ -336,7 +336,7 @@ void SagaGraphicsSetup(size_t imgoffset)
     if (imgoffset)
         data_offset = imgoffset;
     uint8_t *pos;
-    int numgraphics = Game->number_of_pictures;
+    int numgraphics = Played.number_of_pictures;
     pos = SeekToPos(tiles_start);
     if (pos == NULL) {
         EnterTextOnlyMode("tile data is outside the file");
@@ -404,5 +404,5 @@ void SagaGraphicsSetup(size_t imgoffset)
 
     free(image_offsets);
 
-    InitIrmak(Game->number_of_pictures, Game->picture_format_version);
+    InitIrmak(Played.number_of_pictures, Game->picture_format_version);
 }

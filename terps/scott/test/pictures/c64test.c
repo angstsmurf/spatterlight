@@ -92,7 +92,8 @@ const uint32_t c64colors[16] = {
    Only DrawMiniC64ImageFromData / DrawSprite are called; the file's loader
    path (handle_all_in_one) and higher-level DrawMiniC64 are compiled but never
    run. */
-GameInfo *Game = NULL;
+const GameInfo *Game = NULL;
+PlayedGame Played;
 Header GameHeader;
 GameState LiveState;
 MachineType CurrentSys = SYS_UNKNOWN;

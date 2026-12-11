@@ -870,7 +870,7 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, const c64rec *record)
     /* Look up the full GameInfo entry in the master games[] table */
     for (int i = 0; games[i].Title != NULL; i++) {
         if (games[i].gameID == record->id) {
-            *Game = games[i];
+            UseGameInfo(&games[i]);
             break;
         }
     }
@@ -902,7 +902,7 @@ static GameIDType ProcessC64(uint8_t **sf, size_t *extent, const c64rec *record)
 
     /* If the game uses tile-based graphics (unlike the Mysterious Adventures)
        we need to initialize them here. */
-    if (!(Game->subtype & MYSTERIOUS))
+    if (!(Played.subtype & MYSTERIOUS))
         SagaGraphicsSetup(record->imgoffset);
 
     return CurrentGame;

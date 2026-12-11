@@ -61,9 +61,9 @@ static void MapAdventurelandSysMessages(void)
    GameSetup(). The C64 ones are mapped by their loader. */
 static void MapStandardSysMessages(void)
 {
-    if (Game->subtype & C64)
+    if (Played.subtype & C64)
         return;
-    if (Game->subtype & MYSTERIOUS) {
+    if (Played.subtype & MYSTERIOUS) {
         int src = MapSysRange(PLAY_AGAIN, YOU_HAVENT_GOT_IT, 2);
         src = MapSysRange(YOU_DONT_SEE_IT, WHAT_NOW, src);
         MapSysRange(LIGHT_HAS_RUN_OUT, RESUME_A_SAVED_GAME, src);
@@ -195,14 +195,14 @@ void GameSetup(GameIDType detectedGame)
         break;
     }
 
-    if ((Game->subtype & (MYSTERIOUS | C64)) == (MYSTERIOUS | C64)) {
+    if ((Played.subtype & (MYSTERIOUS | C64)) == (MYSTERIOUS | C64)) {
         Mysterious64Sysmess();
         PatchMysterious64Dictionary();
     }
 
     /* If it is a C64 or a Mysterious Adventures game, we have set up the
        graphics already */
-    if (!(Game->subtype & (C64 | MYSTERIOUS)) && Game->number_of_pictures > 0) {
+    if (!(Played.subtype & (C64 | MYSTERIOUS)) && Played.number_of_pictures > 0) {
         SagaGraphicsSetup(0);
     }
 }
