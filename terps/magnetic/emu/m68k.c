@@ -911,6 +911,188 @@ static void movem(struct m68k *cpu, uint16_t op)
 		cpu->a[reg] = address;
 }
 
+/* LEA and CHK (line 4 with bit 8 set).  Returns 0 for an illegal
+   instruction. */
+static int line_4_lea_chk(struct m68k *cpu, uint16_t op)
+{
+	int mode = (op >> 3) & 7, reg = op & 7, size = (op >> 6) & 3;
+	int dreg = (op >> 9) & 7;
+	struct ea ea;
+
+	if (size == 3)
+	{
+		/* LEA */
+		if (!ea_allowed(mode, reg, EA_CONTROL))
+			return 0;
+		ea_decode(cpu, mode, reg, LONG, &ea);
+		cpu->a[dreg] = ea.addr;
+		return 1;
+	}
+	if (size == 2)
+	{
+		/* CHK: trap if a register is below 0 or above a limit. */
+		int16_t bound, number;
+		int flags;
+
+		if (!ea_allowed(mode, reg, EA_DATA))
+			return 0;
+		ea_decode(cpu, mode, reg, WORD, &ea);
+		bound = (int16_t)ea_read(cpu, &ea, WORD);
+		number = (int16_t)cpu->d[dreg];
+		/* N is only changed when it traps. */
+		flags = cpu->sr & N;
+		if (number < 0)
+			flags = N;
+		else if (number > bound)
+			flags = 0;
+		set_flags(cpu, N | Z | V | C, flags);
+		if (number < 0 || number > bound)
+			exception(cpu, M68K_CHK);
+		return 1;
+	}
+	return 0;
+}
+
+/* NBCD, SWAP, PEA, EXT and MOVEM to memory (0x48xx).  Returns 0 for an
+   illegal instruction. */
+static int line_4_group_48(struct m68k *cpu, uint16_t op)
+{
+	int mode = (op >> 3) & 7, reg = op & 7, size = (op >> 6) & 3;
+	struct ea ea;
+	uint32_t value, result;
+
+	if (size == 0)
+	{
+		/* NBCD */
+		if (!ea_allowed(mode, reg, EA_DATA_ALT))
+			return 0;
+		ea_decode(cpu, mode, reg, BYTE, &ea);
+		result = sub_bcd(cpu, ea_read(cpu, &ea, BYTE), 0);
+		ea_write(cpu, &ea, BYTE, result);
+		return 1;
+	}
+	if (size == 1)
+	{
+		if (mode == 0)
+		{
+			/* SWAP */
+			cpu->d[reg] = cpu->d[reg] << 16 | cpu->d[reg] >> 16;
+			logic_flags(cpu, cpu->d[reg], LONG);
+			return 1;
+		}
+		/* PEA */
+		if (!ea_allowed(mode, reg, EA_CONTROL))
+			return 0;
+		ea_decode(cpu, mode, reg, LONG, &ea);
+		push32(cpu, ea.addr);
+		return 1;
+	}
+	if (mode == 0)
+	{
+		/* EXT */
+		if (size == 2)
+		{
+			value = sign_extend(cpu->d[reg], BYTE);
+			cpu->d[reg] = (cpu->d[reg] & 0xffff0000) | (value & 0xffff);
+			logic_flags(cpu, value, WORD);
+		}
+		else
+		{
+			cpu->d[reg] = sign_extend(cpu->d[reg], WORD);
+			logic_flags(cpu, cpu->d[reg], LONG);
+		}
+		return 1;
+	}
+	movem(cpu, op);
+	return 1;
+}
+
+/* The control group, 0x4E4x-0x4E7x: TRAP, LINK, UNLK, MOVE USP, RESET,
+   NOP, STOP, RTE, RTS, TRAPV and RTR.  Returns 0 for an illegal
+   instruction. */
+static int line_4_control(struct m68k *cpu, uint16_t op)
+{
+	int mode = (op >> 3) & 7, reg = op & 7;
+	uint32_t value;
+
+	switch (mode)
+	{
+	case 0:
+	case 1:
+		exception(cpu, M68K_TRAP + (op & 15));
+		return 1;
+	case 2: /* LINK */
+		value = sign_extend(fetch16(cpu), WORD);
+		cpu->a[7] -= 4;
+		write32(cpu, cpu->a[7], cpu->a[reg]);
+		cpu->a[reg] = cpu->a[7];
+		cpu->a[7] += value;
+		return 1;
+	case 3: /* UNLK */
+		cpu->a[7] = cpu->a[reg];
+		value = read32(cpu, cpu->a[7]);
+		cpu->a[7] += 4;
+		cpu->a[reg] = value;
+		return 1;
+	case 4: /* MOVE An,USP */
+	case 5: /* MOVE USP,An */
+		if (!(cpu->sr & M68K_S))
+			privilege(cpu);
+		else if (mode == 4)
+			cpu->other_sp = cpu->a[reg];
+		else
+			cpu->a[reg] = cpu->other_sp;
+		return 1;
+	case 6:
+		break;
+	default:
+		return 0;
+	}
+
+	switch (reg)
+	{
+	case 0: /* RESET: a signal to the hardware around the chip */
+		if (!(cpu->sr & M68K_S))
+			privilege(cpu);
+		return 1;
+	case 1: /* NOP */
+		return 1;
+	case 2: /* STOP: wait for an interrupt, and there are none */
+		if (!(cpu->sr & M68K_S))
+		{
+			privilege(cpu);
+			return 1;
+		}
+		m68k_set_sr(cpu, (uint16_t)fetch16(cpu));
+		cpu->state = M68K_STOPPED;
+		return 1;
+	case 3: /* RTE */
+		if (!(cpu->sr & M68K_S))
+		{
+			privilege(cpu);
+			return 1;
+		}
+		value = pop16(cpu);
+		cpu->pc = pop32(cpu);
+		m68k_set_sr(cpu, (uint16_t)value);
+		return 1;
+	case 5: /* RTS */
+		cpu->pc = pop32(cpu);
+		return 1;
+	case 6: /* TRAPV */
+		if (cpu->sr & V)
+			exception(cpu, M68K_TRAPV);
+		return 1;
+	case 7: /* RTR */
+		value = pop16(cpu);
+		cpu->pc = pop32(cpu);
+		m68k_set_sr(cpu, (uint16_t)((cpu->sr & 0xff00) | (value & 0xff)));
+		return 1;
+	default:
+		return 0;
+	}
+}
+
 static void line_4(struct m68k *cpu, uint16_t op)
 {
 	int mode = (op >> 3) & 7, reg = op & 7, size = (op >> 6) & 3;
@@ -920,42 +1102,7 @@ static void line_4(struct m68k *cpu, uint16_t op)
 
 	if (op & 0x100)
 	{
-		if (size == 3)
-		{
-			/* LEA */
-			if (!ea_allowed(mode, reg, EA_CONTROL))
-			{
-				illegal(cpu);
-				return;
-			}
-			ea_decode(cpu, mode, reg, LONG, &ea);
-			cpu->a[dreg] = ea.addr;
-		}
-		else if (size == 2)
-		{
-			/* CHK: trap if a register is below 0 or above a limit. */
-			int16_t bound, number;
-			int flags;
-
-			if (!ea_allowed(mode, reg, EA_DATA))
-			{
-				illegal(cpu);
-				return;
-			}
-			ea_decode(cpu, mode, reg, WORD, &ea);
-			bound = (int16_t)ea_read(cpu, &ea, WORD);
-			number = (int16_t)cpu->d[dreg];
-			/* N is only changed when it traps. */
-			flags = cpu->sr & N;
-			if (number < 0)
-				flags = N;
-			else if (number > bound)
-				flags = 0;
-			set_flags(cpu, N | Z | V | C, flags);
-			if (number < 0 || number > bound)
-				exception(cpu, M68K_CHK);
-		}
-		else
+		if (!line_4_lea_chk(cpu, op))
 			illegal(cpu);
 		return;
 	}
@@ -1029,50 +1176,9 @@ static void line_4(struct m68k *cpu, uint16_t op)
 		logic_flags(cpu, result, size);
 		return;
 	case 4:
-		if (size == 0)
-		{
-			/* NBCD */
-			if (!ea_allowed(mode, reg, EA_DATA_ALT))
-				break;
-			ea_decode(cpu, mode, reg, BYTE, &ea);
-			result = sub_bcd(cpu, ea_read(cpu, &ea, BYTE), 0);
-			ea_write(cpu, &ea, BYTE, result);
+		if (line_4_group_48(cpu, op))
 			return;
-		}
-		if (size == 1)
-		{
-			if (mode == 0)
-			{
-				/* SWAP */
-				cpu->d[reg] = cpu->d[reg] << 16 | cpu->d[reg] >> 16;
-				logic_flags(cpu, cpu->d[reg], LONG);
-				return;
-			}
-			/* PEA */
-			if (!ea_allowed(mode, reg, EA_CONTROL))
-				break;
-			ea_decode(cpu, mode, reg, LONG, &ea);
-			push32(cpu, ea.addr);
-			return;
-		}
-		if (mode == 0)
-		{
-			/* EXT */
-			if (size == 2)
-			{
-				value = sign_extend(cpu->d[reg], BYTE);
-				cpu->d[reg] = (cpu->d[reg] & 0xffff0000) | (value & 0xffff);
-				logic_flags(cpu, value, WORD);
-			}
-			else
-			{
-				cpu->d[reg] = sign_extend(cpu->d[reg], WORD);
-				logic_flags(cpu, cpu->d[reg], LONG);
-			}
-			return;
-		}
-		movem(cpu, op);
-		return;
+		break;
 	case 5:
 		if (!ea_allowed(mode, reg, EA_DATA_ALT))
 			break;
@@ -1106,86 +1212,8 @@ static void line_4(struct m68k *cpu, uint16_t op)
 			cpu->pc = ea.addr;
 			return;
 		}
-		if (size != 1)
-			break;
-		switch (mode)
-		{
-		case 0:
-		case 1:
-			exception(cpu, M68K_TRAP + (op & 15));
+		if (size == 1 && line_4_control(cpu, op))
 			return;
-		case 2: /* LINK */
-			value = sign_extend(fetch16(cpu), WORD);
-			cpu->a[7] -= 4;
-			write32(cpu, cpu->a[7], cpu->a[reg]);
-			cpu->a[reg] = cpu->a[7];
-			cpu->a[7] += value;
-			return;
-		case 3: /* UNLK */
-			cpu->a[7] = cpu->a[reg];
-			value = read32(cpu, cpu->a[7]);
-			cpu->a[7] += 4;
-			cpu->a[reg] = value;
-			return;
-		case 4: /* MOVE An,USP */
-		case 5: /* MOVE USP,An */
-			if (!(cpu->sr & M68K_S))
-			{
-				privilege(cpu);
-				return;
-			}
-			if (mode == 4)
-				cpu->other_sp = cpu->a[reg];
-			else
-				cpu->a[reg] = cpu->other_sp;
-			return;
-		case 6:
-			switch (reg)
-			{
-			case 0: /* RESET: a signal to the hardware around the chip */
-				if (!(cpu->sr & M68K_S))
-					privilege(cpu);
-				return;
-			case 1: /* NOP */
-				return;
-			case 2: /* STOP: wait for an interrupt, and there are none */
-				if (!(cpu->sr & M68K_S))
-				{
-					privilege(cpu);
-					return;
-				}
-				m68k_set_sr(cpu, (uint16_t)fetch16(cpu));
-				cpu->state = M68K_STOPPED;
-				return;
-			case 3: /* RTE */
-				if (!(cpu->sr & M68K_S))
-				{
-					privilege(cpu);
-					return;
-				}
-				value = pop16(cpu);
-				cpu->pc = pop32(cpu);
-				m68k_set_sr(cpu, (uint16_t)value);
-				return;
-			case 5: /* RTS */
-				cpu->pc = pop32(cpu);
-				return;
-			case 6: /* TRAPV */
-				if (cpu->sr & V)
-					exception(cpu, M68K_TRAPV);
-				return;
-			case 7: /* RTR */
-				value = pop16(cpu);
-				cpu->pc = pop32(cpu);
-				m68k_set_sr(cpu, (uint16_t)((cpu->sr & 0xff00) | (value & 0xff)));
-				return;
-			default:
-				break;
-			}
-			break;
-		default:
-			break;
-		}
 		break;
 	}
 	illegal(cpu);
