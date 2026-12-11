@@ -269,6 +269,7 @@ GLK_ATTRIBUTE_NORETURN void CleanupAndExit(void)
         gli_slowdraw = 0;
         DrawSomeVectorPixels(0);
     }
+    FreeAllSavedStates();
     glk_exit();
 }
 

@@ -126,12 +126,30 @@ void RestoreUndo(void)
     }
     SavedState *current = last_undo;
     last_undo = current->previousState;
+    last_undo->nextState = NULL;
     if (last_undo->previousState == NULL)
         oldest_undo = last_undo;
     RestoreState(last_undo);
     Output(sys[MOVE_UNDONE]);
     FreeSavedState(current);
     number_of_undos--;
+}
+
+/* Free every undo state, the RAM save and the initial state */
+void FreeAllSavedStates(void)
+{
+    SavedState *state = oldest_undo;
+    while (state != NULL) {
+        SavedState *next = state->nextState;
+        FreeSavedState(state);
+        state = next;
+    }
+    oldest_undo = last_undo = NULL;
+    number_of_undos = 0;
+    FreeSavedState(ramsave);
+    ramsave = NULL;
+    FreeSavedState(InitialState);
+    InitialState = NULL;
 }
 
 void RamSave(void)

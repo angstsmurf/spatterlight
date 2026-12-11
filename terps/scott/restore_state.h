@@ -42,5 +42,6 @@ void RamRestore(void);
 SavedState *SaveCurrentState(void);
 void RestoreState(SavedState *state);
 void FreeSavedState(SavedState *state);
+void FreeAllSavedStates(void);
 
 #endif /* restore_state_h */
