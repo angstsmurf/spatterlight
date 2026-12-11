@@ -34,7 +34,10 @@
 
 /* The part of the state that a saved position keeps, as the original
  * runtime saves it: the flags, then the first SAVE_OBJS object positions.
- * RAMSAVE keeps the same. */
+ * RAMSAVE keeps the same. Of the extras later games change, only the font
+ * and capacity, where the runner keeps them (font_pack_state); an undo
+ * keeps them all (undo.c's capture_undo), and initgame (playgame.c) starts
+ * them afresh. */
 void pack_state(uchar *buf)
 {
     memcpy(buf, flags, NFLAGS);

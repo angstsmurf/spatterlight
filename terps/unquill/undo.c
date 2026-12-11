@@ -66,6 +66,20 @@ static const UndoState *undo_newest(void)
     return &undos[(undo_next + MAX_UNDOS - 1) % MAX_UNDOS];
 }
 
+/* The game state, extras included, into a snapshot and back. A new extra
+ * goes in both, in initgame (playgame.c), which starts it afresh, and in
+ * pack_state (savefile.c) if a save file keeps it. */
+static void capture_undo(UndoState *s)
+{
+    memcpy(s->flags,  flags,  NFLAGS);
+    memcpy(s->objpos, objpos, NOBJPOS);
+    s->maxcar1 = maxcar1;
+    s->alsosee = alsosee;
+    s->fileid  = fileid;
+    s->chars   = zx_chars;
+    memcpy(s->inks, cpc_inks, sizeof cpc_inks);
+}
+
 static void apply_undo(const UndoState *s)
 {
     memcpy(flags,  s->flags,  NFLAGS);
@@ -83,22 +97,13 @@ static void apply_undo(const UndoState *s)
  * re-saving. */
 void save_undo(void)
 {
-    UndoState *s;
-
     if (just_undid)
     {
 	just_undid = 0;
 	return;
     }
 
-    s = &undos[undo_next];
-    memcpy(s->flags,  flags,  NFLAGS);
-    memcpy(s->objpos, objpos, NOBJPOS);
-    s->maxcar1 = maxcar1;
-    s->alsosee = alsosee;
-    s->fileid  = fileid;
-    s->chars   = zx_chars;
-    memcpy(s->inks, cpc_inks, sizeof cpc_inks);
+    capture_undo(&undos[undo_next]);
     undo_next = (undo_next + 1) % MAX_UNDOS;
     if (undo_count < MAX_UNDOS)
 	undo_count++;

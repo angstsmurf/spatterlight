@@ -45,7 +45,9 @@ void initgame(void)
     int    n;
     ushort obase;
 
-    alsosee = SYS_ALSO_SEE;	/* Options possibly set by later games */
+    /* The extras later games change: undo.c's capture_undo and apply_undo
+     * keep them all, and pack_state (savefile.c) what a save file holds. */
+    alsosee = SYS_ALSO_SEE;
     font_restart();
     charset_detect();
     cpc_inks_reset();
