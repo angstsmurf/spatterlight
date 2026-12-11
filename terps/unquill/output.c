@@ -209,20 +209,12 @@ static void pad_track(char ch, int col, int wrapped)
  * the reflowing got wrong. */
 static FILE *raw_log_file(void)
 {
-    static FILE *log;
-    static int tried;
+    static struct env_log log = { .var = "UNQUILL_RAWLOG", .mode = "w" };
+    int opening = !log.tried;
 
-    if (!tried)
-    {
-	const char *path = getenv("UNQUILL_RAWLOG");
-
-	tried = 1;
-	if (path)
-	    log = fopen(path, "w");
-	if (log)
-	    fprintf(log, "# %d %d\n", SCREEN_COLS, runner.wraps);
-    }
-    return log;
+    if (env_log(&log) && opening)
+	fprintf(log.file, "# %d %d\n", SCREEN_COLS, runner.wraps);
+    return log.file;
 }
 
 void raw_log(char ch)

@@ -186,6 +186,19 @@ const char *arch_tag(int a)
 	   ? arches[a].tag : "?";
 }
 
+FILE *env_log(struct env_log *log)
+{
+    if (!log->tried)
+    {
+	const char *path = getenv(log->var);
+
+	log->tried = 1;
+	if (path)
+	    log->file = fopen(path, log->mode);
+    }
+    return log->file;
+}
+
 /* Ask the player for a file and open it, for usage (a fileusage_*) and
  * mode (a filemode_*). NULL if they cancelled, which sets *cancelled, or
  * if it could not be opened. */

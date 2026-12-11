@@ -381,19 +381,11 @@ static int screen_print_span(const screen_row *rows,
  * the game's font; cap.raw in hex. */
 static void layout_log(uchar plain)
 {
-    static FILE *log;
-    static int tried;
+    static struct env_log layout = { .var = "UNQUILL_LAYOUTLOG", .mode = "w" };
+    FILE *log = env_log(&layout);
     char seen[256] = { 0 };
     size_t i;
 
-    if (!tried)
-    {
-	const char *path = getenv("UNQUILL_LAYOUTLOG");
-
-	tried = 1;
-	if (path)
-	    log = fopen(path, "w");
-    }
     if (!log)
 	return;
     fprintf(log, "screen %d %02x %d %x %d\nuni", arch, plain, cap.glyphs != 0,

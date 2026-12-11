@@ -30,7 +30,20 @@ typedef unsigned short ushort;   /* -- ditto -- */
 
 /* Each module declares what it offers in a header of its own. This one
  * has the types, the memory, the globals, and the few that every module
- * uses (unquill.c). */
+ * uses (unquill.c).
+ *
+ * The environment variables UnQuill reads, each documented beside its
+ * reader:
+ *   UNQUILL_C64_SAVES     as -c: C64 games save in the C64's format
+ *                         (unquill.c, savefile.c)
+ *   UNQUILL_RAWLOG        a file to log the game's text to before it is
+ *                         reflowed (output.c, for test/wrapcheck.py)
+ *   UNQUILL_LAYOUTLOG     a file to log each screen laid out to (screen.c,
+ *                         for test/layoutcheck)
+ *   UNQUILL_ACCENTLOG     a file to add each new accented glyph to (font.c,
+ *                         for test/accentcheck)
+ * and those of the test build's Glk (cli_glk.c): UNQUILL_CLI_NOECHO,
+ * UNQUILL_CLI_IMAGES and UNQUILL_CLI_PICTURES. */
 
 __attribute__((noreturn, format(printf, 1, 2)))
 void die(const char *fmt, ...);	/* a fatal error */
@@ -66,6 +79,17 @@ void reload_database(void);
 void load_tape_part(int n);	/* part n of the game's tape or disk */
 void open_main_window(void);	/* mainwin, or quit */
 extern winid_t mainwin;		/* the game's window */
+/* The log file named by the environment variable `var` */
+struct env_log
+{
+    const char *var;		/* the variable */
+    const char *mode;		/* fopen's mode: "w" or "a" */
+    FILE *file;			/* the file, or NULL */
+    int tried;			/* the variable has been read */
+};
+/* The log's file, opened the first time it is asked for; NULL if the
+ * variable is not set or the file cannot be opened. */
+FILE *env_log(struct env_log *log);
 /* Ask for a file and open it; NULL if cancelled (*cancelled) or not opened */
 strid_t open_by_prompt(glui32 usage, glui32 mode, int *cancelled);
 /* "#transcript" meta-command: start/stop a transcript of the session */

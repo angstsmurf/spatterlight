@@ -292,20 +292,14 @@ int font_glyph(uchar ch)
 static void accent_log(const uchar glyph[8],
 		       const uchar font[ACCENT_BASE_COUNT][8])
 {
-    static FILE *log;
-    static int tried, logged;
+    static struct env_log accents =
+	{ .var = "UNQUILL_ACCENTLOG", .mode = "a" };
+    static int logged;
     static unsigned long seen[4096];	/* hashes of what is logged */
+    FILE *log = env_log(&accents);
     unsigned long h;
     int i, r;
 
-    if (!tried)
-    {
-	const char *path = getenv("UNQUILL_ACCENTLOG");
-
-	tried = 1;
-	if (path)
-	    log = fopen(path, "a");
-    }
     if (!log)
 	return;
     h = fnv1a(fnv1a(FNV1A_BASIS, glyph, 8), font[0], sizeof font[0] * ACCENT_BASE_COUNT);
