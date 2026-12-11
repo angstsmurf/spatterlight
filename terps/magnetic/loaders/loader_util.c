@@ -230,6 +230,35 @@ int ldr_has_extension(const char *path, const char *ext)
 	return 1;
 }
 
+char *ldr_join_path(const char *dir, const char *name)
+{
+	size_t len = strlen(dir) + strlen(name) + 2;
+	char *path = malloc(len);
+
+	if (path)
+		snprintf(path, len, "%s/%s", dir, name);
+	return path;
+}
+
+char *ldr_find_file(const char *dir,
+	int (*match)(const char *name, const void *context), const void *context)
+{
+	DIR *d;
+	struct dirent *e;
+	char *path = 0;
+
+	if (!(d = opendir(dir)))
+		return 0;
+	while ((e = readdir(d)))
+		if (match(e->d_name, context))
+		{
+			path = ldr_join_path(dir, e->d_name);
+			break;
+		}
+	closedir(d);
+	return path;
+}
+
 static int compare_names(const void *a, const void *b)
 {
 	return strcasecmp(*(char *const *)a, *(char *const *)b);
@@ -246,7 +275,6 @@ size_t ldr_list_files(const char *dir, const char *ext, char ***list)
 		return 0;
 	while ((e = readdir(d)))
 	{
-		size_t n = strlen(dir) + strlen(e->d_name) + 2;
 		char *path;
 
 		if (!ldr_has_extension(e->d_name, ext))
@@ -259,9 +287,8 @@ size_t ldr_list_files(const char *dir, const char *ext, char ***list)
 				break;
 			*list = grown;
 		}
-		if (!(path = malloc(n)))
+		if (!(path = ldr_join_path(dir, e->d_name)))
 			break;
-		snprintf(path, n, "%s/%s", dir, e->d_name);
 		(*list)[count++] = path;
 	}
 	closedir(d);

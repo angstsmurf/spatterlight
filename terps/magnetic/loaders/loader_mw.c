@@ -125,29 +125,28 @@ static int mw_name_matches(const char *path)
 
 /* Finds the file in dir that is number in the set named by prefix,
    ignoring case. Returns a malloc'ed path or 0. */
+struct member_wanted
+{
+	const char *prefix;
+	int number;
+};
+
+static int is_member_wanted(const char *name, const void *context)
+{
+	const struct member_wanted *w = context;
+	char p[8];
+	int n;
+
+	return parse_set_name(name, p, &n) && n == w->number && !strcmp(p, w->prefix);
+}
+
 static char *find_member(const char *dir, const char *prefix, int number)
 {
-	DIR *d;
-	struct dirent *de;
-	char *path = 0;
+	struct member_wanted w;
 
-	if (!(d = opendir(dir)))
-		return 0;
-	while (!path && (de = readdir(d)))
-	{
-		char p[8];
-		int n;
-
-		if (parse_set_name(de->d_name, p, &n) && n == number && !strcmp(p, prefix))
-		{
-			size_t len = strlen(dir) + strlen(de->d_name) + 2;
-
-			if ((path = malloc(len)))
-				snprintf(path, len, "%s/%s", dir, de->d_name);
-		}
-	}
-	closedir(d);
-	return path;
+	w.prefix = prefix;
+	w.number = number;
+	return ldr_find_file(dir, is_member_wanted, &w);
 }
 
 /* Joins the files of a set and reads its directory. */
@@ -985,6 +984,12 @@ static int resolve_set(const char *path, char **dir, char *prefix, char *err, si
 	return result;
 }
 
+static int is_title_vga(const char *name, const void *context)
+{
+	(void)context;
+	return !strcasecmp(name, "TITLE.VGA");
+}
+
 /* Reads the title picture of TITLE.VGA in dir, if there is one, into
    title: as RGB with each row twice, since the struct's pixels are as
    wide as two rows are high and VGA's 320x200 ones are about square. */
@@ -992,25 +997,10 @@ static void read_title(const char *dir, struct ms_title_screen *title)
 {
 	enum { WIDTH = 320, HEIGHT = 200, HEADER = 5, PALETTE = 768 };
 	struct ldr_buf b = LDR_BUF_INIT;
-	char *path = 0;
-	DIR *d;
-	struct dirent *de;
+	char *path = ldr_find_file(dir, is_title_vga, 0);
 	unsigned int *rgb;
 	size_t x, y;
 
-	if (!(d = opendir(dir)))
-		return;
-	while (!path && (de = readdir(d)))
-	{
-		if (!strcasecmp(de->d_name, "TITLE.VGA"))
-		{
-			size_t len = strlen(dir) + strlen(de->d_name) + 2;
-
-			if ((path = malloc(len)))
-				snprintf(path, len, "%s/%s", dir, de->d_name);
-		}
-	}
-	closedir(d);
 	if (!path)
 		return;
 	if (!ldr_read_file(path, HEADER + PALETTE + WIDTH * HEIGHT,

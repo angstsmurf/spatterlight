@@ -55,7 +55,6 @@
  */
 
 #include <ctype.h>
-#include <dirent.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -179,37 +178,32 @@ static int msdos_name_matches(const char *path)
 	return memcmp(magic, "MaSc", 4) != 0;
 }
 
-static char *join_path(const char *dir, const char *name)
+struct file_wanted
 {
-	size_t len = strlen(dir) + strlen(name) + 2;
-	char *path = malloc(len);
+	const char *prefix;
+	char digit;
+};
 
-	if (path)
-		snprintf(path, len, "%s/%s", dir, name);
-	return path;
+static int is_file_wanted(const char *name, const void *context)
+{
+	const struct file_wanted *w = context;
+	char p[PREFIX_MAX], n;
+
+	if (w->prefix ? (parse_story_name(name, p, &n) && !strcmp(p, w->prefix))
+	              : is_pix_name(name, &n))
+		return n == w->digit;
+	return 0;
 }
 
 /* Finds a game file by prefix and digit, or a picture file (prefix 0),
    ignoring case. Returns a malloc'ed path or 0. */
 static char *find_file(const char *dir, const char *prefix, char digit)
 {
-	DIR *d;
-	struct dirent *de;
-	char *path = 0;
+	struct file_wanted w;
 
-	if (!(d = opendir(dir)))
-		return 0;
-	while (!path && (de = readdir(d)))
-	{
-		char p[PREFIX_MAX], n;
-
-		if (prefix ? (parse_story_name(de->d_name, p, &n) && !strcmp(p, prefix))
-		           : is_pix_name(de->d_name, &n))
-			if (n == digit)
-				path = join_path(dir, de->d_name);
-	}
-	closedir(d);
-	return path;
+	w.prefix = prefix;
+	w.digit = digit;
+	return ldr_find_file(dir, is_file_wanted, &w);
 }
 
 /* Looks in dir for the files of a known game. only_prefix, if not 0,

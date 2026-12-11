@@ -76,6 +76,15 @@ char *ldr_folder_of(const char *path, int *is_dir);
 /* Whether path ends with a dot and ext (lower case), ignoring case. */
 int ldr_has_extension(const char *path, const char *ext);
 
+/* dir and name joined by a slash, as a malloc'ed path; 0 if out of
+   memory. */
+char *ldr_join_path(const char *dir, const char *name);
+
+/* The first file in dir, in the order the system lists them, whose name
+   match() accepts, as a malloc'ed path; 0 if there is none. */
+char *ldr_find_file(const char *dir,
+	int (*match)(const char *name, const void *context), const void *context);
+
 /* Lists the files with an extension in a folder as malloc'ed paths,
    sorted by name. Returns how many. */
 size_t ldr_list_files(const char *dir, const char *ext, char ***list);
