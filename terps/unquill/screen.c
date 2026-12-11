@@ -263,9 +263,7 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    else if (held)
 	    {
 		char left[40], right[40];
-		int ll, rl;
-
-		int dash;
+		int ll, rl, dash;
 
 		while (skip < n && row->cells[skip] == ' ')
 		    skip++;	/* Regno di Ghorr's "appiso- " "  lato" */

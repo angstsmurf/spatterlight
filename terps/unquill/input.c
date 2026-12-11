@@ -55,12 +55,6 @@ static void wait_for_input(event_t *ev, int timer_ends)
     }
 }
 
-/* Pause for the given number of milliseconds, yielding to the Glk event loop
- * so the display keeps updating, instead of busy-waiting on the system clock.
- * Like the Delay() helper used by the Scott and Taylor interpreters it honours
- * the user's "delays" preference and libraries without timer support (such as
- * the stdio CLI harness) return at once; in addition a keypress cuts the pause
- * short and skips any remaining pauses until the next command is entered. */
 /* BEEP: a note of `pitch` (as the Spectrum's BEEP takes it) lasting
  * `duration` centiseconds. In Spatterlight the Spectrum's tone is played,
  * the sound system queueing each note to start when the previous one ends,
@@ -82,6 +76,12 @@ void beep(uchar pitch, uchar duration)
 #endif
 }
 
+/* Pause for the given number of milliseconds, yielding to the Glk event loop
+ * so the display keeps updating, instead of busy-waiting on the system clock.
+ * Like the Delay() helper used by the Scott and Taylor interpreters it honours
+ * the user's "delays" preference and libraries without timer support (such as
+ * the stdio CLI harness) return at once; in addition a keypress cuts the pause
+ * short and skips any remaining pauses until the next command is entered. */
 void do_pause(glui32 millisecs)
 {
     event_t ev;

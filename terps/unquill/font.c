@@ -51,6 +51,17 @@ static int pause_font_code_at(int a)
 	&& zmem(a + 17) == 0x3E && zmem(a + 18) == 0xFF;
 }
 
+/* Whether the PAUSE 7 half is at a alone, its font in RAM and its note in
+ * the printer buffer: LD HL,font7; LD (CHARS),HL; XOR A; LD (5Bxxh),A;
+ * RET. */
+static int pause7_code_at(int a)
+{
+    return zmem(a) == 0x21 && zmem(a + 2) >= 0x5C && zmem(a + 3) == 0x22
+	&& zmem(a + 4) == 0x36 && zmem(a + 5) == 0x5C
+	&& zmem(a + 6) == 0xAF && zmem(a + 7) == 0x32
+	&& zmem(a + 9) == 0x5B && zmem(a + 10) == 0xC9;
+}
+
 /* The address of the start-up code that may put another font in the place
  * of font7 in the PAUSE 7/8 code at a, or 0 if there is none. */
 static int font_startup_code(int a)
@@ -92,14 +103,10 @@ void font_init(void)
 	    if (i)
 		break;
 	}
-    /* Or a runner with the PAUSE 7 half alone, a font in RAM and its note
-     * in the printer buffer: The Quest for the Holy Something has a delay
-     * where the PAUSE 8 half was. */
+    /* Or a runner with the PAUSE 7 half alone: The Quest for the Holy
+     * Something has a delay where the PAUSE 8 half was. */
     for (a = 0x5C00; !found && a < 0xFFE0; a++)
-	if (zmem(a) == 0x21 && zmem(a + 2) >= 0x5C && zmem(a + 3) == 0x22
-	    && zmem(a + 4) == 0x36 && zmem(a + 5) == 0x5C
-	    && zmem(a + 6) == 0xAF && zmem(a + 7) == 0x32
-	    && zmem(a + 9) == 0x5B && zmem(a + 10) == 0xC9)
+	if (pause7_code_at(a))
 	    found = a, half = 1;
     if (!found)
 	return;
@@ -212,12 +219,6 @@ int font_starts_own(void)
 const char font_symbols[FONT_SYMBOL_COUNT + 1] = "[\\]^_{|}~#$&*+<=>@";
 #define FONT_EXTENDED 9
 
-/* Whether one of those other symbols is half of a picture: the font has
- * another of them, also unlike the ROM's, that meets it across the cells'
- * shared edge in three rows or more. Twelve Days draws a heart with # and $,
- * its left and right halves. A symbol that only reaches an edge, a wide
- * arrow, stays text. The rule is a guess from the shapes; font_known[] holds
- * the glyphs it guesses wrong. */
 /* The glyphs font_joined() gets wrong, by its rule, with what they are on
  * the game's screen: a picture (1) or the symbol restyled (0). They are
  * told by the glyph itself, which every release of a game shares. */
@@ -231,6 +232,12 @@ static const struct {
     { '*', { 0x92, 0x54, 0x38, 0xFE, 0x38, 0x54, 0x92, 0x00 }, 0 },
 };
 
+/* Whether one of those other symbols is half of a picture: the font has
+ * another of them, also unlike the ROM's, that meets it across the cells'
+ * shared edge in three rows or more. Twelve Days draws a heart with # and $,
+ * its left and right halves. A symbol that only reaches an edge, a wide
+ * arrow, stays text. The rule is a guess from the shapes; font_known[] holds
+ * the glyphs it guesses wrong. */
 static int font_joined(uchar ch, const uchar rows[8])
 {
     const char *p;

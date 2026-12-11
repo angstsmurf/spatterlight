@@ -165,7 +165,7 @@ int handle_meta(const char *line, uchar *desc)
     case META_RESTART:
 	glk_printf("\nRestart from the beginning? ");
 	if (yesno() != 'Y') return LINE_AGAIN;
-	estop = 1;	/* glk_main restarts the game */
+	estop = 1;	/* run_game restarts it (partflow.c's after_play) */
 	return LINE_LEAVE;
     case META_PART:
 	if (parts_now.count < 2)
@@ -200,7 +200,7 @@ int handle_meta(const char *line, uchar *desc)
  * The game's *F / *O diagnostics work here too. */
 int end_game_prompt(void)
 {
-    char line[LINE_LEN];
+    char line[LINE_LEN], *p;
 
     while (1)
     {
@@ -213,12 +213,13 @@ int end_game_prompt(void)
 	    return END_UNDO;
 	}
 
-	{
-	    char *p = line;
-	    while (*p == ' ' || *p == '\t') p++;
-	    if (*p == 'y' || *p == 'Y') return END_AGAIN;
-	    if (*p == 'n' || *p == 'N') return END_QUIT;
-	}
-		/* Anything else: ask again. */
+	p = line;
+	while (*p == ' ' || *p == '\t')
+	    p++;
+	if (*p == 'y' || *p == 'Y')
+	    return END_AGAIN;
+	if (*p == 'n' || *p == 'N')
+	    return END_QUIT;
+	/* Anything else: ask again. */
     }
 }
