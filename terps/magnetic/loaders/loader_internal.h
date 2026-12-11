@@ -54,7 +54,8 @@ typedef int (*ldr_disk_visitor)(void *context, const char *name,
 int ldr_disk_list(int machine, const struct ldr_buf *image, const char *path,
 	ldr_disk_visitor visit, void *context);
 
-/* Hands a built game over: mag, and gfx if have_gfx, else frees gfx. */
+/* Hands a built game over: mag, and gfx if have_gfx, else frees gfx
+   (which may then be 0). */
 void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
 	int have_gfx, const char *title, const char *ifid);
 

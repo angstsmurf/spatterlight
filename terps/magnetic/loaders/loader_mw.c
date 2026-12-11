@@ -1083,10 +1083,7 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	if (game->title_screen.rgb && game->snd)
 		game->title_tune.name = "t-madt";
 
-	game->mag = mag.p;
-	game->mag_size = mag.len;
-	game->title = g->title;
-	game->ifid = g->ifid;
+	ldr_set_game(game, &mag, 0, 0, g->title, g->ifid);
 	return 1;
 }
 

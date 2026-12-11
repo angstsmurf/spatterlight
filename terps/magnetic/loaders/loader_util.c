@@ -157,7 +157,7 @@ void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_b
 		game->gfx = gfx->p;
 		game->gfx_size = gfx->len;
 	}
-	else
+	else if (gfx)
 		ldr_buf_free(gfx);
 	game->title = title;
 	game->ifid = ifid;

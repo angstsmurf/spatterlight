@@ -282,19 +282,20 @@ static size_t name_likeness(const char *a, const char *b)
 }
 
 /* Finds, among the disk images in the folder of path, one with each of
-   the count files in names. If several have a file, takes the one whose
-   name is most like path's, since a folder may hold more than one copy of
-   a game. Returns 1 if all were found, with the disks in out; else they
-   are freed. */
-static int find_disks(const char *path, const char *const *names, int count,
-	struct ldr_buf *out)
+   the count files in names: their paths go in found[], malloc'ed, or 0 if
+   none has the file. If several have a file, takes the one whose name is
+   most like path's, since a folder may hold more than one copy of a game. */
+static void scan_disks(const char *path, const char *const *names, int count,
+	char **found)
 {
 	static const char *const kinds[3] = { "adf", "st", "msa" };
 	size_t best[4] = {0, 0, 0, 0}, files, i;
-	int have[4] = {0, 0, 0, 0}, is_dir, kind, n, all = 1;
+	int is_dir, kind, n;
 	char *dir = ldr_folder_of(path, &is_dir), **list = 0;
 	const char *base = ldr_base_name(path);
 
+	for (n = 0; n < count; n++)
+		found[n] = 0;
 	for (kind = 0; dir && kind < 3; kind++)
 	{
 		files = ldr_list_files(dir, kinds[kind], &list);
@@ -309,73 +310,11 @@ static int find_disks(const char *path, const char *const *names, int count,
 					wanted = 1;
 			if (!wanted || !read_disk(list[i], &disk))
 				continue;
-			wanted = 0;
 			for (n = 0; n < count; n++)
-			{
-				if (likeness <= best[n] || !disk_has_file(&disk, names[n]))
-					continue;
-				if (have[n])
-					ldr_buf_free(&out[n]);
-				out[n] = empty;
-				ldr_buf_add(&out[n], disk.p, disk.len);
-				have[n] = !out[n].failed;
-				best[n] = likeness;
-			}
-			ldr_buf_free(&disk);
-		}
-		ldr_free_list(list, files);
-		list = 0;
-	}
-	free(dir);
-	for (n = 0; n < count; n++)
-		if (!have[n])
-			all = 0;
-	for (n = 0; n < count && !all; n++)
-		if (have[n])
-			ldr_buf_free(&out[n]);
-	return all;
-}
-
-/* For disk One of the Collection, which has the program and belongs to
-   all three games: the path of the disk of a game in the same folder, to
-   be freed, or 0. It is that of the first game on the program's menu that
-   is there, The Guild of Thieves, then Corruption, then Fish!; of several
-   copies, the one named most like path. 0 as well if path is no such
-   disk. */
-static char *collection_game_disk(const char *path)
-{
-	static const char *const kinds[3] = { "adf", "st", "msa" };
-	static const char *const wanted[3] = { "guild.2", "corr.2", "fish.2" };
-	struct ldr_buf disk;
-	char *found[3] = {0, 0, 0}, *dir, **list = 0, *result = 0;
-	size_t best[3] = {0, 0, 0}, files, i;
-	const char *base = ldr_base_name(path);
-	int is_dir, kind, n;
-
-	if (!read_disk(path, &disk))
-		return 0;
-	n = disk_has_file(&disk, "fish.3") && !disk_has_file(&disk, "fish.2") &&
-		!disk_has_file(&disk, "guild.2") && !disk_has_file(&disk, "corr.2");
-	ldr_buf_free(&disk);
-	if (!n)
-		return 0;
-
-	dir = ldr_folder_of(path, &is_dir);
-	for (kind = 0; dir && kind < 3; kind++)
-	{
-		files = ldr_list_files(dir, kinds[kind], &list);
-		for (i = 0; i < files; i++)
-		{
-			size_t likeness = name_likeness(base, ldr_base_name(list[i])) + 1;
-
-			if ((likeness <= best[0] && likeness <= best[1] && likeness <= best[2]) ||
-				!read_disk(list[i], &disk))
-				continue;
-			for (n = 0; n < 3; n++)
 			{
 				char *copy;
 
-				if (likeness <= best[n] || !disk_has_file(&disk, wanted[n]) ||
+				if (likeness <= best[n] || !disk_has_file(&disk, names[n]) ||
 					!(copy = malloc(strlen(list[i]) + 1)))
 					continue;
 				strcpy(copy, list[i]);
@@ -389,6 +328,51 @@ static char *collection_game_disk(const char *path)
 		list = 0;
 	}
 	free(dir);
+}
+
+/* As scan_disks(), but reads the disks into out. Returns 1 if all were
+   found; else they are freed. */
+static int find_disks(const char *path, const char *const *names, int count,
+	struct ldr_buf *out)
+{
+	char *found[4];
+	int n, all = 1;
+
+	scan_disks(path, names, count, found);
+	for (n = 0; n < count; n++)
+	{
+		out[n] = empty;
+		if (!found[n] || !read_disk(found[n], &out[n]))
+			all = 0;
+		free(found[n]);
+	}
+	for (n = 0; n < count && !all; n++)
+		ldr_buf_free(&out[n]);
+	return all;
+}
+
+/* For disk One of the Collection, which has the program and belongs to
+   all three games: the path of the disk of a game in the same folder, to
+   be freed, or 0. It is that of the first game on the program's menu that
+   is there, The Guild of Thieves, then Corruption, then Fish!; of several
+   copies, the one named most like path. 0 as well if path is no such
+   disk. */
+static char *collection_game_disk(const char *path)
+{
+	static const char *const wanted[3] = { "guild.2", "corr.2", "fish.2" };
+	struct ldr_buf disk;
+	char *found[3], *result = 0;
+	int n;
+
+	if (!read_disk(path, &disk))
+		return 0;
+	n = disk_has_file(&disk, "fish.3") && !disk_has_file(&disk, "fish.2") &&
+		!disk_has_file(&disk, "guild.2") && !disk_has_file(&disk, "corr.2");
+	ldr_buf_free(&disk);
+	if (!n)
+		return 0;
+
+	scan_disks(path, wanted, 3, found);
 	for (n = 0; n < 3; n++)
 	{
 		if (!result)
@@ -480,12 +464,10 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 	if (!ok || !mw_rset_parse(&set, &r))
 	{
 		ldr_buf_free(&set);
-		ldr_buf_free(&disk);
-		for (i = 0; i < count; i++)
-			ldr_buf_free(&others[i]);
 		ldr_set_error(err, err_size, "Can't read the files of the set %s from the disks",
 			ag->set);
-		return 0;
+		ok = 0;
+		goto free_disks;
 	}
 
 	/* The program's own resources: for Wonderland the set more1, which
@@ -498,29 +480,25 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 		have_shell = rset_from_disk(one, "all.rsc", &shell);
 	if (wonderland && !have_shell)
 		ldr_buf_free(&more);
-	ldr_buf_free(&disk);
-	for (i = 0; i < count; i++)
-		ldr_buf_free(&others[i]);
 
-	if (!build_native_mag(&r, have_shell ? &shell : 0, ag->game, &mag, err, err_size))
+	ok = build_native_mag(&r, have_shell ? &shell : 0, ag->game, &mag, err, err_size);
+	if (ok)
 	{
-		ldr_buf_free(&mag);
-		mw_rset_free(&r);
-		if (have_shell)
-			mw_rset_free(&shell);
-		return 0;
+		/* Wonderland's map and hints are with the program, in more1. */
+		mw_build_all(&r, have_shell ? &shell : 0, game);
+		ldr_set_game(game, &mag, 0, 0, ag->game->title, ag->game->ifid);
 	}
-	/* Wonderland's map and hints are with the program, in more1. */
-	mw_build_all(&r, have_shell ? &shell : 0, game);
+	else
+		ldr_buf_free(&mag);
 	if (have_shell)
 		mw_rset_free(&shell);
 	mw_rset_free(&r);
 
-	game->mag = mag.p;
-	game->mag_size = mag.len;
-	game->title = ag->game->title;
-	game->ifid = ag->game->ifid;
-	return 1;
+free_disks:
+	ldr_buf_free(&disk);
+	for (i = 0; i < count; i++)
+		ldr_buf_free(&others[i]);
+	return ok;
 }
 
 static int mw_amiga_identify(const char *path, char *ifid, size_t ifid_size,
