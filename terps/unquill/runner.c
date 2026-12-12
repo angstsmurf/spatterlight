@@ -182,6 +182,25 @@ static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
     0x667A, 0x66A5, 0,      0x6870, 0
 };
 
+/* The countdown runner (Kontrabant 2, Eurorun: countdown_runner_clock) is
+ * that code moved about once more. Its TURNS says the time left, the turns
+ * and the score, with messages 17-19 between and a fourth, "%.", that the
+ * usual runner does not have (clock.c). Its empty inventory loads the
+ * address of "I can't see it here", and "Bye" has no end, so "OK" follows
+ * it on the screen. */
+static const ushort kontrabant2_sys_site[EARLY_SYSMESS] = {
+    0x6250, 0x628F, 0x62FE, 0x6305, 0x630C, 0x6313, 0x6335, 0x63A5,
+    0x63AF, 0x64CD, 0x6501, 0x6517, 0x6520, 0x6534, 0x6543, 0x6559,
+    0x6562, 0x65D6, 0x65E0, 0x65F2, 0x66A2, 0x66AB, 0x66B0, 0x66B9,
+    0x66C2, 0x66ED, 0x66FF, 0x68BA, 0x6845
+};
+static const ushort eurorun_sys_site[EARLY_SYSMESS] = {
+    0x6268, 0x62A7, 0x6318, 0x631F, 0x6326, 0x632D, 0x634F, 0x63BF,
+    0x63C9, 0x64E7, 0x651B, 0x6531, 0x653A, 0x654E, 0x655D, 0x6573,
+    0x657C, 0x65FA, 0x6604, 0x6616, 0x66C6, 0x66CF, 0x66D4, 0x66DD,
+    0x66E6, 0x6711, 0x6723, 0x68DA, 0x6869
+};
+
 static int runner_has(ushort addr, const short *code, size_t len)
 {
     return addr >= mem_base
@@ -204,6 +223,9 @@ static void early_text_detect(void)
 	0xC5, 0xD5, 0xCD, 0x29, 0x6D, 0xD1, 0xC1 };
     static const short lance_dict[] = {
 	0xE5, 0x7E, 0x2F, 0xCB, 0x7F, 0x28, 0x44, 0x11 };
+    static const ushort *const sites[] = { early_sys_site, strumpf_sys_site,
+	kontrabant2_sys_site, eurorun_sys_site };
+    size_t i;
 
     if (runner_has(0x67B5, keler, PAT_LEN(keler))
 	&& runner_has(0x6D84, keler_dict, PAT_LEN(keler_dict)))
@@ -219,12 +241,9 @@ static void early_text_detect(void)
 	runner.dict = zword(0x6D3B + PAT_LEN(lance_dict));
     }
     runner.sys_sites = NULL;
-    if (zmem(early_sys_site[0]) == 0x21
-	&& zword(early_sys_site[0] + 1) == sysbase)
-	runner.sys_sites = early_sys_site;
-    else if (zmem(strumpf_sys_site[0]) == 0x21
-	&& zword(strumpf_sys_site[0] + 1) == sysbase)
-	runner.sys_sites = strumpf_sys_site;
+    for (i = 0; i < sizeof sites / sizeof *sites; i++)
+	if (zmem(sites[i][0]) == 0x21 && zword(sites[i][0] + 1) == sysbase)
+	    runner.sys_sites = sites[i];
 }
 
 /* Whether the runner has the extra PAUSE functions (selected by flag 28):

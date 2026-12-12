@@ -123,11 +123,16 @@ void sysmess_text(uchar sysno)
 	oneitem(sysbase, sysno);
 	return;
     }
-    if (runner.sys_sites && sysno < EARLY_SYSMESS)
+    if (runner.sys_sites
+	&& (sysno < EARLY_SYSMESS || sysno == SYS_COUNTDOWN_END))
     {
-	ushort site = runner.sys_sites[sysno];
+	/* The countdown runner loads its "%." 15 bytes after message 19. */
+	ushort site = sysno == SYS_COUNTDOWN_END
+	    ? (ushort)(runner.sys_sites[SYS_COUNTDOWN_SCORE] + 15)
+	    : runner.sys_sites[sysno];
 
-	if (!site)
+	if (!site || (sysno == SYS_COUNTDOWN_END
+		      && runner.clock != ZX_CLOCK_COUNTDOWN))
 	    return;
 	if (zmem(site) == 0x21)
 	{

@@ -123,3 +123,24 @@ void clock_status(void)
     dec32(SCORE);
     sysmess(20);
 }
+
+/* The countdown runner's TURNS (0x65FA in Eurorun, 0x65D6 in Kontrabant 2)
+ * is one sentence: the time used, each of flags 29-27 taken from 60 and
+ * followed by a colon, the last of which a backspace gives to the space
+ * that starts the next message; then the turns and flag 30. "Za 0:0:50
+ * upisao si 5 poteza, i zaradio 0 %." */
+void clock_turns(void)
+{
+    sysmess(SYS_COUNTDOWN_TIME);
+    dec32((uchar)(60 - flags[29]));
+    opch32(':');
+    dec32((uchar)(60 - flags[28]));
+    opch32(':');
+    dec32((uchar)(60 - flags[27]));
+    sysmess(SYS_COUNTDOWN_TURNS);
+    dec32(turns());
+    sysmess(SYS_COUNTDOWN_SCORE);
+    dec32(SCORE);
+    sysmess(SYS_COUNTDOWN_END);
+    opch32('\n');
+}

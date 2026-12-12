@@ -118,7 +118,12 @@ enum {
     SYS_TURN_S = 19,		/* later TURNS: "s" */
     SYS_TURN_END = 20,		/* later TURNS: "." */
     SYS_SCORE_END = 22,		/* later SCORE: " points." */
-    SYS_EARLY_CURSOR = 28	/* an early game's input cursor */
+    SYS_EARLY_CURSOR = 28,	/* an early game's input cursor */
+    /* The countdown runner's TURNS (clock_turns): */
+    SYS_COUNTDOWN_TIME = 17,	/* "In " */
+    SYS_COUNTDOWN_TURNS = 18,	/* " you have typed " */
+    SYS_COUNTDOWN_SCORE = 19,	/* " commands, and scored " */
+    SYS_COUNTDOWN_END = 29	/* " %.", which the usual runner has not */
 };
 
 /* Supported architectures */

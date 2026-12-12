@@ -55,5 +55,6 @@ void clock_start(void);		/* at the start of a game */
 void clock_tick(void);		/* after each command */
 void clock_after_tape(long frames);	/* after SAVE or LOAD */
 void clock_status(void);	/* Bajke's TURNS */
+void clock_turns(void);		/* the countdown runner's TURNS */
 
 #endif /* UNQUILL_PLAY_H */

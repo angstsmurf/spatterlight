@@ -6729,7 +6729,7 @@
    counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 0 koi7 0 lower 0 wedge 0
    memory b0a4a84d screen 00000000
-  dump 1 5e2267557a5dc5ca3e19faca59febe0459bba3fd0f08b3e66fa7b33be093372d
+  dump 1 f3ec6ee3875747c61df63df0b87e3a5ef5114ba9c7ba563d7ae73abd1495a248
 785e7b3fdae797032c7cb5b1a6e8c980a13313f9f900ce968e2781dfcf54e58c zxdb/0007034 Star Crystal/STARCRYS.TAP
   Quill signature found.
   .tap tape image loaded.
@@ -10051,7 +10051,7 @@ b893f6fa935fb8977308cc05463e187015730f37c3c3dad877a3f43db7c5b2be zxdb/0021828 Eu
    counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 167 koi7 0 lower 0 wedge 0
    memory 2cf4e70b screen 1759270b
-  dump 1 7cd96e3ec153811dabc1c16e1d0c02974b59356c6e5f5403850d1dbc3e235405
+  dump 1 fb80554fde7ce72a7b74bac981f0a000e9e66d87197b992b53ac6ea8f381cbfd
 b8bf8756850e5c579415feed17c8d2d182afffd3f6987f19a7be547224ff0def cpcquill/tosec_dsk/Alien Planet _1990__The Guild__GB_/Alien Planet (1990)(The Guild)(GB).dsk
   .dsk disk image loaded.
   part 1/1 disk arch cpc base 1b00 size a500 dbver 10
@@ -12903,7 +12903,7 @@ efc5f3ac6a4e6467d395a57eb62d04d6d5759160d3394b11cc9199a47ee16891 zxdb/0021603 Ko
    counts obj 77 loc 101 msg 89 sys 0 carry 8 early 0 0 0 colours 32
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 27 koi7 0 lower 0 wedge 0
    memory 2c4e7251 screen 00000000
-  dump 1 86695b5cc785f48a3e443f18bbbb6b27c1f46ae84c23bc4b2841fbc150052bf1
+  dump 1 3c6130ace035d804b1101641b23d84baed6ce80401a899471f2f069be9b26b12
 efe09dc613e769b3e8566dbfab82709b025988a8e1a3f304b0d8f520a63ad576 zxdb/0006763 Operation Turtle/Operation Turtle - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.

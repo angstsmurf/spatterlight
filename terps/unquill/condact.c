@@ -336,12 +336,18 @@ static enum run_result do_inven(void)
 
 /* TURNS: the turn count, flags 31 and 32, between its system messages,
  * with "s" unless it is 1. Bajke's runner shows its clock in
- * the status line instead, at AT 0,1. */
+ * the status line instead, at AT 0,1, and the countdown runner has a
+ * sentence of its own. */
 static void do_turns(void)
 {
     if (runner.clock == ZX_CLOCK_BAJKE)
     {
 	status_bar(clock_status, 1);
+	return;
+    }
+    if (runner.clock == ZX_CLOCK_COUNTDOWN && runner.sys_sites)
+    {
+	clock_turns();
 	return;
     }
     sysmess(SYS_TURNS);
@@ -366,9 +372,14 @@ static void do_turns(void)
     opch32('\n');
 }
 
-/* SCORE: the score, flag 30, between its two system messages. */
+/* SCORE: the score, flag 30, between its two system messages. The
+ * countdown runner's (0x662F in Eurorun) saves the screen to tape instead,
+ * as "KONTRABANT", for the player to send in: nothing here. Its TURNS says
+ * the score. */
 static void do_score(void)
 {
+    if (runner.clock == ZX_CLOCK_COUNTDOWN && runner.sys_sites)
+	return;
     sysmess_id(SM_SCORE);
     dec32(SCORE);
     /* A separator before " point(s)", as in do_turns(), unless the
