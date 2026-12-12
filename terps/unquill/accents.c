@@ -16,14 +16,15 @@
 #include <string.h>
 
 #include "accents.h"
+#include "chars.h"
 #include "zx_rom_font.h"
 
 /* The marks: two blobs side by side, a diaeresis; one small blob or a
  * closed loop, a ring; a slope, an acute or grave accent; a peak, a
  * circumflex; a flat bar, any accent (24 Horas draws á, ã and â alike so);
- * a tail below the letter, a cedilla. */
+ * a tail below the letter, a cedilla; a peak upside down, a caron. */
 enum { MARK_NONE, MARK_DIAERESIS, MARK_RING, MARK_ACUTE, MARK_GRAVE,
-       MARK_CIRCUMFLEX, MARK_BAR, MARK_CEDILLA };
+       MARK_CIRCUMFLEX, MARK_BAR, MARK_CEDILLA, MARK_CARON, MARK_COUNT };
 
 /* The pixels set in rows 0 to `n` - 1, as 8-connected blobs; at most 3
  * counted. */
@@ -100,6 +101,11 @@ static int mark_kind(const uchar *rows, int n)
 	&& row_left(rows[top]) > row_left(rows[bottom])
 	&& row_right(rows[top]) < row_right(rows[bottom]))
 	return MARK_CIRCUMFLEX;
+    if (bottom - top == 1 && __builtin_popcount(rows[top]) == 2
+	&& __builtin_popcount(rows[bottom]) == 1
+	&& row_left(rows[top]) < row_left(rows[bottom])
+	&& row_right(rows[top]) > row_right(rows[bottom]))
+	return MARK_CARON;
     if (hole)
 	return MARK_NONE;
     for (r = top; r < bottom; r++)
@@ -113,23 +119,36 @@ static int mark_kind(const uchar *rows, int n)
     return r == bottom ? MARK_GRAVE : MARK_NONE;
 }
 
-/* The Latin-1 letters: for each of ACCENT_BASES, in its order, the code of
+/* The letters: for each of ACCENT_BASES, in its order, the code of
  * the letter with each mark. A bar is taken as an acute, the accent
  * Portuguese writes most: 24 Horas's barred a, e and o are á, é and ó in
- * more of its words than ã, ê or õ. */
-static const uchar accented[ACCENT_BASE_COUNT][8] = {
-    /*  none diaer ring acute grave circ  bar   cedil */
+ * more of its words than ã, ê or õ. Over c, s and z a ring, a peak or a bar
+ * is a caron, as the mark itself is: Eurorun draws č, š and ž with a bar
+ * three pixels wide, and Č and Š with a blob of two; Kontrabant's small
+ * letters have the caron's own shape. */
+static const uchar accented[ACCENT_BASE_COUNT][MARK_COUNT] = {
+    /*  none diaer ring acute grave circ  bar   cedil caron */
     { 0, 0xE4, 0xE5, 0xE1, 0xE0, 0xE2, 0xE1, 0    },	/* a */
     { 0, 0xF6, 0,    0xF3, 0xF2, 0xF4, 0xF3, 0    },	/* o */
     { 0, 0xEB, 0,    0xE9, 0xE8, 0xEA, 0xE9, 0    },	/* e */
     { 0, 0xFC, 0,    0xFA, 0xF9, 0xFB, 0xFA, 0    },	/* u */
     { 0, 0xFF, 0,    0xFD, 0,    0,    0xFD, 0    },	/* y */
-    { 0, 0,    0,    0,    0,    0,    0,    0xE7 },	/* c */
+    { 0, 0,    C_CARON + 0x20, 0, 0, C_CARON + 0x20, C_CARON + 0x20, 0xE7,
+      C_CARON + 0x20 }, /* c */
     { 0, 0xC4, 0xC5, 0xC1, 0xC0, 0xC2, 0xC1, 0    },	/* A */
     { 0, 0xD6, 0,    0xD3, 0xD2, 0xD4, 0xD3, 0    },	/* O */
     { 0, 0xCB, 0,    0xC9, 0xC8, 0xCA, 0xC9, 0    },	/* E */
     { 0, 0xDC, 0,    0xDA, 0xD9, 0xDB, 0xDA, 0    },	/* U */
-    { 0, 0,    0,    0,    0,    0,    0,    0xC7 },	/* C */
+    { 0, 0,    C_CARON, 0, 0,    C_CARON, C_CARON, 0xC7,
+      C_CARON },	/* C */
+    { 0, 0,    S_CARON + 0x20, 0, 0, S_CARON + 0x20, S_CARON + 0x20, 0,
+      S_CARON + 0x20 }, /* s */
+    { 0, 0,    Z_CARON + 0x20, 0, 0, Z_CARON + 0x20, Z_CARON + 0x20, 0,
+      Z_CARON + 0x20 }, /* z */
+    { 0, 0,    S_CARON, 0, 0,    S_CARON, S_CARON, 0,
+      S_CARON },	/* S */
+    { 0, 0,    Z_CARON, 0, 0,    Z_CARON, Z_CARON, 0,
+      Z_CARON },	/* Z */
 };
 
 /* Whether `glyph` is `letter` with marks above it, and which. */

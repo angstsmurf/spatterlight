@@ -1582,7 +1582,7 @@
    counts obj 56 loc 165 msg 65 sys 0 carry 6 early 0 0 0 colours 0f
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 0fc5875f screen 7d49cfd0
-  dump 1 a428b8dddb4e25ceec0ecd4421ba5dfb66fc6691c50f5f918031c9d4a08ef022
+  dump 1 50a720ba8804f0ae6d2f5b6fe8eae350ca76b02e403b1acbaedfe119f125fbae
 198ddceedf4839f5f2ccd8033ae00508a971713641f30ed4b9d15b348b9d59ad atlantis/The Mafia Contract II - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -6729,7 +6729,7 @@
    counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 0 koi7 0 lower 0 wedge 0
    memory b0a4a84d screen 00000000
-  dump 1 7f3cb580eb57080d7964f9803e3ce6d94a4230eec0783bf39d99e82d7f9ef77a
+  dump 1 5e2267557a5dc5ca3e19faca59febe0459bba3fd0f08b3e66fa7b33be093372d
 785e7b3fdae797032c7cb5b1a6e8c980a13313f9f900ce968e2781dfcf54e58c zxdb/0007034 Star Crystal/STARCRYS.TAP
   Quill signature found.
   .tap tape image loaded.
@@ -10051,7 +10051,7 @@ b893f6fa935fb8977308cc05463e187015730f37c3c3dad877a3f43db7c5b2be zxdb/0021828 Eu
    counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 167 koi7 0 lower 0 wedge 0
    memory 2cf4e70b screen 1759270b
-  dump 1 d0f339f035299c48ec1509c39ce0a4ee93af1721948e285e5c9f1840eb0bba74
+  dump 1 7cd96e3ec153811dabc1c16e1d0c02974b59356c6e5f5403850d1dbc3e235405
 b8bf8756850e5c579415feed17c8d2d182afffd3f6987f19a7be547224ff0def cpcquill/tosec_dsk/Alien Planet _1990__The Guild__GB_/Alien Planet (1990)(The Guild)(GB).dsk
   .dsk disk image loaded.
   part 1/1 disk arch cpc base 1b00 size a500 dbver 10

@@ -10,10 +10,10 @@
 
 /* The letters an accented letter is drawn over, in the order
  * accent_letter() is given them in. */
-#define ACCENT_BASES "aoeuycAOEUC"
-#define ACCENT_BASE_COUNT 11
+#define ACCENT_BASES "aoeuycAOEUCszSZ"
+#define ACCENT_BASE_COUNT 15
 
-/* The Latin-1 letter a glyph draws, or 0: one of ACCENT_BASES as the game's
+/* The letter a glyph draws, in Latin-1 or with a caron (chars.h), or 0: one of ACCENT_BASES as the game's
  * font draws it (`font`, in that order) or as the ROM's does, with marks. */
 uchar accent_letter(const uchar glyph[8],
 		    const uchar font[ACCENT_BASE_COUNT][8]);

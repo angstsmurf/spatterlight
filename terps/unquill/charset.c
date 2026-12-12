@@ -65,6 +65,15 @@ glui32 char_uni(uchar c)
 	return 0x44A;	/* ъ */
     if (c == EM_DASH)
 	return 0x2014;
+    switch (c)		/* the letters with a caron */
+    {
+    case C_CARON: return 0x10C;
+    case C_CARON + 0x20: return 0x10D;
+    case S_CARON: return 0x160;
+    case S_CARON + 0x20: return 0x161;
+    case Z_CARON: return 0x17D;
+    case Z_CARON + 0x20: return 0x17E;
+    }
     return c;
 }
 
@@ -100,6 +109,17 @@ uchar uni_char(glui32 u)
 	    if (l && (l == u || l == other))
 		return c;
 	}
+    }
+    /* A letter with a caron typed is the plain letter: the game draws it
+     * as a graphic, which its vocabulary cannot hold. */
+    switch (u)
+    {
+    case 0x10C: return 'C';
+    case 0x10D: return 'c';
+    case 0x160: return 'S';
+    case 0x161: return 's';
+    case 0x17D: return 'Z';
+    case 0x17E: return 'z';
     }
     return u < 0x100 ? (uchar)u : '?';
 }

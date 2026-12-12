@@ -10,6 +10,14 @@
 #define EM_DASH 0x97
 #define EM_DASH_STR "\x97"
 
+/* Letters with a caron, which Latin-1 lacks (Eurorun is in Slovenian): they
+ * take the codes of Latin-1 letters that accents.c makes of no glyph, Ð, Ø
+ * and Þ, capital and small 0x20 apart like the rest. char_uni() gives the
+ * letters they stand for. */
+#define C_CARON 0xD0	/* Č; č is 0xF0 */
+#define S_CARON 0xD8	/* Š; š is 0xF8 */
+#define Z_CARON 0xDE	/* Ž; ž is 0xFE */
+
 /* An ASCII letter. */
 static inline int is_letter(char ch)
 {
