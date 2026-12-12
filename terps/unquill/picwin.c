@@ -1,9 +1,9 @@
 /* picwin.c: the location pictures on screen.
  *
- * Three engines draw a location's picture into a Spectrum screen: The
- * Illustrator (illustrator.c), De Vises Sten's (vises.c) and Die
- * Strumpfovi's (strumpf.c). This file picks the game's engine and shows
- * what it drew in a graphics window above the text, with the screen's
+ * Four engines draw a location's picture into a Spectrum screen: The
+ * Illustrator (illustrator.c), De Vises Sten's (vises.c), Die
+ * Strumpfovi's (strumpf.c) and Eurorun's (eurorun.c). This file picks the
+ * game's engine and shows what it drew in a graphics window above the text, with the screen's
  * FLASH; the picture test (cli_glk.c) takes the screen itself, through
  * picture_render().
  *
@@ -18,6 +18,7 @@
 #include "picture.h"
 #include "screen.h"
 #include "settings.h"
+#include "eurorun.h"
 #include "strumpf.h"
 #include "vises.h"
 
@@ -379,16 +380,20 @@ static int pic_visible_depth(int paper)
  * render() returns 0 if the location has no picture. The picture fills
  * the top `height` pixel rows, or with height 0 as deep as it shows
  * anything (see pic_draw_h). A `framed` engine draws a frame that stays on
- * screen at a location without a picture. The last engine is the default. */
+ * screen at a location without a picture. off(), if there is one, says
+ * that the game has turned its pictures off. The last engine is the
+ * default. */
 static const struct picture_engine {
     int (*detect)(void);
     int (*render)(uchar loc, uchar *scr, int *paper);
     int height;
     int framed;
+    int (*off)(void);
 } engines[] = {
-    { vises_detect, vises_render, VISES_PIC_H, 0 },
-    { strumpf_detect, strumpf_render, STRUMPF_PIC_H, 1 },
-    { NULL, ill_render_location, 0, 0 },
+    { vises_detect, vises_render, VISES_PIC_H, 0, NULL },
+    { strumpf_detect, strumpf_render, STRUMPF_PIC_H, 1, NULL },
+    { eurorun_detect, eurorun_render, EURORUN_PIC_H, 0, eurorun_off },
+    { NULL, ill_render_location, 0, 0, NULL },
 };
 
 static const struct picture_engine *picture_engine(void)
@@ -436,7 +441,8 @@ void draw_location_graphic(uchar loc)
      * previous one, so the text reclaims that space and a later resize cannot
      * redraw the stale bitmap. */
     e = picture_engine();
-    if (!e->render(loc, picscr, &paper) && !e->framed)
+    if (((e->off && e->off()) || !e->render(loc, picscr, &paper))
+	&& !e->framed)
     {
 	pic_close();
 	return;

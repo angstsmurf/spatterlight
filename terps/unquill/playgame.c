@@ -25,6 +25,7 @@
 #include "unquill.h"
 #include "charset.h"
 #include "colours.h"
+#include "eurorun.h"
 #include "font.h"
 #include "output.h"
 #include "partflow.h"
@@ -93,7 +94,7 @@ static void describe_location(void)
 {
     if (wedge_note())	/* Time Thief's, as DESC does it */
 	return;
-    if (!is_dark())
+    if (!is_dark() || eurorun_detect())	/* Eurorun draws it in the dark too */
 	draw_location_graphic(CURLOC);
 
     describe_begin();
@@ -108,6 +109,8 @@ static void describe_location(void)
 	{
 	    oneitem(loctab, CURLOC);
 	    opch32('\n');
+	    if (eurorun_exits(CURLOC))	/* Eurorun's runner lists the exits */
+		opch32('\n');
 	}
 	if (!wedge_loaded())	/* the wedge's come after the process table */
 	    listat(CURLOC);
