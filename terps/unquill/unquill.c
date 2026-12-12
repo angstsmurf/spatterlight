@@ -357,6 +357,25 @@ int glkunix_startup_code(glkunix_startup_t *data)
 }
 
 /* Read the database header at `zxptr` into the globals. */
+/* Where the runtime points the UDG system variable as it starts, or 0:
+ * the first LD HL,udg; LD (UDG),HL or LD DE,udg; LD (UDG),DE in memory, the
+ * runtime being loaded below its database and anything else. A snapshot
+ * taken at a loader's title screen has the loader's UDGs in the variable
+ * still: Jakten i Knäckebröhult's are three capitals, Ä Ö Å, where the
+ * database has å ä ö Å Ä Ö. An early runtime may be built with its UDGs
+ * elsewhere than the usual place: Eurorun's are at 0xF73A. */
+static ushort runner_udg(void)
+{
+    int a;
+
+    for (a = 0x5C00; a < 0xFFF8; a++)
+	if ((zmem(a) == 0x21 && zmem(a + 3) == 0x22 && zword(a + 4) == ZX_UDG)
+	    || (zmem(a) == 0x11 && zmem(a + 3) == 0xED && zmem(a + 4) == 0x53
+		&& zword(a + 5) == ZX_UDG))
+	    return zword(a + 1);
+    return 0;
+}
+
 static void parse_header(ushort zxptr)
 {
     /* The UDGs: where the UDG system variable points, which the runtime sets
@@ -369,8 +388,15 @@ static void parse_header(ushort zxptr)
      * 0x6933 in each early game whose snapshot has the variable set (Sub Sunk,
      * Manor of Madness, Herrgard). Shore Leave's tape has 0 there. */
     udgbase = zword(ZX_UDG);
-    if (arch == ARCH_SPECTRUM && (udgbase < 0x5C00 || udgbase == 0xFF58))
-	udgbase = dbver > DB_EARLY ? zxptr - 13 - 169 : zxptr - 0x3DE;
+    if (arch == ARCH_SPECTRUM)
+    {
+	ushort set = runner_udg();
+
+	if (set >= 0x5C00)
+	    udgbase = set;
+	else if (udgbase < 0x5C00 || udgbase == 0xFF58)
+	    udgbase = dbver > DB_EARLY ? zxptr - 13 - 169 : zxptr - 0x3DE;
+    }
     font_init();	/* the font it prints in */
     text_init();	/* how its text is encoded */
 

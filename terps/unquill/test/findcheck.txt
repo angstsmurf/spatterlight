@@ -3962,7 +3962,7 @@
   Quill signature found.
   .tzx tape image loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 10
-   header udg 84c4 sys b9c8 vocab ba0e dict 6bb0 loc 8287 obj 80ee msg b67b conn ba0a pos bdc4 map bdd6 proc 7f28 resp 7ab2
+   header udg 6adc sys b9c8 vocab ba0e dict 6bb0 loc 8287 obj 80ee msg b67b conn ba0a pos bdc4 map bdd6 proc 7f28 resp 7ab2
    counts obj 17 loc 2 msg 191 sys 32 carry 50 early 0 0 0 colours 05
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory e989b018 screen 00000000
@@ -6725,11 +6725,11 @@
   Quill signature found.
   .tzx tape image loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 0
-   header udg 6933 sys 6aa3 vocab a30b dict 0000 loc 8fe5 obj 8146 msg a007 conn a267 pos a6bc map 0000 proc 7bee resp 75d1
+   header udg f73a sys 6aa3 vocab a30b dict 0000 loc 8fe5 obj 8146 msg a007 conn a267 pos a6bc map 0000 proc 7bee resp 75d1
    counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 0 koi7 0 lower 0 wedge 0
    memory b0a4a84d screen 00000000
-  dump 1 2bc6d355d747e2421847876837de1ad403ca52d165514ec8122f56137bdfc06a
+  dump 1 7f3cb580eb57080d7964f9803e3ce6d94a4230eec0783bf39d99e82d7f9ef77a
 785e7b3fdae797032c7cb5b1a6e8c980a13313f9f900ce968e2781dfcf54e58c zxdb/0007034 Star Crystal/STARCRYS.TAP
   Quill signature found.
   .tap tape image loaded.
@@ -8345,7 +8345,7 @@
   Quill signature found.
   .tzx tape image loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 10
-   header udg ff08 sys d01f vocab d1bf dict 6bb0 loc 9e71 obj 8b96 msg cb9d conn d147 pos d624 map d664 proc 86ac resp 808b
+   header udg 6adc sys d01f vocab d1bf dict 6bb0 loc 9e71 obj 8b96 msg cb9d conn d147 pos d624 map d664 proc 86ac resp 808b
    counts obj 63 loc 60 msg 223 sys 32 carry 6 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory e5afa06c screen 00000000
@@ -9562,7 +9562,7 @@ acc71b057757c94ec569d780d96411eea39166bfebb331d0a8d529899523eb98 zxdb/0006053 Bu
   Quill signature found.
   .tzx tape image loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 10
-   header udg bb54 sys ea28 vocab ec97 dict 6bb0 loc b18a obj 924c msg e709 conn ebe5 pos f151 map f19d proc 8b21 resp 8421
+   header udg 6adc sys ea28 vocab ec97 dict 6bb0 loc b18a obj 924c msg e709 conn ebe5 pos f151 map f19d proc 8b21 resp 8421
    counts obj 75 loc 89 msg 234 sys 32 carry 4 early 0 0 0 colours 06
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 785e0431 screen 00000000
@@ -9685,11 +9685,11 @@ af52c005ce8374734f9a4626d08dd886eeefa7df913b09b0d2c602c30c6a7947 zxdb/0006504 Ja
   Quill signature found.
   .z80 snapshot loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 10
-   header udg af34 sys 86e0 vocab 87ae dict 6bb0 loc 7981 obj 74dc msg 83d6 conn 878e pos 8943 map 895b proc 6efb resp 6db8
+   header udg 6adc sys 86e0 vocab 87ae dict 6bb0 loc 7981 obj 74dc msg 83d6 conn 878e pos 8943 map 895b proc 6efb resp 6db8
    counts obj 23 loc 16 msg 27 sys 32 carry 1 early 0 0 0 colours 09
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 48079f39 screen fcdc3555
-  dump 1 4391a6e045d0f55d9bcd0c8fad83586eae1d03c1af90b50f81690eff090b4608
+  dump 1 f3b19518746305aa0cec08891f7ae8b9678da2b8d598b352d0824f253c220e24
 af7aab86c2e08039a5905f184ccd7586bd9346b4e440e3b20a49434546318e7c c64quill/gb64/TWILZON2_11890_01/TWILZON2.T64
   .t64 C64 Quill game loaded.
   part 1/1 tape arch c64 base 0000 size ffff dbver 5
@@ -12899,7 +12899,7 @@ efc5f3ac6a4e6467d395a57eb62d04d6d5759160d3394b11cc9199a47ee16891 zxdb/0021603 Ko
   Quill signature found.
   .tap tape image loaded.
   part 1/1 tape arch zx base 5c00 size a400 dbver 0
-   header udg 6933 sys 6a40 vocab b0c1 dict 0000 loc 9920 obj 7db0 msg ad50 conn aff7 pos b4c7 map 0000 proc 79f6 resp 7556
+   header udg 6a1f sys 6a40 vocab b0c1 dict 0000 loc 9920 obj 7db0 msg ad50 conn aff7 pos b4c7 map 0000 proc 79f6 resp 7556
    counts obj 77 loc 101 msg 89 sys 0 carry 8 early 0 0 0 colours 32
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 27 koi7 0 lower 0 wedge 0
    memory 2c4e7251 screen 00000000
