@@ -697,6 +697,7 @@
 		AA11UQ000000000000000275 /* picwin.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000271 /* picwin.c */; };
 		AA11UQ000000000000000276 /* strumpf.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000272 /* strumpf.c */; };
 		AA11UQ000000000000000278 /* z80snap.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797B12EF0241E008A6A0D /* z80snap.c */; };
+		AA11UQ00000000000000027E /* zxarc.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000027C /* zxarc.c */; };
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
 		AC710000000000000000B001 /* agtifid.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A001 /* agtifid.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B002 /* agtread.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C109F29EE10083E64E /* agtread.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
@@ -3432,6 +3433,8 @@
 		AA11UQ000000000000000273 /* strumpf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = strumpf.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000274 /* illustrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = illustrator.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000277 /* quillhdr.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = quillhdr.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000027C /* zxarc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zxarc.c; sourceTree = "<group>"; };
+		AA11UQ00000000000000027D /* zxarc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zxarc.h; sourceTree = "<group>"; };
 		AA11US7A09F29EE60083E64E /* illustrator.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = illustrator.c; sourceTree = "<group>"; };
 		AA889483D559290F70E80C64 /* scutils.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scutils.cpp; sourceTree = "<group>"; };
 		AACD49A13B6CCDC934F28451 /* a5restr.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = a5restr.cpp; sourceTree = "<group>"; };
@@ -6365,6 +6368,8 @@
 				AA11UQ000000000000000112 /* vises.h */,
 				AA11UQ000000000000000274 /* illustrator.h */,
 				AA11UQ000000000000000271 /* picwin.c */,
+				AA11UQ00000000000000027D /* zxarc.h */,
+				AA11UQ00000000000000027C /* zxarc.c */,
 				AA11UQ000000000000000272 /* strumpf.c */,
 				AA11UQ000000000000000273 /* strumpf.h */,
 				AA11UQ000000000000000113 /* gamefix.c */,
@@ -9293,6 +9298,7 @@
 				AA11UQ000000000000000211 /* vises.c in Sources */,
 				AA11UQ000000000000000275 /* picwin.c in Sources */,
 				AA11UQ000000000000000276 /* strumpf.c in Sources */,
+				AA11UQ00000000000000027E /* zxarc.c in Sources */,
 				AA11UQ000000000000000213 /* gamefix.c in Sources */,
 				AA11UQ000000000000000270 /* gamefixes.c in Sources */,
 				AA11UQ000000000000000214 /* parts.c in Sources */,

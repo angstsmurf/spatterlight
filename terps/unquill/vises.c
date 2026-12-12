@@ -20,13 +20,13 @@
  * 0 byte ends it. The picture number is the location number (0x5B23).
  */
 
-#include <math.h>
 #include <setjmp.h>
 #include <string.h>
 
 #include "unquill.h"
 #include "vises.h"
 #include "zx_rom_font.h"
+#include "zxarc.h"
 #include "zxfind.h"
 
 #define V_ENTRY    0xF7A9	/* DI; EXX: the engine's entry point */
@@ -47,8 +47,6 @@
 #define ANGLE  0xFFD4	/* the arc's angle */
 #define RECS   0xFFD5	/* the first picture record */
 #define NESTED 0xFFD7	/* 1 while an included picture is drawn */
-#define FROW   0xFFDB	/* fill: the scratch-row pointers (3 words) */
-#define FPAT   0xFFE1	/* fill: the pattern pointer */
 #define XOFF   0xFFE3	/* x and y offsets for point commands */
 #define YOFF   0xFFE4
 
@@ -90,45 +88,75 @@ static int pix_addr(uchar b, uchar c, uchar *mask)
     return scr_addr(b, c);
 }
 
-/* The alternate register set the line routine works in. */
-static int aHL;
-static uchar aB, aC, aD;
+static int flagsp = VFLAGS;	/* IY+5: the arc runs with IY = 0x5C3A */
 
-/* 0xFBF5: plot point (b, c) as the flags at `flagsp` say. It leaves the
- * address in HL, the mask in D and its inverse in B, as the line routine
- * expects; a point above the screen changes nothing. */
-static void plot_flags(uchar b, uchar c, int flagsp, int *hl, uchar *rb, uchar *rd_)
+/* 0xFBF5: plot point (b, c) as the flags at `flagsp` say, and give its
+ * address and mask. A point above the screen changes nothing, those two
+ * included; returns whether it was on the screen. */
+static int plot_at(uchar b, uchar c, int *hl, uchar *mask)
 {
-    uchar m, nm, a, f = rd(flagsp);
+    uchar m, a, f = rd(flagsp);
+
     if (b >= 192)
     {
 	carry = 0;
-	*rb = b;
-	return;
+	return 0;
     }
     *hl = pix_addr(b, c, &m);
-    *rd_ = m;
-    nm = (uchar)~m;
-    *rb = nm;
+    *mask = m;
     a = rd(*hl);
     if (!(f & 1))
-	a &= nm;
+	a &= (uchar)~m;
     if (!(f & 0x10))
-	a = (uchar)~(a ^ nm);
+	a ^= m;
     wr(*hl, a);
     /* AND or XOR clears the carry; with neither it is left from RRCA. */
     carry = ((f & 0x11) == 0x11) && (c & 7) == 0;
+    return 1;
 }
 
-static int flagsp = VFLAGS;	/* IY+5: the arc runs with IY = 0x5C3A */
-
-/* Plot in the main register set; return what is left in D (the mask). */
+/* Plot, and return what that leaves in D: the mask, or the mask of the
+ * point before for a point above the screen. */
 static uchar plot(uchar b, uchar c)
 {
-    static int hl;
-    static uchar rb, rdd;
-    plot_flags(b, c, flagsp, &hl, &rb, &rdd);
-    return rdd;
+    static uchar mask;
+    int hl;
+
+    plot_at(b, c, &hl, &mask);
+    return mask;
+}
+
+static void abandon_shape(void)
+{
+    longjmp(shape_abort, 1);
+}
+
+/* The display-file address a pixel row from hl: up for a step with its
+ * top bit set, down for any other. */
+static int step_row(int hl, uchar step)
+{
+    uchar h = (uchar)((hl >> 8) + step), l = (uchar)hl;
+
+    if ((h & 7) == 0)
+    {
+	if (!(step & 0x80))
+	{
+	    int s = l + 32;
+
+	    l = (uchar)s;
+	    if (s <= 0xFF)
+		h = (uchar)(h - 8);
+	}
+    }
+    else if ((h & 7) == 7 && (step & 0x80))
+    {
+	int s = l - 32;
+
+	l = (uchar)s;
+	if (s >= 0)
+	    h = (uchar)(h + 8);
+    }
+    return h << 8 | l;
 }
 
 /* 0xFED8: a copy of the ROM's DRAW-LINE (0x24BA). b = |dy|, c = |dx|,
@@ -138,114 +166,73 @@ static uchar plot(uchar b, uchar c)
  * of a row abandons the whole shape it belongs to. */
 static void draw_line(uchar b, uchar c, uchar d, uchar e)
 {
-    uchar l, h, a, cc, sd, se, xd, xe, dcount;
-    int cy;
+    /* Where the line has got to. A line from above the screen goes on from
+     * where the one before it stopped. */
+    static int hl;
+    uchar y = rd(COORDY), x = rd(COORDX);
+    uchar mask, a, minor, major, straight_d, straight_e, n;
 
     if (c < b)
     {
-	l = c;
-	sd = d; se = e;		/* PUSH DE: the diagonal step */
-	xd = d; xe = 0;		/* the straight step */
+	minor = c; major = b;
+	straight_d = d; straight_e = 0;
     }
     else
     {
 	if (c == 0)
 	    return;
-	l = b;
-	b = c;
-	sd = d; se = e;
-	xd = 0; xe = e;
+	minor = b; major = c;
+	straight_d = 0; straight_e = e;
     }
-    h = b;
-    /* EXX: plot the start twice in the alternate set. */
-    plot_flags(rd(COORDY), rd(COORDX), flagsp, &aHL, &aB, &aD);
-    plot_flags(rd(COORDY), rd(COORDX), flagsp, &aHL, &aB, &aD);
-    aD = (uchar)~aB;
-    cy = carry;
-    a = (uchar)(b >> 1 | (cy ? 0x80 : 0));	/* RRA */
-    dcount = b;
-    for (;;)
+    /* The start is plotted twice. */
+    plot_at(y, x, &hl, &mask);
+    if (!plot_at(y, x, &hl, &mask))
+	mask = (uchar)~y;
+    a = (uchar)(major >> 1 | carry << 7);	/* RRA */
+    for (n = major; n; n--)
     {
-	int sum = a + l;
+	int sum = a + minor;
+	uchar step_d = straight_d, step_e = straight_e, v, f;
+
 	a = (uchar)sum;
-	if (sum > 0xFF || a >= h)
+	if (sum > 0xFF || a >= major)	/* a diagonal step */
 	{
-	    a = (uchar)(a - h);
-	    aB = sd; aC = se;
+	    a = (uchar)(a - major);
+	    step_d = d; step_e = e;
 	}
+	if (step_d)
+	    hl = step_row(hl, step_d);
+	if ((hl >> 8) >= 0x58)
+	    abandon_shape();
+	if (step_e & 0x80)		/* right */
+	{
+	    mask = (uchar)(mask >> 1 | mask << 7);
+	    if (mask & 0x80)
+	    {
+		if (((hl + 1) & 31) == 0)
+		    abandon_shape();
+		hl = (hl & 0xFF00) | (uchar)(hl + 1);
+	    }
+	}
+	else if (step_e)		/* left */
+	{
+	    mask = (uchar)(mask << 1 | mask >> 7);
+	    if (mask & 1)
+	    {
+		if ((hl & 31) == 0)
+		    abandon_shape();
+		hl = (hl & 0xFF00) | (uchar)(hl - 1);
+	    }
+	}
+	f = rd(VFLAGS);
+	v = rd(hl);
+	if (f & 1)
+	    v ^= mask;
+	else if (f & 0x10)
+	    v &= (uchar)~mask;
 	else
-	{
-	    aB = xd; aC = xe;
-	}
-	cc = a;
-	/* Step the address in y. */
-	if (aB)
-	{
-	    uchar hh = (uchar)((aHL >> 8) + aB), ll = (uchar)aHL;
-	    if ((hh & 7) == 0)
-	    {
-		if (!(aB & 0x80))
-		{
-		    int s = ll + 32;
-		    ll = (uchar)s;
-		    if (s <= 0xFF)
-			hh = (uchar)(hh - 8);
-		}
-	    }
-	    else if ((hh & 7) == 7 && (aB & 0x80))
-	    {
-		int s = ll - 32;
-		ll = (uchar)s;
-		if (s >= 0)
-		    hh = (uchar)(hh + 8);
-	    }
-	    aHL = hh << 8 | ll;
-	}
-	if ((aHL >> 8) >= 0x58)
-	    longjmp(shape_abort, 1);
-	/* Step in x. */
-	if (aC)
-	{
-	    uchar ll = (uchar)aHL;
-	    if (aC & 0x80)
-	    {
-		int cyo = aD & 1;
-		aD = (uchar)(aD >> 1 | cyo << 7);
-		if (cyo)
-		{
-		    ll++;
-		    if ((ll & 31) == 0)
-			longjmp(shape_abort, 1);
-		}
-	    }
-	    else
-	    {
-		int cyo = aD >> 7;
-		aD = (uchar)(aD << 1 | cyo);
-		if (cyo)
-		{
-		    if ((ll & 31) == 0)
-			longjmp(shape_abort, 1);
-		    ll--;
-		}
-	    }
-	    aHL = (aHL & 0xFF00) | ll;
-	}
-	{
-	    uchar f = rd(VFLAGS), v = rd(aHL);
-	    if (f & 1)
-		v ^= aD;
-	    else
-	    {
-		v = (uchar)((v | aD) ^ aD);
-		if (!(f & 0x10))
-		    v ^= aD;
-	    }
-	    wr(aHL, v);
-	}
-	a = cc;
-	if (--dcount == 0)
-	    break;
+	    v |= mask;
+	wr(hl, v);
     }
 }
 
@@ -289,15 +276,12 @@ static void shape_line(void)
 /* 0xFD1D: a box with corners at point 1 and point 2. */
 static void shape_box(void)
 {
-    uchar b, c, d, e, h, l;
-    int hl;
+    uchar b, c, d, e;
     line_params(&b, &c, &d, &e);
     draw_line(b, 0, 255, e);		/* up the left side */
     d = plot(rd(COORDY), rd(COORDX));
     draw_line(0, c, d, 255);		/* along the bottom */
-    hl = rdw(COORDX) + (b << 8 | c);	/* the opposite corner */
-    l = (uchar)hl; h = (uchar)(hl >> 8);
-    wr(COORDX, l); wr(COORDY, h);
+    wrw(COORDX, rdw(COORDX) + (b << 8 | c));	/* the opposite corner */
     if (b)
 	draw_line((uchar)(b - 1), 0, 1, 1);	/* down the right side */
     d = plot(rd(COORDY), rd(COORDX));
@@ -365,107 +349,40 @@ static void shape_circle(void)
     }
 }
 
-/* FP-TO-A: round to the nearest whole number, as INT (v + 0.5). Where the
- * arc's steps come out at exactly a half in doubles, the ROM's own sums fall
- * a hair short of it, so a half rounds toward zero (pictures 29 and 58). */
-static int fp_round(double v, int *neg)
-{
-    double n = floor(v + 0.5), frac = fabs(v - trunc(v));
-    if (frac > 0.5 - 1e-7 && frac < 0.5 + 1e-7)
-	n = trunc(v);
-    *neg = n < 0;
-    return (int)fabs(n);
-}
+/* What the ROM's DRAW (zxarc.c) needs of this engine. */
+static uchar pen_x(void) { return rd(COORDX); }
+static uchar pen_y(void) { return rd(COORDY); }
 
-/* 0xFE94: draw a line by (dx, dy) from COORDS and move COORDS to its end. */
-static void arc_line(double dx, double dy)
+/* 0xFE94: draw a line by the distances that came off the calculator and
+ * move COORDS to its end. Unlike the ROM's DRAW-LINE it takes a distance
+ * that does not fit in a byte, and goes by its low byte. */
+static void pen_line(uchar x, int minus_x, uchar y, int minus_y, int overflow)
 {
-    int neg, ay, ax;
-    uchar ty, tx, sy, sx;
-    ay = fp_round(dy, &neg) & 0xFF;
-    ty = (uchar)(neg ? rd(COORDY) - ay : rd(COORDY) + ay);
-    sy = neg ? 1 : 255;
-    ax = fp_round(dx, &neg) & 0xFF;
-    tx = (uchar)(neg ? rd(COORDX) - ax : rd(COORDX) + ax);
-    sx = neg ? 1 : 255;
-    draw_line((uchar)ay, (uchar)ax, sy, sx);
+    uchar ty = (uchar)(minus_y ? rd(COORDY) - y : rd(COORDY) + y);
+    uchar tx = (uchar)(minus_x ? rd(COORDX) - x : rd(COORDX) + x);
+
+    (void)overflow;
+    draw_line(y, x, minus_y ? 1 : 255, minus_x ? 1 : 255);
     wr(COORDX, tx);
     wr(COORDY, ty);
 }
 
+static const struct zxarc_host pen = { pen_x, pen_y, pen_line, 0, 0 };
+
 /* 0xFD6C: an arc from point 2 to point 1 that turns through the angle
- * (ANGLE - 128) / 21 radians. It is a copy of the ROM's DRAW x,y,a
- * (0x2394-0x24B6); the ROM does it in its own floating point, this in
- * doubles, so a point that falls on a half could land a pixel off. */
+ * (ANGLE - 128) / 21 radians. The game has a copy of the ROM's DRAW x,y,a
+ * (0x2394-0x24B6) that calls the ROM's calculator and draws the lines with
+ * its own routine. */
 static void shape_arc(void)
 {
-    double X, Y, G, s, Z, m0, m1, m2, m3, m4, f, u, v, ang, xe, ye, xf, yf;
-    int a, neg, steps;
-
     flagsp = rdw(SYSIY) + 5;
     wr(COORDX, rd(P2X));
     wr(COORDY, rd(P2Y));
     plot(rd(P2Y), rd(P2X));
-    X = (double)rd(P1X) - rd(P2X);
-    Y = (double)rd(P1Y) - rd(P2Y);
-    G = ((double)rd(ANGLE) - 128) / 21;
-
-    s = sin(G / 2);
-    if (s == 0)
-    {
-	arc_line(X, Y);
-	return;
-    }
-    Z = fabs((fabs(X) + fabs(Y)) / s);
-    if (Z < 1)
-    {
-	arc_line(X, Y);
-	return;
-    }
-    /* CD-PRMS1 (0x247D) in the ROM: the number of steps and the rotation. */
-    a = fp_round(fabs(G * sqrt(Z) / 2), &neg);
-    if (a > 255)
-	a = 252;
-    else
-    {
-	a = (a & 0xFC) + 4;
-	if (a > 255)
-	    a = 252;
-    }
-    m0 = G / a;
-    m4 = sin(m0);
-    m1 = sin(m0 / 2);
-    m3 = 1 - 2 * m1 * m1;
-
-    f = m1 / s;
-    u = X * f;
-    v = Y * f;
-    ang = (G - m0) / 2;
-    m1 = u * cos(ang) + v * sin(ang);
-    m2 = v * cos(ang) - u * sin(ang);
-    if (fabs(m1) + fabs(m2) < 1)
-    {
-	arc_line(X, Y);
-	return;
-    }
-    xf = rd(P2X);
-    yf = rd(P2Y);
-    xe = X + xf;
-    ye = Y + yf;
-    steps = a;
-    while (--steps)
-    {
-	xf += m1;
-	yf += m2;
-	arc_line(xf - rd(COORDX), yf - rd(COORDY));
-	if (steps > 1)
-	{
-	    double n1 = m1 * m3 - m2 * m4;
-	    m2 = m1 * m4 + m2 * m3;
-	    m1 = n1;
-	}
-    }
-    arc_line(xe - rd(COORDX), ye - rd(COORDY));
+    zxarc_draw(&pen, zxnum_int(rd(P1X) - rd(P2X)),
+	zxnum_int(rd(P1Y) - rd(P2Y)),
+	zxnum_div(zxnum_sub(zxnum_int(rd(ANGLE)), zxnum_int(128)),
+	    zxnum_int(21)));
 }
 
 /* Run a shape; a line that runs off the screen ends it there (0xFF77). */
@@ -476,17 +393,33 @@ static void run_shape(void (*shape)(void))
     flagsp = VFLAGS;
 }
 
+/* Whether point (b, c) is set. */
+static int scratch_set(uchar b, uchar c)
+{
+    uchar mask;
+    int hl = pix_addr(b, c, &mask);
+
+    return rd(hl) & mask;
+}
+
+static int whole_byte(uchar v) { return v == 0 || v == 0xFF; }
+
 /* 0xF8FA: flood-fill from point 1 with the pattern of command `cmd`,
  * laying the fill attribute on every cell it touches. The fill is bounded by
  * a copy of the picture in the bottom half of the screen, where it marks
- * the pixels it has been to. */
+ * the pixels it has been to. It works in rows: from each seed it runs right
+ * to the edge and then fills leftwards, seeding the rows above and below.
+ *
+ * The game's code steps display-file pointers where this works each address
+ * out from the point. They differ in one case, which no picture of the game
+ * comes to: for a seed in column 0 that is already filled when its turn
+ * comes, the game steps back off the start of the row and fills from there.
+ * Nor does this keep the game's pointers (0xFFDB-0xFFE2) in memory. */
 static void fill(int cmd)
 {
     static unsigned short stack[0x8000];
-    int sp = 0, i, hl, pat;
-    uchar b, c, d, e, m;
-    int aHLf;
-    uchar aBf, aCf, aDf, aEf;
+    int sp = 0, i, pat;
+    uchar b, c, d;
 
     if (rd(P1Y) < 96)
 	return;
@@ -504,141 +437,71 @@ static void fill(int cmd)
     case 14: pat = 0xFFF8; break;
     default: pat = rdw(PATF); break;
     }
-    wrw(FPAT, pat);
 
     c = rd(P1X);
     b = (uchar)(rd(P1Y) - 96);
-    hl = pix_addr(b, c, &d);
-    if (d & rd(hl))
+    if (scratch_set(b, c))
 	return;
-    stack[sp++] = 254 << 8;
-    goto seed;
-
-pop:
-    for (;;)
-    {
-	unsigned short bc = stack[--sp];
-	b = (uchar)(bc >> 8);
-	c = (uchar)bc;
-	if (b == 254)
-	    return;
-	if (b < 96)
-	    break;
-    }
-seed:
-    hl = pix_addr(b, c, &d);
-    /* Run right to the edge of this span. */
-    while (!(d & rd(hl)))
-    {
-	c++;
-	m = d & 1;
-	d = (uchar)(d >> 1 | m << 7);
-	if (!m)
-	    continue;
-	hl++;
-	if (c == 0)
-	    break;
-    }
-    e = 0;
-    c--;
-    m = d >> 7;
-    d = (uchar)(d << 1 | m);
-    if (m)
-	hl--;
-    wrw(FROW, hl);
-    {
-	int up = hl - 0x100, down = hl + 0x100;
-	if (((up >> 8) & 7) == 7)
-	    up = scr_addr((uchar)(b + 1), c);
-	wrw(FROW + 2, up);
-	if (((down >> 8) & 7) == 0)
-	    down = scr_addr((uchar)(b - 1), c);
-	wrw(FROW + 4, down);
-    }
-    /* The alternate set: the screen pixel, its attribute and the pattern. */
-    aBf = (uchar)(b + 96);
-    aCf = c;
-    {
-	int pp = (pat & 0xFF00) | (uchar)(pat + ((uchar)~aBf & 7));
-	aEf = rd(pp);
-	if (rd(VFLAGS) & 0x10)
-	    aEf = (uchar)~aEf;
-    }
-    aHLf = scr_addr(aBf, aCf);
-    {
-	int attr = (0x58 | ((aHLf >> 11) & 3)) << 8 | (aHLf & 0xFF);
-	aBf = (uchar)(attr >> 8);
-	aCf = (uchar)attr;
-    }
-    aDf = rd(VATTR);
-    goto fillpix;
+    stack[sp++] = 254 << 8;	/* the end of the seeds */
 
     for (;;)
     {
-	/* 0xF96C: one pixel left. */
-	if (c == 0)
-	    goto pop;
+	int in_run[2] = { 0, 0 };	/* above and below */
+	uchar pattern, colour = rd(VATTR);
+
+	/* Run right to the edge of this span. */
+	while (!scratch_set(b, c))
+	    if (++c == 0)
+		break;
 	c--;
-	m = d >> 7;
-	d = (uchar)(d << 1 | m);
-	if (m)
+	pattern = rd((pat & 0xFF00) | (uchar)(pat + (~(b + 96) & 7)));
+	if (rd(VFLAGS) & 0x10)
+	    pattern = (uchar)~pattern;
+
+	for (;;)	/* and fill leftwards */
 	{
-	    for (i = 0; i < 3; i++)
-		wr(FROW + 2 * i, rd(FROW + 2 * i) - 1);
-	    aHLf = (aHLf & 0xFF00) | (uchar)(aHLf - 1);
-	    aCf--;
-	}
-fillpix:
-	hl = rdw(FROW);
-	if (d & rd(hl))
-	    goto pop;
-	wr(hl, d | rd(hl));
-	wr(aHLf, (d & aEf) | rd(aHLf));
-	wr(aBf << 8 | aCf, aDf);
-	/* Seed the row above and the row below at the start of each run. */
-	hl = rdw(FROW + 2);
-	if (!(e & 1))
-	{
-	    if (!(d & rd(hl)))
+	    int row = pix_addr(b, c, &d), scr = scr_addr((uchar)(b + 96), c);
+
+	    if (d & rd(row))
+		break;
+	    wr(row, d | rd(row));
+	    wr(scr, (d & pattern) | rd(scr));
+	    wr((0x58 | ((scr >> 11) & 3)) << 8 | (scr & 0xFF), colour);
+	    /* Seed the row above and the row below at the start of each run. */
+	    for (i = 0; i < 2; i++)
 	    {
-		stack[sp++] = (unsigned short)((uchar)(b + 1) << 8 | c);
-		e |= 1;
+		uchar beside = (uchar)(i ? b - 1 : b + 1);
+		int clear = !scratch_set(beside, c);
+
+		if (clear && !in_run[i])
+		    stack[sp++] = (unsigned short)(beside << 8 | c);
+		in_run[i] = clear;
 	    }
-	}
-	else if (d & rd(hl))
-	    e &= ~1;
-	hl = rdw(FROW + 4);
-	if (!(e & 2))
-	{
-	    if (!(d & rd(hl)))
+	    /* 0xF9B4: at the right of a byte, fill the whole byte at once if
+	     * the rows either side are all clear or all set and the byte is
+	     * empty. */
+	    if ((d & 1) && whole_byte(rd(scr_addr((uchar)(b - 1), c)))
+		&& whole_byte(rd(scr_addr((uchar)(b + 1), c))) && rd(row) == 1)
 	    {
-		stack[sp++] = (unsigned short)((uchar)(b - 1) << 8 | c);
-		e |= 2;
+		wr(row, 0xFF);
+		wr(scr, pattern);
+		c &= 0xF8;
+		if (sp >= (int)(sizeof stack / sizeof stack[0]) - 4)
+		    return;	/* cannot happen on a 96-row area; guard all the same */
 	    }
+	    if (c-- == 0)
+		break;
 	}
-	else if (d & rd(hl))
-	    e &= ~2;
-	if (!(d & 1))
-	    continue;
-	/* 0xF9B4: at the right of a byte, fill the whole byte at once if the
-	 * rows either side are all clear or all set and the byte is empty. */
+
+	do	/* the next seed, if it is on the scratch copy */
 	{
-	    uchar v = rd(hl);
-	    if (v != 0 && v != 0xFF)
-		continue;
-	    v = rd(rdw(FROW + 2));
-	    if (v != 0 && v != 0xFF)
-		continue;
-	    hl = rdw(FROW);
-	    if (rd(hl) >> 1)
-		continue;
-	    wr(hl, 0xFF);
-	    wr(aHLf, aEf);
-	    c &= 0xF8;
-	    d = 0x80;
-	}
-	if (sp >= (int)(sizeof stack / sizeof stack[0]) - 4)
-	    return;	/* cannot happen on a 96-row area; guard all the same */
+	    unsigned short bc = stack[--sp];
+
+	    b = (uchar)(bc >> 8);
+	    c = (uchar)bc;
+	    if (b == 254)
+		return;
+	} while (b >= 96);
     }
 }
 
