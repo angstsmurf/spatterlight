@@ -249,9 +249,11 @@ static struct {
     char held[32];	/* letters after the row's end, held back */
     int held_len;
     int holding;	/* holding them, the space undecided */
-    /* and a hyphen before them, undecided: 1 at the row's end, 2 a column
-     * before it, if a space at the end comes next */
+    /* and a hyphen before them, undecided: 1 at the row's end, 2 before
+     * it, if spaces come next up to the end */
     int hyphen;
+    int far;		/* it was more than a column before the end */
+    int pad;		/* the spaces after it */
     int compound;	/* a hyphen came before the word too */
     char next;		/* what ended the letters held */
     int swallowed;	/* a hyphen starting the next row left out */
@@ -264,7 +266,32 @@ static struct {
 static void edge_flush_hyphen(void)
 {
     if (edge.hyphen == 2)
+    {
 	put_ch('-');		/* not at the row's end after all */
+	if (edge.pad && edge.next != '\n')
+	    put_ch(' ');
+    }
+    else if (edge.far && !edge.swallowed
+	     && (!edge.held_len || edge.held_len <= edge.pad))
+    {
+	/* no word goes on, or its letters would have fitted after it: the
+	 * row was padded, which pad_track() could not note without the
+	 * spaces */
+	put_ch('-');
+	if (edge.held_len || edge.next != '\n')
+	{
+	    put_ch(' ');
+	    if (cap.on && edge.pad >= 3)
+	    {
+		pad.at = (long)cap.text.len - 1;
+		pad.spaces = edge.pad;
+		pad.last = '-';
+		pad.blank = edge.spaces >= SCREEN_COLS;	/* a blank row */
+		pad.word = edge.held_len;
+		pad.first = edge.held[0];
+	    }
+	}
+    }
     else if (!edge.held_len && edge.swallowed && edge.next == '-')
     {
 	put_ch(EM_DASH);	/* "out-" "---UM." */
@@ -293,6 +320,8 @@ static void edge_flush_hyphen(void)
 	    put_ch(*j);
     edge.swallowed = 0;
     edge.spaces = 0;
+    edge.pad = 0;
+    edge.far = 0;
     edge.hyphen = 0;
 }
 
@@ -332,9 +361,10 @@ static void op_put(char ch)
 	put_ch(ch);
 }
 
-/* A word broken with a hyphen at the row's end ("draw-" "bridge"), or a
- * column before it with a space after it (L'occhio del condor's "CON- "
- * "CLUSA"): the hyphen is held back with the letters after it
+/* A word broken with a hyphen at the row's end ("draw-" "bridge"), or
+ * before it with only spaces after it (L'occhio del condor's "CON- "
+ * "CLUSA", Dracula's "mount-   " "ains"), fewer than the letters that
+ * follow: the hyphen is held back with the letters after it
  * (edge.hyphen), and a hyphen that starts the next row as well
  * ("majest-" "-ically") is left out, as are that space and spaces that
  * start the next row (Regno di Ghorr's "appiso- " "  lato"), or fill it
@@ -345,14 +375,19 @@ static int edge_swallow(char ch)
     int swallow = edge.hyphen && !edge.held_len
 	&& ((edge.hyphen == 1 && xpos == 0 && ch == '-')
 	    || (edge.hyphen == 1 && ch == ' ' && edge.spaces < SCREEN_COLS)
-	    || (edge.hyphen == 2 && xpos == SCREEN_COLS - 1 && ch == ' '));
+	    || (edge.hyphen == 2 && ch == ' '
+		&& (edge.far || xpos == SCREEN_COLS - 1)));
 
     if (swallow && edge.hyphen == 1 && ch == '-')
 	edge.swallowed = 1;
-    if (swallow && ch == ' ')
-	edge.spaces++;
+    if (swallow && ch == ' ' && (edge.hyphen == 1 || !edge.far))
+	edge.spaces++;	/* not those up to the row's end */
     if (swallow && edge.hyphen == 2)
-	edge.hyphen = 1;
+    {
+	edge.pad++;
+	if (xpos == SCREEN_COLS - 1)
+	    edge.hyphen = 1;
+    }
     return swallow;
 }
 
@@ -361,6 +396,7 @@ static void edge_end_held(char ch, int swallow)
 {
     if (edge.holding && !swallow
 	&& (!(edge.hyphen ? is_word_char(ch) : is_letter(ch))
+	    || edge.hyphen == 2
 	    || edge.held_len == (int)sizeof edge.held))
     {
 	edge.next = ch;
@@ -368,16 +404,16 @@ static void edge_end_held(char ch, int swallow)
     }
 }
 
-/* Whether `ch` is a hyphen after a word at the row's end or a column before
- * it; if so, hold it back with the word, until the next row's word ends. */
+/* Whether `ch` is a hyphen after a word at the row's end or before it; if
+ * so, hold it back with the word, until the next row's word ends. */
 static int edge_hold_hyphen(char ch)
 {
-    if (ch != '-' || !op.word_len || runner.wraps || edge.holding
-	|| (xpos != SCREEN_COLS - 1 && xpos != SCREEN_COLS - 2))
+    if (ch != '-' || !op.word_len || runner.wraps || edge.holding)
 	return 0;
     memcpy(edge.word_end, op.word, op.word_len);
     edge.word_end_len = op.word_len;
     edge.hyphen = xpos == SCREEN_COLS - 1 ? 1 : 2;
+    edge.far = xpos < SCREEN_COLS - 2;
     edge.compound = op.word_compound;
     edge.double_dash = op.word_double;
     edge.holding = 1;

@@ -104,7 +104,7 @@ ad vill du göra nu?
 ▚Åt det hållet kan du inte gå. ▚
 [img 2f8a6e092e3c3496 269x8]
 
-Det kommer en gammal man vand- rande. Han stannar upp när han får syn på dig, lutar sig mot käppen och ler vänligt men frånvarande.
+Det kommer en gammal man vandrande. Han stannar upp när han får syn på dig, lutar sig mot käppen och ler vänligt men frånvarande.
 
 [img 67b9bcb188714924 50x50 left]
 ad vill du göra nu?
@@ -168,7 +168,7 @@ läsa: [img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119
       [img 158821fcd6d119e3 8x14] PASTEJBAGARE[img 158821fcd6d119e3 8x14]
       [img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14][img 158821fcd6d119e3 8x14]
 
-Det kommer en gammal man vand- rande. Han stannar upp när han får syn på dig, lutar sig mot käppen och ler vänligt men frånvarande.
+Det kommer en gammal man vandrande. Han stannar upp när han får syn på dig, lutar sig mot käppen och ler vänligt men frånvarande.
 
 [img c6f6ef569d92ccab 50x50 left]
 kriv in ditt kommando:
