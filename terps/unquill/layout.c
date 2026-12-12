@@ -499,11 +499,46 @@ int rows_set_in(int text, int set, int chars)
     return set >= 2 && set * 2 >= text && chars * 3 <= text * SCREEN_COLS * 2;
 }
 
+/* Whether the row has a graphic in column i. */
+static int row_graphic_at(const screen_row *row, int i)
+{
+    return i >= 0 && i < row->n && row->cells[i] >= 256;
+}
+
+/* Whether the graphics in columns from to to - 1 of `row` are half of a
+ * picture two rows tall that the row's text leads up to: there are letters
+ * before them, and `other`, the row above or below, has graphics in just
+ * those columns, two or more, and no letters. One graphic over another is
+ * a list's bullets or a border, runs of different widths are a picture's
+ * edge beside the text, and graphics that start a row are a drop cap or a
+ * picture in the margin, which the text runs on from. */
+static int graphics_paired(const screen_row *row, const screen_row *other,
+			   int from, int to)
+{
+    int i, letters = 0;
+
+    if (to - from < 2 || row_graphic_at(other, from - 1)
+	|| row_graphic_at(other, to))
+	return 0;
+    for (i = from; i < to; i++)
+	if (!row_graphic_at(other, i))
+	    return 0;
+    for (i = 0; i < other->n; i++)
+	if (other->cells[i] < 256 && is_letter((char)other->cells[i]))
+	    return 0;
+    for (i = 0; i < from; i++)
+	letters += row->cells[i] < 256 && is_letter((char)row->cells[i]);
+    return letters > 0;
+}
+
 /* Whether row r is text: not set in, unless as running text is
  * (row_indented), its graphics, if any, uncoloured and fewer than its
  * letters (Custerd's Quest's quotes round "Great"). Letters may be
  * coloured, as they print as plain text: Subsunk's on the C64 are reversed,
- * a grey panel under the room's picture. */
+ * a grey panel under the room's picture. Graphics that are half of a
+ * picture two rows tall (graphics_paired) have to stay over the other
+ * half: Eurorun's "Cicirun by" has the top of its maker's badge after it,
+ * and the bottom is on the next row. */
 int row_prose(const screen_row *rows, int nrows, int r, uchar plain)
 {
     const screen_row *row = &rows[r];
@@ -517,6 +552,16 @@ int row_prose(const screen_row *rows, int nrows, int r, uchar plain)
 	{
 	    if (cell_coloured(row->attrs[i], plain))
 		return 0;
+	    if (!row_graphic_at(row, i - 1))	/* the first of a run */
+	    {
+		int to = i;
+
+		while (row_graphic_at(row, to))
+		    to++;
+		if ((r > 0 && graphics_paired(row, &rows[r - 1], i, to))
+		    || (r + 1 < nrows && graphics_paired(row, &rows[r + 1], i, to)))
+		    return 0;
+	    }
 	    graphics++;
 	}
 	else if (is_letter((char)row->cells[i]))

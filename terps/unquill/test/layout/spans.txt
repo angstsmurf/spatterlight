@@ -3388,7 +3388,7 @@ prose   |admirer of the Ladies of St.|
 prose   |Brides, I doubt if they've heard|
 prose   |of me!|
 == beautiful_dreamer 2: spectrum, graphics
-prose   |### You are in space. ###|
+plain   |### You are in space. ###|
 plain   |###                   ###|
 == beautiful_dreamer 3: spectrum, graphics
 prose   |###  (A genuine Pirate artifact)|
@@ -17721,11 +17721,11 @@ picture |         ▞▀▀▀▀▀▀▀▀▀▚▄▄▄|
 +       |__________██_______██___________|
 == funhouse 17: spectrum, graphics
 plain   |  Inside the tomb spiders webs|
-plain   |cling to your face and clothes.|
-plain   | You see a coffin upon a stone|
-plain   |slab and a large casket to the|
-plain   |north.|
-plain   |I can also see:-|
+prose   |cling to your face and clothes.|
+prose   | You see a coffin upon a stone|
+prose   |slab and a large casket to the|
+prose   |north.|
+prose   |I can also see:-|
 plain   |TOP OF MASK ##|
 picture |            ▒▒|
 prose   |THE REMAINS OF A VAMPIRE|
@@ -34091,7 +34091,7 @@ picture |                                |
 +       |   #         │ ││         #     |
 == prisoner_of_the_village 7: spectrum, graphics
 prose   |The Bell Tower.Exits are:-|
-prose   |W,SW,S,E,NE,UP.   │▘|
+plain   |W,SW,S,E,NE,UP.   │▘|
 picture |                  ##|
 plain   |                 │──│|
 picture |                 │▐ │|
@@ -41180,7 +41180,7 @@ prose   |thin shelf.(S,E,N)|
 prose   |I can also see:-|
 prose   |A COMFY LOOKING MATTRESS|
 == subsunk_3 2: spectrum, graphics
-prose   |########SUBSUNK ADVENTURE#######|
+plain   |########SUBSUNK ADVENTURE#######|
 picture |########                 #######|
 plain   |BY PETER TORRANCE & COLIN LIDDLE|
 plain   |WRITTEN USING"THE QUILL"DATABASE|
