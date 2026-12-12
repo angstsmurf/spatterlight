@@ -20,8 +20,10 @@ This game is being executed by:
 
 Choose <A>GiliTy Information or <other> to start the game
 
-You've woken up to a fine, fine morning.  The sun shines, the birds sing, and you feel wonderful.  Your cat, Dinah, greets you at your bedroom door. You see that her kittens follow her lovingly, and you feel that nothing could be finer than to be greeted by Dinah in the morning.
-   There is, however, a spectre on the horizon.  Today is the day for your mathematics lesson.  Of course, you could plead illness, but that would ruin your opportunity to go out and enjoy the rest of the day.  You get dressed and go downstairs, ruminating on how you could possibly skip your mathematics lesson and still be able to enjoy the rest of the day.  "There must be some solution," you think, "some way to elude my tutor and go out to play." If you lived far in the future instead of in A.D. 1865, we would say that you suffered from a malady called "female math anxiety."  But as you are only a little girl, and as you DO live in 1865, we can only say that you haven't studied.
+You've woken up to a fine, fine morning.  The sun shines, the birds sing, and you feel wonderful.  Your cat, Dinah, greets you at your bedroom door.
+You see that her kittens follow her lovingly, and you feel that nothing could be finer than to be greeted by Dinah in the morning.
+   There is, however, a spectre on the horizon.  Today is the day for your mathematics lesson.  Of course, you could plead illness, but that would ruin your opportunity to go out and enjoy the rest of the day.  You get dressed and go downstairs, ruminating on how you could possibly skip your mathematics lesson and still be able to enjoy the rest of the day.  "There must be some solution," you think, "some way to elude my tutor and go out to play."
+If you lived far in the future instead of in A.D. 1865, we would say that you suffered from a malady called "female math anxiety."  But as you are only a little girl, and as you DO live in 1865, we can only say that you haven't studied.
   Ah, well . . . . perhaps there is some way to avoid your imminent academic embarrasment . . .perhaps.  Perhaps it's somewhere in the house.
 
 [Press any key...]
@@ -46,7 +48,8 @@ You are standing in front of the fireplace in the drawing room of your house. Th
 [ Drawing Room                                            Score: 0  Moves: 3 ]
 The mirror is sticky to the touch.
 
-You are sitting down in front of the fireplace in the drawing room of your house.  You feel as if you've fallen.  "But" you think "that is ridiculous. One must have been up somewhere to have fallen down, and as I've not been up I can't possibly have fallen down."  You think that this is good logic, but still make a mental note to ask you mathematics tutor, Mr. Dodgson, about it. Suddenly you notice that the southern door (the one with the lovely little stained-glass window in it) is open.
+You are sitting down in front of the fireplace in the drawing room of your house.  You feel as if you've fallen.  "But" you think "that is ridiculous.
+One must have been up somewhere to have fallen down, and as I've not been up I can't possibly have fallen down."  You think that this is good logic, but still make a mental note to ask you mathematics tutor, Mr. Dodgson, about it. Suddenly you notice that the southern door (the one with the lovely little stained-glass window in it) is open.
        There is an old umbrella here
 
 > open umbrella
@@ -203,7 +206,8 @@ You pick up the lustrous pearl.
 
 > s
 [ Croquet Game                                         Score: 157  Moves: 34 ]
-There is a croquet game in progress here.  The queen and king are taking turns hitting a ball (or is it a ball?) through the wickets.  Ah, croquet....the sport of kings (or is that the sport of archdukes?  Oh, well, no matter). It looks like fun...perhaps you may want to join in.  Perhaps....but perhaps you want to proceed west, where you see two people resting in a shady grove.
+There is a croquet game in progress here.  The queen and king are taking turns hitting a ball (or is it a ball?) through the wickets.  Ah, croquet....the sport of kings (or is that the sport of archdukes?  Oh, well, no matter).
+It looks like fun...perhaps you may want to join in.  Perhaps....but perhaps you want to proceed west, where you see two people resting in a shady grove.
        There is a croquet mallet nearby with your name on it.
        There is a croquet ball here just waiting to be hit.
 
@@ -229,7 +233,8 @@ The white queen is here, fussing over something.  She seems to have stuck hersel
 [ Jail                                                 Score: 177  Moves: 39 ]
 Don't you know what happens to people who take other people's brooches? Well, you're about to find out....
 
-My, my....what could this room be?  Why, there are bars on the windows and the doors!  It looks like a jail!  Of course both the north and the south doors are slightly ajar, so it surely can't be much of a jail...if that is, in fact, what it is.  You notice that the King's messenger is lying slumped in the corner. He notices you.  He gets up, and with a bow, proclaims "Well?  Are you going to stand there all day?  Hurry up, we'll be late for the Party!"  You notice that he is quite disheveled, and you are not at all sure that you would care to attend any party that he was at.  He smiles, then spins around three times and rushes out the northern door.
+My, my....what could this room be?  Why, there are bars on the windows and the doors!  It looks like a jail!  Of course both the north and the south doors are slightly ajar, so it surely can't be much of a jail...if that is, in fact, what it is.  You notice that the King's messenger is lying slumped in the corner.
+He notices you.  He gets up, and with a bow, proclaims "Well?  Are you going to stand there all day?  Hurry up, we'll be late for the Party!"  You notice that he is quite disheveled, and you are not at all sure that you would care to attend any party that he was at.  He smiles, then spins around three times and rushes out the northern door.
        The Hatter's hat is lying in the corner.
           There is a note here (in the hat)
        There is a bottle sitting in the corner.
@@ -244,14 +249,10 @@ You pick up the puce bottle.
 
 > read note
 [ Jail                                                 Score: 177  Moves: 42 ]
-Why, it's a not from the White Queen to you!  It reads (actually, you read it,
-but why pick nits?):
+Why, it's a not from the White Queen to you!  It reads (actually, you read it, but why pick nits?):
 'My Dear,
-   I forgive you for taking the brooch, and I hope I wasn't too short with you.
-Sometimes when I do not stop and think, I can only see straight ahead, when
-what I want is actually behind me all of the time!
-  So, please think kindly of me, and remember: always let a smile be your
-umbrella.
+   I forgive you for taking the brooch, and I hope I wasn't too short with you. Sometimes when I do not stop and think, I can only see straight ahead, when what I want is actually behind me all of the time!
+  So, please think kindly of me, and remember: always let a smile be your umbrella.
                                        Sincerely,
                                        H.R.H. etc.,etc.'
 
@@ -348,6 +349,7 @@ You are standing on the front steps of your house.  The door opens.  Mama and Pa
 
 ***** You have won! *****
 
-Your score is 272 (out of 272 possible). You have visited 24 locations (out of 34 in the game)
+Your score is 272 (out of 272 possible).
+You have visited 24 locations (out of 34 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

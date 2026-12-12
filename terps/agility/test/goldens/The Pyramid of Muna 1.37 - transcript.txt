@@ -97,22 +97,9 @@ ____ Complete registered version of Muna 1.36 (includes disk)
                      (702) 478-5112
 
   After years of research you have pieced together an incredible story.
-You have been studying the Mayan Pyramids in the state of Yucatan in Mexico
-and have come across information that leads you to believe that there are
-other much older ruins in the area that may predate the Mayan civilization.
-Information you have gathered indicates that these older pyramids were
-centers of knowledge and great power.  You have in your possession an
-artifact that was found in one of the Mayan pyramids that is unlike anything
-else from the Mayan period.  It is a stone six pointed star with precious
-gems embedded in it.  Writings in the pyramid seem to indicate that this
-star may be a key to unlocking the secrets of the older ruins.
-     You have also recently made arrangements to meet a Chicelero from the
-area whom you have heard tells of a pyramid near the town of Muna that has
-not yet been excavated by archaeologists.  He says that there has been
-digging by treasure hunters, but that it doesn't look like anyone has
-succeeded in entering the pyramid.
-     Today is the day that you are supposed to meet the Chicelero in Muna.
-He has promised to take you to the ruin, for a price.  Are you ready?
+You have been studying the Mayan Pyramids in the state of Yucatan in Mexico and have come across information that leads you to believe that there are other much older ruins in the area that may predate the Mayan civilization. Information you have gathered indicates that these older pyramids were centers of knowledge and great power.  You have in your possession an artifact that was found in one of the Mayan pyramids that is unlike anything else from the Mayan period.  It is a stone six pointed star with precious gems embedded in it.  Writings in the pyramid seem to indicate that this star may be a key to unlocking the secrets of the older ruins.
+     You have also recently made arrangements to meet a Chicelero from the area whom you have heard tells of a pyramid near the town of Muna that has not yet been excavated by archaeologists.  He says that there has been digging by treasure hunters, but that it doesn't look like anyone has succeeded in entering the pyramid.
+     Today is the day that you are supposed to meet the Chicelero in Muna. He has promised to take you to the ruin, for a price.  Are you ready?
 
 [Press any key...]
 g
@@ -136,11 +123,8 @@ You pick up the back pack.
 
 > south
 [ Lobby                                                  Score: 15  Moves: 2 ]
-    You are in the lobby of the hotel.  Its not a fancy hotel, but what the
-heck, this is an adventure.  You look around and the only person you see
-is the hotel desk clerk.
-     To the north you can see the hall leading to your room.  To the east is
-the door leading from the lobby to the street.
+You are in the lobby of the hotel.  Its not a fancy hotel, but what the heck, this is an adventure.  You look around and the only person you see is the hotel desk clerk.
+     To the north you can see the hall leading to your room.  To the east is the door leading from the lobby to the street.
      The hotel desk clerk here appears to be a friendly fellow.
      There is a piece of yellow paper here.
      It is a beautiful day outside today.
@@ -202,16 +186,8 @@ As you study the image of the bull, you begin to develop a feeling about it.  Yo
 
 > northeast
 [ North Side of Pyramid                                 Score: 35  Moves: 13 ]
-   You are on the north side of the pyramid.  As you stand facing south you
-are looking at its north wall.  The trees and plants of the rain forest have
-covered it very well.  One has to look carefully to distinguish the stepped
-edges.  It looks very much on first glance like a steep hill.  Trees have
-grown up all around it and many seem to have taken root on the pyramid
-itself.  What once were smooth stone surfaces are all grown over with moss
-and lichen.
-    To the north, east, and west you see nothing but rain forest.  Going
-southwest will take you to the west side of the pyramid.  Going southeast
-will take you to the east side of the pyramid.
+You are on the north side of the pyramid.  As you stand facing south you are looking at its north wall.  The trees and plants of the rain forest have covered it very well.  One has to look carefully to distinguish the stepped edges.  It looks very much on first glance like a steep hill.  Trees have grown up all around it and many seem to have taken root on the pyramid itself.  What once were smooth stone surfaces are all grown over with moss and lichen.
+    To the north, east, and west you see nothing but rain forest.  Going southwest will take you to the west side of the pyramid.  Going southeast will take you to the east side of the pyramid.
      With close inspection a rough spot can be seen in the center of the wall.
      There is moss and lichen covering the wall of the pyramid.
 
@@ -270,7 +246,8 @@ the spot)
 
 > put star in recess
 [ East Side of Pyramid                                  Score: 65  Moves: 23 ]
-You press the stone star into the star-shaped recess.  At first nothing seems to happen.  You step back and watch amazed as the crack that outlined the door begins to change.  The door begins to open.  It is made of a single huge stone about twenty feet tall, eight feet wide, and four feet thick.  It must weigh tons.  It pivots on a horizontal axis running through it's center, halfway up its face.  The top of the monolith recedes into the wall of the pyramid and the bottom swings up and out.  This action is virtually silent considering the huge mass of stone that is moving.  The huge block comes to rest in a horizontal position leaving an opening eight feet square at ground level and another similar opening above the horizontal slab.  You peer inside but the light only penetrates the darkness for a short distance revealing only smooth stone walls about the same distance apart as the width of the doorway.  You suddenly remember the stone star in the recess.  You might need it later. You place the star in the recess.
+You press the stone star into the star-shaped recess.  At first nothing seems to happen.  You step back and watch amazed as the crack that outlined the door begins to change.  The door begins to open.  It is made of a single huge stone about twenty feet tall, eight feet wide, and four feet thick.  It must weigh tons.  It pivots on a horizontal axis running through it's center, halfway up its face.  The top of the monolith recedes into the wall of the pyramid and the bottom swings up and out.  This action is virtually silent considering the huge mass of stone that is moving.  The huge block comes to rest in a horizontal position leaving an opening eight feet square at ground level and another similar opening above the horizontal slab.  You peer inside but the light only penetrates the darkness for a short distance revealing only smooth stone walls about the same distance apart as the width of the doorway.  You suddenly remember the stone star in the recess.  You might need it later.
+You place the star in the recess.
 
     To your west the door to the pyramid is standing open.
     To the north, east, and south you see nothing but rain forest.  Going northwest will take you to the north side of the pyramid.  Going southwest will take you to the south side of the pyramid.
@@ -305,7 +282,8 @@ The robed figure speaks to you, or so it seems.  You are not sure that you actua
 
 You think to yourself: "Maybe this is what's known as `Audible Thought Transference'."
 
-"Welcome to the pyramid of the four primary forces of creation.  It has been many years since the door to the pyramid has been opened, although many have tried in vain.  The key and its use has been a well kept secret.  You have entered with a sense of adventure and curiosity.  This pyramid is very old: much older than the Mayan civilization.  It was built as a temple of instruction and initiation.  I trust that you are prepared to partake of the knowledge of the ancients in the time that you will spend in the pyramid. If you are not, you might as well leave now as your time here will have been wasted.  There are many treasures in the pyramid.  Do not try to remove them.  Others have tried: none have been successfull.  Are you prepared to continue your education?"
+"Welcome to the pyramid of the four primary forces of creation.  It has been many years since the door to the pyramid has been opened, although many have tried in vain.  The key and its use has been a well kept secret.  You have entered with a sense of adventure and curiosity.  This pyramid is very old: much older than the Mayan civilization.  It was built as a temple of instruction and initiation.  I trust that you are prepared to partake of the knowledge of the ancients in the time that you will spend in the pyramid.
+If you are not, you might as well leave now as your time here will have been wasted.  There are many treasures in the pyramid.  Do not try to remove them.  Others have tried: none have been successfull.  Are you prepared to continue your education?"
 
   Answer yes or no.
 
@@ -340,7 +318,8 @@ You pick up the large emerald.
 > put emerald on pedestal
 [ Chamber with the Large Gem                           Score: 110  Moves: 33 ]
   The large gem is now back on the pedestal where it belongs.
-  You hear the words, "Thank you!" echo inside your head.  It seems you also experience a collective sigh of relief from what must be spirits or entities who you were unaware were present. You place the emerald on the pedestal.
+  You hear the words, "Thank you!" echo inside your head.  It seems you also experience a collective sigh of relief from what must be spirits or entities who you were unaware were present.
+You place the emerald on the pedestal.
 
 > south
 [ Short North-South Passage                             Score: 95  Moves: 34 ]
@@ -424,7 +403,8 @@ You are in a chamber shaped like half a sphere.  The ceiling vaults high over yo
 
 > put square in square recess
 [ Lower Level Central Chamber                          Score: 155  Moves: 46 ]
-You PUT the stone square into the square recess in the surface of the circular platform on which you are standing.  After a brief moment the platform begins to slowly sink.  You watch as it continues to go down: you are soon in a vertical tube surrounded by a smooth circular stone wall. The beam of your flashlight traces your downward progress on the wall and you estimate that you have passed through 30 feet of solid rock when you see space appear at the bottom of the tube.  Soon you see that you are on the top of a column of rock way above the floor.  You think to yourself, "This thing should have a handrail around it.  If I fell off, it's an awful long way down to the stone floor at this point.  Whoever built this thing could really get into some trouble with OSHA."  The column keeps descending until it again looks like a raised platform about four inches off the floor. You place the square in the recess.
+You PUT the stone square into the square recess in the surface of the circular platform on which you are standing.  After a brief moment the platform begins to slowly sink.  You watch as it continues to go down: you are soon in a vertical tube surrounded by a smooth circular stone wall.
+The beam of your flashlight traces your downward progress on the wall and you estimate that you have passed through 30 feet of solid rock when you see space appear at the bottom of the tube.  Soon you see that you are on the top of a column of rock way above the floor.  You think to yourself, "This thing should have a handrail around it.  If I fell off, it's an awful long way down to the stone floor at this point.  Whoever built this thing could really get into some trouble with OSHA."  The column keeps descending until it again looks like a raised platform about four inches off the floor. You place the square in the recess.
 
 You are in the middle of an eight walled chamber with a high vaulted ceiling.  The walls are of stone: the workmanship, like that in the rest of the pyramid, is exceptional.  There are four stone doors that appear to exit the room: one to the north, one to the south, one to the east and one to the west.  The doors are all closed at this time.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform situated directly below it on the floor of the chamber.
      There is a circular platform in the center of the chamber.
@@ -665,7 +645,8 @@ You are standing at the south end of the light ribbon that extends north through
 
 > get blue sphere
 [ Columns of Light                                     Score: 255  Moves: 82 ]
-You very carefully move your hand up to the columns of light.  Cautiously, you probe one of the columns and find that your hand moves right into it as if it were not even there.  You feel no unusual sensation as your hand moves through it to the intersection of the columns where the blue crystal sphere seems to hang suspended.  You grasp the sphere and remove it from the cloumns.  To your relief, you detect no ill effects from reaching into the light columns. You pick up the blue sphere.
+You very carefully move your hand up to the columns of light.  Cautiously, you probe one of the columns and find that your hand moves right into it as if it were not even there.  You feel no unusual sensation as your hand moves through it to the intersection of the columns where the blue crystal sphere seems to hang suspended.  You grasp the sphere and remove it from the cloumns.  To your relief, you detect no ill effects from reaching into the light columns.
+You pick up the blue sphere.
 
 > north
 [ Intersection: Light Ribbons                          Score: 255  Moves: 83 ]
@@ -781,7 +762,8 @@ You are in the middle of an eight walled chamber with a high vaulted ceiling.  T
 
 > put circle in circular recess
 [ Half Sphere Chamber                                 Score: 295  Moves: 100 ]
-You PUT the stone circle into the circular recess in the surface of the circular platform on which you are standing.  You wait for a moment in anticipation of the movement of the column.  You are not dissappointed. The column begins to move up.  It is an awesome feeling to be moving on top of the stone column up toward the stone ceiling.  You think to yourself: "I sure hope this thing is lined up right.  It would spoil my whole day if the column doesn't hit the hole in the ceiling."  It does line up, and again you find yourself in the stone tube moving further upward.  Shortly you emerge into another chamber.  The column stops about four inches above the floor of the chamber.
+You PUT the stone circle into the circular recess in the surface of the circular platform on which you are standing.  You wait for a moment in anticipation of the movement of the column.  You are not dissappointed.
+The column begins to move up.  It is an awesome feeling to be moving on top of the stone column up toward the stone ceiling.  You think to yourself: "I sure hope this thing is lined up right.  It would spoil my whole day if the column doesn't hit the hole in the ceiling."  It does line up, and again you find yourself in the stone tube moving further upward.  Shortly you emerge into another chamber.  The column stops about four inches above the floor of the chamber.
 
 You are in a chamber shaped like half a sphere.  The ceiling vaults high over your head.  There are four exits to the chamber: north, south, east, and west.  There is a circular hole in the ceiling of the room that apears to be the same diameter as the circular platform on the floor which is situated directly under it.  There is no visible means to reach this hole from which a soft glow emanates.
 
@@ -870,7 +852,8 @@ the recess)
 
 ***** You have won! *****
 
-Your score is 360 (out of 365 possible). You have visited 49 locations (out of 65 in the game)
+Your score is 360 (out of 365 possible).
+You have visited 49 locations (out of 65 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

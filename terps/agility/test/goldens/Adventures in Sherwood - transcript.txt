@@ -25,12 +25,7 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
 
 You have just returned  from the Holy  Land where you fought alongside King Richard against the  Turks and Moslems.   Upon your return to England you discover that your  father has been murdered,  his and your  lands and estates have been forfeited to  the Crown (King Richard's brother, John), and that all the heirs to the House of Locksley have been branded as traitors to the Crown, and therefore  are considered outlaws, with an Order from the  Crown that they are to be "shot on sight".
 
-        King John has put the dastardly Sheriff, now of Nottingham Castle,  in
-your place.    The Sheriff has kidnapped the Lady Marion and holds her hostage
-in the lowest dungeon of Nottingham Castle.  He has issued a proclamation that
-if you,  Robert of Locksley,  will surrender  yourself  voluntarily,  the Lady
-Marion will be released. You know, however, that the Sheriff has a well-earned
-reputation for NOT being a man of his word.)
+King John has put the dastardly Sheriff, now of Nottingham Castle,  in your place.    The Sheriff has kidnapped the Lady Marion and holds her hostage in the lowest dungeon of Nottingham Castle.  He has issued a proclamation that if you,  Robert of Locksley,  will surrender  yourself  voluntarily,  the Lady Marion will be released. You know, however, that the Sheriff has a well-earned reputation for NOT being a man of his word.)
 
 The Sheriff  does not expect you to surrender  voluntarily,  so he has placed guards on the  bridge to town,  as well as guards on both of  the gates to town  and to the castle.   He has also  sent search  parties into  Sherwood Forest to find and capture you - dead or alive.
 
@@ -101,15 +96,18 @@ You are enjoying the rays of the morning sun as it rises in the east. You pick u
 
 > wear leathers
 [ WATERFALL                                               Score: 0  Moves: 9 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You put on the leathers.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You put on the leathers.
 
 > get healing staff
 [ WATERFALL                                              Score: 0  Moves: 10 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You pick up the healing staff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You pick up the healing staff.
 
 > s
 [ MOAT                                                   Score: 0  Moves: 11 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You walk thru the waterfall and fall into the river.......but since you are not carrying too much weight you are able  to stay afloat and float down the river. The banks of the river are so overgrown  with bushes and thorns that you cannot climb onto the banks.   You pass under a log bridge over the river and then you pass under the road  bridge with its guards,  and you end up wading in the moat in front of the north town wall of Nottingham. You collect all your possessions you can find.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You walk thru the waterfall and fall into the river.......but since you are not carrying too much weight you are able  to stay afloat and float down the river. The banks of the river are so overgrown  with bushes and thorns that you cannot climb onto the banks.   You pass under a log bridge over the river and then you pass under the road  bridge with its guards,  and you end up wading in the moat in front of the north town wall of Nottingham. You collect all your possessions you can find.
 
 You are standing chest-deep in the muddy water of  the moat where the  Locksley River  empties into  it between  Sherwood Forest  to the north  and the wall of Nottingham town to the south.   The moat continues to the east and to the west. The Nottingham side of the moat is  so thickly overgrown with tall  bushes that it is impossible to get out of the moat in that direction.
    Little John is curious as to what you are going to do next.
@@ -138,7 +136,8 @@ You are standing in the middle of a turn in the only road leading to Nottingham 
 
 > get torch
 [ TURN IN ROAD                                           Score: 0  Moves: 15 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You pick up the unused torch.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You pick up the unused torch.
 
 > w
 [ EAST END OF RIVER BRIDGE                               Score: 0  Moves: 16 ]
@@ -157,23 +156,39 @@ You are standing in the middle of  the only road to Nottingham town and  Castle 
 
 > attack guards with oak staff
 [ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 18 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the bridge guards with the oak staff.  You strike a blow to the head of one guard, swing the staff around and hit a guard in the opposite  direction in the groin.  Both guards fall to the ground clutching their injured parts. The bridge guards attack you with their spears and lances. You currently have 49 Health Points. The bridge guards currently have 15 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the bridge guards with the oak staff.  You strike a blow to the head of one guard, swing the staff around and hit a guard in the opposite  direction in the groin.  Both guards fall to the ground clutching their injured parts. The bridge guards attack you with their spears and lances.
+You currently have 49 Health Points.
+The bridge guards currently have 15 Health Points.
 
 > attack guards with oak staff
 [ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 19 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the bridge guards with  the oak staff.   You first position yourself in the middle of the bridge so you will have a maximum of room to maneuver. You start swinging the staff in a circle at its full length to keep the guards away and then you select your targets and stab suddenly at their legs and divert the direction of your blow to strike them either in the head or in the stomach.  In either case the guards went to their knees and were not all  that interested in trying to apprehend you. The bridge guards attack you with their spears and lances. You currently have 48 Health Points. The bridge guards currently have 10 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the bridge guards with  the oak staff.   You first position yourself in the middle of the bridge so you will have a maximum of room to maneuver. You start swinging the staff in a circle at its full length to keep the guards away and then you select your targets and stab suddenly at their legs and divert the direction of your blow to strike them either in the head or in the stomach.  In either case the guards went to their knees and were not all  that interested in trying to apprehend you.
+The bridge guards attack you with their spears and lances.
+You currently have 48 Health Points.
+The bridge guards currently have 10 Health Points.
 
 > attack guards with oak staff
 [ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 20 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the  bridge guards with the  oak staff.  You bounce the right end of the staff off the shoulder of one guard and smash another guard in the gut with the other end. The bridge guards attack you with their spears and lances. You currently have 47 Health Points. The bridge guards currently have 5 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the  bridge guards with the  oak staff.  You bounce the right end of the staff off the shoulder of one guard and smash another guard in the gut with the other end.
+The bridge guards attack you with their spears and lances.
+You currently have 47 Health Points.
+The bridge guards currently have 5 Health Points.
 
 > attack guards with oak staff
 [ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 21 ]
-The sun is glaring down from high overhead. You attack the bridge guards with   the oak staff.  You feint to the right with it and then strike to the left,  catching those guards as they advanced towards you in anticipation of your feinted move.  The guards try to fall back when you change direction, but you are able to strike swiftly enough to knock one of the guards unconscious with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The bridge guards attack you with their spears and lances. You currently have 46 Health Points. The bridge guards currently have 0 Health Points.
+The sun is glaring down from high overhead.
+You attack the bridge guards with   the oak staff.  You feint to the right with it and then strike to the left,  catching those guards as they advanced towards you in anticipation of your feinted move.  The guards try to fall back when you change direction, but you are able to strike swiftly enough to knock one of the guards unconscious with a blow to the temple and were able to knock the weapons from the hands of two more of the guards.
+The bridge guards attack you with their spears and lances.
+You currently have 46 Health Points.
+The bridge guards currently have 0 Health Points.
 
 > w
 [ WEST END OF RIVER BRIDGE                               Score: 5  Moves: 22 ]
-The sun is glaring down from high overhead. You have finally  killed  the bridge  guards!!   They will  not be  stopping or questioning or harassing any more people in this life.
+The sun is glaring down from high overhead.
+You have finally  killed  the bridge  guards!!   They will  not be  stopping or questioning or harassing any more people in this life.
 
 You are standing in the middle of the only road leading to  Nottingham town and Castle.   The road goes to the west and to the east there is  a bridge over the river.  The bridge is guarded by the Sheriff's men,  who are stopping everybody who uses the  bridge and questioning them.   To the north and south  is more of Sherwood Forest, as well as more of the forest across the river.
    Little John is curious as to what you are going to do next.
@@ -336,35 +351,64 @@ You are  walking over the drawbridge that spans the moat between Nottingham and 
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 48 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The drawbridge guards attack you with their pikes and short swords. You currently have 45 Health Points. The drawbridge guards currently have 21 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 45 Health Points.
+The drawbridge guards currently have 21 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 49 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The drawbridge guards attack you with their pikes and short swords. You currently have 44 Health Points. The drawbridge guards currently have 17 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 44 Health Points.
+The drawbridge guards currently have 17 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 50 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.  You strike a  blow to the head of  one guard, then swing the staff around and hit a guard in the opposite direction in the groin.  Both guards fall to the ground clutching their injured body parts. The drawbridge guards attack you with their pikes and short swords. You currently have 43 Health Points. The drawbridge guards currently have 13 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the drawbridge guards with the oak staff.  You strike a  blow to the head of  one guard, then swing the staff around and hit a guard in the opposite direction in the groin.  Both guards fall to the ground clutching their injured body parts.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 43 Health Points.
+The drawbridge guards currently have 13 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 51 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 42 Health Points. The drawbridge guards currently have 9 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 42 Health Points.
+The drawbridge guards currently have 9 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 52 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You first position yourself in the  middle of the  bridge so you will  have maximum room  to maneuver. You start swinging  the staff in a circle at its full length to keep the guards away,  then you select your targets and stab suddenly  at their legs and divert the direction of your blow to strike them either in the head or in the stomach. In either case the guards  go to their knees and are not all that interested in trying to apprehend you. The drawbridge guards attack you with their pikes and short swords. You currently have 41 Health Points. The drawbridge guards currently have 5 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the drawbridge guards with the oak staff.   You first position yourself in the  middle of the  bridge so you will  have maximum room  to maneuver. You start swinging  the staff in a circle at its full length to keep the guards away,  then you select your targets and stab suddenly  at their legs and divert the direction of your blow to strike them either in the head or in the stomach. In either case the guards  go to their knees and are not all that interested in trying to apprehend you.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 41 Health Points.
+The drawbridge guards currently have 5 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 53 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 40 Health Points. The drawbridge guards currently have 1 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 40 Health Points.
+The drawbridge guards currently have 1 Health Points.
 
 > attack guards with oak staff
 [ DRAWBRIDGE                                             Score: 5  Moves: 54 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 39 Health Points. The drawbridge guards currently have -3 Health Points.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end.
+The drawbridge guards attack you with their pikes and short swords.
+You currently have 39 Health Points.
+The drawbridge guards currently have -3 Health Points.
 
 > s
 [ NORTH TOWN GATE                                       Score: 10  Moves: 55 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You have finally  killed the drawbridge guards!!   They will not be stopping or questioning or harassing any more people in this life.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You have finally  killed the drawbridge guards!!   They will not be stopping or questioning or harassing any more people in this life.
 
 You are standing inside the north gate of Nottingham town,  at the intersection of North Street and the only road that leads to Nottingham town and Castle.  To the south is the town square,  while North Street  continues to the east and to the west.  Directly south of you is a back alley  between two rows of shops and stalls used  by the local merchants to sell their wares top the public.   Above you are the covered catwalks the guards use for sentry duty.
    Little John is curious as to what you are going to do next.
@@ -470,7 +514,9 @@ You  are  standing  in  the  northwest  corner  of   Nottingham  town,  at  the 
 
 > extinguish torch
 [ NORTH ALLEY                                           Score: 10  Moves: 71 ]
-Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. The torch is burning fiercely. You have extinguished the torch.
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
+The torch is burning fiercely.
+You have extinguished the torch.
 
 > e
 [ INTERSECTION OF NORTH/WEST STR                        Score: 10  Moves: 72 ]
@@ -611,11 +657,13 @@ You are standing in the middle of East Street.   The intersection of  North and 
 
 > heal healing staff with healing staff
 [ EAST STREET                                           Score: 10  Moves: 88 ]
-Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 10 Spell Points. You currently have 45 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 10 Spell Points.
+You currently have 45 Health Points.
 
 > heal healing staff with healing staff
 [ EAST STREET                                           Score: 10  Moves: 89 ]
-Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 10 Spell Points. You currently have 51 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 10 Spell Points.
+You currently have 51 Health Points.
 
 > s
 [ EAST STREET                                           Score: 10  Moves: 90 ]
@@ -636,31 +684,52 @@ You are standing in the middle of East Street outside the gate into  Nottingham 
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 92 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 49 Health Points. The tax guards currently have 30 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 49 Health Points.
+The tax guards currently have 30 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 93 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 48 Health Points. The tax guards currently have 25 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 48 Health Points.
+The tax guards currently have 25 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 94 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 47 Health Points. The tax guards currently have 20 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 47 Health Points.
+The tax guards currently have 20 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 95 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 46 Health Points. The tax guards currently have 15 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 46 Health Points.
+The tax guards currently have 15 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 96 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 45 Health Points. The tax guards currently have 10 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 45 Health Points.
+The tax guards currently have 10 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 97 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 44 Health Points. The tax guards currently have 5 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 44 Health Points.
+The tax guards currently have 5 Health Points.
 
 > attack guards with long sword
 [ EAST STREET                                           Score: 10  Moves: 98 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword. The tax guards attack you with their pikes and lances. You currently have 43 Health Points. The tax guards currently have 0 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax guards with the long sword.
+The tax guards attack you with their pikes and lances.
+You currently have 43 Health Points.
+The tax guards currently have 0 Health Points.
 
 > w
 [ STALL AREA                                            Score: 15  Moves: 99 ]
@@ -673,27 +742,41 @@ You are in the  town square and it  stretches around you to the north and west. 
 
 > attack collector with long sword
 [ STALL AREA                                           Score: 15  Moves: 100 ]
-Around the Nottingham town square the street lamps allow you to see quite well. The Lady Marion currently has 23 Health Points. You attack the tax collector with the long sword. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 39 Health Points. The tax collector currently has 20 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. The Lady Marion currently has 23 Health Points.
+You attack the tax collector with the long sword.
+The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses.
+You currently have 39 Health Points.
+The tax collector currently has 20 Health Points.
 
 > attack collector with long sword
 [ STALL AREA                                           Score: 15  Moves: 101 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax collector with the long sword. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 35 Health Points. The tax collector currently has 10 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax collector with the long sword.
+The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses.
+You currently have 35 Health Points.
+The tax collector currently has 10 Health Points.
 
 > attack collector with long sword
 [ STALL AREA                                           Score: 15  Moves: 102 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax collector with the long sword. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 31 Health Points. The tax collector currently has 0 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You attack the tax collector with the long sword.
+The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses.
+You currently have 31 Health Points.
+The tax collector currently has 0 Health Points.
 
 > heal healing staff with healing staff
 [ STALL AREA                                           Score: 20  Moves: 103 ]
-Around the Nottingham town square the street lamps allow you to see quite well. You have finally  killed the  tax collector!!   He will  not be taking any more goods or coin from the  poor people of Nottingham,  or any where  else for that matter, in the name of the evil King John!! Alan A'Dale currently has 18 Spell Points. You currently have 37 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. You have finally  killed the  tax collector!!   He will  not be taking any more goods or coin from the  poor people of Nottingham,  or any where  else for that matter, in the name of the evil King John!!
+Alan A'Dale currently has 18 Spell Points.
+You currently have 37 Health Points.
 
 > heal healing staff with healing staff
 [ STALL AREA                                           Score: 20  Moves: 104 ]
-Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 18 Spell Points. You currently have 43 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 18 Spell Points.
+You currently have 43 Health Points.
 
 > heal healing staff with healing staff
 [ STALL AREA                                           Score: 20  Moves: 105 ]
-Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 18 Spell Points. You currently have 49 Health Points.
+Around the Nottingham town square the street lamps allow you to see quite well. Alan A'Dale currently has 18 Spell Points.
+You currently have 49 Health Points.
 
 > e
 [ EAST STREET                                          Score: 20  Moves: 106 ]
@@ -835,14 +918,7 @@ Time passes...
 
 > u
 [ FIRST FLOOR NW TOWER                                 Score: 20  Moves: 132 ]
-You are standing in the  first floor room in the northwest  corner tower of the
-castle  battlements.    There is a  ladder leading  to the  floor below  in the
-corner  of the room.   There is also a stairway leading up to the next floor in
-the  northwest  castle tower.   There are windows  in the north and west walls.
-The windows  are too small to fit thru,  even if they  weren't  blocked with an
-intricate pattern of metal bars.   The outside wall drops to the  moat below to
-the north, and to a steep cliff  that drops several thousand feet to the ground
-below the west window.  There are doorways to the east and to the south.
+You are standing in the  first floor room in the northwest  corner tower of the castle  battlements.    There is a  ladder leading  to the  floor below  in the corner  of the room.   There is also a stairway leading up to the next floor in the  northwest  castle tower.   There are windows  in the north and west walls. The windows  are too small to fit thru,  even if they  weren't  blocked with an intricate pattern of metal bars.   The outside wall drops to the  moat below to the north, and to a steep cliff  that drops several thousand feet to the ground below the west window.  There are doorways to the east and to the south.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -864,188 +940,116 @@ You are standing  in the top floor  tower room  in the northwest tower.   There 
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 135 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left arm and he is not as fast on his feet
-as he was before. There is a red stain spreading down his left arm as he raises
-his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left arm and he is not as fast on his feet as he was before. There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 43 Health Points.
 The Sheriff of Nottingham currently has 46 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 136 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
 The Sheriff of Nottingham currently has 46 Health Points.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left arm and he is not as fast on his feet
-as he was before. There is a red stain spreading down his left arm as he raises
-his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left arm and he is not as fast on his feet as he was before. There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 40 Health Points.
 The Sheriff of Nottingham currently has 42 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 137 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the low blow to his legs and he is not as fast on his feet
-as he was before.  There is a red stain  spreading down his  left legging as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the low blow to his legs and he is not as fast on his feet as he was before.  There is a red stain  spreading down his  left legging as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 37 Health Points.
 The Sheriff of Nottingham currently has 38 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 138 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the low blow to his legs and he is not as fast on his feet
-as he was before.  There is a red stain  spreading down his  left legging as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the low blow to his legs and he is not as fast on his feet as he was before.  There is a red stain  spreading down his  left legging as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 34 Health Points.
 The Sheriff of Nottingham currently has 34 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 139 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left shoulder and he is not as fast on his
-feet as he was before.   There is a red stain spreading down his left arm as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left shoulder and he is not as fast on his feet as he was before.   There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 31 Health Points.
 The Sheriff of Nottingham currently has 30 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 140 ]
-The sun casts its brilliant morning light all around you as it begins its climb
-towards its zenith.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by  surprise with  the hard blow to  his head and he  is not as fast on his
-feet as he  was before.   There is a red  stain spreading down  his neck  as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by  surprise with  the hard blow to  his head and he  is not as fast on his feet as he  was before.   There is a red  stain spreading down  his neck  as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 28 Health Points.
 The Sheriff of Nottingham currently has 26 Health Points.
 
 > heal healing staff with healing staff
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 141 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. Alan A'Dale currently has 18 Spell Points. You currently have 34 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+Alan A'Dale currently has 18 Spell Points.
+You currently have 34 Health Points.
 
 > heal healing staff with healing staff
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 142 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. Alan A'Dale currently has 18 Spell Points. You currently have 40 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+Alan A'Dale currently has 18 Spell Points.
+You currently have 40 Health Points.
 
 > heal healing staff with healing staff
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 143 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. Alan A'Dale currently has 18 Spell Points. You currently have 46 Health Points.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+Alan A'Dale currently has 18 Spell Points.
+You currently have 46 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 144 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left arm and he is not as fast on his feet
-as he was before. There is a red stain spreading down his left arm as he raises
-his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left arm and he is not as fast on his feet as he was before. There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 43 Health Points.
 The Sheriff of Nottingham currently has 22 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 145 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left shoulder and he is not as fast on his
-feet as he was before.   There is a red stain spreading down his left arm as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left shoulder and he is not as fast on his feet as he was before.   There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 40 Health Points.
 The Sheriff of Nottingham currently has 18 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 146 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left arm and he is not as fast on his feet
-as he was before. There is a red stain spreading down his left arm as he raises
-his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left arm and he is not as fast on his feet as he was before. There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 37 Health Points.
 The Sheriff of Nottingham currently has 14 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 147 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by  surprise with  the hard blow to  his head and he  is not as fast on his
-feet as he  was before.   There is a red  stain spreading down  his neck  as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by  surprise with  the hard blow to  his head and he  is not as fast on his feet as he  was before.   There is a red  stain spreading down  his neck  as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 34 Health Points.
 The Sheriff of Nottingham currently has 10 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 148 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the low blow to his legs and he is not as fast on his feet
-as he was before.  There is a red stain  spreading down his  left legging as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the low blow to his legs and he is not as fast on his feet as he was before.  There is a red stain  spreading down his  left legging as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 31 Health Points.
 The Sheriff of Nottingham currently has 6 Health Points.
 
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 149 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by  surprise with  the hard blow to  his head and he  is not as fast on his
-feet as he  was before.   There is a red  stain spreading down  his neck  as he
-raises his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by  surprise with  the hard blow to  his head and he  is not as fast on his feet as he  was before.   There is a red  stain spreading down  his neck  as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 28 Health Points.
 The Sheriff of Nottingham currently has 2 Health Points.
 
@@ -1064,21 +1068,17 @@ The sun is glaring down from high overhead. Alan A'Dale currently has 18 Spell P
 > attack sheriff with long sword
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 153 ]
 The sun is glaring down from high overhead.
-You attack the Sheriff with the long sword and strike a mighty blow! You caught
-him by surprise with the blow to his left arm and he is not as fast on his feet
-as he was before. There is a red stain spreading down his left arm as he raises
-his blade and attacks you back.
-The Sheriff  attacks you with his long sword!   He is quite adept  at using the
-weapon to both  defend himself as well  as being quite able to press the attack
-back upon  you.    You are worried that  you do not have   the necessary skills
-to defeat a swordsman of equal or better ability, such as the Sheriff.
+You attack the Sheriff with the long sword and strike a mighty blow! You caught him by surprise with the blow to his left arm and he is not as fast on his feet as he was before. There is a red stain spreading down his left arm as he raises his blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the weapon to both  defend himself as well  as being quite able to press the attack back upon  you.    You are worried that  you do not have   the necessary skills to defeat a swordsman of equal or better ability, such as the Sheriff.
 You currently have 43 Health Points.
 The Sheriff of Nottingham currently has -2 Health Points.
 The sheriff seems to be getting angrier.
 
 > get large keyring
 [ NORTHWEST TOWER - TOP FLOOR                          Score: 45  Moves: 154 ]
-The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You have finally  killed the  Sheriff of Nottingham!!   He will  not be  of any further use to the evil King John! You pick up the large keyring.
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+You have finally  killed the  Sheriff of Nottingham!!   He will  not be  of any further use to the evil King John!
+You pick up the large keyring.
 
 > d
 [ NORTHWEST TOWER - 2nd FLOOR                          Score: 45  Moves: 155 ]
@@ -1092,14 +1092,7 @@ You are standing in the second floor tower room in the northwest tower.   There 
 [ FIRST FLOOR NW TOWER                                 Score: 45  Moves: 156 ]
 The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
 
-You are standing in the  first floor room in the northwest  corner tower of the
-castle  battlements.    There is a  ladder leading  to the  floor below  in the
-corner  of the room.   There is also a stairway leading up to the next floor in
-the  northwest  castle tower.   There are windows  in the north and west walls.
-The windows  are too small to fit thru,  even if they  weren't  blocked with an
-intricate pattern of metal bars.   The outside wall drops to the  moat below to
-the north, and to a steep cliff  that drops several thousand feet to the ground
-below the west window.  There are doorways to the east and to the south.
+You are standing in the  first floor room in the northwest  corner tower of the castle  battlements.    There is a  ladder leading  to the  floor below  in the corner  of the room.   There is also a stairway leading up to the next floor in the  northwest  castle tower.   There are windows  in the north and west walls. The windows  are too small to fit thru,  even if they  weren't  blocked with an intricate pattern of metal bars.   The outside wall drops to the  moat below to the north, and to a steep cliff  that drops several thousand feet to the ground below the west window.  There are doorways to the east and to the south.
    Little John is curious as to what you are going to do next.
    Alan A'dale is glad to keep you company.
 
@@ -1230,38 +1223,57 @@ You are standing  in one of the cells in the dungeon.  There is a small door to 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 179 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the strong blow to his midsection but he acts like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain spreading  down his left side  as he raises  his blade and attacks  you back.   His pupils  are very   dilated so  you know he is  a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 47 Health Points. The dungeon jailer currently has 25 Health Points.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the strong blow to his midsection but he acts like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain spreading  down his left side  as he raises  his blade and attacks  you back.   His pupils  are very   dilated so  you know he is  a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 47 Health Points.
+The dungeon jailer currently has 25 Health Points.
 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 180 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 44 Health Points. The dungeon jailer currently has 20 Health Points.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 44 Health Points.
+The dungeon jailer currently has 20 Health Points.
 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 181 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 41 Health Points. The dungeon jailer currently has 15 Health Points.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 41 Health Points.
+The dungeon jailer currently has 15 Health Points.
 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 182 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the strong blow to his midsection but he acts like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain spreading  down his left side  as he raises  his blade and attacks  you back.   His pupils  are very   dilated so  you know he is  a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 38 Health Points. The dungeon jailer currently has 10 Health Points.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the strong blow to his midsection but he acts like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain spreading  down his left side  as he raises  his blade and attacks  you back.   His pupils  are very   dilated so  you know he is  a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 38 Health Points.
+The dungeon jailer currently has 10 Health Points.
 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 183 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the  high blow to his shoulders  but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain  spreading down his right arm  but he raises his blade and attacks you  back.   His pupils  are very   dilated so  you know he is  a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 35 Health Points. The dungeon jailer currently has 5 Health Points. The jailer seems to be getting angrier.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the  high blow to his shoulders  but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict. There is a red stain  spreading down his right arm  but he raises his blade and attacks you  back.   His pupils  are very   dilated so  you know he is  a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 35 Health Points.
+The dungeon jailer currently has 5 Health Points.
+The jailer seems to be getting angrier.
 
 > attack jailer with long sword
 [ DUNGEON CELL                                         Score: 45  Moves: 184 ]
 The torch is burning fiercely.
-You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict. The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received. You currently have 32 Health Points. The dungeon jailer currently has 0 Health Points. The jailer seems to be getting angrier.
+You attack the Jailer with the long sword and strike a mighty blow!  You caught him by surprise with the low blow  to his legs but he acts  like you had missed him entirely.  His eyes are small dots so you know he is a lotus addict.  There is a red stain  spreading down his left leg as he raises his blade  and attacks you back.  His pupils are very dilated so you know he is a lotus addict.
+The Jailer attacks you with his dagger!   He is oblivious to pain because he is a lotus blossom addict  and the drug deadens the pain response of  its addicts. He takes  a wound and laughs  as you stare  in disbelief  that he does not feel the pain that you know is associated with the wounds he has received.
+You currently have 32 Health Points.
+The dungeon jailer currently has 0 Health Points.
+The jailer seems to be getting angrier.
 
 > get small keyring
 [ DUNGEON CELL                                         Score: 50  Moves: 185 ]
 The torch is burning brightly.
-You have  finally killed  the dungeon jailer!!    He  will not  be  beating  or
-torturing any hapless victims in the future!
+You have  finally killed  the dungeon jailer!!    He  will not  be  beating  or torturing any hapless victims in the future!
 You pick up the small keyring.
 
 > n
@@ -1316,37 +1328,57 @@ You are in an intersection of the passages in the dungeon.   The passages go to 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 192 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 31 Health Points. The dungeon guards currently have 30 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 31 Health Points.
+The dungeon guards currently have 30 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 193 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back. You currently have 30 Health Points. The dungeon guards currently have 25 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back.
+You currently have 30 Health Points.
+The dungeon guards currently have 25 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 194 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder. You currently have 29 Health Points. The dungeon guards currently have 20 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder.
+You currently have 29 Health Points.
+The dungeon guards currently have 20 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 195 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder. You currently have 28 Health Points. The dungeon guards currently have 15 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder.
+You currently have 28 Health Points.
+The dungeon guards currently have 15 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 196 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back. You currently have 27 Health Points. The dungeon guards currently have 10 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back.
+You currently have 27 Health Points.
+The dungeon guards currently have 10 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 197 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 26 Health Points. The dungeon guards currently have 5 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 26 Health Points.
+The dungeon guards currently have 5 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 50  Moves: 198 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back. You currently have 25 Health Points. The dungeon guards currently have 0 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back.
+You currently have 25 Health Points.
+The dungeon guards currently have 0 Health Points.
 
 > z
 [z -> wait]
@@ -1357,7 +1389,8 @@ You have finally killed the dungeon guards. Time passes...
 > heal healing staff with healing staff
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 200 ]
 The torch is burning brightly.
-The Lady Marion currently has 21 Health Points. Alan A'Dale currently has 16 Spell Points. You currently have 31 Health Points.
+The Lady Marion currently has 21 Health Points. Alan A'Dale currently has 16 Spell Points.
+You currently have 31 Health Points.
 
 > heal healing staff with healing staff
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 201 ]
@@ -1389,42 +1422,64 @@ You are in an intersection of the passages in the dungeon.   The passages go to 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 205 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 42 Health Points. The dungeon guards currently have 35 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 42 Health Points.
+The dungeon guards currently have 35 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 206 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back. You currently have 41 Health Points. The dungeon guards currently have 30 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back.
+You currently have 41 Health Points.
+The dungeon guards currently have 30 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 207 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 40 Health Points. The dungeon guards currently have 25 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 40 Health Points.
+The dungeon guards currently have 25 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 208 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 39 Health Points. The dungeon guards currently have 20 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 39 Health Points.
+The dungeon guards currently have 20 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 209 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back. You currently have 38 Health Points. The dungeon guards currently have 15 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back.
+You currently have 38 Health Points.
+The dungeon guards currently have 15 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 210 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back. You currently have 37 Health Points. The dungeon guards currently have 10 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and surround you.   The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams  you to  your knees  with a flying tackle to your knees.   You wrestle with the guard and  manage to free yourself  from his grasp.   You beat off his next attack and rise to your feet, forcing the guards back.
+You currently have 37 Health Points.
+The dungeon guards currently have 10 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 211 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 36 Health Points. The dungeon guards currently have 5 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 36 Health Points.
+The dungeon guards currently have 5 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                          Score: 75  Moves: 212 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 35 Health Points. The dungeon guards currently have 0 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 35 Health Points.
+The dungeon guards currently have 0 Health Points.
 
 > z
 [z -> wait]
@@ -1435,7 +1490,10 @@ You have finally killed the dungeon guards. Time passes...
 > status
 [ INTERSECTION OF PASSAGEWAYS                         Score: 100  Moves: 214 ]
 The torch is burning brightly.
-Little John currently has 63 Health Points. Little John currently has 20 Strength Points. Little John currently has 19 Dexterity Points. Alan A'Dale currently has 45 Health Points. Alan A'Dale currently has 16 Strength Points. Alan A'Dale currently has 18 Dexterity Points. Alan A'Dale currently has 16 Spell Points. You currently have 35 Health Points. You currently have 17 Strength Points. You currently have 15 Dexterity Points.
+Little John currently has 63 Health Points. Little John currently has 20 Strength Points. Little John currently has 19 Dexterity Points. Alan A'Dale currently has 45 Health Points. Alan A'Dale currently has 16 Strength Points. Alan A'Dale currently has 18 Dexterity Points. Alan A'Dale currently has 16 Spell Points.
+You currently have 35 Health Points.
+You currently have 17 Strength Points.
+You currently have 15 Dexterity Points.
 
 > unlock door with rusted key
 [ INTERSECTION OF PASSAGEWAYS                         Score: 100  Moves: 215 ]
@@ -1493,47 +1551,73 @@ Alan A'Dale currently has 16 Spell Points. You currently have 47 Health Points.
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 222 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 46 Health Points. The dungeon guards currently have 40 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 46 Health Points.
+The dungeon guards currently have 40 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 223 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder. You currently have 45 Health Points. The dungeon guards currently have 35 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle  and surround you.   The guard behind  you swings his mace at your head.  You duck his weapon but he manages to change the trajectory of his swing and bounces his mace off your right shoulder.
+You currently have 45 Health Points.
+The dungeon guards currently have 35 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 224 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back. You currently have 44 Health Points. The dungeon guards currently have 30 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards  circle and  surround you.  The guards try to  coordinate an attack from two sides.   You step out of their way  at the last moment and they crash into each other, knocking each other unconscious.  While you are avoiding their attack,  another guard slams you on your back with his mace,  forcing you to one knee.   You beat off his next attack and rise to your feet,  forcing the guards back.
+You currently have 44 Health Points.
+The dungeon guards currently have 30 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 225 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 43 Health Points. The dungeon guards currently have 25 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and  surround you.   The nearest of the guards sticks his sword  in your face to  see what you will do.   You duck his  thrust but he drops the  point of his blade just enough to nick you in your left shoulder. You currently have 43 Health Points.
+The dungeon guards currently have 25 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 226 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 42 Health Points. The dungeon guards currently have 20 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 42 Health Points.
+The dungeon guards currently have 20 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 227 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 41 Health Points. The dungeon guards currently have 15 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 41 Health Points.
+The dungeon guards currently have 15 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 228 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 40 Health Points. The dungeon guards currently have 10 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 40 Health Points.
+The dungeon guards currently have 10 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 229 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 39 Health Points. The dungeon guards currently have 5 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 39 Health Points.
+The dungeon guards currently have 5 Health Points.
 
 > attack guards with long sword
 [ INTERSECTION OF PASSAGEWAYS                         Score: 150  Moves: 230 ]
 The torch is burning brightly.
-You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword. The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg. You currently have 38 Health Points. The dungeon guards currently have 0 Health Points.
+You attack the dungeon guards with the long sword.  You swing the long sword in a low arc to force the guards to back away.  You lunge at the guard who was the slowest  to move and draw blood before he could remove himself from the path of your sword.
+The dungeon guards circle and surround you.  The guard on your left thrusts his pike in your direction.   You turn his thrust aside but the guard on your right sticks the point of his sword in the back of your right leg.
+You currently have 38 Health Points.
+The dungeon guards currently have 0 Health Points.
 
 > z
 [z -> wait]
@@ -1544,7 +1628,14 @@ You have finally killed the dungeon guards. Time passes...
 > status
 [ INTERSECTION OF PASSAGEWAYS                         Score: 175  Moves: 232 ]
 The torch is flickering.
-Little John currently has 63 Health Points. Little John currently has 20 Strength Points. Little John currently has 19 Dexterity Points. The Lady Marion currently has 21 Health Points. The Lady Marion currently has 12 Strength Points. The Lady Marion currently has 10 Dexterity Points. Alan A'Dale currently has 45 Health Points. Alan A'Dale currently has 16 Strength Points. Alan A'Dale currently has 18 Dexterity Points. Alan A'Dale currently has 16 Spell Points. You currently have 38 Health Points. You currently have 17 Strength Points. You currently have 15 Dexterity Points.
+Little John currently has 63 Health Points.
+Little John currently has 20 Strength Points. Little John currently has 19 Dexterity Points.
+The Lady Marion currently has 21 Health Points. The Lady Marion currently has 12 Strength Points. The Lady Marion currently has 10 Dexterity Points. Alan A'Dale currently has 45 Health Points.
+Alan A'Dale currently has 16 Strength Points.
+Alan A'Dale currently has 18 Dexterity Points. Alan A'Dale currently has 16 Spell Points.
+You currently have 38 Health Points.
+You currently have 17 Strength Points.
+You currently have 15 Dexterity Points.
 
 > s
 [ DUNGEON PASSAGEWAY                                  Score: 175  Moves: 233 ]
@@ -1620,7 +1711,8 @@ You are standing  in the south end of the inner courtyard of Nottingham Castle. 
 
 > n
 [ CASTLE COURTYARD                                    Score: 175  Moves: 245 ]
-The sun is creating a vivid sunrise as it rises in the east. The torches set in the stone walls of  the castle provide enough light  for you to see.
+The sun is creating a vivid sunrise as it rises in the east.
+The torches set in the stone walls of  the castle provide enough light  for you to see.
 
 You are standing in the middle of the inner courtyard of Nottingham Castle. The courtyard stretches out around you in all directions.
    The Lady Marion is present.
@@ -1629,7 +1721,8 @@ You are standing in the middle of the inner courtyard of Nottingham Castle. The 
 
 > nw
 [ CASTLE COURTYARD                                    Score: 175  Moves: 246 ]
-The sun is creating a vivid sunrise as it rises in the east. The torches set in the stone walls of  the castle provide enough light  for you to see.
+The sun is creating a vivid sunrise as it rises in the east.
+The torches set in the stone walls of  the castle provide enough light  for you to see.
 
 You are  standing in the  northwest corner of the inner courtyard of Nottingham Castle.  The courtyard stretches out to the south and east.
    The Lady Marion is present.
@@ -1721,7 +1814,8 @@ You are standing near the southwest corner of the town square.   West Street is 
 
 > unlock door with small key
 [ TOWN SQUARE                                         Score: 175  Moves: 256 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. The door is now unlocked.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+The door is now unlocked.
 
 > e
 [ BREWER'S SHOP                                       Score: 175  Moves: 257 ]
@@ -1734,7 +1828,8 @@ This is a brewer's stand set up  permanently on  this site by the owner  of the 
 
 > push cover
 [ MOAT                                                Score: 175  Moves: 258 ]
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You strain  to lift the  cistern  cover and  cannot move it by  yourself.   The brewery  manager  comes over  and  lends  you a hand  and you  finally move the cistern cover,  exposing the sewer  below.   You turn your  head to one side to take  a very deep breath, hold it  and lower  yourself into the hole  and allow the force of the flowing liquid to  pull you down the length of the sewer.  You wonder where the  sewer empties  out  when suddenly you are dumped through some bushes into some water.  You regain your feet and stand up.
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+You strain  to lift the  cistern  cover and  cannot move it by  yourself.   The brewery  manager  comes over  and  lends  you a hand  and you  finally move the cistern cover,  exposing the sewer  below.   You turn your  head to one side to take  a very deep breath, hold it  and lower  yourself into the hole  and allow the force of the flowing liquid to  pull you down the length of the sewer.  You wonder where the  sewer empties  out  when suddenly you are dumped through some bushes into some water.  You regain your feet and stand up.
 
 You are standing  chest-deep in the  muddy water of the  moat between  Sherwood Forest to the north  and the wall of  Nottingham town to the south.   The  moat continues to the east  and to the west.   You are standing directly  underneath the drawbridge that leads thru the north gate of Nottingham town.
    The Lady Marion is present.
@@ -1827,7 +1922,8 @@ This is the HALL OF FAME where all the outstanding gamers congregate after they 
 
 ***** You have won! *****
 
-Your score is 300 (out of 300 possible). You have visited 90 locations (out of 298 in the game)
+Your score is 300 (out of 300 possible).
+You have visited 90 locations (out of 298 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

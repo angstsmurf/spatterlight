@@ -393,6 +393,52 @@ gagt_paragraph_page (void)
 
 
 /*
+ * gagt_split_paragraph()
+ *
+ * Make a paragraph of the given line and the lines after it in its
+ * paragraph.  It follows what is left of the first one with no blank line
+ * between them.  The line may not be its paragraph's first.
+ */
+void
+gagt_split_paragraph (gagt_lineref_t first_line)
+{
+  gagt_paragraphref_t paragraph, split;
+  gagt_lineref_t line;
+
+  paragraph = first_line->paragraph;
+  assert (paragraph && paragraph->magic == GAGT_PARAGRAPH_MAGIC);
+  assert (paragraph->first_line != first_line);
+
+  split = gagt_malloc (sizeof (*split));
+  split->magic = GAGT_PARAGRAPH_MAGIC;
+  split->first_line = first_line;
+  split->special = NULL;
+  split->line_count = 0;
+  split->runs_on = paragraph->runs_on;
+  split->id = paragraph->id;
+  paragraph->runs_on = TRUE;
+
+  /* Add to the list after the paragraph it is split from. */
+  split->next = paragraph->next;
+  split->prior = paragraph;
+  if (paragraph->next)
+    paragraph->next->prior = split;
+  else
+    gagt_paragraphs_tail = split;
+  paragraph->next = split;
+
+  for (line = first_line;
+       line && line->paragraph == paragraph;
+       line = gagt_get_next_page_line (line))
+    {
+      line->paragraph = split;
+      split->line_count++;
+      paragraph->line_count--;
+    }
+}
+
+
+/*
  * gagt_get_first_paragraph()
  * gagt_get_next_paragraph()
  *

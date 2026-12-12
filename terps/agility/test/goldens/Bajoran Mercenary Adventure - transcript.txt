@@ -69,9 +69,7 @@ You pick up the wicker cage.
 
 > w
 [ Debris room                                             Score: 0  Moves: 9 ]
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -129,7 +127,8 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > release bird
 [ Hall of Mt. King                                      Score: 25  Moves: 20 ]
-You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away.
+You release the bird from the wicker cage.
+The little bird attacks the green snake, and in an astounding flurry drives the snake away.
 
 > drop cage
 [ Hall of Mt. King                                      Score: 25  Moves: 21 ]
@@ -159,7 +158,9 @@ You are in the west side chamber of the hall of the mountain king.  A passage co
 
 > get coins
 [ West side chamber                                     Score: 55  Moves: 26 ]
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! You pick up the rare coins.
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+You pick up the rare coins.
 
 > attack dwarf
 With what? Your bare hands?
@@ -281,9 +282,7 @@ You are in bedquilt, a long east/west passage with holes everywhere.  To explore
 [ Anteroom                                              Score: 10  Moves: 49 ]
 There are faint rustling noises from the darkness behind you.
 
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -364,11 +363,10 @@ You are at Witt's end.  Passages lead off in ALL directions.
 
 > e
 [ Anteroom                                              Score: 11  Moves: 63 ]
-You have crawled around in some little holes and found your way blocked by a recent cave-in.  You are now back in the main passage. Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
+You have crawled around in some little holes and found your way blocked by a recent cave-in.  You are now back in the main passage.
+Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
 
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -421,7 +419,9 @@ You are in a north/south canyon about 25 feet across.  The floor is covered by w
    You see a shinny mirror here.
 
 > attack dwarf
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife bounces harmlessly off your magic cloak. With what? Your bare hands?
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife bounces harmlessly off your magic cloak.
+With what? Your bare hands?
 
 Yes or no?  n
 [ Mirror canyon                                         Score: 16  Moves: 74 ]
@@ -502,9 +502,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 
 > w
 [ Giant room                                            Score: 35  Moves: 91 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -522,7 +520,8 @@ You are at one end of an immense north/south passage.
 
 > pour oil
 [ End of immense passage                                Score: 45  Moves: 94 ]
-There is a threatening little dwarf in the room with you! The oil has freed up the hinges so that the door will now move, although it requires some effort.
+There is a threatening little dwarf in the room with you!
+The oil has freed up the hinges so that the door will now move, although it requires some effort.
 
 > attack dwarf
 A sharp, nasty knife is thrown at you!
@@ -609,8 +608,7 @@ You pick up the golden chain.
 [ Entry to barren room                                 Score: 70  Moves: 111 ]
 You are being followed by a very large, tame bear.
 
-You are standing at the entrance to a large, barren room.  A sign posted above
-the entrance reads:
+You are standing at the entrance to a large, barren room.  A sign posted above the entrance reads:
        "Caution!  Bear in room!"
 
 > n
@@ -669,7 +667,8 @@ You are on the far side of the chasm.  A northeast path leads away from the chas
 
 > sw
 [ NE side of chasm                                     Score: 85  Moves: 121 ]
-You are being followed by a very large, tame bear. A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
+You are being followed by a very large, tame bear.
+A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
 
 > throw bear
 [ NE side of chasm                                     Score: 95  Moves: 122 ]
@@ -906,9 +905,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 
 > w
 [ Giant room                                           Score: 80  Moves: 163 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -1071,9 +1068,7 @@ You drop the rug.
 [ Debris room                                          Score: 60  Moves: 194 ]
 As you say the magic word, you are instantly transported to ...
 
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -1147,9 +1142,7 @@ You are in an awkward sloping east/west canyon.
 
 > e
 [ Debris room                                          Score: 75  Moves: 210 ]
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
 
 > xyzzy
@@ -1206,7 +1199,8 @@ Time passes...
 Time passes...
 
 > score
-Your score is 270 (out of 350 possible). You have visited 57 locations (out of 134 in the game)
+Your score is 270 (out of 350 possible).
+You have visited 57 locations (out of 134 in the game)
 
 > 
 <end of input>

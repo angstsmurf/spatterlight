@@ -1034,18 +1034,11 @@ FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
 
 The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
 
-   *     Default "look-and-feel" of Infocom adventure games with similar
-         screen layout and standard vocabulary and routines.
+*     Default "look-and-feel" of Infocom adventure games with similar screen layout and standard vocabulary and routines.
 
-   *     Large standard vocabulary with potential to define many more words
-         unique to a specific adventure.  Typical games can have a vocabulary
-         of 1000 words or more.
+*     Large standard vocabulary with potential to define many more words unique to a specific adventure.  Typical games can have a vocabulary of 1000 words or more.
 
-   *     Sophisticated parser that can understand (1) complex input commands
-         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
-         commands separated by AND or THEN or punctuation symbols, and (3)
-         commands addressed to characters within the game.  Here are a few
-         examples of commands AGT can handle with ease:
+*     Sophisticated parser that can understand (1) complex input commands including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound commands separated by AND or THEN or punctuation symbols, and (3) commands addressed to characters within the game.  Here are a few examples of commands AGT can handle with ease:
 
               GET THE FLASH LIGHT AND THEN SWITCH IT ON
               PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
@@ -1053,47 +1046,26 @@ The Master's Edition of AGT has a number of features that make it the most compr
               ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
               SULU, SET A COURSE FOR ALPHA 14
               SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
-              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
-                   THE BRASS KEY AND THEN LEAVE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH THE BRASS KEY AND THEN LEAVE
 
-   *     Function and cursor keys predefined to input frequently used commands
-         and move directions.  Function keys may also be redefined to input
-         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
-         TO BABY.
+*     Function and cursor keys predefined to input frequently used commands and move directions.  Function keys may also be redefined to input frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE TO BABY.
 
    *     An OOPS feature that allows you to edit/correct your input commands.
 
    *     SCRIPT and UNSCRIPT commands to echo game output to printer.
 
-   *     Optional graphic illustrations using PCX formatted pictures for
-         display on CGA, EGA or VGA screens.  The PCX format is the most
-         widely available of any picture format and is supported by most PAINT
-         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
-         available.
+*     Optional graphic illustrations using PCX formatted pictures for display on CGA, EGA or VGA screens.  The PCX format is the most widely available of any picture format and is supported by most PAINT and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is available.
 
-   *     Optional animation using FLI files (produced by Autodesk Animator,
-         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
-         animation packages) that can be displayed on VGA screens (only).  The
-         FLI format is the most widely used animation format.  Plus -- a great
-         deal of FLI animation "clip-art" is available.
+*     Optional animation using FLI files (produced by Autodesk Animator, Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other animation packages) that can be displayed on VGA screens (only).  The FLI format is the most widely used animation format.  Plus -- a great deal of FLI animation "clip-art" is available.
 
-   *     Optional music and sound effects that can be played in the
-         "background" during the game.  These sound effects can either use the
-         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
-         "sound card" (if one is available).
+*     Optional music and sound effects that can be played in the "background" during the game.  These sound effects can either use the PC's internal speaker or use an AdLib or SoundBlaster (or compatible) "sound card" (if one is available).
 
-   *     Optional user-definable "look-and-feel" interface including a
-         menu-driven player input option that displays feasible commands for
-         the player to pick from.
+*     Optional user-definable "look-and-feel" interface including a menu-driven player input option that displays feasible commands for the player to pick from.
 
-   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
-         pressed at the same time.
+*     Optional "pop-up" hints available when the <Alt> and <h> keys are pressed at the same time.
 
-   *     Optional fonts (EGA and VGA monitors only) that can be changed to
-         suit the needs of the game.  The Master's Edition comes with over
-         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
-         Font Editor is provided that allows you to create your own unique
-         fonts.
+*     Optional fonts (EGA and VGA monitors only) that can be changed to suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a Font Editor is provided that allows you to create your own unique fonts.
 
    *     Totally "backward" compatible with all previous versions of AGT.
 
@@ -1125,36 +1097,19 @@ The "Master's Edition" contains all the features and capabilities of the "Classi
 
 The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
 
-    *    HUMONGOUS CAVE (believed to be the largest text adventure game
-         available on any microcomputer).  Based on the "Colassal Cave"
-         adventure, but expanded to 1000 points, 300 locations, hundreds of
-         objects, elves and other creatures, treasures and puzzles.
+*    HUMONGOUS CAVE (believed to be the largest text adventure game available on any microcomputer).  Based on the "Colassal Cave" adventure, but expanded to 1000 points, 300 locations, hundreds of objects, elves and other creatures, treasures and puzzles.
 
-    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
-         a mystery in a traveling circus with all of the game's related font,
-         music, sound effects and pictures files.
+*    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about a mystery in a traveling circus with all of the game's related font, music, sound effects and pictures files.
 
-    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
-         play the famous detective and try to solve a total of 18 separate
-         cases.  This adventure illustrates the Master's Edition's vastly
-         improved capability to handle questions and answers -- making it a
-         great way to develop tutorials or other computer-aided instruction
-         applications or games.
+*    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you play the famous detective and try to solve a total of 18 separate cases.  This adventure illustrates the Master's Edition's vastly improved capability to handle questions and answers -- making it a great way to develop tutorials or other computer-aided instruction applications or games.
 
-    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
-         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
-         "Fantastic Voyage II: Destination Brain".
+*    BRAINSCAPE -- an adventure that takes place inside the brain similar to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and "Fantastic Voyage II: Destination Brain".
 
-    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
-         challenge the evils and mysteries of the Land of Squynch. Very clever!
+*    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you challenge the evils and mysteries of the Land of Squynch. Very clever!
 
-    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
-         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
-         revenge.
+*    PORK -- a parody of the Infocom ZORK series of adventures.  If you were frustrated by ZORK, play PORK and enjoy the sweet fruits of revenge.
 
-    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
-         Scott Adams converted to AGT.  See how a real master of the genre
-         does his magic!
+*    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by Scott Adams converted to AGT.  See how a real master of the genre does his magic!
 
 WHICH VERSION IS RIGHT FOR YOU?
 
@@ -1585,18 +1540,11 @@ FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
 
 The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
 
-   *     Default "look-and-feel" of Infocom adventure games with similar
-         screen layout and standard vocabulary and routines.
+*     Default "look-and-feel" of Infocom adventure games with similar screen layout and standard vocabulary and routines.
 
-   *     Large standard vocabulary with potential to define many more words
-         unique to a specific adventure.  Typical games can have a vocabulary
-         of 1000 words or more.
+*     Large standard vocabulary with potential to define many more words unique to a specific adventure.  Typical games can have a vocabulary of 1000 words or more.
 
-   *     Sophisticated parser that can understand (1) complex input commands
-         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
-         commands separated by AND or THEN or punctuation symbols, and (3)
-         commands addressed to characters within the game.  Here are a few
-         examples of commands AGT can handle with ease:
+*     Sophisticated parser that can understand (1) complex input commands including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound commands separated by AND or THEN or punctuation symbols, and (3) commands addressed to characters within the game.  Here are a few examples of commands AGT can handle with ease:
 
               GET THE FLASH LIGHT AND THEN SWITCH IT ON
               PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
@@ -1604,47 +1552,26 @@ The Master's Edition of AGT has a number of features that make it the most compr
               ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
               SULU, SET A COURSE FOR ALPHA 14
               SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
-              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
-                   THE BRASS KEY AND THEN LEAVE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH THE BRASS KEY AND THEN LEAVE
 
-   *     Function and cursor keys predefined to input frequently used commands
-         and move directions.  Function keys may also be redefined to input
-         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
-         TO BABY.
+*     Function and cursor keys predefined to input frequently used commands and move directions.  Function keys may also be redefined to input frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE TO BABY.
 
    *     An OOPS feature that allows you to edit/correct your input commands.
 
    *     SCRIPT and UNSCRIPT commands to echo game output to printer.
 
-   *     Optional graphic illustrations using PCX formatted pictures for
-         display on CGA, EGA or VGA screens.  The PCX format is the most
-         widely available of any picture format and is supported by most PAINT
-         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
-         available.
+*     Optional graphic illustrations using PCX formatted pictures for display on CGA, EGA or VGA screens.  The PCX format is the most widely available of any picture format and is supported by most PAINT and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is available.
 
-   *     Optional animation using FLI files (produced by Autodesk Animator,
-         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
-         animation packages) that can be displayed on VGA screens (only).  The
-         FLI format is the most widely used animation format.  Plus -- a great
-         deal of FLI animation "clip-art" is available.
+*     Optional animation using FLI files (produced by Autodesk Animator, Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other animation packages) that can be displayed on VGA screens (only).  The FLI format is the most widely used animation format.  Plus -- a great deal of FLI animation "clip-art" is available.
 
-   *     Optional music and sound effects that can be played in the
-         "background" during the game.  These sound effects can either use the
-         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
-         "sound card" (if one is available).
+*     Optional music and sound effects that can be played in the "background" during the game.  These sound effects can either use the PC's internal speaker or use an AdLib or SoundBlaster (or compatible) "sound card" (if one is available).
 
-   *     Optional user-definable "look-and-feel" interface including a
-         menu-driven player input option that displays feasible commands for
-         the player to pick from.
+*     Optional user-definable "look-and-feel" interface including a menu-driven player input option that displays feasible commands for the player to pick from.
 
-   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
-         pressed at the same time.
+*     Optional "pop-up" hints available when the <Alt> and <h> keys are pressed at the same time.
 
-   *     Optional fonts (EGA and VGA monitors only) that can be changed to
-         suit the needs of the game.  The Master's Edition comes with over
-         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
-         Font Editor is provided that allows you to create your own unique
-         fonts.
+*     Optional fonts (EGA and VGA monitors only) that can be changed to suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a Font Editor is provided that allows you to create your own unique fonts.
 
    *     Totally "backward" compatible with all previous versions of AGT.
 
@@ -1676,36 +1603,19 @@ The "Master's Edition" contains all the features and capabilities of the "Classi
 
 The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
 
-    *    HUMONGOUS CAVE (believed to be the largest text adventure game
-         available on any microcomputer).  Based on the "Colassal Cave"
-         adventure, but expanded to 1000 points, 300 locations, hundreds of
-         objects, elves and other creatures, treasures and puzzles.
+*    HUMONGOUS CAVE (believed to be the largest text adventure game available on any microcomputer).  Based on the "Colassal Cave" adventure, but expanded to 1000 points, 300 locations, hundreds of objects, elves and other creatures, treasures and puzzles.
 
-    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
-         a mystery in a traveling circus with all of the game's related font,
-         music, sound effects and pictures files.
+*    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about a mystery in a traveling circus with all of the game's related font, music, sound effects and pictures files.
 
-    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
-         play the famous detective and try to solve a total of 18 separate
-         cases.  This adventure illustrates the Master's Edition's vastly
-         improved capability to handle questions and answers -- making it a
-         great way to develop tutorials or other computer-aided instruction
-         applications or games.
+*    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you play the famous detective and try to solve a total of 18 separate cases.  This adventure illustrates the Master's Edition's vastly improved capability to handle questions and answers -- making it a great way to develop tutorials or other computer-aided instruction applications or games.
 
-    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
-         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
-         "Fantastic Voyage II: Destination Brain".
+*    BRAINSCAPE -- an adventure that takes place inside the brain similar to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and "Fantastic Voyage II: Destination Brain".
 
-    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
-         challenge the evils and mysteries of the Land of Squynch. Very clever!
+*    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you challenge the evils and mysteries of the Land of Squynch. Very clever!
 
-    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
-         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
-         revenge.
+*    PORK -- a parody of the Infocom ZORK series of adventures.  If you were frustrated by ZORK, play PORK and enjoy the sweet fruits of revenge.
 
-    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
-         Scott Adams converted to AGT.  See how a real master of the genre
-         does his magic!
+*    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by Scott Adams converted to AGT.  See how a real master of the genre does his magic!
 
 WHICH VERSION IS RIGHT FOR YOU?
 
@@ -1801,13 +1711,12 @@ Enter the number of the case you wish to solve (1 to 18)
 
         The Case of the Dead Letter Murders             by Michael W. Bayley
 
-Early this morning you were awaken by a pounding at the door. Mrs Hudson had been sorry that should could not stop the gentleman from coming up to your rooms and rousing you so early.
+        Early this morning you were awaken by a pounding at the door.
+        Mrs Hudson had been sorry that should could not stop the gentleman from coming up to your rooms and rousing you so early.
 
 As you let Mr. Antoine Gaubert into your rooms you were joined by a sleepy eyed Dr. Watson.  As you drank your morning tea, Mr. Gaubert had shown you the following note:
 
-          AVYWEORTUQSAGKRLOEAZSCEENENILTYWECANTICKEETMDFBTMSOIODINIRAE
-          REFRYOUTRANYANOVIUMORPOPPDAPORLITECIAUNESSTHEBANDIDIOITHNARG
-          TOMMIEOUTHROUGPARRISITESFROMIN
+AVYWEORTUQSAGKRLOEAZSCEENENILTYWECANTICKEETMDFBTMSOIODINIRAE REFRYOUTRANYANOVIUMORPOPPDAPORLITECIAUNESSTHEBANDIDIOITHNARG TOMMIEOUTHROUGPARRISITESFROMIN
 
 Watson had been a little confused as to why the gentleman was making such a fuss over a garbled note.  You recounted to him that the identical note had been found on the bodies of 8 other gentlemen who had been found murdered in the last 3 weeks.
 
@@ -2144,18 +2053,11 @@ FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
 
 The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
 
-   *     Default "look-and-feel" of Infocom adventure games with similar
-         screen layout and standard vocabulary and routines.
+*     Default "look-and-feel" of Infocom adventure games with similar screen layout and standard vocabulary and routines.
 
-   *     Large standard vocabulary with potential to define many more words
-         unique to a specific adventure.  Typical games can have a vocabulary
-         of 1000 words or more.
+*     Large standard vocabulary with potential to define many more words unique to a specific adventure.  Typical games can have a vocabulary of 1000 words or more.
 
-   *     Sophisticated parser that can understand (1) complex input commands
-         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
-         commands separated by AND or THEN or punctuation symbols, and (3)
-         commands addressed to characters within the game.  Here are a few
-         examples of commands AGT can handle with ease:
+*     Sophisticated parser that can understand (1) complex input commands including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound commands separated by AND or THEN or punctuation symbols, and (3) commands addressed to characters within the game.  Here are a few examples of commands AGT can handle with ease:
 
               GET THE FLASH LIGHT AND THEN SWITCH IT ON
               PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
@@ -2163,47 +2065,26 @@ The Master's Edition of AGT has a number of features that make it the most compr
               ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
               SULU, SET A COURSE FOR ALPHA 14
               SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
-              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
-                   THE BRASS KEY AND THEN LEAVE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH THE BRASS KEY AND THEN LEAVE
 
-   *     Function and cursor keys predefined to input frequently used commands
-         and move directions.  Function keys may also be redefined to input
-         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
-         TO BABY.
+*     Function and cursor keys predefined to input frequently used commands and move directions.  Function keys may also be redefined to input frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE TO BABY.
 
    *     An OOPS feature that allows you to edit/correct your input commands.
 
    *     SCRIPT and UNSCRIPT commands to echo game output to printer.
 
-   *     Optional graphic illustrations using PCX formatted pictures for
-         display on CGA, EGA or VGA screens.  The PCX format is the most
-         widely available of any picture format and is supported by most PAINT
-         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
-         available.
+*     Optional graphic illustrations using PCX formatted pictures for display on CGA, EGA or VGA screens.  The PCX format is the most widely available of any picture format and is supported by most PAINT and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is available.
 
-   *     Optional animation using FLI files (produced by Autodesk Animator,
-         Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other
-         animation packages) that can be displayed on VGA screens (only).  The
-         FLI format is the most widely used animation format.  Plus -- a great
-         deal of FLI animation "clip-art" is available.
+*     Optional animation using FLI files (produced by Autodesk Animator, Animator Pro, 3D-Studio, PC-Animate, StrataVision 3D and other animation packages) that can be displayed on VGA screens (only).  The FLI format is the most widely used animation format.  Plus -- a great deal of FLI animation "clip-art" is available.
 
-   *     Optional music and sound effects that can be played in the
-         "background" during the game.  These sound effects can either use the
-         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
-         "sound card" (if one is available).
+*     Optional music and sound effects that can be played in the "background" during the game.  These sound effects can either use the PC's internal speaker or use an AdLib or SoundBlaster (or compatible) "sound card" (if one is available).
 
-   *     Optional user-definable "look-and-feel" interface including a
-         menu-driven player input option that displays feasible commands for
-         the player to pick from.
+*     Optional user-definable "look-and-feel" interface including a menu-driven player input option that displays feasible commands for the player to pick from.
 
-   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
-         pressed at the same time.
+*     Optional "pop-up" hints available when the <Alt> and <h> keys are pressed at the same time.
 
-   *     Optional fonts (EGA and VGA monitors only) that can be changed to
-         suit the needs of the game.  The Master's Edition comes with over
-         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
-         Font Editor is provided that allows you to create your own unique
-         fonts.
+*     Optional fonts (EGA and VGA monitors only) that can be changed to suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a Font Editor is provided that allows you to create your own unique fonts.
 
    *     Totally "backward" compatible with all previous versions of AGT.
 
@@ -2235,36 +2116,19 @@ The "Master's Edition" contains all the features and capabilities of the "Classi
 
 The Master's Edition is available from Softworks for only $50.  This price includes the cost of six ZIPped disks with over 5 megabytes of goodies including complete documentation on disk, a bunch of game creation utilities, several brand new sample games including the complete AGT source code to:
 
-    *    HUMONGOUS CAVE (believed to be the largest text adventure game
-         available on any microcomputer).  Based on the "Colassal Cave"
-         adventure, but expanded to 1000 points, 300 locations, hundreds of
-         objects, elves and other creatures, treasures and puzzles.
+*    HUMONGOUS CAVE (believed to be the largest text adventure game available on any microcomputer).  Based on the "Colassal Cave" adventure, but expanded to 1000 points, 300 locations, hundreds of objects, elves and other creatures, treasures and puzzles.
 
-    *    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about
-         a mystery in a traveling circus with all of the game's related font,
-         music, sound effects and pictures files.
+*    HURRY! HURRY! HURRY! -- an illustrated, musical text adventure about a mystery in a traveling circus with all of the game's related font, music, sound effects and pictures files.
 
-    *    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you
-         play the famous detective and try to solve a total of 18 separate
-         cases.  This adventure illustrates the Master's Edition's vastly
-         improved capability to handle questions and answers -- making it a
-         great way to develop tutorials or other computer-aided instruction
-         applications or games.
+*    SHERLOCK HOLMES -- a very unusual, menu-driven adventure where you play the famous detective and try to solve a total of 18 separate cases.  This adventure illustrates the Master's Edition's vastly improved capability to handle questions and answers -- making it a great way to develop tutorials or other computer-aided instruction applications or games.
 
-    *    BRAINSCAPE -- an adventure that takes place inside the brain similar
-         to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and
-         "Fantastic Voyage II: Destination Brain".
+*    BRAINSCAPE -- an adventure that takes place inside the brain similar to the novels (and movie) by Isaac Asimov "Fantastic Voyage" and "Fantastic Voyage II: Destination Brain".
 
-    *    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you
-         challenge the evils and mysteries of the Land of Squynch. Very clever!
+*    SQUYNCH -- a classic adventure in-the-style-of-Infocom in which you challenge the evils and mysteries of the Land of Squynch. Very clever!
 
-    *    PORK -- a parody of the Infocom ZORK series of adventures.  If
-         you were frustrated by ZORK, play PORK and enjoy the sweet fruits of
-         revenge.
+*    PORK -- a parody of the Infocom ZORK series of adventures.  If you were frustrated by ZORK, play PORK and enjoy the sweet fruits of revenge.
 
-    *    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by
-         Scott Adams converted to AGT.  See how a real master of the genre
-         does his magic!
+*    ADVENTURELAND and PIRATE'S ADVENTURE -- two true classic games by Scott Adams converted to AGT.  See how a real master of the genre does his magic!
 
 WHICH VERSION IS RIGHT FOR YOU?
 

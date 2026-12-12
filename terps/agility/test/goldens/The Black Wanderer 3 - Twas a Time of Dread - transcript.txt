@@ -43,7 +43,8 @@ Send to The Adventure Workshop
         Lancashire
         England
 
-'Twas a time of dread! The land, once so fair, now ravaged by the greatest pestilence since the time of The Black Wanderer and The Unborn One. Three thousand years have passed, years in which the once beautiful land has been all but destroyed.
+'Twas a time of dread! The land, once so fair, now ravaged by the greatest pestilence since the time of The Black Wanderer and The Unborn One.
+Three thousand years have passed, years in which the once beautiful land has been all but destroyed.
 
 For three thousand years nothing has been heard of The Mysterious Stranger but now on a dark, wet and windy night he returns. To you, a descendent of the 'Singer of the Song'. You, a mere child, still flush with the vigour of youth. To you he comes. You who have done nothing remotely heroic in all of your seventeen years.
 
@@ -51,9 +52,7 @@ The Stranger tells you that when the Black Wanderer sowed the seed of The Unborn
 
 The Mysterious Stranger tells you that although the Silent Song has been lost, it too has mutated. It has mutated within YOU.... into something more than what it was. But he cannot tell you what. That is for you and you alone to discover. He leads you to the giant bird Sebac, who is to carry you over the Eagleshorn to the realm of Legion and there he bids you farewell. You must now set out upon the giant bird in the direction of Legion and there do what you will to stop the evil spreading to the west.......
 
-And so, Sebac sets you down upon the Plain of the Uninvited and with a
-last, lingering glance in your direction, soars into the blue sky and vanishes
-over the golden horizon...........
+And so, Sebac sets you down upon the Plain of the Uninvited and with a last, lingering glance in your direction, soars into the blue sky and vanishes over the golden horizon...........
 
 [Press any key...]
 
@@ -293,13 +292,9 @@ You wait for an interminable time but nothing happens!
 
                           STARTING WITH PART OF A BED....
 
-You tarried for too long.... something tugs at your legs and you feel yourself
-being pulled beneath the surface......
+You tarried for too long.... something tugs at your legs and you feel yourself being pulled beneath the surface......
 Strangely, you still live........
-The Mysterious Stranger appears before you, his long hair flowing in the
-water. 'How foolish but how brave,' he cries. 'I resurrect thee to do my
-bidding. Go now, the Souls shall not trouble thee!' He carries you safely
-to shore.
+The Mysterious Stranger appears before you, his long hair flowing in the water. 'How foolish but how brave,' he cries. 'I resurrect thee to do my bidding. Go now, the Souls shall not trouble thee!' He carries you safely to shore.
 
 [Press any key...]
 
@@ -413,14 +408,16 @@ You stand on the edge of the Rabid Wastes, a desolate seashore that looks out ov
 
 > blow horn
 [ THE RABID WASTES                                      Score: 43  Moves: 70 ]
-In the distance a braying of hounds can be heard. As you blow the horn, a distant cry is heard out to sea but your attention is now drawn to a pack of rabid dogs that surround you, their mighty jaws slavering for your blood!
+In the distance a braying of hounds can be heard.
+As you blow the horn, a distant cry is heard out to sea but your attention is now drawn to a pack of rabid dogs that surround you, their mighty jaws slavering for your blood!
 
 You stand on the edge of the Rabid Wastes, a desolate seashore that looks out over the sea towards a small island that lies many miles out in the damp mist. The waves pound mercilessly onto the ravaged shore, sending a stinging salt spray into your tired and weary eyes. A track leads off northward.
    The Rabid Dogs growl menacingly before you.
 
 > throw meat
 [ THE RABID WASTES                                      Score: 45  Moves: 71 ]
-As you throw the meat, the dogs tear after it and begin to consume it ravenously. The poison acts quickly..... they are all soon dead!
+As you throw the meat, the dogs tear after it and begin to consume it ravenously.
+The poison acts quickly..... they are all soon dead!
 
 > z
 [z -> wait]
@@ -597,7 +594,8 @@ You wait for an interminable time but nothing happens!
 
                         ENDING REMEMBERED, BUT DEAD....
 
-The heat becomes less intense and the fire appears to burn itself out in no time at all. You wait for an interminable time but nothing happens!
+The heat becomes less intense and the fire appears to burn itself out in no time at all.
+You wait for an interminable time but nothing happens!
 
 > z
 [z -> wait]
@@ -836,8 +834,7 @@ Perhaps your greatest mistake ever, adventurer! You seem to have tumbled headlon
 
                         ENDING REMEMBERED, BUT DEAD....
 
-Well done - this seems to be the bottom of the wishing well and your wish
-is granted - the shaft vanishes and you are thrown forward.........
+Well done - this seems to be the bottom of the wishing well and your wish is granted - the shaft vanishes and you are thrown forward.........
 
 [Press any key...]
 
@@ -887,9 +884,7 @@ As you utter the sacred mutated word, so the power of the Silent Song returns an
 
 You have saved the land and as though he had been waiting, the Mysterious Stranger appears once more before you.
 
-'Well done!' he cries. 'Now all is safe. But the time has come for thee and I
-and the magic of the Song to fade from the land. We will be needed no
-more and so we must pass. Be not afraid. I am with you, always.........
+'Well done!' he cries. 'Now all is safe. But the time has come for thee and I and the magic of the Song to fade from the land. We will be needed no more and so we must pass. Be not afraid. I am with you, always.........
 
 Come......
     ............. it is time ...........
@@ -904,6 +899,7 @@ Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrecti
 ?  n
 As you wish...
 
-Your score is 100 (out of 100 possible). You have visited 51 locations (out of 54 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 51 locations (out of 54 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

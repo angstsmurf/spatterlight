@@ -23,11 +23,7 @@ This game is being executed by:
 Choose <A>GiliTy Information or <other> to start the game
 
                                      *
-You have fallen asleep at your computer. You are dreaming of winning the
-California Lottery and visions of thousands of dollars dance through your
-head. All for a $1.00 investment .... But you are NOT a winner! No, You
-have blown the rent money AND the grocery money for a month and have only
-come up with 1 $5.00 winner .    Suddenly the computer clicks to life ..
+You have fallen asleep at your computer. You are dreaming of winning the California Lottery and visions of thousands of dollars dance through your head. All for a $1.00 investment .... But you are NOT a winner! No, You have blown the rent money AND the grocery money for a month and have only come up with 1 $5.00 winner .    Suddenly the computer clicks to life ..
           The screen brightens ......
              The beeper beeps once ....
                 ... and the following is displayed .....
@@ -205,7 +201,8 @@ You are in the 4th floor elevator lobby. East and west are Elevators and South i
 
 > s
 [ Ev's Office                                           Score: 68  Moves: 36 ]
-You are in Ev's Office. Ev says, "Hi there, Can I help you?" You say something muffled under your breath. Ev says," Well just make yourself at home", and goes back to work on his computer.
+You are in Ev's Office. Ev says, "Hi there, Can I help you?"
+You say something muffled under your breath. Ev says," Well just make yourself at home", and goes back to work on his computer.
      There are computer disks here
 
 > get disks
@@ -288,4 +285,5 @@ You have reached the payoff room. A large bundle of money is here for you
 [q -> quit]
 
 Are you sure you want to quit?  y
-Your score is 109 (out of 115 possible). You have visited 29 locations (out of 47 in the game)
+Your score is 109 (out of 115 possible).
+You have visited 29 locations (out of 47 in the game)

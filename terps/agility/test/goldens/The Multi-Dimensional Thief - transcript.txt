@@ -248,7 +248,9 @@ Greenery abounds; so much so that if it weren't for the roof you could be forgiv
 
 > take all
 [ Waterfall Room                                        Score: 12  Moves: 39 ]
-portable hole: the hole is special. If you want it, you'll have to ask for it. ruby slippers: taken. green cloak: taken. wooden pail: taken.
+portable hole: the hole is special. If you want it, you'll have to ask for it. ruby slippers: taken.
+green cloak: taken.
+wooden pail: taken.
 
 > fill pail with water
 [ Waterfall Room                                        Score: 15  Moves: 40 ]
@@ -523,8 +525,7 @@ This is another part of the Yellow Brick Road. The sparkling green city on the h
 > follow
 [ The Yellow Brick Road                                  Score: 3  Moves: 89 ]
 Just as you're leaving, the Scarecrow jumps down from his pole and shouts,
- "Hey, wait a minute! Aren't you supposed to take me to the Emerald City to
-get some brains? Isn't that how it goes? Hey, wait up!" He runs after you.
+ "Hey, wait a minute! Aren't you supposed to take me to the Emerald City to get some brains? Isn't that how it goes? Hey, wait up!" He runs after you.
 
 The Yellow Brick Road
 Here, the road passes through the woods. It's cool and shady, with a pleasant fragrance in the air. The path is forced to twist in and out, yet it remains smooth and unbroken. Through occasional gaps in the trees you can see the shining, emerald-coloured city, closer and more beautiful than ever. Standing completely immobile amongst the trees is a slightly corroded man made entirely out of tin. He's carrying a large axe, and there's a can of oil at his feet.
@@ -533,9 +534,7 @@ Here, the road passes through the woods. It's cool and shady, with a pleasant fr
 > follow
 [ The Yellow Brick Road                                  Score: 3  Moves: 90 ]
 As you walk away, the Tinman suddenly starts to move.
- "Ha ha!" he says. "I was only fooling! I'm going with you to the Emerald City,
-to ask for a heart." He picks up his oil can and follows you through the trees.
-Great. Another loony tune added to your entourage.
+ "Ha ha!" he says. "I was only fooling! I'm going with you to the Emerald City, to ask for a heart." He picks up his oil can and follows you through the trees. Great. Another loony tune added to your entourage.
 
 The Yellow Brick
 On this stretch of the Yellow Brick Road, the view is filled by the Emerald City. It glints and sparkles in the sunlight, casting a beautiful soft green light out across the countryside. Marring an otherwise perfect scene is a grey stone castle far off to the west, shrouded in despair. Just looking at it gives you the screaming heebie-jeebies. Oh, there's also a rather large lion, with a lovely pink ribbon tied carefully in its mane, cowering wholeheartedly a short distance away.
@@ -544,7 +543,8 @@ On this stretch of the Yellow Brick Road, the view is filled by the Emerald City
 
 > follow
 [ The Wicked Witch's Castle                              Score: 3  Moves: 91 ]
-As you walk off, the Cowardly Lion stumbles meekly after you, mumbling something about wanting some courage, but always being too scared to do anything about it. Just as the four of you set out toward the Emerald City, a dark shadow sweeps across the sun. A swarm of winged monkeys swoops from the sky, lifting you and your companions. You consider struggling, but it would defeat the purpose if you actually managed to escape while you were still 200 feet above the ground. Soon you are heading toward the bleak castle you saw to the west. When you finally arrive, after hours in the air, your companions are flown into the castle through a lower window, while you are taken less-than-gently to the top of the castle's tower, to be horribly tortured by the Wicked Witch of the West, I expect.
+As you walk off, the Cowardly Lion stumbles meekly after you, mumbling something about wanting some courage, but always being too scared to do anything about it.
+Just as the four of you set out toward the Emerald City, a dark shadow sweeps across the sun. A swarm of winged monkeys swoops from the sky, lifting you and your companions. You consider struggling, but it would defeat the purpose if you actually managed to escape while you were still 200 feet above the ground. Soon you are heading toward the bleak castle you saw to the west. When you finally arrive, after hours in the air, your companions are flown into the castle through a lower window, while you are taken less-than-gently to the top of the castle's tower, to be horribly tortured by the Wicked Witch of the West, I expect.
 
 You are thrust through the only window of the tower. The monkey who carried you all this way gives you a wink and flaps off.
 
@@ -598,13 +598,8 @@ Time passes.
 
 > wait
 [ Plain Room                                            Score: 6  Moves: 103 ]
-The Wicked Witch yawns loudly at this point, displaying teeth that would give
-the most hardened dentist nightmares.
- "I'm beginning to tire of this," she says in a bored voice. "Adventurers are
-no fun these days. No imagination at all. Get out of here." She waves her hands
-in the air, tracing complex patterns, and the castle starts to fade around you.
-It is replaced by another room which becomes increasingly solid until the
-Witch's depressing home is gone altogether.
+The Wicked Witch yawns loudly at this point, displaying teeth that would give the most hardened dentist nightmares.
+ "I'm beginning to tire of this," she says in a bored voice. "Adventurers are no fun these days. No imagination at all. Get out of here." She waves her hands in the air, tracing complex patterns, and the castle starts to fade around you. It is replaced by another room which becomes increasingly solid until the Witch's depressing home is gone altogether.
 
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
@@ -731,16 +726,8 @@ Taken.
 
 > follow
 [ The Wicked Witch's Castle                            Score: 24  Moves: 124 ]
-As you begin the walk into the centre of the city, you hear the flapping of
-leathery wings from behind you. You turn in time to see the swarm of winged
-monkeys start their dive toward you. They all appear quite weary. One of them
-picks you up, and once again you are flying off to the Wicked Witch's Castle.
- "Sorry we're... puff... late," says the monkey carrying you. "Ethel (that's
-the Wicked Witch to you) has had us flying errands from one end... puff... of
-the country to the other. Get this from here...puff...  take that there.
-Nothing but work, work, work!" Several of the other monkeys nod in agreement.
-Eventually you arrive at the castle, where you are taken to the top of the
-tower, as before, and dropped in the window.
+As you begin the walk into the centre of the city, you hear the flapping of leathery wings from behind you. You turn in time to see the swarm of winged monkeys start their dive toward you. They all appear quite weary. One of them picks you up, and once again you are flying off to the Wicked Witch's Castle.
+ "Sorry we're... puff... late," says the monkey carrying you. "Ethel (that's the Wicked Witch to you) has had us flying errands from one end... puff... of the country to the other. Get this from here...puff...  take that there. Nothing but work, work, work!" Several of the other monkeys nod in agreement. Eventually you arrive at the castle, where you are taken to the top of the tower, as before, and dropped in the window.
 
 The Wicked Witch's Castle
 This is the summer residence of the Wicked Witch of the West. You're here. It's a nasty place. Need I say more? There don't seem to be any doors leading out of this room; in fact the only opening at all is the narrow window through which you were so unceremoniously deposited, and it's about twelve storeys up. The room is cluttered with all the miscellaneous arcana that you'd usually associate with evil practitioners of magic from the western quarter of non-existent, storybook lands.
@@ -749,10 +736,7 @@ This is the summer residence of the Wicked Witch of the West. You're here. It's 
 > throw water on witch
 [ The Wicked Witch's Castle                            Score: 21  Moves: 125 ]
 You throw the bucket of water over the Witch, and she screams out in pain.
- "Oh, no, you've seen the movie! Noooo! Help me. I'm melting. I'm melting.
-Aah! Oh you wicked person! I'm mlmmmfmmmg. mmmmm mlll...." The Wicked Witch of
-the West dissolves almost completely away, leaving behind only a brown puddle
-on the floor, and some very ugly clothes.
+ "Oh, no, you've seen the movie! Noooo! Help me. I'm melting. I'm melting. Aah! Oh you wicked person! I'm mlmmmfmmmg. mmmmm mlll...." The Wicked Witch of the West dissolves almost completely away, leaving behind only a brown puddle on the floor, and some very ugly clothes.
 
 It was a good thing you killed the Witch when you did. She was getting set to turn you into something horrid, just as you drenched her. You were very lucky.
 
@@ -834,7 +818,8 @@ I hope you have your account number handy (0 cancels).
 
 Enter a number: 55748761
 [ Statue Room                                           Score: 3  Moves: 140 ]
-There is a puff of blue smoke, and the object appears in the room. A message in large, glowing red letters slowly forms in the air above it:
+There is a puff of blue smoke, and the object appears in the room.
+A message in large, glowing red letters slowly forms in the air above it:
 
                         "THANK YOU FOR SHOPPING WITH US"
                               Gooseberry Brothers
@@ -915,7 +900,8 @@ This is a flat place with no trees and only a few rocks, which is probably about
 
 > open h sibbur
 [ A Clearing In Hell                                   Score: 33  Moves: 154 ]
-The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see what you've found. Inside, you see the following:
+The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see what you've found.
+Inside, you see the following:
    There is a golden amulet lying here.
    There is a pair of beautiful ruby slippers here.
    There is a lightsabre here.
@@ -992,7 +978,8 @@ This is a roughly box-shaped space, carved out the rock. It is totally sealed of
 
 > take all
 [ Sealed Room                                           Score: 9  Moves: 166 ]
-white sphere: you can't. It's attached to the roof by a tough string. (off) lightsabre: taken. small pot: taken.
+white sphere: you can't. It's attached to the roof by a tough string. (off) lightsabre: taken.
+small pot: taken.
 
 > (on)
 [ Sealed Room                                           Score: 9  Moves: 167 ]
@@ -1050,7 +1037,17 @@ This, as it's title would tend to suggest, is a plain room. There's nothing more
 > take all
 [ Plain Room                                           Score: 39  Moves: 175 ]
 golden amulet: taken.
-ruby slippers: taken. (on) lightsabre: taken. white sphere: taken. green cloak: taken. large ruby: taken. small coin: taken. large emerald: taken. small pot: taken. large sapphire: taken. You're carrying too much to take the $adjective noun$. opal ring: taken. You're carrying too much to take the $adjective noun$.
+ruby slippers: taken.
+(on) lightsabre: taken.
+white sphere: taken.
+green cloak: taken.
+large ruby: taken.
+small coin: taken.
+large emerald: taken.
+small pot: taken.
+large sapphire: taken.
+You're carrying too much to take the $adjective noun$. opal ring: taken.
+You're carrying too much to take the $adjective noun$.
 
 > north
 [ Small Room                                           Score: 39  Moves: 176 ]
@@ -1541,7 +1538,8 @@ The End-Of-The-Game Room
 Well, that's it. You've just beaten the game. Congratulations. There's not really that much left to do now so you might as well turn everything off and go read a book or something. If you really wanted to, I guess you could find all the different ways to die. (There's 13 of them, you know.)
 
 Oh, as for the story:
-You pass the test and are accepted by the Multi-Dimensional Thieves' Guild. A long and prosperous career as a professional thief follows, spanning a multitude of continuums, until one day you are arrested for stealing candy from a baby (shame!) and jailed for life. (Which just goes to show that crime doesn't pay. How's that for an original moral, huh?)
+You pass the test and are accepted by the Multi-Dimensional Thieves' Guild.
+A long and prosperous career as a professional thief follows, spanning a multitude of continuums, until one day you are arrested for stealing candy from a baby (shame!) and jailed for life. (Which just goes to show that crime doesn't pay. How's that for an original moral, huh?)
 
 Your ranking is Multi-Dimensional Thief.
 

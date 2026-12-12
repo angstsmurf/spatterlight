@@ -458,15 +458,18 @@ You pick up the green stone.
 
 > throw freeze at spider
 [ Inside the cave                                       Score: 55  Moves: 67 ]
-As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 42 damage points, its remaining total is 58.
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider.
+The spider received 42 damage points, its remaining total is 58.
 
 > throw freeze at spider
 [ Inside the cave                                       Score: 41  Moves: 68 ]
-As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 33 damage points, its remaining total is 25.
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider.
+The spider received 33 damage points, its remaining total is 25.
 
 > throw freeze at spider
 [ Inside the cave                                       Score: 27  Moves: 69 ]
-As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 41 damage points, its remaining total is -16.
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider.
+The spider received 41 damage points, its remaining total is -16.
 
 The freeze spell struck the weakened spider with dire consequences.  It is frozen solid and slowly cracks apart.  As you watch each piece slowly melts and is absorbed into the ground.
 
@@ -699,16 +702,12 @@ covers.
 [ In the tent                                           Score: 35  Moves: 99 ]
 The final page of the book is more recent then the others, and the printing rather then being engraved into the page, has been scratched on some of which was done so quickly as to be illegible.
 
-     No time for a full text, must hurry before the .... find me
-  dangers are everywhere, be ever vigilant, give trust carefully,
-  if help is needed you can depend upon  .........
+No time for a full text, must hurry before the .... find me dangers are everywhere, be ever vigilant, give trust carefully, if help is needed you can depend upon  .........
 
 I have produced a compass that should show the safest path through the rest of the labyrinth, if my enemies have not perverted it.  To be doubly sure, I laid a magic path outside the walls - the compass readings will be true there even if the compass was tampered with by the ..... or even the ....
 
-     Be careful of traps and counterfeits ......  mirror images ...
-  there is a safe gate to the next level located ...... ...
-  I have marked it with the sign for Forerunner - hopefully
-  the ..... will not remove the markings or .........
+Be careful of traps and counterfeits ......  mirror images ... there is a safe gate to the next level located ...... ...
+  I have marked it with the sign for Forerunner - hopefully the ..... will not remove the markings or .........
   ....... ............ ... ... ........... ..... ...
 
 The remainder of the text cannot be made out.
@@ -1349,7 +1348,8 @@ Passing through this gate was the most painful of all, but still sweet in victor
 
 ***** You have won! *****
 
-Your score is 120 (out of 120 possible). You have visited 98 locations (out of 172 in the game)
+Your score is 120 (out of 120 possible).
+You have visited 98 locations (out of 172 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

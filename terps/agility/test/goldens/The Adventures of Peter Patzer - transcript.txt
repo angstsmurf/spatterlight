@@ -42,7 +42,8 @@ You are Peter Patzer, on a quest, seeking chess mastery. Patzer you are, in name
 
 Martindale is a medium-size city, somewhere in the middle of the United States. Like most cities, it has good and bad neighborhoods, and a business district. You live in one of the suburbs, Naughton.
 
-Driving downtown is always an interesting experience. Being a patzer, you previously only visited the club a couple of times a month. Now that you are on your quest, you will simply have to visit more often. The chess club has about sixty regular members, and fifty-eight of those members are stronger chess players than you. The reason for that is that someone died recently. Out of respect, he is still considered to be a regular member.
+Driving downtown is always an interesting experience. Being a patzer, you previously only visited the club a couple of times a month. Now that you are on your quest, you will simply have to visit more often. The chess club has about sixty regular members, and fifty-eight of those members are stronger chess players than you. The reason for that is that someone died recently.
+Out of respect, he is still considered to be a regular member.
 
 You loathe having to visit the seedy side of town, but you know that it is the only way to get the knowledge that you need. Your mind wanders as you pull up to the parking lot, turn off the ignition, turn on your car alarm, exit the vehicle, make sure the doors are locked, and make your way to the club. Armed with a ten-dollar bill and your trusty knapsack, you are ready for adventure...
 
@@ -82,7 +83,8 @@ This is the main playing hall. It smells like stale cigar smoke in here. The wal
 [ The Back Yard Outside                                            Score: 45 ]
 
 The Back Yard Outside
-The back yard outside of the chess club is nothing special. There are some old car parts strewn about and also a place where winos probably gather. There is a strange calm today, with leaves scattering to and fro on the ground...To the North, you can see some train tracks. Beyond the train tracks, you can just make out the train station in the distance. An eerie feeling comes over you, complete with goose bumps, as you discover...
+The back yard outside of the chess club is nothing special. There are some old car parts strewn about and also a place where winos probably gather.
+There is a strange calm today, with leaves scattering to and fro on the ground...To the North, you can see some train tracks. Beyond the train tracks, you can just make out the train station in the distance. An eerie feeling comes over you, complete with goose bumps, as you discover...
 
    The hovering ghost of Alekhine is by your side.
    The janitor Johnnie is busy cleaning up a mess here.
@@ -320,8 +322,7 @@ There is a plain table next to the soft chair which has a functioning computer o
 [ The Endgame Room                                                Score: 215 ]
 "Well, if you are going to play it - just remember not to play blitz!" the helpful Ghost of Alekhine advises.
 
-You sit down and set the program for the lowest strength (1200 or so), and begin a game with a time control for 90 minutes for each side. You are playing
-NARDOZ!
+You sit down and set the program for the lowest strength (1200 or so), and begin a game with a time control for 90 minutes for each side. You are playing NARDOZ!
 
 Surprisingly, your pieces seem to find the right squares instinctively. It isn't like before - you are actually enjoying this game, thriving on the challenges. You sit on your hands, when it is your turn to move, remembering the advice of an old friend. You are taking your time, and making some decent moves, for a patzer...
 

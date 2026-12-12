@@ -21,15 +21,7 @@ Choose <A>GiliTy Information or <other> to start the game
 
 You are standing at the entrance to an nondescript tract house in suburban Mosquito Heights, New Jersey.  Heaven knows why you're here or what lies in store.  Perhaps a simple adventure game is all that it takes to satisfy your feeble mind.  Besides, you already rotated your sock drawer.  This could to be better than watching yet another re-run of "Cucumbers From Hell", even if it is X-Rated.
 
-    You sort of know why you're here.  Along with your part-time jobs as a
- mechanic at a local candy factory (tightening nuts on the peanut brittle) and
- a test pilot for model airplanes; you are struggling to develop your own
- private detective agency.  A call from the lady of this house provided your
- first job in this field.  It seems that you have a missing persons case.  The
- woman was distraught over her husband's disappearance a day and a half ago.
- Your job, should you choose to take it, is to locate the missing Mr. O.  This
- should be easy and a real opportunity to prove your skills as a sleuth.
- Success here should assure a string of new clients as your fame spreads.
+You sort of know why you're here.  Along with your part-time jobs as a mechanic at a local candy factory (tightening nuts on the peanut brittle) and a test pilot for model airplanes; you are struggling to develop your own private detective agency.  A call from the lady of this house provided your first job in this field.  It seems that you have a missing persons case.  The woman was distraught over her husband's disappearance a day and a half ago. Your job, should you choose to take it, is to locate the missing Mr. O.  This should be easy and a real opportunity to prove your skills as a sleuth. Success here should assure a string of new clients as your fame spreads.
              This tape will self destruct in five minutes.
 
 [Press any key...]
@@ -125,7 +117,8 @@ You pick up the field glasses.
 
 > put cottonballs in mouth
 [ Lower Hallway                                         Score: 30  Moves: 16 ]
-You'd like to PUT the COTTONBALLS IN the MOUTH? Tell you what we'll do.  The girl puts up a struggle, but you stuff the cottonballs in her mouth. It's quiet at last! SallieAnn is so upset that she kicks you out of the room and locks the doors, mumbling "..and STAY OUT!"
+       You'd like to PUT the COTTONBALLS IN the MOUTH?
+Tell you what we'll do.  The girl puts up a struggle, but you stuff the cottonballs in her mouth. It's quiet at last! SallieAnn is so upset that she kicks you out of the room and locks the doors, mumbling "..and STAY OUT!"
 
 This is the lower hallway. Exits go in almost all directions. You can go up to the foyer. West leads to a rather large room, and a smaller room lies to the north. The hall continues east.
 
@@ -323,7 +316,8 @@ You strike the match off your upper incisors. It sparkles then comes to life. Th
 
 > light candle
 [ East End of Deck                                      Score: 75  Moves: 50 ]
-You successfully light the candle with the match. Just in time, too! Your match just dwindled down to nothing. The candle is now lit.
+You successfully light the candle with the match. Just in time, too! Your match just dwindled down to nothing.
+The candle is now lit.
 
 > drop machete
 [ East End of Deck                                      Score: 75  Moves: 51 ]
@@ -902,7 +896,8 @@ What a "charming" little flower garden! There are neatly maintained flowers of m
 
 > press nozzle
 [ Flower Garden                                       Score: 195  Moves: 153 ]
-The can emits a fine mist of black paint. The tacky paint rapidly envelopes the bumblebee and it falls helplessly to the ground. Guess it couldn't handle the extra weight (aeronautics experts claim bumblebees really shouldn't be able to fly anyway).
+The can emits a fine mist of black paint.
+The tacky paint rapidly envelopes the bumblebee and it falls helplessly to the ground. Guess it couldn't handle the extra weight (aeronautics experts claim bumblebees really shouldn't be able to fly anyway).
 
 > get lumber
 [ Flower Garden                                       Score: 195  Moves: 154 ]
@@ -1107,7 +1102,8 @@ The clutter here is undescribable except for the bits of wood on the floor.
 
 > examine saw
 [ Garage                                              Score: 210  Moves: 191 ]
-There is a button on top of the radial saw. The radial arm saw (or radial "alarm" saw, as Mrs. O calls it) can probably cut most anything with the blade that is currently mounted.
+There is a button on top of the radial saw.
+The radial arm saw (or radial "alarm" saw, as Mrs. O calls it) can probably cut most anything with the blade that is currently mounted.
 
 > press button
 [ Garage                                              Score: 210  Moves: 192 ]
@@ -1163,7 +1159,8 @@ The clutter here is undescribable.
 
 > examine drill
 [ Garage                                              Score: 225  Moves: 203 ]
-There is a button on the front of the drill press. The drill press is an impressive machine capable of drilling through almost anything.  A very large bit is in the chuck, ready to go.
+There is a button on the front of the drill press.
+The drill press is an impressive machine capable of drilling through almost anything.  A very large bit is in the chuck, ready to go.
 
 > press button
 [ Garage                                              Score: 225  Moves: 204 ]
@@ -1412,14 +1409,8 @@ The grass here looks like it could use some help.  It suffers from neglect and t
 > u
 [ Porch                                               Score: 270  Moves: 246 ]
 You ascend the nylon rope and arrive on the deck with Wally close behind.
-Mrs. O notices Wally and says to him, "Where the hell have you been? Do you
-realize I had to hire this private detective just to find you? You know what
-that'll do to our budget this month; especially on the puny salary you bring
-home?" Mrs. O thanks you profusely for the wonderful job.
-  "And now for that BIG REWARD I promised you...", Mrs. O beams. She runs into
-the kitchen and returns with a furry white cat. "Little Felix, here is a real
-gem. We hate to part with him, but it's the LEAST we can do for your efforts."
-She escorts you and your reward to the door and snickers a "Thank you."
+Mrs. O notices Wally and says to him, "Where the hell have you been? Do you realize I had to hire this private detective just to find you? You know what that'll do to our budget this month; especially on the puny salary you bring home?" Mrs. O thanks you profusely for the wonderful job.
+  "And now for that BIG REWARD I promised you...", Mrs. O beams. She runs into the kitchen and returns with a furry white cat. "Little Felix, here is a real gem. We hate to part with him, but it's the LEAST we can do for your efforts." She escorts you and your reward to the door and snickers a "Thank you."
                !!!! CONGRATULATIONS, YOU HAVE WON THE GAME !!!!
                (It certainly was worth the effort, wasn't it?)
 Your score is 270 (out of 270 possible).

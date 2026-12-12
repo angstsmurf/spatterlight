@@ -33,28 +33,18 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 You were sitting there in the garden on the swinging seat, it was your birthday today and as usual it was dead boaring.
 
-          You received lots of presents from your relatives, most of
-         which made you feel as excited as a crab who just received a
+You received lots of presents from your relatives, most of which made you feel as excited as a crab who just received a
                         book on how to cook shell-fish.
-            You feel, to say the least, surprised when a space-ship
-         lands in your back garden and two small blue beings walk out
+            You feel, to say the least, surprised when a space-ship lands in your back garden and two small blue beings walk out
 
           of an open bay-door. They start to point at you and making
-           odd noises, you ask then what you want, they look at each
-           other quite puzzled. Within minutes one of then says, "Is
-          that a totally bogus cardigan or what!" With that the other
-         pulls out a small gun and points it at you. A beam of purple
-            light comes out of the barrel of the gun and hits your
-          cardigan, within seconds it has faded away, nothing remains
-          of your cardigan. You wouldn't mind but it was your mother
-          that bought you it and you know that you're in deep trouble
+           odd noises, you ask then what you want, they look at each other quite puzzled. Within minutes one of then says, "Is that a totally bogus cardigan or what!" With that the other pulls out a small gun and points it at you. A beam of purple
+            light comes out of the barrel of the gun and hits your cardigan, within seconds it has faded away, nothing remains of your cardigan. You wouldn't mind but it was your mother that bought you it and you know that you're in deep trouble
                         if you don't get a replacement.
-           You explain to the aliens, with some difficulty, that you
-           need a replacement cardigan or your mother will instigate
+           You explain to the aliens, with some difficulty, that you need a replacement cardigan or your mother will instigate
                      some serious mutilation on your body.
           A bright beam of light comes out of the space-ship and you
-           are blinded temporarily, you rub your eyes and, being the
-       perceptive kid that you are see that you are in some sort of dark
+           are blinded temporarily, you rub your eyes and, being the perceptive kid that you are see that you are in some sort of dark
                                     vault.
                              What can you do now?
                          Why not try it and find out.
@@ -159,7 +149,8 @@ A counter filled to capacity lies to the north, at the right-hand side of the co
 > give buns to jeater
 [ Cafè entrance.                                       Score: 757  Moves: 13 ]
 You hand the buns to Hugh.
-"Hey man, thanks for the nosh. I'll tell you what, I'll give you a little information to help you in this mega hard and slick game. You know that girl at the till? She only leaves it when she hears the word TEABREAK. Handy little bit of info, eh what old chap? Toddle pip, what what."
+"Hey man, thanks for the nosh. I'll tell you what, I'll give you a little information to help you in this mega hard and slick game.
+You know that girl at the till? She only leaves it when she hears the word TEABREAK. Handy little bit of info, eh what old chap? Toddle pip, what what."
 
 With that Hugh trundled off out of the cafe with the buns half in his hands and half in his mouth.
 
@@ -268,7 +259,8 @@ The building inside seems as deteriorated on the inside as it was on the outside
 
 > give beer to tramp
 [ Dilapidated Building.                               Score: 2625  Moves: 32 ]
-To display his gratitude the tramp gives you his most favoured possession, his personal stereo which he nicked back in '87. He wanders off out of the building before you can thank him, you look out of the window but cannot see where he went to.
+To display his gratitude the tramp gives you his most favoured possession, his personal stereo which he nicked back in '87.
+He wanders off out of the building before you can thank him, you look out of the window but cannot see where he went to.
 
 > get stereo
 [ Dilapidated Building.                               Score: 2625  Moves: 33 ]
@@ -392,7 +384,8 @@ This is the village centre. There is a large statue here, it resides on a small 
 
 > w
 [ Handicraft Shop.                                    Score: 5167  Moves: 53 ]
-The shop has a quaint old English feel to it. This feeling is re-inforced when you read the sign hanging from the roof. The small sign reads:
+The shop has a quaint old English feel to it. This feeling is re-inforced when you read the sign hanging from the roof.
+The small sign reads:
 
                         GENUINE QUAINT OLD ENGLISH SHOP
                                   BUILT 1834.
@@ -551,7 +544,11 @@ Even though it is daylight outside all the lights is the living-room are switche
 
 > look
 [ Inside Living-Room.                                 Score: 8062  Moves: 80 ]
-Your gran seems interested in you all of a sudden. "Ah, I see you've brought me a cake and a tea-bag, that's just what I need for a nice bit of tea. I see you've got some other stuff. I could make you a cardigan if you wanted, would you like that?" "Yes please," you reply. "Very well, go and put on a cup of tea and I'll get started." You scamper out into the kitchen and make some tea and cut the cake, you come into the living-room again and see that your gran has made a cardigan that looks exactly like your old one. (Your gran won the national speed knitting competition last year.)
+Your gran seems interested in you all of a sudden.
+"Ah, I see you've brought me a cake and a tea-bag, that's just what I need for a nice bit of tea. I see you've got some other stuff. I could make you a cardigan if you wanted, would you like that?"
+"Yes please," you reply.
+"Very well, go and put on a cup of tea and I'll get started."
+You scamper out into the kitchen and make some tea and cut the cake, you come into the living-room again and see that your gran has made a cardigan that looks exactly like your old one. (Your gran won the national speed knitting competition last year.)
 
 You thank her very much and tell her that you must go now.
 
@@ -600,14 +597,12 @@ This is the village centre. There is a large statue here, it resides on a small 
 
 > look
 [ Dark Room.                                          Score: 7424  Moves: 86 ]
-The aliens space-ship has suddenly appeared over your head, a beam lifts you
-up into the ship, you are wizzed off into space, the aliens come to greet
-you.........
-"Welcome back, we've decided to let you go....... if you can pass our little
-test!!!!"
+The aliens space-ship has suddenly appeared over your head, a beam lifts you up into the ship, you are wizzed off into space, the aliens come to greet you.........
+"Welcome back, we've decided to let you go....... if you can pass our little test!!!!"
 With that they leave the room, the room grows dark.
 
-Once again you find yourself in a dark room (It is a commonly known fact that dark rooms are so-called because they tend to lack.) A strange grinding noise can be heard to the north, you can hear the dead silence of space behind you. (This is quite an accomplishment as silence tends to have no sounds connected to it.)
+Once again you find yourself in a dark room (It is a commonly known fact that dark rooms are so-called because they tend to lack.)
+A strange grinding noise can be heard to the north, you can hear the dead silence of space behind you. (This is quite an accomplishment as silence tends to have no sounds connected to it.)
 
    A small pussy cat is wandering about your feet here.
 
@@ -785,7 +780,8 @@ You find yourself standing at the start of a long dark corridor, the door which 
 
 > s
 [ Middle Of Corridor.                                Score: 7993  Moves: 117 ]
-The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it?
+There is a single door to your west, it is lying wide open.
 
    A small pussy cat is wandering about your feet here.
 
@@ -799,15 +795,21 @@ You have arrived in s small holodeck, the scene is a French Café, there are num
 
 > ask woman about barman
 [ Holodeck.                                          Score: 7993  Moves: 119 ]
-The woman turns round and looks at you sharply.... "Ahhhh, you know that gorgeous man do you?" "Well, I......" "Here....." With that she hands you a small piece of white paper with some writing on it.
+The woman turns round and looks at you sharply....
+"Ahhhh, you know that gorgeous man do you?"
+"Well, I......"
+"Here....."
+With that she hands you a small piece of white paper with some writing on it.
 
 > give note to barman
 [ Holodeck.                                          Score: 7993  Moves: 120 ]
-"Thanks Mate," came the reply from the barman when you reached him the note. "Here's something for your bother, I don't know if it'll be any use to you but it's all that I've got." With that he turns away from you and starts to read the note, he starts to smile.
+"Thanks Mate," came the reply from the barman when you reached him the note. "Here's something for your bother, I don't know if it'll be any use to you but it's all that I've got."
+With that he turns away from you and starts to read the note, he starts to smile.
 
 > e
 [ Middle Of Corridor.                                Score: 7993  Moves: 121 ]
-The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it?
+There is a single door to your west, it is lying wide open.
 
    A small pussy cat is wandering about your feet here.
 
@@ -882,7 +884,8 @@ You have arrived at a junction, there are four possibilities which you could tak
 
 > n
 [ Middle Of Corridor.                                Score: 7993  Moves: 135 ]
-The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it? There is a single door to your west, it is lying wide open.
+The corridor appears to be getting better lit the further down you travel, when you look around you can barely manage to see the door which you came from at your north, the south however is clearly visible, this is quite strange as from further north it was almost impossible to see the south end of the corridor, no-matter, it probably doesn't matter, or does it?
+There is a single door to your west, it is lying wide open.
 
    A small pussy cat is wandering about your feet here.
 
@@ -1054,11 +1057,8 @@ The small pod has a seat in the centre and a small control panel beside it, the 
 
 > w
 [ Ship Main Deck.                                    Score: 6388  Moves: 163 ]
-You find yourself in the ships main control deck, the aliens who were once
-working at their controls and listening to music are now staring straight at
-you. One of the aliens advance to you and starts to talk........
-"You must now choose one of the pods, one of them takes you home, the others
-will eject you into deep space. We all hope you choose the correct one."
+You find yourself in the ships main control deck, the aliens who were once working at their controls and listening to music are now staring straight at you. One of the aliens advance to you and starts to talk........
+"You must now choose one of the pods, one of them takes you home, the others will eject you into deep space. We all hope you choose the correct one."
 The other aliens laugh and snigger for a while.
 "The choices you have are:
 POD1 --- EAST
@@ -1081,7 +1081,8 @@ The small pod has a seat in the centre and a small control panel beside it, the 
 > flick switch
 You flick the switch, the supports which hold the pod in the ship release, the pod floats free of the ship, in about three hours you arrive on earth, amazingly you arrive just before your mother, isn't that a coincidence, you are saved, you played well.
 
-Your score is 6388 (out of 10000 possible). You have visited 54 locations (out of 77 in the game)
+Your score is 6388 (out of 10000 possible).
+You have visited 54 locations (out of 77 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

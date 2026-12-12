@@ -1238,7 +1238,8 @@ Helvera starts to go a little red, then a lot redder, then white and finally blu
 
 ***** You have won! *****
 
-Your score is 500 (out of 500 possible). You have visited 47 locations (out of 98 in the game)
+Your score is 500 (out of 500 possible).
+You have visited 47 locations (out of 98 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

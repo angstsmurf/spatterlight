@@ -4,9 +4,7 @@ Loading game...
                                    HIGHE
                   The Adventures of Elizebeth (El) Highe
                 a Game Writer for Appalachia Networked Ltd.
-             All characters in this game are purely fictional
-             Any resemblance to actual persons, companies, or
-            software products is purely coincidental. I repeat,
+             All characters in this game are purely fictional Any resemblance to actual persons, companies, or software products is purely coincidental. I repeat,
                       PURELY COINCIDENTAL! So there!
 
 Created with Malmberg and Welch's Adventure Game Toolkit
@@ -19,7 +17,11 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Welcome to HIGHE, the adventures of Elizabeth ("El") Highe, a game programmer for Appalachia Networked, Ltd, the famous computer game company. In this game, you will portray El Highe as she races against time to write a computer game that is urgently needed to save the financial situation of Appalachia Networked. Not being the organized type, El Highe of course writes from the "inside out", quite literally getting into her work. You'll see what I mean. Of course, it should be understood that this game is pure fiction, as are all characters, companies, computer games, etc, mentioned in it.  Any resemblance to real persons, companies, computer games, etc, is purely a coincidence. This game is Copyright (c) 1988 by Bill Larkins, who may be reached at CompuServe ID 72457,741, or on the Gamers forum on CompuServe (GO GAMERS). For instructions, hit "Y" for Yes when asked if you need instructions in a moment. This game may be distributed freely by modem, on BBSes, or in electronic form, but please, no modifications.
+Welcome to HIGHE, the adventures of Elizabeth ("El") Highe, a game programmer for Appalachia Networked, Ltd, the famous computer game company. In this game, you will portray El Highe as she races against time to write a computer game that is urgently needed to save the financial situation of Appalachia Networked. Not being the organized type, El Highe of course writes from the "inside out", quite literally getting into her work. You'll see what I mean.
+Of course, it should be understood that this game is pure fiction, as are all characters, companies, computer games, etc, mentioned in it.  Any resemblance to real persons, companies, computer games, etc, is purely a coincidence.
+This game is Copyright (c) 1988 by Bill Larkins, who may be reached at CompuServe ID 72457,741, or on the Gamers forum on CompuServe (GO GAMERS).
+For instructions, hit "Y" for Yes when asked if you need instructions in a moment.
+This game may be distributed freely by modem, on BBSes, or in electronic form, but please, no modifications.
 
 The game was written using Adventure Game Toolkit from Softworks. It must be run using RUN.EXE from version 1.18 of Adventure Game Toolkit, and is distributed under license from Softworks. If you enjoy the game, I highly recommend that you get a copy of AGT and try your hand at writing your own text games! It's fun!
 
@@ -73,7 +75,8 @@ This battered old PC has served you well, even though it is an older, slower mod
 [ At the Computer                                       Score: 10  Moves: 10 ]
 As you look at the computer, you decide to get to work writing a game.
 
-As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it..... You see, off to the south, a doorway, leading to adventure...
+As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it.....
+You see, off to the south, a doorway, leading to adventure...
 
 > s
 [ Meadow                                                Score: 10  Moves: 11 ]
@@ -182,7 +185,8 @@ This cave is the lair of Mr. Dizzy, a large, brown-haired troll who loves to dev
 
 > give book to dizzy
 [ Dizzy's Den                                           Score: 70  Moves: 34 ]
-As you hand the hint book to the angry troll, Mr. Dizzy's eyes light up! At last, at long last, he will be able to continue playing "G-String Gertrude"! He rushes into the deep recesses of his cave, where the computer is located, leaving you free to go.
+As you hand the hint book to the angry troll, Mr. Dizzy's eyes light up!
+At last, at long last, he will be able to continue playing "G-String Gertrude"! He rushes into the deep recesses of his cave, where the computer is located, leaving you free to go.
 
 > nw
 [ Forest Path                                           Score: 70  Moves: 35 ]
@@ -198,7 +202,8 @@ You find yourself in a pleasant, rolling meadow, with paths leading off toward a
 
 > n
 [ At the Computer                                       Score: 70  Moves: 38 ]
-As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it..... You see, off to the south, a doorway, leading to adventure...
+As you sit down and start to work with the computer, the idea of a computer game begins to come to your head, almost as though the game already existed, and you were merely playing it.....
+You see, off to the south, a doorway, leading to adventure...
 
 > n
 [ Your Office                                           Score: 90  Moves: 39 ]
@@ -227,7 +232,8 @@ Congratulations! You managed to survive every evil creature in the game and win 
 
 ***** You have won! *****
 
-Your score is 110 (out of 110 possible). You have visited 17 locations (out of 17 in the game)
+Your score is 110 (out of 110 possible).
+You have visited 17 locations (out of 17 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

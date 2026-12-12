@@ -325,6 +325,7 @@ gagt_lineref_t gagt_get_prior_page_line (const gagt_lineref_t line);
 /* os_glk_paragraph.c */
 void gagt_paragraphs_delete (void);
 void gagt_paragraph_page (void);
+void gagt_split_paragraph (gagt_lineref_t first_line);
 gagt_paragraphref_t gagt_get_first_paragraph (void);
 gagt_paragraphref_t gagt_get_next_paragraph (const gagt_paragraphref_t paragraph);
 gagt_lineref_t gagt_get_first_paragraph_line (const gagt_paragraphref_t paragraph);

@@ -80,18 +80,13 @@ You are at Frankfurt International Airport. Flights are immediately available to
 
 > s
 [ Athens                                                  Score: 4  Moves: 4 ]
-You have arrived in Athens. You can see the Parthenon gleaming on top of the acropolis high above the city. You long to explore the ancient Greek temples. But on with the journey. Should you go east by plane since there is so much trouble in the Middle East with hijackers or are you just being silly? Or should you sail through the Suez by boat and take exactly the same route as in the original journey by Phineas Fogg?
+You have arrived in Athens. You can see the Parthenon gleaming on top of the acropolis high above the city. You long to explore the ancient Greek temples. But on with the journey. Should you go east by plane since there is so much trouble in the Middle East with hijackers or are you just being silly?
+     Or should you sail through the Suez by boat and take exactly the same route as in the original journey by Phineas Fogg?
 
 > e
 [ Karachi                                                 Score: 6  Moves: 5 ]
-     You have arrived at Karachi International Airport in the hope
-     of taking a connecting flight onwards. It is very hot in
-     Pakistan and you don't really want to stay over here longer
-     than is necessary.
-          In the airport terminal you see many beautiful Persian
-     carpets for sale. This reminds you of folk stories in which
-     one can travel by magic carpet and you wish this were true.
-     You wonder what will happen if you sit on one of the carpets.
+You have arrived at Karachi International Airport in the hope of taking a connecting flight onwards. It is very hot in Pakistan and you don't really want to stay over here longer than is necessary.
+          In the airport terminal you see many beautiful Persian carpets for sale. This reminds you of folk stories in which one can travel by magic carpet and you wish this were true. You wonder what will happen if you sit on one of the carpets.
         A beautiful Persian carpet you hope is magical.
 
 > sit on carpet
@@ -102,16 +97,8 @@ Then the carpet rises up in the air and whizzes out of the airport terminal buil
 
 Then suddenly you wake up and realize the carpet is gradually descending. You are excited and wonder where you will find yourself.
 
-          You are in Tian An Men Square amidst crowds of hurrying
-     people. All around the edges of the square are huge monumental
-     buildings. You have arrived in Beijing, capital of The
-     People's Republic of China.
-           To the west a long railway line extends towards Russia.
-     South lies Hong Kong and to the northeast is Seoul. You are
-     tempted to fly to Seoul in order to catch a connecting flight
-     to Tokyo, but you are worried as to whether the recent riots
-     in the streets of Seoul will not have caused delays in air
-     traffic.
+You are in Tian An Men Square amidst crowds of hurrying people. All around the edges of the square are huge monumental buildings. You have arrived in Beijing, capital of The People's Republic of China.
+           To the west a long railway line extends towards Russia. South lies Hong Kong and to the northeast is Seoul. You are tempted to fly to Seoul in order to catch a connecting flight to Tokyo, but you are worried as to whether the recent riots in the streets of Seoul will not have caused delays in air traffic.
 
 > ne
 [ Seoul                                                   Score: 9  Moves: 7 ]

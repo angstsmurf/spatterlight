@@ -31,7 +31,8 @@ This is your big day.  You've studied method acting, improv, mime, dance, moveme
 
 -Well, anyway, you thought that it had been closed after a series of very mysterious accidents and disappearances following their 13 week run of the `Scottish Tragedy'.  (If you don't know that one, just ask any actor.)
 
-When you arrive, the line of hopefuls wraps around the block. By the time you get signed in, the only seat left is up in the balcony.
+   When you arrive, the line of hopefuls wraps around the block.
+By the time you get signed in, the only seat left is up in the balcony.
 
    Hour after hour the readings drone on and on and on and   on      and
 on                                                  *
@@ -41,8 +42,7 @@ on                                                  *
 
 You wake with a start.  What time is it?  Did you miss the call for your reading?   You hear what sounds like muffled laughter somewhere.  Looking around for its source, it occurs to you that something is disturbingly wrong.
 
-   Finally it sinks in.  There isn't a living soul in sight.  Dust and cobwebs
-are everywhere.  There is only one thought racing through your little brain...
+Finally it sinks in.  There isn't a living soul in sight.  Dust and cobwebs are everywhere.  There is only one thought racing through your little brain...
                              "I WANT OUT!"
 
 [Press any key...]
@@ -257,7 +257,8 @@ This looks about like your typical closet (minus the coat hangers).
 > get lamp
 
 [ Closet                                               Score: 300  Moves: 42 ]
-Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it... OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
+Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it...
+OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
 
 This looks about like your typical closet (minus the coat hangers).
    There is a plain living room lamp.
@@ -1496,7 +1497,8 @@ The foyer widens out to the East and South.
 > e
 
 [ East End of the Foyer                              Score: 3700  Moves: 296 ]
-Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it... OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
+Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it...
+OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
 
 The foyer widens out to the East and South.
    An old vending machine stands against the wall
@@ -2258,7 +2260,8 @@ You are in a long twisting hall with side doorways to the West and South.
 
 > n
 [ Transporter Room                                   Score: 4550  Moves: 461 ]
-You see doorways to the West, North and East and...  WAIT A MINUTE! This CAN'T belong in this game!  This place looks exactly the transporter chamber from a Constitution Class Federation Starship.  (NCC 1700 series) From just out of sight, someone orders, "Energize, Scotty".
+You see doorways to the West, North and East and...  WAIT A MINUTE!
+This CAN'T belong in this game!  This place looks exactly the transporter chamber from a Constitution Class Federation Starship.  (NCC 1700 series) From just out of sight, someone orders, "Energize, Scotty".
 
 > east
 [ Rest Room                                          Score: 4550  Moves: 462 ]
@@ -3007,7 +3010,8 @@ You have earned 0 BONUS POINTS out of a possible 22,000
 
 ***** You have won! *****
 
-Your score is 19850 (out of 19900 possible). You have visited 99 locations (out of 117 in the game)
+Your score is 19850 (out of 19900 possible).
+You have visited 99 locations (out of 117 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

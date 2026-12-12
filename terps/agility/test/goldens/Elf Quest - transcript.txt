@@ -31,8 +31,8 @@ You wake up.  You find yourself laying on a type of stone bed, in a warm, but di
         You look back at him, confused.  "I don't understand..." you say to him.  He hands you the mug, which contains, you now see, coffee, but it has a much more pleasant aroma than what you drank back on the farm.
         "Many years ago..."  You look up, startled. "Many years ago, we dwarf-folk lived in peace and harmony.  We all worked together, healthy, happy, and wealthy.  We must have been blind to see that times would not change.  At what seemed the peak of our prosperity, Grindor, the great ogre, and his army of ogres took over our underground kingdom.  It became a place of dread and gloom. all but the very old were made to be slaves, serving Grindor's every command. was not made to be a slave, because of my bad leg.  But I was one of the few wh managed to escape...  I may be the only free one now... the others were - are - dead."
         "What am I to do?" you ask. "How can I help?"
-        "The prophets say there is but one chosen one.  They have acquired a vision of him, and a few have drawn pictures of him and how he will arrive." He gestures towards the wall.  You cannot believe your eyes.  There are 3 pictures, one of an elf looking very much like you, one of one falling in a cave, and one other, of one sitting on a stump, in the woods, drinking from a leather sack of wine.  You almost fall off of your bed in shock.  "Go through that door In the room beyond, you will find a dagger and some other useful objects.  You must defeat the great ogre, and then you will become king.  But beware! Members of Grindor's army are still at large!  And - DO NOT MENTION A WORD OF WHAT YOU
-HAVE HEARD HERE TODAY!
+        "The prophets say there is but one chosen one.  They have acquired a vision of him, and a few have drawn pictures of him and how he will arrive."
+He gestures towards the wall.  You cannot believe your eyes.  There are 3 pictures, one of an elf looking very much like you, one of one falling in a cave, and one other, of one sitting on a stump, in the woods, drinking from a leather sack of wine.  You almost fall off of your bed in shock.  "Go through that door In the room beyond, you will find a dagger and some other useful objects.  You must defeat the great ogre, and then you will become king.  But beware! Members of Grindor's army are still at large!  And - DO NOT MENTION A WORD OF WHAT YOU HAVE HEARD HERE TODAY!
         You walk towards the door, and open it.  Your eyes can barely adjust to the dim light, but you manage to regain your sight.  You stop and wonder if thi was the last time you would wake up.
         A small creature runs towards you.  "I can help you in times of need. will follow your every instruction, even when it is dark.  I will help you as you make your way through your quest.  How can I help you, master?
 
@@ -105,7 +105,8 @@ You are in an empty corridor, extending to the south and west.
 
 > s
 [ Security Room I                                       Score: 90  Moves: 13 ]
-You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them... You could run to the south or the east.
+You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them...
+You could run to the south or the east.
    Oh Crud! Another Ogre!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -224,7 +225,8 @@ The Huge Silver doors at the end of the corridor send a chill up your spine. But
 
 > n
 [ Security Room I                                      Score: 115  Moves: 36 ]
-You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them... You could run to the south or the east.
+You are in a security room, where Grindor holds prisoners.  You hope you do not become one of them...
+You could run to the south or the east.
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > n
@@ -302,14 +304,16 @@ You find yourself in a security room.  There are passages to the North and West 
 
 > n
 [ Entrance Hall                                        Score: 320  Moves: 51 ]
-The tall archways of the entrance hall tower over you as you stare at the stron iron doors in front of you.  The village seems far away as you look at the ston ceiling and floor.  You wonder if the evil lurking behind those doors knows tha you are there... You see doorways to the south and east.
+The tall archways of the entrance hall tower over you as you stare at the stron iron doors in front of you.  The village seems far away as you look at the ston ceiling and floor.  You wonder if the evil lurking behind those doors knows tha you are there...
+You see doorways to the south and east.
    AHH! A Large OGRE!
    ACH! A Large Ogre! Kill it! Kill it!
    "I am your slave. My name is Parr-Syr." says your guide.
 
 > turn platinum key
 [ Throne Room                                          Score: 490  Moves: 52 ]
-You have no time to look around... You must use your dragon's breath! Grindor gives you an evil glance. The platinum doors have disappeared.  There is a small shining door ahead of you.  It has the same keyhole as the Platinum Door did...
+You have no time to look around... You must use your dragon's breath! Grindor gives you an evil glance.
+The platinum doors have disappeared.  There is a small shining door ahead of you.  It has the same keyhole as the Platinum Door did...
    The Great Ogre, Grindor is Here!  SHOOT your DRAGON'S BREATH!
    "I am your slave. My name is Parr-Syr." says your guide.
 
@@ -331,7 +335,8 @@ You pick up the magical golden crown.
 
 ***** You have won! *****
 
-Your score is 2290 (out of 2795 possible). You have visited 21 locations (out of 27 in the game)
+Your score is 2290 (out of 2795 possible).
+You have visited 21 locations (out of 27 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

@@ -83,7 +83,8 @@ You are at the base of a high mountain. From where you are standing you can't se
 
 > give muffin to bird
 [ Base of Mountain                                       Score: 2  Moves: 11 ]
-The bird practically rips your hand off as it grabs the corn muffin. It quickly devours it and then settles down again. It still looks vicious, but it's probably less apt to bother you now.
+The bird practically rips your hand off as it grabs the corn muffin.
+It quickly devours it and then settles down again. It still looks vicious, but it's probably less apt to bother you now.
 
 > get gold coin
 [ Base of Mountain                                       Score: 2  Moves: 12 ]
@@ -223,7 +224,8 @@ You are standing just inside the gate of an abandoned castle. A small footpath l
 
 > w
 [ West Hall                                              Score: 4  Moves: 42 ]
-This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower. A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
+This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower.
+A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
 
 > n
 [ West Hall                                              Score: 4  Moves: 43 ]
@@ -260,7 +262,8 @@ You are in the middle of the west hall of the castle. The hallway continues both
 
 > s
 [ West Hall                                              Score: 4  Moves: 51 ]
-This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower. A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
+This is the southern end of the west hall of the castle. The hallway continues to the north and to the west you can enter the base of the southwest tower.
+A small path leads east along the south wall of the castle and passes in front of the main gate. You can enter the courtyard to the northeast.
 
 > w
 [ Tower Base                                             Score: 4  Moves: 52 ]
@@ -268,7 +271,8 @@ This is the base of the southwest tower of the castle. A large spiral staircase 
 
 > u
 [ Guard's Quarters                                       Score: 4  Moves: 53 ]
-This room appears to be the guard's quarters for the southwest tower. A rotting cot and footlocker, both of which are totally useless, lie in one corner. A large spiral staircase built into the wall goes both up and down.
+This room appears to be the guard's quarters for the southwest tower. A rotting cot and footlocker, both of which are totally useless, lie in one corner.
+A large spiral staircase built into the wall goes both up and down.
 
 > u
 [ Top of Tower                                           Score: 4  Moves: 54 ]
@@ -284,7 +288,8 @@ You are standing on the top of the northeast tower of the castle. From this vant
 
 > d
 [ Guard's Quarters                                       Score: 4  Moves: 57 ]
-This room appears to be the guard's quarters for the northeast tower. A rotting cot and footlocker, both of which are totally useless, lie in one corner. A large spiral staircase built into the wall goes up, but the part that went down has fallen apart. You could probably climb down, but I doubt you could get back up again.
+This room appears to be the guard's quarters for the northeast tower. A rotting cot and footlocker, both of which are totally useless, lie in one corner.
+A large spiral staircase built into the wall goes up, but the part that went down has fallen apart. You could probably climb down, but I doubt you could get back up again.
    There is a silver coin here.
 
 > get silver coin
@@ -491,11 +496,13 @@ You offer the chalice to the fighter. "Thanks", you hear echoing though the armo
 
 > give water to cleric
 [ Tavern                                               Score: 12  Moves: 100 ]
-You hold the vial of holy water out for the cleric. "Thank you, kind sir." he says graciously. "This is most generous of you. I feel that the least I can do is travel with you for a time and offer my services until the debt is paid." He seems like a nice enough fellow, so you accept the offer. "Excellent." he says, "Allow me to introduce myself. Tyree Radielle, at your service."
+You hold the vial of holy water out for the cleric. "Thank you, kind sir." he says graciously. "This is most generous of you. I feel that the least I can do is travel with you for a time and offer my services until the debt is paid." He seems like a nice enough fellow, so you accept the offer. "Excellent."
+he says, "Allow me to introduce myself. Tyree Radielle, at your service."
 
 > give scroll to wizard
 [ Tavern                                               Score: 13  Moves: 101 ]
-You give the scroll to the wizard, who greedily accepts it. "Wow! A Gondar spell! I don't have that one yet!" he exclaims. "Hey, I'm gonna follow you. If you found this, maybe you'll find more. Besides, I won't get a chance to use this spell here." he says to you. It looks as if you have a new travelling companion whether you want it or not. "Oh, I'm Issak" he adds.
+You give the scroll to the wizard, who greedily accepts it. "Wow! A Gondar spell! I don't have that one yet!" he exclaims. "Hey, I'm gonna follow you.
+If you found this, maybe you'll find more. Besides, I won't get a chance to use this spell here." he says to you. It looks as if you have a new travelling companion whether you want it or not. "Oh, I'm Issak" he adds.
 
 > look
 [ Tavern                                               Score: 13  Moves: 102 ]
@@ -658,7 +665,8 @@ You are in part of a very large forest. The forest appears to become more dense 
 
 > attack bandits with dagger
 [ Forest                                               Score: 17  Moves: 126 ]
-You attack! Your companions follow suit and join in. You rush at the bandit in front of you, weapon ready. He also charges at you and you are soon engaged in melee. You exchange blows, and to your surprise you are holding your own. Then, as it seems that you're about to lose, you thrust your weapon forward and score the fatal blow. At this time you notice your friends have also made quick work of thier opponents. The other bandit, seeing what the four of you did to his friends, decides it's best to let go of the woman and leave quickly.
+You attack! Your companions follow suit and join in. You rush at the bandit in front of you, weapon ready. He also charges at you and you are soon engaged in melee. You exchange blows, and to your surprise you are holding your own.
+Then, as it seems that you're about to lose, you thrust your weapon forward and score the fatal blow. At this time you notice your friends have also made quick work of thier opponents. The other bandit, seeing what the four of you did to his friends, decides it's best to let go of the woman and leave quickly.
 
 The damsel picks up a small purse that was lying on the ground and walks towards you. "Thank you so much. I hate to think what those ruffians would have done to me if you hadn't come along. Normally, I would have been able to get away but they caught me by surprise and I dropped my purse.". At this point she opens her purse and takes out a small red gem. "You see," she continues "my father, the king, had these special gems made for me. All you do is go to a safe place, like home or something and say the magic word 'ZARDOZ'. Then, when you find yourself in trouble, say the word again and you'll be instantly transported back there. Here, why don't you take this one, I haven't set it yet.". She hands you the gem, which you accept. "Only use it when you really need it since the gem disappears after one use. Well, bye. Thanks again!". She then takes another gem from here purse, say the magic word, and disappears.
 
@@ -1087,7 +1095,8 @@ You are in small, dark, muddy, east-west tunnel.
 
 > e
 [ Ruins                                                Score: 23  Moves: 205 ]
-You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south. A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
+You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south.
+A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
 
 > zardoz
 [ Ruins                                                Score: 23  Moves: 206 ]
@@ -1140,11 +1149,13 @@ Its becoming increasingly difficult to breath. You'd better find a way out of he
 
 You say the magic word and quickly feel very disoriented and nauseous. You are blinded by a bright light that comes from the gem and in an instant you are no longer where you were, but you are now at the place where you first said the magic word! You also notice that the gem has disappeared.
 
-You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south. A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
+You are in the ruins (draw 2 adventure cards) of a small city. Most of the buildings have completely crumbled and rubble lies everywhere. The only building that seems to have withstood the test of time lies to the south.
+A small path leads southeast out of the dead town, and you can enter a small tunnel to the west.
 
 > se
 [ Chasm's Brink                                        Score: 25  Moves: 214 ]
-You are standing at the edge of a wide chasm. The rift runs east-west as far as you can see and is perhaps 300 feet wide and 500 feet deep. Directly across from you on the other side of the chasm you can make out a ledge. Further to the west on the other side you can see a waterfall cascading down the cliff. A small path leads northwest from here into the ruins of a city.
+You are standing at the edge of a wide chasm. The rift runs east-west as far as you can see and is perhaps 300 feet wide and 500 feet deep. Directly across from you on the other side of the chasm you can make out a ledge. Further to the west on the other side you can see a waterfall cascading down the cliff.
+A small path leads northwest from here into the ruins of a city.
 
 > open blue vial
 [ Chasm's Brink                                        Score: 25  Moves: 215 ]

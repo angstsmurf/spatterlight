@@ -220,7 +220,8 @@ You are in a room with black walls.  At one end is a white circular pad. Next to
 
 > push card
 [ WHITE ACCESS ROOM                                     Score: 34  Moves: 37 ]
-You are surrounded with blue light from above for about 5 seconds. A low sound vibrates the pad beneath your feet and then suddenly all is quiet and the light disappears.  You are now in a different room and the black access module is gone.  The walls of this room are white.  This room looks identical to the white transporter room that you used earlier, with one very important exception, it is much SMALLER.  But, of course, the other alternative is that you have GROWN since you have been here!!!
+You are surrounded with blue light from above for about 5 seconds.
+A low sound vibrates the pad beneath your feet and then suddenly all is quiet and the light disappears.  You are now in a different room and the black access module is gone.  The walls of this room are white.  This room looks identical to the white transporter room that you used earlier, with one very important exception, it is much SMALLER.  But, of course, the other alternative is that you have GROWN since you have been here!!!
 
 This room is very spacious.  At one end is a white access transporter. Beside the transporter is a round pad.  There is one exit to the west.
        There is a white access transporter here.

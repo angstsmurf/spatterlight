@@ -38,7 +38,8 @@ Gradually, your will exerts itself as you realize that only calm cool-headedness
 Clearing, In Thorn Forest
  You've arrived in your new world.  The light here is dim, sullenly being cast by a bloated red sun low on the horizon.  Above you, the sky is in perpetual violet twilight, with only a few stars twinkling uneasily.  You feel in your bones that the world surrounding you is very old, creaking away its last fading years in total isolation.  You stand upon hard-packed, gritty earth that no breeze has disturbed in centuries.
 
-All around you is a vast forest built of towering, packed thorn bushes. In the shadows cast by the dying sun, they seem like the skeletons of giants, leaning in upon you with malevolent purpose.  Their thorns, as effective as wicked daggers, will prevent you from any in-depth exploration of their secrets, unless someone before you has made paths for you through them.
+ All around you is a vast forest built of towering, packed thorn bushes.
+In the shadows cast by the dying sun, they seem like the skeletons of giants, leaning in upon you with malevolent purpose.  Their thorns, as effective as wicked daggers, will prevent you from any in-depth exploration of their secrets, unless someone before you has made paths for you through them.
 
 You stomach crawls with the knowledge that if you do not get from the life-draining effects of this world, the thorn bushes will stand as silent gravestones to your oblivion.
 
@@ -367,7 +368,8 @@ Statue Chamber, In Cave
 
 > clear drains with branch
 [ Statue Chamber, In Cave                               Score: 20  Moves: 42 ]
-You shove the thorny branch down each of the bowl drains.  In the northern drain, you encounter some resistance, but by using some elbow grease, you clear the obstruction. Water is pouring from the nymph's pitcher into the west bowl.
+You shove the thorny branch down each of the bowl drains.  In the northern drain, you encounter some resistance, but by using some elbow grease, you clear the obstruction.
+Water is pouring from the nymph's pitcher into the west bowl.
 
 > turn nymph
 [ Statue Chamber, In Cave                               Score: 30  Moves: 43 ]
@@ -385,7 +387,8 @@ The nymph now faces east.
 
 A large stone panel slides silently upwards into the ceiling, revealing a passageway to the east!
 
-Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east. There is a new passageway open to the north.
+Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east.
+There is a new passageway open to the north.
 
 > e
 [ Storeroom, In Cave                                    Score: 40  Moves: 45 ]
@@ -405,7 +408,8 @@ You are now carrying the silver dagger.
 
 > w
 [ Statue Chamber, In Cave                               Score: 40  Moves: 48 ]
-Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east. There is a new passageway open to the north.
+Water is pouring from the nymph's pitcher into the east bowl. There is a new passageway open to the east.
+There is a new passageway open to the north.
 
 Statue Chamber, In Cave
  This excaved chamber contains an unusual feature: a large, ornate fountain occupies the very center of the room.  The walls are the usual rock, but the floor is surfaced with checkered marble that is broken in many places. The only exit is to the west, under a rock panel that has lowered half-way down.
@@ -649,7 +653,8 @@ Quickly, you dart behind the spirit.  With a lightning slash of the silver dagge
 
 What is left is the ghost of a woman, a woman you swear you've seen before. She is almost as indistinct as the spirit, but she is not a spirit, but rather some magical apparition left behind...for those like you.
 
-"This world is dying for many reasons, " the 'woman' says to you.  "The ruling race brought it in on itself, and now they can't stop it. Even worse, they are not the only ones who pay for their lack of vision. Every other creature on this world is becoming twisted, and even those not from this world must suffer from the ruling race's arrogance.
+"This world is dying for many reasons, " the 'woman' says to you.  "The ruling race brought it in on itself, and now they can't stop it.
+Even worse, they are not the only ones who pay for their lack of vision. Every other creature on this world is becoming twisted, and even those not from this world must suffer from the ruling race's arrogance.
 
 "Time is short, traveller, so I must tell you this:  Rohadi, this world, was brought down because there were those who thought they were free to do anything they wanted to, to explore any passage, to disturb things better left alone.  But they forgot the most important thing about freedom: what it really is.  They forgot that freedom is the ability to be responsible for their own actions.  And so this world must fade from existance because of this.  Remember this on your own path, traveller."
 
@@ -741,7 +746,8 @@ You are now wearing the wax wings.
 
 > fly wings
 [ Mid-Air in Bright Shaft                               Score: 80  Moves: 94 ]
-Anxiously, you examine the hot globe far above you.  You're not sure that your wings will tolerate heat for very long.  Steeling your courage, you flap the wings....and you rise into the air! Your notice the wax of your wings has become gummy.
+Anxiously, you examine the hot globe far above you.  You're not sure that your wings will tolerate heat for very long.  Steeling your courage, you flap the wings....and you rise into the air!
+Your notice the wax of your wings has become gummy.
 
 Mid-Air in Bright Shaft
  You are hovering in mid-air about 50 feet from the shaft floor, shoulders pumping your wings mightily.  It is difficult to see because of the glaring orb above you.  The orb is also throwing off a great deal of heat, making you sweat.  You can head up or down.
@@ -753,7 +759,8 @@ Mid-Air in Bright Shaft
 The wax of your wings is almost semi-liquid now.  Looser feathers are being shed from them.
 
 Mid-Air in Bright Shaft
- You continue your ascent up the towering cave shaft toward a blinding, radiant orb above you.  Your light-tortured eyes are able to make out nothing. It is incredibly hot here.  Your breathing is labored and sweat pours in torrents from your body as you continue to flap your wings. You can go up or down.
+ You continue your ascent up the towering cave shaft toward a blinding, radiant orb above you.  Your light-tortured eyes are able to make out nothing. It is incredibly hot here.  Your breathing is labored and sweat pours in torrents from your body as you continue to flap your wings.
+You can go up or down.
 
   Illustrations:   silver dagger
 
@@ -768,9 +775,7 @@ Mid-Air in Bright Shaft
 
 > u
 [ Next to Orb                                           Score: 80  Moves: 96 ]
- In your private hell, a face seems to come from the orb.  It looks at you
-for a moment.  A tiny voice, unheard by your ears, speaks to your mind
-instead.  It asks:
+In your private hell, a face seems to come from the orb.  It looks at you for a moment.  A tiny voice, unheard by your ears, speaks to your mind instead.  It asks:
        "Tell me.......
 
  ...WHAT IS FREEDOM?

@@ -30,7 +30,8 @@ While on route to Earth, your sensors detect an anomoly of space in a nearby sta
 
 Your ship's sensors cannot come up with any kind of explanation as to what that thing is.  As you move your ship in closer to get a better scan, the rift suddenly emits a bright flash of light.  All of your controls and instruments go haywire and the engine system is damaged.  Your small ship is thrown out of control and is being pulled into the gravity well of a nearby planet.  You try to recover stability but it's useless.  There's nothing you can do but wait until you impact on the surface.  You soon enter the atmosphere of the planet and brace yourself for an impact.
 
-It was only a matter of minutes until your ship slammed into the ground.  But the impact wasn't all that intense.  You didn't even get any cuts.  As you peer out your window, you can see a vast valley of snow. You check your sensors to determine what planet you are on.  Damaged by the impact, this task takes forever.  Finally, after a few minutes, the computer tells you that you are on the planet Arguillius VI (six), the 6th planet in the Alterian system.  You think to yourself for a minute, this planet hasn't been inhabited by any life since 2017, due to the decreasing temperatures that fell apon the atmosphere after a nearby star exploded. The colonists that lived here had to evacutate and the planet was turned to a big ball of snow and ice.  You've heard rumors through the ISTC that some colonists stayed on Arguillius VI.  But you never believed them. Suddenly, you start to hope that they are true.....
+It was only a matter of minutes until your ship slammed into the ground.  But the impact wasn't all that intense.  You didn't even get any cuts.  As you peer out your window, you can see a vast valley of snow.
+ You check your sensors to determine what planet you are on.  Damaged by the impact, this task takes forever.  Finally, after a few minutes, the computer tells you that you are on the planet Arguillius VI (six), the 6th planet in the Alterian system.  You think to yourself for a minute, this planet hasn't been inhabited by any life since 2017, due to the decreasing temperatures that fell apon the atmosphere after a nearby star exploded. The colonists that lived here had to evacutate and the planet was turned to a big ball of snow and ice.  You've heard rumors through the ISTC that some colonists stayed on Arguillius VI.  But you never believed them. Suddenly, you start to hope that they are true.....
 
 [Press any key...]
 
@@ -42,7 +43,8 @@ As you open the hatch to your once glorious ship, it falls and burries itself in
 > x shuttle
 [x -> examine]
 [ Crash Site                                              Score: 1  Moves: 1 ]
-Your ship looks pretty bad.  It went nose first into the snow and must have hit the rocks below.  The engines are out of service for good you're not getting off this planet in this thing. There is some green slime all over the engines.  Must be what caused the engine malfunction in space. You look into the shuttle for anything you can use, all you can find is a nuclear flashlight.
+Your ship looks pretty bad.  It went nose first into the snow and must have hit the rocks below.  The engines are out of service for good you're not getting off this planet in this thing. There is some green slime all over the engines.  Must be what caused the engine malfunction in space.
+You look into the shuttle for anything you can use, all you can find is a nuclear flashlight.
 
 > get flashlight
 [ Crash Site                                              Score: 1  Moves: 2 ]
@@ -62,10 +64,7 @@ This is a small cave room that appears to have been made larger by some human me
 
 > w
 [ Storage Room                                            Score: 2  Moves: 6 ]
-This appears to be a storage room of some kind, but if there was anything
-stored here, it's either been all used up or was removed completely.
-There's nothing here of interrest except the dark grey walls you've been
-seeing.
+This appears to be a storage room of some kind, but if there was anything stored here, it's either been all used up or was removed completely. There's nothing here of interrest except the dark grey walls you've been seeing.
        This sure is a dull cave.
    There is a paper clip here
 
@@ -151,7 +150,8 @@ This is a HUGE opening in the mountains.  There is a layer of snow here about a 
 
 > n
 [ North Section of Opening                              Score: 11  Moves: 24 ]
-This is the north section of the large opening, it's still very cold here. You might want to get back inside soon, you might freeze to death. There is also a large crate up against the wall here.  To the south is the southern section of the opening, to the east is the eastern section, and to the west is the western section.
+This is the north section of the large opening, it's still very cold here. You might want to get back inside soon, you might freeze to death.
+There is also a large crate up against the wall here.  To the south is the southern section of the opening, to the east is the eastern section, and to the west is the western section.
    There is a large crate here.
 
 > open crate
@@ -239,10 +239,7 @@ It is dark. You can't see anything.
 > quit
 
 ==============================================================================
-  IF YOU WISH TO CONTINUE PLAYING THIS GAME, PLEASE REGISTER IT WITH THE
-  GAME AUTHOR.  THIS IS A SHAREWARE PROGRAM AND YOU HAVE REACHED THE
-  FARTHEST POINT ALLOWED ON THE TRIAL VERSION.  REGISTER YOUR COPY OF
-  THE RIFT ADVENTURE GAME FOR THE FULL VERSION AND THE ENDING.
+IF YOU WISH TO CONTINUE PLAYING THIS GAME, PLEASE REGISTER IT WITH THE GAME AUTHOR.  THIS IS A SHAREWARE PROGRAM AND YOU HAVE REACHED THE FARTHEST POINT ALLOWED ON THE TRIAL VERSION.  REGISTER YOUR COPY OF THE RIFT ADVENTURE GAME FOR THE FULL VERSION AND THE ENDING.
 ==============================================================================
 THIS GAME NEEDS TO BE REGISTERED
 

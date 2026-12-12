@@ -28,7 +28,8 @@ Sparks and smoke pore from between many of the components contained in the ships
 [Press any key...]
 
 [ bridge                                                  Score: 0  Moves: 0 ]
-You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.
+You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker.
+a gangway leads down from here into the critical systems.
 
 > s
 [ personal area                                           Score: 0  Moves: 1 ]
@@ -55,7 +56,8 @@ You are standing in the personal area of your ship. Like most ships of this size
 
 > n
 [ bridge                                                  Score: 0  Moves: 6 ]
-You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.
+You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker.
+a gangway leads down from here into the critical systems.
 
 > push device
 [ bridge                                                 Score: 10  Moves: 7 ]
@@ -120,7 +122,8 @@ You are standing on a flight of stairs that are carved into the side of the sand
 
 > d
 [ canyon                                                Score: 10  Moves: 20 ]
-This is a large canyon at the bottom of the flight of stairs. The terrain is very rugged with many boulders, and cracks running hither among the boulders.  The stairs end in a large area of crumbling sandstone.
+This is a large canyon at the bottom of the flight of stairs.
+The terrain is very rugged with many boulders, and cracks running hither among the boulders.  The stairs end in a large area of crumbling sandstone.
    A shovel is here.
 
 > get shovel
@@ -168,7 +171,8 @@ You drop the shovel.
 
 > s
 [ canyon                                                Score: 40  Moves: 31 ]
-This is a large canyon at the bottom of the flight of stairs. The terrain is very rugged with many boulders, and cracks running hither among the boulders.  The stairs end in a large area of crumbling sandstone.
+This is a large canyon at the bottom of the flight of stairs.
+The terrain is very rugged with many boulders, and cracks running hither among the boulders.  The stairs end in a large area of crumbling sandstone.
 
 > u
 [ lower stairs                                          Score: 40  Moves: 32 ]
@@ -310,7 +314,8 @@ You are standing on a flight of stairs that are carved into the side of the sand
 
 > u
 [ plateau                                               Score: 70  Moves: 61 ]
-You are standing on a wide plateau of barren wind swept rock. Off to the west and east, the desert continues for miles, upon miles.  To the south is the flight of stairs, and to the north is a shear cliff face.  The ground all around you seems to be covered with deep scratches of some kind, as if they were made by dragging very heavy equipment across this area.  This planet is more and more suggestive of intelligent life.  This puzzles you, because your ship scanners didn't indicate any forms of intelligent life.
+You are standing on a wide plateau of barren wind swept rock.
+Off to the west and east, the desert continues for miles, upon miles.  To the south is the flight of stairs, and to the north is a shear cliff face.  The ground all around you seems to be covered with deep scratches of some kind, as if they were made by dragging very heavy equipment across this area.  This planet is more and more suggestive of intelligent life.  This puzzles you, because your ship scanners didn't indicate any forms of intelligent life.
 
 > push circle
 [ plateau                                               Score: 70  Moves: 62 ]
@@ -501,17 +506,8 @@ This is an elevator car, with an electroluminescent control pad. The turbo-thrus
 
 > push pad
 [ elevator lobby                                       Score: 90  Moves: 103 ]
-As soon as your finger touches the pad.  The doors slide shut and
-you are slammed violently against the west wall as the car begins
-moving sideways, toward the east. Just as you get used to that
-motion, the car begins dropping, then seems to be both dropping
-and moving to the south. Panicked, you poke at the control pad,
-but nothing is displayed on it and it rudely ignores your
-whimpering.  After a few minutes, the car's motion settles into a
-southeast direction, and seems to stop dropping. There's no way
-to tell how fast -- or far the car is travelling.
-    As suddenly as it started, the car brakes, cuts to the west,
-and stops.  The doors open and you exit.
+As soon as your finger touches the pad.  The doors slide shut and you are slammed violently against the west wall as the car begins moving sideways, toward the east. Just as you get used to that motion, the car begins dropping, then seems to be both dropping and moving to the south. Panicked, you poke at the control pad, but nothing is displayed on it and it rudely ignores your whimpering.  After a few minutes, the car's motion settles into a southeast direction, and seems to stop dropping. There's no way to tell how fast -- or far the car is travelling.
+    As suddenly as it started, the car brakes, cuts to the west, and stops.  The doors open and you exit.
 
 This is the lower level of this complex.   The room is huge with passages exiting to the west, east, south and southwest.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
 
@@ -612,17 +608,8 @@ This is an elevator car, with an electroluminescent control pad. The turbo-thrus
 
 > push pad
 [ security area                                       Score: 110  Moves: 125 ]
-As soon as your finger touches the pad.  The doors slide shut and
-you are slammed violently against the west wall as the car begins
-moving sideways, toward the east. Just as you get used to that
-motion, the car begins dropping, then seems to be both dropping
-and moving to the south. Panicked, you poke at the control pad,
-but nothing is displayed on it and it rudely ignores your
-whimpering.  After a few minutes, the car's motion settles into a
-southeast direction, and seems to stop dropping. There's no way
-to tell how fast -- or far the car is travelling.
-    As suddenly as it started, the car brakes, cuts to the west,
-and stops.  The doors open and you exit.
+As soon as your finger touches the pad.  The doors slide shut and you are slammed violently against the west wall as the car begins moving sideways, toward the east. Just as you get used to that motion, the car begins dropping, then seems to be both dropping and moving to the south. Panicked, you poke at the control pad, but nothing is displayed on it and it rudely ignores your whimpering.  After a few minutes, the car's motion settles into a southeast direction, and seems to stop dropping. There's no way to tell how fast -- or far the car is travelling.
+    As suddenly as it started, the car brakes, cuts to the west, and stops.  The doors open and you exit.
 
 This is a large security area to keep unauthorized persons out of this critical complex.  The room is huge with passages exiting to the west and east.  In front of you is a turbo-lift or elevator, if you want to call it that.  Next to the elevator is a small slot.  A quiet humming can be heard somewhere.
    This is a very long hemp rope.
@@ -686,15 +673,18 @@ You put on the suit.
 [ crater rim                                          Score: 120  Moves: 138 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust.
 
 > look
 [ crater rim                                          Score: 120  Moves: 139 ]
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust.
 
 > e
 [ crater rim                                          Score: 120  Moves: 140 ]
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust. All around you are large mountains.  Someone has imbedded a hook into the crater at this point.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust. All around you are large mountains.  Someone has imbedded a hook into the crater at this point.
 
 > tie rope
 [ crater rim                                          Score: 130  Moves: 141 ]
@@ -788,7 +778,8 @@ You drop the flashlight.
 [ crater rim                                          Score: 130  Moves: 162 ]
 Grabbing hold of the rope you begin to climb hand over hand until you reach the crater rim.  Swinging your feed upon the rim you pull yourself up.
 
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust. All around you are large mountains.  Someone has imbedded a hook into the crater at this point.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust. All around you are large mountains.  Someone has imbedded a hook into the crater at this point.
    A long rope is hanging down into the crater.
 
 > pull device
@@ -912,12 +903,15 @@ You type in the coordinate.  Across the room something changes.
 [ crater rim                                          Score: 140  Moves: 187 ]
 Putting out a finger, you touch the mural.  With a loud bang an Energy field appears around you.  The energy field gets brighter and brighter, until you are nearly blinded by its brilliance.  Suddenly you feel yourself begin to dissolve into your constituent atoms and molecules.  With out warning every adam in your body is scrambled, mixed up, and reassembled in a different location.
 
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust.
 
 > look
-Suddenly you realize that there is no air in this environment. You start gasping like a fish out of water.  Spots begin to dance before your eyes, making your vision blurry.  Larger and larger the spots grow until your vision is entirely obliterated. Because of the lack of oxygen you fight for breath, but the struggle is in vain.  Growing weaker, you collapse to the ground.
+Suddenly you realize that there is no air in this environment. You start gasping like a fish out of water.  Spots begin to dance before your eyes, making your vision blurry.  Larger and larger the spots grow until your vision is entirely obliterated.
+Because of the lack of oxygen you fight for breath, but the struggle is in vain.  Growing weaker, you collapse to the ground.
 
-You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks. The ground all around you is covered by a thick layer of dust.
+You are standing on the rim of a very large crater.  Far below at the bottom of the crater can be seen many very sharp rocks.
+The ground all around you is covered by a thick layer of dust.
 
 ***** You have died! *****
 
@@ -927,7 +921,8 @@ Hmmm.... so you've gotten yourself killed. Would you like me to try a resurrecti
 [ bridge                                              Score: 140  Moves: 187 ]
 You emerge coughing from a cloud of dark green smoke.
 
-You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.
+You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker.
+a gangway leads down from here into the critical systems.
    Your security locker has been accessed.
    A personal access device is here.
 
@@ -942,7 +937,8 @@ You carefully remove the critical components from the alien life support system 
 
 > u
 [ bridge                                              Score: 160  Moves: 190 ]
-You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.
+You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker.
+a gangway leads down from here into the critical systems.
    Your security locker has been accessed.
    A personal access device is here.
 
@@ -977,7 +973,8 @@ You are standing in the personal area of your ship. Like most ships of this size
 
 > n
 [ bridge                                              Score: 180  Moves: 197 ]
-You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker. a gangway leads down from here into the critical systems.
+You are standing on the bridge of your ship.  Around you are various complex instruments and machinery used to navigate your way around the galaxy.  Through the view port, can be seen a vast desert that extends as far as the eye can see.  Various lights can be seen blinking around the control panels.  Several of them are flashing in irregular patterns. The navigation console as well as the communications console are here  A passage way leads out of the bridge area south of you.  Standing in one corner is your personal and thief proof security locker.
+a gangway leads down from here into the critical systems.
    Your security locker has been accessed.
    A personal access device is here.
 
@@ -991,7 +988,8 @@ Congratulations you have successfully over come all the hazards of Tarabithia.
 
 ***** You have won! *****
 
-Your score is 200 (out of 200 possible). You have visited 58 locations (out of 60 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 58 locations (out of 60 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

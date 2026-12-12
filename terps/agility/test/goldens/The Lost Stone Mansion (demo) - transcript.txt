@@ -271,7 +271,8 @@ If you enjoyed THE LOST STONE MANSION demo, please send $18.00 to the above addr
 
 ***** You have won! *****
 
-Your score is 698 (out of 888 possible). You have visited 15 locations (out of 25 in the game)
+Your score is 698 (out of 888 possible).
+You have visited 15 locations (out of 25 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

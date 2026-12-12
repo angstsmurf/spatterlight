@@ -20,8 +20,7 @@ It is another dreary monday morning,  and you wish you could stay in bed all day
 
                           House 2 House
 
-         (c) Copywrite Jason Billard, Keith Billard 1997, 1998
-                       All Rights Reserved
+(c) Copywrite Jason Billard, Keith Billard 1997, 1998 All Rights Reserved
 
 [Press any key...]
 
@@ -38,7 +37,8 @@ You pick up the fluffy paper.
 
 > attack throneking
 [ Bathroom                                               Score: 20  Moves: 2 ]
-The Throne King being from the sewer, has quite a natural apatite for toiletries.  So naturally when the toilet paper hits the Throne king it tries to eat it.  The Throne King sputters and coughs to death on the cheep brand of toilet paper you like to by. You watch as the Throne King falls to the floor riving in its own innards, what you see is to disgusting to describe!, lets just say that it looks like something you dissected in biology class in high school.
+The Throne King being from the sewer, has quite a natural apatite for toiletries.  So naturally when the toilet paper hits the Throne king it tries to eat it.  The Throne King sputters and coughs to death on the cheep brand of toilet paper you like to by.
+You watch as the Throne King falls to the floor riving in its own innards, what you see is to disgusting to describe!, lets just say that it looks like something you dissected in biology class in high school.
 
 > open cabinet
 [ Bathroom                                               Score: 20  Moves: 3 ]
@@ -85,7 +85,8 @@ You kill the bedbug; it vanishes in a cloud of red smoke.
 
 > love wife
 [ BEDROOM                                               Score: 45  Moves: 10 ]
-Your beautiful wife Lori, enters the room and hugs you. You take lori into your arms and make slow and easy love to her. She responds fully to your caresses.
+Your beautiful wife Lori, enters the room and hugs you.
+You take lori into your arms and make slow and easy love to her. She responds fully to your caresses.
 
 > get key
 [ BEDROOM                                               Score: 45  Moves: 11 ]
@@ -120,10 +121,8 @@ You are at the end of the hallway.  THE HALLWAY IS BARE!!!. Passages lead west, 
 
 > w
 [ LIVING ROOM                                           Score: 45  Moves: 18 ]
-This is the living room.  This room feels quite lived in, you see
-a coffee table.  On the north side of the room
- is a large screen tv.  To the south is a window that looks out
-upon the garden.
+This is the living room.  This room feels quite lived in, you see a coffee table.  On the north side of the room
+ is a large screen tv.  To the south is a window that looks out upon the garden.
    THERE IS A WIDE SCREEN TV HERE
    THERE IS A WOODEN COFFEE-TABLE HERE.
    THE WEEKLY NEWSPAPER IS HERE.
@@ -587,7 +586,8 @@ You find yourself in a small crack in the wall, there is nothing here of interes
 
 > push wall
 [ CRACK IN WALL                                       Score: 155  Moves: 105 ]
-As you push on the wall, you here a low rumbling sound. Suddenly the wall begins to move revealing a passage to the west
+As you push on the wall, you here a low rumbling sound.
+Suddenly the wall begins to move revealing a passage to the west
 
 > w
 [ TUNNEL                                              Score: 155  Moves: 106 ]
@@ -751,7 +751,8 @@ You find yourself in Joe's Pet store, all around you are animals of every type. 
 
 > look
 [ STORE                                               Score: 195  Moves: 135 ]
-The clerk seeing that you are waiting for service walks out from behind a stack of pet supplies. "How may I help you sir?
+The clerk seeing that you are waiting for service walks out from behind a stack of pet supplies.
+"How may I help you sir?
 
 You find yourself in Joe's Pet store, all around you are animals of every type.  As you stand here in front of the counter you glance around the store.  You see cats, dogs, fish, snakes, birds, and, mice and lots of other creatures.
    THERE IS A PRICE LIST ON THE COUNTER.
@@ -1088,7 +1089,8 @@ Wow you have finished the game... congratulations on having the skill to win.  T
 
 ***** You have won! *****
 
-Your score is 475 (out of 480 possible). You have visited 55 locations (out of 70 in the game)
+Your score is 475 (out of 480 possible).
+You have visited 55 locations (out of 70 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

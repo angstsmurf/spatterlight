@@ -200,10 +200,7 @@ The gate is closed.  Through it you can see flames and hear cries of great pain 
 
 > ring bell
 [ Gates of Hell                                         Score: 25  Moves: 30 ]
-A few moments after you ring the bell, you hear a voice cry out, "Hold your
-horses, I'm coming........damn tourists..."  A little old man in a red velvet
-suit appears on the other side of the gates.  He produces a key from a pocket
-of his coat and unlocks the gate.
+A few moments after you ring the bell, you hear a voice cry out, "Hold your horses, I'm coming........damn tourists..."  A little old man in a red velvet suit appears on the other side of the gates.  He produces a key from a pocket of his coat and unlocks the gate.
 
 "Welcome to the 12592nd level of Hell.  My name is Fred and I will be your guide for today's tour", he says.
 
@@ -225,13 +222,7 @@ Fred explains, "That is Scott Adams.  He wrote PIRATE ADVENTURE, ADVENTURELAND a
 
 You follow Fred as he continues on the path to the south.  You finally come to an old house and enter through a broken window (sound familiar?).  Fred lifts a rug, brushes aside some leaves and you both peek into a dark room through a small grate.  Below, you see two men trapped in a brick-walled room.  There are no doors or windows in the room.  The only exit is the grate and it is locked on the outside.  However, even if the grate was unlocked it would do no good, as both men are too big to fit through the grate.
 
-"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK,
-OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND
-COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE
-SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE
-ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE
-VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK,
-ZORK UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
+"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK, OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK, ZORK UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
 
 Fred puts the leaves back over the grate, puts the rug over the leaves, and then leads you outside the house.
 
@@ -826,7 +817,8 @@ You are in a room occupied by a crazed baseball pitcher.  He is always throwing 
 [ Pitcher's Room                                       Score: 90  Moves: 136 ]
 You swing at the ball, and hit it solidly.  The line drive smashes the pitcher's skull, and he slumps to the ground.  Try to be a little more accurate next time.
 
-You are in a room, which used to be home to an insane baseball pitcher. He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the north.
+You are in a room, which used to be home to an insane baseball pitcher.
+He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the north.
    The boat is docked to the west.
 
 > north
@@ -846,7 +838,8 @@ You are now carrying the your picture.
 [ Pitcher's Room                                      Score: 100  Moves: 139 ]
 The batteries in your lamp are growing weaker. They will only last for 24 more turns!
 
-You are in a room, which used to be home to an insane baseball pitcher. He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the north.
+You are in a room, which used to be home to an insane baseball pitcher.
+He is lying dead on the ground after some jerk hit the ball, and it killed him.  You can go to the north.
    The boat is docked to the west.
 
 > west
@@ -1043,12 +1036,16 @@ Time passes...
 [ LONG Corridor                                        Score: 90  Moves: 163 ]
 Your lamp has just gone out.
 
-It is pitch black.  You can't see your hand in front of your face. In the dark you are likely to be eaten by a gruesome Grue. It is too dangerous to move around in the dark! Time passes...
+It is pitch black.  You can't see your hand in front of your face. In the dark you are likely to be eaten by a gruesome Grue.
+It is too dangerous to move around in the dark!
+Time passes...
 
 > z
 [z -> wait]
 [ Grue's Lair                                          Score: 90  Moves: 164 ]
-It is pitch black.  You can't see your hand in front of your face. In the dark you are likely to be eaten by a gruesome Grue. You hear a rustling sound behind you.  Then you are grabbed from behind and lifted off your feet.  You fight back -- but without success.
+It is pitch black.  You can't see your hand in front of your face.
+In the dark you are likely to be eaten by a gruesome Grue.
+You hear a rustling sound behind you.  Then you are grabbed from behind and lifted off your feet.  You fight back -- but without success.
 
 A A a a a a a a a r r r r r r r g g g g h h h h h h ! ! ! !
 
@@ -1992,7 +1989,8 @@ Your score qualifies you to the title of 'Master PORKer'.
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 160 (out of 160 possible). You have visited 58 locations (out of 64 in the game)
+Your score is 160 (out of 160 possible).
+You have visited 58 locations (out of 64 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

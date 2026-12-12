@@ -17,7 +17,8 @@ This game is being executed by:
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 [ Security Check                                          Score: 5  Moves: 0 ]
-This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species. There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
+This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species.
+There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
    On the floor lies a flashlight.
 
 > get flashlight
@@ -36,7 +37,8 @@ You pick up the laser gun.
 
 > s
 [ Security Check                                         Score: 20  Moves: 4 ]
-This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species. There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
+This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species.
+There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
 
 > w
 [ Dressing-Room                                          Score: 25  Moves: 5 ]
@@ -44,7 +46,8 @@ This room is a dressing room, where the austronauts put of their suits. There is
 
 > s
 [ Computer Central                                       Score: 30  Moves: 6 ]
-This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC. There is a door to the north.
+This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC.
+There is a door to the north.
    There's a green button on the wall.
    There is a very uggly alien here, and it's about to attack!
 The alien seems to be getting angrier.
@@ -71,7 +74,8 @@ You pick up the magic wand.
 
 > n
 [ Computer Central                                      Score: 50  Moves: 11 ]
-This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC. There is a door to the north.
+This room is filled with electronics. There are computers everywhere, and you wish you had this processing power on your PC.
+There is a door to the north.
    There's a green button on the wall.
 
 > n
@@ -80,7 +84,8 @@ This room is a dressing room, where the austronauts put of their suits. There is
 
 > e
 [ Security Check                                        Score: 50  Moves: 13 ]
-This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species. There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
+This is the area where the security guards would control your passport, do an X-Ray of your bags, and check that you did not bring any computer-viruses onto the planet. At least that is what they would do if they weren't dead all of them, eaten alive by the alien species.
+There are exits to the east, where you came from, to the west, and to  the north, into a transporter.
 
 > n
 [ Transporter 1                                         Score: 50  Moves: 14 ]
@@ -101,7 +106,8 @@ You pick up the bug spray.
 
 > s
 [ South Hangar                                          Score: 70  Moves: 17 ]
-You are in the souther parts of the hangar. You notice a sign to the south showing visitors to the showers and toilets. The hangar continues to the north.
+You are in the souther parts of the hangar. You notice a sign to the south showing visitors to the showers and toilets.
+The hangar continues to the north.
    There is a disgusting giant spider here.
 The spider seems to be getting angrier.
 
@@ -115,7 +121,8 @@ You pick up the bug spray.
 
 > s
 [ Bathroom                                              Score: 85  Moves: 20 ]
-This is the bathroom of the Europa Base. Its number is EB-10. There are (luckily) no dead people here, and everything is very clean.
+This is the bathroom of the Europa Base. Its number is EB-10.
+There are (luckily) no dead people here, and everything is very clean.
    There is a jelly bean on the floor.
 
 > get bean
@@ -136,11 +143,13 @@ You pick up the money bag.
 
 > w
 [ Bathroom                                             Score: 120  Moves: 24 ]
-This is the bathroom of the Europa Base. Its number is EB-10. There are (luckily) no dead people here, and everything is very clean.
+This is the bathroom of the Europa Base. Its number is EB-10.
+There are (luckily) no dead people here, and everything is very clean.
 
 > n
 [ South Hangar                                         Score: 120  Moves: 25 ]
-You are in the souther parts of the hangar. You notice a sign to the south showing visitors to the showers and toilets. The hangar continues to the north.
+You are in the souther parts of the hangar. You notice a sign to the south showing visitors to the showers and toilets.
+The hangar continues to the north.
 
 > n
 [ North Hangar                                         Score: 120  Moves: 26 ]
@@ -220,7 +229,8 @@ This is the main control room of this ship. As you took of, a hatch in the floor
 
 > push button
 [ Landed Spacecraft                                    Score: 180  Moves: 40 ]
-The small maneuvering motors are turned on, and they push the ship closer to the moon. The moon's gravity is not so strong, and you land very easily without any problems. The hatch oin the floor is closed, but another door to the north opens as soon as the ship has landed.
+The small maneuvering motors are turned on, and they push the ship closer to the moon. The moon's gravity is not so strong, and you land very easily without any problems.
+The hatch oin the floor is closed, but another door to the north opens as soon as the ship has landed.
 
 LUNA BASE
 The spaceship has landed on the Luna Base 12. It looks like the aliens have attacked here to. There is a door to the north.
@@ -281,7 +291,8 @@ You are walking in some corridors. There are exits to the north, south, and east
 
 > e
 [ Cafeteria                                            Score: 220  Moves: 53 ]
-This is the cafeteria. The tables have been thrown across the room, and it seems like there's been a fire here. There are exits to the east and the west.
+This is the cafeteria. The tables have been thrown across the room, and it seems like there's been a fire here.
+There are exits to the east and the west.
    There is some graffitti on the wall.
    The ghost of a dead man is here. It does not seem hostile.
 
@@ -317,7 +328,8 @@ You inform the earth's government about the terrible threat, and they take actio
 
 ***** You have won! *****
 
-Your score is 250 (out of 250 possible). You have visited 23 locations (out of 25 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 23 locations (out of 25 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

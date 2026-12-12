@@ -32,7 +32,8 @@ Outside a window, you can hear the sounds of honking horns and muffled curses, b
 [ Bedroom                                                 Score: 0  Moves: 0 ]
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
 
 You notice a slip of paper on the floor and bend down to pick it up.
 
@@ -129,7 +130,8 @@ The ghost snatches the flashlight away from you and smiles hollowly. "If you wan
 
 da
 [ Hallway                                               Score: 15  Moves: 10 ]
-The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway. A second later the flashlight comes sailing through the curtain and hits you on the head.
+The ghost smiles grimly at your answer. He swells to twice your height and turns a vivid red, but after a second he merely waves his hand angrily in your direction and, with a 'POOF', you find yourself back in the hallway.
+A second later the flashlight comes sailing through the curtain and hits you on the head.
 
 Hallway
 The hallway is dimly lit, but you can make out a stairwell to the east and an open doorway to the south.
@@ -168,7 +170,8 @@ You are in a large, nicely-furnished living room. As in the bedroom, there are n
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
 
  What now?  north
 [ Closet                                                Score: 15  Moves: 15 ]
@@ -198,7 +201,8 @@ You already have the paper slip!
 
  THE COMMANDS AND VOCABULARY:
 
-The DUDLEY Adventure Game understands a wide variety of commands. However, it has only a limited vocabulary -- so it can get confused. If you give it a word it doesn't understand, it will tell you what word it doesn't know.  Try entering your command again using a different word in place of the one the game objected to. Your commands should generally be in the format:
+The DUDLEY Adventure Game understands a wide variety of commands. However, it has only a limited vocabulary -- so it can get confused.
+ If you give it a word it doesn't understand, it will tell you what word it doesn't know.  Try entering your command again using a different word in place of the one the game objected to. Your commands should generally be in the format:
 
          verb phrase - noun phrase - preposition - noun phrase/object
 
@@ -208,7 +212,8 @@ The DUDLEY Adventure Game understands a wide variety of commands. However, it ha
          EXAMINE THE GUARD AND THE STATUE
          EAT THE CONGEALED SOUP
          HIT THE DEAN WITH THE FLASHLIGHT
-         IGNORE HIM  (HIM refers to last noun mentioned, e.g. the dean) GET THE KNIFE or TAKE THE KNIFE BORROW THE BOOK or RENEW THE BOOK READ IT (IT refers to last noun mentioned, e.g. the book) GET ALL or DROP ALL
+         IGNORE HIM  (HIM refers to last noun mentioned, e.g. the dean) GET THE KNIFE or TAKE THE KNIFE BORROW THE BOOK or RENEW THE BOOK READ IT (IT refers to last noun mentioned, e.g. the book)
+         GET ALL or DROP ALL
          UNLOCK THE DOOR WITH THE STEEL KEY
          TURN ON THE FLASHLIGHT
          DROP THE KEY AND THE BOTTLE
@@ -225,7 +230,12 @@ If the game understands all of the words in your command, but still seems confus
 
  Some GENERAL COMMANDS that can be of great help are:
 
-EXAMINE or READ <object>: Describes the <object> in detail. TAKE <object>: Adds the <object> to your inventory. DROP <object>: Removes the <object> from your inventory. OPEN or CLOSE <object>: Just what it says. LOCK or UNLOCK <object>: Just what it says. WEAR or REMOVE <object>: Some objects can be donned and doffed. EAT or DRINK <object>: Again, just what it says. WAIT or Z: Wastes a turn. Useful when standing in line, etc. VERSION: Displays the version and release date of this copy. AGAIN or G: Repeats last command.
+EXAMINE or READ <object>: Describes the <object> in detail. TAKE <object>: Adds the <object> to your inventory.
+         DROP <object>: Removes the <object> from your inventory.
+         OPEN or CLOSE <object>: Just what it says.
+         LOCK or UNLOCK <object>: Just what it says.
+         WEAR or REMOVE <object>: Some objects can be donned and doffed. EAT or DRINK <object>: Again, just what it says.
+         WAIT or Z: Wastes a turn. Useful when standing in line, etc. VERSION: Displays the version and release date of this copy. AGAIN or G: Repeats last command.
 
  You may address characters in the game in the following manner:
 
@@ -238,10 +248,7 @@ The game uses a number of special commands for various "housekeeping" chores.  T
 
          HELP          May (or may not) give you a hint.
 
-         VIEW          Will allow you to view the various illustrations
-                       available at any location.  For example, VIEW
-                       SCENE will show a picture of the current location,
-                       VIEW DEAN will show a picture of the Dean, etc.
+VIEW          Will allow you to view the various illustrations available at any location.  For example, VIEW SCENE will show a picture of the current location, VIEW DEAN will show a picture of the Dean, etc.
 
          SCORE         Will summarize your progress, so far.
 
@@ -252,25 +259,17 @@ The game uses a number of special commands for various "housekeeping" chores.  T
 
          VERBOSE       Will cause location descriptions to be verbose.
 
-         LOOK          Will give you a full (verbose) description of
-                       your current location.
+LOOK          Will give you a full (verbose) description of your current location.
 
-         LIST EXITS    Will list the obvious (visible) exits from your current
-                       location.  There may be other ways to exit the location
-                       -- but they may not be obvious.
+LIST EXITS    Will list the obvious (visible) exits from your current location.  There may be other ways to exit the location -- but they may not be obvious.
 
-         OOPS          Will allow you to edit (using the cursor keys, and the
-                       delete, insert and backspace keys) your previous
-                       input command.  For example, if you enter THORW ROPE by
-                       mistake, OOPS will enable you to edit this command and
-                       correct it to THROW ROPE.
+OOPS          Will allow you to edit (using the cursor keys, and the delete, insert and backspace keys) your previous input command.  For example, if you enter THORW ROPE by mistake, OOPS will enable you to edit this command and correct it to THROW ROPE.
 
          SAVE          Will save the current game status on disk.
 
          RESTORE       Will restore a previously saved game from disk.
 
-         SCRIPT        Causes output to go to both the screen and a printer
-                       (using the LP1 port).
+SCRIPT        Causes output to go to both the screen and a printer (using the LP1 port).
 
          UNSCRIPT      Causes output to go to the screen (only).
 
@@ -279,9 +278,7 @@ The game uses a number of special commands for various "housekeeping" chores.  T
          NOTIFY        Will cause the game to notify the player whenever the
                        player's score changes -- either up or down.
 
-         QUIT          Quits the current game session.  Always exit using QUIT
-                       -- so the game can erase some temporary data files and
-                       save disk space!
+QUIT          Quits the current game session.  Always exit using QUIT -- so the game can erase some temporary data files and save disk space!
 
  FUNCTION AND ALT-CURSOR KEYS:
 
@@ -327,7 +324,8 @@ You are now carrying the tattered umbrella.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bedroom
-This is the bedroom. There are many bookshelves crammed with assorted junk. A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
+This is the bedroom. There are many bookshelves crammed with assorted junk.
+A window on the south wall seems permanently sealed. There is an open door to the west and a dark opening to the north.
 
  What now?  west
 [ Living Room                                           Score: 15  Moves: 23 ]
@@ -360,7 +358,8 @@ Inside, you see the following:
 [ Living Room                                           Score: 15  Moves: 26 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-The decanter is exquisitely crafted from cut crystal. There is something inside. Which contains:
+The decanter is exquisitely crafted from cut crystal. There is something inside.
+Which contains:
    Sherry wine
 
  What now?  examine radio
@@ -609,7 +608,8 @@ You open the umbrella.
 [ Bathtub                                               Score: 18  Moves: 58 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the faucet on, but nothing happens at first. Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water that runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
+You turn the faucet on, but nothing happens at first.
+Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water that runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
 
 You glance down to see what struck the umbrella just in time to see the object disappear inside the hairball!
 
@@ -699,7 +699,8 @@ The hallway is dimly lit, but you can make out a stairwell to the east. There is
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -707,7 +708,8 @@ This is a pleasant room, carpeted with oriental rugs and comfortably furnished. 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly.
+The door is to the west.
    There is a glass here.
    There is a rather scruffy-looking pigeon here.
 
@@ -728,7 +730,8 @@ You hold the glass under the drip until it is full.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  west
@@ -768,7 +771,8 @@ You are now carrying the fragrant flower.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  east
@@ -776,7 +780,8 @@ This is a pleasant room, carpeted with oriental rugs and comfortably furnished. 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly.
+The door is to the west.
    There is a rather scruffy-looking pigeon here.
 
  What now?  fill glass with water
@@ -790,7 +795,8 @@ You hold the glass under the drip until it is full.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Cozy Room
-This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home. There are doorways to the east, west and south.
+This is a pleasant room, carpeted with oriental rugs and comfortably furnished.  Sun streams in the curtained windows, and although there is a nice fire crackling on the hearth, no one seems to be at home.
+There are doorways to the east, west and south.
    There is a rather scruffy-looking pigeon here.
 
  What now?  south
@@ -893,7 +899,8 @@ You are in an alcove in a maze of steam tunnels.  This is obviously the den of s
 [ Alcove                                                Score: 30  Moves: 94 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-This must be the silverfish's nest!  It is matted together with hair, string, old socks, paper, and whatever else the loathsome bug could scrounge together.  There is an old record album on the bottom of the nest. There are also large rat tracks everywhere.  This is not a safe place!
+This must be the silverfish's nest!  It is matted together with hair, string, old socks, paper, and whatever else the loathsome bug could scrounge together.  There is an old record album on the bottom of the nest.
+There are also large rat tracks everywhere.  This is not a safe place!
 
  What now?  examine skeleton
 [ Alcove                                                Score: 30  Moves: 95 ]
@@ -1036,7 +1043,8 @@ As you carefully ignore the woman's existence, she begins to calm down. After a 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -1103,7 +1111,8 @@ The administrator is too busy applying red tape to his paperwork to pay any atte
 You hoist the knife, but as you try to cut through the mountain of red tape, the administrator looks at you in horror.  He then grabs you firmly by the arm and rushes you out of the building without a second glance!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -1207,7 +1216,8 @@ You are now carrying the pigeon feather.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -1223,7 +1233,8 @@ You are in the midst of a large number of students with calculators and bloodsho
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
  What now?  east
 [ Lecture Hall B                                       Score: 45  Moves: 136 ]
@@ -1252,7 +1263,8 @@ This is a nothing, a naught, a null, a void, an absence.  It is difficult to loo
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
  What now?  down
 [ Computer Room                                        Score: 45  Moves: 140 ]
@@ -1273,7 +1285,8 @@ The computer is permanently on.  There is a port on the side where you can plug 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
  What now?  north
 [ Harvard Yard                                         Score: 45  Moves: 143 ]
@@ -1287,7 +1300,8 @@ You are in the midst of a large number of students with calculators and bloodsho
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -1312,14 +1326,16 @@ You are in the lobby of Lehman Hall. There are exits to the north, south, and we
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Senior Common Room
-This is a cozy, comfortable room, with overstuffed furniture and a large fireplace on the west wall. Hanging on the other walls are several portraits of old and venerable pillars of the community. There are exits to the north and east.
+This is a cozy, comfortable room, with overstuffed furniture and a large fireplace on the west wall. Hanging on the other walls are several portraits of old and venerable pillars of the community.
+There are exits to the north and east.
 
  What now?  north
 [ Private Dining Room                                  Score: 45  Moves: 148 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Private Dining Room
-This is a small, private dining room. There are several tables of students here, talking and eating. You can leave through doors to the south and east.
+This is a small, private dining room. There are several tables of students here, talking and eating.
+You can leave through doors to the south and east.
 
  What now?  east
 [ Private Dining Room                                  Score: 45  Moves: 149 ]
@@ -1346,7 +1362,8 @@ You are in a large, busy dining hall. The tables are full of people eating and t
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Grill
-You are in a small grill area, crammed with people buying food.  It is difficult even to move in such tight quarters. The door is to the west (if you can get to it).
+You are in a small grill area, crammed with people buying food.  It is difficult even to move in such tight quarters.
+The door is to the west (if you can get to it).
    There is an ancient alumnus here, hogging the line.
 
  What now?  examine alumnus
@@ -1469,7 +1486,8 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 The elevator bumps and jerks you to level 3, and you step gratefully through the doors.
 
 Mezzanine
-You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds.
+There is an elevator button on the east wall and an open door to the west.
 
  What now?  examine art
 I don't understand the word 'art' as a noun.
@@ -1499,7 +1517,8 @@ Your sound option is OFF -- so you can't hear anything.  To turn it back on, giv
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Mezzanine
-You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds. There is an elevator button on the east wall and an open door to the west.
+You are on the mezzanine.  From here you can look down on the dining hall to the north, where you see a security guard making his rounds.
+There is an elevator button on the east wall and an open door to the west.
 
  What now?  push button
 [ Elevator                                             Score: 55  Moves: 171 ]
@@ -1517,15 +1536,15 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  west
 [ Lounge                                               Score: 55  Moves: 173 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
@@ -1555,8 +1574,7 @@ Mrs Handy gives you a hug. Mrs J pats your hand and gives you a small steel key,
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
@@ -1587,8 +1605,7 @@ Cynthia Hanson enters the room and says hello.
 The only door is to the east, so you wander back to the lounge.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a washroom door to the northwest.
 
@@ -1647,8 +1664,7 @@ This is one of those machines that dispenses conundrums.  You must have seen the
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -1689,8 +1705,7 @@ Paul Hanson enters the room and frowns at you.  He obviously wonders what you ar
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -1729,8 +1744,7 @@ QUESTION:  What do the Olympics and Boston have in common? ANSWER:  Baseball is 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -1791,7 +1805,8 @@ She thanks you distractedly and wanders off, calling to her co-Master, "Paul, co
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  east
 [ Library                                              Score: 65  Moves: 208 ]
@@ -1817,7 +1832,8 @@ Sshhh!!  You are in the library.  There are books and magazines everywhere. Ther
 [ Library                                              Score: 65  Moves: 210 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-The title of the book is "The Hedge Maze Guide". You flip through it and pause to READ a few passages.
+The title of the book is "The Hedge Maze Guide".
+You flip through it and pause to READ a few passages.
 
  What now?  read red book
 [ Library                                              Score: 65  Moves: 211 ]
@@ -1844,7 +1860,8 @@ This is an IBM desktop with all the bells and whistles. There is a senior playin
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  push button
 [ Elevator                                             Score: 65  Moves: 215 ]
@@ -1897,7 +1914,8 @@ You turn the light on.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Round Room
-This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy.
+There is an electrical outlet here.
 
  What now?  charge light
 [ Round Room                                           Score: 65  Moves: 222 ]
@@ -1954,7 +1972,8 @@ You are in a long, dark corridor with a stairway at the end.  There are doors al
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Animal House
-Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by funky music and cheap beer. There is a hard-core party animal here.
+Oh, no!!  You have stumbled into a den of iniquity!  You are surrounded by funky music and cheap beer.
+There is a hard-core party animal here.
 
  What now?  examine party animal
 [ Animal House                                         Score: 65  Moves: 230 ]
@@ -2000,7 +2019,8 @@ You are in a long, dark corridor with a stairway at the end.  There are doors al
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Peabody Terrace
-You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School.
+There is an open door to the west.
 
  What now?  climb fence
 [ River Bank                                           Score: 70  Moves: 235 ]
@@ -2058,7 +2078,8 @@ This is a subway platform. There are a few people milling about waiting for the 
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Kendall Square
-This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north.
+Several roads lead off in other directions.
 
   Illustrations:   scene
 
@@ -2256,7 +2277,9 @@ You are now wearing the suntan lotion.
 [ Garden Street                                        Score: 80  Moves: 268 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 2, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 2, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Garden Street
 You are standing on a quiet residential street.  A nearby sign tells you that this is Garden Street, which seems appropriate since you can see a small patch of corn off to your north.  The Harvard Police Department is to your east, but a notice on the front door says 'CLOSED FOR REPAIRS.'
@@ -2303,7 +2326,9 @@ He then plucks the largest, plumpest ear of corn within reach and presents it to
 [ Deserted Laboratory                                  Score: 90  Moves: 273 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory.  There is a button on the wall.
@@ -2338,7 +2363,8 @@ You are in the mean streets.  Just keep walking.
 You finally wander into a nicer area.
 
 Kendall Square
-This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north.
+Several roads lead off in other directions.
 
   Illustrations:   scene
 
@@ -2349,7 +2375,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. There
 You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What now?  z
 [z -> wait]
@@ -2388,7 +2415,8 @@ You are in the middle of Harvard Square, surrounded by crowds of people. Harvard
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -2429,7 +2457,8 @@ This is a small, bare chamber with a stairway leading up and a narrow opening to
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Round Room
-This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy.
+There is an electrical outlet here.
 
  What now?  z
 [z -> wait]
@@ -2513,7 +2542,8 @@ This is a dark, creepy basement.  There is a stairway leading up and a narrow op
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Round Room
-This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy. There is an electrical outlet here.
+This is a roughly circular room with exits to the north, south, east and west. There are several old steam pipes and cracked conduits running through here, and the fumes from one of them make you slightly dizzy.
+There is an electrical outlet here.
 
  What now?  charge light
 [ Round Room                                          Score: 100  Moves: 300 ]
@@ -2544,7 +2574,8 @@ You are in a long, dark corridor with a stairway at the end.  There are doors al
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Peabody Terrace
-You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School. There is an open door to the west.
+You are standing in a grassy lot, surrounded on three sides by a chain-link fence.  Through the fence to the north you can see the Charles River and, beyond that, the red brick buildings of the Harvard Business School.
+There is an open door to the west.
 
  What now?  climb fence
 [ River Bank                                          Score: 100  Moves: 304 ]
@@ -2578,7 +2609,8 @@ You drop the yellow tassel.
 Splash!!  You dive into the Charles River.  Fortunately the nose plug closes immediately and you avoid inhaling any water.
 
 Charles River
-You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria. You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
+You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria.
+You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
 
  What now?  down
 [ Underwater                                          Score: 100  Moves: 307 ]
@@ -2609,7 +2641,8 @@ You already have the bass tracks!
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Charles River
-You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria. You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
+You are floating in the Charles River.  The current is slow here, and though the water is fairly clear, you recall stories of toxic bacteria.
+You can't touch bottom with your feet, but you can almost see the riverbed. The bank is to the south.
 
  What now?  south
 [ River Bank                                          Score: 100  Moves: 311 ]
@@ -2633,7 +2666,12 @@ You are on the banks of the Charles River, which flows by to the north.  The riv
 [ River Bank                                          Score: 100  Moves: 312 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You are now carrying the black flashlight. You are now carrying the brown bottle. You are now carrying the brass key. You are now carrying the id card. You are now carrying the pigeon feather. You are now carrying the rare steak. You are now carrying the subway token. You are now carrying the complex doohicky. You are now carrying the yellow tassel.
+You are now carrying the black flashlight. You are now carrying the brown bottle.
+You are now carrying the brass key.
+You are now carrying the id card.
+You are now carrying the pigeon feather. You are now carrying the rare steak.
+You are now carrying the subway token.
+You are now carrying the complex doohicky. You are now carrying the yellow tassel.
 
  What now?  turn off flashlight
 [ River Bank                                          Score: 100  Moves: 313 ]
@@ -2645,7 +2683,9 @@ You turn the flashlight off.
 [ Botanic Gardens                                     Score: 100  Moves: 314 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 4, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 4, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Botanic Gardens
 You find yourself in a large Botanic Gardens.  There is a profusion of plants and flowers here, and several paths lead off in northerly directions.
@@ -3167,7 +3207,9 @@ You are in the midst of a small flower garden. There are paths winding through t
 [ Deserted Laboratory                                 Score: 110  Moves: 393 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory.  There is a button on the wall.
@@ -3195,7 +3237,8 @@ You are in the mean streets.  Just keep walking.
 You finally wander into a nicer area.
 
 Kendall Square
-This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north.
+Several roads lead off in other directions.
 
   Illustrations:   scene
 
@@ -3206,7 +3249,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. There
 You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What now?  z
 [z -> wait]
@@ -3245,7 +3289,8 @@ You are in the middle of Harvard Square, surrounded by crowds of people. Harvard
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3261,7 +3306,8 @@ You are in the midst of a large number of students with calculators and bloodsho
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
  What now?  down
 [ Computer Room                                       Score: 110  Moves: 405 ]
@@ -3292,7 +3338,8 @@ You drop the old sheepskin.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
  What now?  north
 [ Harvard Yard                                        Score: 110  Moves: 410 ]
@@ -3319,7 +3366,9 @@ You are now carrying the appointment slip.
 [ Deserted Laboratory                                 Score: 110  Moves: 413 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 1, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory.  There is a button on the wall.
@@ -3396,7 +3445,8 @@ You are in the mean streets.  Just keep walking.
 You finally wander into a nicer area.
 
 Kendall Square
-This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north. Several roads lead off in other directions.
+This is Kendall Square.  The mean streets of Cambridge are all around you. There are some pretty seedy looking characters here. The subway platform is down, and there is a cheery-looking bar to the north.
+Several roads lead off in other directions.
 
   Illustrations:   scene
 
@@ -3407,7 +3457,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. There
 You drop your token in the turnstile, and descend the stairs. Almost immediately the token magically reappears in your pocket!
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What now?  z
 [z -> wait]
@@ -3439,7 +3490,8 @@ You are in the middle of Harvard Square, surrounded by crowds of people. Harvard
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3475,15 +3527,15 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  west
 [ Lounge                                              Score: 110  Moves: 433 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3496,7 +3548,8 @@ the Senior Tutor.
 As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
 
 Senior Tutor's Office
-This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell.
+There is a door to the northwest.
 
    John Marquand is here, working at his desk.
 
@@ -3507,8 +3560,7 @@ This room is a jumble of papers, files, and cardboard boxes. There are several b
 You tell John that you're not really sure what you're doing here.  He nods and reassures you that neither does anyone else!   He then asks to see your study card.  When you can't produce one, he reminds you that today is the deadline. "Go to University Hall and get a study card," he says. "It has to be turned in today at Mem Hall."  You find yourself ushered out the door.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3519,7 +3571,8 @@ the Senior Tutor.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  push button
 [ Elevator                                            Score: 110  Moves: 437 ]
@@ -3553,7 +3606,8 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3594,7 +3648,8 @@ You finally get on the administrator's nerves.
 He stares pointedly at the door until you depart.
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3674,7 +3729,8 @@ The administrator blocks your way and will not let you leave!
 You give the pound of flesh to the administrator, who weighs it carefully and files it away in a cabinet. He hands you the study card, escorts you to the front door, and waves goodbye as you leave.
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3727,15 +3783,15 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  west
 [ Lounge                                              Score: 120  Moves: 463 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3748,7 +3804,8 @@ the Senior Tutor.
 As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
 
 Senior Tutor's Office
-This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell.
+There is a door to the northwest.
 
    John Marquand is here, working at his desk.
 
@@ -3763,8 +3820,7 @@ John glances at the object in your hand and gives a puzzled blink.
 He waves you out of his office with an admonition to bring him a REAL card next time.
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3775,7 +3831,8 @@ the Senior Tutor.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  push button
 [ Elevator                                            Score: 120  Moves: 467 ]
@@ -3809,7 +3866,8 @@ You are in Harvard Yard.  There are students everywhere, most of them in a treme
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3859,7 +3917,8 @@ He gazes at them intently for a few seconds and then hands them back to you.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -3895,15 +3954,15 @@ You are in a small elevator.  On the wall are buttons numbered 1 to 4.
 The elevator bumps and jerks you to level 4, and you step gratefully through the doors.
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  west
 [ Lounge                                              Score: 125  Moves: 481 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3916,7 +3975,8 @@ the Senior Tutor.
 As you begin to enter the door, one of the students yells at you, "Hey!  I'm next!  Wait your turn."  When you show him the appointment slip, he looks at it with surprise, and then sits down muttering under his breath. You open the door and enter.
 
 Senior Tutor's Office
-This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell. There is a door to the northwest.
+This room is a jumble of papers, files, and cardboard boxes. There are several bottles of wine occupying a wire rack on the east wall, and numerous back issues of the Harvard Lampoon lie scattered about.  On the desk are a phone, a lamp, and an inkwell.
+There is a door to the northwest.
 
    John Marquand is here, working at his desk.
 
@@ -3933,8 +3993,7 @@ You dip the feather into the bottle of ink.
 John smiles at your ingenuity and then takes the quill and signs your study card with a flourish.  He hands you the card and the quill and then sees you to the door.  As you leave, he takes the appointment slip:  "You won't be needing this anymore.  Now take your card to Mem Hall before you forget."
 
 Lounge
-This is the lounge.  There are several students sitting here, waiting to see
-the Senior Tutor.
+This is the lounge.  There are several students sitting here, waiting to see the Senior Tutor.
   There are large doors to the north, east, west, southwest, and southeast.
    There is a small steel key here.
    There is a small door to the northwest.
@@ -3945,7 +4004,8 @@ the Senior Tutor.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  east
 [ Library                                             Score: 135  Moves: 486 ]
@@ -3976,7 +4036,8 @@ You get the librarian's attention and ask to borrow the book.  After checking yo
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Top Floor
-You are on the top floor of Lehman Hall. There are doors to the east and west, and an elevator button against the south wall.
+You are on the top floor of Lehman Hall.
+There are doors to the east and west, and an elevator button against the south wall.
 
  What now?  push button
 [ Elevator                                            Score: 135  Moves: 490 ]
@@ -4029,7 +4090,8 @@ Another voice replies, "No way!  Just shelve it under Legal Ethics.  No-one ever
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Harvard Yard
-You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere. There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
+You are standing beside the statue of John Harvard.  The pigeons fly off at your approach, but there are still flocks of tourists everywhere.
+There are paths leading in many directions.  Harvard Square is to the east, and University Hall lies to the west.
 
   Illustrations:   scene
 
@@ -4104,7 +4166,9 @@ There is a large, gothic building to your south, with a constant stream of peopl
 [ Banks Street                                        Score: 155  Moves: 504 ]
  Really now. How can you enjoy the game with SOUND OFF?!
 
-You turn the knob to 3, and the doohicky starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 3, and the doohicky starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Banks Street
 You are standing on a busy residential corner.  The traffic roars by, creating an impassible barrier to your north, and you are blocked in on the south and west by heavy construction equipment.  The building to your east is under renovation, and several workmen are hurrying in and out with lumber, plaster, carpeting, and paint.
@@ -4202,7 +4266,8 @@ You are now wearing the black gown.
  Really now. How can you enjoy the game with SOUND OFF?!
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly.
+The door is to the west.
 
  What now?  clean mortarboard
 [ Bathroom                                            Score: 170  Moves: 517 ]
@@ -4263,7 +4328,8 @@ In testimony whereof the official seal has been appended to these letters on thi
 [ Stage                                               Score: 200  Moves: 521 ]
 *** Congratulations.  You have won the game. ***
 
-Your score is 200 (out of 200 possible). You have visited 114 locations (out of 127 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 114 locations (out of 127 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

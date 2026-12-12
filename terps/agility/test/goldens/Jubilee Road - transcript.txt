@@ -42,9 +42,12 @@ You flick through the magazine and find it is mostly houses and advertisements f
      AREA - NEWFIELD
             JUBILLE ROAD to ARKWRIGHT ROAD
 
-It is hereby applyed that the area stated in the above on behalf of the applicator is under purchase contract to build on the said site. All enquires and protest to plan site to be brought to Council application centre by two weeks of advertised date. Telephone 2121 for information.
+It is hereby applyed that the area stated in the above on behalf of the applicator is under purchase contract to build on the said site.
+            All enquires and protest to plan site to be brought to Council application centre by two weeks of advertised date.
+            Telephone 2121 for information.
 
-When you have finished trying to read the advert, you are shocked that you only have one whole day to put a stop to the building on your road. You must organise a petition straight away!
+When you have finished trying to read the advert, you are shocked that you only have one whole day to put a stop to the building on your road.
+You must organise a petition straight away!
 
 > search area
 [ Inside 'Lodge'                                          Score: 3  Moves: 4 ]
@@ -170,7 +173,8 @@ You are currently on the famous Jubilee road that runs from an east, west direct
 
 > push entrance
 [ 'King Henry'                                           Score: 5  Moves: 27 ]
-You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    The bar entrance flap
    Cathy
@@ -264,7 +268,8 @@ You have opened the door.
 [ Hallway of no.6                                        Score: 7  Moves: 45 ]
 You go through the front door of 6 Jubilee road, closing it behind you.
 
-You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -285,7 +290,8 @@ You pick up the unit key.
 
 > w
 [ Hallway of no.6                                        Score: 8  Moves: 49 ]
-You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -320,7 +326,8 @@ You pick up the small key.
 
 > s
 [ Hallway of no.6                                        Score: 9  Moves: 56 ]
-You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -372,7 +379,8 @@ You are at the top of the staircase that leads downwards toward the hallway of 6
 
 > d
 [ Hallway of no.6                                       Score: 10  Moves: 66 ]
-You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area. A set of stairs lead upwards, just next to where you currently are.
+You are currently inside the hallway of the home belonging to the newly weds Graham and Cathy, who live on Jubilee road. This hallway is beautifully decorated in matching carpet and wallpaper. To the north is the entrance to what appears to be the kitchen, whilst to the east is the living area.
+A set of stairs lead upwards, just next to where you currently are.
    Number six's front door
    A ferrari novelty telephone
 
@@ -546,7 +554,8 @@ You are currently at the top of the staircase, which from here you can easily ge
 [ Main bedroom                                          Score: 10  Moves: 98 ]
 From behind the bathroom door, you can hear noises!
 
-You are inside the main bedroom that overlooks the main road below. As with the rest of this house, this room is fashioned in the style of the turn of the century. It has a large single bed and furniture to match the wooden styles. Walking north brings out to the landing area.
+You are inside the main bedroom that overlooks the main road below.
+As with the rest of this house, this room is fashioned in the style of the turn of the century. It has a large single bed and furniture to match the wooden styles. Walking north brings out to the landing area.
    A single bed
 
 > look under bed
@@ -564,7 +573,8 @@ You are currently at the top of the staircase, which from here you can easily ge
 
 > knock on bathroom door
 [ Top of stairs                                        Score: 10  Moves: 102 ]
-You knock on the bathroom door and the noises suddenly stop, after a few seconds, both Mrs Cake and what looks like a waterboard repairman appear. Mrs Cake looks at you saying "Oh Rita, I didn't know you were here!" She looks quite embarrassed, you being here right now!
+You knock on the bathroom door and the noises suddenly stop, after a few seconds, both Mrs Cake and what looks like a waterboard repairman appear. Mrs Cake looks at you saying "Oh Rita, I didn't know you were here!"
+She looks quite embarrassed, you being here right now!
 
 > search waterboard
 [ Top of stairs                                        Score: 10  Moves: 103 ]
@@ -671,7 +681,8 @@ Here is the back storeroom for 'Garys' mini-market, where Gary and his assistant
 
 > u
 [ Top of back stairs                                   Score: 12  Moves: 120 ]
-You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here. To the south is the entrance to the flat.
+You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here.
+To the south is the entrance to the flat.
 
 > s
 [ Inside flat                                          Score: 12  Moves: 121 ]
@@ -679,7 +690,8 @@ You are inside the flat located over the market shop. You hear that this flat is
 
 > nw
 [ Kitchen                                              Score: 12  Moves: 122 ]
-You are inside the now unused kitchen area in the flat above the market shop. You can see the usual kitchen furniture, like cabinets and a sink unit. To the south is the living room area.
+You are inside the now unused kitchen area in the flat above the market shop. You can see the usual kitchen furniture, like cabinets and a sink unit.
+To the south is the living room area.
    The Kitchen sink unit
    A can of dog food
 
@@ -699,7 +711,8 @@ You are inside the flat located over the market shop. You hear that this flat is
 
 > n
 [ Top of back stairs                                   Score: 12  Moves: 126 ]
-You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here. To the south is the entrance to the flat.
+You are at the top of the stairs that leads from the back storeroom of the mini-market to the private flat, which is located here.
+To the south is the entrance to the flat.
 
 > d
 [ Back storeroom                                       Score: 12  Moves: 127 ]
@@ -831,7 +844,9 @@ You can hear and see a large dog barking at you from number 8.
 
 You can hear and see a large dog barking at you from number 8.
 
-You ask Craig the taxi driver to sign your petition to save the road. He takes the petition and reads it saying how terrible this all is. He thanks you for bringing this to his notice and tells you that this is the first time he has heard about these plans.
+You ask Craig the taxi driver to sign your petition to save the road.
+He takes the petition and reads it saying how terrible this all is.
+He thanks you for bringing this to his notice and tells you that this is the first time he has heard about these plans.
 
 > sw
 [ No.8 Garden                                          Score: 14  Moves: 147 ]
@@ -991,7 +1006,8 @@ You knock on the front door of number three and wait, after about a minute Arthu
 
 > give newspaper to arthur
 [ Jubilee Road                                         Score: 15  Moves: 173 ]
-You had over the racing newspaper with the tips for todays meeting to Arthur. He seems delighted with the prospect of making a tidy sum on the nags. He tells you that he'll sign the petition now.
+You had over the racing newspaper with the tips for todays meeting to Arthur. He seems delighted with the prospect of making a tidy sum on the nags.
+He tells you that he'll sign the petition now.
 
 > sign pad
 [ Jubilee Road                                         Score: 16  Moves: 174 ]
@@ -1086,7 +1102,8 @@ You are currently on the famous Jubilee road that runs from an east, west direct
 
 > push entrance
 [ 'King Henry'                                         Score: 17  Moves: 193 ]
-You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    A glass of sherry
    The bar entrance flap
@@ -1098,7 +1115,8 @@ You are currently inside the extremly popular 'King Henry' public bar. You are i
 [ 'King Henry'                                         Score: 18  Moves: 194 ]
 As you enter the 'King Henry' pub, Cathy from number six spots you and says hello.
 
-Now you have made Arthur turn up for work, you can finally get the signature of Bill the owner of the 'Kings head' pub. He signs telling you, that it must of been harder than i think it was, to make Arthur turn up today. He doesn't know how right he is.
+Now you have made Arthur turn up for work, you can finally get the signature of Bill the owner of the 'Kings head' pub. He signs telling you, that it must of been harder than i think it was, to make Arthur turn up today.
+He doesn't know how right he is.
 
 > ask beth about pad
 [ 'King Henry'                                         Score: 18  Moves: 195 ]
@@ -1205,7 +1223,8 @@ You are at the top of the back stairs of the public bar. To your west is an entr
 
 > knock on door
 [ Top of stairs                                        Score: 19  Moves: 216 ]
-You knock on the bedroom door and a the voice of Nicky replies saying "If thats you beth, i'm not coming out." You let her know that you are here instead and she opens the door for you.
+You knock on the bedroom door and a the voice of Nicky replies saying "If thats you beth, i'm not coming out."
+You let her know that you are here instead and she opens the door for you.
 
 > go door
 [ Bedroom                                              Score: 19  Moves: 217 ]
@@ -1270,7 +1289,8 @@ You are now behind the bar of the 'King Henry' pub. From here the drinks are mad
 
 > go flap
 [ 'King Henry'                                         Score: 21  Moves: 230 ]
-You are currently inside the extremly popular 'King Henry' public bar. You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
+You are currently inside the extremly popular 'King Henry' public bar.
+You are infront of the bar and are able to see all the comings and goings of this pub. The public toilets stand to the northeast and east, whilst to the south is the exit, via a doorway.
    The pubs swing entrance door
    A glass of sherry
    The bar entrance flap
@@ -1295,7 +1315,8 @@ You cannot enter the charity shop at the moment, because it is temporarily close
 [ Charity shop                                         Score: 21  Moves: 234 ]
 You walk into the charity shop via the entrance which is open.
 
-You are currently inside the Charity Shop at the end of Jubilee road. All around you lie bargins galore, much of which are second hand clothes. Northwards is the exit to the main road, via a doorway.
+You are currently inside the Charity Shop at the end of Jubilee road.
+All around you lie bargins galore, much of which are second hand clothes. Northwards is the exit to the main road, via a doorway.
    Some second hand clothes
    Tom Wilton
 
@@ -1427,7 +1448,8 @@ You are now inside the very popular 'Garys' mini-market store. Around you are th
 
 > give pad to gary
 [ Inside market                                        Score: 23  Moves: 258 ]
-You hand over the petition to mr Robinson the local council officer, who after reading through the petition with all the signatures written inside, looks very pleased with you. "What a great job you've done Rita, Excellent work." With that he tells you he'll head off to the planning dept. straight away and stop this maddness building project. It looks like you've finally done it.
+You hand over the petition to mr Robinson the local council officer, who after reading through the petition with all the signatures written inside, looks very pleased with you. "What a great job you've done Rita, Excellent work." With that he tells you he'll head off to the planning dept. straight away and stop this maddness building project.
+It looks like you've finally done it.
 
 ***** You have won! *****
 

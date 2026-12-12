@@ -43,7 +43,8 @@ You are in the middle of an east-west tunnel. The tunnel does not seem very stab
 
 > get pickax
 [ East/West Tunnel                                        Score: 0  Moves: 3 ]
-The hole to the east in the tunnel is a bit too small for a character of your stature. Looks like you'll have to dig some of the mortar away. You pick up the rusty pickax.
+The hole to the east in the tunnel is a bit too small for a character of your stature. Looks like you'll have to dig some of the mortar away.
+You pick up the rusty pickax.
 
 > get cloth
 [ East/West Tunnel                                        Score: 0  Moves: 4 ]
@@ -134,7 +135,8 @@ Time passes...
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 5 locations (out of 6 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 5 locations (out of 6 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

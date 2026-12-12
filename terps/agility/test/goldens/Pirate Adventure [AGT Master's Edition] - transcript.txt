@@ -198,7 +198,8 @@ For some reason, you can't see anything here.
 
 > light torch
 [ Large Cavern                                           Score: 0  Moves: 26 ]
-You are stumbling around in the dark -- which could be quite dangerous!  You could easily break your neck. OK... you light the torch.
+You are stumbling around in the dark -- which could be quite dangerous!  You could easily break your neck.
+OK... you light the torch.
 
 > go shed
 [ Tool Shed                                              Score: 0  Moves: 27 ]
@@ -1212,7 +1213,8 @@ You drop the gold doubloons.
 > score
 You are a noble and brave adventurer!  You are also a winner!
 
-Your score is 100 (out of 100 possible). You have visited 22 locations (out of 26 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 22 locations (out of 26 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

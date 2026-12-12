@@ -27,10 +27,7 @@ Your head is tilted back and you are marveling at the gorgeous, billowing white 
 
 The clouds are so fantastically formed that you lapse into your old childhood game of imagining shapes and faces on their surfaces.  Look, there's a piggy; and there's a ducky; and there's Uncle Fred; and there's a Tyrannosaurus Rex locked in mortal combat with Godzilla.
 
-     At complete peace with yourself and the universe, you gently lower your
-head to gaze off at the horizon and discover that it's not where you expected
-it to be.  In fact, to your utter astonishment, you notice that the ground is
-in a rather unusual place.........straight ahead.
+At complete peace with yourself and the universe, you gently lower your head to gaze off at the horizon and discover that it's not where you expected it to be.  In fact, to your utter astonishment, you notice that the ground is in a rather unusual place.........straight ahead.
 
      How bloody inconvenient!
 
@@ -88,7 +85,8 @@ You are floating through the air securely strapped in your parachute harness, bu
 
    It sure is cold in here. Brrr!
 
-Everything looks fuzzy and slightly out-of-focus and your stomach feels a little queasy. Your balance and coordination seem to be somewhat affected.
+Everything looks fuzzy and slightly out-of-focus and your stomach feels a little queasy.
+Your balance and coordination seem to be somewhat affected.
 
 You are in an Ice Cave, an area the size of a large convention hall. The highest part of the ceiling is at least forty feet above you.
 
@@ -539,7 +537,8 @@ The point of the pick strikes the block of ice and a couple of small shatter-lin
 
 > strike block with icepick
 [ Dead End                                              Score: 60  Moves: 75 ]
-The point strikes the block again and the shatter-lines multiply and widen just a bit.  The ice block is still pretty solid. Surely you can find something better to do.  It's pretty damn cold in here and your breathing is getting rapid and difficult from all this exertion.
+The point strikes the block again and the shatter-lines multiply and widen just a bit.  The ice block is still pretty solid.
+Surely you can find something better to do.  It's pretty damn cold in here and your breathing is getting rapid and difficult from all this exertion.
 
 > strike block with icepick
 [ Dead End                                              Score: 70  Moves: 76 ]
@@ -661,19 +660,24 @@ You have entered the lobby of an old abandoned theater.  Littering the floor are
 
 > n
 [ Rear of Old Theater                                   Score: 90  Moves: 95 ]
-This is the rear of an old abandoned theater.  Where lavish seats were once securely anchored to the floor is now a forest of twisted wooden brackets reaching upward like pleading, emaciated arms toward bleak emptyness.  The muted light providing eerie illumination emanates from several badly cracked, opaque glass skylights in the expansive arched ceiling high above. Down the center aisle to the north is the stage.
+This is the rear of an old abandoned theater.  Where lavish seats were once securely anchored to the floor is now a forest of twisted wooden brackets reaching upward like pleading, emaciated arms toward bleak emptyness.  The muted light providing eerie illumination emanates from several badly cracked, opaque glass skylights in the expansive arched ceiling high above.
+Down the center aisle to the north is the stage.
 
 > n
 [ Center of Old Theater                                 Score: 90  Moves: 96 ]
-As you move through the theater you marvel at what, in its time, must have been the opulent queen of entertainment houses.  Torn remnants of once priceless European and Turkish tapestries hang precariously from cracked and crumbling walls, their tattered remains but an agonizing allusion of their original impecable craftsmanship and incredible beauty. To the north is the stage, and the rear of the theater is to the south.
+As you move through the theater you marvel at what, in its time, must have been the opulent queen of entertainment houses.  Torn remnants of once priceless European and Turkish tapestries hang precariously from cracked and crumbling walls, their tattered remains but an agonizing allusion of their original impecable craftsmanship and incredible beauty.
+To the north is the stage, and the rear of the theater is to the south.
 
 > n
 [ Front of Old Theater                                  Score: 90  Moves: 97 ]
-This is the front of the old abandoned theater.  From here, there is an excellent view of the stage.  The massive blue-velvet curtains which once were drawn before the magical platform of the performing artists, arousing awaiting audiences in anxious anticipation of the evening's entertainment, now lay rat-chewed and rotting on its floor. Wooden steps lead down to the orchestra pit.  To the south lies the center and, further back, the rear of the theater.
+This is the front of the old abandoned theater.  From here, there is an excellent view of the stage.  The massive blue-velvet curtains which once were drawn before the magical platform of the performing artists, arousing awaiting audiences in anxious anticipation of the evening's entertainment, now lay rat-chewed and rotting on its floor.
+Wooden steps lead down to the orchestra pit.  To the south lies the center and, further back, the rear of the theater.
 
 > d
 [ Orchestra Pit                                         Score: 90  Moves: 98 ]
-The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+The floor of the pit is seven feet below the level of the stage.
+A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores.
+The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
 
 > w
 [ West Tunnel                                           Score: 90  Moves: 99 ]
@@ -687,7 +691,8 @@ Bits and pieces of once-colorful costumes lay torn and decaying on the floor of 
 
 > u
 [ Backstage West                                       Score: 90  Moves: 101 ]
-The curtains and lighting were once controlled from this backstage area. Nothing much is left in here, thanks to rodents and vandals. Wood steps lead down into darkness.
+The curtains and lighting were once controlled from this backstage area. Nothing much is left in here, thanks to rodents and vandals.
+Wood steps lead down into darkness.
 
    There is a pointed wood stake here.
    There is a wood mallet here.
@@ -723,7 +728,8 @@ Okey Dokey, you are now carrying the WHITE FLASHLIGHT.
 
 > u
 [ Backstage West                                       Score: 90  Moves: 108 ]
-The curtains and lighting were once controlled from this backstage area. Nothing much is left in here, thanks to rodents and vandals. Wood steps lead down into darkness.
+The curtains and lighting were once controlled from this backstage area. Nothing much is left in here, thanks to rodents and vandals.
+Wood steps lead down into darkness.
 
    There is a glass bottle here.
 
@@ -735,7 +741,9 @@ The mummy is walking slowly toward you, arms outstretched, legs locked at the kn
 
 > e
 [ Stage                                                Score: 90  Moves: 110 ]
-From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor. The orchestra pit is accessible by means of a stairway down. Stage wings lie to the east and west.
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor.
+The orchestra pit is accessible by means of a stairway down.
+Stage wings lie to the east and west.
 
    At the rear of the stage is a large, paneled door.
 
@@ -755,7 +763,8 @@ This area was one used to provide eerie off-stage sound effects for selected per
 [ Damp Cellar                                          Score: 90  Moves: 113 ]
 You stumble down the iron steps of the spiral staircase, ending your journey with an unexpected drop into the room below. Fortunately, you are not injured because you have landed feet-first in some soft, damp mud.  You look up and discover that the steps have rusted away ten feet above your head.
 
-This is a foreboding, dank cellar deep in the ground under the theater. The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
+This is a foreboding, dank cellar deep in the ground under the theater.
+The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
 
    An ancient wood coffin sits atop a pedestal in the center of the room.
 
@@ -771,9 +780,12 @@ As the mallet arcs in descent toward the pointed stake held over his heart, the 
 
 > look
 [ Damp Cellar                                         Score: 120  Moves: 116 ]
-The mummy lumbers into the room and seeing that the vampire is about to go for your throat, grabs the wood stake from the floor and interposes himself in front of the advancing bloodsucker. The vampire shrieks with rage and sinks his vicious teeth into the cloth wrapping around the mummy's neck.  At that precise moment, the mummy manages to plunge the wood stake into the vampire's heart, and the two antagonists fall writhing and screaming onto the pedestal, smashing it to splinters. A moment later, their wretched lives at an end, the mummy and the vampire vanish into another plane of existence, only to re-emerge occasionally in old B-movies on late night television.
+The mummy lumbers into the room and seeing that the vampire is about to go for your throat, grabs the wood stake from the floor and interposes himself in front of the advancing bloodsucker.
+The vampire shrieks with rage and sinks his vicious teeth into the cloth wrapping around the mummy's neck.  At that precise moment, the mummy manages to plunge the wood stake into the vampire's heart, and the two antagonists fall writhing and screaming onto the pedestal, smashing it to splinters.
+A moment later, their wretched lives at an end, the mummy and the vampire vanish into another plane of existence, only to re-emerge occasionally in old B-movies on late night television.
 
-This is a foreboding, dank cellar deep in the ground under the theater. The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
+This is a foreboding, dank cellar deep in the ground under the theater.
+The dirt underfoot is damp, and a putrid, musty odor stings your nostrils. An overpowering sensation of rancor and horrid death causes you to shutter, raising goose-bumps all over your flesh.
 
    There is a flashlight here. (Providing light)
    There is a pointed wood stake here.
@@ -800,11 +812,15 @@ This is the center of a dark tunnel extending eastward from the orchestra pit.  
 
 > w
 [ Orchestra Pit                                       Score: 120  Moves: 121 ]
-The floor of the pit is seven feet below the level of the stage. A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores. The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
+The floor of the pit is seven feet below the level of the stage.
+A forty-member orchestra could have performed in here easily, with plenty of room to spare. Crushed and splintered walnut music stands lay scattered about, competing for space with shredded scraps of yellowed paper that once contained the notes of magnificent musical scores.
+The front of the former seating area of the theater is up wooden steps to the south.  To the northeast is a stairway leading up to the stage. To the east and to the west are tunnels leading away from the pit.
 
 > ne
 [ Stage                                               Score: 120  Moves: 122 ]
-From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor. The orchestra pit is accessible by means of a stairway down. Stage wings lie to the east and west.
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor.
+The orchestra pit is accessible by means of a stairway down.
+Stage wings lie to the east and west.
 
    At the rear of the stage is a large, paneled door.
 
@@ -831,7 +847,8 @@ This area was one used to provide eerie off-stage sound effects for selected per
 
 > fire phantom with gun
 [ Backstage East                                      Score: 150  Moves: 126 ]
-Wyatt Earp you're not, but a powerful green ray of protoplasm streams from the gun and strikes the hideous phantom, changing his already semi-solid state into a driblet of disconnected molecules which float out of the doorway to be lost forever in the fog. As you turn to leave the room, your foot kicks something on the floor.
+Wyatt Earp you're not, but a powerful green ray of protoplasm streams from the gun and strikes the hideous phantom, changing his already semi-solid state into a driblet of disconnected molecules which float out of the doorway to be lost forever in the fog.
+As you turn to leave the room, your foot kicks something on the floor.
 
 > get key
 [ Backstage East                                      Score: 150  Moves: 127 ]
@@ -839,7 +856,9 @@ Okey Dokey, you are now carrying the SKELETON KEY.
 
 > w
 [ Stage                                               Score: 150  Moves: 128 ]
-From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor. The orchestra pit is accessible by means of a stairway down. Stage wings lie to the east and west.
+From the stage, the deplorable shape of the entire theater can be sadly surveyed.  What is left of the massive blue-velvet curtain lies in filthy heaps on the debris-strewn floor.
+The orchestra pit is accessible by means of a stairway down.
+Stage wings lie to the east and west.
 
    At the rear of the stage is a large, paneled door.
 
@@ -872,8 +891,7 @@ There are no visible signs of injury to your body, but the breathing is labored 
 
        Your spirit enters your body and your life is restored.
 
-      You know you have learned a valuable lesson from all this,
-               but whatever it is somehow escapes you.
+You know you have learned a valuable lesson from all this, but whatever it is somehow escapes you.
 
                            ~~~~~~~~~~~~~~
 

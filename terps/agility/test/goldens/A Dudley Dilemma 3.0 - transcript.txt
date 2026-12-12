@@ -53,7 +53,8 @@ You see a slip of paper on the floor and bend to pick it up.
 
 THE COMMANDS AND VOCABULARY:
 
-The DUDLEY Adventure Game understands a wide variety of commands. However, it has only a limited vocabulary -- so it can get confused. If you give it a word it doesn't understand, it will tell you what word it doesn't know.  Try entering your command again using a different word in place of the one the game objected to. Your commands should generally be in the format:
+The DUDLEY Adventure Game understands a wide variety of commands. However, it has only a limited vocabulary -- so it can get confused.
+If you give it a word it doesn't understand, it will tell you what word it doesn't know.  Try entering your command again using a different word in place of the one the game objected to. Your commands should generally be in the format:
 
          verb - noun phrase - preposition - object
 
@@ -62,7 +63,8 @@ For example:
          DROP BOOK IN SLOT
          EAT THE CONGEALED SOUP
          HIT THE GUARD WITH THE FLASHLIGHT
-         IGNORE HIM (HIM refers to last noun mentioned, i.e. the GUARD) BORROW THE BOOK or RENEW THE BOOK READ IT (IT refers to last noun mentioned, i.e. the BOOK) GET KNIFE or TAKE KNIFE GET ALL or DROP ALL
+         IGNORE HIM (HIM refers to last noun mentioned, i.e. the GUARD) BORROW THE BOOK or RENEW THE BOOK READ IT (IT refers to last noun mentioned, i.e. the BOOK)
+         GET KNIFE or TAKE KNIFE GET ALL or DROP ALL
          UNLOCK DESK WITH THE STEEL KEY
          NORTH or N
          TURN ON THE FLASHLIGHT
@@ -73,7 +75,16 @@ If the game understands all of the words in your command, but still seems confus
 
 Some GENERAL COMMANDS that can be of great help are:
 
-EXAMINE or EX <object>: Describes the <object> in detail. READ <object>: Reveals what is written on the <object>. OPEN or CLOSE <object>: Just what it says. LOCK or UNLOCK <object>: Just what it says. WEAR or REMOVE <object>: Some objects can be donned and doffed. EAT or DRINK <object>: Again, just what it says. LOOK or L: Describes your immediate surroundings. AGAIN or G: Repeats the previous command. TAKE <object>: Adds the <object> to your inventory. DROP <object>: Removes the <object> from your inventory. WAIT or Z: Wastes a turn. Useful when standing in line, etc.
+     EXAMINE or EX <object>: Describes the <object> in detail.
+     READ <object>: Reveals what is written on the <object>.
+     OPEN or CLOSE <object>: Just what it says.
+     LOCK or UNLOCK <object>: Just what it says.
+     WEAR or REMOVE <object>: Some objects can be donned and doffed. EAT or DRINK <object>: Again, just what it says.
+     LOOK or L: Describes your immediate surroundings.
+     AGAIN or G: Repeats the previous command.
+     TAKE <object>: Adds the <object> to your inventory.
+     DROP <object>: Removes the <object> from your inventory.
+     WAIT or Z: Wastes a turn. Useful when standing in line, etc.
 
 You may address characters in the game in the following manner:
 
@@ -95,17 +106,11 @@ The game uses a number of special commands that are standard for many adventure 
 
        VERBOSE         Causes location descriptions to be verbose.
 
-       LOOK or L       Gives you a full (verbose) description of
-                       your current location.
+LOOK or L       Gives you a full (verbose) description of your current location.
 
-       LIST EXITS      Lists the obvious (visible) exits from your
-                       current location.  There may be other ways to exit
-                       the location, but they may not be obvious.
+LIST EXITS      Lists the obvious (visible) exits from your current location.  There may be other ways to exit the location, but they may not be obvious.
 
-       OOPS            Allows you to edit your previous command using
-                       the cursor keys, and the delete, insert and backspace
-                       keys. For example, if you enter RAED BOOK by mistake,
-                       OOPS enables you to correct this command to READ BOOK.
+OOPS            Allows you to edit your previous command using the cursor keys, and the delete, insert and backspace keys. For example, if you enter RAED BOOK by mistake, OOPS enables you to correct this command to READ BOOK.
 
        SAVE            Saves the current game status.
 
@@ -114,8 +119,8 @@ The game uses a number of special commands that are standard for many adventure 
        SOUND ON/OFF    Just what it says.
 
        VIEW            Allows you to view the various Illustrations
-                       to VIEW at any location.  For example, VIEW SCENE 
-                       will show a picture of the current location, 
+                       to VIEW at any location.  For example, VIEW SCENE
+                       will show a picture of the current location,
                        VIEW TOKEN will show a picture of the TOKEN, etc.
 
        NOTIFY          Causes the game to notify the player whenever the
@@ -590,7 +595,8 @@ You open the umbrella.
 
  What Now?  turn faucet
 [ Bathtub                                               Score: 20  Moves: 65 ]
-You turn the faucet on, but nothing happens at first. Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water, which runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
+You turn the faucet on, but nothing happens at first.
+Then with a loud THUMP, something strikes the umbrella and lands at your feet, followed by a cascade of filthy scalding water, which runs harmlessly off the umbrella and down the drain. You fumble to turn off the faucet, and after a few seconds the water trickles to a halt. You give the faucet a powerful twist to make sure it stays off.
 
  What Now?  look
 [ Bathtub                                               Score: 20  Moves: 66 ]
@@ -850,9 +856,7 @@ You are in a maze of steam tunnels.
 [ Dead End                                             Score: 30  Moves: 105 ]
 
 Dead End
-You are at a dead end in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
-There are also large rat tracks everywhere. This is not a safe place!
+You are at a dead end in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here. There are also large rat tracks everywhere. This is not a safe place!
 There are openings to the east and north.
   There is an electrical outlet here.
    There is a matted nest in one corner.
@@ -861,9 +865,7 @@ There are openings to the east and north.
 
  What Now?  examine nest
 [ Dead End                                             Score: 30  Moves: 106 ]
-This must have been the silverfish's nest!  It is matted together with hair,
-string, old socks, paper, and whatever else the loathsome bug could scrounge
-together.
+This must have been the silverfish's nest!  It is matted together with hair, string, old socks, paper, and whatever else the loathsome bug could scrounge together.
   There is an old record album on the bottom of the nest.
 
  What Now?  examine album
@@ -889,9 +891,7 @@ Inside, you see the following:
 [ Dead End                                             Score: 30  Moves: 110 ]
 
 Dead End
-You are at a dead end in a maze of steam tunnels.  This is obviously the den
-of some huge animal.  The stench is awful, and it is much too quiet here.
-There are also large rat tracks everywhere. This is not a safe place!
+You are at a dead end in a maze of steam tunnels.  This is obviously the den of some huge animal.  The stench is awful, and it is much too quiet here. There are also large rat tracks everywhere. This is not a safe place!
 There are openings to the east and north.
   There is an electrical outlet here.
    There is a matted nest in one corner.
@@ -1019,7 +1019,8 @@ You are in a large, busy dining hall. The tables are full of people eating and t
 
  What Now?  south
 [ Harvard Yard                                         Score: 35  Moves: 128 ]
-Mike senses that you're up to no good and grabs you firmly by the collar. You are escorted to the front door and deposited outside without further ado.
+Mike senses that you're up to no good and grabs you firmly by the collar.
+You are escorted to the front door and deposited outside without further ado.
 
 Harvard Yard
 You are in Harvard Yard.  There are students everywhere, most of them in a tremendous hurry.  The entrance to Lehman Hall is to the north, Widener Library is off to the west, and to the south you can see the statue of John Harvard, playing host to a crowd of tourists (and several pigeons).
@@ -1323,7 +1324,8 @@ You are in the midst of a large number of students with calculators and bloodsho
 [ Science Center                                       Score: 45  Moves: 177 ]
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
 The exit to Harvard Yard is north.
 
@@ -1347,7 +1349,8 @@ This is a nothing, a naught, a null, a void, an absence.  It is difficult to loo
 [ Science Center                                       Score: 45  Moves: 181 ]
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
 The exit to Harvard Yard is north.
 
@@ -1366,7 +1369,8 @@ The computer is permanently on.  There is a port on the side where you can inser
 [ Science Center                                       Score: 45  Moves: 184 ]
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
 The exit to Harvard Yard is north.
 
@@ -1445,7 +1449,8 @@ A scuffle breaks out ahead of you.  Someone who tried to cut in line is beaten s
  What Now?  z
 [z -> wait]
 [ Harvard Yard                                         Score: 45  Moves: 196 ]
-You have arrived!  The registrar asks for your card.  When you can't produce one, she glares at you with barely concealed contempt and says, "Next." You slink out of the building in disgrace.
+You have arrived!  The registrar asks for your card.  When you can't produce one, she glares at you with barely concealed contempt and says, "Next."
+You slink out of the building in disgrace.
 
 Harvard Yard
 There is a large, gothic building to your south, with a constant stream of people passing in and out. This is Memorial Hall (Mem Hall to the locals), one of Harvard's most cherished landmarks.
@@ -2175,7 +2180,8 @@ Seconds later the train pulls to a halt, and he disappears through the open door
 You feel that tingle in your pocket again. The token has reappeared.
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What Now?  up
 [ Kendall Square                                       Score: 75  Moves: 302 ]
@@ -2372,7 +2378,8 @@ A strange blue light emanates from one corner of the lab, and suddenly a complic
 
  What Now?  examine doohickey
 [ Deserted Laboratory                                  Score: 80  Moves: 334 ]
-The doohickey is too complicated for words, but it MUST be good for something. There is a radiation symbol embossed on the top of a large knob. The knob can be set from 1 to 5.
+The doohickey is too complicated for words, but it MUST be good for something. There is a radiation symbol embossed on the top of a large knob.
+The knob can be set from 1 to 5.
 
  What Now?  take doohickey
 [ Deserted Laboratory                                  Score: 80  Moves: 335 ]
@@ -2380,7 +2387,8 @@ You are now carrying the complex doohickey.
 
  What Now?  examine it
 [ Deserted Laboratory                                  Score: 80  Moves: 336 ]
-The doohickey is too complicated for words, but it MUST be good for something. There is a radiation symbol embossed on the top of a large knob. The knob can be set from 1 to 5.
+The doohickey is too complicated for words, but it MUST be good for something. There is a radiation symbol embossed on the top of a large knob.
+The knob can be set from 1 to 5.
 
  What Now?  wear lotion
 [ Deserted Laboratory                                  Score: 80  Moves: 337 ]
@@ -2388,7 +2396,9 @@ You are now wearing the suntan lotion.
 
  What Now?  turn knob to 2
 [ Garden Street                                        Score: 80  Moves: 338 ]
-You turn the knob to 2, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 2, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Garden Street
 You are standing on a quiet residential street.  A nearby sign tells you that this is Garden Street, which seems appropriate since you can see a small patch of corn off to your north.  The Harvard Police Department is to your south, but a sign on the front door says 'CLOSED FOR REPAIRS.'
@@ -2463,7 +2473,9 @@ You are wearing the following:
 
  What Now?  turn knob to 3
 [ Banks Street                                         Score: 90  Moves: 350 ]
-You turn the knob to 3, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 3, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Banks Street
 You are standing on a busy residential corner.  The traffic roars by, creating an impassible barrier to your north, and you are blocked in on the south and west by heavy construction equipment.  The building to your east is under renovation, and several workmen are hurrying in and out with lumber, plaster, carpeting, and paint.
@@ -2483,7 +2495,9 @@ The workman notices you and says, "You don't look busy.  See if you can round up
 
  What Now?  turn knob to 1
 [ Deserted Laboratory                                  Score: 90  Moves: 353 ]
-You turn the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory. There is a button on the wall.
@@ -2538,7 +2552,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. The s
 You drop your token in the turnstile and descend the stairs. You feel a slight tingle in your pocket and discover that the token has magically reappeared.
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What Now?  z
 [z -> wait]
@@ -2596,7 +2611,9 @@ It bears the name Pat and today's date.
 
  What Now?  turn knob to 1
 [ Deserted Laboratory                                  Score: 90  Moves: 370 ]
-You turn the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory. There is a button on the wall.
@@ -2633,7 +2650,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. The s
 You drop your token in the turnstile and descend the stairs. You feel a slight tingle in your pocket and discover that the token has magically reappeared.
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What Now?  z
 [z -> wait]
@@ -2923,7 +2941,10 @@ The day has grown hot, and the river looks cool and inviting.
 
  What Now?  take all
 [ River Bank                                           Score: 95  Moves: 419 ]
-You are now carrying the appointment slip. You are now carrying the rare steak. You are now carrying the subway token. You are now carrying the black flashlight. You are now carrying the dudley card. You are now carrying the pigeon feather. You are now carrying the complex doohickey. You are now carrying the yellow tassel.
+You are now carrying the appointment slip. You are now carrying the rare steak.
+You are now carrying the subway token.
+You are now carrying the black flashlight. You are now carrying the dudley card.
+You are now carrying the pigeon feather. You are now carrying the complex doohickey. You are now carrying the yellow tassel.
 
  What Now?  examine tracks
 [ River Bank                                           Score: 95  Moves: 420 ]
@@ -2955,7 +2976,9 @@ You are in the middle of Harvard Square, surrounded by crowds of people. Harvard
 
  What Now?  turn knob to 4
 [ Botanic Gardens                                      Score: 95  Moves: 423 ]
-You turn the knob to 4, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 4, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Botanic Gardens
 You find yourself in a large Botanic Gardens.  There is a profusion of plants and flowers here, and several paths lead off in northerly directions.
@@ -3317,7 +3340,9 @@ You are wearing the following:
 
  What Now?  turn knob to 1
 [ Deserted Laboratory                                 Score: 105  Moves: 488 ]
-You turn the knob to 1, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 1, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Deserted Laboratory
 This is a deserted laboratory. There is a button on the wall.
@@ -3444,7 +3469,8 @@ This is Kendall Square.  The mean streets of Cambridge are all around you. The s
 You drop your token in the turnstile and descend the stairs. You feel a slight tingle in your pocket and discover that the token has magically reappeared.
 
 Subway Platform
-This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh. The exit is up.
+This is a crowded subway platform.  There is a crowd listening to a street preacher as he laments the sinful ways of the flesh.
+The exit is up.
 
  What Now?  z
 [z -> wait]
@@ -3497,7 +3523,8 @@ You are in the midst of a large number of students with calculators and bloodsho
 [ Science Center                                      Score: 105  Moves: 516 ]
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
 The exit to Harvard Yard is north.
 
@@ -3521,7 +3548,8 @@ Locate and return The History of Boston Harbor to Widener
 [ Science Center                                      Score: 105  Moves: 520 ]
 
 Science Center
-You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe. There is a large door to the east and a wide stairway going down.
+You are in the Science Center.  Classes must be in session, since the normally busy corridors are fairly empty.  To the south you can see a small cafe.
+There is a large door to the east and a wide stairway going down.
 
 The exit to Harvard Yard is north.
 
@@ -4286,7 +4314,9 @@ A huge, modern building is off to your east.
 
  What Now?  turn knob to 3
 [ Banks Street                                        Score: 150  Moves: 614 ]
-You turn the knob to 3, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 3, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Banks Street
 You are standing on a busy residential corner.  The traffic roars by, creating an impassible barrier to your north, and you are blocked in on the south and west by heavy construction equipment.  The building to your east is under renovation, and several workmen are hurrying in and out with lumber, plaster, carpeting, and paint.
@@ -4322,7 +4352,9 @@ You are wearing the following:
 
  What Now?  turn knob to 5
 [ Beacon Street                                       Score: 155  Moves: 618 ]
-You turn the knob to 5, and the doohickey starts to hum softly. Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous. You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
+You turn the knob to 5, and the doohickey starts to hum softly.
+Suddenly a ghostly blue light envelops you, but you are protected by the sunblock!  Your surroundings get blurry and you feel slightly nauseous.
+You clutch the machine tighter as the room does a cartwheel. After a moment you shake your head and look around.
 
 Beacon Street
 You are on a crowded sidewalk south of a bustling divided road. A steady stream of traffic hems you in on north, east and west, but you notice the entry to a cheery-looking bar to the south.
@@ -4497,7 +4529,8 @@ Inside, you see the following:
 
  What Now?  examine it
 [ Bedroom                                             Score: 161  Moves: 637 ]
-This is a large pink package bound with strong twine. The box is closed tight, but you just may be able to open it. Which contains:
+This is a large pink package bound with strong twine. The box is closed tight, but you just may be able to open it.
+Which contains:
    There is a black gown here.
 
  What Now?  examine gown
@@ -4512,7 +4545,8 @@ You are now wearing the black gown.
 [ Bathroom                                            Score: 161  Moves: 640 ]
 
 Bathroom
-You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly. The door is to the west.
+You are in a large, marble bathroom with antique fixtures.  You can tell that this place has seen better days. The sink leaks constantly.
+The door is to the west.
 
  What Now?  clean mortarboard
 [ Bathroom                                            Score: 170  Moves: 641 ]
@@ -4574,7 +4608,8 @@ In testimony whereof the official seal has been appended to these letters on thi
 [ Stage                                               Score: 200  Moves: 648 ]
 *** Congratulations.  You have won the game. ***
 
-Your score is 200 (out of 200 possible). You have visited 114 locations (out of 129 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 114 locations (out of 129 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -26,16 +26,12 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 For the first time you can have the fun, excitement and challenge of playing a computer adventure game written just for you!  That's right, as you make your way through these hilarious adventures you will encounter your friends, your relatives, your boss and maybe even your pet dog!  With information supplied by you, the computer adventure game suddenly takes on all new dimensions.  With stories written by L.R. Nogg, the adventures are not only a challenge but have the off-beat humor one of Hollywood's brightest up-and-coming writers.
 
      " 'THE MACHINE' is probably the best adventure game I've
-        ever played. I liked it even better than 'Hitchhiker's
-        Guide To The Galaxy.' It was hilarious!"
+        ever played. I liked it even better than 'Hitchhiker's Guide To The Galaxy.' It was hilarious!"
                                         Dr. L.M.
                                         Avon, CT.
                                         July 1991
 
-     "I always wanted to be in the movies, but I never thought
-      it would happen like this! 'SO... YOU WANT TO BE IN
-      PICTURES?' was great fun, especially with the
-      personalization!"
+"I always wanted to be in the movies, but I never thought it would happen like this! 'SO... YOU WANT TO BE IN PICTURES?' was great fun, especially with the personalization!"
                                         L.P.
                                         Independence, MO.
                                         January 1991
@@ -248,7 +244,8 @@ Referring to this room as a "pig sty" would be an insult to pigs. It doesn't loo
 
 > get pistol
 [ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 35 ]
-"This room is really disgusting, even by human standards" grunts the Android as it glances around your quarters. "If I wasn't a synthetic being, I'd probably be sick... or at least be unable to eat for the next millennium or so." You pick up the transmutation pistol.
+"This room is really disgusting, even by human standards" grunts the Android as it glances around your quarters. "If I wasn't a synthetic being, I'd probably be sick... or at least be unable to eat for the next millennium or so."
+You pick up the transmutation pistol.
 
 > get bagel
 [ CAPTAIN'S QUARTERS                                    Score: 62  Moves: 36 ]
@@ -417,7 +414,8 @@ If you have enjoyed this challenge and would like to try your hand at a full siz
 
 ***** You have won! *****
 
-Your score is 137 (out of 137 possible). You have visited 16 locations (out of 16 in the game)
+Your score is 137 (out of 137 possible).
+You have visited 16 locations (out of 16 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -18,21 +18,13 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-This is an R rated Text Adventure Game written using the Shareware program,
-Adventure Game Toolkit by Softworks. This game, including the RUN.EXE
-program which is a copyrighted part of AGT, are distributed under license
-from Softworks. If you enjoy the game, I urge you to contact Softworks to
-obtain your own copy of AGT.
+This is an R rated Text Adventure Game written using the Shareware program, Adventure Game Toolkit by Softworks. This game, including the RUN.EXE program which is a copyrighted part of AGT, are distributed under license from Softworks. If you enjoy the game, I urge you to contact Softworks to obtain your own copy of AGT.
 The game accepts standard text game instructions, in the form of
 <verb> <noun>.  Examples: OPEN WALLET
                           TAKE PHOTO
                           EXAMINE PHOTO
                           LOOK AT GIRL
-This game is (c) 1988 by Bill Larkins. It may be freely distributed, but
-please do not distribute the game in modified form! Susan is a good friend,
-and the game is entirely raunchy enough as is; while Susan has given
-permission to distribute the game in this form, I doubt if she would
-approve modifications. So, on with the game. Enjoy!
+This game is (c) 1988 by Bill Larkins. It may be freely distributed, but please do not distribute the game in modified form! Susan is a good friend, and the game is entirely raunchy enough as is; while Susan has given permission to distribute the game in this form, I doubt if she would approve modifications. So, on with the game. Enjoy!
 
 [Press any key...]
 
@@ -174,11 +166,13 @@ Oh, oh! This construction site is a complete tangle of piles of lumber and build
 [ Construction Site                                     Score: 10  Moves: 31 ]
 With the Crowbar which you luckily found, you move the timber away to reveal a downward leading passageway.
 
-Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions, including down, now that you have lifted up the pile of timber with that crowbar you luckily found. Which way to go now?
+Oh, oh! This construction site is a complete tangle of piles of lumber and building materials, with little crawl-holes going in all directions, including down, now that you have lifted up the pile of timber with that crowbar you luckily found.
+Which way to go now?
 
 > d
 [ Under Lumber                                          Score: 10  Moves: 32 ]
-This is a little hollowed out place under the pile of lumber, where the construction workers sometimes go to eat their lunch (and be out of sight of the boss, if they are goofing off). You can leave here by going up.
+This is a little hollowed out place under the pile of lumber, where the construction workers sometimes go to eat their lunch (and be out of sight of the boss, if they are goofing off).
+You can leave here by going up.
    You see a $20 bill that someone dropped.
 
 > get bill
@@ -209,7 +203,8 @@ This is your friendly neighborhood pharmacy, where you buy such necessities as t
 
 > buy condom
 [ Drug Store                                            Score: 20  Moves: 39 ]
-You purchase condoms with little embarassment, since you have bought rubbers from this clerk many times before. The clerk gives you a $10 in change for the $20 you found.
+You purchase condoms with little embarassment, since you have bought rubbers from this clerk many times before.
+The clerk gives you a $10 in change for the $20 you found.
 
 This is your friendly neighborhood pharmacy, where you buy such necessities as toothpaste, aspirin, and, when you are lucky, rubbers. There is a clerk standing at the counter. The exit is toward the west.
    The clerk is a 21 year old college girl who approves of your using rubbers.
@@ -296,14 +291,16 @@ This is the sidewalk in front of your girlfriend Susan's house, which is toward 
 
 > e
 [ Susan's Front Room                                    Score: 40  Moves: 58 ]
-This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ... The only obvious exit is the front door to the west.
+This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ...
+The only obvious exit is the front door to the west.
    Your sexy girlfriend Susan is here.
 
 > give cola
 [ Susan's Front Room                                    Score: 40  Moves: 59 ]
 You give her the cola. She gulps it down, and thanks you: "Ah, that really hit the spot!" She smiles at you, with that cute little upturned nose that you love so much.
 
-This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ... The only obvious exit is the front door to the west.
+This is the front room of your girlfriend's house. Susan looks glad to see you, and you sure are glad to see her! She is wearing a see-through nightie that really turns you on! Now if you could only convince her to show you that nightie in bed ...
+The only obvious exit is the front door to the west.
    Your sexy girlfriend Susan is here.
 
 > kiss susan
@@ -325,19 +322,16 @@ You put on the condom.
 [ Post Coital Bliss                                    Score: 100  Moves: 62 ]
 Susan warmly and fully responds to your attentions!
 
-So, finally, you manage to seduce Susan! The two of you jump into bed,
-and, after much kissing and intimate fondling, you lift up her
-nightie. Susan lies back, with her long, slim legs raised.
-     After many long minutes of passionate lovemaking,
-you both reach a fantastic orgasm together.
-Then, with a final kiss, you cuddle beside each other, warm and
-satisfied.
+So, finally, you manage to seduce Susan! The two of you jump into bed, and, after much kissing and intimate fondling, you lift up her nightie. Susan lies back, with her long, slim legs raised.
+     After many long minutes of passionate lovemaking, you both reach a fantastic orgasm together.
+Then, with a final kiss, you cuddle beside each other, warm and satisfied.
 Congratulations! You have managed to score with Susan!
 You Win!
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 26 locations (out of 27 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 26 locations (out of 27 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

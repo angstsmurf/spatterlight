@@ -112,21 +112,23 @@ You are in the purple room.  Everything in the room is purple, except for a whit
 
 > unlock toilet with key
 [ Purple room                                            Score: 2  Moves: 18 ]
-The padlock releases with a satisfying *click*, and you hasten to lift the lid of the toilet.  Inside, you see a faded picture of Barney the dinosaur floating in the clear water. You unlock the toilet with the key.
+The padlock releases with a satisfying *click*, and you hasten to lift the lid of the toilet.  Inside, you see a faded picture of Barney the dinosaur floating in the clear water.
+You unlock the toilet with the key.
 
 > get picture
 [ Purple room                                            Score: 1  Moves: 19 ]
-Showing a considerable lack of intelligence, you reach into the toilet bowl to retrieve the picture of Barney.  You lose a point for this terrible lack of taste. You pick up the barney picture.
+Showing a considerable lack of intelligence, you reach into the toilet bowl to retrieve the picture of Barney.  You lose a point for this terrible lack of taste.
+You pick up the barney picture.
 
 > piss
 [ Purple room                                            Score: 2  Moves: 20 ]
 Aaaaahhhhhhhhhhhhhhh.....................
-Waves of relief flow through your body, and you feel contentment for
-the first time since starting this game.
+Waves of relief flow through your body, and you feel contentment for the first time since starting this game.
 
 > rip picture
 [ Purple room                                            Score: 4  Moves: 21 ]
-With great pleasure you rip the picture to shreds, reducing the irritating photo to a mass of tiny, purple confetti.  You feel much better now. You have gained 2 points for this intelligent action.
+With great pleasure you rip the picture to shreds, reducing the irritating photo to a mass of tiny, purple confetti.  You feel much better now.
+You have gained 2 points for this intelligent action.
 
 > flush toilet
 [ Purple room                                            Score: 5  Moves: 21 ]

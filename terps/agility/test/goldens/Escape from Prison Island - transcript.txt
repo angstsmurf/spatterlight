@@ -116,7 +116,9 @@ Are you sure?
 
 Yes or no?  y
 [ Middle of plain.                                      Score: 15  Moves: 16 ]
-You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried northwest of the volcano, and to enter the secret entrance in the volcano you must use a password. The first letter in this password is P." Then he dissappears before your very eyes and you do not see him again.
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back.
+He says, "As a reward for this I'll give you these pieces of information: The next book is buried northwest of the volcano, and to enter the secret entrance in the volcano you must use a password. The first letter in this password is P."
+Then he dissappears before your very eyes and you do not see him again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -156,7 +158,9 @@ Are you sure?
 
 Yes or no?  y
 [ Western part of the forest.                           Score: 30  Moves: 24 ]
-You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you these pieces of information: The next book is buried south of the little grove, and the second letter in the password is H." Then she dissappears before your very eyes and you do not see her again.
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back.
+She says, "As a reward for this I'll give you these pieces of information: The next book is buried south of the little grove, and the second letter in the password is H."
+Then she dissappears before your very eyes and you do not see her again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -166,7 +170,8 @@ You are in the northern part of the forest. It is not very dense here, but if yo
 
 > e
 [ North eastern part of the fore                        Score: 30  Moves: 26 ]
-You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay and the plain is to the east.
+You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here.
+To the north is the bay and the plain is to the east.
 
 > ne
 [ Northern part of plain.                               Score: 30  Moves: 27 ]
@@ -197,7 +202,9 @@ Are you sure?
 
 Yes or no?  y
 [ Little grove.                                         Score: 45  Moves: 32 ]
-You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried southwest of the forest, and the third letter in the password is I." Then he dissappears before your very eyes and you do not see him again.
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back.
+He says, "As a reward for this I'll give you these pieces of information: The next book is buried southwest of the forest, and the third letter in the password is I."
+Then he dissappears before your very eyes and you do not see him again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -253,7 +260,9 @@ Are you sure?
 
 Yes or no?  y
 [ Western part of the island.                           Score: 70  Moves: 44 ]
-You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The next book is buried on the southwestern point of the island, and the fourth letter in the password is L." Then he dissappears before your very eyes and you do not see him again.
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back.
+He says, "As a reward for this I'll give you these pieces of information: The next book is buried on the southwestern point of the island, and the fourth letter in the password is L."
+Then he dissappears before your very eyes and you do not see him again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -296,7 +305,9 @@ Are you sure?
 
 Yes or no?  y
 [ South of the volcano.                                 Score: 85  Moves: 53 ]
-You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you these pieces of information: The next book is buried north of the forest, and the fifth letter in the password is I." Then she dissappears before your very eyes and you do not see her again.
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back.
+She says, "As a reward for this I'll give you these pieces of information: The next book is buried north of the forest, and the fifth letter in the password is I."
+Then she dissappears before your very eyes and you do not see her again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -343,7 +354,9 @@ Are you sure?
 
 Yes or no?  y
 [ Middle of cliff.                                     Score: 100  Moves: 63 ]
-You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back. He says, "As a reward for this I'll give you these pieces of information: The last book is buried east of the volcano, and the sixth letter in the password is P." Then he dissappears before your very eyes and you do not see him again.
+You hand over the book to the mad man. Surprised he looks at you, then he starts to dance happily around. He thanks you for giving him his favourite book back.
+He says, "As a reward for this I'll give you these pieces of information: The last book is buried east of the volcano, and the sixth letter in the password is P."
+Then he dissappears before your very eyes and you do not see him again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -353,7 +366,8 @@ You are in the western part of a big bay. The water is calm here. If you could a
 
 > se
 [ North eastern part of the fore                       Score: 100  Moves: 65 ]
-You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here. To the north is the bay and the plain is to the east.
+You are in the north eastern part of the forest. It is not very dense here, but if you go southwest you will get in the very dense part of it. The trees are mostly larch, birch and oak. You can go in any direction here.
+To the north is the bay and the plain is to the east.
 
 > se
 [ End of the plain.                                    Score: 100  Moves: 66 ]
@@ -388,7 +402,9 @@ Are you sure?
 
 Yes or no?  y
 [ At the ocean.                                        Score: 115  Moves: 72 ]
-You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back. She says, "As a reward for this I'll give you this piece of information: Find the librarian. He is in need of something. Give him that and he will reward you." Then she dissappears before your very eyes and you do not see her again.
+You hand over the book to the mad woman. Surprised she looks at you, then she starts to dance happily around. She thanks you for giving her her favourite book back.
+She says, "As a reward for this I'll give you this piece of information: Find the librarian. He is in need of something. Give him that and he will reward you."
+Then she dissappears before your very eyes and you do not see her again.
 
 Congratulations! You literary knowledge earned you 10 points.
 
@@ -590,7 +606,8 @@ You start the rocket and you fly away from Prison Island.
 
 ***** You have won! *****
 
-Your score is 145 (out of 145 possible). You have visited 44 locations (out of 68 in the game)
+Your score is 145 (out of 145 possible).
+You have visited 44 locations (out of 68 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

@@ -144,10 +144,7 @@ At the intersection of Thompson Avenue with 4th North and Central you see the li
 
 [Press any key...]
 
-You run bang into a little guy who's helping an old lady cross the street.
-The truck shudders, jolts, and you go flying onto the dashboard. You retain
-consciousness only long enough to realise that that wasn't any old lady
-you just hit.....
+You run bang into a little guy who's helping an old lady cross the street. The truck shudders, jolts, and you go flying onto the dashboard. You retain consciousness only long enough to realise that that wasn't any old lady you just hit.....
                                                                 [->]
 
 [Press any key...]
@@ -159,10 +156,12 @@ you just hit.....
                             |            |
                              \==========/
 
-You are CyberCraig, the first cowbear on Planet Abilene. It's been a long hard climb from the early days you spent milking Dr. Ian Wilmut's cows for low-fat milk, or the time you used to fall off your ScooterMount three times a day. Abilene badly needed a young lawman to sort things out; their old, corrupt Sheriff was letting the town run to seed rather badly, allowing the Lipid Pirates to flood the market with their disease-producing cows. ('Lipid' means fat, which is excellent in moderation but murder in excess). You push the computerized gate of Ob's Saloon with a swagger that barely masks the fact that you're quaking in your boots.. Your chief, old Geller, thought this place was a pick-up centre for sildenafil and other addictive drugs. ('Sildenafil' is an outdated drug from the last century.) However, he needed evidence...
+You are CyberCraig, the first cowbear on Planet Abilene. It's been a long hard climb from the early days you spent milking Dr. Ian Wilmut's cows for low-fat milk, or the time you used to fall off your ScooterMount three times a day. Abilene badly needed a young lawman to sort things out; their old, corrupt Sheriff was letting the town run to seed rather badly, allowing the Lipid Pirates to flood the market with their disease-producing cows. ('Lipid' means fat, which is excellent in moderation but murder in excess). You push the computerized gate of Ob's Saloon with a swagger that barely masks the fact that you're quaking in your boots..
+Your chief, old Geller, thought this place was a pick-up centre for sildenafil and other addictive drugs. ('Sildenafil' is an outdated drug from the last century.) However, he needed evidence...
 
 Saloon
-Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.) If you're feeling scared, you can exit; a dark passage leads east.
+Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.)
+If you're feeling scared, you can exit; a dark passage leads east.
 
 > e
 [ Dark Passage                                           Score: 0  Moves: 19 ]
@@ -172,7 +171,8 @@ This dark passage is lit only by the small fluorescent sign on the north wall, n
 
 > lift door
 [ Dark Passage                                           Score: 0  Moves: 20 ]
-All the energy in the world can't lift that door, but you give it a try. You manage to put just enough muscle into your efforts to dislodge a small scroll, that was acting as a fulcrum for the door and making it sway. Quickly, you push it clear of the door, and let the latter clatter.
+All the energy in the world can't lift that door, but you give it a try.
+You manage to put just enough muscle into your efforts to dislodge a small scroll, that was acting as a fulcrum for the door and making it sway. Quickly, you push it clear of the door, and let the latter clatter.
 
 > x door
 [x -> examine]
@@ -196,7 +196,8 @@ Formerly called a gymnasium, a work-out hang-out, and a 'let's kick the hell out
 This type of computer is called an NPC, or 'non-personal computer', because it's meant for multiple users and fulfills several purposes. It is built into the wall, and releases powerful jets of nicotinic blockers that would spell death for any thief around here. (A 'nicotinic blocker' is a drug like curare.)
 
 > talk to computer
-"So you really fancy your chances, don't you, little worm? Well, you miserable excuse for a hamster, answer me this simple little question: What is the first name of your alter-ego's father's younger brother's wife? 1) Linda 2) Richard Aloysius 3) Karol Wojtlya
+"So you really fancy your chances, don't you, little worm? Well, you miserable excuse for a hamster, answer me this simple little question: What is the first name of your alter-ego's father's younger brother's wife?
+1) Linda 2) Richard Aloysius 3) Karol Wojtlya
 
 Enter a number from 1 to 3: 1
 [ Men's Room                                             Score: 0  Moves: 25 ]
@@ -229,7 +230,8 @@ You read the scroll.....it seems to be an account of sales of 1% ethyl alcohol, 
 [ Saloon                                                 Score: 0  Moves: 31 ]
 
 Saloon
-Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.) If you're feeling scared, you can exit; a dark passage leads east.
+Obadaiah Wilkins' Saloon makes Judge Roy Bean look like a circus entertainer. This place is so thick with nicotine-free smoke that it makes you, basically, want to puke. ('Puke' means to throw up.) There's a bar covered with grimy glasses, a slot machine, a few chairs (on their last legs), and a holo-projector that's currently showing a skin flick. (A 'skin flick' is a kind of horror movie, whose plot involves the skinning of koala bears without anaesthesia.) You've obviously chosen a good time to enter the bar, because it seems to be absolutely deserted. ('Deserted' means empty - of people, that is.)
+If you're feeling scared, you can exit; a dark passage leads east.
 
 > out
 You stride out of the saloon, confident that you have all you need to prove your point to old Weller. However, the minute you open the door of your module, a timewarp bomb explodes, driving you far along the strands of the future......
@@ -580,8 +582,7 @@ You dig around in the sand, and find a gold nugget. Obviously, space corsairs ar
 You pick up the gold nugget.
 
 > ne
-You take one last look at the golden beach, and wish you had more leisure
-time to goof off here.
+You take one last look at the golden beach, and wish you had more leisure time to goof off here.
                                                                    [->]
 
 [Press any key...]
@@ -616,7 +617,8 @@ What do you want to say?
 3) TELL CRAIG ABOUT TURBO-BEAR
 
 Enter a number from 1 to 3: 1
-"Wow!" Craig says. "A real King Koala movie! That's great!" With this, Craig rushes inside to tell all his buddies about it. Your mission is accomplished [whew!]
+"Wow!" Craig says. "A real King Koala movie! That's great!"
+With this, Craig rushes inside to tell all his buddies about it. Your mission is accomplished [whew!]
 
                                                         [->]
 

@@ -33,7 +33,9 @@ Good luck!
 [ Small Cottage                                           Score: 0  Moves: 0 ]
 
 Small Cottage
-This is your home. A small cottage that you built for you and your daughter. Made from the wood of the surrounding trees, it blends in very well with the surroundings. The room is not well furnished. There is just a table, an old stove and two beds. In one of the beds lies your daughter, Crystal. Set in the south wall of the cottage is a small square window.
+This is your home. A small cottage that you built for you and your daughter. Made from the wood of the surrounding trees, it blends in very well with the surroundings.
+The room is not well furnished. There is just a table, an old stove and two beds. In one of the beds lies your daughter, Crystal.
+Set in the south wall of the cottage is a small square window.
 
  Exits: Exit.
    Your daughter Crystal is here lying on her bed.
@@ -42,7 +44,8 @@ This is your home. A small cottage that you built for you and your daughter. Mad
 [ Small Clearing                                          Score: 0  Moves: 1 ]
 
 Small Clearing
-You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing. To the North is the East road.
+You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing.
+To the North is the East road.
 
  Exits: There are exits in all directions.
 
@@ -95,7 +98,8 @@ This is a very scenic part of the wood. The sun shines through the branches of t
 [ Small Clearing                                          Score: 0  Moves: 8 ]
 
 Small Clearing
-You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing. To the North is the East road.
+You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing.
+To the North is the East road.
 
  Exits: There are exits in all directions.
 
@@ -135,7 +139,8 @@ This is the end of the east road. Heading east will take you deep into a very da
 
 > kill orc with knife
 [ East Road's End                                       Score: 10  Moves: 13 ]
-You thrust the knife deep into the heart of the orc. It screams and writhes about in agony for a few seconds and then falls dead on the floor in a pool of blood. Two other orcs run out of the nearby trees and drag the body away.
+You thrust the knife deep into the heart of the orc. It screams and writhes about in agony for a few seconds and then falls dead on the floor in a pool of blood.
+Two other orcs run out of the nearby trees and drag the body away.
 
 > e
 [ Dark Wood                                             Score: 10  Moves: 14 ]
@@ -414,7 +419,8 @@ You are on the East road. To the south and west you can see forest.
 [ Small Clearing                                        Score: 90  Moves: 52 ]
 
 Small Clearing
-You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing. To the North is the East road.
+You stand in a small clearing in the wood. Just to your south you see a little cottage. It is totally silent here, even the birds have stopped singing.
+To the North is the East road.
 
  Exits: There are exits in all directions.
 
@@ -422,7 +428,9 @@ You stand in a small clearing in the wood. Just to your south you see a little c
 [ Small Cottage                                         Score: 90  Moves: 53 ]
 
 Small Cottage
-This is your home. A small cottage that you built for you and your daughter. Made from the wood of the surrounding trees, it blends in very well with the surroundings. The room is not well furnished. There is just a table, an old stove and two beds. In one of the beds lies your daughter, Crystal. Set in the south wall of the cottage is a small square window.
+This is your home. A small cottage that you built for you and your daughter. Made from the wood of the surrounding trees, it blends in very well with the surroundings.
+The room is not well furnished. There is just a table, an old stove and two beds. In one of the beds lies your daughter, Crystal.
+Set in the south wall of the cottage is a small square window.
 
  Exits: Exit.
    Your daughter Crystal is here lying on her bed.
@@ -435,7 +443,8 @@ Even as you feed the clover leaves to your daughter, you notice her perk up. Aft
 
                                   The End
 
-Your score is 140 (out of 140 possible). You have visited 25 locations (out of 33 in the game)
+Your score is 140 (out of 140 possible).
+You have visited 25 locations (out of 33 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

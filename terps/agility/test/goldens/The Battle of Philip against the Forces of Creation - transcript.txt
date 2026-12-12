@@ -20,7 +20,8 @@ You are seated in the corner of your dining area.  Cindy is in the kitchen fixin
 
 Grabbing the nearest pair of percentile dice, you roll ... double zero. You're not offhand sure what the hell that means, especially given that, hmmm ....
 
-As you reach for your notebook with the Altar notes, the room begins to darken and tremble.  Someone is shouting, "Earthquake! Get under the table!" A foul stench assaults your nostrils.  And you feel a nauseating wrench through your body and mind just before being knocked backward by an ear-splitting thunderclap.  You look up in time to see a homely, naked, and very fat woman atop your table just before it collapses beneath her weight.
+As you reach for your notebook with the Altar notes, the room begins to darken and tremble.  Someone is shouting, "Earthquake! Get under the table!"
+A foul stench assaults your nostrils.  And you feel a nauseating wrench through your body and mind just before being knocked backward by an ear-splitting thunderclap.  You look up in time to see a homely, naked, and very fat woman atop your table just before it collapses beneath her weight.
 
 You're not sure which incredible thing to focus on: the fat woman picking herself off the floor, the strange black ... rip ... in space floating just below your ceiling, or the sincere hope that you don't wake up too soon.  For the moment, the fat woman wins out because she seems to be asking you a question.  Something like, "Who the fuck are you?  What's going on here?" She's having some trouble looking at you; she alternates between averting her gaze or squinting through the splayed fingers of an outstretched hand.
 
@@ -169,7 +170,8 @@ You are in the guest bathroom.
 
 > flush toilet
 [ Guest Bathroom                                        Score: 10  Moves: 25 ]
-The water swirls but doesn't go anywhere and the bowl slowly backs up. You see water begin to bubble out of the bath drain and seep out across the floor from the base of the toilet.  Suddenly, you hear a loud cacophony from somewhere else in the house and the water rushes down and out of the bowl.  The distant noises go on for a bit and die away.
+The water swirls but doesn't go anywhere and the bowl slowly backs up.
+You see water begin to bubble out of the bath drain and seep out across the floor from the base of the toilet.  Suddenly, you hear a loud cacophony from somewhere else in the house and the water rushes down and out of the bowl.  The distant noises go on for a bit and die away.
 
 > s
 [ Hall Area                                             Score: 10  Moves: 26 ]
@@ -223,7 +225,8 @@ You are now on the driveway in front of your house.  Everything seems perfectly 
 
 > e
 [ 59th Street                                           Score: 10  Moves: 34 ]
-You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops. To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
+You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops.
+To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
    Tark is here, looking dazed and not quite herself.
 
 > e
@@ -277,7 +280,8 @@ As you touch the gate, you feel a cold, numbing pain wash over you.  The pain fa
 
 ... to open you eyes again and feel hot hands pressed against your body. Tark surveys you critically for a moment, and then steps back satisfied.
 
-You are in a large room with stone walls and three cots along one wall. In the center of the room is a small round table and several chairs.  The only exit is to the west.  Here, as you will find in general, the interior walls glow with a soft grey light which illuminates the room.
+You are in a large room with stone walls and three cots along one wall.
+In the center of the room is a small round table and several chairs.  The only exit is to the west.  Here, as you will find in general, the interior walls glow with a soft grey light which illuminates the room.
    Tark is here, looking dazed and not quite herself.
 
 > w
@@ -340,7 +344,9 @@ You are in the dining room.  There are several large tables, one of which is rai
 
 > examine paintings
 [ Dining Room                                           Score: 20  Moves: 55 ]
-You recognize all of the paintings as being from the walls of Gora's Castle, though it's a bit of a shock to see them outside of your mind's eye. Each frame has decorative studs in the four corners. But there is one painting that is different; it is a painting of Cindy. Its eyes are alive and rolling down and to her left.
+You recognize all of the paintings as being from the walls of Gora's Castle, though it's a bit of a shock to see them outside of your mind's eye. Each frame has decorative studs in the four corners.
+But there is one painting that is different; it is a painting of Cindy.
+Its eyes are alive and rolling down and to her left.
 
 > push stud
 
@@ -611,7 +617,9 @@ You are in a study.  There is a large ironwood desk by the north wall, overlooki
 
 > open desk
 [ Study                                                Score: 40  Moves: 105 ]
-Before you can take action, the demoness leaps on you, knocking you to the ground.  She crouches atop you, and the smell of her almost overpowers you.  Small chunks of rotting flesh drop from her body as she moves. She kisses you feverishly as she rips off your clothing and tries to fornicate.  As she kisses you, her tongue falls out and slides bloodily down your cheek.  Frustrated with your response, she opens a napkin she is holding.  Picking a few of the crumbs there, she shoves them into your mouth, almost breaking your jaw in the process.  In a few moments, your body responds with an unwilling erection, but, fortunately or unfortunately, there is not enough to have much effect on your mind. With a cry of glee, she mounts you and works to satisfy herself.  In her wild thrashing, flesh falls from her chest, revealing part of her ribs and moldy internal organs.
+Before you can take action, the demoness leaps on you, knocking you to the ground.  She crouches atop you, and the smell of her almost overpowers you.  Small chunks of rotting flesh drop from her body as she moves.
+She kisses you feverishly as she rips off your clothing and tries to fornicate.  As she kisses you, her tongue falls out and slides bloodily down your cheek.  Frustrated with your response, she opens a napkin she is holding.  Picking a few of the crumbs there, she shoves them into your mouth, almost breaking your jaw in the process.  In a few moments, your body responds with an unwilling erection, but, fortunately or unfortunately, there is not enough to have much effect on your mind.
+With a cry of glee, she mounts you and works to satisfy herself.  In her wild thrashing, flesh falls from her chest, revealing part of her ribs and moldy internal organs.
 
 Tark tries to lever her off of you, and the demoness knocks Tark to the ground as well.  Again the napkin is produced and Tark groans to find her/himself in the same position.  The demoness pleasures herself with the two of you for about a half-hour until your bodies begin to flag.  Disappointed, she howls in frustration, snatches up her napkin, and dashes from the room.
 
@@ -623,7 +631,8 @@ What key?  There is no key here.
 
 > e
 [                                                      Score: 40  Moves: 107 ]
-You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock. The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
+You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock.
+The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
    There is a sword here, dripping blood.
    Tark is here, looking dazed and not quite herself.
 
@@ -647,7 +656,8 @@ You pick up the quartz key.
 
 > e
 [                                                      Score: 40  Moves: 111 ]
-You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock. The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
+You stand amidst punk chaos.  The floor is littered with rolls of barbed wire, broken glass, and shattered bones.  The walls are emblazoned with a bewildering pattern of black lightning bolts.  Dried blood stains much of the walls and floor.  The bone shards are fairly clean, but there are tufts of hair attached to small rotting pieces of flesh stuck to the walls.  In the middle of the chaos is a large, waist-high, ebony rock.
+The rock's sides are roughly hewn, but the top is polished smooth and level.  The only exit is to the west.
    There is a sword here, dripping blood.
    Tark is here, looking dazed and not quite herself.
 
@@ -702,7 +712,8 @@ You are in a hallway.  Tapestries line the walls, depicting battle scenes.  A sp
 
 > d
 [ Cellar Stairwell                                     Score: 40  Moves: 120 ]
-You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above.
+You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > s
@@ -747,7 +758,8 @@ Instruments of torture adorn the floor and walls: posts, flails, racks, thumbscr
 
 > n
 [ Cellar Stairwell                                     Score: 40  Moves: 128 ]
-You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above.
+You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > w
@@ -782,7 +794,8 @@ You are in a room containing three large, bubbling vats suspended over a bed of 
 
 > e
 [ Cellar Stairwell                                     Score: 40  Moves: 134 ]
-You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above. You can now see doors to the south and west.
+You are in a dark and dingy room.  The walls here are dirt rather than stone and do not glow.  After your eyes adjust, you can just make out the room by the light filtering down the spiral stairs from above.
+You can now see doors to the south and west.
    Tark is here, looking dazed and not quite herself.
 
 > wait
@@ -885,7 +898,8 @@ Do you want to try to stop?
 
 Yes or no?  n
 [ Stronghold                                           Score: 40  Moves: 153 ]
-As you continue reading, you find yourself speaking the words out loud. You seem to say the words in English, but the sounds that reach your ears most certainly are not.  It takes about 90 seconds to read the scroll and, as you forgot to breathe, you're momentarily drained and exhausted at the finish.  The scroll bursts into blue-green flame and quickly burns to ash.  Suddenly, a half-perceived chaos of figures bursts into activity around you, behaving somewhat like tailors measuring a man for a suit.  In instants, they disappear, and you notice that your right hand is covered with blue tatoos.  Examination will reveal that roughly one fourth of your body is so covered.
+As you continue reading, you find yourself speaking the words out loud.
+You seem to say the words in English, but the sounds that reach your ears most certainly are not.  It takes about 90 seconds to read the scroll and, as you forgot to breathe, you're momentarily drained and exhausted at the finish.  The scroll bursts into blue-green flame and quickly burns to ash.  Suddenly, a half-perceived chaos of figures bursts into activity around you, behaving somewhat like tailors measuring a man for a suit.  In instants, they disappear, and you notice that your right hand is covered with blue tatoos.  Examination will reveal that roughly one fourth of your body is so covered.
 
 > n
 [ Inner Stronghold Door                                Score: 40  Moves: 154 ]
@@ -943,7 +957,8 @@ You are in a large circular room with no windows. The floor is black marble, inl
 
 > enter
 [ Tower Room                                           Score: 40  Moves: 163 ]
-Turning, the demigod sees you and is caught in a frenzy: "Yes!... No!... Yes!... no... Yes! Yes! YES!"  He starts to gesture with his hands. Left to itself, whatever he was forging dissolves back into the radiance. You can't enter anything here.
+Turning, the demigod sees you and is caught in a frenzy: "Yes!... No!... Yes!... no... Yes! Yes! YES!"  He starts to gesture with his hands.
+Left to itself, whatever he was forging dissolves back into the radiance. You can't enter anything here.
 
 > shoot demigod with pistol
 [ Tower Room                                           Score: 50  Moves: 164 ]
@@ -1065,7 +1080,9 @@ You are in a what would be a pleasant courtyard.  There is a well on the west si
 
 > attack me with sword
 [ Mantel's Magnificent Mansion                         Score: 60  Moves: 189 ]
-That's not completely trivial to do.  But you manage to wedge the sword in a crack in the floor, point upward, and, after a moments reflection, throw yourself onto it.  Through a combination of courage, dexterity, and luck, you spear yourself directly through the heart.  The pain is terrible. Your vision quickly darkens, and your thoughts begin to disassociate. The last thing you hear is Cindy screaming hysterically.
+That's not completely trivial to do.  But you manage to wedge the sword in a crack in the floor, point upward, and, after a moments reflection, throw yourself onto it.  Through a combination of courage, dexterity, and luck, you spear yourself directly through the heart.  The pain is terrible.
+Your vision quickly darkens, and your thoughts begin to disassociate.
+The last thing you hear is Cindy screaming hysterically.
 
 You are lying naked on a comfortable bed.  All of your possessions are gone and none of your companions are here.  You have also lost your blue tatoos. Searching around, you find yourself in a large mansion with a single main door through which you can exit.
 
@@ -1175,7 +1192,8 @@ You pick up the tagged pouch.
 
 > w
 [ 59th Street                                          Score: 60  Moves: 200 ]
-You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops. To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
+You are walking down 59th Street.  Storm clouds seem to be brewing on the horizon.  To the east you can make out a dark castle standing on a block that used to be residences, four-star restaurants, and porno shops.
+To the west is your house.  Scattered on the street and lawns to either side is a layer of grey dust and small fragments of plaster and wood.
    Tark is here, looking dazed and not quite herself.
    Cindy is here, her mouth stained with blood.
 

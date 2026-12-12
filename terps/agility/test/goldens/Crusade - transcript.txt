@@ -752,7 +752,8 @@ Time passes...
 
 > attack guard
 [ Cell area                                            Score: 60  Moves: 134 ]
-The guard grabs your throat with his big hands.  He squeezes until you can barely breathe.  You struggle and try to pull his hands away. At last, you pry his fingers off your wind pipe.  Now able to breathe, you get enough strength to slam your elbow into his gut.  He lets go of you and doubles over.  You kick him in a very vulnerable part of his anatomy and he crumples in a pile on the floor.
+The guard grabs your throat with his big hands.  He squeezes until you can barely breathe.  You struggle and try to pull his hands away.
+At last, you pry his fingers off your wind pipe.  Now able to breathe, you get enough strength to slam your elbow into his gut.  He lets go of you and doubles over.  You kick him in a very vulnerable part of his anatomy and he crumples in a pile on the floor.
 
 > search guard
 [ Cell area                                            Score: 60  Moves: 135 ]
@@ -1160,6 +1161,7 @@ You marry the princess and live happily ever after!  (Who says adventure games c
 
 ***** You have won! *****
 
-Your score is 400 (out of 1000 possible). You have visited 37 locations (out of 45 in the game)
+Your score is 400 (out of 1000 possible).
+You have visited 37 locations (out of 45 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

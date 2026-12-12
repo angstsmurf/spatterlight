@@ -185,8 +185,7 @@ Someone must have been here before you.  They have left a piece of lined note pa
 Dead end
 You stub your nose on the dead end.  You should be following the map that you were supposed to make.  All good adventurers know where they're going.
 
-Every game has to have a dead end.  You're now in the dead end of the ELF'S
-CHRISTMAS ADVENTURE.
+Every game has to have a dead end.  You're now in the dead end of the ELF'S CHRISTMAS ADVENTURE.
    There is a piece of lined note paper here.
 
 > extinguish lantern
@@ -695,6 +694,7 @@ Congratulations and thank you for playing the Elf's Adventure.
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 250 (out of 250 possible). You have visited 41 locations (out of 60 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 41 locations (out of 60 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

@@ -55,7 +55,8 @@ Inspector Blind greets you with a big smile. "Thank you for coming Mr. Sharpeye.
 
 You and the inspector move to another part of the livingroom and he tells you the following,
 
-"The victim is a Miss Jane Kranz. She was last seen by Mrs. Ricks at 20.00. At 20.30 she was found murdered in the library. It was Jones who found her. No one of the suspects have an alibi for these 30 minutes: Mr. Ricks was in the garden, his wife was in the kitchen. The major was taking a nap in the guest room beside the library. He says that he heard somebody arguing in the library. He is not sure exactly when, but he is certain that it was a man and a woman. Professor Godbole was in the bathroom on the 1st floor, his secretary arrived first at 20.45. Pete Drier, the lodger, was in his room. The butler was in the wine cellar and the maid was cleaning the bedroom on the first floor."
+"The victim is a Miss Jane Kranz. She was last seen by Mrs. Ricks at 20.00. At 20.30 she was found murdered in the library. It was Jones who found her. No one of the suspects have an alibi for these 30 minutes:
+Mr. Ricks was in the garden, his wife was in the kitchen. The major was taking a nap in the guest room beside the library. He says that he heard somebody arguing in the library. He is not sure exactly when, but he is certain that it was a man and a woman. Professor Godbole was in the bathroom on the 1st floor, his secretary arrived first at 20.45. Pete Drier, the lodger, was in his room. The butler was in the wine cellar and the maid was cleaning the bedroom on the first floor."
 
 He continues, "The most weird thing is that the door was locked from the inside and so was the only window, but it is impossible that she has committed suicide. Frankly speaking Mr. Sharpeye, I do not know what to do."
 
@@ -224,7 +225,8 @@ You pick up the half-burned letter.
 [ Lodger's room                                         Score: 90  Moves: 29 ]
 Most of the letter is gone, however you can decipher the following,
 
-... you don't do what I tell you I'll inform everybody what a pig you ... ... at Victoria Street 221B ... ... be there at 8.00 pm or else ...
+... you don't do what I tell you I'll inform everybody what a pig you ... ... at Victoria Street 221B ...
+... be there at 8.00 pm or else ...
 
 The letter is signed Jane.
 
@@ -284,12 +286,12 @@ Jane Kranz real name was Janet Crance, but she changed it (slightly)
    after her stay in the asylum.
 The diary belonged to Mr. Ricks.
 The letter had been sent to the butler. After the murder he went into
-   Peter Drier's room and burnt it in order to distract the attention
-   from himself.
+   Peter Drier's room and burnt it in order to distract the attention from himself.
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 16 locations (out of 39 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 16 locations (out of 39 in the game)
 
 Would you like to restart, restore, undo, or quit? score
 

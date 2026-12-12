@@ -19,7 +19,8 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-You are in your bedroom after having woken from a deep sleep.  The sun is streaming in your window as you clear the fog from your head.  Suddenly you realize that today is Saturday.  Freedom! Its a perfect day for a drive in your shiny new sports car (a Corvette, of course).  You jump out of bed and after taking a quick shower, are back in your room and ready to hit the pavement.  Well, almost ready, the pavement might be a little tough on your bare feet....You think to yourself that it would be nice if you could make a little money with that car of yours (you currently have a minor cash-flow problem; in other words, you are broke!)
+You are in your bedroom after having woken from a deep sleep.  The sun is streaming in your window as you clear the fog from your head.  Suddenly you realize that today is Saturday.  Freedom!
+Its a perfect day for a drive in your shiny new sports car (a Corvette, of course).  You jump out of bed and after taking a quick shower, are back in your room and ready to hit the pavement.  Well, almost ready, the pavement might be a little tough on your bare feet....You think to yourself that it would be nice if you could make a little money with that car of yours (you currently have a minor cash-flow problem; in other words, you are broke!)
 
 [Press any key...]
 
@@ -192,7 +193,8 @@ You are in a vestibule leading to the garage. There is a stairway up. A door lea
 
 > unlock door
 [ VESTIBULE                                             Score: 50  Moves: 32 ]
-The garage door is now unlocked and open. The key broke in the lock, but you don't need it anymore.
+The garage door is now unlocked and open.
+The key broke in the lock, but you don't need it anymore.
 
 > w
 [ GARAGE, EAST SIDE                                     Score: 50  Moves: 33 ]
@@ -427,7 +429,8 @@ An all-news station enlightens you as to the current news. You hear a warning ab
 
 > push 4
 [ INSIDE OF CORVETTE                                    Score: 76  Moves: 77 ]
-A commercial on one of your favorite channels tells you that the telephone number to call about the car show written about in Vette magazine has been changed to 555-9307. The commercial goes off and music fills the car
+A commercial on one of your favorite channels tells you that the telephone number to call about the car show written about in Vette magazine has been changed to 555-9307.
+The commercial goes off and music fills the car
 
 > back car
 [ INSIDE OF CORVETTE                                    Score: 76  Moves: 78 ]
@@ -454,7 +457,8 @@ This is your local garage and gas station.  They sell gas here and they also fix
 
 > s
 [ TELEPHONE BOOTH                                       Score: 79  Moves: 83 ]
-You are inside a dirty telephone booth.  The smell in here is unbearable. The telephone appears to be intact. There is no telephone book here. To the north is the front of the garage.
+You are inside a dirty telephone booth.  The smell in here is unbearable. The telephone appears to be intact. There is no telephone book here.
+To the north is the front of the garage.
    There is a telephone here.
 
 > use phone
@@ -480,11 +484,13 @@ This is your local garage and gas station.  They sell gas here and they also fix
 
 > ne
 [ DARK ALLEY                                            Score: 82  Moves: 86 ]
-On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town. To the southwest is the front of the garage. To the west is a bathroom.
+On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town.
+To the southwest is the front of the garage. To the west is a bathroom.
 
 > w
 [ DIRTY BATHROOM                                        Score: 82  Moves: 87 ]
-This place is the pits! You have never seen anything like it. The floors are covered with some sort of slimy substance.  The walls are green (they are painted white under the green). The wall seems to be alive with small disgusting insects! I wouldn't touch anything if I were you. The exit is to the east.
+This place is the pits! You have never seen anything like it. The floors are covered with some sort of slimy substance.  The walls are green (they are painted white under the green). The wall seems to be alive with small disgusting insects! I wouldn't touch anything if I were you.
+The exit is to the east.
    There is a greasy sink here.
    There is an old Toilet here.
 
@@ -507,7 +513,8 @@ OK
 
 > e
 [ DARK ALLEY                                            Score: 92  Moves: 92 ]
-On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town. To the southwest is the front of the garage. To the west is a bathroom.
+On the side of the garage is a dark alley.  It makes you think of the stories you have read in the news about the high crime rate in this part of town.
+To the southwest is the front of the garage. To the west is a bathroom.
 
 > sw
 [ GARAGE AND GAS STATION                                Score: 92  Moves: 93 ]
@@ -539,7 +546,8 @@ You pick up the hundred dollars.
 
 OK
 
-The attendant takes your $100.00 and gives you your change. He puts in some SuperDuper. Your car seems transformed into something almost mystical. That's what I call good gas.
+The attendant takes your $100.00 and gives you your change.
+He puts in some SuperDuper. Your car seems transformed into something almost mystical. That's what I call good gas.
 
 > put key in ignition
 [ INSIDE OF CORVETTE                                    Score: 99  Moves: 98 ]
@@ -595,7 +603,8 @@ The Trooper says, "Do you have any proof that you own this car?"
 
 > give registration to trooper
 [ JAIL CELL                                           Score: 107  Moves: 108 ]
-The Trooper says, "Something is not right here. Are you sure you never were in Topeka." Apparently the Trooper suspects you are a wanted criminal who murdered some people in Topeka.
+The Trooper says, "Something is not right here. Are you sure you never were in Topeka."
+Apparently the Trooper suspects you are a wanted criminal who murdered some people in Topeka.
 
 He grabs you and spins you around. As your face is pressed against the side of the car, you are searched and handcuffed! After a quick search,  your possessions are removed, and you are placed in the back of the police cruiser.
 
@@ -621,7 +630,8 @@ Inside, you see the following:
 
 > look at bubba
 [ JAIL CELL                                           Score: 107  Moves: 111 ]
-Bubba is 6 foot 9, 290 pounds, and VERY mean. You wonder who the poor cop was who put HIM in here! Bubba eyes you in a strange (and frightening) way.
+Bubba is 6 foot 9, 290 pounds, and VERY mean. You wonder who the poor cop was who put HIM in here!
+Bubba eyes you in a strange (and frightening) way.
 
 > look at bench
 [ JAIL CELL                                           Score: 107  Moves: 112 ]
@@ -651,7 +661,8 @@ As you speak to the guard, you can't help but admire her beauty. She listens to 
 
 > open door
 [ DESK SERGEANT'S ROOM                                Score: 117  Moves: 117 ]
-As you open the cell door, the beautiful guard escorts you in to see the Desk Sergeant. You explain to the Sergeant that this is a case of mistaken identity. He looks at you as if he has heard this story before. The Sergeant says, "how would you suggest that we prove what you say, that you are not a wanted murderer from Topeka?"
+As you open the cell door, the beautiful guard escorts you in to see the Desk Sergeant.
+You explain to the Sergeant that this is a case of mistaken identity. He looks at you as if he has heard this story before. The Sergeant says, "how would you suggest that we prove what you say, that you are not a wanted murderer from Topeka?"
 
 How, indeed!
 
@@ -703,7 +714,8 @@ The picture on the wanted poster looks just like you. No wonder these people thi
 
 > look at device
 [ DESK SERGEANT'S ROOM                                Score: 127  Moves: 126 ]
-The device looks like some sort of FAX machine. That surprises you since you feel that this outfit has just entered the age of carbon paper and ballpoint pens! There is a panel on the front of the machine marked "1" and "2."
+The device looks like some sort of FAX machine.
+That surprises you since you feel that this outfit has just entered the age of carbon paper and ballpoint pens! There is a panel on the front of the machine marked "1" and "2."
 
 > wait
 [ DESK SERGEANT'S ROOM                                Score: 129  Moves: 127 ]
@@ -898,7 +910,8 @@ You pick up the circuit board.
 
 > e
 [ STORAGE ROOM                                        Score: 169  Moves: 160 ]
-This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you. Exits are to the east, north and south.
+This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you.
+Exits are to the east, north and south.
    There is a tiny speaker here.
    Jill, the beautiful jail guard is here.
 
@@ -927,7 +940,8 @@ OK
 
 > s
 [ STORAGE ROOM                                        Score: 174  Moves: 166 ]
-This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you. Exits are to the east, north and south.
+This is a room obviously used to store racetrack supplies of all sorts. There is nothing here of any interest to you.
+Exits are to the east, north and south.
    Jill, the beautiful jail guard is here.
 
 > s
@@ -977,12 +991,14 @@ The official takes your pass and tells you to immediately go to the room overloo
 
 > w
 [ HALLWAY                                             Score: 186  Moves: 175 ]
-This is a deserted hallway between rooms.  You feel like a rat in a maze as you explore the many rooms of this vast racing complex. You see an exit to the east, west and to the north.
+This is a deserted hallway between rooms.  You feel like a rat in a maze as you explore the many rooms of this vast racing complex.
+You see an exit to the east, west and to the north.
    Jill, the beautiful jail guard is here.
 
 > n
 [ GLASS ENCLOSED ROOM                                 Score: 186  Moves: 176 ]
-You are amazed at the luxurious beauty of this room!  It is filled with expensive furnishings and it has beautiful floor to ceiling  windows overlooking the main judging area of the track.  As you look down through the glass, you notice that cars are being brought into the finalists area for judging. To the south is hallway.  There are exits to the southeast and southwest.
+You are amazed at the luxurious beauty of this room!  It is filled with expensive furnishings and it has beautiful floor to ceiling  windows overlooking the main judging area of the track.  As you look down through the glass, you notice that cars are being brought into the finalists area for judging.
+To the south is hallway.  There are exits to the southeast and southwest.
    Jill, the beautiful jail guard is here.
 
 > wait
@@ -1026,7 +1042,8 @@ The roar of the crowd makes you feel GREAT (the prizes helped a little too!)
 
 ***** You have won! *****
 
-Your score is 200 (out of 200 possible). You have visited 36 locations (out of 39 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 36 locations (out of 39 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

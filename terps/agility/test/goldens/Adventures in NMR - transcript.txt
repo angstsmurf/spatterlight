@@ -115,17 +115,9 @@ This is the Dean's office.  It is very well furnished with wooden chairs and des
 [ Dean's Office                                         Score: 25  Moves: 17 ]
 You gently shake the Dean.  He awakens immediately, and seems to be in an ugly mood.  Without even giving you a chance to speak, he comes straight to the point:
 
-    "You have been here 6 months already, and what do you have to
-     show for yourself?  I don't see any evidence that your
-     research is going anywhere.  In fact, I'm not even sure that
-     you are carrying out any research whatsoever!
+"You have been here 6 months already, and what do you have to show for yourself?  I don't see any evidence that your research is going anywhere.  In fact, I'm not even sure that you are carrying out any research whatsoever!
 
-    "I've been reading up lately on NMR spectroscopy, and I'm
-     convinced that we should have an NMR program at FSU.  I'm
-     going to give you one last chance.  Buy a quality NMR
-     spectrometer, have it delivered and installed, find a good
-     sample, and be back here with some quality data within 4
-     months, or you can forget any hope of tenure!"
+"I've been reading up lately on NMR spectroscopy, and I'm convinced that we should have an NMR program at FSU.  I'm going to give you one last chance.  Buy a quality NMR spectrometer, have it delivered and installed, find a good sample, and be back here with some quality data within 4 months, or you can forget any hope of tenure!"
 
 > s
 [ Dean's Anteroom                                       Score: 25  Moves: 18 ]
@@ -175,7 +167,8 @@ Time passes...
 [ Office                                                Score: 75  Moves: 26 ]
 The salesman continues to talk without ceasing.  There seems to be no way to get away from him!  Furthermore, he keeps trying to shake your hand.
 
-The NMR salesman gratefully takes the cup of coffee from you. He is so busy talking to you about his product, that he does not pay any attention to the coffee as he drinks it.  Suddenly, he drops the cup and begins to look very ill.  He dashes out of the room without a word and runs out of the building.
+The NMR salesman gratefully takes the cup of coffee from you.
+He is so busy talking to you about his product, that he does not pay any attention to the coffee as he drinks it.  Suddenly, he drops the cup and begins to look very ill.  He dashes out of the room without a word and runs out of the building.
 
 > z
 [z -> wait]
@@ -513,7 +506,8 @@ Your future is assured.  Soon after word of your achievement gets out, highly qu
 
 ***** You have won! *****
 
-Your score is 400 (out of 400 possible). You have visited 10 locations (out of 11 in the game)
+Your score is 400 (out of 400 possible).
+You have visited 10 locations (out of 11 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

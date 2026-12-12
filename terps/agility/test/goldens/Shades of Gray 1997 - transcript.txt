@@ -20,8 +20,7 @@ Loading game...
             ░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░
             ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
-           [Created with Malmberg and Welch's Adventure Game Toolkit]
-                         This game is being executed by
+[Created with Malmberg and Welch's Adventure Game Toolkit] This game is being executed by
          AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
                  Copyright (C) 1996-99,2001 by Robert Masenten
                                   Glk version
@@ -30,9 +29,11 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gameg
 
 You wake painfully, from a fitful sleep, to find yourself surrounded by three shadowy figures.  Your eyes strain to explain them; your mind reaches to understand.  After a horrible dizzying moment, the shapes come into focus -- vampires, they are vampires, and they are nonchalantly discussing your fate.
 
-The swarthy one wants to kill you out of hand.  The second argues against. "He has tasted blood.  He's one of us now."  This must be the Count himself; he is tall and dark-haired, and the others seem to be deferring to him. The third vampire is small, with a shock of blond hair and deep blue eyes, but somehow he is the most dangerous of all.  "In time, he'll give us the information we need," he snarls, and leads the others out the door.
+The swarthy one wants to kill you out of hand.  The second argues against. "He has tasted blood.  He's one of us now."  This must be the Count himself; he is tall and dark-haired, and the others seem to be deferring to him.
+The third vampire is small, with a shock of blond hair and deep blue eyes, but somehow he is the most dangerous of all.  "In time, he'll give us the information we need," he snarls, and leads the others out the door.
 
-It seems crazy. What information?  What blood have you been drinking? The thought of turning into a vampire frightens you: never to be able to face the light of day again, never to see Hilary laughing in the sun.  But who is Hilary?  You can't seem to remember anything.  Not even who you are.
+It seems crazy. What information?  What blood have you been drinking?
+The thought of turning into a vampire frightens you: never to be able to face the light of day again, never to see Hilary laughing in the sun.  But who is Hilary?  You can't seem to remember anything.  Not even who you are.
 
 Wild with panic, you run through the open door...
 
@@ -687,7 +688,8 @@ You are in a cluttered storefront that reeks of frankincense.  The furniture con
 
 "Come in, come in --  oy, you look terrible!"  She motions for you to take a seat on a metal folding chair, then reaches across her cluttered desk to squeeze your arm.
 
-"So -- you are Austin Garriot.  You're wondering how I knew that?  Ha! It's a simple thing when you have The Gift, like I do.  You come here to my office, I have a vision.  The spirits whisper in my ear, 'Magdalena, this is Austin Garriot.  He has a problem.  Only you can help him.'"  The plump gypsy lady smiles at you expectantly.
+"So -- you are Austin Garriot.  You're wondering how I knew that?  Ha!
+It's a simple thing when you have The Gift, like I do.  You come here to my office, I have a vision.  The spirits whisper in my ear, 'Magdalena, this is Austin Garriot.  He has a problem.  Only you can help him.'"  The plump gypsy lady smiles at you expectantly.
 
 > open door
 [ Magdalena's Office                                   Score: 130  Moves: 98 ]
@@ -701,7 +703,8 @@ You explain to Magdalena that you have lost your memory, and describe the harrow
 
 > ask lady about soul.
 [ Magdalena's Office                                  Score: 130  Moves: 100 ]
-Magdalena digs a book out from under the pile on her desk, and blows the dust off of it.  She reads for a moment or two, then looks up at you cheerfully. "So, there's some good news and some bad news.  Bad news first.  To give a golem back his soul, you have to finish writing his name on his forehead. But you don't have anything written there, so whoever stole your soul must have done it some other way.  Do we know what that is?  No."
+Magdalena digs a book out from under the pile on her desk, and blows the dust off of it.  She reads for a moment or two, then looks up at you cheerfully. "So, there's some good news and some bad news.  Bad news first.  To give a golem back his soul, you have to finish writing his name on his forehead.
+But you don't have anything written there, so whoever stole your soul must have done it some other way.  Do we know what that is?  No."
 
 She scratches your forehead with a fingernail, as if to make completely sure. Then she sighs, and continues.  "OK, now the good news.  I have my own way to get back your soul."  She sits back in her chair, waiting to see what effect her words will have on you.  Then, she continues.
 
@@ -770,7 +773,8 @@ x
 [ Having A Card Reading                               Score: 130  Moves: 110 ]
 This card bears an image of a cloaked man with a lantern and a staff.
 
-"The first card represents your Real Self.  The Hermit!  Is that who you really are?  Such a wise and good man?  It's hard to tell from looking at you."  She sniffs the air critically.  "You do smell like a hermit. Maybe that's what it means."
+"The first card represents your Real Self.  The Hermit!  Is that who you really are?  Such a wise and good man?  It's hard to tell from looking at you."  She sniffs the air critically.  "You do smell like a hermit.
+Maybe that's what it means."
 
 > x fool. ask lady about fool.
 [x -> examine]
@@ -866,7 +870,8 @@ o
 [ Having A Card Reading                               Score: 130  Moves: 132 ]
 In the back of your mind, you can hear a woman's soft counting: "Seven... eight... nine... coming up, coming back... ten... eleven... twelve."
 
-As you come back to yourself, you hear Magdalena's voice: "So," she says with satisfaction, "now we know you like to read."  She snaps her fingers. "Come back to this world now, Austin. Open your eyes.  Look around you."
+As you come back to yourself, you hear Magdalena's voice: "So," she says with satisfaction, "now we know you like to read."  She snaps her fingers.
+"Come back to this world now, Austin. Open your eyes.  Look around you."
 
 > concentrate on fool.
 As you concentrate on the Fool card, your eyes close, and you feel yourself descending into mist for a long, blissful moment. "Seventeen... sixteen... relax and let go... fifteen... fourteen... you're falling, thirteen, twelve....
@@ -1076,7 +1081,8 @@ A brown mass emerges from the darkness and grows in size.  It becomes apparent t
 
 Next across the smoke-infested fields comes a blue swarm of running men. Their yells fill the air.  They come on, swinging their rifles at all angles. You want to run, but you see the veteran soldier holding his position and firing at the approaching troops.
 
-Adrenalin fills your body when you realize you are about to come face to face with the enemy.  Your hands are shaking and your throat is dry. You forget whatever it was you were going to do, because your dreams of glory and fame are about to be realized...
+Adrenalin fills your body when you realize you are about to come face to face with the enemy.  Your hands are shaking and your throat is dry.
+You forget whatever it was you were going to do, because your dreams of glory and fame are about to be realized...
 
 and you are scared to death.
 
@@ -1114,7 +1120,8 @@ You're wearing:
 
 >  n
 [ A Path                                              Score: 140  Moves: 155 ]
-You are on a path surrounded by dead trees.  At your feet are the motionless, ghastly forms of your comrades.  They barely look human.  Arms are twisted and necks bent in ways God never intended.  The rain continues to fall. The path continues to the north and south.
+You are on a path surrounded by dead trees.  At your feet are the motionless, ghastly forms of your comrades.  They barely look human.  Arms are twisted and necks bent in ways God never intended.  The rain continues to fall.
+The path continues to the north and south.
 
 >  n
 [ A Dead Field                                        Score: 140  Moves: 156 ]
@@ -1237,7 +1244,8 @@ The colonel continues. "Goddamit, son, look at me when I'm talkin' to you. Now, 
 
 He turns his attention to the rest of the troop.  "Now, what was I sayin'? Oh, yeah.  We gotta charge them damn Yankees, you heah me?  Remember, you're fightin' for the South.  You're fightin' for your momma.  You're fightin' for your daddy.  You're fightin' for your ancestahs."
 
-"Tommorah, we're gonna go back to that ridge we were fightin' at today. Only this time, they'll be no sittin' back and waitin' for them to come to us.  That's for girls!  We's gonna go right for their throats!  Okay, I want Battalion 49 to approach from the south..."
+"Tommorah, we're gonna go back to that ridge we were fightin' at today.
+Only this time, they'll be no sittin' back and waitin' for them to come to us.  That's for girls!  We's gonna go right for their throats!  Okay, I want Battalion 49 to approach from the south..."
 
 You watch the colonel as he outlines his plan for attack.  You look over the broken bodies of your comrades, and then at the colonel's red face.  You don't hear the rest of the speech.  Your mind begins to wander to memories of your childhood -- spending the summers swimming in the local lake, running through fields of grass, playing with friends.  Those days seem so far away.
 
@@ -1278,7 +1286,8 @@ Nothing happens. No explosions.  No fireworks.  Nothing.
 
 You scratch your head, and look over your inventory to see what else could be used as a fuse.
 
-You stand up and look out into the black night.  As you take a step to the south -- BOOOOM -- you are thrown to the ground by the force of the exploding powder keg.  All the tents in the immediate vicintity are blown down. You drop everything you were carrying.
+You stand up and look out into the black night.  As you take a step to the south -- BOOOOM -- you are thrown to the ground by the force of the exploding powder keg.  All the tents in the immediate vicintity are blown down.
+You drop everything you were carrying.
 
 You get up, shake your head, and wipe the dirt off your clothes.
 
@@ -1438,7 +1447,8 @@ This field has obviously not been in use for some time.  The soil is hard and dr
 
 > e
 [ Front Porch                                         Score: 175  Moves: 208 ]
-You are on the front porch of a run-down house.  Some junk is scattered on the porch, and the paint is peeling from the house.  Paths lead around the house to the north and south, and a field lies to the west. There is a door here.
+You are on the front porch of a run-down house.  Some junk is scattered on the porch, and the paint is peeling from the house.  Paths lead around the house to the north and south, and a field lies to the west.
+There is a door here.
 
 > knock on door
 [ Front Porch                                         Score: 175  Moves: 209 ]
@@ -1465,7 +1475,8 @@ You pick up the iron key.
 
 > w
 [ Front Porch                                         Score: 175  Moves: 214 ]
-You are on the front porch of a run-down house.  Some junk is scattered on the porch, and the paint is peeling from the house.  Paths lead around the house to the north and south, and a field lies to the west. There is a door here.
+You are on the front porch of a run-down house.  Some junk is scattered on the porch, and the paint is peeling from the house.  Paths lead around the house to the north and south, and a field lies to the west.
+There is a door here.
 
 > unlock door
 [ Front Porch                                         Score: 175  Moves: 215 ]
@@ -2490,7 +2501,8 @@ You tap your foot nervously for a moment.  It doesn't seem to make the time go a
 > z
 [z -> wait]
 [ Up a Tree                                           Score: 535  Moves: 425 ]
-Will Scarlet walks toward you through the forest.  He is cursing and mumbling to himself.  Knowing his temper, you are glad you're hidden up the tree. In a moment, he will be directly beneath you.
+Will Scarlet walks toward you through the forest.  He is cursing and mumbling to himself.  Knowing his temper, you are glad you're hidden up the tree.
+In a moment, he will be directly beneath you.
 
 > drop net
 As Will Scarlet passes beneath your tree, you drop the net over him.  He struggles to get free, but the net is too strong, and just tangles him up more securely.  Scarlet is now your prisoner.
@@ -2759,7 +2771,8 @@ Legba laughs, and pokes his walking stick into your ribs.  "It's true, then, tha
 
 His expression changes to one of fatherly concern.  "You are troubled, though.
 
-Someone has stolen your ti bon ange -- your memories -- and you would like them back.  I can help you, though I cannot restore your memories alone. Ask, and I will try to answer your questions.  Speak the words, and I will be your guide."
+Someone has stolen your ti bon ange -- your memories -- and you would like them back.  I can help you, though I cannot restore your memories alone.
+Ask, and I will try to answer your questions.  Speak the words, and I will be your guide."
 
 > speak words
 [ Plain White Room                                    Score: 720  Moves: 472 ]
@@ -2780,7 +2793,8 @@ The mirror has become transparent, revealing a glowing passageway leading north.
 [ Clearing                                            Score: 720  Moves: 475 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    There is a large mirror on the south wall.
    A small straw basket sits beside a shaggy pine tree.
@@ -2828,7 +2842,8 @@ There are exits to the north, the south, the east, the west, the northeast, the 
 [ Clearing                                            Score: 720  Moves: 486 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    There is a gold cigarette case here.
    An elderly gentleman regards you with curiosity.
@@ -2843,13 +2858,15 @@ You can't go that way.
 [ Clearing                                            Score: 720  Moves: 489 ]
 You pick up the cigarette case.
 
-The cigarette case is made of solid gold, and is very heavy.  On its cover is an odd figure that resembles a death's head designed by Hieronymus Bosch. Its staring eyesockets are huge, black opals.  A stylized letter G is engraved inside the empty case.
+The cigarette case is made of solid gold, and is very heavy.  On its cover is an odd figure that resembles a death's head designed by Hieronymus Bosch.
+Its staring eyesockets are huge, black opals.  A stylized letter G is engraved inside the empty case.
 
 > e.
 [ Clearing                                            Score: 720  Moves: 490 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the south.  A bamboo curtain hangs in its doorway.
 
@@ -2886,9 +2903,11 @@ The fountain's waters are black as a moonless midnight, and stream from the mout
 > give case to Ghede
 "Alors, mon petit malfacteur!  You have found my missing treasure!"
 
-Ghede snatches the cigarette case from you and carefully polishes away your fingerprints. "You have done me a favor, so I must return it."  He thinks for a moment.  "Ah, I have it!  I'll show you some of my favorite home movies!" He waves his hand at the fountain, and you are surrounded by a black fog. As it clears, you find yourself...
+Ghede snatches the cigarette case from you and carefully polishes away your fingerprints. "You have done me a favor, so I must return it."  He thinks for a moment.  "Ah, I have it!  I'll show you some of my favorite home movies!" He waves his hand at the fountain, and you are surrounded by a black fog.
+As it clears, you find yourself...
 
-...in the middle of a bloody revolution.  You are a Maroon, an ex-slave, fighting in the only successful slave revolt in history.  You have only the most meager weapons, but you and your comrades are fighting for your very lives.  There is death and destruction all around you.  Once-great plantation houses lie in smouldering ruins.  Corpses, black and white, litter the cane fields.  Ghede walks among them, smiling and nodding at his rich harvest. He sees you and waves cheerfully...
+...in the middle of a bloody revolution.  You are a Maroon, an ex-slave, fighting in the only successful slave revolt in history.  You have only the most meager weapons, but you and your comrades are fighting for your very lives.  There is death and destruction all around you.  Once-great plantation houses lie in smouldering ruins.  Corpses, black and white, litter the cane fields.  Ghede walks among them, smiling and nodding at his rich harvest.
+He sees you and waves cheerfully...
 
 ...and you are battling Napoleon's armies, Europe's finest, sent to retake the jewel of the French empire.  You have few resources, but you fight with extraordinary courage.  Within two years, sixty thousand veteran French troops have died, and your land is yours again.  The French belong to Ghede, who salutes you with a smirk...
 
@@ -2907,7 +2926,8 @@ Yes or no?
 Please answer <y>es or <n>o. y
 
 [ Courtyard of Expensive Villa                        Score: 730  Moves: 498 ]
-The black fog swirls around you again, and you are... yourself, walking down a long, marble corridor.  At a pair of large oak doors, a sign reads: House Committee on Un-American Activities, January 1953, Public Session.
+The black fog swirls around you again, and you are... yourself, walking down a long, marble corridor.  At a pair of large oak doors, a sign reads:
+House Committee on Un-American Activities, January 1953, Public Session.
 
 You enter a large room that's filled to capacity.  You walk to the front of the room and sit at a small table.  Facing you is a high bench, behind which sit several grim-faced men.  In the center is a jowly, dark-haired man with a cigar -- Senator Joseph McCarthy, the most powerful man in the nation at the moment.  He scowls as you are sworn in as a witness.
 
@@ -2919,7 +2939,8 @@ McCarthy leans forward and glares at you.  "Who was this friend, Mr. Garriot? An
 
 His face growing redder by the minute, McCarthy continues to press you for names.  He shows you photographs of yourself at a rally protesting the proliferation of nuclear weapons, and claims you were there as a member of a Communist front organization.  He says he has sworn testimony from one of your colleagues, naming you as a subversive thinker.  "I want to know your Communist buddies, Mr. Garriot." he shouts.  "I want their names now!"
 
-You repeat your earlier answer over and over, citing your constitutional rights as an American to freedom of speech and assembly.  The exchange escalates into a shouting match as flashbulbs pop in your face.  McCarthy's voice booms over the crowd noise:  "Mr. Garriot, you leave me with little doubt that you are still a member of the Communist party.  I'll do everything in my power to see that you are no longer permitted to influence young minds with your anti-American filth!  You are hereby cited for contempt of Congress!" he screams.  "And you are dismissed!  Bailiffs, remove him! Next witness!  Call the next witness!"
+You repeat your earlier answer over and over, citing your constitutional rights as an American to freedom of speech and assembly.  The exchange escalates into a shouting match as flashbulbs pop in your face.  McCarthy's voice booms over the crowd noise:  "Mr. Garriot, you leave me with little doubt that you are still a member of the Communist party.  I'll do everything in my power to see that you are no longer permitted to influence young minds with your anti-American filth!  You are hereby cited for contempt of Congress!" he screams.  "And you are dismissed!  Bailiffs, remove him!
+Next witness!  Call the next witness!"
 
 Two burly officers hustle you back through the room and out the door.  Your career is ruined almost before you've left the building.  You're sure you'll lose your job, your friends, everything you've worked for.  You've been judged guilty by suspicion, but you stood by your principles...
 
@@ -2929,7 +2950,8 @@ Two burly officers hustle you back through the room and out the door.  Your care
 [ Clearing                                            Score: 730  Moves: 499 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the south.  A bamboo curtain hangs in its doorway.
 
@@ -2939,7 +2961,8 @@ There is a small, whitewashed building to the south.  A bamboo curtain hangs in 
 [ Clearing                                            Score: 730  Moves: 500 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    You see a shiny weapon hidden beneath the bougainvillea.
    An elderly gentleman regards you with curiosity.
@@ -2954,7 +2977,8 @@ It's a custom-made 9mm Beretta automatic pistol, finished in gleaming silver pla
 [ Clearing                                            Score: 730  Moves: 503 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the west.  A bamboo curtain hangs in its doorway.
 
@@ -2972,7 +2996,8 @@ You pass through the curtain into what appears to be a military command post. Ma
 > x officer. x painting. read painting
 [x -> examine]
 [ Military Command Post                               Score: 730  Moves: 507 ]
-You see a powerfully built, middle-aged black man wearing a dark green military uniform.  His face is lean and strong, and radiates authority. There is a fire of urgency in his eyes.  He wears four gold stars on his epaulettes and shirt collar.  On his chest are more medals and battle ribbons than you can count.  A red sash stretches from shoulder to hip.  He carries a gold-tipped black baton.  He slaps it across his palm impatiently as he stops pacing and turns in your direction.
+You see a powerfully built, middle-aged black man wearing a dark green military uniform.  His face is lean and strong, and radiates authority.
+There is a fire of urgency in his eyes.  He wears four gold stars on his epaulettes and shirt collar.  On his chest are more medals and battle ribbons than you can count.  A red sash stretches from shoulder to hip.  He carries a gold-tipped black baton.  He slaps it across his palm impatiently as he stops pacing and turns in your direction.
 
 The painting looks like a veve, a symbol used to invoke a loa, or spirit, at Haitian vodoun ceremonies.  It is a spiky, four-pronged figure, with what appear to be banners on the outer prongs.  Another prong could be a stylized sword, and the last could be a starburst, or perhaps a rocket exploding. There is writing next to the painting.
 
@@ -3025,7 +3050,8 @@ As you watch the three men quietly arguing, something jostles the chair next to 
 [ Clearing                                            Score: 740  Moves: 512 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the west.  A bamboo curtain hangs in its doorway.
 
@@ -3033,7 +3059,8 @@ There is a small, whitewashed building to the west.  A bamboo curtain hangs in i
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    There are large, creamy orchids here.
    An elderly gentleman regards you with curiosity.
@@ -3050,13 +3077,15 @@ The delicate, pale flowers provide a striking contrast to the deep-hued bougainv
 [ Clearing                                            Score: 740  Moves: 517 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    An elderly gentleman regards you with curiosity.
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the south.  A bamboo curtain hangs in its doorway.
 
@@ -3134,7 +3163,8 @@ You are stunned when Erzulie returns your kiss with genuine passion.  It is like
 [ Clearing                                            Score: 760  Moves: 527 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the south.  A bamboo curtain hangs in its doorway.
 
@@ -3142,7 +3172,8 @@ There is a small, whitewashed building to the south.  A bamboo curtain hangs in 
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    There is a silver dagger here, driven deep into a fallen pine tree.
    An elderly gentleman regards you with curiosity.
@@ -3167,7 +3198,8 @@ For SB
 [ Clearing                                            Score: 760  Moves: 533 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    You spy a tan muslin sack in the shade of a banana tree.
    An elderly gentleman regards you with curiosity.
@@ -3200,7 +3232,8 @@ You run your fingers through the rich meal, and contemplate the delicious muffin
 [ Clearing                                            Score: 760  Moves: 541 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    An elderly gentleman regards you with curiosity.
    A white hen sits on her nest and eyes you suspiciously.
@@ -3242,7 +3275,8 @@ The egg is light brown with darker brown speckles on it.  It is warm, and seems 
 [ Clearing                                            Score: 770  Moves: 551 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the north.  A bamboo curtain hangs in its doorway.
 
@@ -3314,7 +3348,8 @@ You tell your captor you've forgotten where you left it, and he becomes enraged.
 [ Clearing                                            Score: 780  Moves: 559 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the north.  A bamboo curtain hangs in its doorway.
 
@@ -3322,7 +3357,8 @@ There is a small, whitewashed building to the north.  A bamboo curtain hangs in 
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    A conch shell lies half-buried in the sandy soil.
    An elderly gentleman regards you with curiosity.
@@ -3331,7 +3367,8 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 [ Clearing                                            Score: 780  Moves: 560 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    A conch shell lies half-buried in the sandy soil.
    An elderly gentleman regards you with curiosity.
@@ -3358,7 +3395,8 @@ When you blow the conch shell, you hear a haunting melody that rises and falls i
 [ Clearing                                            Score: 780  Moves: 566 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the east.  A bamboo curtain hangs in its doorway.
 
@@ -3427,7 +3465,8 @@ Inexplicably, the vampires leave, and you're alone again.  The water, you think.
 [ Plain White Room                                    Score: 790  Moves: 578 ]
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 There is a small, whitewashed building to the east.  A bamboo curtain hangs in its doorway.
 
@@ -3435,7 +3474,8 @@ There is a small, whitewashed building to the east.  A bamboo curtain hangs in i
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    The hen's nest is visible now.
    An elderly gentleman regards you with curiosity.
@@ -3443,19 +3483,22 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    An elderly gentleman regards you with curiosity.
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
    An elderly gentleman regards you with curiosity.
 
 Papa Legba walks beside you, swinging his walking stick.
 
-You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
+You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees.
+Deep green pathways lead off in all directions.
 
 The pathway to the north is broad, and looks well-traveled.
 
@@ -3558,7 +3601,8 @@ Legba begins to fade, his shape becoming indistinct, his touch on your shoulder 
 
 In the back of your mind, you can hear a woman's soft voice counting: "Seven... eight... nine... coming up, coming back... ten... eleven... twelve."
 
-Magdalena snaps her fingers, and you open your eyes and look around you. "If THAT one is your friend, you'll be all right."  She gets up from her chair with a sigh.  "You'd better go now.  You spent longer in this reading than you think.  Too bad about my niece, but you're too tall for her, anyway."
+Magdalena snaps her fingers, and you open your eyes and look around you.
+"If THAT one is your friend, you'll be all right."  She gets up from her chair with a sigh.  "You'd better go now.  You spent longer in this reading than you think.  Too bad about my niece, but you're too tall for her, anyway."
 
 You walk toward the door, but Magdalena stops you one last time.  "Let me get that shmutz off you."  She spits on the corner of a silk scarf and wipes your face.  You thank her -- for everything -- and leave the shop.
 
@@ -3784,7 +3828,8 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 [ Living Room                                         Score: 900  Moves: 631 ]
 "David Thomas is a senior member of your Central Intelligence Agency.  He contacted me two days ago, asking if I could help the CIA with a delicate foreign assignment."
 
-"These men are FBI agents.  They've taken exception to my presence in the United States, despite the fact that my business is officially sanctioned. I don't really know why.  I've never done anything illegal in this country."
+"These men are FBI agents.  They've taken exception to my presence in the United States, despite the fact that my business is officially sanctioned.
+I don't really know why.  I've never done anything illegal in this country."
 
 > ask Smith about David. ask Smith about Charles.
 [ Living Room                                         Score: 900  Moves: 633 ]
@@ -3970,7 +4015,8 @@ You've chosen well, mon cher Austin.  I hope my little gift will prove helpful i
 
 YOU HAVE WON THE GAME !!!
 
-Your score is 1001 (out of 1000 possible). You have visited 129 locations (out of 180 in the game)
+Your score is 1001 (out of 1000 possible).
+You have visited 129 locations (out of 180 in the game)
 
 Would you like to restart, restore, undo, or quit?   
 

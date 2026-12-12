@@ -149,9 +149,7 @@ You are in some more hall. Exits lead north, south, east, and west.
 [ Storage Room                                           Score: 2  Moves: 16 ]
 
 Storage Room
-You are standing in a storage room. Many boxes are stacked up. There are also
-several records here, with such artists as Bob Dylan and the Beatles. You can
-go east.
+You are standing in a storage room. Many boxes are stacked up. There are also several records here, with such artists as Bob Dylan and the Beatles. You can go east.
    There is a Shard of Memory here.
 
 ### Wait, what? That memory shard shouldn't ... be there. Yeah. No, after I finished this game I started work on another one. It was an Indiana Jones type of thing. Yeah. It was gonna be called EDDIE HUGHES AND THE VASE OF MEMORY or something. Heh. My work friend said it wasn't on the disks I gave him. I'm not sure. Maybe I saved over some of the code or something.
@@ -262,8 +260,7 @@ You are standing at the south end of an upstairs hall. You can go north, east, a
 [ Bathroom                                              Score: 52  Moves: 29 ]
 
 Bathroom
-You are standing in the bathroom. The smell of various cleaners tells you that
-the floor has been washed recently.
+You are standing in the bathroom. The smell of various cleaners tells you that the floor has been washed recently.
   There is a large mirror on the wall here.
 
 ### One of my jobs was to clean the bathroom. I guess I kinda cleaned a lot of the house back then. ###
@@ -537,9 +534,7 @@ You are standing by a green shed on your lawn. You can travel north and south. A
 [ By Boat                                              Score: 122  Moves: 63 ]
 
 By Boat
-You are standing by your aluminum boat. Here, you can see the lagoon you are by
-stretch into a larger body of water, the lake. You can go east, south, or enter
-your boat.
+You are standing by your aluminum boat. Here, you can see the lagoon you are by stretch into a larger body of water, the lake. You can go east, south, or enter your boat.
   There is a boat floating in the lagoon here.
 
 ### Richard kept his boat in this weird lagoon thing. Yeah. He had his own little boat, and we--we'd go out in it all the time. He would drive it as fast ... I guess what I mean is that it was pretty cool to be fourteen and basically go wherever you wanted. The family's real boat was on the lake itself, but he wasn't allowed to drive it. ###
@@ -841,8 +836,7 @@ You are down the stairs. Exits lead up, northeast, and south.
 [ Even More Hall                                      Score: 182  Moves: 106 ]
 
 Even More Hall
-You are standing in a hallway downstairs. It is tastefully wallpapered in a
-country motif. There are exits to the north and east.
+You are standing in a hallway downstairs. It is tastefully wallpapered in a country motif. There are exits to the north and east.
   A locked door seals off parts unknown.
 
 ### Mom and her wallpaper again. And even more hall! Heh. ###
@@ -1395,8 +1389,7 @@ You are aimlessly cruising the waters of Okauchee Lake. You can go east, west, a
 [ Lake 24                                             Score: 452  Moves: 187 ]
 
 Lake 24
-You are driving your boat near the shoreline of Okauchee Lake. You can
-go west and north.
+You are driving your boat near the shoreline of Okauchee Lake. You can go west and north.
   There are some anchor earrings here.
 
 ### And here's thirteen-year-old Eddie randomly leaving things laying around. Why are the earrings just ... floating in the middle of the lake? ###
@@ -1774,7 +1767,8 @@ THE END.
 
 [Press any key...]
 
-Your score is 750 (out of 750 possible). You have visited 73 locations (out of 82 in the game)
+Your score is 750 (out of 750 possible).
+You have visited 73 locations (out of 82 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

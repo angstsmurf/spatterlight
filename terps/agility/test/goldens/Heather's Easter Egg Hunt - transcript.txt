@@ -424,7 +424,8 @@ NORTH is the door to the den.
 
 > climb ladder
 [ Top of Slide                                          Score: 10  Moves: 75 ]
-Although you are a little afraid you manage to climb the ladder to the top of the swing set.  It is very high up here. You can either climb DOWN the ladder or you can SLIDE. Either way you wind up in the back yard.
+Although you are a little afraid you manage to climb the ladder to the top of the swing set.  It is very high up here. You can either climb DOWN the ladder or you can SLIDE.
+Either way you wind up in the back yard.
 
 You are at the top of the slide.
 
@@ -522,21 +523,11 @@ You are in the dining room.  To one side is a large dining room table covered wi
 
 > douse fire
 [ Dining Room                                           Score: 12  Moves: 90 ]
-You pour the water on the fire.  The flames sputter and
-die and fill the room with smoke. After the smoke clears
-you see a doorway in the fireplace. Cautiously you open the
-door and find yourself in a secret room.  In the middle of
-the room is a large wooden table. On it is a piece of paper
-that must have been there for years.  There is some writing on
-the paper. It says:
+You pour the water on the fire.  The flames sputter and die and fill the room with smoke. After the smoke clears you see a doorway in the fireplace. Cautiously you open the door and find yourself in a secret room.  In the middle of the room is a large wooden table. On it is a piece of paper that must have been there for years.  There is some writing on the paper. It says:
    "CONGRATULATIONS YOU HAVE WON THE GAME!
-    Thank you for playing this game.  Please send a
-    report to the authors telling them how you liked it. In
-    return we will send you an 'Official' certificate that
-    certifies that you have successfully solved the game.
+    Thank you for playing this game.  Please send a report to the authors telling them how you liked it. In return we will send you an 'Official' certificate that certifies that you have successfully solved the game.
     To receive a copy of the sequel send the code numbers
-    4148 along with a reasonable amount to cover the disk
-    postage and handling---Tom & Ginnie Reynolds"
+    4148 along with a reasonable amount to cover the disk postage and handling---Tom & Ginnie Reynolds"
 
 > 
 <end of input>

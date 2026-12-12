@@ -23,25 +23,9 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 TWO WAYS is a Christian text adventure -- a twentieth-century, sometimes just a little mixed up "Tale of Two Cities".  You, the weary traveler, can choose between a quick and easy path to the city of Eirene or take the path which leads through Apoleia, a city fraught with untold hidden dangers which can strike without warning.
 
-     In this day of R&X rated everything, I offer this unabashedly evangelistic
-text adventure for your consideration and enjoyment.  Of course, there are
-numerous Biblical quotations and personal biases, however, I think you will
-find them presented in an entertaining fashion by the time you have discovered
-all the traps, solved the puzzles, acquired all the points and finished the
-adventure.  Besides which, if the "religious" stuff gets a little thick you can
-always skip ahead or even quit--well, almost always.  Which reminds me, be sure
-and check out the helpful hints which, if not always helpful at all times,
-should at least provide some insight into this man's too often twisted sense of
-humor.
+In this day of R&X rated everything, I offer this unabashedly evangelistic text adventure for your consideration and enjoyment.  Of course, there are numerous Biblical quotations and personal biases, however, I think you will find them presented in an entertaining fashion by the time you have discovered all the traps, solved the puzzles, acquired all the points and finished the adventure.  Besides which, if the "religious" stuff gets a little thick you can always skip ahead or even quit--well, almost always.  Which reminds me, be sure and check out the helpful hints which, if not always helpful at all times, should at least provide some insight into this man's too often twisted sense of humor.
                                       --Grant E. Metcalf
-You are a weary night time traveler who has been sent out by your master into
-the world to look for valuable treasure.  The darkness seems to press down
-heavily on your shoulders as you pick your way along an obscure desert trail
-toward the eastern horizon.  The sounds and shadows of the passing night have
-served well to frighten you many times.  Scratched, bruised and scared half out
-of your wits, after innumerable collisions and falls in the dark, you wonder
-what thing of so great importance could exist, causing you to embark on such
-a journey as this.
+You are a weary night time traveler who has been sent out by your master into the world to look for valuable treasure.  The darkness seems to press down heavily on your shoulders as you pick your way along an obscure desert trail toward the eastern horizon.  The sounds and shadows of the passing night have served well to frighten you many times.  Scratched, bruised and scared half out of your wits, after innumerable collisions and falls in the dark, you wonder what thing of so great importance could exist, causing you to embark on such a journey as this.
 
 Miserable traveler that you are, once again, you stumble over some unseen object hidden by the darkness.  Somehow, life just doesn't seem fair.  If there was a God, if you could just find Him, then you would lodge your complaint and demand an answer.
 
@@ -350,7 +334,8 @@ In the garden of Eden Satan's scheme was to defeat the plan of God by getting ma
 
 As for our friend Mr. Hanagash (the serpent), the prophet Isaiah says this--
 
-How you have fallen from heaven, O Lucifer, son of the morning!  You have been cut down to the earth, you who have weakened the nations!  For you said in your heart, "I will ascend into heaven, I will raise my throne above the stars of God, and I will sit on the mount of assembly in the recesses of the north. I will ascend above the heights of the clouds; I will make myself like the Most High."  Nevertheless you will be thrust down to hell, to the recesses of the pit.
+How you have fallen from heaven, O Lucifer, son of the morning!  You have been cut down to the earth, you who have weakened the nations!  For you said in your heart, "I will ascend into heaven, I will raise my throne above the stars of God, and I will sit on the mount of assembly in the recesses of the north.
+I will ascend above the heights of the clouds; I will make myself like the Most High."  Nevertheless you will be thrust down to hell, to the recesses of the pit.
 
 What you also now discover is that the short-lived bridge that was to conduct you to untold heights is disappearing in a shower of sparks.  Plummeting toward your death on the paving far below, you realize much to late that other forces are at work here far beyond your control and you've been had.
 
@@ -619,7 +604,8 @@ Simultaneous with the smell of incense greeting your nostrils there comes to you
 
 > s
 [ HALLS OF IVY                                          Score: 59  Moves: 72 ]
-You walk briskly between the rows of clipped shrubbery lining the pathways. To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
+You walk briskly between the rows of clipped shrubbery lining the pathways.
+To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
 
 > s
 [ SCIENCE HALL                                          Score: 60  Moves: 73 ]
@@ -630,7 +616,8 @@ Arriving a few minutes early for the biology lecture you are able to locate a se
 
 > n
 [ HALLS OF IVY                                          Score: 60  Moves: 74 ]
-You walk briskly between the rows of clipped shrubbery lining the pathways. To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
+You walk briskly between the rows of clipped shrubbery lining the pathways.
+To your right the sparkling new science building is devouring students by the score.  With its stony gray aspect even darker against the backdrop of the morning sun, the old philosophy edifice glowers at you from its perch atop an eastern knoll.  The library stands to the west.  Directly ahead looms a sign which reads, "DANGER!  PRIME ORDEAL OOZE".
 
 > e
 [ PHILOSOPHY HALL                                       Score: 61  Moves: 75 ]
@@ -641,25 +628,10 @@ Being an eager student you arrive five minutes early for class and take up a pos
 
 > s
 [ PRIME ORDEAL OOZE                                     Score: 62  Moves: 75 ]
-"Professing themselves to be wise, men became fools."  For man said, "Let us
-make god in our image that we might have dominion over him."  And thereby they
-traded the glory of the incorruptible God for images made like corruptible man.
-So man formed gods out of the dust of his head, and in his own likeness created
-he them both males and females.  Now one they called Gramps, for he was old and
-senile, deaf and blind; and because he was lonely he tried very hard to please
-everyone, and was ever so grateful for the least of their attentions--and that
-is just what he got--while they gobbled his goodies and robbed his pockets and
-sought mostly to please themselves.  Gramps applauded  them with only one hand.
-     Yet others made god from a yardstick by which they measured themselves by
-themselves, and they looked down at other men--but never! no never looked up!
-And they said, "Truth is what we say it is.  Please, spare us the confusion of
-facts."  They plant their feet firmly on air while gravity goes out for a walk.
-     Then the call went out across the land to worship Hypothesis; and great
-multitudes gathered to mount PHuD, for of a truth it was Piled High and Deep.
-There every man scribed his own god supposing that his was supreme--but anarchy
-reigned, and great was the thud of PHuD, for every one worshipped himself.
-     In no way are the gods that man creates able to deliver him--but THE GOD
-who created all things can!
+"Professing themselves to be wise, men became fools."  For man said, "Let us make god in our image that we might have dominion over him."  And thereby they traded the glory of the incorruptible God for images made like corruptible man. So man formed gods out of the dust of his head, and in his own likeness created he them both males and females.  Now one they called Gramps, for he was old and senile, deaf and blind; and because he was lonely he tried very hard to please everyone, and was ever so grateful for the least of their attentions--and that is just what he got--while they gobbled his goodies and robbed his pockets and sought mostly to please themselves.  Gramps applauded  them with only one hand.
+     Yet others made god from a yardstick by which they measured themselves by themselves, and they looked down at other men--but never! no never looked up! And they said, "Truth is what we say it is.  Please, spare us the confusion of facts."  They plant their feet firmly on air while gravity goes out for a walk.
+     Then the call went out across the land to worship Hypothesis; and great multitudes gathered to mount PHuD, for of a truth it was Piled High and Deep. There every man scribed his own god supposing that his was supreme--but anarchy reigned, and great was the thud of PHuD, for every one worshipped himself.
+     In no way are the gods that man creates able to deliver him--but THE GOD who created all things can!
 
 Having fallen into the Prime Ordeal Ooze, with nothing solid on which to stand, you slowly sink beneath its murky surface.
 
@@ -782,7 +754,9 @@ Trying mightily to scrabble up the slimy bank you slip and fall being caught by 
 Having escaped the river once, it is plain to see that chancing the deadly currents again probably will mean your doom. Echoing over the water's surface comes the refrain--
 
 Are you washed in the blood,
-In the soul-cleansing blood of the Lamb? Are your garments spotless? Are they white as snow? Are you washed In the blood of the Lamb?
+In the soul-cleansing blood of the Lamb? Are your garments spotless?
+Are they white as snow?
+Are you washed In the blood of the Lamb?
 
 Growing up on a farm can have its special moments.  Around the age of three I experienced the misfortune of falling into the creek that traversed my father's pig pen.  After three scourings, administered by my mother, some of the stink still remained.  Needless to say, water and I have not always been the best of friends since.
 

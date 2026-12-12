@@ -32,8 +32,7 @@ As you sit in your office and gaze at the small tube of alien catalyst, you real
 
 Your intuition tells you at once that the alien substance is a prime candidate for NMR analysis.
 
-So don't just sit there, the whole world is depending on you.  GET
-GOING!
+So don't just sit there, the whole world is depending on you.  GET GOING!
 
 Good luck.
 
@@ -317,7 +316,8 @@ The remainder of your life is filled with pleasure, fame and fortune -- and quit
 
 ***** You have won! *****
 
-Your score is 400 (out of 400 possible). You have visited 16 locations (out of 26 in the game)
+Your score is 400 (out of 400 possible).
+You have visited 16 locations (out of 26 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

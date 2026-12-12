@@ -151,7 +151,8 @@ You reach out your hand and press the blue square, and it lights up.
 
 > push oval
 [ End of path at Cliff Face                              Score: 5  Moves: 25 ]
-You reach out your hand and press the indigo oval, and it lights up. You hear a low rumble, which quickly turns to a very loud rumble as you watch a crack appear between the door and the cliff face. Slowly the crack widens until the door is open.
+You reach out your hand and press the indigo oval, and it lights up.
+You hear a low rumble, which quickly turns to a very loud rumble as you watch a crack appear between the door and the cliff face. Slowly the crack widens until the door is open.
 
 > n
 [ Gloomy Passage                                        Score: 10  Moves: 26 ]
@@ -1046,7 +1047,8 @@ Do you want us to come or wait, Arthur?
 
 > wait
 [ Very Cold Sloping Passage                            Score: 70  Moves: 192 ]
-"Go back to the passages above and wait," you reply. The Princess and Lancelot walk back to the passage above.
+"Go back to the passages above and wait," you reply.
+The Princess and Lancelot walk back to the passage above.
 
 > d
 
@@ -1175,11 +1177,9 @@ You are standing at the edge of the forest by an old oak tree. To the east is a 
 > w
 
 [ Palace Courtyard                                     Score: 80  Moves: 213 ]
-You all walk out of the forest and along a dusty path through the hills
-towards the castle of the Kingdom of Cameless.
+You all walk out of the forest and along a dusty path through the hills towards the castle of the Kingdom of Cameless.
   Time Passes.....
-You arrive at the gates to the castle. On entering the gateway you see the
-King looking very sad indeed, pacing up and down in the courtyard.
+You arrive at the gates to the castle. On entering the gateway you see the King looking very sad indeed, pacing up and down in the courtyard.
 
 He looks up as you all approach. The Princess runs to her father and gives him a hug, and begins to tell him what happened; how you rescued her and Lancelot, found the stolen jewels, and discovered a traitor among his men.
 

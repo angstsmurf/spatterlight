@@ -46,7 +46,8 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 w
 
 [ Rameses Square  >N S E W                                Score: 0  Moves: 0 ]
-You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air.
+To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
 
 > west
 [ Bazaar  >E                                              Score: 0  Moves: 1 ]
@@ -62,11 +63,15 @@ Inside, you see the following:
 
 > take corkscrew
 [ Bazaar  >E                                              Score: 0  Moves: 3 ]
-As you take the corkscrew an old man appears from behind a curtain and falls to his knees in front of you. In many colorful words he tells you the story of his dying mother and his erring son. He shows his scars and bruises inflicted upon him during a lifelong battle with FATE. He then tells you the price of the corkscrew.
+As you take the corkscrew an old man appears from behind a curtain and falls to his knees in front of you. In many colorful words he tells you the story of his dying mother and his erring son. He shows his scars and bruises inflicted upon him during a lifelong battle with FATE.
+He then tells you the price of the corkscrew.
 
 > negotiate
 [ Bazaar  >E                                             Score: 10  Moves: 4 ]
-You never before had to negotiate about prices but you decide to give it a try. You tell the man about your mother's wooden leg and your father's wooden head. (The old man sheds a silent tear) You tell him of your lifelong struggle against your very own NATURE, being a man in a woman's body. (The old man shudders and weeps) Then you top it off by making the man privy to the details involved in your dog's disappearance and final death.
+You never before had to negotiate about prices but you decide to give it a try.
+You tell the man about your mother's wooden leg and your father's wooden head. (The old man sheds a silent tear)
+You tell him of your lifelong struggle against your very own NATURE, being a man in a woman's body. (The old man shudders and weeps)
+Then you top it off by making the man privy to the details involved in your dog's disappearance and final death.
 
 That does it. Having found his master the man hands you the corkscrew cursing you and your offspring from now on till eternity.
 
@@ -74,7 +79,8 @@ Your SCORE just went up.
 
 > east
 [ Rameses Square  >N S E W                               Score: 10  Moves: 5 ]
-You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air.
+To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
 
 > east
 [ Taxi stand  >E W                                       Score: 10  Moves: 6 ]
@@ -82,14 +88,17 @@ A forsaken taxi sign is the last outpost of civilization under a blazing desert 
 
 > whistle
 [ Taxi Cab                                               Score: 10  Moves: 7 ]
-You whistle loudly and wave your 100-dollar bill. It is a well-known fact the by waving money in the air the genius of the taxi drivers can be summonned. Suddenly a grey cab appears from nowhere. "Ju want a go to dee pigamids?" the driver asks. Without hesitation you climb into the back of the cab.
+You whistle loudly and wave your 100-dollar bill.
+It is a well-known fact the by waving money in the air the genius of the taxi drivers can be summonned. Suddenly a grey cab appears from nowhere.
+"Ju want a go to dee pigamids?" the driver asks. Without hesitation you climb into the back of the cab.
 
 You sit in the back of a shabby Mercedes Taxi Cab. You feel your skin itching from bobbing along on the woollen rags covering the seats. The driver steps on the accelerator as soon as you enter the cab and takes you through an endless stretch of untouched desert sand. When he finally stops you find yourself in front of a souvenir shop at the foot of a great pyramid.
    The wall-eyed taxi driver is smiling at you in the rear mirror.
 
 > pay driver
 [ outside shop  >N S E W                                 Score: 10  Moves: 8 ]
-As you pay the fare with the 100-dollar bill the driver returns you a ramshackle collection of coins and buttons. You try to protest, but the driver doesn't seem to understand you. Finally he pushes you out of his cab and races away.
+As you pay the fare with the 100-dollar bill the driver returns you a ramshackle collection of coins and buttons.
+You try to protest, but the driver doesn't seem to understand you. Finally he pushes you out of his cab and races away.
 
 Under the blazing desert sun you see the entrance to a souvenir shop to the north. Towering above you to the east is one of the famous three pyramids of Gizeh, you forget which. In the other directions the endless desert stretches endlessly.
 
@@ -103,11 +112,16 @@ In this little shop you can buy pyramids of all sizes, plastic pharaos, scarab c
 
 > talk to clerk
 [ souvenir shop  >S                                     Score: 10  Moves: 10 ]
-As you talk to the clerk he seems to awake from his lethargy. After looking you up and down for a while he smiles and takes your hand. "You don't go for dis sort of junk," he says, gesturing toward his displays. "I can show you somefing much better." From a drawer in the counter he takes a small amulet. "Dis is a priest's sacred amulet used for awakening de dead. It is still OK, still works. I used it once on me fader. You want it?"
+As you talk to the clerk he seems to awake from his lethargy. After looking you up and down for a while he smiles and takes your hand.
+"You don't go for dis sort of junk," he says, gesturing toward his displays. "I can show you somefing much better."
+From a drawer in the counter he takes a small amulet.
+"Dis is a priest's sacred amulet used for awakening de dead. It is still OK, still works. I used it once on me fader.
+You want it?"
 
 > buy amulet
 [ outside shop  >N S E W                                Score: 22  Moves: 11 ]
-You would very much like to buy the amulet, but then you remember the taxi incident that has got you in quite a fix. "Here," you say, showing your collection of coins an buttons to the attendant, "that is all I've got."
+You would very much like to buy the amulet, but then you remember the taxi incident that has got you in quite a fix.
+"Here," you say, showing your collection of coins an buttons to the attendant, "that is all I've got."
 
 Taking it, he says: "Ah, but dat is more dan I would have hoped for, dat is too much... wait here is your change."
 
@@ -125,7 +139,8 @@ A forsaken taxi sign is the last outpost of civilization under a blazing desert 
 
 > west
 [ Rameses Square  >N S E W                              Score: 22  Moves: 13 ]
-You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air.
+To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
 
 > north
 [ Outside National Museum  >N S                         Score: 22  Moves: 14 ]
@@ -141,8 +156,7 @@ You are standing in the main hall of the
    ║ Egyptian National Museum ║
   ╔╬══════════════════════════╬╗
   ╚╝                          ╚╝
-Open doorways lead to other rooms to the north, east and west.
-The exit lies to the south.
+Open doorways lead to other rooms to the north, east and west. The exit lies to the south.
 
    There is an information counter in mock-dorian style in this hall.
    A tourist guide in uniform is sleeping in his chair.
@@ -187,8 +201,7 @@ You are standing in the main hall of the
    ║ Egyptian National Museum ║
   ╔╬══════════════════════════╬╗
   ╚╝                          ╚╝
-Open doorways lead to other rooms to the north, east and west.
-The exit lies to the south.
+Open doorways lead to other rooms to the north, east and west. The exit lies to the south.
 
    There is an information counter in mock-dorian style in this hall.
       There's a tiny closet behind the counter curtain. (in the counter)
@@ -197,7 +210,9 @@ The exit lies to the south.
 
 > east
 [ Shrine Room  >W                                       Score: 37  Moves: 22 ]
-A small group of Japanese tourists enters the room. They smile at you pleasantly and drive you crazy flashing their cameras at you. You feel you'd rather be alone in these rooms.
+A small group of Japanese tourists enters the room.
+They smile at you pleasantly and drive you crazy flashing their cameras at you.
+You feel you'd rather be alone in these rooms.
 
 A large shrine dominates the far end of the room.
 
@@ -223,8 +238,7 @@ You are standing in the main hall of the
    ║ Egyptian National Museum ║
   ╔╬══════════════════════════╬╗
   ╚╝                          ╚╝
-Open doorways lead to other rooms to the north, east and west.
-The exit lies to the south.
+Open doorways lead to other rooms to the north, east and west. The exit lies to the south.
 
    There is an information counter in mock-dorian style in this hall.
       There's a tiny closet behind the counter curtain. (in the counter)
@@ -234,7 +248,8 @@ The exit lies to the south.
 
 > north
 [ Exhibition Hall  >S                                   Score: 49  Moves: 26 ]
-This is the main exhibition room. Treasures and furnishings from several burial chambers have been collected in this hall. A large pedestal has been built here for the pharao's mummy.
+This is the main exhibition room. Treasures and furnishings from several burial chambers have been collected in this hall.
+A large pedestal has been built here for the pharao's mummy.
    A huge decorated sarcophagus is standing upright in the room's center.
    You see an embalmed mummy with the king's death mask.
 
@@ -244,11 +259,14 @@ You pick up the embalmed mummy.
 
 > open sarcophagus
 [ Exhibition Hall  >S                                   Score: 49  Moves: 28 ]
-The heavy lid swings open, revealing an empty space inside the sarcophagus. It might well be large enough to enter. You have opened the sarcophagus.
+The heavy lid swings open, revealing an empty space inside the sarcophagus. It might well be large enough to enter.
+You have opened the sarcophagus.
 
 > enter sarcophagus
 [ burial chamber  >N S E W                              Score: 59  Moves: 29 ]
-As you enter the sarcophagus you notice a soft glow of warm light coming from the papyrus scroll. You feel an insurmountable force pulling you forward while at the same time the sarcophagus' lid closes on you. All of a sudden you cease to exist, your body being torn in every direction, dissolving. A feeling of cold, loneliness and unfathomable darkness tortures your mind. Then, as suddenly as it began, all comes to a standstill and the lid opens...
+As you enter the sarcophagus you notice a soft glow of warm light coming from the papyrus scroll. You feel an insurmountable force pulling you forward while at the same time the sarcophagus' lid closes on you.
+All of a sudden you cease to exist, your body being torn in every direction, dissolving. A feeling of cold, loneliness and unfathomable darkness tortures your mind.
+Then, as suddenly as it began, all comes to a standstill and the lid opens...
 
 It is dark. You can't see anything.
 
@@ -308,13 +326,16 @@ You pour a little oil into the oil lamp.
 
 > west
 [ Guard Room  >E                                        Score: 91  Moves: 41 ]
-In the old days loyalty really meant something: the king's servants and guards even accompanied their master in his grave, waiting to rend their services to him in a better world. From what you see here, loyalty must have been deeply rooted among the king' followers. What spoils the impression a little is the fact that some of the people here must have been chained to the walls...
+In the old days loyalty really meant something: the king's servants and guards even accompanied their master in his grave, waiting to rend their services to him in a better world.
+From what you see here, loyalty must have been deeply rooted among the king' followers.
+What spoils the impression a little is the fact that some of the people here must have been chained to the walls...
 
    The room is filled with the mortal remains of hundreds of people
 
 > examine remains
 [ Guard Room  >E                                        Score: 91  Moves: 42 ]
-As you browse through the dusty remains of hundreds of servants and guards you notice something shiny among the bones. It seems to be a keyring with several brazen keys.
+As you browse through the dusty remains of hundreds of servants and guards you notice something shiny among the bones.
+It seems to be a keyring with several brazen keys.
 
 > take keys
 [ Guard Room  >E                                        Score: 91  Moves: 43 ]
@@ -345,9 +366,7 @@ From this point you have a marvellous view of a great pyramid to the NORTH. As f
 
 > east
 [ Building Site  >S E W NW SE SW                        Score: 91  Moves: 49 ]
-From behind a small dune you have entered a vast plain. What you see
-here is quite extraordinary: There are thousands of people disguised
-as Nubian slaves working on a new pyramid.
+From behind a small dune you have entered a vast plain. What you see here is quite extraordinary: There are thousands of people disguised as Nubian slaves working on a new pyramid.
 There are two billboards standing before you:
             ┌─┐                              ┌─┐
 ┌───────────┴─┴────────────┐ ┌───────────────┴─┴─────────────────┐
@@ -358,8 +377,7 @@ There are two billboards standing before you:
             │ │              │ hours per day). Apply within.     │
             │ │              └───────────────┬─┬─────────────────┘
             │ │                              │ │
-The pyramid is only half-finished and surrounded by scaffolding.
-A ladder leads up.
+The pyramid is only half-finished and surrounded by scaffolding. A ladder leads up.
 
 > east
 [ Slave Quarters  >?E ?W                                Score: 91  Moves: 50 ]
@@ -397,7 +415,8 @@ You are standing at the river's mouth overlooking the delta to the south and the
 
 > ask sailor about pharao
 [ ocean's edge  >S SE SW                               Score: 101  Moves: 56 ]
-The mention of the pharao's name seems to ring a bell with the old sailor. He tells you about his time as a midshipman on the pharao's stateship. From some hiding place he then produces a weathered flag and proudly presents it to you. Though he values it very much he would perhaps trade it for something nice, he says.
+The mention of the pharao's name seems to ring a bell with the old sailor. He tells you about his time as a midshipman on the pharao's stateship. From some hiding place he then produces a weathered flag and proudly presents it to you.
+Though he values it very much he would perhaps trade it for something nice, he says.
 
 > trade keyring for flag
 [ ocean's edge  >S SE SW                               Score: 121  Moves: 57 ]
@@ -443,9 +462,7 @@ You are standing on a seemingly endless stretch of desert. The sun is standing a
 [ Building Site  >S E W NW SE SW                       Score: 121  Moves: 64 ]
 The oil lamp flickers wildly for lack of fuel.
 
-From behind a small dune you have entered a vast plain. What you see
-here is quite extraordinary: There are thousands of people disguised
-as Nubian slaves working on a new pyramid.
+From behind a small dune you have entered a vast plain. What you see here is quite extraordinary: There are thousands of people disguised as Nubian slaves working on a new pyramid.
 There are two billboards standing before you:
             ┌─┐                              ┌─┐
 ┌───────────┴─┴────────────┐ ┌───────────────┴─┴─────────────────┐
@@ -456,8 +473,7 @@ There are two billboards standing before you:
             │ │              │ hours per day). Apply within.     │
             │ │              └───────────────┬─┬─────────────────┘
             │ │                              │ │
-The pyramid is only half-finished and surrounded by scaffolding.
-A ladder leads up.
+The pyramid is only half-finished and surrounded by scaffolding. A ladder leads up.
 
 > west
 [ South of Pyramid  >ALL                               Score: 121  Moves: 65 ]
@@ -505,11 +521,14 @@ You have opened the urn.
 
 > pour oil into urn
 [ burial chamber  >N S E W                             Score: 134  Moves: 74 ]
-As you pour the last drop from the vial into the urn a unearthly light permeates the room. Voices boom around your ears and the music of the angels fills the air (you never cared for modern 12-tone-music). A blue flame of fire springs up from the urn and from there to the king's dead body.
+As you pour the last drop from the vial into the urn a unearthly light permeates the room. Voices boom around your ears and the music of the angels fills the air (you never cared for modern 12-tone-music).
+A blue flame of fire springs up from the urn and from there to the king's dead body.
 
 > spill urn
 [ burial chamber  >N S E W                             Score: 196  Moves: 75 ]
-As you spill the contents of the urn it becomes suddenly very hot in the chamber. Nobody back home is going to believe you what happens next: The mummy writhes and shivers as if coming to life! He turns and tosses like trying to awake from a 4221 year-long nightmare... and finally opens his eyes.
+As you spill the contents of the urn it becomes suddenly very hot in the chamber. Nobody back home is going to believe you what happens next:
+The mummy writhes and shivers as if coming to life!
+He turns and tosses like trying to awake from a 4221 year-long nightmare... and finally opens his eyes.
 
 Your SCORE just went up.
 
@@ -585,7 +604,8 @@ On a high pedestal in the room's center the royal barque is accessable by a marb
 
 > west
 [ burial chamber  >N S E W                             Score: 146  Moves: 86 ]
-This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures. Someone has scrawled on the wall "Willy is a lazy sod". You wonder who Willy was.
+This is a Pharao's burial chamber. The walls are made of massive stone blocks fitted together without visible fissures.
+Someone has scrawled on the wall "Willy is a lazy sod". You wonder who Willy was.
 
 > south
 [ Ante Room  >N S                                      Score: 146  Moves: 87 ]
@@ -597,17 +617,20 @@ This is a long passage sloping down to the south. At the lower end you see light
 
 > south
 [ Pyramid Entrance  >N S UP                            Score: 146  Moves: 89 ]
-You are standing at the threshold of a huge pyramid. The white desert sun is burning down on you. A well-lit corridor ascends to the north.
+You are standing at the threshold of a huge pyramid. The white desert sun is burning down on you.
+A well-lit corridor ascends to the north.
 
 > south
 [ outside pyramid  >N S E W                            Score: 146  Moves: 90 ]
 The oil lamp flickers wildly for lack of fuel.
 
-From here you have a fantastic view of the great pyramid to the north. In the other direction the endless desert stretches... You can see a souvenir shop to the west and a hotel entrance to the east.
+From here you have a fantastic view of the great pyramid to the north. In the other direction the endless desert stretches...
+You can see a souvenir shop to the west and a hotel entrance to the east.
 
 > whistle
 [ Taxi stand  >E W                                     Score: 146  Moves: 91 ]
-The oil lamp flickers wildly for lack of fuel. Out of thin air a grey taxi cab appears. You get into the back and before you can tell the driver where to go he takes you back to town and drops you there. He even refuses to take your money.
+The oil lamp flickers wildly for lack of fuel.
+Out of thin air a grey taxi cab appears. You get into the back and before you can tell the driver where to go he takes you back to town and drops you there. He even refuses to take your money.
 
 A forsaken taxi sign is the last outpost of civilization under a blazing desert sun.
 
@@ -615,7 +638,8 @@ A forsaken taxi sign is the last outpost of civilization under a blazing desert 
 [ Rameses Square  >N S E W                             Score: 146  Moves: 92 ]
 The oil lamp flickers wildly for lack of fuel.
 
-You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air. To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
+You are standing in a crowded open space in the center of Gizeh. Voices and traffic noise fill the air.
+To the south you see a bus stop and a street stretches from east to west, narrowing to the west. There is a large building with columns to the north.
 
 > south
 [ Bus Stop  >N                                         Score: 146  Moves: 93 ]
@@ -627,11 +651,15 @@ Pushing through the throng in the main square you finally find yourself in a que
 
 > turn crank
 [ Bus Stop  >N                                         Score: 146  Moves: 94 ]
-The oil lamp flickers wildly for lack of fuel. As you heartily turn the crank on the machine you hear a noise of gears grinding sand. Afraid to ruin the apparatus you stop cranking. For some time nothing happens. Then, as you turn away in resignation the machine emits a sound of breaking bedsprings. Upon closer scrutiny you find that the machine is almost falling to pieces. It would take only little effort to open the whole front panel of the thing...
+The oil lamp flickers wildly for lack of fuel.
+As you heartily turn the crank on the machine you hear a noise of gears grinding sand. Afraid to ruin the apparatus you stop cranking.
+For some time nothing happens. Then, as you turn away in resignation the machine emits a sound of breaking bedsprings.
+Upon closer scrutiny you find that the machine is almost falling to pieces. It would take only little effort to open the whole front panel of the thing...
 
 > open machine
 [ Bus Stop  >N                                         Score: 146  Moves: 95 ]
-The oil lamp flickers wildly for lack of fuel. The small oil lamp flickers and finally goes out. You have opened the machine. Inside, you see the following:
+The oil lamp flickers wildly for lack of fuel. The small oil lamp flickers and finally goes out. You have opened the machine.
+Inside, you see the following:
    You can see a crumpled bus ticket.
 
 > take ticket
@@ -646,7 +674,8 @@ The shuttle bus that will take you to the airport is almost empty at this time. 
 
 > sit
 [ Airport                                              Score: 146  Moves: 98 ]
-As you sit down on one of the empty seats the bus starts to head for the desert. The bus is a rather rickety affair making unexpected noises and shaking unbearably. But after almost 20 minutes of travel...
+As you sit down on one of the empty seats the bus starts to head for the desert. The bus is a rather rickety affair making unexpected noises and shaking unbearably.
+But after almost 20 minutes of travel...
 
 You happily arrive at the Airport.
 
@@ -657,15 +686,15 @@ You pick up the meaning of liff.
 > examine liff
 As you look at liff from all sides you can't help wondering if it might just be..
 
-That's it! It's a fake! This isn't the real thing. As you look
-very close you find a small label at the bottom, saying:
+That's it! It's a fake! This isn't the real thing. As you look very close you find a small label at the bottom, saying:
       ┌────────────────────────────────┐
       │LIFE (c) by ROLAND GOULSBRA 1990│
       └────────────────────────────────┘
 
 ***** You have won! *****
 
-Your score is 146 (out of 105 possible). You have visited 40 locations (out of 57 in the game)
+Your score is 146 (out of 105 possible).
+You have visited 40 locations (out of 57 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

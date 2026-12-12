@@ -90,7 +90,8 @@ This is the entrance hall of the building. The main doorway is to the south and 
 
 > exam armour
 [ Entrance Hall                                           Score: 4  Moves: 9 ]
-The suit of armour must have been lovingly tended because, though you can see it is old, it hasn't a speck of rust on it. A small plaque attached to the front of it reads 'Worn by Hugo XII at the Great Battle'. "What Great Battle?" you wonder, not being a student of history, especially giant history. Hanging on one arm of the armour is an umbrella.
+The suit of armour must have been lovingly tended because, though you can see it is old, it hasn't a speck of rust on it. A small plaque attached to the front of it reads 'Worn by Hugo XII at the Great Battle'. "What Great Battle?" you wonder, not being a student of history, especially giant history.
+Hanging on one arm of the armour is an umbrella.
 
 > get umbrella
 [ Entrance Hall                                          Score: 4  Moves: 10 ]
@@ -172,7 +173,8 @@ The wardrobe is made of a dark wood. There's a full-length door on the front.
 
 > get cloak and book
 [ Small Bedroom                                         Score: 10  Moves: 29 ]
-You reach in and take the cloak from the wardrobe. As you reach into the wardrobe and take the book, the dog realises something is going on and that he ought to stop it! With a tremendous shake of his head, he throws off the blanket and it lands in a heap on the other side of the room. The animal swings his head round and you could swear you see his eyes gleam as they alight on you. Crouching, he prepares to pounce but you're too quick for him. Leaping back from the wardrobe, and slamming the door shut in the process, you get out of his way just in time and drop the book in your panic. The dog's teeth clash together on the space which was, until a second ago, occupied by your left leg! Phew - that was close...
+You reach in and take the cloak from the wardrobe.
+As you reach into the wardrobe and take the book, the dog realises something is going on and that he ought to stop it! With a tremendous shake of his head, he throws off the blanket and it lands in a heap on the other side of the room. The animal swings his head round and you could swear you see his eyes gleam as they alight on you. Crouching, he prepares to pounce but you're too quick for him. Leaping back from the wardrobe, and slamming the door shut in the process, you get out of his way just in time and drop the book in your panic. The dog's teeth clash together on the space which was, until a second ago, occupied by your left leg! Phew - that was close...
 
 > exam book
 [ Small Bedroom                                         Score: 10  Moves: 30 ]
@@ -386,7 +388,8 @@ The beach ends here in a jumbled pile of boulders which have presumably fallen f
 
 > exam boulders
 [ West End of Beach                                     Score: 12  Moves: 72 ]
-The boulders come in a whole range of sizes. There are enormous boulders which a team of giants would find hard to shift, huge boulders that are encrusted with lichen, medium boulders which would squash you if they rolled onto you and small boulders which would probably do you a lot of damage too. Right at the bottom of the pile of boulders, you find a really small rock.
+The boulders come in a whole range of sizes. There are enormous boulders which a team of giants would find hard to shift, huge boulders that are encrusted with lichen, medium boulders which would squash you if they rolled onto you and small boulders which would probably do you a lot of damage too.
+Right at the bottom of the pile of boulders, you find a really small rock.
 
 > get rock
 [ West End of Beach                                     Score: 12  Moves: 73 ]
@@ -460,18 +463,11 @@ Now you can see the reason why this section of the caves is so warm. Sitting in 
    An enormous dragon stares at you, unblinking.
 
 > wait
-You almost jump out of your skin when a mellow voice speaks and you realise
-it's the dragon!
+You almost jump out of your skin when a mellow voice speaks and you realise it's the dragon!
    "Excuse me, I don't suppose you've got a moment, have you?"
 You splutter a few times, then manage to nod your head frantically.
-   "Oh good. You see, I've got a bit of a problem. Silly of me, I know, but a
-few hours ago, I was flying around when I saw this dwarf walking along the
-path through the forest up near the giants' place ... you know where I mean?"
-You nod again, inanely.
-   "Well, disgusting I know, but I was a mite peckish so - well, I ate him,
-let's be frank about it." He smiles again. "Small, but quite tasty apart from
-one thing, his shield. I've got the darn thing caught between my back teeth.
-You haven't got anything I could use to pick it out with, have you?"
+   "Oh good. You see, I've got a bit of a problem. Silly of me, I know, but a few hours ago, I was flying around when I saw this dwarf walking along the path through the forest up near the giants' place ... you know where I mean?" You nod again, inanely.
+   "Well, disgusting I know, but I was a mite peckish so - well, I ate him, let's be frank about it." He smiles again. "Small, but quite tasty apart from one thing, his shield. I've got the darn thing caught between my back teeth. You haven't got anything I could use to pick it out with, have you?"
 He holds out a huge clawed foot, and cocks his head on one side, expectantly.
 
 [Press any key...]
@@ -485,10 +481,7 @@ Now you can see the reason why this section of the caves is so warm. Sitting in 
 [ Dragon's Lair                                         Score: 21  Moves: 89 ]
 You hold out the branch to the dragon and he grasps it between two talons.
    "Oh, I say, this looks ideal. Thank you SO much. Excuse me a second."
-He turns his back on you and you hear muffled scraping noises and a few grunts.
-Then there's a popping sound and a small shield flies across the room and out
-through the west exit. The dragon turns back with a huge grin and hands the
-branch back to you.
+He turns his back on you and you hear muffled scraping noises and a few grunts. Then there's a popping sound and a small shield flies across the room and out through the west exit. The dragon turns back with a huge grin and hands the branch back to you.
 
 "You've really saved my life. I can't thank you enough, that shield was driving me crazy. Perhaps I can do you a favour in return ..."
 
@@ -498,10 +491,7 @@ branch back to you.
     My third keeps you dry, my fourth covers your knees,
     My fifth gives you knowledge, my last covets wealth,
     An excellent riddle, I made it myself."
-He grins at you again and says, "Not bad for spur-of-the-moment, what? Oh, and
-take this. It will give you another clue and be invaluable in your travels."
-Something drops from his foot with a muffled 'plunk' onto the floor. Looking
-down, you see a small, brown marble.
+He grins at you again and says, "Not bad for spur-of-the-moment, what? Oh, and take this. It will give you another clue and be invaluable in your travels." Something drops from his foot with a muffled 'plunk' onto the floor. Looking down, you see a small, brown marble.
 
 > drop branch
 [ Dragon's Lair                                         Score: 21  Moves: 90 ]
@@ -549,7 +539,8 @@ This is the farthest western edge of the lake. The shingle beach and the water s
 
 > exam boat
 [ Lake Shore                                           Score: 21  Moves: 100 ]
-The boat is rather primitively constructed of rough planks of wood and has a short mast on which is hanging a red sail. On the side is painted the name "Fremont". A chunky seat has been cobbled together out of a few odds and ends of wood and fitted into the middle of the boat, just below the mast. The sail of the boat is lowered and the small craft lies still in the water.
+The boat is rather primitively constructed of rough planks of wood and has a short mast on which is hanging a red sail. On the side is painted the name "Fremont". A chunky seat has been cobbled together out of a few odds and ends of wood and fitted into the middle of the boat, just below the mast.
+The sail of the boat is lowered and the small craft lies still in the water.
 
 > enter it
 [ Lake                                                 Score: 21  Moves: 101 ]
@@ -645,7 +636,8 @@ You lower the sail again and the wind dies to a soft breeze, then fades complete
 [ Sandy Beach                                          Score: 23  Moves: 118 ]
 You step out of the boat and back onto dry land.
 
-Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ...
+in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
 
 > u
 [ Top of pinnacle                                      Score: 23  Moves: 119 ]
@@ -653,25 +645,19 @@ The ceiling of the underground cave is still high above you, its surface undulat
 
 > exam carving
 [ Top of pinnacle                                      Score: 25  Moves: 120 ]
-There is a carving crudely etched into the rock. It consists of just two short
-sentences.
+There is a carving crudely etched into the rock. It consists of just two short sentences.
    'So you think you're so clever? Remember, pride comes before a fall.'
-As you ponder these words, you hear a strange noise from above and, looking up,
-see a large boulder falling from a ledge in the sloping ceiling high above you.
-Just in time, you leap back out of the way and the boulder falls with a huge
-splash into the water below.  Glancing up again, you are just in time to see a
-figure disappearing into the shadows and a muffled curse of 'Darn it!' reaches
-your ears.
+As you ponder these words, you hear a strange noise from above and, looking up, see a large boulder falling from a ledge in the sloping ceiling high above you. Just in time, you leap back out of the way and the boulder falls with a huge splash into the water below.  Glancing up again, you are just in time to see a figure disappearing into the shadows and a muffled curse of 'Darn it!' reaches your ears.
 
 > exam carving
 [ Top of pinnacle                                      Score: 25  Moves: 121 ]
-Looking again, you see that the boulder must have struck the carving as it fell
-because only a few letters remain.
+Looking again, you see that the boulder must have struck the carving as it fell because only a few letters remain.
    '......o......? ........i........b.........'
 
 > d
 [ Sandy Beach                                          Score: 25  Moves: 122 ]
-Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ...
+in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
 
 > s
 [ Lake                                                 Score: 25  Moves: 123 ]
@@ -750,7 +736,8 @@ You pick up the silver ring.
 
 > exam it
 [ Underground Room                                     Score: 29  Moves: 138 ]
-The ring looks about your size. It looks as though it's made of silver but you sense it's really made from some metal which is far more valuable than that and possibly magical, you deduce, from the strange glow which emanates from it. On the front is fixed a round seal with an intricate carving of a faun and a dancing nymph on it.
+The ring looks about your size. It looks as though it's made of silver but you sense it's really made from some metal which is far more valuable than that and possibly magical, you deduce, from the strange glow which emanates from it.
+On the front is fixed a round seal with an intricate carving of a faun and a dancing nymph on it.
 
 > wear it
 [ Underground Room                                     Score: 29  Moves: 139 ]
@@ -797,10 +784,7 @@ On top of the hill is a large, stone castle, heavily-fortified against intruders
 [ Outside a Castle                                     Score: 31  Moves: 147 ]
 Suddenly a voice from above bellows forth.
    "Haw, haw, haw. What have we here?"
-A chorus of chuckles joins in and you look up to see a particularly
-obnoxious-looking knight and a few other unsavoury characters leaning over the
-battlements. He picks at his teeth with the point of his dagger, grins at
-you and adds,
+A chorus of chuckles joins in and you look up to see a particularly obnoxious-looking knight and a few other unsavoury characters leaning over the battlements. He picks at his teeth with the point of his dagger, grins at you and adds,
 
 "Looking for something? Not in here, sonny." He runs his hand over the breastplate of his rusting suit of armour. "Only knights can come in here." Then as an afterthought he adds, somewhat sarcastically you feel,
 
@@ -894,7 +878,8 @@ The depression is round and incised into the front of the box.
 
 > put ring in depression
 [ Rear of Castle                                       Score: 35  Moves: 167 ]
-You fit the ring into the depression in the front of the box. It fits and you give it a slight push and a twist. The lid of the box flies open! The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
+You fit the ring into the depression in the front of the box. It fits and you give it a slight push and a twist. The lid of the box flies open!
+The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
       There's a small blue marble rolling around. (in the box)
       There's a small red marble rolling about here. (in the box)
       There's a small black marble rolling about here. (in the box)

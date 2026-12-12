@@ -29,8 +29,7 @@ You are standing at the end of a road before a small brick building.  Around you
    Next to the door of the building, there is a faded sign.
 
 > foobar
-You have entered the magic word "FOOBAR", so you must be a wizard.  However,
-you must prove you are really a wizard by answering the following question:
+You have entered the magic word "FOOBAR", so you must be a wizard.  However, you must prove you are really a wizard by answering the following question:
  WHAT IS THE BEST TEXT ADVENTURE GAME DEVELOPMENT SYSTEM?
 
 agt
@@ -79,9 +78,7 @@ You pick up the wicker cage.
 
 > w
 [ Debris room                                             Score: 0  Moves: 9 ]
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -114,9 +111,7 @@ You pick up the dwarf's axe.
 
 > e
 [ Debris room                                            Score: 0  Moves: 16 ]
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -139,7 +134,8 @@ At your feet is a small pit breathing traces of white mist.  An east passage end
 
 > d
 [ Hall of mists                                          Score: 0  Moves: 21 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > w
@@ -179,7 +175,8 @@ You are on the east bank of a fissure slicing clear across the hall.  The mist i
 
 > e
 [ Hall of mists                                         Score: 15  Moves: 29 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > s
@@ -196,7 +193,8 @@ You pick up the gold nugget.
 
 > n
 [ Hall of mists                                         Score: 15  Moves: 32 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -206,7 +204,8 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > free bird
 [ Hall of Mt. King                                      Score: 25  Moves: 34 ]
-You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away.
+You release the bird from the wicker cage.
+The little bird attacks the green snake, and in an astounding flurry drives the snake away.
 
 > drop cage
 [ Hall of Mt. King                                      Score: 25  Moves: 35 ]
@@ -477,9 +476,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 [ Giant room                                            Score: 94  Moves: 87 ]
 There are faint rustling noises from the darkness behind you.
 
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -691,9 +688,7 @@ You are at a complex junction.  A low hands and knees passage from the north joi
 
 > e
 [ Anteroom                                            Score: 179  Moves: 129 ]
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -723,9 +718,7 @@ You have crawled around in some little holes and found your way blocked by a rec
 
 Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
 
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -869,7 +862,8 @@ You are in a jumble of rock, with cracks everywhere.
 
 > u
 [ Hall of mists                                       Score: 220  Moves: 159 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > w
@@ -893,7 +887,9 @@ You are in a maze of twisty little passages, all alike.
 
 > w
 [ Twisty little passage                               Score: 220  Moves: 164 ]
-From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp. The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick. It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
+From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp.
+The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick.
+It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
 
 You are in a maze of twisty little passages, all alike.
 
@@ -977,10 +973,7 @@ The gate is closed.  Through it you can see flames and hear cries of great pain 
 
 > ring
 [ Gates of Hell                                       Score: 265  Moves: 178 ]
-A few moments after you ring the bell, you hear a voice cry out, "Hold your
-horses, I'm coming........damn tourists..."  A little old man in a red velvet
-suit appears on the other side of the gates.  He produces a key from a pocket
-of his coat and unlocks the gate.
+A few moments after you ring the bell, you hear a voice cry out, "Hold your horses, I'm coming........damn tourists..."  A little old man in a red velvet suit appears on the other side of the gates.  He produces a key from a pocket of his coat and unlocks the gate.
 
 "Welcome to the 12592nd level of Hell.  My name is Fred and I will be your guide for today's tour", he says.
 
@@ -992,7 +985,8 @@ With that introduction finished, Fred begins the tour.  You follow him down a lo
 
 Fred chuckles.  "Those guys are Will Crowther and Don Woods.  They started it all by writing the first Adventure game -- called simply ADVENTURE.  They are now doomed to search in the dark through a maze of twisty little passages. They are trying to find the vending machine to buy some batteries for their lantern.  They will search forever -- in vain.  A fitting punishment, don't you agree?"
 
-Fred chuckles again and wanders down the path to the north.  After a few minutes you arrive at a pleasant sunny meadow.  Off to the south at the edge of the meadow is a swampy area.  In the middle of the swamp, buried in the mud is a very strange sight.  A bearded man is trapped under a sleeping dragon. He alternates between trying to wake the dragon and trying to dig himself free in the mud.  He continues to struggle, but to no avail.
+Fred chuckles again and wanders down the path to the north.  After a few minutes you arrive at a pleasant sunny meadow.  Off to the south at the edge of the meadow is a swampy area.  In the middle of the swamp, buried in the mud is a very strange sight.  A bearded man is trapped under a sleeping dragon.
+He alternates between trying to wake the dragon and trying to dig himself free in the mud.  He continues to struggle, but to no avail.
 
 Fred explains, "That is Scott Adams.  He wrote ADVENTURELAND, PIRATE ADVENTURE and many, many others.  His Adventure games were the first written for microcomputers.  Now, he is getting a taste of his own medicine."
 
@@ -1002,13 +996,8 @@ Fred explains, "That is Scott Adams.  He wrote ADVENTURELAND, PIRATE ADVENTURE a
 
 You follow Fred as he continues on the path to the south.  You finally come to an old house and enter through a broken window.  Fred lifts a rug, brush aside some leaves and you both peek into a dark room through a small grate.  Below, you see two men trapped in a brick-walled room.  There are no doors or windows in the room.  The only exit is the grate and it is locked on the outside. However, even if the grate was unlocked it would do no good, as both men are too big to fit through the grate.
 
-"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK,
-OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND
-COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE
-SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE
-ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE
-VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK, ZORK
-UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
+"The only way out of the room is by saying the word 'Ahriman'.  Ahriman was one of the gods of Zoroastrian mythology", Fred whispers.  "After they figure that one out, we have some really hard puzzles for them.  They are Dave Lebling and Marc Blank.  They wrote the ZORK series.  You know those, of course, -- ZORK I, ZORK II, ZORK III, ZORK ZERO, BEYOND ZORK, INSIDE ZORK, OUTSIDE ZORK, UNDER ZORK, SON OF ZORK, RETURN TO ZORK, BRIDE OF ZORK, 2ND COUSIN OF ZORK, ZORK MINUS 47, IN SEARCH OF ZORK, ZORK'S REVENGE, ZORK -- THE SEQUEL, THE HITCHHIKER'S GUIDE TO ZORK, NIGHT OF THE LIVING ZORK, THE
+ESSENTIAL ZORK, THE NON-ESSENTIAL ZORK, ZORK TRIVIA, ZORK CONFIDENTIAL, THE VALLEY OF ZORK, IT CAME FROM ZORK, TALES OF ZORK, THE CREATURE FROM ZORK, ZORK UNCHAINED, ZORK OBSERVED, THE COMPLEAT ZORK, et al.  For all the pain they have caused Adventure game players, these two deserve some really terrible punishment, but there are some things that are even too nasty and gross for Hell."
 
 Fred puts the leaves back over the grate, puts the rug over the leaves, and then leads you outside the house.  You continue the tour for the remainder of the afternoon.  Finally, exhausted, you return to the entrance gate.
 
@@ -1037,7 +1026,8 @@ At your feet is a small pit breathing traces of white mist.  An east passage end
 
 > d
 [ Hall of mists                                       Score: 265  Moves: 182 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -1565,7 +1555,8 @@ You are at the southern end of a long hall.  A stairway leads up into the darkne
 
 > s
 [ Programmer's Den                                    Score: 395  Moves: 280 ]
-You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer. A sign on the wall says,
+You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer.
+A sign on the wall says,
 
                 "PROGRAMMER'S DEN"
 
@@ -1955,9 +1946,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 [ Giant room                                          Score: 465  Moves: 344 ]
 The toad hops along after you.
 
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -2516,18 +2505,11 @@ FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
 
 The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
 
-   *     Default "look-and-feel" of Infocom adventure games with similar
-         screen layout and standard vocabulary and routines.
+*     Default "look-and-feel" of Infocom adventure games with similar screen layout and standard vocabulary and routines.
 
-   *     Large standard vocabulary with potential to define many more words
-         unique to a specific adventure.  Typical games can have a vocabulary
-         of 1000 words or more.
+*     Large standard vocabulary with potential to define many more words unique to a specific adventure.  Typical games can have a vocabulary of 1000 words or more.
 
-   *     Sophisticated parser that can understand (1) complex input commands
-         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
-         commands separated by AND or THEN or punctuation symbols, and (3)
-         commands addressed to characters within the game.  Here are a few
-         examples of commands AGT can handle with ease:
+*     Sophisticated parser that can understand (1) complex input commands including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound commands separated by AND or THEN or punctuation symbols, and (3) commands addressed to characters within the game.  Here are a few examples of commands AGT can handle with ease:
 
               GET THE FLASH LIGHT AND THEN SWITCH IT ON
               PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
@@ -2535,47 +2517,26 @@ The Master's Edition of AGT has a number of features that make it the most compr
               ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
               SULU, SET A COURSE FOR ALPHA 14
               SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
-              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
-                   THE BRASS KEY AND THEN LEAVE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH THE BRASS KEY AND THEN LEAVE
 
-   *     Function and cursor keys predefined to input frequently used commands
-         and move directions.  Function keys may also be redefined to input
-         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
-         TO BABY.
+*     Function and cursor keys predefined to input frequently used commands and move directions.  Function keys may also be redefined to input frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE TO BABY.
 
    *     An OOPS feature that allows you to edit/correct your input commands.
 
    *     SCRIPT and UNSCRIPT commands to echo game output to printer.
 
-   *     Optional graphic illustrations using PCX formatted pictures for
-         display on CGA, EGA or VGA screens.  The PCX format is the most
-         widely available of any picture format and is supported by most PAINT
-         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
-         available.
+*     Optional graphic illustrations using PCX formatted pictures for display on CGA, EGA or VGA screens.  The PCX format is the most widely available of any picture format and is supported by most PAINT and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is available.
 
-   *     Optional animation using FLI files (produced by Autodesk's Animator,
-         Animator Pro, 3D-Studio and other animation packages) that can be
-         displayed on VGA screens (only).  The FLI format is the most widely
-         used animation format.  Plus -- a great deal of FLI animation
-         "clip-art" is available.`
+*     Optional animation using FLI files (produced by Autodesk's Animator, Animator Pro, 3D-Studio and other animation packages) that can be displayed on VGA screens (only).  The FLI format is the most widely used animation format.  Plus -- a great deal of FLI animation "clip-art" is available.`
 
-   *     Optional music and sound effects that can be played in the
-         "background" during the game.  These sound effects can either use the
-         PC's internal speaker or use an AdLib or SoundBlaster (or compatible)
-         "sound card" (if one is available).`
+*     Optional music and sound effects that can be played in the "background" during the game.  These sound effects can either use the PC's internal speaker or use an AdLib or SoundBlaster (or compatible) "sound card" (if one is available).`
 
-   *     Optional user-definable "look-and-feel" interface including a
-         menu-driven player input option that displays feasible commands for
-         the player to pick from.
+*     Optional user-definable "look-and-feel" interface including a menu-driven player input option that displays feasible commands for the player to pick from.
 
-   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
-         pressed at the same time.
+*     Optional "pop-up" hints available when the <Alt> and <h> keys are pressed at the same time.
 
-   *     Optional fonts (EGA and VGA monitors only) that can be changed to
-         suit the needs of the game.  The Master's Edition comes with over
-         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
-         Font Editor is provided that allows you to create your own unique
-         fonts.
+*     Optional fonts (EGA and VGA monitors only) that can be changed to suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a Font Editor is provided that allows you to create your own unique fonts.
 
    *     Totally "backward" compatible with all previous versions of AGT.
 
@@ -2744,7 +2705,8 @@ It's -- it's -- it's turning into a dwarf princess!
 
 She -- she -- she's -- she's -- UGLY! -- VERY UGLY!!!!!!
 
-She's 3'6" tall, and 180 lbs., with black, oily, snarly hair, and three large warts on her nose, which separates two beady red eyes that don't track.  She immediately starts to say, in a high-pitched nasal whine, "Trying to pick me up, eh sweetie?  Where do you think you get off?  I'm a decent broad, and won't have any of this.  Whatcha doing around here?  You one of those weird explorers who rip off decent folks, taking their treasures out of the cave? I hope you haven't found the magic wand yet . . . "
+She's 3'6" tall, and 180 lbs., with black, oily, snarly hair, and three large warts on her nose, which separates two beady red eyes that don't track.  She immediately starts to say, in a high-pitched nasal whine, "Trying to pick me up, eh sweetie?  Where do you think you get off?  I'm a decent broad, and won't have any of this.  Whatcha doing around here?  You one of those weird explorers who rip off decent folks, taking their treasures out of the cave?
+I hope you haven't found the magic wand yet . . . "
 
 A cloud of white smoke and a wizard appear.  He is garbed in green and violet robes, and says  "I really must apologize about this.  She has no business in this game; she escaped from another game in the next town.  To compensate you for this inconvenience, let me add ten points to your score.  Sorry again." With that, he takes her hand, and they start to vanish.  As they fade out of sight, you note that she has taken his hat, and is beating him severely about the ears with it.
 
@@ -2764,7 +2726,8 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > e
 [ Hall of mists                                       Score: 600  Moves: 439 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > e
@@ -2780,7 +2743,8 @@ The singing sword slides easily out of the rock.
 
 > w
 [ Hall of mists                                       Score: 615  Moves: 442 ]
-You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive. Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
+You are at one end of a vast hall stretching forward out of sight to the west, filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide staircase runs downward into the darkness; a chill wind blows up from below. There are small passages to the north and south, and a small crack leads east.
    Rough stone steps lead up to the dome.
 
 > n
@@ -2897,9 +2861,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 
 > w
 [ Giant room                                          Score: 615  Moves: 466 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -2949,7 +2911,8 @@ You are standing at the northern end of a rather tight passage.  A narrow crack 
 
 > blast vial
 [ North end of passage                                Score: 645  Moves: 476 ]
-The vial explodes into splinters and disintegrates, releasing an oily liquid which rapidly sublimes into a large mushroom-shaped cloud of thick yellow vapor smelling like Cheddar cheese and bananas. The slime filling the passage to the south blackens and shrivels away into nothingness.
+The vial explodes into splinters and disintegrates, releasing an oily liquid which rapidly sublimes into a large mushroom-shaped cloud of thick yellow vapor smelling like Cheddar cheese and bananas.
+The slime filling the passage to the south blackens and shrivels away into nothingness.
 
 > s
 [ South end of passage                                Score: 645  Moves: 477 ]
@@ -3046,9 +3009,7 @@ You are in a low tunnel with an irregular ceiling.  To the north, the tunnel is 
 
 > w
 [ Giant room                                          Score: 675  Moves: 496 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -3083,7 +3044,8 @@ You are in the soft room.  The walls are covered with heavy curtains, the floor 
 
 > n
 [ Programmer's Den                                    Score: 675  Moves: 503 ]
-You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer. A sign on the wall says,
+You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer.
+A sign on the wall says,
 
                 "PROGRAMMER'S DEN"
 
@@ -3163,7 +3125,8 @@ You are inside a small building, a well house for a large spring.  The stream bu
 [ Programmer's Den                                    Score: 690  Moves: 511 ]
         >>Foof!<<
 
-You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer. A sign on the wall says,
+You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer.
+A sign on the wall says,
 
                 "PROGRAMMER'S DEN"
 
@@ -3398,7 +3361,9 @@ You pick up the earthenware flask.
 
 > s
 [ Golden chamber                                      Score: 760  Moves: 558 ]
-From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp. The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick. It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
+From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp.
+The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick.
+It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
 
 You are in a chamber with golden walls and a high ceiling.  Passages lead south, northeast, and northwest.
 
@@ -3431,7 +3396,8 @@ You are wandering around in the middle of a bright red fog.
 
 > n
 [ Fog-filled room                                     Score: 760  Moves: 565 ]
-From somewhere nearby, there suddenly comes a sound of something mechanical in motion.  As you turn toward it, an incredible figure rolls into the light of your lamp.  It stands about five feet high on a wheeled metal pedestal, and has a globular light- filled head, accordion-pleated metal arms, and a cylindrical body the size of an oil drum with a plastic panel on the front. It rolls past without taking any notice of you, all the while waving its arms, flashing a light behind its front panel and bellowing "WARNING! WARNING! DANGER!" at the top of its not inconsiderable voice.  It rolls on out of sight, and moments later there is an immense flash of light and a tremendous blast of sparks and smoke.  When the air clears, you find that no trace remains of the strange apparition.
+From somewhere nearby, there suddenly comes a sound of something mechanical in motion.  As you turn toward it, an incredible figure rolls into the light of your lamp.  It stands about five feet high on a wheeled metal pedestal, and has a globular light- filled head, accordion-pleated metal arms, and a cylindrical body the size of an oil drum with a plastic panel on the front.
+It rolls past without taking any notice of you, all the while waving its arms, flashing a light behind its front panel and bellowing "WARNING! WARNING! DANGER!" at the top of its not inconsiderable voice.  It rolls on out of sight, and moments later there is an immense flash of light and a tremendous blast of sparks and smoke.  When the air clears, you find that no trace remains of the strange apparition.
 
 You are lost in the midst of a thick, pea-green fog.
    A glow of light is visible through the fog to the north.
@@ -3493,23 +3459,12 @@ You have set the flask down in the center of the pentagram.
 
 > open flask
 [ Room with pentagram                                 Score: 790  Moves: 578 ]
-The wax seal breaks away easily.  A cloud of dark smoke pours up from the mouth of the flask and condenses into the form of a twelve-foot Djinn standing in the pentagram.  He pushes experimentally at the magical wall of the pentagram (which holds), and nods politely to you.  "MY THANKS, OH MORTAL," he says in an incredibly deep bass voice.  "IT HAS BEEN THREE THOUSAND YEARS
-SINCE SOLOMON SEALED ME INTO THAT BOTTLE, AND I AM GRATEFUL THAT YOU HAVE
-RELEASED ME.  IF YOU WILL OPEN THIS PENTAGRAM AND LET ME GO FREE, I WILL GIVE
-YOU SOME ADVICE THAT YOU MAY ONE DAY WISH TO POSSESS."
+The wax seal breaks away easily.  A cloud of dark smoke pours up from the mouth of the flask and condenses into the form of a twelve-foot Djinn standing in the pentagram.  He pushes experimentally at the magical wall of the pentagram (which holds), and nods politely to you.  "MY THANKS, OH MORTAL," he says in an incredibly deep bass voice.  "IT HAS BEEN THREE THOUSAND YEARS SINCE SOLOMON SEALED ME INTO THAT BOTTLE, AND I AM GRATEFUL THAT YOU HAVE RELEASED ME.  IF YOU WILL OPEN THIS PENTAGRAM AND LET ME GO FREE, I WILL GIVE YOU SOME ADVICE THAT YOU MAY ONE DAY WISH TO POSSESS."
 
 > open pentagram
 [ Room with pentagram                                 Score: 790  Moves: 579 ]
-The pentagram's magical barrier sparks fitfully and goes down.  The Djinn stretches gratefully and smiles at you.  "AGAIN, MY THANKS," he says.  "MY
-ADVICE TO YOU WILL TAKE THE FORM OF A HISTORY LESSON. WHEN RALPH WITT, THE
-ARCHITECT AND CONSTRUCTOR OF THIS CAVE, WAS VERY YOUNG, HE BECAME VERY
-INCENSED THAT HIS NAME WAS AT THE END OF THE ALPHABET.  HE FELT (FOR SOME
-REASON) THAT THE LETTER W BELONGED NEAR THE BEGINNING OF THE ALPHABET, AND
-THAT ALL OF THOSE "UPSTART LETTERS WHICH UNFAIRLY USURPED THE BEST ROOMS"
-SHOULD BE FORCED INTO EXILE AT THE END OF THE ALPHABET.  HIS INSTINCT FOR
-MATTERS MAGICAL AND MYSTICAL LED HIM TO APPLY THIS STRANGE BELIEF INTO THE
-CAVE'S STRUCTURE WHEN HE EXCAVATED IT.  YOU HAVEN'T YET BEEN AFFECTED BY HIS
-STRANGE HABITS, BUT YOU SHOULD REMEMBER THIS.  FAREWELL, AND GOOD LUCK."  With that, the Djinn evaporates into a cloud of smoke and drifts rapidly away.
+The pentagram's magical barrier sparks fitfully and goes down.  The Djinn stretches gratefully and smiles at you.  "AGAIN, MY THANKS," he says.  "MY ADVICE TO YOU WILL TAKE THE FORM OF A HISTORY LESSON. WHEN RALPH WITT, THE ARCHITECT AND CONSTRUCTOR OF THIS CAVE, WAS VERY YOUNG, HE BECAME VERY INCENSED THAT HIS NAME WAS AT THE END OF THE ALPHABET.  HE FELT (FOR SOME REASON) THAT THE LETTER W BELONGED NEAR THE BEGINNING OF THE ALPHABET, AND THAT ALL OF THOSE "UPSTART LETTERS WHICH UNFAIRLY USURPED THE BEST ROOMS"
+SHOULD BE FORCED INTO EXILE AT THE END OF THE ALPHABET.  HIS INSTINCT FOR MATTERS MAGICAL AND MYSTICAL LED HIM TO APPLY THIS STRANGE BELIEF INTO THE CAVE'S STRUCTURE WHEN HE EXCAVATED IT.  YOU HAVEN'T YET BEEN AFFECTED BY HIS STRANGE HABITS, BUT YOU SHOULD REMEMBER THIS.  FAREWELL, AND GOOD LUCK."  With that, the Djinn evaporates into a cloud of smoke and drifts rapidly away.
 
 > n
 [ Bottom of chimney                                   Score: 790  Moves: 580 ]
@@ -3661,14 +3616,8 @@ You are in the catacombs.  Enchanted tunnels lead in all directions.
 
 > e
 [ In the catacombs                                    Score: 835  Moves: 612 ]
-A large phosphorescent cloud of smoke drifts into view, and a large mouth and two dark eyes take shape on the side.  One of the eyes winks at you, and the djinn's deep voice says "GREETINGS AGAIN, MORTAL.  I HAVE REMEMBERED A PIECE
-OF ANCIENT LORE THAT I LEARNED FROM MY AUNT, AN AFREET OF GREAT KNOWLEDGE.
-THERE IS ANOTHER MAGIC WORD THAT YOU MIGHT FIND OF USE IF YOU SHOULD EVER FIND
-YOURSELF BEING ATTACKED BY THOSE PESTIFEROUS DWARVES.  YOU SHOULD USE IT ONLY
-AS A LAST RESORT, THOUGH, SINCE IT IS A MOST POTENT WORD AND IS PRONE TO
-BACKFIRE FOR NO OBVIOUS REASON; ALSO, IT SHOULD NEVER BE USED NEAR WATER OR
-NEAR ANY SHARP WEAPON OR THE RESULTS MAY BE MOST UNFORTUNATE.  THE WORD IS
-'phuggg'", whispers the djinn, "AND IT MUST BE PRONOUNCED CAREFULLY IF IT IS TO HAVE THE PROPER EFFECT.  FAREWELL AGAIN, AND GOOD LUCK!"  With that, the djinn-cloud drifts away out of sight.
+A large phosphorescent cloud of smoke drifts into view, and a large mouth and two dark eyes take shape on the side.  One of the eyes winks at you, and the djinn's deep voice says "GREETINGS AGAIN, MORTAL.  I HAVE REMEMBERED A PIECE OF ANCIENT LORE THAT I LEARNED FROM MY AUNT, AN AFREET OF GREAT KNOWLEDGE.
+THERE IS ANOTHER MAGIC WORD THAT YOU MIGHT FIND OF USE IF YOU SHOULD EVER FIND YOURSELF BEING ATTACKED BY THOSE PESTIFEROUS DWARVES.  YOU SHOULD USE IT ONLY AS A LAST RESORT, THOUGH, SINCE IT IS A MOST POTENT WORD AND IS PRONE TO BACKFIRE FOR NO OBVIOUS REASON; ALSO, IT SHOULD NEVER BE USED NEAR WATER OR NEAR ANY SHARP WEAPON OR THE RESULTS MAY BE MOST UNFORTUNATE.  THE WORD IS 'phuggg'", whispers the djinn, "AND IT MUST BE PRONOUNCED CAREFULLY IF IT IS TO HAVE THE PROPER EFFECT.  FAREWELL AGAIN, AND GOOD LUCK!"  With that, the djinn-cloud drifts away out of sight.
 
 You are in the catacombs.  Enchanted tunnels lead in all directions.
 
@@ -3684,7 +3633,8 @@ You are in the catacombs.  Enchanted tunnels lead in all directions.
 
 > e
 [ In the catacombs                                    Score: 835  Moves: 615 ]
-From somewhere nearby, there suddenly comes a sound of something mechanical in motion.  As you turn toward it, an incredible figure rolls into the light of your lamp.  It stands about five feet high on a wheeled metal pedestal, and has a globular light- filled head, accordion-pleated metal arms, and a cylindrical body the size of an oil drum with a plastic panel on the front. It rolls past without taking any notice of you, all the while waving its arms, flashing a light behind its front panel and bellowing "WARNING! WARNING! DANGER!" at the top of its not inconsiderable voice.  It rolls on out of sight, and moments later there is an immense flash of light and a tremendous blast of sparks and smoke.  When the air clears, you find that no trace remains of the strange apparition.
+From somewhere nearby, there suddenly comes a sound of something mechanical in motion.  As you turn toward it, an incredible figure rolls into the light of your lamp.  It stands about five feet high on a wheeled metal pedestal, and has a globular light- filled head, accordion-pleated metal arms, and a cylindrical body the size of an oil drum with a plastic panel on the front.
+It rolls past without taking any notice of you, all the while waving its arms, flashing a light behind its front panel and bellowing "WARNING! WARNING! DANGER!" at the top of its not inconsiderable voice.  It rolls on out of sight, and moments later there is an immense flash of light and a tremendous blast of sparks and smoke.  When the air clears, you find that no trace remains of the strange apparition.
 
 You are in the catacombs.  Enchanted tunnels lead in all directions.
 
@@ -3844,7 +3794,9 @@ You are standing at the north end of the Valley of the Stone Faces.  Above you, 
 
 > s
 [ South end of valley                                 Score: 850  Moves: 644 ]
-From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp. The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick. It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
+From the darkness nearby comes the sound of shuffling feet.  As you turn toward the sound, a nine-foot cyclops ambles into the light of your lamp.
+The cyclops is dressed in a three-piece suit of worsted wool, and is wearing a black silk top-hat and cowboy boots and is carrying an ebony walking-stick.
+It catches sight of you and stops, seeming frozen in its tracks, with its bloodshot eye bulging in amazement and its fang-filled jaw drooping with shock.  After staring at you in incredulous disbelief for a few moments, it reaches into the pocket of its vest and pulls out a small plastic bag filled with a leafy green substance, and examines it carefully.  "It must be worth eighty pazools an ounce after all" mumbles the cyclops, who casts one final look at you, shudders, and staggers away out of sight.
 
 You are standing at the southern end of a long valley illuminated by flickering red light from the volcanic gorge behind you.  Carved into the walls of the valley is an incredible series of stone faces. Some of them look down into the valley with expressions of benevolence that would credit a saint; others glare with a malice that makes the heart grow faint.  All of them are imbued with a fantastic seeming of life by the shifting and flickering light of the volcano.  The entire far end of the valley is taken up by an immense carving of a seated figure; its exact form cannot be seen from here due to the uncertainty of the light.
 
@@ -4007,7 +3959,8 @@ You are in the soft room.  The walls are covered with heavy curtains, the floor 
 
 > n
 [ Programmer's Den                                    Score: 875  Moves: 674 ]
-You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer. A sign on the wall says,
+You are in a strange room with exits to both the north and south.  Both exits have curtains draw over them.  The floor is carpeted, the walls are rubber, the room is strewn with papers, listings, books, and half-empty JOLT Cola bottles. The cryptic anagram "D + A = L" is inscribed throughout the room.  The south wall is almost covered by a large color centerfold of a naked supercomputer.
+A sign on the wall says,
 
                 "PROGRAMMER'S DEN"
 
@@ -4266,7 +4219,8 @@ SECRET WORD #10 -- TURPITUDE (n) depravity.
 
 ***** You have won! *****
 
-Your score is 990 (out of 1000 possible). You have visited 209 locations (out of 298 in the game)
+Your score is 990 (out of 1000 possible).
+You have visited 209 locations (out of 298 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -22,12 +22,12 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-In this game, you play the role of Buzz Crusher, the Chief-of-Police of Midvale, Ohio.  Last night, two very valuable paintings were stolen from the Midvale Art Museum.  The stolen paintings were works by Wyeth and Renoir. When you studied the FBI's computerized crime records to see if similar crimes had been perpetrated elsewhere recently, you discovered that a total of four other art thefts had been done in four separate cities during the last four weeks.  The first theft was a Picasso painting in Washington DC, the second theft was a Seurat painting in Baltimore, the third was a rare Egyptian tapestry in Philadelphia, and the fourth was a Van Gogh painting in Pittsburgh.  These cities stretch from Washington to Midvale in a pattern that suggests the thief is moving slowly across the country.
+In this game, you play the role of Buzz Crusher, the Chief-of-Police of Midvale, Ohio.  Last night, two very valuable paintings were stolen from the Midvale Art Museum.  The stolen paintings were works by Wyeth and Renoir.
+When you studied the FBI's computerized crime records to see if similar crimes had been perpetrated elsewhere recently, you discovered that a total of four other art thefts had been done in four separate cities during the last four weeks.  The first theft was a Picasso painting in Washington DC, the second theft was a Seurat painting in Baltimore, the third was a rare Egyptian tapestry in Philadelphia, and the fourth was a Van Gogh painting in Pittsburgh.  These cities stretch from Washington to Midvale in a pattern that suggests the thief is moving slowly across the country.
 
 The next morning, over your first cup of coffee at your kitchen table, you are still puzzling of the pattern of the thefts when you happen to glance down at today's Midvale Gazette.  A banner headline from a full page ad jumps out at you:
 
-   "Direct From Smash Engagements In Washington DC, Baltimore, Philadelphia
-    and Pittsburgh ....
+"Direct From Smash Engagements In Washington DC, Baltimore, Philadelphia and Pittsburgh ....
 
 The Great Florian's Traveling Circus and Flourishing Florilegium of Flamboyant Wonders ....
 
@@ -67,8 +67,7 @@ Which version is right for you?  If you are a "power" gamer/programmer and know 
 Remit to:
     Softworks 43064 Via Moraga Mission San Jose, California  94539-5748
 
-You can also order by phone using your Mastercard or VISA by dialing
-(510) 659-0533, 6:00 PM to 9:00 PM., PST ONLY, Monday to Thursday
+You can also order by phone using your Mastercard or VISA by dialing (510) 659-0533, 6:00 PM to 9:00 PM., PST ONLY, Monday to Thursday
                 9:00 AM to 5:00 PM., PST ONLY, Saturday and Sunday
 
 AGT Registration (Classic Edition)........................ $ 20.00     $ ______
@@ -595,7 +594,8 @@ Midway of the Midway
 You are in the middle of the midway.  A barker can be seen and heard to the east outside the entrance to the sideshow.  To the west is the "White Wagon," the circus' main office.  More of the midway can be found to the north and the south.
    There is an organ-grinder here cranking away at a small hand organ.
    Your faithful dog Rex is here.
-There is a small monkey here (sitting on top of the organ). You reach out to pet the monkey.  As you touch it, the monkey jumps up on the organ-grinder's head.  It then yawns, scratches itself, and climbs back down to sit on top of the organ.  The monkey decides to ignore you.
+There is a small monkey here (sitting on top of the organ).
+You reach out to pet the monkey.  As you touch it, the monkey jumps up on the organ-grinder's head.  It then yawns, scratches itself, and climbs back down to sit on top of the organ.  The monkey decides to ignore you.
 
   Illustrations:   teddy bear  small monkey  dog rex
 
@@ -639,7 +639,8 @@ There are the usual office-type pieces of furniture:
    There is a cushy swivel chair. ( behind desk )
    There is a pile of mail here.
    There is a IBM 486 sitting on a table against the wall near the door.
-Above the computer, there is a map on the wall. Next to the map on the wall is a Marilyn Monroe calendar.
+Above the computer, there is a map on the wall.
+Next to the map on the wall is a Marilyn Monroe calendar.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  ibm 486  us map  wall calendar  dog rex
@@ -688,18 +689,11 @@ FEATURES OF MASTER'S EDITION OF THE ADVENTURE GAME TOOLKIT
 
 The Master's Edition of AGT has a number of features that make it the most comprehensive text adventure game creation product currently available.  Some of these key features are:
 
-   *     Default "look-and-feel" of Infocom adventure games with similar
-         screen layout and standard vocabulary and routines.
+*     Default "look-and-feel" of Infocom adventure games with similar screen layout and standard vocabulary and routines.
 
-   *     Large standard vocabulary with potential to define many more words
-         unique to a specific adventure.  Typical games can have a vocabulary
-         of 1000 words or more.
+*     Large standard vocabulary with potential to define many more words unique to a specific adventure.  Typical games can have a vocabulary of 1000 words or more.
 
-   *     Sophisticated parser that can understand (1) complex input commands
-         including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound
-         commands separated by AND or THEN or punctuation symbols, and (3)
-         commands addressed to characters within the game.  Here are a few
-         examples of commands AGT can handle with ease:
+*     Sophisticated parser that can understand (1) complex input commands including pronouns (IT, HIM, HER, THEM, MY and ITS), and (2) compound commands separated by AND or THEN or punctuation symbols, and (3) commands addressed to characters within the game.  Here are a few examples of commands AGT can handle with ease:
 
               GET THE FLASH LIGHT AND THEN SWITCH IT ON
               PUT ON THE CLOAK, THEN EXAMINE IT; READ ITS LABEL
@@ -707,40 +701,24 @@ The Master's Edition of AGT has a number of features that make it the most compr
               ENTER THE HOUSE; GET ALL; EXIT; SOUTH; SOUTH THEN DOWN
               SULU, SET A COURSE FOR ALPHA 14
               SCOTTY, BEAM DOWN A TRICORDER AND THE QWERTY MODULE
-              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH
-                   THE BRASS KEY AND THEN LEAVE
+              DROP THE FOOD, THE KEY AND THE BOTTLE THEN UNLOCK THE DOOR WITH THE BRASS KEY AND THEN LEAVE
 
-   *     Function and cursor keys predefined to input frequently used commands
-         and move directions.  Function keys may also be redefined to input
-         frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE
-         TO BABY.
+*     Function and cursor keys predefined to input frequently used commands and move directions.  Function keys may also be redefined to input frequently used commands like THROW AXE AT DWARF or GIVE MILK BOTTLE TO BABY.
 
    *     An OOPS feature that allows you to edit/correct your input commands.
 
    *     SCRIPT and UNSCRIPT commands to echo game output to printer.
 
-   *     Optional graphic illustrations using PCX formatted pictures for
-         display on CGA, EGA or VGA screens.  The PCX format is the most
-         widely available of any picture format and is supported by most PAINT
-         and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is
-         available.
+*     Optional graphic illustrations using PCX formatted pictures for display on CGA, EGA or VGA screens.  The PCX format is the most widely available of any picture format and is supported by most PAINT and/or DRAW programs.  Plus -- a great deal of PCX "clip-art" is available.
 
-   *     Optional music and sound effects that can be played in the
-         "background" during the game.  These sound effects use the PC's
-         internal speaker and do not require any special "sound card."
+*     Optional music and sound effects that can be played in the "background" during the game.  These sound effects use the PC's internal speaker and do not require any special "sound card."
 
-   *     Optional user-definable "look-and-feel" interface including a
-         menu-driven player input option that displays feasible commands for
-         the player to pick from.
+*     Optional user-definable "look-and-feel" interface including a menu-driven player input option that displays feasible commands for the player to pick from.
 
-   *     Optional "pop-up" hints available when the <Alt> and <h> keys are
-         pressed at the same time.
+*     Optional "pop-up" hints available when the <Alt> and <h> keys are pressed at the same time.
 
-   *     Optional fonts (EGA and VGA monitors only) that can be changed to
-         suit the needs of the game.  The Master's Edition comes with over
-         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a
-         Font Editor is provided that allows you to create your own unique
-         fonts.
+*     Optional fonts (EGA and VGA monitors only) that can be changed to suit the needs of the game.  The Master's Edition comes with over
+         30 sample fonts including Old English, Scrawl, Computereze.  Plus, a Font Editor is provided that allows you to create your own unique fonts.
 
    *     Totally "backward" compatible with all previous versions of AGT.
 
@@ -821,7 +799,8 @@ You drop the hint book.
 [ Bedroom                                              Score: 200   12:53 pm ]
 
 Bedroom
-The bedroom is quite messy.  The bed is unmade.  There is a night table next to the bed.  The doorway to the office is to the east.  A bathroom is to the south. Above the bed, an oil painting hangs somewhat askew.
+The bedroom is quite messy.  The bed is unmade.  There is a night table next to the bed.  The doorway to the office is to the east.  A bathroom is to the south.
+Above the bed, an oil painting hangs somewhat askew.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  teddy bear  rare book  dali painting  dog rex
@@ -1077,13 +1056,15 @@ Illustrations:   scene  teddy bear  rare book  dali painting  dog rex  sky tree
 
 > cut tree with sword
 [ Field                                                Score: 230    2:04 pm ]
-You cut a wooden stick off of one of the tree's branches.  It is about a foot long.  At the sight of the stick Rex wags his tail. You can hear calliope music in the distance.
+You cut a wooden stick off of one of the tree's branches.  It is about a foot long.  At the sight of the stick Rex wags his tail.
+You can hear calliope music in the distance.
 
 > throw stick
 [ Field                                                Score: 230    2:08 pm ]
 You throw the stick as far as you can.  It sails through the air in a high arc as Rex chases after it.  They both disappear out of sight.  After what seems like a long time, Rex prances back into view carrying a stick in his mouth. However, it is a different stick.  This stick has a brass key tied to one end as if the owner of the key wanted to make sure that he didn't misplace the key.
 
-Rex gives you the key (and its stick) and you scratch him behind his ears and gives him a few affectionate pats.  "Good dog," you praise. You can hear calliope music in the distance.
+Rex gives you the key (and its stick) and you scratch him behind his ears and gives him a few affectionate pats.  "Good dog," you praise.
+You can hear calliope music in the distance.
 
 > n
 [ Front Door                                           Score: 230    2:08 pm ]
@@ -1152,7 +1133,8 @@ You are standing in front of the entrance to the Big Top.  People are streaming 
 [ Center Ring                                          Score: 230    2:15 pm ]
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
 The Ring-Master waves his arms in the air and says, "Welcome to Florian's Flourishing Florilegium of Flamboyant Wonders -- the greatest circus in the universe.
@@ -1229,7 +1211,8 @@ You drop the loose keys.
 > watch casper
 As you watch Casper, he finally stops bowing and climbs into the cannon's mouth.  His assistant pats him on the head and strikes a match.  She lights a short fuse on the cannon.  A drum role is sounded as the fuse burns down.
 
-There is a hugh explosion and Casper is thrown the air... up... up... He almost touches the top of the tent.  Finally, he begins to fall toward the ground.
+There is a hugh explosion and Casper is thrown the air... up... up...
+He almost touches the top of the tent.  Finally, he begins to fall toward the ground.
 
 [Press any key...]
 
@@ -1241,7 +1224,8 @@ You shake your head in amazement.  That is another feat that you are glad you do
 You walk back to the center ring.
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
 The Ring-Master waves his arms in the air and says, "And now for the moment in the show that you have all been waiting for...  Mindy the Magnificent, the greatest trapeze artist in the world...  The only woman flyer that does the hardest move on the trapeze, the death defying TRIPLE!!!
@@ -1536,7 +1520,8 @@ You are standing in the middle of hippodrome track near the number one ring. The
 [ Center Ring                                          Score: 260    4:14 pm ]
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
    Your faithful dog Rex is here.
 
   Illustrations:   scene  dog rex  crowd
@@ -1822,7 +1807,8 @@ You are standing in the middle of Hippodrome Track.  To the south is the center 
 [ Center Ring                                          Score: 310    5:47 pm ]
 
 Center Ring
-You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west. To the south is an exit from the Big Top.
+You are standing in the middle of hippodrome track near the center ring.  The number one ring is to the east and the number three ring is to the west.
+To the south is an exit from the Big Top.
 
   Illustrations:   scene  water bucket  renoir painting  crowd
 

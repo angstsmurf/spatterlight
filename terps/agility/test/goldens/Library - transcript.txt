@@ -211,7 +211,8 @@ You have opened the door.
 
 > n
 [ Dungeon                                                Score: 0  Moves: 39 ]
-You are in the library dungeon, the place where people are sent when they violate library regulations. The north wall is lined with chairs with restraining straps designed to hold people while their tongues are cut out with a dull knife. This is the punishment for talking too loudly. The east section of the room is for people who damage library property. They are placed on a rack and stretched taut, then honey is poured over their bodies. A large jar of ants is sitting on one of the racks. As you gaze to the west, a pitiful sight greets your eyes, for there are two skeletons chained to the west wall. There are a few cake crumbs on the floor, scattered among some burned-out candle ends. The skeletons' hands are intertwined, and above them on the wall is written in candle smoke "Tom and Becky." (6) This is the treatment reserved for people who do not return books. The only exit is to the south.
+You are in the library dungeon, the place where people are sent when they violate library regulations. The north wall is lined with chairs with restraining straps designed to hold people while their tongues are cut out with a dull knife. This is the punishment for talking too loudly. The east section of the room is for people who damage library property. They are placed on a rack and stretched taut, then honey is poured over their bodies. A large jar of ants is sitting on one of the racks. As you gaze to the west, a pitiful sight greets your eyes, for there are two skeletons chained to the west wall. There are a few cake crumbs on the floor, scattered among some burned-out candle ends. The skeletons' hands are intertwined, and above them on the wall is written in candle smoke "Tom and Becky." (6) This is the treatment reserved for people who do not return books.
+The only exit is to the south.
    There is a small round button set into the wall.
    There is a large steel cage next to the skeletons.
 
@@ -299,7 +300,8 @@ You have opened the door.
 
 > n
 [ NUC Room                                               Score: 5  Moves: 58 ]
-You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well. There are exits to the north, south and west.
+You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well.
+There are exits to the north, south and west.
    There is a steel door here.
 
 > unlock door with master key
@@ -343,7 +345,8 @@ You pick up the white plate.
 [ NUC Room                                              Score: 20  Moves: 67 ]
 As you leave the room, the lid of the coffee pot drops back into place.
 
-You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well. There are exits to the north, south and west.
+You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well.
+There are exits to the north, south and west.
    There is a steel door here.
 
 > s
@@ -715,8 +718,7 @@ You are in a small featureless chamber with no exits.
 
 > read note
 [ Featureless Chamber                                  Score: 75  Moves: 147 ]
-The note says "THIS SHIFFER-ROBE BELONGS TO HAZEL MOTES. DO NOT
-STEAL IT OR YOU WILL BE HUNTED DOWN AND KILLED." (21)
+The note says "THIS SHIFFER-ROBE BELONGS TO HAZEL MOTES. DO NOT STEAL IT OR YOU WILL BE HUNTED DOWN AND KILLED." (21)
 
 > open chifforobe
 [ Featureless Chamber                                 Score: 100  Moves: 148 ]
@@ -939,7 +941,8 @@ You are in a room containing books with LC numbers ranging from Q to QE. There a
 
 > e
 [ NUC Room                                            Score: 185  Moves: 191 ]
-You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well. There are exits to the north, south and west.
+You are in a room containing the National Union Catalog (NUC) Pre-1956 imprints. This is an enormous bibliography showing the books printed before 1956 held by major libraries in the United States. Balanced one upon the other, the set of 754 13.6 inch volumes would be higher than the Pan American Building in New York, although less suitable as a helicopter pad. (4) There are other bibliographic materials here as well.
+There are exits to the north, south and west.
    There is a steel door here.
 
 > s
@@ -1018,9 +1021,7 @@ You're carrying:
    clay tablet
 
 > open safe
-
-"YES, MASTER. BUT YOU MUST PROVE TO ME THAT YOU ARE WORTHY. IF  YOU
-CAN TELL ME THE NUMBERS OF THE COMBINATION, I WILL OPEN IT.
+"YES, MASTER. BUT YOU MUST PROVE TO ME THAT YOU ARE WORTHY. IF  YOU CAN TELL ME THE NUMBERS OF THE COMBINATION, I WILL OPEN IT.
    WHAT IS THE FIRST NUMBER OF THE COMBINATION?"
 
 57
@@ -1037,7 +1038,8 @@ CAN TELL ME THE NUMBERS OF THE COMBINATION, I WILL OPEN IT.
 [ FHC Office                                          Score: 250  Moves: 206 ]
 
 "THAT IS CORRECT, MASTER."
-The genie walks over to the door of the safe and begins to turn the lock. He twists the dial to 57, then to 130, then to 73. He seizes the handle of the door and turns it to the left. It moves easily and the door glides open. "YOU HAVE DONE WELL, MASTER. ENTER; THE TREASURE IS YOURS." With that, the genie disappears in a puff of purple smoke.
+The genie walks over to the door of the safe and begins to turn the lock. He twists the dial to 57, then to 130, then to 73. He seizes the handle of the door and turns it to the left. It moves easily and the door glides open.
+"YOU HAVE DONE WELL, MASTER. ENTER; THE TREASURE IS YOURS." With that, the genie disappears in a puff of purple smoke.
 
 The safe is eight feet high and at least ten feet wide. Although it was primarily designed to protect its contents from fire damage, it has a formidable combination lock on the door. The numbers on the lock's dial range from 1 to 154. The door is unlocked and open.
 
@@ -1052,7 +1054,8 @@ Your courage and skill have brought you to your goal.
 
 ***** You have won! *****
 
-Your score is 300 (out of 300 possible). You have visited 65 locations (out of 94 in the game)
+Your score is 300 (out of 300 possible).
+You have visited 65 locations (out of 94 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

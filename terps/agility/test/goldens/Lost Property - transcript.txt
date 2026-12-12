@@ -32,12 +32,15 @@ If you QUIT you have to start the whole game again from scratch, so it is a good
 [Press any key...]
 
 [ Start                                                   Score: 0  Moves: 0 ]
-While you are sitting in the computer room, and waiting for the teacher to come out of the back office (where he has gone for a quick nervous breakdown), there is an announcement from the Vice-Principal. "Attention all students! A number of items have been lost around the school and environs. If you find them, please return them to the Vice-Principal's office. You can identify them by the asterisks around them. Look out for *Treasures*, if you can get them." Before we can let you loose around the school, we must know, are you a GIRL or a BOY?
+While you are sitting in the computer room, and waiting for the teacher to come out of the back office (where he has gone for a quick nervous breakdown), there is an announcement from the Vice-Principal.
+"Attention all students! A number of items have been lost around the school and environs. If you find them, please return them to the Vice-Principal's office. You can identify them by the asterisks around them. Look out for *Treasures*, if you can get them."
+Before we can let you loose around the school, we must know, are you a GIRL or a BOY?
 
 > girl
 
 [ Computer Room                                          Score: 20  Moves: 1 ]
-This is the school computer room, which is only natural, since you are using a computer. It has a set of computers around the walls. The door is West. There is some writing on the board.
+This is the school computer room, which is only natural, since you are using a computer. It has a set of computers around the walls.
+The door is West. There is some writing on the board.
    The room is lined with Macintosh computers.
    The air is warm from the 30 computers.
 
@@ -239,7 +242,9 @@ You pick up the sapphire ring.
 
 > s
 [ Poppy Field.                                          Score: 50  Moves: 40 ]
-You are in a giant field of poppies, which give off a sensuous aroma. There is a path made of yellow brick, but it is hard to see. In the distance there is a beautiful city, of a uniform emerald colour. The skies are blue.
+You are in a giant field of poppies, which give off a sensuous aroma.
+There is a path made of yellow brick, but it is hard to see. In the distance there is a beautiful city, of a uniform emerald colour.
+The skies are blue.
    There are hundreds of poppies fluttering in the wind.
 
 > examine poppies
@@ -252,7 +257,8 @@ You pick up the scarecrow's diploma.
 
 > algebra
 [ Inside a computer.                                    Score: 70  Moves: 43 ]
-You feel yourself... shrinking, and whizzed through the air. You find yourself on a plastic floor with strange metallic markings on it. As a computer whiz you recognize it as a circuit board. You are inside a computer!! You see something...
+You feel yourself... shrinking, and whizzed through the air. You find yourself on a plastic floor with strange metallic markings on it.
+As a computer whiz you recognize it as a circuit board. You are inside a computer!! You see something...
 
 You are inside a computer! You have been miniaturized somehow! Around you are miles (or perhaps millimetres?) of circuits.
    There is a *SILVER TRANSISTOR* here.
@@ -263,7 +269,8 @@ You pick up the silver transistor.
 
 > u
 [ Computer Room                                         Score: 70  Moves: 45 ]
-This is the school computer room, which is only natural, since you are using a computer. It has a set of computers around the walls. The door is West. There is some writing on the board.
+This is the school computer room, which is only natural, since you are using a computer. It has a set of computers around the walls.
+The door is West. There is some writing on the board.
    The room is lined with Macintosh computers.
    The air is warm from the 30 computers.
 
@@ -291,7 +298,8 @@ This corridor runs east-west. To the north is a glass door out into the yard, an
 
 > e
 [ Foyer.                                                Score: 70  Moves: 51 ]
-This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours. North and West are corridors.
+This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours.
+North and West are corridors.
    A menacing lion is in the foyer.
 
 > feed pie to lion
@@ -301,7 +309,8 @@ and goes to sleep.
 
 > s
 [ Lobby.                                                Score: 70  Moves: 53 ]
-You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+You are in the lobby. The sickbay is south, but is out of bounds.
+North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
 
 > w
 [ V.P.'s office.                                        Score: 70  Moves: 54 ]
@@ -329,11 +338,13 @@ The vice-principal puts it away and pats you benignly on the head. You drop the 
 
 > e
 [ Lobby.                                                Score: 70  Moves: 60 ]
-You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+You are in the lobby. The sickbay is south, but is out of bounds.
+North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
 
 > n
 [ Foyer.                                                Score: 70  Moves: 61 ]
-This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours. North and West are corridors.
+This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours.
+North and West are corridors.
    There is a sleeping lion here.
 
 > w
@@ -474,12 +485,14 @@ This corridor runs east-west. To the north is a glass door out into the yard, an
 
 > e
 [ Foyer.                                               Score: 120  Moves: 89 ]
-This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours. North and West are corridors.
+This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours.
+North and West are corridors.
    There is a sleeping lion here.
 
 > s
 [ Lobby.                                               Score: 120  Moves: 90 ]
-You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+You are in the lobby. The sickbay is south, but is out of bounds.
+North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
 
 > w
 [ V.P.'s office.                                       Score: 120  Moves: 91 ]
@@ -513,11 +526,13 @@ The vice-principal puts it away and pats you benignly on the head. You drop the 
 
 > e
 [ Lobby.                                               Score: 120  Moves: 97 ]
-You are in the lobby. The sickbay is south, but is out of bounds. North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
+You are in the lobby. The sickbay is south, but is out of bounds.
+North is the foyer. and west is the Vice-Principal's office, where you can DROP any treasures (er.. lost property) you have found.
 
 > n
 [ Foyer.                                               Score: 120  Moves: 98 ]
-This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours. North and West are corridors.
+This is the foyer. To the south is the Administration area. East is the front door, where you are not allowed to go during school hours.
+North and West are corridors.
    There is a sleeping lion here.
 
 > w
@@ -566,7 +581,9 @@ The street runs north-south. There are small trees here.
 
 > play flute
 [ Street.                                             Score: 150  Moves: 107 ]
-Suddenly a creature appears - a man with cloven hooves! It is the god, Pan! He likes your playing so much that he gives you a present! Then he vanishes.
+Suddenly a creature appears - a man with cloven hooves!
+It is the god, Pan!
+He likes your playing so much that he gives you a present! Then he vanishes.
 
 > look
 [ WIN!                                                Score: 150  Moves: 107 ]
@@ -574,7 +591,8 @@ You bring all your lost property to the Vice-Principal's office! He is so please
 
 ***** You have won! *****
 
-Your score is 150 (out of 150 possible). You have visited 38 locations (out of 62 in the game)
+Your score is 150 (out of 150 possible).
+You have visited 38 locations (out of 62 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

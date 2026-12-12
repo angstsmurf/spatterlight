@@ -276,7 +276,8 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > release bird
 [ Hall of Mt. King                                      Score: 28  Moves: 39 ]
-You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry, drives the snake away.
+You release the bird from the wicker cage.
+The little bird attacks the green snake, and in an astounding flurry, drives the snake away.
 
 > drop cage
 [ Hall of Mt. King                                      Score: 28  Moves: 40 ]
@@ -2126,7 +2127,8 @@ You are a conquering hero!  The elves pick you up, and gently place you on their
 
 ***** You have won! *****
 
-Your score is 360 (out of 350 possible). You have visited 63 locations (out of 134 in the game)
+Your score is 360 (out of 350 possible).
+You have visited 63 locations (out of 134 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -21,52 +21,14 @@ This game is being executed by:
 
 Choose <A>GiliTy Information or <other> to start the game
 
-It is the year 2093. You, a foolish explorer, decided to wander the
-radiation-filled areas near what used to be the nation's capital:
-Washington, D.C. You've found the adventure you sought, though few of your
-exploits turned out as you'd expected.
-   In your six-month travels, you've been attacked by packs of wild dogs and
-a few wilder humans. Your supplies were stolen weeks ago, and you've been
-surviving by eating the few surviving vegetables in long-abandoned gardens,
-despite the risks of eating food grown in this area. When you finally tried
-to leave this restricted region, you were shot at by patrols who detected
-too much radiation in your body.
-   In your ever-more-desparate search for either a safe temporary home or a
-way out of the danger-zone, you've begun exploring the hills where other
-wanderers have said there are caves and tunnels. Somewhere here, it is
-rumored, there was once an underground complex where the elite few hid
-during the atomic cataclysm. No trace has ever been found of those hidden
-politicians and millionaires, though the mysterious roars of explosions were
-heard two years after the Last War ended, suggesting that the survivors
-above ground might have found and destroyed the survivors who hid below.
-   After several weeks of living off the land, you discovered a deep pit,
-apparently man-made, at the center of a neatly-rounded hill. For two days,
-you explored the hill, trying to find another cave or even an out-of-place
-pile of dirt, to no avail. Far away to the south are five blackened pits in
-the earth, burned, ash-covered remnants of a few days of sheer hell; you've
-wondered if their target might have been hills like this.
-   Finally, you locate a much-used rope and tie one end around some rocks
-near the pit, hoping to lower yourself into it. As you explore the top few
-feet of the cave, you drop your disposable flashlight, and can hear it
-bounce against the sides of the cave for several seconds before striking the
-bottom. Slowly, in darkness, you lower yourself down the rope. Wisely, you
-started at noon, and the light is bright enough for you to see above you,
-though your body blocks most of the light below.
-   As you approach what you think is the bottom of the pit, your legs push
-aside a clump of earth and suddenly you are hanging in empty space: the thin
-vertical tunnel has widened. As you turn awkwardly, you try to stop moving
-by reaching a hand out to touch the side of the tunnel, only to suddenly
-lose your grip with the other hand. You grab for the rope, but gain only
-rope burns as you feel the end of the rope slip from your fingers, hardly
-slowing your fall.
-   Luckily, you were only about fifteen feet from the bottom of the pit. Of
-course, "only" is a relative term: in this case, it means you'll suffer from
-extreme pain and bruises, not broken bones.
-   It takes you only a minute to realize that the sides of the pit are too
-steep and muddy to climb; the rope is dimly visible twenty feet above.  By
-feeling the side of the pit, you can make out some sort of wooden or plastic
-door to the west. Despite the pain you still feel from the fall, you manage
-to kick the door open, leading to a dark room.
+It is the year 2093. You, a foolish explorer, decided to wander the radiation-filled areas near what used to be the nation's capital: Washington, D.C. You've found the adventure you sought, though few of your exploits turned out as you'd expected.
+   In your six-month travels, you've been attacked by packs of wild dogs and a few wilder humans. Your supplies were stolen weeks ago, and you've been surviving by eating the few surviving vegetables in long-abandoned gardens, despite the risks of eating food grown in this area. When you finally tried to leave this restricted region, you were shot at by patrols who detected too much radiation in your body.
+   In your ever-more-desparate search for either a safe temporary home or a way out of the danger-zone, you've begun exploring the hills where other wanderers have said there are caves and tunnels. Somewhere here, it is rumored, there was once an underground complex where the elite few hid during the atomic cataclysm. No trace has ever been found of those hidden politicians and millionaires, though the mysterious roars of explosions were heard two years after the Last War ended, suggesting that the survivors above ground might have found and destroyed the survivors who hid below.
+   After several weeks of living off the land, you discovered a deep pit, apparently man-made, at the center of a neatly-rounded hill. For two days, you explored the hill, trying to find another cave or even an out-of-place pile of dirt, to no avail. Far away to the south are five blackened pits in the earth, burned, ash-covered remnants of a few days of sheer hell; you've wondered if their target might have been hills like this.
+   Finally, you locate a much-used rope and tie one end around some rocks near the pit, hoping to lower yourself into it. As you explore the top few feet of the cave, you drop your disposable flashlight, and can hear it bounce against the sides of the cave for several seconds before striking the bottom. Slowly, in darkness, you lower yourself down the rope. Wisely, you started at noon, and the light is bright enough for you to see above you, though your body blocks most of the light below.
+   As you approach what you think is the bottom of the pit, your legs push aside a clump of earth and suddenly you are hanging in empty space: the thin vertical tunnel has widened. As you turn awkwardly, you try to stop moving by reaching a hand out to touch the side of the tunnel, only to suddenly lose your grip with the other hand. You grab for the rope, but gain only rope burns as you feel the end of the rope slip from your fingers, hardly slowing your fall.
+   Luckily, you were only about fifteen feet from the bottom of the pit. Of course, "only" is a relative term: in this case, it means you'll suffer from extreme pain and bruises, not broken bones.
+   It takes you only a minute to realize that the sides of the pit are too steep and muddy to climb; the rope is dimly visible twenty feet above.  By feeling the side of the pit, you can make out some sort of wooden or plastic door to the west. Despite the pain you still feel from the fall, you manage to kick the door open, leading to a dark room.
 
 [Press any key...]
 
@@ -219,17 +181,9 @@ This is an elevator car, with an electroluminescent control panel. The turbo-thr
 
 > push square
 [ Elevator                                               Score: 6  Moves: 32 ]
-As soon as your finger touches the blue square image on the control panel,
-the doors slide shut and you are slammed violently against the west wall as
-the car begins moving sideways, toward the east. Just as you get used to that
-motion, the car begins dropping, then seems to be both dropping and moving to
-the south. Panicked, you poke at the control panel, but nothing is displayed
-on it and it rudely ignores your whimpering.
-    After a few minutes, the car's motion settles into a southeast direction,
-and seems to stop dropping. There's no way to tell how fast -- or far -- the
-car is traveling.
-    As suddenly as it started, the car brakes, cuts to the west, and stops. To
-your surprise and confusion, the door opens behind you, to the south.
+As soon as your finger touches the blue square image on the control panel, the doors slide shut and you are slammed violently against the west wall as the car begins moving sideways, toward the east. Just as you get used to that motion, the car begins dropping, then seems to be both dropping and moving to the south. Panicked, you poke at the control panel, but nothing is displayed on it and it rudely ignores your whimpering.
+    After a few minutes, the car's motion settles into a southeast direction, and seems to stop dropping. There's no way to tell how fast -- or far -- the car is traveling.
+    As suddenly as it started, the car brakes, cuts to the west, and stops. To your surprise and confusion, the door opens behind you, to the south.
 On the control panel, a red triangle image appears.
 
 This is an elevator car, with an electroluminescent control panel. The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
@@ -326,14 +280,8 @@ You are now at the south end of the lower deck, which also continues north. Door
 
 > e
 [ Engine Room                                            Score: 9  Moves: 54 ]
-This is the main engine room. Translucent wall panels partially conceal the
-ion drives' main components. You can feel the power surging beneath your feet,
-and you can almost feel the radiation seeping into your skin.
-     Someone has removed the control panel that belongs here; perhaps it has
-been salvaged for use by another shuttle. The ion drives are being kept in
-control by the ship's automatic computer control system, which are almost
-always better than manual control anyway. The access doorway to the ion drives
-is locked shut. The only exit is west.
+This is the main engine room. Translucent wall panels partially conceal the ion drives' main components. You can feel the power surging beneath your feet, and you can almost feel the radiation seeping into your skin.
+     Someone has removed the control panel that belongs here; perhaps it has been salvaged for use by another shuttle. The ion drives are being kept in control by the ship's automatic computer control system, which are almost always better than manual control anyway. The access doorway to the ion drives is locked shut. The only exit is west.
 
 > w
 [ S Lower Deck                                           Score: 9  Moves: 55 ]
@@ -387,50 +335,23 @@ This is the bridge, the command hub of the shuttle. The only visible exit is to 
 
 > turn key
 [ Bridge                                                Score: 10  Moves: 67 ]
-As you turn the key in the keyhole, you feel a surge as the ion drives prepare
-for a long-awaited takeoff. The whole ship begins to rumble and shake as the
-overhead bay doors are opened by huge motors built into the hillside, and you
-hear and feel vibrations as debris from above bounces off the shuttle.
-     Out of fear, you reach to turn the key off, but it twists and breaks in
-the lock. The engines surge more violently, and you are slammed against the
-floor as the shuttle begins to rise into the air.
-     Instantly, you realize that the bay doors have failed at something,
-because you can feel the shuttle collide with something as it ascends. The
-computer corrects for the damage somehow and the shuttle continues to rise,
-but is vibrating violently. The ion drives begin to squeal abnormally, and you
-realize that the shuttle cannot possibly remain in one piece for more than a
-few minutes.
-     As if expecting your panic, a wall panel suddenly slides to one side,
-revealing an escape pod to the east.
+As you turn the key in the keyhole, you feel a surge as the ion drives prepare for a long-awaited takeoff. The whole ship begins to rumble and shake as the overhead bay doors are opened by huge motors built into the hillside, and you hear and feel vibrations as debris from above bounces off the shuttle.
+     Out of fear, you reach to turn the key off, but it twists and breaks in the lock. The engines surge more violently, and you are slammed against the floor as the shuttle begins to rise into the air.
+     Instantly, you realize that the bay doors have failed at something, because you can feel the shuttle collide with something as it ascends. The computer corrects for the damage somehow and the shuttle continues to rise, but is vibrating violently. The ion drives begin to squeal abnormally, and you realize that the shuttle cannot possibly remain in one piece for more than a few minutes.
+     As if expecting your panic, a wall panel suddenly slides to one side, revealing an escape pod to the east.
 
 This is the bridge, the command hub of the shuttle. The exit to the south has been damaged by the vibrations and is twisted into an impossible position. Like most space vehicles, this one runs almost entirely automatically, with all flight parameters pre-programmed. There is a command console here, but it is dark. Mounted just below it is a small keyhole; a plastic key is in the hole but appears to be broken. The exit to the south has been damaged by the vibrations and is twisted into an impossible position. An escape pod is visible to the east.
 
 > e
 [ Escape Pod                                            Score: 11  Moves: 68 ]
-You are now in the escape pod. As you sit in the command couch, the door
-slides shut behind you and you feel the pod automatically ejecting from the
-shuttle. Not surprisingly, it hits something on the way out, and spins out of
-control for a moment before its thrusters regain control. You can hear the
-wind rushing by, and then the sound of an explosion -- very near by -- drowns
-out all other sounds. The escape pod rises for a few minutes, then begins to
-move horizontally. It's hard to tell what is happening, but it's certainly not
-as bad as what was happening just a few seconds ago.
-   Directly before you is an extremely simple manual console with a small
-socket, above which are instructions which say "insert command module here."
+You are now in the escape pod. As you sit in the command couch, the door slides shut behind you and you feel the pod automatically ejecting from the shuttle. Not surprisingly, it hits something on the way out, and spins out of control for a moment before its thrusters regain control. You can hear the wind rushing by, and then the sound of an explosion -- very near by -- drowns out all other sounds. The escape pod rises for a few minutes, then begins to move horizontally. It's hard to tell what is happening, but it's certainly not as bad as what was happening just a few seconds ago.
+   Directly before you is an extremely simple manual console with a small socket, above which are instructions which say "insert command module here."
    There is a small RT-500-size socket on the command panel.
 
 > push module
 [ Escape Pod                                            Score: 11  Moves: 69 ]
-As you press the RT-584 module, it exerts some sort of magnetic force which
-pulls it from your fingers and snugly into the RT-500 socket. The escape pod
-changes direction and velocity -- almost seeming to stop for a moment -- and
-then accelerates again toward some unknown destination.
-   After a few minutes, you feel the pod turning and then decelerating and
-descending. Before you expected it, the pod touches down roughly, causing you
-to bump your head against the side of the pod. The pod's engines begin whining
-as they reduce power. The door suddenly clicks and swings open, revealing
-bright sunlight outside. Once the door is locked open, the pod's engines shut
-down completely, leaving you in complete silence.
+As you press the RT-584 module, it exerts some sort of magnetic force which pulls it from your fingers and snugly into the RT-500 socket. The escape pod changes direction and velocity -- almost seeming to stop for a moment -- and then accelerates again toward some unknown destination.
+   After a few minutes, you feel the pod turning and then decelerating and descending. Before you expected it, the pod touches down roughly, causing you to bump your head against the side of the pod. The pod's engines begin whining as they reduce power. The door suddenly clicks and swings open, revealing bright sunlight outside. Once the door is locked open, the pod's engines shut down completely, leaving you in complete silence.
 
 You are in the escape pod, which is not moving. An open door leads west.
 
@@ -444,17 +365,8 @@ You are now on the ground. In the distance, you can see mountains. To the north 
 
 > n
 [ Inside shack                                          Score: 11  Moves: 71 ]
-The shack contains a single room, with a dirt floor. Since you're surrounded by
-desert, this seems like the safest place to wait for rescuers, since the shack
-will protect you from any sandstorms or desert dragons.
-   Unfortunately, it's doubtful that anyone will come to your rescue. You have
-no idea where you are -- it might be western North America or Africa, for all
-you know. Since both places were laid waste by extensive nuclear bombing to
-roust out the contras, no one would dare come near. In fact, you're probably in
-one of the most deadly locations in the world, since the sand itself is
-probably radioactive. You have two choices: wait here and die of old age very
-quickly, or wander into the desert and be killed quickly by the heat or by a
-wandering monster.
+The shack contains a single room, with a dirt floor. Since you're surrounded by desert, this seems like the safest place to wait for rescuers, since the shack will protect you from any sandstorms or desert dragons.
+   Unfortunately, it's doubtful that anyone will come to your rescue. You have no idea where you are -- it might be western North America or Africa, for all you know. Since both places were laid waste by extensive nuclear bombing to roust out the contras, no one would dare come near. In fact, you're probably in one of the most deadly locations in the world, since the sand itself is probably radioactive. You have two choices: wait here and die of old age very quickly, or wander into the desert and be killed quickly by the heat or by a wandering monster.
 
 { This is the end of the game. This game has no happy ending. C'est la vie. }
 

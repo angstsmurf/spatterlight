@@ -1262,7 +1262,12 @@ Mmmm... Suddenly you feel very protected.
 > get all
 [ Foramen of Magendie                                Score: 1040  Moves: 170 ]
 You are now carrying the acetylcholine.
-You are now carrying the gaba. You are now carrying the dopamine. You are now carrying the large oligodendrocyte. You are now carrying the norepinephrine. You are now carrying the serotonin. You are now carrying the pyramidal cell. You are now carrying the purkinje cell.
+You are now carrying the gaba.
+You are now carrying the dopamine.
+You are now carrying the large oligodendrocyte. You are now carrying the norepinephrine.
+You are now carrying the serotonin.
+You are now carrying the pyramidal cell.
+You are now carrying the purkinje cell.
 
 > read label
 [ Foramen of Magendie                                Score: 1090  Moves: 171 ]
@@ -1289,13 +1294,15 @@ You find yourself in the jugular vein, leaving the head and coursing back toward
 
 Descartes appears, just in time to save you.
 
-"Marvelous!  You found the growth hormone! Now you can return to your normal size!" Descartes cries with relief. Are you sure you want to quit?
+"Marvelous!  You found the growth hormone! Now you can return to your normal size!" Descartes cries with relief.
+Are you sure you want to quit?
 
 Yes or no?  y
 [ Subarachnoid Space                                 Score: 1150  Moves: 172 ]
 Thank you for playing BRAINSCAPE!!
 
-Your score is 1150 (out of 1150 possible). You have visited 55 locations (out of 56 in the game)
+Your score is 1150 (out of 1150 possible).
+You have visited 55 locations (out of 56 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

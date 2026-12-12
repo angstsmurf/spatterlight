@@ -28,7 +28,8 @@ While dining at one of the city's popular downtown establishments, I learned tha
 
 "Madam, if you--  ...  if you will please--  ...  Madam, let me explain--" "Let you explain, or let Valeux explain through you?  Explain to me how my sister's final work was purchased by that Parisian parasite after I busted three pairs of shoes running around this city to get an injunction against him and his chain of cheap, cut-rate galleries!"
 
-"Madam, Monsieur Valeux was within his rights to purchase the pictures and claim the possession of Madam Cynthia's Certificates of Authenticity--" " --claim?!  Are we talking about Dennis Valeux, the man who's plans for a fourth gallery - fifty-third in a pile of sixty - were passed just seconds before the building deadline expired?  That Dennis Valeux?  Sir, you and I both know Valeux ordered his men to steal those Certificates so that he--"
+"Madam, Monsieur Valeux was within his rights to purchase the pictures and claim the possession of Madam Cynthia's Certificates of Authenticity--"
+   " --claim?!  Are we talking about Dennis Valeux, the man who's plans for a fourth gallery - fifty-third in a pile of sixty - were passed just seconds before the building deadline expired?  That Dennis Valeux?  Sir, you and I both know Valeux ordered his men to steal those Certificates so that he--"
 
 " HE!!  Monsieur Valeux claimed the Certificates as new owner of the work, and, as the owner, was free to do whatever he wished to do with the... the Certificates, as well as your sister's -- Madam Cynthia's... paintings." The woman was preparing her second round of verbal armament, but never fired a shot as the owner threw up his hands and hurried away to begin the already late auction. I took his timely departure as my cue to make my introduction. I suggested we depart to an atmosphere less artistic than the auction house. Sid Bergman's Coffee Shop was less than two blocks away and open 24-hours.
 
@@ -95,9 +96,7 @@ Warehouse            DISPATCH
 
 Warehouse shipping orders are sent from Valeux, through the warehouse office, to this area. Here they're recorded and passed on to the crews who distribute the valuable artwork to Dennis' many galleries.
 
-(inside a building streetsigns don't apply, but I'll still try to describe the
- layout of the building for you. Generally, the format will the name of build-
- ing and the area you're in. This (█) means you're in an office or room. Ok?)
+(inside a building streetsigns don't apply, but I'll still try to describe the layout of the building for you. Generally, the format will the name of building and the area you're in. This (█) means you're in an office or room. Ok?)
 
    There's what looks like a shipping notice
    The Shipping Foreman is standing over by the west wall
@@ -107,7 +106,8 @@ Now what? northeast
 
 Warehouse                  SE
 
-I'm east of the dispatch area, with a doorway to the southeast. From here I can enter the dispatch area( southwest ) or cross it( west ). I can also step out into the center of the warehouse( northwest ).
+I'm east of the dispatch area, with a doorway to the southeast.
+From here I can enter the dispatch area( southwest ) or cross it( west ). I can also step out into the center of the warehouse( northwest ).
 
 One other route( north ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
 
@@ -116,7 +116,8 @@ Now what? north
 
 Warehouse                  NE
 
-I'm east of an open storage area, with a doorway to the northeast. From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
+I'm east of an open storage area, with a doorway to the northeast.
+From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
 
 One other route( south ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
 
@@ -165,7 +166,8 @@ Now what? southwest
 
 Warehouse                  NE
 
-I'm east of an open storage area, with a doorway to the northeast. From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
+I'm east of an open storage area, with a doorway to the northeast.
+From here I can step into the open area( northwest ) or cut across it( west ). I can also step out into the center of the warehouse( southwest ).
 
 One other route( south ) crosses a storage area for a marble fountain and its grey stone and ceramic tile enclosure. The overhead lights have been turned off, making it darker here than it is out in the center of the warehouse.
    Sonia walks over and sits down beside me
@@ -199,9 +201,7 @@ Warehouse            DISPATCH
 
 Warehouse shipping orders are sent from Valeux, through the warehouse office, to this area. Here they're recorded and passed on to the crews who distribute the valuable artwork to Dennis' many galleries.
 
-(inside a building streetsigns don't apply, but I'll still try to describe the
- layout of the building for you. Generally, the format will the name of build-
- ing and the area you're in. This (█) means you're in an office or room. Ok?)
+(inside a building streetsigns don't apply, but I'll still try to describe the layout of the building for you. Generally, the format will the name of building and the area you're in. This (█) means you're in an office or room. Ok?)
 
    There's what looks like a shipping notice
    Sonia walks over and sits down beside me
@@ -245,8 +245,7 @@ Now what? board the bus
 
 Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
 
- "I bank at First San Francisco Security too, Diver. Now would you mind show-
-  ing me your Muni pass?"
+"I bank at First San Francisco Security too, Diver. Now would you mind showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
 
@@ -276,8 +275,7 @@ Now what? east
 
 MARKET        ═        MARKET
 
-I'm facing Market. Annie is to the west. 3rd is off to the east.
-681 Market Street is north.
+I'm facing Market. Annie is to the west. 3rd is off to the east. 681 Market Street is north.
  There was a bus stop here (the city removed it last week)
    Sonia walks over and sits down beside me
 
@@ -500,10 +498,7 @@ I could never see myself taking up a brush, dipping it into some paint, and putt
 
 Now what? examine the painting
 [ Eastside                   SW                         Score: 90  Moves: 45 ]
-The picture is entitled Oregon Spring; the first work in Cynthia Skapes' Year
-Of The Ocean series. From the top of a shear cliff the viewer follows a one-
-lane road leading down to an un-touched beach. A young couple, walking hand-
-in-hand, are taking their first steps along the shore of married life. Nice.
+The picture is entitled Oregon Spring; the first work in Cynthia Skapes' Year Of The Ocean series. From the top of a shear cliff the viewer follows a one-lane road leading down to an un-touched beach. A young couple, walking hand-in-hand, are taking their first steps along the shore of married life. Nice.
  There's a weird label (attached to the frame)
 
 Now what? examine the label
@@ -735,10 +730,7 @@ It seems a shame. An artist spends the better part of his or her life working da
 
 Now what? examine the painting
 [ Northside                  SE                        Score: 115  Moves: 72 ]
-The picture is entitled California Summer; the second work in Cynthia Skapes'
-Year Of The Ocean series. It shows the powerful blue-green water providing an
-afternoon of challenging sport to a group of young surfers along California's
-Malibu beach. There's a large crowd lining the shore to watch the surfers.
+The picture is entitled California Summer; the second work in Cynthia Skapes' Year Of The Ocean series. It shows the powerful blue-green water providing an afternoon of challenging sport to a group of young surfers along California's Malibu beach. There's a large crowd lining the shore to watch the surfers.
  There's an odd-looking label (attached to the frame)
 
 Now what? read the label
@@ -984,10 +976,7 @@ Standing here, I can imagine Jacques-Louis David, James McNeill Whistler, Gilber
 
 Now what? examine the painting
 [ Southside                  NW                       Score: 140  Moves: 100 ]
-The picture is entitled Georgia Autumn; the third work in Cynthia Skapes' Year
-Of The Ocean series. The Atlantic moves along like nothing's happening, but
-the trees along the shore are changing their colors and, like the few people
-who brave the weather, are gearing up for the winter that's not far away.
+The picture is entitled Georgia Autumn; the third work in Cynthia Skapes' Year Of The Ocean series. The Atlantic moves along like nothing's happening, but the trees along the shore are changing their colors and, like the few people who brave the weather, are gearing up for the winter that's not far away.
  There's an odd-ball label (attached to the frame)
 
 Now what? read the label
@@ -1057,8 +1046,7 @@ Now what? board the bus
 
 Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
 
- "Nice looking picture on your driver's license, Diver. Now would you mind
-  showing me your Muni pass?"
+"Nice looking picture on your driver's license, Diver. Now would you mind showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
 
@@ -1213,10 +1201,7 @@ A gallery causes a person to dream. What a wonderful thought to be able to step 
 
 Now what? examine the painting
 [ Westside                   NE                       Score: 165  Moves: 125 ]
-The picture is entitled New England Winter; the final work in Cynthia Skapes'
-Year Of The Ocean series. The powerful ocean is fighting against the grip of
-an east-coast snow storm, and winning; its waves flying victorious above its
-near-frozen shoulders. (hmm) Did some joker lower the temperture in here?
+The picture is entitled New England Winter; the final work in Cynthia Skapes' Year Of The Ocean series. The powerful ocean is fighting against the grip of an east-coast snow storm, and winning; its waves flying victorious above its near-frozen shoulders. (hmm) Did some joker lower the temperture in here?
  There's an odd label (attached to the frame)
 
 Now what? read the label
@@ -1307,8 +1292,7 @@ Now what? board the bus
 
 Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
 
- "Nice looking picture on your driver's license, Diver. Now would you mind
-  showing me your Muni pass?"
+"Nice looking picture on your driver's license, Diver. Now would you mind showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
 
@@ -1535,10 +1519,7 @@ Now what? read the statement
 
 (NOTE: A hand-written message across the bottom of the bank statement)
 
-  Leo: Add this to the $12,500.00 advance paid to Wally for the con-
-       tract and record the total under Payment for Services Rendered.
-       See that he gets to the airport for his flight to Chicago. He's
-       opening a one-man show at one of my galleries. (initialed) D.V.
+Leo: Add this to the $12,500.00 advance paid to Wally for the contract and record the total under Payment for Services Rendered. See that he gets to the airport for his flight to Chicago. He's opening a one-man show at one of my galleries. (initialed) D.V.
 
 Now what? photograph the statement
 [ La Chateau    █         Study                       Score: 270  Moves: 159 ]
@@ -1640,8 +1621,7 @@ Now what? board the bus
 
 Flashing my open wallet to the bus driver, I quickly head for an empty seat. The driver put his hand on my arm, clearing his throat...
 
- "I bank at First San Francisco Security too, Diver. Now would you mind show-
-  ing me your Muni pass?"
+"I bank at First San Francisco Security too, Diver. Now would you mind showing me your Muni pass?"
 
 I flip the plastic sleeve to one side and show the driver my pass.
 
@@ -1669,8 +1649,7 @@ Now what? east
 
 MARKET        ═        MARKET
 
-I'm facing Market. Annie is to the west. 3rd is off to the east.
-681 Market Street is north.
+I'm facing Market. Annie is to the west. 3rd is off to the east. 681 Market Street is north.
  There was a bus stop here (the city removed it last week)
 
 Now what? north
@@ -1694,15 +1673,11 @@ Now what? talk to buddy
 
 Buddy runs around the end of the counter, stopping me before I have a chance to say anything. He picks up the camera and takes a fast look at the film counter. Slapping me on the back, he pulls me over to a side counter...
 
- "Way to go, buddy-boy. I knew you could do it. Never had the slightest doubt
-  about you Cliff. Here, let me take that into the back room. I'll have those
-  pictures printed up before you can say "mea culprit", or maybe it's "habeas
-  corpuscle". No, it's- ah for crying out loud ... you know what I mean!"
+"Way to go, buddy-boy. I knew you could do it. Never had the slightest doubt about you Cliff. Here, let me take that into the back room. I'll have those pictures printed up before you can say "mea culprit", or maybe it's "habeas corpuscle". No, it's- ah for crying out loud ... you know what I mean!"
 
 Beverly steps out of the back room, grabs me by the lapels and plants a long wet one full-on-the-lips. When she finally comes up for air, she breathlessly tells me...
 
- "Thank you, Mr. Diver. Thank you for everything you've done. I believe my
-  sister can rest easier now, knowing that Valeux has been taken care of."
+"Thank you, Mr. Diver. Thank you for everything you've done. I believe my sister can rest easier now, knowing that Valeux has been taken care of."
 
 <phew...> I'm a little breathless myself ... but not from running around the city for most of the day. I leave the photo shop and head upstairs...
 
@@ -1747,7 +1722,8 @@ Valeux was found guilty on several charges of selling stolen artwork without aut
 
 Way to go, pal!  I'll see you around (Cliff turns, disappearing into the fog).
 
-Your score is 280 (out of 1000 possible). You have visited 81 locations (out of 128 in the game)
+Your score is 280 (out of 1000 possible).
+You have visited 81 locations (out of 128 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 

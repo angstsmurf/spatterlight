@@ -102,13 +102,15 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 [ ELEVATOR                                              Score: 15  Moves: 13 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 1
 [ HOTEL LOBBY                                           Score: 15  Moves: 14 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    A room key is here.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
@@ -134,7 +136,8 @@ You show the scrap of paper to the woman.  She looks at it and tells you that Be
 [ ELEVATOR                                              Score: 30  Moves: 19 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 5
 [ 5TH FLOOR EAST HALLWAY                                Score: 30  Moves: 20 ]
@@ -188,13 +191,15 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 [ ELEVATOR                                              Score: 38  Moves: 28 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 1
 [ HOTEL LOBBY                                           Score: 38  Moves: 29 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    A prostitute stands in a corner of the hotel lobby.
@@ -206,7 +211,8 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > w
 [ ROSCOE'S TAVERN                                       Score: 38  Moves: 31 ]
-Roscoe's Tavern is a dive.  Roscoe, who is standing behind the bar reading the latest race results, is the proprietor.  He is a very big man smoking a cigar.  He does not look too friendly.  The bar is stocked with the cheapest liquor you have ever seen.  On the wall you notice some sort of advertising poster.  A locked door lies to the north. The exit is to the east.
+Roscoe's Tavern is a dive.  Roscoe, who is standing behind the bar reading the latest race results, is the proprietor.  He is a very big man smoking a cigar.  He does not look too friendly.  The bar is stocked with the cheapest liquor you have ever seen.  On the wall you notice some sort of advertising poster.  A locked door lies to the north.
+The exit is to the east.
    Fat Roscoe the bartender is here.
 
 > get bottle
@@ -285,7 +291,8 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                           Score: 62  Moves: 49 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    A prostitute stands in a corner of the hotel lobby.
@@ -316,7 +323,8 @@ OK.  You look over the edge of the building and notice a rusty old fire escape w
 
 > d
 [ BACK ALLEY                                            Score: 77  Moves: 55 ]
-This is the alley behind the hotel.  A garbage can is here.   Stray cats wander around along with God knows what else.  It stinks here and you can barely see.  The fire escape to the hotel roof is above you. To the north and south are the tall walls of buildings. To the east is an impassable pile of trash.  To the southwest a parked garbage truck stands blocking your way through a dark alley to the street.  A door is on the wall of the building to the north.
+This is the alley behind the hotel.  A garbage can is here.   Stray cats wander around along with God knows what else.  It stinks here and you can barely see.  The fire escape to the hotel roof is above you.
+To the north and south are the tall walls of buildings. To the east is an impassable pile of trash.  To the southwest a parked garbage truck stands blocking your way through a dark alley to the street.  A door is on the wall of the building to the north.
    There is a condom here.
    A filthy garbage can is here.
 
@@ -354,13 +362,15 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 [ ELEVATOR                                              Score: 77  Moves: 63 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 1
 [ HOTEL LOBBY                                           Score: 77  Moves: 64 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1064,7 +1074,8 @@ You cleverly blow up the condom and twist it into the shape of an animal. (You l
 
 You give the animal figure to the baby and he immediately quiets down and contently plays with his new toy.
 
-Jane takes the baby from Eve and tells her that she will babysit for the rest of the day.  She then walks out of the park. Your ears hurt from all that crying.  Quiet at last!
+Jane takes the baby from Eve and tells her that she will babysit for the rest of the day.  She then walks out of the park.
+Your ears hurt from all that crying.  Quiet at last!
 
 You are alone at last in the park with Eve.  She says she can use a drink.
 
@@ -1128,7 +1139,8 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                          Score: 97  Moves: 214 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1137,7 +1149,8 @@ You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Nex
 [ ELEVATOR                                             Score: 97  Moves: 215 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 5
 [ 5TH FLOOR EAST HALLWAY                               Score: 97  Moves: 216 ]
@@ -1184,8 +1197,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 221 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1220,8 +1232,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 225 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1229,8 +1240,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 226 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1247,8 +1257,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 228 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1256,8 +1265,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 229 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1265,8 +1273,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 230 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1283,8 +1290,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 232 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1310,8 +1316,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 235 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1319,8 +1324,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 236 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1337,8 +1341,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 238 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > use telephone
 
@@ -1364,8 +1367,7 @@ NONE
 
 555-1234
 [ HOTEL ROOM 501                                       Score: 97  Moves: 241 ]
-"This is a recording...the number you have dialed is temporarily out of service
-CLICK.
+"This is a recording...the number you have dialed is temporarily out of service CLICK.
 
 > e
 [ 5TH FLOOR WEST HALLWAY                               Score: 97  Moves: 242 ]
@@ -1380,13 +1382,15 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 [ ELEVATOR                                             Score: 97  Moves: 244 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 1
 [ HOTEL LOBBY                                          Score: 97  Moves: 245 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1688,7 +1692,8 @@ none
 [ BACK ROOM                                           Score: 102  Moves: 304 ]
 You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
 
-The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east. Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
+The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east.
+Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
    A slot machine is here. ( against wall )
    The casino attendant stands alertly by.
 
@@ -1883,7 +1888,8 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                         Score: 125  Moves: 325 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -1892,7 +1898,8 @@ You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Nex
 [ ELEVATOR                                            Score: 125  Moves: 326 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 3
 [ 3RD FLOOR EAST HALLWAY                              Score: 125  Moves: 327 ]
@@ -2015,7 +2022,8 @@ You are standing on the sidewalk on the street outside of the Hotel Notell. To t
 
 > n
 [ HOTEL LOBBY                                         Score: 140  Moves: 349 ]
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -2024,7 +2032,8 @@ You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Nex
 [ ELEVATOR                                            Score: 140  Moves: 350 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 5
 [ 5TH FLOOR EAST HALLWAY                              Score: 140  Moves: 351 ]
@@ -2078,13 +2087,15 @@ You are in a hallway. The hallway continues to the west. There is an elevator he
 [ ELEVATOR                                            Score: 145  Moves: 359 ]
 Shortly after you press the button, the elevator appears and you enter.
 
-You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable. On the wall of the elevator is a panel of buttons marked 1 to 5.
+You are standing in a dirty elevator.  It looks like this might have been Mr. Otis' trial model.  The smell here is unbearable.
+On the wall of the elevator is a panel of buttons marked 1 to 5.
 
 > push 1
 [ HOTEL LOBBY                                         Score: 145  Moves: 360 ]
 After a few moments you arrive at the first floor and exit.
 
-You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button. To the south is an open door leading to the street.
+You are in the seedy lobby of the Hotel Notell.  There is an elevator here.  Next to the elevator door is a button.
+To the south is an open door leading to the street.
    There is a brown couch here.
    There is a telephone here. ( in the corner )
    The registration clerk sits behind the hotel counter.
@@ -2106,7 +2117,8 @@ none
 [ BACK ROOM                                           Score: 145  Moves: 363 ]
 You hear the door unlock from the inside.  As it opens you walk into the back room of the bar.
 
-The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east. Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
+The back room to Roscoe's bar looks like it is often used for illegal gambling.  It's really hopping in here tonight.  Several Blackjack tables are filled with players.  So many people are around the Crap Tables that you could not possibly squeeze in to play.  Everyone seems to ignore you as they intently concentrate on gambling. A Casino Attendant stands by one of the tables.  The way people are dressed in here you feel that they must be well-to-do.  The noise of this busy casino fills the room.  The bar is to the south.  There is an exit to the east.
+Over against the wall a single slot machine sits with no one playing it.  You figure that THIS crowd is not interested in playing that lowly little slot machine.
    A slot machine is here.
    The casino attendant stands alertly by.
 
@@ -2138,7 +2150,8 @@ You insert the thin blade of the knife in the elevator panel and carefully turn 
 
 The mayor's receptionist recognizes you as that nut who wanted to see the Mayor about the preaching license.  Reluctantly, she escorts you into the Mayor's outer office and tells you to wait.  She then leaves you alone.
 
-You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here. The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
+You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here.
+The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
 
 > w
 [ MAYOR'S OFFICE                                      Score: 155  Moves: 370 ]
@@ -2180,7 +2193,8 @@ You are now carrying the mayor's diary.
 
 > e
 [ MAYOR'S WAITING ROOM                                Score: 175  Moves: 374 ]
-You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here. The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
+You are standing in the waiting room outside Mayor Frumplesteen's office. The room is tastefully decorated.  The receptionist's desk is here.
+The elevator button is on the wall by the elevator.  To the west is the mayor's private office.
 
 > push button
 [ ELEVATOR                                            Score: 175  Moves: 375 ]
@@ -2257,6 +2271,7 @@ TO END THE GAME AND RETURN TO DOS, TYPE "END".
 > score
 *** Congratulations.  You have won the game. ***
 
-Your score is 200 (out of 200 possible). You have visited 45 locations (out of 57 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 45 locations (out of 57 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

@@ -191,11 +191,8 @@ You are in the small cubicle, about two meters square and three in height. It se
 
 > push lever
 [ Portal                                                Score: 30  Moves: 29 ]
-The lever disappears from beneath your hand and is once again parallel to the
-floor.  Nothing seems to have happened.  You briefly consider the possibility
-that the portal is now non-functional, but discard that notion due to the
- continued secrecy concerning the artifact.  Disappointed, you turn to exit the
-booth.
+The lever disappears from beneath your hand and is once again parallel to the floor.  Nothing seems to have happened.  You briefly consider the possibility that the portal is now non-functional, but discard that notion due to the
+ continued secrecy concerning the artifact.  Disappointed, you turn to exit the booth.
 
 You freeze!  The large room has disappeared, replaced with a grey blankness! Cautiously you move to the booth entrance and look out.  You still see nothing but the greyness until you look down and see the sheer cliff extending down to disappear into the haze.  It is clear that there is no way to get out of the doorway, for the cliff begins less than a centimeter from the edge of the exit.  And it doesn't look as though there is anywhere to go.
 
@@ -319,7 +316,8 @@ You are at the east end of the avenue.  There are sand dunes off to the east. yo
 [ Mural Room                                            Score: 30  Moves: 56 ]
 Several of the aliens coming towards you start to unfold large nets.  Guess what they are for.
 
-You run though the doorway, with the lizards only a few paces behind you. A transparent door glides across the entrance, stopping the reptiles.  You watch nervously for a few minutes until you see that the door stays closed.
+You run though the doorway, with the lizards only a few paces behind you.
+A transparent door glides across the entrance, stopping the reptiles.  You watch nervously for a few minutes until you see that the door stays closed.
 
 You sit down to rest a few minutes.
 
@@ -438,7 +436,8 @@ You look at the writing.  It's in English!
 
 "To whomever finds this-
 
-I think that the doorways must suspend or retard aging.  I was 36 when I entered the transmitter on Mars, and seem hardly older now although I have been exploring from the booths for what my watch indicates to be 20 yrs. I stopped on a forest planet for two years, and found myself aging.  I have observed that the Milky Way looks approximately the same from all of the planets I have so far visited.  I do not think that this is coincidence.  I believe that travel in the transmitters is random only within concentric rings of stars, and that ultimately you will find a transmitter which will take you to the next ring.  I think that the ultimate destination is the location of the race of beings that constructed the transmitters. I shall continue my travels, and I hope to see you there.  Good luck.
+I think that the doorways must suspend or retard aging.  I was 36 when I entered the transmitter on Mars, and seem hardly older now although I have been exploring from the booths for what my watch indicates to be 20 yrs.
+I stopped on a forest planet for two years, and found myself aging.  I have observed that the Milky Way looks approximately the same from all of the planets I have so far visited.  I do not think that this is coincidence.  I believe that travel in the transmitters is random only within concentric rings of stars, and that ultimately you will find a transmitter which will take you to the next ring.  I think that the ultimate destination is the location of the race of beings that constructed the transmitters. I shall continue my travels, and I hope to see you there.  Good luck.
 
 Henry Merrivale
 Terran"
@@ -2561,8 +2560,7 @@ You are in a large cavern.  There is a profusion of stalagtites and stalagmites 
    Odie is here, patiently waiting for something exciting to happen.
 
 > n
-You have just wandered into a maze of twisty little passages, all alike, except for the ones that are different.  You'll never get out of here!  HA, HA, HA,
-HA, HA!
+You have just wandered into a maze of twisty little passages, all alike, except for the ones that are different.  You'll never get out of here!  HA, HA, HA, HA, HA!
 
 Twist           Twist           Twist           Twist           Twist
   Twist           Twist           Twist           Twist           Twist
@@ -2678,7 +2676,8 @@ OK, the rope is now tied to the bridge.  The bridge can't get away now!
 
 > d
 [ At the End of Your Rope                             Score: 355  Moves: 426 ]
-You are at the end of the rope.  The bridge is so far above you that you can't see it.  It's a creepy feeling swinging on the rope suspended in darkness. You see a ledge a few centimeters away to the west.  You can easily get to it from here.
+You are at the end of the rope.  The bridge is so far above you that you can't see it.  It's a creepy feeling swinging on the rope suspended in darkness.
+You see a ledge a few centimeters away to the west.  You can easily get to it from here.
 
    Daar is here, gathering information.
    Odie is here, patiently waiting for something exciting to happen.
@@ -2829,7 +2828,8 @@ Good Luck!
 
 ***** You have won! *****
 
-Your score is 420 (out of 400 possible). You have visited 137 locations (out of 177 in the game)
+Your score is 420 (out of 400 possible).
+You have visited 137 locations (out of 177 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

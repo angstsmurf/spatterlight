@@ -38,7 +38,8 @@ g
 
 [ Garage                                                  Score: 0  Moves: 0 ]
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -59,7 +60,8 @@ You are in a dimly lit hallway.
 [ Office                                                  Score: 0  Moves: 3 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
 
@@ -108,7 +110,8 @@ You slip into your office.
 
 Well, what do you know, it looks like U P S was here and left your Pooper Scooper that you ordered a year ago. Good thing Pansy was up on the roof-- the U P S person would have been her lunch for today.
 
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    There is a pooper scooper here.
    The front door leads to the hallway.
    A sofa sits against the north wall.
@@ -178,7 +181,8 @@ An open doorway leads east.
 [ Office                                                Score: 35  Moves: 19 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
      Pansy trails along with you.
@@ -201,16 +205,22 @@ Everything fit together on her nicely but you can't always tell what a woman spe
   I didn't need sarcasm this early in the morning. Even Pansy grinned appreciatively at her before rolling over and cracking another piece of her marrow bone.
   "I didn't say that. But I have to know what I'm getting into..."
   "So you can fix the price?"
-  Okay, sure I have to fix the price. But she obviously didn't understand the complexities of my business. If I put a flat fee on the job and find the guy right away, I make money. But if I don't, then I'm out a lot of time and I don't make out so well. And if I set a daily rate and happen to find the guy right away, I still have to keep him under surveillance for a few more days before I turn him over to my client so that I make a decent buck. So I said, "I get paid for the work I do and the risks I take, just like anyone else. If I have to go looking down a sewer, I have to be paid for the possibility of rat bites even if I don't get bit, you understand?"
+  Okay, sure I have to fix the price. But she obviously didn't understand the complexities of my business. If I put a flat fee on the job and find the guy right away, I make money.
+But if I don't, then I'm out a lot of time and I don't make out so well. And if I set a daily rate and happen to find the guy right away, I still have to keep him under surveillance for a few more days before I turn him over to my client so that I make a decent buck. So I said, "I get paid for the work I do and the risks I take, just like anyone else. If I have to go looking down a sewer, I have to be paid for the possibility of rat bites even if I don't get bit, you understand?"
   "Yes, I understand quite well. But I don't have time to bargain with you. I'm not a good bargainer. I will pay you a thousand dollars if you will spend one week trying to find him--period."
   I pretended to think that one over. It was no contest--a grand a week is more than what some legitimate private eyes make.
   "Okay, sounds reasonable to me. I'll just need some basic facts and then I'll get right to work." You take out a yellow legal pad, your imitation silver ballpoint, and begin the interview. "Who are you looking for?"
- "My yellow rubber ducky." "Any a.k.a.'s"
-  "What?" "Also known as . . . an alias, you know."
-  "Well, I also call him Dumplings, if that's what you mean." "When was the last time you saw your rubber ducky?"
-  "It was last night when I took my bubble bath." "Yes, go on Miss Flood."
+ "My yellow rubber ducky."
+"Any a.k.a.'s"
+  "What?"
+"Also known as . . . an alias, you know."
+  "Well, I also call him Dumplings, if that's what you mean."
+"When was the last time you saw your rubber ducky?"
+  "It was last night when I took my bubble bath."
+"Yes, go on Miss Flood."
  "Well, I had just finished my bath and stepped into the bedroom to put on my makeup."
- "Then what Miss Flood?" "I went in to rinse out the tub and Dumplings was gone. He just dissapered. Thats all I can tell you Mr. Burke."
+ "Then what Miss Flood?"
+"I went in to rinse out the tub and Dumplings was gone. He just dissapered. Thats all I can tell you Mr. Burke."
  "Well Miss Flood, this case looks like a cinch for me. I'll have your rubber duck back to you within a week or my name is'nt Burke."
  She gets up from the couch, hands you a personal note and Pansy raises her massive head a few inches to watch the lady leave.
 
@@ -245,7 +255,8 @@ You are in a dimly lit hallway.
 You stride down the carpeted stairs to the garage.
 
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -277,8 +288,7 @@ You turn the dial and stop at an important commercial. Everyone is invited to Va
 [ Driver's cockpit                                     Score: 105  Moves: 30 ]
 You turn the dial and listen to Dolly Pardon singing
  "Nine to Five."
-The announcer comes on and says, "Come and shop at Mucky.
-Still the low price leader."
+The announcer comes on and says, "Come and shop at Mucky. Still the low price leader."
 
 As you turn the dial something falls out from under the dashboard. You reach down and pick it up.
 
@@ -286,31 +296,30 @@ As you turn the dial something falls out from under the dashboard. You reach dow
 [ Store                                                Score: 105  Moves: 31 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
 
 > look
 [ Store                                                Score: 105  Moves: 32 ]
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
 
 > n
 [ Novelty section                                      Score: 105  Moves: 33 ]
-You grab a shopping cart and enter the store. Of course you
-picked one that has a square wheel and pulls hard to the right.
-You clunk the cart down the aisle and a little freckled face boy
-shouts, "Hey, Mister, that sure is a funny cart you have. Hee-Hee.
-How about you give me a ride?"
- "Yeah, kid, i'll give you a ride alright, a fast ride out to
-the dumpster."
+You grab a shopping cart and enter the store. Of course you picked one that has a square wheel and pulls hard to the right. You clunk the cart down the aisle and a little freckled face boy shouts, "Hey, Mister, that sure is a funny cart you have. Hee-Hee. How about you give me a ride?"
+ "Yeah, kid, i'll give you a ride alright, a fast ride out to the dumpster."
 
-A voice booms over the public-address system, "Good evening shoppers, do we have a deal for you. Rubber Ducks only $1.98. Thank you for shopping Mucky." You give the crummy cart a shove down the aisle for some other jerk to push around. The little boy sticks out his tongue at you as you go over to where the ducks are.
+A voice booms over the public-address system, "Good evening shoppers, do we have a deal for you.
+Rubber Ducks only $1.98. Thank you for shopping Mucky." You give the crummy cart a shove down the aisle for some other jerk to push around. The little boy sticks out his tongue at you as you go over to where the ducks are.
 
-You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
+You are in the novelty section of the store.
+The checkouts are at the other end of the store. The exit to the store is south.
 
    Checkout two has a short line and checkout three has a long line.
    There is a yellow rubber duck here.
@@ -319,7 +328,8 @@ You are in the novelty section of the store. The checkouts are at the other end 
 
 > look
 [ Novelty section                                      Score: 105  Moves: 34 ]
-You are in the novelty section of the store. The checkouts are at the other end of the store. The exit to the store is south.
+You are in the novelty section of the store.
+The checkouts are at the other end of the store. The exit to the store is south.
 
    Checkout two has a short line and checkout three has a long line.
    There is a yellow rubber duck here.
@@ -336,7 +346,8 @@ Reginald gets bored with the novelty section and goes out in front of the store 
 
 Auntie jambs both of her full shopping carts in front of you.
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -344,10 +355,10 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 [ Checkout two                                         Score: 105  Moves: 37 ]
 A tall skinny lady walks over to Auntie and says,
  "Hi Auntie, how are you and your sweet little nephew?"
-"Oh, just fine, and Reginald is doing what he does best. Aggravate."
-The lady slowly edges her full shopping cart in front of you.
+"Oh, just fine, and Reginald is doing what he does best. Aggravate." The lady slowly edges her full shopping cart in front of you.
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -356,7 +367,8 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 A voice booms over the public address system,
  "Three's a crowd! All checkers up front please. Thank you."
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -365,7 +377,8 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 The checker at checkout 3 waves her hand at you,
  "Yoo..Hoo.. Oh, mister, over here."
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
    You are at checkout two.
    Auntie is in front of you.
 
@@ -373,7 +386,8 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 [ Checkout three                                       Score: 105  Moves: 40 ]
 You rush over to checkout 3 and Auntie must of heard the checker calling you. She barges in front of you.
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
 
    You are at checkout three.
    Auntie is in front of you.
@@ -383,7 +397,8 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 A voice booms over the public address system,
  "Three's a crowd! All checkers up front please. Thank you."
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
 
    You are at checkout three.
    Auntie is in front of you.
@@ -393,7 +408,8 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 The checker at checkout 2 waves her hand at you,
  "Yoo..hoo.. Oh, mister, over here."
 
-The store clerks are hurrying to get everyone out before the store closes. The exit to the store is south.
+The store clerks are hurrying to get everyone out before the store closes.
+The exit to the store is south.
 
    You are at checkout three.
    Auntie is in front of you.
@@ -401,14 +417,13 @@ The store clerks are hurrying to get everyone out before the store closes. The e
 > stay at checkout three
 [ Store                                                Score: 130  Moves: 43 ]
 You fake Auntie out by pretending to go to checkout 2.
-You stay at checkout 3 and the checker says,"Have a good day."
-Auntie shouts out to you as you leave the store,
- "Why you pipsqueak. You think you're so smart. The nerve. Well
-dummy you forgot your silly duck."
+You stay at checkout 3 and the checker says,"Have a good day." Auntie shouts out to you as you leave the store,
+ "Why you pipsqueak. You think you're so smart. The nerve. Well dummy you forgot your silly duck."
 
 The store manager follows you outside and erases the printing on the window, then prints something else. He quickly rushes back in the store.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -444,7 +459,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 You drive directly to the GARAGE, grab your car key, open the car door and hop out.
 
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -501,7 +517,8 @@ You are in a narrow alley just outside your garage. Off to the east is an open d
 > s
 [ Garage                                               Score: 155  Moves: 55 ]
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -550,22 +567,16 @@ You are standing on El Camino Real in front of a little white cottage. The cotta
 
 > show duck to miss flood
 [ Cottage                                              Score: 180  Moves: 61 ]
-Miss Flood grabs the rubber duck by the neck and shoves you away
-from her. She screems in your face, "That's not Dumplings! I know
-Dumplings when I see him. Mr. Burke, don't you ever do that again.
-I was so excited that you had found Dumplings I could cry.
+Miss Flood grabs the rubber duck by the neck and shoves you away from her. She screems in your face, "That's not Dumplings! I know Dumplings when I see him. Mr. Burke, don't you ever do that again. I was so excited that you had found Dumplings I could cry.
  I'm going to wring that little imposters neck off."
-She gives the duck's neck a couple of quick jerks and
-the body flies off and lands in the tall grass. She throws
-the bloodless head in the opposite direction. She moves
-closer to you and grabs hold of your belt buckle,
+She gives the duck's neck a couple of quick jerks and the body flies off and lands in the tall grass. She throws the bloodless head in the opposite direction. She moves closer to you and grabs hold of your belt buckle,
 "Oh Burke could you do me one itsy bitsy favor?"
- "I really don't have time for that right now Miss Flood
-but maybe later."
+ "I really don't have time for that right now Miss Flood but maybe later."
  "Heh-heh. Mr. Burke, oh you think I.. heh-heh want to.."
 She lets loose your belt buckle like it was a hot potato.
 
-"Well anyway Burke when you go over to Vasona Park, would you stop on Winchester Blvd. and put the cover on the open drain? Some of the neighbors have complained about it being a road hazard."
+"Well anyway Burke when you go over to Vasona Park, would you stop on Winchester Blvd. and put the cover on the open drain?
+Some of the neighbors have complained about it being a road hazard."
 
  "Sure Flood, nooo prob'lem."
 She turns around and you watch her go into her cottage.
@@ -592,7 +603,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 > go park
 [ Vasona Park                                          Score: 180  Moves: 64 ]
 You're clipping along at 50 m.p.h. down
-Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole.
+Some stupid creep must of removed the cover. You know, someone could get killed around here.
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
@@ -706,7 +718,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 [ Store                                                Score: 200  Moves: 79 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -714,7 +727,8 @@ You are on standing in front of a supermarket twiddling your thumbs contemplatin
 
 > w
 [ Blue Willow Animal School                            Score: 200  Moves: 80 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -725,7 +739,8 @@ As you stand here reading the sign you notice some people and animals coming sou
 
 > look
 [ Blue Willow Animal School                            Score: 200  Moves: 81 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -754,11 +769,9 @@ Pop gives you a ticket and says, "Heres some fluffy popcorn while your waiting. 
 
 Your ticket number is 4.
 
-PopLolly says, "Everyone stay put and be quiet except number 82.
-Number 82, step livley. Nedlys waiting.
+PopLolly says, "Everyone stay put and be quiet except number 82. Number 82, step livley. Nedlys waiting.
  Number 82 gets up and says, "Okay Lollypop!"
-Pop darts over to number 82 and whacks his head with his
-cane. "Now cut that out!" Pop says as he dashes back to his chair.
+Pop darts over to number 82 and whacks his head with his cane. "Now cut that out!" Pop says as he dashes back to his chair.
 
 > look
 [ Waiting room                                         Score: 225  Moves: 85 ]
@@ -776,7 +789,8 @@ You put the sticky glob on the popcorn and smash it around in your hands until y
 You give the ticket back to PopLolly.
 You won't need it where you're going.
 
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -787,7 +801,8 @@ As you stand here reading the sign you notice some people and animals coming sou
 
 > look
 [ Blue Willow Animal School                            Score: 250  Moves: 88 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -798,7 +813,8 @@ As you stand here reading the sign you notice some people and animals coming sou
 
 > e
 [ Store                                                Score: 250  Moves: 89 ]
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -843,8 +859,7 @@ You are standing on El Camino Real in front of a little white cottage. The cotta
 > show duck to miss flood
 [ Cottage                                              Score: 285  Moves: 94 ]
 You hand her the popcorn duck and she laughs in your face.
- "Oh, Burke, you have to be kidding. Go take your funny
-duck to the movies and have it for a snack."
+ "Oh, Burke, you have to be kidding. Go take your funny duck to the movies and have it for a snack."
 
  She hands the popcorn duck back to you.
 "Oh, and one other thing Burke, i'm still getting complaints about that open drain. Would you please close it for me?"
@@ -874,7 +889,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 > go park
 [ Vasona Park                                          Score: 285  Moves: 97 ]
 You're clipping along at 50 m.p.h. down
-Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole.
+Some stupid creep must of removed the cover. You know, someone could get killed around here.
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
@@ -887,7 +903,9 @@ You are at Vasona Park leaning against a large sign. An aggregate walkway leads 
 [ Creek                                                Score: 285  Moves: 98 ]
 You hike it over to the duck races.
 
-The loudspeaker squawks out, "Good afternoon folks. Welcome to the annual Vasona Environmental Ducky Races. The race will begin at the creek and finish at the lake. Hope you folks have a wonderful time. And now are you ready?
+ The loudspeaker squawks out, "Good afternoon folks.
+Welcome to the annual Vasona Environmental Ducky Races.
+The race will begin at the creek and finish at the lake. Hope you folks have a wonderful time. And now are you ready?
 
  Okay. One....Two....Three.GO!"
 
@@ -907,7 +925,8 @@ You squat down, put your ducky in the water and give it a brisk shove.
 
 You watch all the duckys go down the creek. But your popcorn duck is out in the middle. The current taking him to the next bend.
 
-Your duck is speeding along in the current. They go around the bend in the creek so you rush down to the finish line to watch them come in.
+Your duck is speeding along in the current.
+They go around the bend in the creek so you rush down to the finish line to watch them come in.
 
 You are on a wood deck overlooking the finish line.
    There is a lake here.
@@ -931,8 +950,7 @@ Your duck wins!
 The loudspeaker spits out, "Congradulations Mr. Burke. You are now the proud owner of the Biggest Yellow Rubber Ducky in the World."
 
 You accept the Biggest Yellow Rubber Ducky in the World.
- Tears trinkle down your cheek as they take your
-creation and enshrine it as the Most Environmental
+ Tears trinkle down your cheek as they take your creation and enshrine it as the Most Environmental
 Ducky in the World.
 
 > look
@@ -985,7 +1003,8 @@ You are on walking on a aggregate sidewalk. To the south is where you parked you
 Toot...
 
 And hear the loud buzzer go off.
-You jump up and stick your hand in the hole, yanking your hand back sharply before dropping back to earth. You sure don't need a broken wrist now. But at least you come up with your car key.
+You jump up and stick your hand in the hole, yanking your hand back sharply before dropping back to earth. You sure don't need a broken wrist now.
+But at least you come up with your car key.
 
 > look
 [ Aggregate walkway                                   Score: 335  Moves: 110 ]
@@ -1018,8 +1037,7 @@ This is where you perform, accompanied by an advanced technology concert sound s
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
 Miss Flood comes slowly from her cottage to meet you.
- "Oh, Burke, what will I ever do with you? I could see
-you from a mile away with that big duck on top of your car."
+ "Oh, Burke, what will I ever do with you? I could see you from a mile away with that big duck on top of your car."
 
  "Yes Flood, but I thought maybe you..."
 "No Burke, I don't care what you thought. I want Dumplings! Not an oversized rubber ducky."
@@ -1061,7 +1079,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 [ Store                                               Score: 335  Moves: 116 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1069,7 +1088,8 @@ You are on standing in front of a supermarket twiddling your thumbs contemplatin
 
 > w
 [ Blue Willow Animal School                           Score: 335  Moves: 117 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -1099,15 +1119,8 @@ You are in Nedly's office.
 
 > ask nedly about manual
 [ Waiting room                                        Score: 385  Moves: 121 ]
-"Well Burke, all I can tell you about your dog
-is she's a mutt. You really need to train her
-the defensive method. Like if someone wanted to
-feed her a poison steak she wouldn't eat it unless
-they gave her the command (SPEAK PANSY). If someone
-else tried to feed her without the right command,
-they could be the food."
- Nedly hands you a manual and pushes you back into
-the waiting room.
+"Well Burke, all I can tell you about your dog is she's a mutt. You really need to train her the defensive method. Like if someone wanted to feed her a poison steak she wouldn't eat it unless they gave her the command (SPEAK PANSY). If someone else tried to feed her without the right command, they could be the food."
+ Nedly hands you a manual and pushes you back into the waiting room.
 
 You are in the waiting room.
 I guess the room measures about 30x30, white walls and black and white checkerboard tile floor. All the people are milling around with their animals. It seems each person is holding a red ticket.
@@ -1127,7 +1140,8 @@ The manual reads:
 
 > s
 [ Blue Willow Animal School                           Score: 385  Moves: 123 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -1138,7 +1152,8 @@ As you stand here reading the sign you notice some people and animals coming sou
 
 > e
 [ Store                                               Score: 385  Moves: 124 ]
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1161,7 +1176,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 You drive directly to the GARAGE, grab your car key, open the car door and hop out.
 
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -1178,27 +1194,29 @@ You are in a dimly lit hallway.
 [ Office                                              Score: 385  Moves: 128 ]
 You slip into your office.
 
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
 
 > look
 [ Office                                              Score: 385  Moves: 129 ]
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
 
 > train dog
 [ Office                                              Score: 410  Moves: 130 ]
-After a few hours of putting Pansy through the paces you
-decide she's ready.
+After a few hours of putting Pansy through the paces you decide she's ready.
  "Okay Pansy, lets see your stuff."
 
 > look
 [ Office                                              Score: 410  Moves: 131 ]
-I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it. An open doorway leads west.
+I guess the room measures about 12 by 12, walls painted navajo white. Astroturf for carpeting - dog durable - cheap. The way I like it.
+An open doorway leads west.
    The front door leads to the hallway.
    A sofa sits against the north wall.
    There is a dog here.
@@ -1219,7 +1237,8 @@ You are in a dimly lit hallway.
 You stride down the carpeted stairs to the garage.
 
 You are in the garage.
-The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear. To the north is the alley.
+The garage is actually the first floor of the building, with a sliding door opening into a narrow alley. The best part of it is that you can get to it from inside the building, so you can drive the car into the garage and then just disappear.
+To the north is the alley.
    Your car is parked nearby.
    There are stairs leading up.
 
@@ -1242,7 +1261,8 @@ You pick up the metal trap.
 > go park
 [ Vasona Park                                         Score: 410  Moves: 136 ]
 You're clipping along at 50 m.p.h. down
-Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole.
+Some stupid creep must of removed the cover. You know, someone could get killed around here.
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
@@ -1314,7 +1334,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 [ Store                                               Score: 410  Moves: 144 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1343,7 +1364,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 > go park
 [ Vasona Park                                         Score: 420  Moves: 147 ]
 You're clipping along at 50 m.p.h. down
-Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole.
+Some stupid creep must of removed the cover. You know, someone could get killed around here.
 
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
@@ -1381,7 +1403,8 @@ A gully runs down to the west.
 
 > jump dog
 [ Winchester Blvd.                                    Score: 445  Moves: 151 ]
-Pansy jumps up and hits the deck like she'd been crushed with a hydraulic press. The hair on the back of her neck sticks straight up. She snarls and lets out a vicious growl. Your brave dog pounces into the drain. After a few terrifiing moments Pansy jumps up out of the drain and drops something near your foot.
+Pansy jumps up and hits the deck like she'd been crushed with a hydraulic press. The hair on the back of her neck sticks straight up. She snarls and lets out a vicious growl. Your brave dog pounces into the drain.
+After a few terrifiing moments Pansy jumps up out of the drain and drops something near your foot.
 
 > get clump
 [ Winchester Blvd.                                    Score: 445  Moves: 152 ]
@@ -1441,15 +1464,10 @@ You are standing on El Camino Real in front of a little white cottage. The cotta
 [ Cottage                                             Score: 455  Moves: 159 ]
 Okay... Knock.Knock.
 
-Flood opens the door and walks out. She strolls up to you
-and puts her hands on her slender hips.
-"What is it this time Burke? And why are you carrying around an
-old clump of debris?"
- "Excuse me Flood but do you have a washtub, bucket or anything
-large to carry water in? This clump has something yellow
-inside it and I want to wash the debris off."
-"Oh Burke, you're so brilliant. Do you think it could be..be..
-Oh my goodness, i'm so excited. Please let me see it."
+Flood opens the door and walks out. She strolls up to you and puts her hands on her slender hips.
+"What is it this time Burke? And why are you carrying around an old clump of debris?"
+ "Excuse me Flood but do you have a washtub, bucket or anything large to carry water in? This clump has something yellow inside it and I want to wash the debris off."
+"Oh Burke, you're so brilliant. Do you think it could be..be.. Oh my goodness, i'm so excited. Please let me see it."
 
 > look
 [ Cottage                                             Score: 455  Moves: 160 ]
@@ -1491,7 +1509,8 @@ This is where you perform, accompanied by an advanced technology concert sound s
 [ Store                                               Score: 480  Moves: 164 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1510,7 +1529,8 @@ You open the heavy metal lid and it sways back and forth precariously.
 
 > go dumpster
 [ Behind store                                        Score: 505  Moves: 167 ]
-Flood rushes over to the dumpster, "Here Burke, let me help you." Flood holds the heavy metal lid while you go in the dumpster. You search around in the dumpster but can't find anything of use. You climb out of the dumpster and Flood lowers the heavy metal lid down. You shrug your shoulders and Flood looks at you and giggles.
+Flood rushes over to the dumpster, "Here Burke, let me help you." Flood holds the heavy metal lid while you go in the dumpster.
+You search around in the dumpster but can't find anything of use. You climb out of the dumpster and Flood lowers the heavy metal lid down. You shrug your shoulders and Flood looks at you and giggles.
 
 > look
 [ Behind store                                        Score: 505  Moves: 168 ]
@@ -1521,7 +1541,8 @@ You are behind the store. Trucks are lined up at the loading dock waiting for th
 
 > w
 [ Store                                               Score: 505  Moves: 169 ]
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1531,7 +1552,8 @@ You are on standing in front of a supermarket twiddling your thumbs contemplatin
 
 > w
 [ Blue Willow Animal School                           Score: 505  Moves: 170 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -1574,7 +1596,8 @@ I guess the room measures about 30x30, white walls and black and white checkerbo
 
 > s
 [ Blue Willow Animal School                           Score: 530  Moves: 175 ]
-You are in front of an old brick building. The tarnished brassplate on the building reads:
+You are in front of an old brick building.
+The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
                TRAINER EXTRAODINARE
@@ -1586,7 +1609,8 @@ As you stand here reading the sign you notice some people and animals coming sou
 
 > e
 [ Store                                               Score: 530  Moves: 176 ]
-You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west. To the north is the entrance to the store.
+You are on standing in front of a supermarket twiddling your thumbs contemplating what to do next. Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
    Your car is parked nearby.
    There is a store here.
    You see printing on the store window.
@@ -1661,9 +1685,7 @@ This is where you perform, accompanied by an advanced technology concert sound s
 [ Cottage                                             Score: 540  Moves: 184 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
-Flood jumps out of the car and runs into the cottage. She comes back
-with the clump of depris and throws it on the ground in front
-of you.
+Flood jumps out of the car and runs into the cottage. She comes back with the clump of depris and throws it on the ground in front of you.
  "Oh Burke, hurry up and do something!"
 
 You are standing on El Camino Real in front of a little white cottage. The cottage seems out of place sandwiched between two skyscrapers.
@@ -1684,19 +1706,19 @@ You are standing on El Camino Real in front of a little white cottage. The cotta
 
 > pour water on clump
 [ Cottage                                             Score: 590  Moves: 186 ]
-You pour the bucket of water on the clump and
-wash all the debris off. Flood bends over and picks
-up the yellow mass.
+You pour the bucket of water on the clump and wash all the debris off. Flood bends over and picks up the yellow mass.
  "Oh! Burke you did it. You found Dumplings."
 Flood wraps her arms around the wet duck and hugs it.
- "Oh, My little Dumplings. I never thought I would ever
-see you again."
+ "Oh, My little Dumplings. I never thought I would ever see you again."
  You move closer to get a better look at the duck.
 "Hey Flood, that ducks head looks like Robert Redford."
  "Yes I know, isn't he the cutest."
 
-Flood grabs your belt buckle and pulls you close to her. "Oh sweetcakes, thank you so much for finding Dumplings." She puts the duck between you and her and wraps her arms around your neck. "Oh Burke tell me how you did it."
- "Don't even ask, Flood. I did it thats all." She plants her hot lips on your lips and your knees buckle under. She lets go of you and you bounce around on your knees.
+  Flood grabs your belt buckle and pulls you close to her.
+"Oh sweetcakes, thank you so much for finding Dumplings."
+She puts the duck between you and her and wraps her arms around your neck. "Oh Burke tell me how you did it."
+ "Don't even ask, Flood. I did it thats all."
+She plants her hot lips on your lips and your knees buckle under. She lets go of you and you bounce around on your knees.
 
 "Oh Burke I just about forgot to give you the money I owe you. She digs in her purse and brings out a crisp thousand dollar bill.
 
@@ -1705,8 +1727,7 @@ Flood grabs your belt buckle and pulls you close to her. "Oh sweetcakes, thank y
 "Nah Flood, you keep the money. I have had so much fun that it wouldn't be fair for me to accept a payment."
 
  She slips the money back in her purse and says,
-"Burke, you're such a fine gentleman but the least you can do
-is come in for a nightcap."
+"Burke, you're such a fine gentleman but the least you can do is come in for a nightcap."
   "Yes Flood I would love to but..but.."
 "I know Burke, your in a hurry. Your always in a hurry."
 
@@ -1718,10 +1739,12 @@ You go up to the front door and just before you enter you think to yourself, if 
 
 Pansy is sitting in the middle of the room with a diamond studded collar around her neck chewing on a stack of steaks. Flood is laying on a duck-shaped bed affectionally cuddling Dumplings. You look around the room in amazement. Ducks everywhere -- a couple of duck-shaped chairs, a duck-shaped bathtub, a duck-shaped table, duck paintings cover the walls and even a couple of duck-shaped clocks.
 
-Flood gets out of the bed, grabs a duck from the table and waddles over to you. You let out a low moan, "Uh-Oh." Flood holds the duck out to you and says,
+Flood gets out of the bed, grabs a duck from the table and waddles over to you. You let out a low moan, "Uh-Oh."
+Flood holds the duck out to you and says,
 
  "Here Burke, this is for you."
-You look at the duck and it's head looks like Maddona's. It's wearing a screaming-red bikini and a bright blue sunbonnet. Your eyes pop open as big as saucers and yell out at the top of your lungs, "STAY DOG!!" You and Pansy high-tail it out the front door. Flood goes to the open door and all she sees is ass'es and elbows skedaddling down El Camino Real. She throws her hands on her hips and screams at you, "Well, I never!"
+You look at the duck and it's head looks like Maddona's.
+It's wearing a screaming-red bikini and a bright blue sunbonnet. Your eyes pop open as big as saucers and yell out at the top of your lungs, "STAY DOG!!" You and Pansy high-tail it out the front door. Flood goes to the open door and all she sees is ass'es and elbows skedaddling down El Camino Real. She throws her hands on her hips and screams at you, "Well, I never!"
 
  Well Burke, there you go again!
 
@@ -1729,7 +1752,8 @@ You look at the duck and it's head looks like Maddona's. It's wearing a screamin
 
 ***** You have won! *****
 
-Your score is 640 (out of 550 possible). You have visited 25 locations (out of 36 in the game)
+Your score is 640 (out of 550 possible).
+You have visited 25 locations (out of 36 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

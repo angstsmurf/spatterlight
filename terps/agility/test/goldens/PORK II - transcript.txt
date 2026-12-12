@@ -32,15 +32,9 @@ This game, PORK 2, was written using Adventure Game Toolkit, AGT, by Softworks, 
 
                Welcome to PORK II, The Gizzard of Showbiz!
 
-This game is a sequel to PORK I. PORK I was a parody of Infocom's great
-Text Game, ZORK I; PORK I was enhanced and rewritten in AGT format by Dave
-Malmberg of Softworks, Creators of AGT. The present game, PORK II,
-continues the tradition with a parody of ZORK II, the sequel to ZORK I.
-This game has a TAME or a LEWD Mode of play. The LEWD mode is not
-recommended for youngsters. To get into the LEWD mode, type, at any prompt,
+This game is a sequel to PORK I. PORK I was a parody of Infocom's great Text Game, ZORK I; PORK I was enhanced and rewritten in AGT format by Dave Malmberg of Softworks, Creators of AGT. The present game, PORK II, continues the tradition with a parody of ZORK II, the sequel to ZORK I. This game has a TAME or a LEWD Mode of play. The LEWD mode is not recommended for youngsters. To get into the LEWD mode, type, at any prompt,
     LEWD
-You will have to answer a quiz to prove that you are old enough before the
-game will enter LEWD mode.
+You will have to answer a quiz to prove that you are old enough before the game will enter LEWD mode.
 To return to TAME mode, type TAME.
 
 For additional instructions, answer YES at the Prompt following this Introduction.
@@ -71,7 +65,8 @@ This is a narrow tunnel, extending from the bottom of the crevice, to the North 
 
 > s
 [ Narrow Tunnel                                           Score: 0  Moves: 4 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears. A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, tapdances into the room! He tips his hat to you, and then shakes the hat while yelling "GREASY"! Huge waves of grease pour out of the hat, covering you from head to toe! You try moving, but only manage to slip and slide!
 
 > z
 [z -> wait]
@@ -199,7 +194,8 @@ This is a long, dark tunnel, extending from the North to the SouthWest. Off to t
 
 > se
 [ Parking Lot                                            Score: 0  Moves: 31 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
+This is a large, desolate parking lot, which continues off to the South.
+To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > in
 [ Picnic Area                                            Score: 0  Moves: 32 ]
@@ -216,11 +212,13 @@ You pick up the wooden match.
 
 > get can
 [ Picnic Area                                            Score: 0  Moves: 34 ]
-A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears. You pick up the gasoline can.
+A Huge Chicken Gizzard, dressed in a Top Hat and Tails, Tapdances into the room! He tips his hat to you, shakes the hat, and mumbles something. Nothing happens. He looks at the hat in a disappointed manner, then disappears.
+You pick up the gasoline can.
 
 > out
 [ Parking Lot                                            Score: 0  Moves: 35 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
+This is a large, desolate parking lot, which continues off to the South.
+To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > n
 [ Dark Tunnel                                            Score: 0  Moves: 36 ]
@@ -343,7 +341,8 @@ This is the back room of the Biker's club. There is an unmade bed here. The only
 [ Picnic Area                                           Score: 20  Moves: 60 ]
 The girl exclaims, "Thank you! You have saved me from that awful Biker! Now I can go home to my parents, who are probably worried sick about me!"
 
-You walk the girl back to the parked motorcycle in the picnic area, where, before she rides the cycle home to her parents, she opens a compartment in the cycle and takes out a pair of Leather Motorcycle Boots, which she hands to you. "You might as well take these. They belonged to that evil Biker, and I sure don't need them! You might get some use out of them, since they seem to be your size." Then she rides the motorcycle away, waving goodbye to you.
+You walk the girl back to the parked motorcycle in the picnic area, where, before she rides the cycle home to her parents, she opens a compartment in the cycle and takes out a pair of Leather Motorcycle Boots, which she hands to you. "You might as well take these. They belonged to that evil Biker, and I sure don't need them! You might get some use out of them, since they seem to be your size."
+Then she rides the motorcycle away, waving goodbye to you.
 
 This is a grassy picnic area in the middle of the parking lot. You can exit the picnic area back to the parking lot.
 
@@ -353,7 +352,8 @@ You put on the boots.
 
 > out
 [ Parking Lot                                           Score: 20  Moves: 62 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
+This is a large, desolate parking lot, which continues off to the South.
+To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > sw
 [ Smoke-filled Room                                     Score: 20  Moves: 63 ]
@@ -392,7 +392,8 @@ This room is filled with smoke, smoke so thick you can't see where you are going
 
 > n
 [ Parking Lot                                           Score: 20  Moves: 71 ]
-This is a large, desolate parking lot, which continues off to the South. To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
+This is a large, desolate parking lot, which continues off to the South.
+To the North, you see the entrance to a dark tunnel.  A cloudy area is off to the SouthWest.  In the middle of the parking lot is a picnic area, which you may Enter.
 
 > sw
 [ Smoke-filled Room                                     Score: 20  Moves: 72 ]
@@ -476,7 +477,8 @@ You are to the west of the dam, which you can reach by going East. To your West,
 
 > w
 [ Giant Kitchen                                         Score: 25  Moves: 91 ]
-This is the largest kitchen you have ever seen! The stove is 20 feet high, and the refrigerator stretches out of sight above! Everything in the kitchen, even the pots and pans, are correspondingly huge! The only way out is East where you came in.
+This is the largest kitchen you have ever seen! The stove is 20 feet high, and the refrigerator stretches out of sight above! Everything in the kitchen, even the pots and pans, are correspondingly huge!
+The only way out is East where you came in.
    You see an enormous copper skillet here.
 
 > get skillet
@@ -647,7 +649,8 @@ This is the top of the long escalator, which is now running down as well as up. 
 
 > n
 [ Robot Room                                           Score: 35  Moves: 130 ]
-This is a robot storage and repair room. The only exit is South. There is a large power switch here. There is some writing on the switch.
+This is a robot storage and repair room. The only exit is South.
+There is a large power switch here. There is some writing on the switch.
    There is a large power switch, with writing on it.
    A large metal robot is in the room. He seems angry at you!
 
@@ -696,7 +699,8 @@ Now that the ventilation system has cleared the room, you can see exits going in
 
 > w
 [ AT Room                                              Score: 65  Moves: 140 ]
-Now that you have finally made it to this room, you are a bit disappointed. This is the AT room, where the programmer worked. But the computer is gone now, and all that is left is a table with scattered disks of software. The only exit is East.
+Now that you have finally made it to this room, you are a bit disappointed. This is the AT room, where the programmer worked. But the computer is gone now, and all that is left is a table with scattered disks of software.
+The only exit is East.
    This is a debugger program, for removing "bugs" from computer programs.
 
 > get program
@@ -730,7 +734,8 @@ Congratulations! You have successfully completed PORK II! You are now ready for 
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 33 locations (out of 33 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 33 locations (out of 33 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

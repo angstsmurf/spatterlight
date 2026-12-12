@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade
-/ELF
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade /ELF
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 
@@ -223,7 +222,8 @@ You are on an ice floe.
 
 > se
 [ On an ice floe                                        Score: 50  Moves: 40 ]
-Percival turns and stares you directly in the eye.  'Listen Jack, or whatever your name is, I'm tired of you following me around.  So buzz off! Percival Penguin left, travelling west.
+Percival turns and stares you directly in the eye.  'Listen Jack, or whatever your name is, I'm tired of you following me around.  So buzz off!
+Percival Penguin left, travelling west.
 
 You are on an ice floe.
 
@@ -471,7 +471,8 @@ You drop the cooler.
 > z
 [z -> wait]
 [ In the reindeer barn                                 Score: 170  Moves: 95 ]
-The mercury in the thermometer has fallen dramatically in the last few seconds since you put it in the icy cooler.  In fact the temperature EVERYWHERE seems to be dropping. A delicate snowflake forms in the air above you and falls to your feet. Time passes...
+The mercury in the thermometer has fallen dramatically in the last few seconds since you put it in the icy cooler.  In fact the temperature EVERYWHERE seems to be dropping. A delicate snowflake forms in the air above you and falls to your feet.
+Time passes...
 
 > get flake
 [ In the reindeer barn                                 Score: 170  Moves: 96 ]
@@ -500,7 +501,8 @@ Congratulations and thank you for playing Elves.
 
 ***** You have won! *****
 
-Your score is 250 (out of 250 possible). You have visited 40 locations (out of 60 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 40 locations (out of 60 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -124,7 +124,8 @@ Nothing seems to happen.  Nothing stirs.  The whole forest seems to have become 
 
 > enter
 [ Inside Cottage                                        Score: 15  Moves: 20 ]
-The inside of the cottage is so dark that it is difficult to see any details. As your eyes adjust to the dim illumination, you notice that, while the room is starkly furnished, it is also clean and neat. And empty.  You are alone. As you turn to look behind you, the door closes without out a sound.
+The inside of the cottage is so dark that it is difficult to see any details. As your eyes adjust to the dim illumination, you notice that, while the room is starkly furnished, it is also clean and neat. And empty.  You are alone.
+As you turn to look behind you, the door closes without out a sound.
    You see a average looking door.
 
 > wear boots
@@ -141,19 +142,10 @@ karalyn
 "Ah, you surprise me, strange one.  You may go."
 
   "Ah, you surprise me, strange one.  You may go."
-  The crone opens the door, but, as she starts to usher you out, catches sight
-of the bracelet you wear. Her expression changes from one of bored indifference
-to surprised amazement.
-  "The bracelet! We have waited so long for its return."  The old woman grabs
-your arm and, at the moment of contact, begins to change. The wrinkles fade,
-her hair thickens and darkens to a deep black and the crone strightens from a
-painful stoop to a regal height of almost six feet.  Her clothing transforms
-from worn rags to a beautiful blue cloak.
-  "The prophecy has come to pass. The time has come to gather the proper
-members of the band. Come, we have much work to do."
-   The sorceress moves about the cottage, gathering up things she will need.
-Then, motioning you to precede her out of her home, she passes through the door
-then closes it. She moves from animal to animal, setting each one free.
+  The crone opens the door, but, as she starts to usher you out, catches sight of the bracelet you wear. Her expression changes from one of bored indifference to surprised amazement.
+  "The bracelet! We have waited so long for its return."  The old woman grabs your arm and, at the moment of contact, begins to change. The wrinkles fade, her hair thickens and darkens to a deep black and the crone strightens from a painful stoop to a regal height of almost six feet.  Her clothing transforms from worn rags to a beautiful blue cloak.
+  "The prophecy has come to pass. The time has come to gather the proper members of the band. Come, we have much work to do."
+   The sorceress moves about the cottage, gathering up things she will need. Then, motioning you to precede her out of her home, she passes through the door then closes it. She moves from animal to animal, setting each one free.
 "They will be able to care for themselves."
 
 [Press any key...]
@@ -470,7 +462,8 @@ You reach behind you, but, before you can grab anything, Melaia has nabbed a thi
 
 "Why do you try to steal from us, worm?  We have little to tempt even the most hungry thief." Melaia begins to shake him.
 
-"Melaia, stop!" commands the sorceress, "This is just like you to react with violence. I can sense that this pitiful creature cannot control his actions. He has been enchanted to steal anything within reach. The pain and guilt of his actions have driven him nearly insane.  What is you name, confused one?"
+"Melaia, stop!" commands the sorceress, "This is just like you to react with violence. I can sense that this pitiful creature cannot control his actions.
+He has been enchanted to steal anything within reach. The pain and guilt of his actions have driven him nearly insane.  What is you name, confused one?"
 
 The bewildered man looks at Karalyn and says, "I cannot remember anything other than my life as a thief. I call myself Yalda, now."
 
@@ -2143,7 +2136,8 @@ Now you see where everyone is. There have to be at least three hundred men cramm
 [ Banquet Hall                                        Score: 270  Moves: 248 ]
   Before you can move, Galdrax looks at your group and laughs.
   "You idiots. Why do you not pay attention to your own prophecies?  'The Band of one plus three plus three.' Do you have some idea that hair color would rule the day." The evil wizard finds this amusing. "Anyone studying the old tales should realize that the old ones were fascinated by the deepest, most pervasive dichotomy of the human race and certainly isn't skin or hair or skin coloring. You pose no more danger to me the wind or rain. Guards, gather up this vermin and put them back where they belong."
-  But before Galdrax's guards can move a muscle, Aldar, who has yet to speak a single word, steps forward, and stands directly in front of him. With back erect and eyes boring deep into his, Aldar reaches up to remove the grey cap. A gasp moves through the room, both friend and foe, as Aldar, in a clear, soprano voice, says "Watch who you call vermin, wizard!", as her waist-length blond hair falls down her back. She winds up her sling and catches the wizard directly between the eyes. The battle is on.
+  But before Galdrax's guards can move a muscle, Aldar, who has yet to speak a single word, steps forward, and stands directly in front of him. With back erect and eyes boring deep into his, Aldar reaches up to remove the grey cap.
+A gasp moves through the room, both friend and foe, as Aldar, in a clear, soprano voice, says "Watch who you call vermin, wizard!", as her waist-length blond hair falls down her back. She winds up her sling and catches the wizard directly between the eyes. The battle is on.
 
 The banquet hall is filled with Gladrax's men and they are all trying to get their chance to greet you personally!
    A fair-haired, dark-clothed young man, carrying a bag.
@@ -2375,7 +2369,8 @@ As you open your eyes, you stretch and feel rested from a good night's sleep. Yo
 
 ***** You have won! *****
 
-Your score is 300 (out of 300 possible). You have visited 94 locations (out of 108 in the game)
+Your score is 300 (out of 300 possible).
+You have visited 94 locations (out of 108 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

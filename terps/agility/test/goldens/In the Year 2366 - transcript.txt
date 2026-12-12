@@ -129,17 +129,9 @@ This is an elevator car, with an electroluminescent control panel.  The turbo-th
 
 > push square
 [ Elevator                                               Score: 4  Moves: 19 ]
-As soon as your finger touches the blue square image on the control panel,
-the doors slide shut and you are slammed violently against the west wall as
-the car begins moving sideways, toward the east.  Just as you get used to that
-motion, the car begins dropping, then seems to be both dropping and moving to
-the south.  Panicked, you poke at the control panel, but nothing is displayed
-on it and it rudely ignores your whimpering.
-   After a few minutes, the car's motion settles into a southeast direction,
-and seems to stop dropping.  There's no way to tell how fast -- or far -- the
-car is traveling.
-   As suddenly as it started, the car brakes, cuts to the west, and stops.  To
-your surprise and confusion, the door opens behind you, to the south.
+As soon as your finger touches the blue square image on the control panel, the doors slide shut and you are slammed violently against the west wall as the car begins moving sideways, toward the east.  Just as you get used to that motion, the car begins dropping, then seems to be both dropping and moving to the south.  Panicked, you poke at the control panel, but nothing is displayed on it and it rudely ignores your whimpering.
+   After a few minutes, the car's motion settles into a southeast direction, and seems to stop dropping.  There's no way to tell how fast -- or far -- the car is traveling.
+   As suddenly as it started, the car brakes, cuts to the west, and stops.  To your surprise and confusion, the door opens behind you, to the south.
 
 This is an elevator car, with an electroluminescent control panel.  The turbo-thrusters hum quietly beneath your feet, ready to rush you to your destination.
    There is a red triangle visible on the control console.
@@ -154,49 +146,22 @@ This is the bridge, the command hub of the shuttle.  The only visible exit is to
 
 > turn key
 [ Bridge                                                 Score: 4  Moves: 22 ]
-As you turn the key in the keyhole, you feel a surge as the ion drives prepare
-for a long-awaited takeoff.  The whole ship begins to rumble and shake as the
-overhead bay doors are opened by huge motors built into the hillside, and you
-hear and feel vibrations as debris from above bounces off the shuttle.
-    Out of fear, you reach to turn the key off, but it twists and breaks in
-the lock.  The engines surge more violently, and you are slammed against the
-floor as the shuttle begins to rise into the air.
-    Instantly, you realize that the bay doors have failed at something,
-because you can feel the shuttle collide with something as it ascends.  The
-computer corrects for the damage somehow and the shuttle continues to rise,
-but is vibrating violently.  The ion drives begin to squeal abnormally, and you
-realize that the shuttle cannot possibly remain in one piece for more than a
-few minutes.
-    As if expecting your panic, a wall panel suddenly slides to one side,
-revealing an shuttlepod.
+As you turn the key in the keyhole, you feel a surge as the ion drives prepare for a long-awaited takeoff.  The whole ship begins to rumble and shake as the overhead bay doors are opened by huge motors built into the hillside, and you hear and feel vibrations as debris from above bounces off the shuttle.
+    Out of fear, you reach to turn the key off, but it twists and breaks in the lock.  The engines surge more violently, and you are slammed against the floor as the shuttle begins to rise into the air.
+    Instantly, you realize that the bay doors have failed at something, because you can feel the shuttle collide with something as it ascends.  The computer corrects for the damage somehow and the shuttle continues to rise, but is vibrating violently.  The ion drives begin to squeal abnormally, and you realize that the shuttle cannot possibly remain in one piece for more than a few minutes.
+    As if expecting your panic, a wall panel suddenly slides to one side, revealing an shuttlepod.
 
 This is the bridge.  The exit to the north has been damaged by the vibrations and is twisted into an impossible position.  An shuttlepod is visible to the west.
 
 > w
 [ Shuttlepod                                             Score: 5  Moves: 23 ]
-You are now in the shuttlepod.  As you sit in the command couch, the door
-slides shut behind you and you feel the pod automatically ejecting from the
-shuttle.  Not surprisingly, it hits something on the way out, and spins out of
-control for a moment before its thrusters regain control.  You can hear the
-wind rushing by, and then the sound of an explosion -- very near by -- drowns
-out all other sounds.  The shuttlepod rises for a few minutes, then begins to
-move horizontally.  It's hard to tell what is happening, but it's certainly not
-as bad as what was happening just a few seconds ago.
-  Directly before you is an extremely simple manual console with a small
-socket, above which are instructions which say "insert command module here."
+You are now in the shuttlepod.  As you sit in the command couch, the door slides shut behind you and you feel the pod automatically ejecting from the shuttle.  Not surprisingly, it hits something on the way out, and spins out of control for a moment before its thrusters regain control.  You can hear the wind rushing by, and then the sound of an explosion -- very near by -- drowns out all other sounds.  The shuttlepod rises for a few minutes, then begins to move horizontally.  It's hard to tell what is happening, but it's certainly not as bad as what was happening just a few seconds ago.
+  Directly before you is an extremely simple manual console with a small socket, above which are instructions which say "insert command module here."
 
 > insert module
 [ Shuttlepod                                             Score: 5  Moves: 24 ]
-As you insert the RT-584 module, it exerts some sort of magnetic force which
-pulls it from your fingers and snugly into the RT-500 socket.  The shuttlepod
-changes direction and velocity -- almost seeming to stop for a moment -- and
-then accelerates again toward some unknown destination.
-  After a few minutes, you feel the pod turning and then decelerating and
-descending.  Before you expected it, the pod touches down roughly, causing you
-to bump your head against the side of the pod.  The pod's engines begin whining
-as they reduce power.  The door suddenly clicks and swings open, revealing
-bright sunlight outside.  Once the door is locked open, the pod's engines shut
-down completely, leaving you in complete silence.
+As you insert the RT-584 module, it exerts some sort of magnetic force which pulls it from your fingers and snugly into the RT-500 socket.  The shuttlepod changes direction and velocity -- almost seeming to stop for a moment -- and then accelerates again toward some unknown destination.
+  After a few minutes, you feel the pod turning and then decelerating and descending.  Before you expected it, the pod touches down roughly, causing you to bump your head against the side of the pod.  The pod's engines begin whining as they reduce power.  The door suddenly clicks and swings open, revealing bright sunlight outside.  Once the door is locked open, the pod's engines shut down completely, leaving you in complete silence.
 
 You are in the shuttlepod, which is not moving.  An open door leads east.
 

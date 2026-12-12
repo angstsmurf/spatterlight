@@ -19,7 +19,9 @@ This game is being executed by:
 Choose <A>GiliTy Information or <other> to start the game
 
 [ Chief's Office                                         Score: 10  Moves: 0 ]
-You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in." "Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west.
+You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in."
+"Yessir!" You reply.  He hands you a sheet of paper.
+Once you have read it, go north or west.
    It is a white sheet of paper.
 
 > get paper
@@ -37,7 +39,9 @@ You pick up the black gun.
 
 > e
 [ Chief's Office                                         Score: 20  Moves: 4 ]
-You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in." "Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west.
+You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in."
+"Yessir!" You reply.  He hands you a sheet of paper.
+Once you have read it, go north or west.
 
 > n
 [ Outside                                                Score: 30  Moves: 5 ]
@@ -66,7 +70,8 @@ You are in the house, at the scene of the crime.  You enter and flash your badge
 
 > e
 [ Living Room                                           Score: 65  Moves: 11 ]
-You are standing in the living room.  You see a battered piece of wood You wonder  "Should I pick this thing up?" Well, wether you do or don't the only way out of the room is back west.
+You are standing in the living room.  You see a battered piece of wood You wonder  "Should I pick this thing up?"
+Well, wether you do or don't the only way out of the room is back west.
    It is a battered brown piece of wood.
 
 > get wood
@@ -115,7 +120,8 @@ You are still in the hallway.  You can go north to where there is a police offic
 
 > n
 [ Outside                                               Score: 95  Moves: 23 ]
-You pass the guard.  He nods at you.  You are now outside standing on the street.  You can go north and east, your choice. To the north is more of the street, and to the east is a video store.
+You pass the guard.  He nods at you.  You are now outside standing on the street.  You can go north and east, your choice.
+To the north is more of the street, and to the east is a video store.
 
 > e
 [ Video Store                                           Score: 95  Moves: 24 ]
@@ -150,19 +156,27 @@ You are still outside.  You hit a dead end, then notice that you can go east onl
 
 > e
 [ Music Store                                          Score: 135  Moves: 31 ]
-You are in a music store.  You ask the man behind the counter if he knew any information. "Uhh...nope! But the guy back there might be able ta help." You politly thank him and head to the back.  You can only go north.
+You are in a music store.  You ask the man behind the counter if he knew any information.
+"Uhh...nope! But the guy back there might be able ta help."
+You politly thank him and head to the back.  You can only go north.
 
 > n
 [ Back of Music Store                                  Score: 145  Moves: 32 ]
-You are in the back of the music store.  You ask the guy who's looking at the cool tapes.  He looks up at you. "Duh.. no...don't t'ink so...lemme see..." You decide that he's no help.  To the west there is a dazed looking man and to the north there is an exit.
+You are in the back of the music store.  You ask the guy who's looking at the cool tapes.  He looks up at you.
+"Duh.. no...don't t'ink so...lemme see..."
+You decide that he's no help.  To the west there is a dazed looking man and to the north there is an exit.
 
 > n
 [ Alley                                                Score: 155  Moves: 33 ]
-You are in an alley.  A drunken man stagers up to you and says Boycott FDR!" <HICKUP>." You just walk away.  You can go north, east or west.  Your call.
+You are in an alley.  A drunken man stagers up to you and says Boycott FDR!" <HICKUP>."
+You just walk away.  You can go north, east or west.  Your call.
 
 > n
 [ Police Station                                       Score: 165  Moves: 34 ]
-You are in the 3rd precinct police station.  This isn't your station. You get admitance from the guy at the desk and go to the holding cells. You ask each offender if they know anything.  You promise a lighter sentance for the ones who help.  But one guy really sets you straight. "I got caught wit' t'ree ounces o' crack.  I'm supposed to get 20 years but I'll be out in 2.  You can't make me talk cuz it don't matter to me. If I squeal, da guys who did it are gonna come lookin' for me.  I know but I ain't gonna tell ya.  Now git  outta my face." You are surprised but used to it. You can go north to the outside,south to go back to the alley and west or east to talk to more guys.
+You are in the 3rd precinct police station.  This isn't your station. You get admitance from the guy at the desk and go to the holding cells.
+You ask each offender if they know anything.  You promise a lighter sentance for the ones who help.  But one guy really sets you straight. "I got caught wit' t'ree ounces o' crack.  I'm supposed to get 20 years but I'll be out in 2.  You can't make me talk cuz it don't matter to me. If I squeal, da guys who did it are gonna come lookin' for me.  I know but I ain't gonna tell ya.  Now git  outta my face."
+You are surprised but used to it.
+You can go north to the outside,south to go back to the alley and west or east to talk to more guys.
 
 > n
 [ Outside                                              Score: 175  Moves: 35 ]
@@ -186,7 +200,8 @@ You are outside.  it's bitter cold and you pull your jacket around yourself.  To
 
 > n
 [ Holiday Inn                                          Score: 205  Moves: 40 ]
-You are in the Holiday Inn registration room.  You talk to some suspicious guys, but they don't talk until you hold your gun to there side "Allright! Allright!  I'll talk!  He's on the 15th floor! That's all I can tell ya!" You shove them away.  you walk up to the registration desk and show the woman there your badge.  She gives you the master ring.  You now have access to all of the facilitys on the 15th floor.  But the problem is that the 15th floor is the suite level, and there are 30 suites, and 5 pools, 2 saunas and 5 game rooms.  Big problem!  Well, you have all night.  You get a picture of all on the 15th floor, the people up there have to show there drivers license to be admitted, and the license is secretly xeroxed.  You look at them all.  Well, better get started.  You see one person who stands out.  You get his room number from the lady.  Room 30.  Now you have to find it.  To get started, go north.
+You are in the Holiday Inn registration room.  You talk to some suspicious guys, but they don't talk until you hold your gun to there side "Allright! Allright!  I'll talk!  He's on the 15th floor! That's all I can tell ya!"
+You shove them away.  you walk up to the registration desk and show the woman there your badge.  She gives you the master ring.  You now have access to all of the facilitys on the 15th floor.  But the problem is that the 15th floor is the suite level, and there are 30 suites, and 5 pools, 2 saunas and 5 game rooms.  Big problem!  Well, you have all night.  You get a picture of all on the 15th floor, the people up there have to show there drivers license to be admitted, and the license is secretly xeroxed.  You look at them all.  Well, better get started.  You see one person who stands out.  You get his room number from the lady.  Room 30.  Now you have to find it.  To get started, go north.
 
 > n
 [ Holiday Inn 15th floor                               Score: 215  Moves: 41 ]
@@ -210,11 +225,14 @@ You are in the hallway. You fell the heat from the sauna to the west, and to the
 
 > n
 [ Room # 30                                            Score: 355  Moves: 46 ]
-You enter room 30...after a harrowing gun battle you conk him on the head and take him in.  You get promoted and suddenly, with the  "Jurrasic Park" theme song playing in your head, you feel proud to be an American. For special info about Exile Games, and to leave this darned game, press up.
+You enter room 30...after a harrowing gun battle you conk him on the head and take him in.  You get promoted and suddenly, with the  "Jurrasic Park" theme song playing in your head, you feel proud to be an American.
+For special info about Exile Games, and to leave this darned game, press up.
 
 > u
 [ Info                                                 Score: 355  Moves: 46 ]
-Exile Games is a group of people who like text games.  We plan to get into graphic games sometime in 1995.  We don't ask for money, we just want to know if you like it or not. Our support BBS is (510) 208-5657, the Ghostbuster Central BBS> We have accounts on CompuServe and Prodigy. Exile Games is currently made up of:
+Exile Games is a group of people who like text games.  We plan to get into graphic games sometime in 1995.  We don't ask for money, we just want to know if you like it or not.
+Our support BBS is (510) 208-5657, the Ghostbuster Central BBS> We have accounts on CompuServe and Prodigy.
+Exile Games is currently made up of:
 
 Matt Barringer, president and head programmer Nathaniel Smith, advisor Kurt Somogue, assistent programmer.
 
@@ -222,7 +240,8 @@ And all the users of the Ghostbuster Central BBS, who give me ideas!
 
 ***** You have won! *****
 
-Your score is 355 (out of 355 possible). You have visited 35 locations (out of 56 in the game)
+Your score is 355 (out of 355 possible).
+You have visited 35 locations (out of 56 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

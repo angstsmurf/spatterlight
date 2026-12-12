@@ -75,7 +75,8 @@ The living-room is cosy and comfortable, with floral wallpaper, chintz cottagey 
 
 > tell granny
 [ INSIDE COTTAGE                                         Score: 1  Moves: 11 ]
-As you walk into the living room of the cottage your grandma looks up and greets you. "Hullo Nigel! Have you come to visit us for a few days? We hoped you might come for a holiday here, and I've made up your bed in the spare bedroom." Grandpa adds that you're welcome to stay as long as you like. Your gran gives a quick rendition of "Happy Birthday To You..." She is obviously pleased by your visit; and on discovering that your cardigan has been "lost", as you phrased it, she offers to knit you a replacement cardigan, if you can bring her the necessary items.
+As you walk into the living room of the cottage your grandma looks up and greets you. "Hullo Nigel! Have you come to visit us for a few days? We hoped you might come for a holiday here, and I've made up your bed in the spare bedroom." Grandpa adds that you're welcome to stay as long as you like.
+Your gran gives a quick rendition of "Happy Birthday To You..." She is obviously pleased by your visit; and on discovering that your cardigan has been "lost", as you phrased it, she offers to knit you a replacement cardigan, if you can bring her the necessary items.
 
 > tell granny
 [ INSIDE COTTAGE                                         Score: 1  Moves: 12 ]
@@ -288,8 +289,7 @@ The woman examines the length of wood, and says it will be ideal for her woodcar
 
 > give needles
 [ CRAFT SHOP                                             Score: 8  Moves: 59 ]
-Either: (1) The person you are addressing is not here; or
-        (2) You are not using the correct form of GIVE.
+Either: (1) The person you are addressing is not here; or (2) You are not using the correct form of GIVE.
 Try using:  GIVE <something> TO <someone>.
 
 > e
@@ -569,7 +569,8 @@ The bakery is a warm, cozy place, almost empty of people at this time of day. A 
 
 > give bun to neville
 [ LOCAL BAKERY                                         Score: 26  Moves: 123 ]
-You hand the bun to Neville. His eyes widen with pleasure, and he thanks you profusely, then adds thoughtfully: "You know, that girl at the till only leaves it when she hears the word `TEABREAK'..... Handy little bit of information, eh Nigel?" With that Neville wanders off, chewing contentedly on the iced bun.
+You hand the bun to Neville. His eyes widen with pleasure, and he thanks you profusely, then adds thoughtfully: "You know, that girl at the till only leaves it when she hears the word `TEABREAK'..... Handy little bit of information, eh Nigel?"
+With that Neville wanders off, chewing contentedly on the iced bun.
 
 > e
 [ AT COUNTER                                           Score: 26  Moves: 124 ]
@@ -926,7 +927,8 @@ You find yourself at the start of a forest trail, with a narrow grass path conti
 
 > tell frenchwoman
 [ START OF FOREST TRAIL                                Score: 39  Moves: 205 ]
-"Ahhh! Perhaps you could do me ze favour, nez pas?" she enquires. "Zat gorgeous man, ze one zat works at ze Bar, here is ze note for him..." So saying, she thrusts a perfumed note into your hand, and walks off quickly through the trees.
+"Ahhh! Perhaps you could do me ze favour, nez pas?" she enquires. "Zat gorgeous man, ze one zat works at ze Bar, here is ze note for him..."
+So saying, she thrusts a perfumed note into your hand, and walks off quickly through the trees.
 
 > s
 [ LONG GANGWAY                                         Score: 39  Moves: 206 ]

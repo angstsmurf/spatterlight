@@ -73,7 +73,8 @@ This is the Main Entrance to the Castle.  It is at the center of an Entry Chambe
 
 > n
 [ Staircase (Entry Level)                                 Score: 0  Moves: 8 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -82,7 +83,8 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                               Score: 0  Moves: 9 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > e
 [ Courtyard                                              Score: 0  Moves: 10 ]
@@ -415,11 +417,13 @@ You are in the Castle's courtyard.  There is a small door to the south.
 
 > w
 [ Courtyard                                             Score: 60  Moves: 79 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > s
 [ Staircase (Entry Level)                               Score: 60  Moves: 80 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -494,11 +498,13 @@ This is the Main Entrance to the Castle.  It is at the center of an Entry Chambe
 You drop the necklace.
 
 > score
-Your score is 65 (out of 1000 possible). You have visited 23 locations (out of 117 in the game)
+Your score is 65 (out of 1000 possible).
+You have visited 23 locations (out of 117 in the game)
 
 > n
 [ Staircase (Entry Level)                               Score: 65  Moves: 92 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -507,7 +513,8 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                             Score: 65  Moves: 93 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > e
 [ Courtyard                                             Score: 65  Moves: 94 ]
@@ -596,7 +603,8 @@ You pick up the money pouch.
 
 > n
 [ Staircase (Entry Level)                              Score: 65  Moves: 110 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -613,7 +621,8 @@ You sense that there is someone behind you.  You spin around, only to see a gorg
 
 > d
 [ Staircase (Entry Level)                              Score: 60  Moves: 113 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -642,7 +651,8 @@ You pick up the various coins.
 
 > n
 [ Staircase (Entry Level)                              Score: 60  Moves: 117 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -682,7 +692,8 @@ You pick up the treasure chest.
 
 > n
 [ Staircase (Entry Level)                              Score: 55  Moves: 124 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -761,7 +772,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > d
 [ Staircase (Entry Level)                             Score: 105  Moves: 139 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -948,7 +960,8 @@ This is the Main Entrance to the Castle.  It is at the center of an Entry Chambe
 You drop the ring.
 
 > score
-Your score is 135 (out of 1000 possible). You have visited 28 locations (out of 117 in the game)
+Your score is 135 (out of 1000 possible).
+You have visited 28 locations (out of 117 in the game)
 
 > get rod
 [ Main Entrance                                       Score: 135  Moves: 171 ]
@@ -986,7 +999,8 @@ You're wearing:
 
 > n
 [ Staircase (Entry Level)                             Score: 135  Moves: 177 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -995,7 +1009,8 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                           Score: 135  Moves: 178 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > ne
 [ Courtyard                                           Score: 135  Moves: 179 ]
@@ -1040,11 +1055,13 @@ You are in the Castle's courtyard.  There is an open gateway to the south.
 
 > e
 [ Courtyard                                           Score: 135  Moves: 187 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > s
 [ Staircase (Entry Level)                             Score: 135  Moves: 188 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -1156,7 +1173,9 @@ This is the King's study.  There is a comfortable chair here, but all the books 
 
 > wave scepter
 [ King's Treasure Room                                Score: 280  Moves: 211 ]
-Suddenly you see a misty, skeletal face not two feet in front of you. "Insolent mortal," Death intones, "know ye that there has been a mortal even more contemptible than yourself -- the King who by magic commanded me to guard his royal treasures.  But, although through no design of your own, your actions have freed me from the spell.  And the King, who is now with me, has no further need of his treasure."  You see what looks like a smile creep onto the skeletal mouth.  "So it is only fair that I tell you that the King's treasure room is nearby and can be entered with the King's magic.  His Majesty would NOT have wanted you to know that!  Har!  Har!" The ghostly image fades into nothingness. As you wave the scepter, the north wall opens.  As you walk through, the door swings shut behind you.
+Suddenly you see a misty, skeletal face not two feet in front of you. "Insolent mortal," Death intones, "know ye that there has been a mortal even more contemptible than yourself -- the King who by magic commanded me to guard his royal treasures.  But, although through no design of your own, your actions have freed me from the spell.  And the King, who is now with me, has no further need of his treasure."  You see what looks like a smile creep onto the skeletal mouth.  "So it is only fair that I tell you that the King's treasure room is nearby and can be entered with the King's magic.  His Majesty would NOT have wanted you to know that!  Har!  Har!"
+The ghostly image fades into nothingness.
+As you wave the scepter, the north wall opens.  As you walk through, the door swings shut behind you.
 
 This is the King's Treasure Room!  You rejoice at discovering it, but your blood runs cold when you realize that there are no exits from this room.
    There is a shiny silver platter here!
@@ -1350,7 +1369,8 @@ You are in a north-south hallway in the royal chambers.
 
 > attack centaur with wand
 [ Dark Hallway                                        Score: 380  Moves: 250 ]
-Before you can do anything, the flying carpet zooms off the floor (with you on it) and takes you for a wild ride!  You zoom up, down, and in various other directions through different rooms of the Castle.  You have no idea where you are going, or have been, because you are hanging on for dear life! Finally the carpet deposits you on the ground and zooms away.
+Before you can do anything, the flying carpet zooms off the floor (with you on it) and takes you for a wild ride!  You zoom up, down, and in various other directions through different rooms of the Castle.  You have no idea where you are going, or have been, because you are hanging on for dear life!
+Finally the carpet deposits you on the ground and zooms away.
 
 You are in a dark hallway running to the north and south.  You see a light at the north end.
    Although you cannot see it, you can sense the presence of a Poltergeist here!
@@ -1692,7 +1712,8 @@ As you puzzle over the scene for a while, you remember your reading of Arthurian
 
 > w
 [ Staircase (Tower Level)                             Score: 355  Moves: 319 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > s
 [ Base of Main Tower                                  Score: 355  Moves: 320 ]
@@ -1735,7 +1756,8 @@ This is the base of the Main Tower, where a circular staircase extends upward ou
 
 > n
 [ Staircase (Tower Level)                             Score: 395  Moves: 329 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > w
 [ Northwest Rotunda                                   Score: 395  Moves: 330 ]
@@ -1761,7 +1783,8 @@ As you hold the silver platter up in front of your face, the basilisk, in puzzle
 [ Tower of Merlin                                     Score: 405  Moves: 334 ]
 This is the Tower of Merlin.  Out of the window you see a breathtaking panoramic view of the countryside.
 
-The inside, however, is much more interesting.  The walls of the tower are covered with frescoes and mystic inscriptions, including this one: "Praying to Satan with an Amulet will Change its Properties, but do not Pray to Satan with Holy Relics."
+The inside, however, is much more interesting.  The walls of the tower are covered with frescoes and mystic inscriptions, including this one:
+"Praying to Satan with an Amulet will Change its Properties, but do not Pray to Satan with Holy Relics."
    There is a huge amethyst here!
 
 > get amethyst
@@ -1785,7 +1808,8 @@ On the roof of the rotunda, there is a very strange scene painted.  You see what
 
 > e
 [ Staircase (Tower Level)                             Score: 405  Moves: 339 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > e
 [ Northeast Rotunda                                   Score: 405  Moves: 340 ]
@@ -1893,7 +1917,8 @@ You pick up the royal robe.
 
 > w
 [ Staircase (Tower Level)                             Score: 400  Moves: 359 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > d
 [ Staircase (Level III)                               Score: 550  Moves: 360 ]
@@ -1924,15 +1949,7 @@ You turn the wheel, but nothing happens.
 
 > nw
 [ Zodiac Room                                         Score: 400  Moves: 365 ]
-This is the Zodiac Room.  The exits from this room lead south and southeast.
-There is a circular painting on the floor showing the twelve regions of heaven
--- no, excuse me!  It shows a division of twelve regions of Hell!  At the
-center of the painting is a smaller, inner circle.  It has a picture of Satan
-with an inverted pentagram drawn over it, with five little depressions in the
-floor at the points of the pentagram.  The outer ring is divided into twelve
-regions, each containing a picture of a deity against a starry background,
-with the name of the deity written under it.  Starting from the top and
-reading clockwise, the deities' names are:
+This is the Zodiac Room.  The exits from this room lead south and southeast. There is a circular painting on the floor showing the twelve regions of heaven -- no, excuse me!  It shows a division of twelve regions of Hell!  At the center of the painting is a smaller, inner circle.  It has a picture of Satan with an inverted pentagram drawn over it, with five little depressions in the floor at the points of the pentagram.  The outer ring is divided into twelve regions, each containing a picture of a deity against a starry background, with the name of the deity written under it.  Starting from the top and reading clockwise, the deities' names are:
   Moloch, Beelzebub, Mammon;
   Belial, Orus, Isis;
   Osiris, Rimmon, Dagon;
@@ -1949,15 +1966,7 @@ You pick up the wooden crossbow.
 
 > look
 [ Zodiac Room                                         Score: 400  Moves: 368 ]
-This is the Zodiac Room.  The exits from this room lead south and southeast.
-There is a circular painting on the floor showing the twelve regions of heaven
--- no, excuse me!  It shows a division of twelve regions of Hell!  At the
-center of the painting is a smaller, inner circle.  It has a picture of Satan
-with an inverted pentagram drawn over it, with five little depressions in the
-floor at the points of the pentagram.  The outer ring is divided into twelve
-regions, each containing a picture of a deity against a starry background,
-with the name of the deity written under it.  Starting from the top and
-reading clockwise, the deities' names are:
+This is the Zodiac Room.  The exits from this room lead south and southeast. There is a circular painting on the floor showing the twelve regions of heaven -- no, excuse me!  It shows a division of twelve regions of Hell!  At the center of the painting is a smaller, inner circle.  It has a picture of Satan with an inverted pentagram drawn over it, with five little depressions in the floor at the points of the pentagram.  The outer ring is divided into twelve regions, each containing a picture of a deity against a starry background, with the name of the deity written under it.  Starting from the top and reading clockwise, the deities' names are:
   Moloch, Beelzebub, Mammon;
   Belial, Orus, Isis;
   Osiris, Rimmon, Dagon;
@@ -2121,7 +2130,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > d
 [ Staircase (Entry Level)                             Score: 595  Moves: 398 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2132,7 +2142,8 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                           Score: 595  Moves: 399 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
    There is a blonde nymph here wearing a white robe.
 
 > n
@@ -2162,7 +2173,8 @@ You are on the other side of the moat from the Castle.  There is a vast countrys
 
 > fill grail
 [ Across the Moat                                     Score: 605  Moves: 404 ]
-O.K., the Holy Grail is now filled with water. (By the way, are you sure you know what you're doing?)
+O.K., the Holy Grail is now filled with water.
+(By the way, are you sure you know what you're doing?)
 
 > cross bridge
 [ Courtyard                                           Score: 605  Moves: 405 ]
@@ -2192,12 +2204,14 @@ You are in the Castle's courtyard.
 
 > s
 [ Courtyard                                           Score: 605  Moves: 409 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
    The Black Death is here, sickle in hand!
 
 > s
 [ Staircase (Entry Level)                             Score: 605  Moves: 410 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2230,7 +2244,8 @@ You drop the necklace.
 
 > n
 [ Staircase (Entry Level)                             Score: 605  Moves: 414 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2251,7 +2266,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There are d
 
 > u
 [ Staircase (Tower Level)                             Score: 605  Moves: 417 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
    The Black Death is here, sickle in hand!
 
 > s
@@ -2420,11 +2436,13 @@ You are in the Castle's courtyard.  There is an open gateway to the south.
 
 > e
 [ Courtyard                                           Score: 725  Moves: 450 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > s
 [ Staircase (Entry Level)                             Score: 725  Moves: 451 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2482,7 +2500,8 @@ You pick up the white pistol.
 
 > n
 [ Staircase (Entry Level)                             Score: 725  Moves: 462 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2499,7 +2518,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There are d
 
 > u
 [ Staircase (Tower Level)                             Score: 725  Moves: 465 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > s
 [ Base of Main Tower                                  Score: 725  Moves: 466 ]
@@ -2565,7 +2585,8 @@ This is the base of the Main Tower, where a circular staircase extends upward ou
 
 > n
 [ Staircase (Tower Level)                             Score: 725  Moves: 479 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > w
 [ Northwest Rotunda                                   Score: 725  Moves: 480 ]
@@ -2712,7 +2733,8 @@ This is the base of the Main Tower, where a circular staircase extends upward ou
 
 > n
 [ Staircase (Tower Level)                             Score: 775  Moves: 507 ]
-A huge spiral staircase ends here, and seems to descend endlessly. There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
+A huge spiral staircase ends here, and seems to descend endlessly.
+There is a hallway to the north, there are rotundas to the east and west, and there is another room to the south.
 
 > d
 [ Staircase (Level III)                               Score: 775  Moves: 508 ]
@@ -2751,7 +2773,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > d
 [ Staircase (Entry Level)                             Score: 790  Moves: 516 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -2799,11 +2822,13 @@ You drop the mural.
 You drop the links.
 
 > score
-Your score is 790 (out of 1000 possible). You have visited 85 locations (out of 117 in the game)
+Your score is 790 (out of 1000 possible).
+You have visited 85 locations (out of 117 in the game)
 
 > n
 [ Staircase (Entry Level)                             Score: 790  Moves: 523 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -3112,7 +3137,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > d
 [ Staircase (Entry Level)                             Score: 880  Moves: 588 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -3165,11 +3191,13 @@ You drop the vase.
 You drop the egg.
 
 > score
-Your score is 880 (out of 1000 possible). You have visited 99 locations (out of 117 in the game)
+Your score is 880 (out of 1000 possible).
+You have visited 99 locations (out of 117 in the game)
 
 > n
 [ Staircase (Entry Level)                             Score: 880  Moves: 595 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -3178,7 +3206,8 @@ A huge spiral staircase has its foot here, and seems to ascend endlessly. There 
 
 > n
 [ Courtyard                                           Score: 880  Moves: 596 ]
-You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south. If you need help, type HELP for further information.
+You are in the Castle's courtyard.  It is an immense amount of empty space. There is a huge gateway to the south.
+If you need help, type HELP for further information.
 
 > n
 [ Courtyard                                           Score: 880  Moves: 597 ]
@@ -3195,7 +3224,8 @@ With that, she jumps on her broom, soars up into the sky, spins around, swoops b
 
 > kiss witch
 [ Royal Bedchamber                                    Score: 900  Moves: 599 ]
-As you reach toward the witch, she smiles knowingly and waves her wand. Before you can blink an eye, you realize that you are in the Royal Bedchamber, and the witch isn't there any more but a beautiful, voluptuous redhead stands before you!
+As you reach toward the witch, she smiles knowingly and waves her wand.
+Before you can blink an eye, you realize that you are in the Royal Bedchamber, and the witch isn't there any more but a beautiful, voluptuous redhead stands before you!
 
 "I'm Bella," she says.  "Surprised?  Don't be.  This is what I really look like.  But when you look like I do you have vampires and goblins and zombies bothering you all the time.  Life is lots easier when you look like, uh, a real witch."  You can do nothing but nod your head in agreement.
 
@@ -3252,7 +3282,8 @@ A huge spiral staircase here seems to ascend and descend endlessly.  There is a 
 
 > d
 [ Staircase (Entry Level)                             Score: 900  Moves: 608 ]
-A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south.
+A sign plastered to the wall says:
 
            WARNING
      Monsters Upstairs!!
@@ -3293,7 +3324,8 @@ This is the Main Entrance to the Castle.  It is at the center of an Entry Chambe
    There is a witch here, carrying her broom and her magic wand.
 
 > score
-Your score is 900 (out of 1000 possible). You have visited 99 locations (out of 117 in the game)
+Your score is 900 (out of 1000 possible).
+You have visited 99 locations (out of 117 in the game)
 
 > drop rod
 [ Main Entrance                                       Score: 900  Moves: 610 ]
@@ -3405,11 +3437,13 @@ And, of course, there are the girls.  You see the Zombie, Hecate, the Banshee, a
 As the picnickers notice your presence, they all wave and cheer!  "Nice going, Your Majesty," you hear a voice say.  You turn around to see Bella, the gorgeous redheaded witch, standing near the entrance to the Gazebo.  "But there is one more spell you have to cast, Your Majesty.  Don't you remember? It's December 24th, you know."
 
 > salohcin
-Almost without warning, the royal crown jumps out of your possession and onto the ground!  All the crown jewels got knocked loose, to your utter dismay! But wait -- you see the jewels move, first a little, then a bit more.  You see that they are now sprouting legs -- four of them -- and antlers!  Each of the crown jewels has become a reindeer!
+Almost without warning, the royal crown jumps out of your possession and onto the ground!  All the crown jewels got knocked loose, to your utter dismay!
+But wait -- you see the jewels move, first a little, then a bit more.  You see that they are now sprouting legs -- four of them -- and antlers!  Each of the crown jewels has become a reindeer!
 
 While you were busy watching the jewels, you had not noticed that the Gazebo around you has shrunk and collapsed into a sleigh!  And you now have a long white beard where there was none before!
 
-As you stare in utter disbelief, you see that one by one, the treasures you had taken from the castle change into toys and other gifts wrapped in brightly colored paper and ribbon.  They all float into your sleigh. You look in front of you, and you see your reindeer being hitched up to the reins -- by Bella, the gorgeous redheaded witch, and Chanel, the beautiful thief!  Before you can say anything, both of them have jumped into the sleigh on either side of you!
+As you stare in utter disbelief, you see that one by one, the treasures you had taken from the castle change into toys and other gifts wrapped in brightly colored paper and ribbon.  They all float into your sleigh.
+You look in front of you, and you see your reindeer being hitched up to the reins -- by Bella, the gorgeous redheaded witch, and Chanel, the beautiful thief!  Before you can say anything, both of them have jumped into the sleigh on either side of you!
 
 "We're done," Chanel says.  "Let's go for a ride!"  But as you pull on the reins, another, smaller deer with a white spot on its forehead bounds up to the sleigh.  "Ariel!" you call.  "Are you going to lead the reindeer?"
 
@@ -3433,7 +3467,8 @@ You shake your head in disbelief.  "A merry Christmas to all," you say, "and to 
 
 ***** You have won! *****
 
-Your score is 1000 (out of 1000 possible). You have visited 102 locations (out of 117 in the game)
+Your score is 1000 (out of 1000 possible).
+You have visited 102 locations (out of 117 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -50,11 +50,14 @@ The Mysterious Stranger handed you an ancient book just prior to your departure 
 [Press any key...]
 
 [ THE SOUTHERN PASTURES                                   Score: 0  Moves: 0 ]
-The Southern Pastures stretch leisurely out before you in all directions. The area is filled with lush vegetation, sweet aromas and the sounds of birdcall. As your gaze turns southwards you can just make out the distant barrier of the Great Rift while to the east the dark Fearls Wood obscures your view. A single eaglet wings overhead, its cry being carried away by the freshening breeze that has risen in the west, far over the ancient hills of Arrnagor where it is rumoured that the ancient kings still live. A pathway wends south and east.
+The Southern Pastures stretch leisurely out before you in all directions. The area is filled with lush vegetation, sweet aromas and the sounds of birdcall. As your gaze turns southwards you can just make out the distant barrier of the Great Rift while to the east the dark Fearls Wood obscures your view.
+A single eaglet wings overhead, its cry being carried away by the freshening breeze that has risen in the west, far over the ancient hills of Arrnagor where it is rumoured that the ancient kings still live.
+A pathway wends south and east.
 
 > s
 [ BY THE BABBLING BROOK                                   Score: 0  Moves: 1 ]
-A cool southerly breeze billows up from the Mountains of Jura, carrying sweet aromas from the pasturelands to the north of the Rift. A babbling brook meanders lazily across your path only to disappear westwards over the rolling hills. The sound of the water lapping across the bed of the brook is almost hypnotic in its intensity and you gaze in wonder at the ripples that disturb it otherwise tranquil surface. Pathways turn north, south and east from here.
+A cool southerly breeze billows up from the Mountains of Jura, carrying sweet aromas from the pasturelands to the north of the Rift. A babbling brook meanders lazily across your path only to disappear westwards over the rolling hills. The sound of the water lapping across the bed of the brook is almost hypnotic in its intensity and you gaze in wonder at the ripples that disturb it otherwise tranquil surface.
+Pathways turn north, south and east from here.
 
 > examine brook
 [ BY THE BABBLING BROOK                                   Score: 2  Moves: 2 ]
@@ -66,7 +69,8 @@ You pick up the gold coin.
 
 > e
 [ BY THE HEDGEROW                                         Score: 2  Moves: 4 ]
-A tall rambling hedgerow blocks the way east to where the dark Fearls Wood towers broodingly upon the horizon. A well-worn, winding path runs southwards through the green pastureland toward the Rift. Some signs of scuffling are evident in the dusty ground but you deduce that these marks are some few days old. Other paths wend north and west.
+A tall rambling hedgerow blocks the way east to where the dark Fearls Wood towers broodingly upon the horizon. A well-worn, winding path runs southwards through the green pastureland toward the Rift. Some signs of scuffling are evident in the dusty ground but you deduce that these marks are some few days old.
+Other paths wend north and west.
 
 > examine hedgerow
 [ BY THE HEDGEROW                                         Score: 4  Moves: 5 ]
@@ -82,7 +86,8 @@ The tall hedgerow breaks off here revealing a pathway that turns east into the b
 
 > e
 [ WITHIN FEARLS WOOD                                      Score: 4  Moves: 8 ]
-You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete.
+A path wends west from here.
 
 > n
 [ A CLEARING IN THE WOOD                                  Score: 4  Moves: 9 ]
@@ -102,7 +107,8 @@ You pick up the golden arrow.
 
 > s
 [ WITHIN FEARLS WOOD                                     Score: 6  Moves: 13 ]
-You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete.
+A path wends west from here.
 
 > w
 [ THE PATHWAY TO FEARLS WOOD                             Score: 6  Moves: 14 ]
@@ -110,15 +116,18 @@ The tall hedgerow breaks off here revealing a pathway that turns east into the b
 
 > w
 [ THE SOUTHERN PASTURES                                  Score: 6  Moves: 15 ]
-The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead.
+Pathways lead in most directions.
 
 > w
 [ IN THE LOST FOREST                                     Score: 6  Moves: 16 ]
-This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind.
+Ways lead north and east from here.
 
 > n
 [ ALONG THE DUSTY ROAD                                   Score: 6  Moves: 17 ]
-You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen. The dusty road meanders north to south from here.
+You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen.
+The dusty road meanders north to south from here.
 
 > examine cutting
 [ ALONG THE DUSTY ROAD                                   Score: 8  Moves: 18 ]
@@ -143,7 +152,8 @@ You put on the shirt.
 
 > w
 [ WITHIN THE SMITHY                                     Score: 10  Moves: 23 ]
-Within the blacksmith's forge you find that the heat is quite intense. It is emanating from the blazing fire, its flames licking higher and higher. It is rather dark and brooding within the otherwise empty forge. A smell of burning is in the air and you are careful not to draw too much of the cloying smoke into your lungs. The exit from the forge lies to the east.
+Within the blacksmith's forge you find that the heat is quite intense. It is emanating from the blazing fire, its flames licking higher and higher. It is rather dark and brooding within the otherwise empty forge. A smell of burning is in the air and you are careful not to draw too much of the cloying smoke into your lungs.
+The exit from the forge lies to the east.
    The mallet lies before you.
 
 > examine fire
@@ -200,15 +210,18 @@ Standing within the courtyard of the tiny hamlet of Ingle Foot, not much of inte
 
 > s
 [ ALONG THE DUSTY ROAD                                  Score: 21  Moves: 37 ]
-You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen. The dusty road meanders north to south from here.
+You are travelling along the dusty road from the Lost Forest to the tiny hamlet of Ingle Foot where strange things are said to happen of an evening. Better not tarry too long in this unusual place. Off to one side of the road a small cutting can just be seen.
+The dusty road meanders north to south from here.
 
 > s
 [ IN THE LOST FOREST                                    Score: 21  Moves: 38 ]
-This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind.
+Ways lead north and east from here.
 
 > e
 [ THE SOUTHERN PASTURES                                 Score: 21  Moves: 39 ]
-The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead.
+Pathways lead in most directions.
 
 > e
 [ THE PATHWAY TO FEARLS WOOD                            Score: 21  Moves: 40 ]
@@ -216,7 +229,8 @@ The tall hedgerow breaks off here revealing a pathway that turns east into the b
 
 > e
 [ WITHIN FEARLS WOOD                                    Score: 21  Moves: 41 ]
-You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete.
+A path wends west from here.
 
 > n
 [ A CLEARING IN THE WOOD                                Score: 21  Moves: 42 ]
@@ -237,7 +251,8 @@ Here where the path turns east and south, a small silver tree seems to stand lik
 
 > s
 [ WITHIN FEARLS WOOD                                    Score: 23  Moves: 46 ]
-You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete. A path wends west from here.
+You stand within the cool shade of mighty oaks. Fearls Wood is fairly thin here but as the path turns northward, the darkness and silence warn of potential danger ahead. Somewhat lacking in the dark wood is the sound of birdcall; the silence is overwhelming and complete.
+A path wends west from here.
 
 > w
 [ THE PATHWAY TO FEARLS WOOD                            Score: 23  Moves: 47 ]
@@ -245,7 +260,8 @@ The tall hedgerow breaks off here revealing a pathway that turns east into the b
 
 > w
 [ THE SOUTHERN PASTURES                                 Score: 23  Moves: 48 ]
-The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead.
+Pathways lead in most directions.
 
 > s
 [ ON THE MELEKI TRAIL                                   Score: 23  Moves: 49 ]
@@ -270,11 +286,13 @@ The Meleki Trail runs from the east toward the Basin Hills in the west. This wid
 
 > n
 [ THE SOUTHERN PASTURES                                 Score: 25  Moves: 54 ]
-The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead.
+Pathways lead in most directions.
 
 > w
 [ IN THE LOST FOREST                                    Score: 25  Moves: 55 ]
-This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind. Ways lead north and east from here.
+This forest was once a mighty wood, guarded by Maelloc the Mystic. But that was long ago... The forest has been destroyed and all that remains is a solitary tree stump of what once was majesty. There is a deep sadness here that weighs heavily upon you, a sadness which creeps and sighs in the echoing of the wind.
+Ways lead north and east from here.
 
 > cut stump
 [ IN THE LOST FOREST                                    Score: 27  Moves: 56 ]
@@ -302,7 +320,8 @@ You pick up the demon powder.
 
 > e
 [ THE SOUTHERN PASTURES                                 Score: 34  Moves: 62 ]
-The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead. Pathways lead in most directions.
+The Southern Pastures seem to come to an abrupt halt here as just to the south a broad east to west roadway harshly cuts across the greenery. Beyond this roadway can be seen the Great Rift, a towering escarpment that rises sheer and daunting ahead.
+Pathways lead in most directions.
 
 > s
 [ ON THE MELEKI TRAIL                                   Score: 34  Moves: 63 ]
@@ -324,7 +343,8 @@ The Hollows is an eerie and silent place and nothing grows in the damp earth. It
 
 > throw powder
 [ THE HOLLOWS                                           Score: 39  Moves: 67 ]
-Corgalis viciously attacks but you manage to withstand his onslaught. As you throw the demon powder at Corgalis, he screams in agony. His flesh then burns away to nothing more than a pile of grey, smouldering ash.
+Corgalis viciously attacks but you manage to withstand his onslaught.
+As you throw the demon powder at Corgalis, he screams in agony. His flesh then burns away to nothing more than a pile of grey, smouldering ash.
 
 > examine ashes
 [ THE HOLLOWS                                           Score: 41  Moves: 68 ]
@@ -377,7 +397,8 @@ The pathway comes to an abrupt end here at the foot of the towering Jura Range. 
 
 > w
 [ A HIGH PASS IN THE JURA                               Score: 46  Moves: 79 ]
-You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy. Paths turn east and west from here.
+You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy.
+Paths turn east and west from here.
 
 > w
 [ UPON THE CAUSEWAY                                     Score: 46  Moves: 80 ]
@@ -393,7 +414,8 @@ You pick up the tiny earplugs.
 
 > e
 [ A HIGH PASS IN THE JURA                               Score: 47  Moves: 83 ]
-You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy. Paths turn east and west from here.
+You are now travelling through a high pass in the middle of the mighty Jura mountains that lead eventually down onto the Causeway, a narrow rim of the Jura that stretches before you. A flight of birds is circling high overhead as though caught up in some private dance of joy.
+Paths turn east and west from here.
 
 > e
 [ AT THE FOOT OF THE JURA                               Score: 47  Moves: 84 ]
@@ -405,7 +427,8 @@ Boldly you scale the towering mountains but it would be unwise to attempt to cli
 [Press any key...]
 
 [ ATOP THE JURA RANGE                                   Score: 47  Moves: 85 ]
-You stand high atop the Jura Range looking out over the vast silent lands to the south. Gazing about, you see little of interest other than a small dark cave entrance off to one side. The air up here is much thinner and there is a crisp feel to it as it caresses your face. A solitary pathway leads east.
+You stand high atop the Jura Range looking out over the vast silent lands to the south. Gazing about, you see little of interest other than a small dark cave entrance off to one side. The air up here is much thinner and there is a crisp feel to it as it caresses your face.
+A solitary pathway leads east.
 
 > e
 [ IN THE CAVE                                           Score: 47  Moves: 86 ]
@@ -527,8 +550,7 @@ But all the time, watching from a dark corner, something stirs.............
 
 Something not yet ripe..... not yet mature...... not yet fully formed.......
 
-And as you turn to go, a whisper fails to reach your ears and is carried
-away upon a fetid breeze........
+And as you turn to go, a whisper fails to reach your ears and is carried away upon a fetid breeze........
 
 ....... The whisper cries...........
 
@@ -541,6 +563,7 @@ away upon a fetid breeze........
 [ THE UNBORN ONE                                      Score: 100  Moves: 109 ]
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 29 locations (out of 52 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 29 locations (out of 52 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

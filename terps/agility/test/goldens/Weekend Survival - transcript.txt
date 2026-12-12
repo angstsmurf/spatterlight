@@ -42,10 +42,7 @@ Type number (1) when it says WHAT NOW?  Then press ENTER.
 
 > 1
 [ Take paper                                              Score: 0  Moves: 1 ]
-Joe assigns you your topic.  The paper says: "GIVE A DESCRIPTION
-OF THE CULTURAL LIFE OF NEWARK.  PRETEND YOU ARE A TRAVEL AGENT
-AND YOU ARE TRYING TO GET PEOPLE TO TAKE A WEEKEND VACATION IN
-NEWARK."
+Joe assigns you your topic.  The paper says: "GIVE A DESCRIPTION OF THE CULTURAL LIFE OF NEWARK.  PRETEND YOU ARE A TRAVEL AGENT AND YOU ARE TRYING TO GET PEOPLE TO TAKE A WEEKEND VACATION IN NEWARK."
 
 You suddenly feel a little nervous.  You are not confident about giving a speech in front of people.
 
@@ -59,7 +56,9 @@ The class is now over.  You have 20 minutes before your writing class begins.  W
 [ Roy Rogers                                              Score: 0  Moves: 2 ]
 You are entering Roy Rogers Restaurant.  Fortunately there is no line and you get a cheeseburger in less than a minute.  While you are standing at the Fixin's Bar, you hear some Japanese friends call your name.  They want you to sit and talk with them.  At another table you see two attractive ELI girls  --  Margarita from Panama and Carolina from Italy.
 
-(1)  Join your Japanese friends in the corner. (2)  Sit down next to Margarita and Carolina. (3)  Take your cheeseburger and go back to the church alone.
+     (1)  Join your Japanese friends in the corner.
+     (2)  Sit down next to Margarita and Carolina.
+     (3)  Take your cheeseburger and go back to the church alone.
 
 > 3
 [ Church entrance                                         Score: 0  Moves: 3 ]
@@ -101,8 +100,7 @@ Now you are standing outside Rodney, at the steps leading down to the entrance. 
 [ No time for the letter                                  Score: 0  Moves: 8 ]
 That wasn't very nice of you.  Are you so busy that you can't help your friends?  But okay, if that's your decision.
 
-You walk in the door and sit on the sofa.  In five minutes your
-lesson with Linda Bigler begins.
+You walk in the door and sit on the sofa.  In five minutes your lesson with Linda Bigler begins.
      (1)  Continue on to your tutoring lesson
 
 > 1
@@ -147,7 +145,8 @@ Now the film is over.  You have nothing special to do, no specific plans for ton
 [ Apartment                                              Score: 0  Moves: 14 ]
 You are back in your apartment now.  That was a great movie.  You tell your roommates about it.  Dave is American.  Zardok is from Lithuania.  Dave said he saw the movie at the Christiana Mall last month.
 
-You don't know what to do tonight.  You tell Dave that you're thinking of going to the party at the Unitarian Fellowship and ask him if he would like to go along.  Dave gives you a funny look. He says he would rather sit by the window and watch the grass grow outside.
+You don't know what to do tonight.  You tell Dave that you're thinking of going to the party at the Unitarian Fellowship and ask him if he would like to go along.  Dave gives you a funny look.
+He says he would rather sit by the window and watch the grass grow outside.
 
      (1)  Go to the Unitarian Fellowship party on Orchard Road.
      (2)  Stay home the rest of the night.
@@ -323,7 +322,8 @@ You are in Joe's speaking class.  It's time for the speeches to begin.  Everyone
 
 > 1
 [ Give speech                                            Score: 0  Moves: 37 ]
-You proudly stand up to speak.  You are confident because you practiced it over the weekend.  You start with these words: "Ladies and Gentlemen, I would like to tell you about the fine city of Newark .  .  . "
+You proudly stand up to speak.  You are confident because you practiced it over the weekend.  You start with these words:
+"Ladies and Gentlemen, I would like to tell you about the fine city of Newark .  .  . "
 
 Joe's class starts cheering.  When you are finished, Joe tells you this was the best 5 minute speech he has ever heard from a Level II student.  CONGRATULATIONS!!
 

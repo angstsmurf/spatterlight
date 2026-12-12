@@ -26,21 +26,9 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
 
-The sound of running footsteps outside thunders in your poor aching
-head. As you open your eyes, you instantly regret it. This is NOT the
-best way to start your first day at TOHO ACADEMY!
-    You arrived yesterday, a week before the new term is due to start.
-Only a few people are here yet; it's the last days of their holidays
-and they're making the most of it. Dimly you remember being introduced
-to about a dozen other students - it all seems very hazy (possibly you
-shouldn't mix saki and absinthe on an empty stomach.) But you do
-remember being invited back by a friendly vixen - it seems most of the
-rooms aren't ready yet.
-    As you struggle to your feet and try to focus, you also remember
-hearing some sort of sirens a while ago. But there is nothing
-happening right now - and nobody around to ask. As you turn on the
-light switch, nothing happens. The power is off; luckily it's already
-getting light outside.
+The sound of running footsteps outside thunders in your poor aching head. As you open your eyes, you instantly regret it. This is NOT the best way to start your first day at TOHO ACADEMY!
+    You arrived yesterday, a week before the new term is due to start. Only a few people are here yet; it's the last days of their holidays and they're making the most of it. Dimly you remember being introduced to about a dozen other students - it all seems very hazy (possibly you shouldn't mix saki and absinthe on an empty stomach.) But you do remember being invited back by a friendly vixen - it seems most of the rooms aren't ready yet.
+    As you struggle to your feet and try to focus, you also remember hearing some sort of sirens a while ago. But there is nothing happening right now - and nobody around to ask. As you turn on the light switch, nothing happens. The power is off; luckily it's already getting light outside.
 
 [Press any key...]
 
@@ -208,8 +196,7 @@ You are at the end of a tiled corridor with some steps leading downwards. To the
 [ Horst & Mangana's room.                               Score: 16    2:53 pm ]
 
 Horst & Mangana's room.
-This is a neatly kept room with a double-sized mattress rolled up
-against one wall. The windows are shuttered.
+This is a neatly kept room with a double-sized mattress rolled up against one wall. The windows are shuttered.
   A large green military-style rucksack is hanging from a hook.
    A small portable radio
    A trendy "programmable" shirt ( behind the door )
@@ -221,7 +208,8 @@ You try to pick up the Rucksack, but your paws are already too full ! Maybe you 
 
 > wear rucksack
 [ Horst & Mangana's room.                               Score: 16    2:54 pm ]
-The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+The shirt suddenly changes colour. Now it says:
+''Mercenaries Never Die - they just go to Hell and Regroup !''
 
 You are now wearing the large rucksack.
 
@@ -283,7 +271,8 @@ You are at the end of a tiled corridor with some steps leading downwards. To the
 [ Middle upper corridor                                 Score: 36    3:06 pm ]
 
 Middle upper corridor
-You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!" A red fire Extinguisher is on a hook by Kazuko's doorway.
+You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!"
+A red fire Extinguisher is on a hook by Kazuko's doorway.
 
   Illustrations:   inactive databook  credit card  first-aid kit
 
@@ -440,7 +429,8 @@ This is the (small) office of the Japanese Self-Defence Force on the island. You
 > show pass to officer
 Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
 
-The officer looks very pleased to see you. 'You'd better take some weapons - it's dangerous out there !' He says, and pushes a button. A door slides open to the South.
+The officer looks very pleased to see you.
+'You'd better take some weapons - it's dangerous out there !' He says, and pushes a button. A door slides open to the South.
 
 > s
 [ The JSDF armoury                                      Score: 76   12:23 am ]
@@ -464,7 +454,8 @@ You are now carrying the titanium helmet.
 
 > wear helmet
 [ The JSDF armoury                                      Score: 76   12:26 am ]
-The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
+The shirt suddenly changes colour. Now it says:
+''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
 
 You are now wearing the titanium helmet.
 
@@ -498,7 +489,8 @@ The world's cheapest supermarket chain ! This is a "Gulag Extramart", well known
   Illustrations:   inactive databook  credit card  auto pistol  first-aid kit
 
 > buy bread
-Using your credit card, you buy the Bread. A loaf of solid black ryebread, that may or may not have been on the shelf since last term. It's sort of hard to tell.
+Using your credit card, you buy the Bread.
+A loaf of solid black ryebread, that may or may not have been on the shelf since last term. It's sort of hard to tell.
 
 > eat bread
 [ Russian supermarket                                   Score: 76   12:33 am ]
@@ -574,11 +566,8 @@ Splash ! You tumble into seawater just deep enough to break your fall, and nothi
 
 > ask frogbeast about servitor
 [ (Not very) Dry Dock                                   Score: 96   12:18 am ]
-The frogbeast is pleased to talk to someone - it came up to help its
-friends at the Academy, and you're the first person it's seen !
-   'I've brought you this to help.' It points to a strange entity
-floating in the air above it. 'Bye now ! Don't you go into the lagoon,
-you wouldn't last a minute there today.' It dives back underwater.
+The frogbeast is pleased to talk to someone - it came up to help its friends at the Academy, and you're the first person it's seen !
+   'I've brought you this to help.' It points to a strange entity floating in the air above it. 'Bye now ! Don't you go into the lagoon, you wouldn't last a minute there today.' It dives back underwater.
 
 > u
 [ Naval Engineering pens                                Score: 96   12:20 am ]
@@ -621,11 +610,7 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 [ Experimental Mathematics Dept.                       Score: 106   12:31 am ]
 
 Experimental Mathematics Dept.
-The Experimental Mathematics Department is a large building with
-displays of strange symbols on the walls, and exciting sights such as
-live Dragon Curves and delicious Mandelbrotchen cakes. Sample cases hold
-sparkling clouds of Kantor Dusts and wooden sculptures of square roots
-carved from Fegenbaum Trees.
+The Experimental Mathematics Department is a large building with displays of strange symbols on the walls, and exciting sights such as live Dragon Curves and delicious Mandelbrotchen cakes. Sample cases hold sparkling clouds of Kantor Dusts and wooden sculptures of square roots carved from Fegenbaum Trees.
    To the East is a door with the following written in several languages:
 
            << " WARNING ! WARNING ! WARNING ! WARNING !      >>
@@ -645,7 +630,8 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 You are now carrying the three-d glasses.
 
 > wear glasses
-The shirt suddenly changes colour. Now it says: ''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
+The shirt suddenly changes colour. Now it says:
+''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
 
 You are now wearing the three-d glasses.
 
@@ -671,7 +657,9 @@ Illustrations:   inactive databook  credit card  auto pistol  first-aid kit chao
 
 > get pamphlet
 [ Hospital Reception                                   Score: 127   12:37 am ]
-A friendly figure approaches. She appears to be one of the much-despised Genemeld hybrids, but wears an Academy uniform. '   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.'' You are now carrying the medical pamphlet.
+A friendly figure approaches. She appears to be one of the much-despised Genemeld hybrids, but wears an Academy uniform.
+'   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.''
+You are now carrying the medical pamphlet.
 
 > give durian to broohilda
 [ Hospital Reception                                   Score: 137   12:39 am ]
@@ -778,8 +766,7 @@ As you are hurled down the ravine by the force of water, you are swept against r
 
 Your fur eventually is dry. Ahhhh - that feels better.
 OWWWWWW ! That Hurt........
-The same thing hits Broohilda, standing at your side.... she
-collapses, but slowly gets to her feet, trying to staunch her wound.
+The same thing hits Broohilda, standing at your side.... she collapses, but slowly gets to her feet, trying to staunch her wound.
 
 River bank
 There is a low bank of shingle cast up where the river comes out of a sharply cut ravine inland. West is a beach where the river spills out into the Lagoon.
@@ -829,7 +816,8 @@ The water is cold but refreshing.
 
 > drink water
 [ River bank                                           Score: 185    1:29 am ]
-The shirt suddenly changes colour. Now it says: ''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
+The shirt suddenly changes colour. Now it says:
+''Fu Manchu, saviour of the East. Join the Si-Fan Club.''
 
 The water is cold but refreshing.
 
@@ -936,7 +924,8 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 [ Sand spit S                                          Score: 185    2:32 am ]
 
 Sand spit S
-The sand spit is bordered to the East and West by the waters of the lagoon. To the South, you see a break in the buildings, and to the North there is a disturbance of some kind. You can hear distant noises of what sounds like battle. A set of small tracks coming from the North end here - where a small tank-like robot is stuck in a patch of soft sand. One red light glows tiredly on the control panel.
+The sand spit is bordered to the East and West by the waters of the lagoon. To the South, you see a break in the buildings, and to the North there is a disturbance of some kind. You can hear distant noises of what sounds like battle.
+A set of small tracks coming from the North end here - where a small tank-like robot is stuck in a patch of soft sand. One red light glows tiredly on the control panel.
    Broohilda Marn
    A flying Chaos servitor
 
@@ -944,7 +933,9 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 
 > pull robot
 [ Sand spit S                                          Score: 205    2:32 am ]
-With a loud sucking noise, it comes out. Extremely messy. There is a green and brown robot, looking like an original WW1 tank, scaled down to a couple of metres. On its flat deck there are cargo straps. The words "G.L.R.  Mech. Tr. 117 Luft." are stencilled on its side. As you move, it follows you obediently. What robot?  There is no robot here to pull.
+With a loud sucking noise, it comes out. Extremely messy.
+There is a green and brown robot, looking like an original WW1 tank, scaled down to a couple of metres. On its flat deck there are cargo straps. The words "G.L.R.  Mech. Tr. 117 Luft." are stencilled on its side. As you move, it follows you obediently.
+What robot?  There is no robot here to pull.
 
 > s
 [ Beach behind Academy N                               Score: 205    2:33 am ]
@@ -973,13 +964,15 @@ Illustrations:   credit card  auto pistol  replica panzerfaust  working databook
 
 > get sledgehammer
 [ Stairs to main Academy                               Score: 210    2:39 am ]
-''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.' You are now carrying the huge sledgehammer.
+''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.'
+You are now carrying the huge sledgehammer.
 
 > u
 [ Crossroads                                           Score: 210    2:44 am ]
 
 Crossroads
-A major crossroad is here, with the main N-S street cut by a smaller one. Off to the North, what looks like a living ball of flame touches down as you watch. A battered road sign creaks in the wind.
+A major crossroad is here, with the main N-S street cut by a smaller one. Off to the North, what looks like a living ball of flame touches down as you watch.
+A battered road sign creaks in the wind.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1100,7 +1093,8 @@ You drop the working databook.
 [ The road to the hills                                Score: 163    3:20 am ]
 
 The road to the hills
-There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves. It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
+There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves.
+It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1162,7 +1156,8 @@ You are now carrying the young bamboo.
 [ Forest Clearing                                      Score: 198    3:34 am ]
 The robot takes the wrong turn for a few metres, before rediscovering where you've gone to.
 
-He seems to recognise a fellow vegetarian. It snuffles you all over, scenting food. You scratch him behind the ears, and he snorts contentedly. As you move, he pads along behind. The bear takes the food and happily crunches it. You have made a friend here.
+He seems to recognise a fellow vegetarian. It snuffles you all over, scenting food. You scratch him behind the ears, and he snorts contentedly. As you move, he pads along behind.
+The bear takes the food and happily crunches it. You have made a friend here.
 
 > w
 [ Hillside track                                       Score: 198    3:37 am ]
@@ -1205,7 +1200,8 @@ Illustrations:   credit card  first-aid kit  active robot  sweet broohilda chaos
 The robot takes the wrong turn for a few metres, before rediscovering where you've gone to.
 
 The road to the hills
-There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves. It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
+There is a narrow track that leaves the Academy and winds into the hills; far above you can see it cutting through the bamboo groves.
+It looks as if it is much older than the other roads you've seen, and vanishes from view in a flight of steps going uphill.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1291,7 +1287,8 @@ The extinguisher soars through the air toward the monster.  It's a direct hit! T
 [ Zero-san Street s.                                   Score: 255    4:18 am ]
 As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
 
-The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. You are now carrying the red extinguisher.
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you.
+You are now carrying the red extinguisher.
 
 > w
 [ Arcaneology Dept.                                    Score: 261    4:22 am ]
@@ -1348,7 +1345,8 @@ Using your credit card, you buy the Torch. A rugged emergency torch, looks usefu
 [ Sports Shop                                          Score: 276    4:28 am ]
 You feel the bear's wet nose eagerly nudging your tail. It could be he's Omnivorous in other ways than diet.......
 
-Using your credit card, you buy the Compass. The compass is a compact, but finely made piece of equipment. It is tritium-lit, and will even point the direction in the dark. Handy !
+Using your credit card, you buy the Compass.
+The compass is a compact, but finely made piece of equipment. It is tritium-lit, and will even point the direction in the dark. Handy !
 
 > get compass
 [ Sports Shop                                          Score: 276    4:29 am ]
@@ -1394,7 +1392,8 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 [ Zero-San Street N.                                   Score: 276    4:34 am ]
 
 Zero-San Street N.
-The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
+The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys.
+To the North, the buildings open out to a wide open area.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1449,7 +1448,8 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 As a large lizard flies overhead, the bear snarls up at it. You get the idea he'll be on your side in a fight.
 
 Zero-San Street N.
-The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
+The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys.
+To the North, the buildings open out to a wide open area.
    A small tracked robot
    Broohilda Marn
    A flying Chaos servitor
@@ -1485,15 +1485,18 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 
 > attack fire with black extinguisher
 [ Smashed building                                     Score: 281    4:48 am ]
-The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. The extinguisher soars through the air toward the fire.  It's a direct hit! The fire screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you.
+The extinguisher soars through the air toward the fire.  It's a direct hit! The fire screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
 
 > get black extinguisher
 [ Smashed building                                     Score: 291    4:48 am ]
-The servitor extends part of its hyperspatial warp, and deflects some of the damage from you. You are now carrying the black extinguisher.
+The servitor extends part of its hyperspatial warp, and deflects some of the damage from you.
+You are now carrying the black extinguisher.
 
 > w
 [ Zero-San Street end.                                 Score: 301    4:49 am ]
-The gas gradually disperses, and you can breathe again. As you move, you discover the surface underfoot is slippery - as if a giant slug had been here.
+The gas gradually disperses, and you can breathe again.
+As you move, you discover the surface underfoot is slippery - as if a giant slug had been here.
 
 OWWWWWW ! That Hurt........
 
@@ -1521,9 +1524,11 @@ Illustrations:   auto pistol  working databook  first-aid kit  armoured jacket g
 
 > n
 [ E.side of runway                                     Score: 301    4:53 am ]
-With a rushing of wings, a colossal insect dives on you. The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
+With a rushing of wings, a colossal insect dives on you.
+The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
 
-The insect blocks your way and will not let you leave! With a whirring of wings, a biologically improbable giant insect lands right beside you !
+The insect blocks your way and will not let you leave!
+With a whirring of wings, a biologically improbable giant insect lands right beside you !
 
 > fire insect with pistol
 [ E.side of runway                                     Score: 301    4:54 am ]
@@ -1574,7 +1579,8 @@ Illustrations:   auto pistol  replica panzerfaust  working databook  first-aid k
 
 > arm panzerfaust
 [ S.E. runway concrete                                 Score: 301    5:03 am ]
-With a rushing of wings, a colossal insect dives on you. The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
+With a rushing of wings, a colossal insect dives on you.
+The giant insect looks you up and down with cold jewelled eyes. Its razor-edged mandibles rasp as it scuttles to attack.
 
 The Panzerfaust is now ready to use at any time.
 
@@ -1772,7 +1778,8 @@ The bear nudges you insistantly. Maybe he's hungry.
 
 A giant Crab from the depths has come up to go big-game fishing - and you're the catch ! Pincers click horribly as it prepares to grab you.
 
-Though you try hard, you can't manage to Heal Centaur yet. But it doesn't look impossible. There is a horrible scuttling sound, as something large heaves out of the water.
+Though you try hard, you can't manage to Heal Centaur yet. But it doesn't look impossible.
+There is a horrible scuttling sound, as something large heaves out of the water.
 
 > fire crab with pistol
 [ West edge of bay                                     Score: 306    5:37 am ]
@@ -1786,13 +1793,8 @@ Though you try hard, you can't manage to Heal Centaur yet. But it doesn't look i
 [ West edge of bay                                     Score: 346   12:10 am ]
 You manage to staunch the worst of the centaur's wounds. In a few minutes, he stirs and struggles to his feet.
 
-The centaur seems to be a quadruped fox/equine cross, evidently one
-of the Genemeld hybrids who feature so largely in the Species Purity
-shows back home. He looks very battered despite your healing him, but
-handsome enough even in the full-coverage mecha.
-    Where a saddle would be on his mechsuit, he wears a pair of what
-look like large calibre aircraft cannon, that swing around as his head
-moves. Helmet-mounted sights - way neat !
+The centaur seems to be a quadruped fox/equine cross, evidently one of the Genemeld hybrids who feature so largely in the Species Purity shows back home. He looks very battered despite your healing him, but handsome enough even in the full-coverage mecha.
+    Where a saddle would be on his mechsuit, he wears a pair of what look like large calibre aircraft cannon, that swing around as his head moves. Helmet-mounted sights - way neat !
 As you move, the centaur follows you. But he is strangely silent.
 
 > e
@@ -1958,21 +1960,22 @@ You are now carrying the refuelling hose.
 
 > put hose in squarefuelport
 [ Hangar forecourt                                     Score: 390   12:30 am ]
-You put the hose into the oxidant tank, and in a couple of minutes the tank is full. 'Thanks a lot !' Mangana shouts back 'oh, and you'll need this in the hangar.' She throws you something before closing the canopy. A metal card key, its surface glittering with holographic printing.
+You put the hose into the oxidant tank, and in a couple of minutes the tank is full. 'Thanks a lot !' Mangana shouts back 'oh, and you'll need this in the hangar.' She throws you something before closing the canopy.
+A metal card key, its surface glittering with holographic printing.
 
-You stand well clear as the Walter motor ignites and the Komet screams
-off the pad and into the fray. In a few seconds the aircraft blasts into
-the skies on a pillar of flame - you're glad it's on Your side !
+You stand well clear as the Walter motor ignites and the Komet screams off the pad and into the fray. In a few seconds the aircraft blasts into the skies on a pillar of flame - you're glad it's on Your side !
           There doesn't seem to be many of the invaders left now.
 
 > drop hose
-The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+The shirt suddenly changes colour. Now it says:
+''Mercenaries Never Die - they just go to Hell and Regroup !''
 
 You drop the refuelling hose.
 
 > get key
 [ Hangar forecourt                                     Score: 390   12:31 am ]
-The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+The shirt suddenly changes colour. Now it says:
+''Mercenaries Never Die - they just go to Hell and Regroup !''
 
 You are now carrying the hangar key.
 
@@ -2046,7 +2049,8 @@ Illustrations:   auto pistol  huge sledgehammer  working databook  first-aid kit
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 406 (out of 333 possible). You have visited 78 locations (out of 159 in the game)
+Your score is 406 (out of 333 possible).
+You have visited 78 locations (out of 159 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

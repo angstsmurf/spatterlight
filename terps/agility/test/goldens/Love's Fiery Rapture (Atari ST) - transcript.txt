@@ -60,7 +60,8 @@ Suddenly, the phone rings.  "Who could that be?" you wonder.  Since it's not lik
 
 "Who is this?" you ask.  You're certainly entitled to ask such a question! After all, it isn't every day a girl gets a confident, self-assured "Hello!" Maybe this guy is a confident, self-assured NUT!
 
-There's a pause.  The fellow seems to be at a loss.  Perhaps his notes don't cover that kind of response.  But he forges ahead.  "Hi.  My name is Bill. A friend of mine gave me your number.  He said that he thought you and I should get together.  Are you free tonight?"
+There's a pause.  The fellow seems to be at a loss.  Perhaps his notes don't cover that kind of response.  But he forges ahead.  "Hi.  My name is Bill.
+A friend of mine gave me your number.  He said that he thought you and I should get together.  Are you free tonight?"
 
 What do you do?
 
@@ -91,8 +92,7 @@ But you take a shower anyway.  The hot, stinging blast of water revives and invi
 
 Meanwhile, a crazed killer with a foot-long knife is lurking.
 
-But that's okay -- he's next door.  Not only do you enjoy your shower, but you
-get to read a very interesting story in the paper the next day.
+But that's okay -- he's next door.  Not only do you enjoy your shower, but you get to read a very interesting story in the paper the next day.
   1 --  Continue
 
 > 1
@@ -112,8 +112,7 @@ Have you got a picture of that outfit firmly in your mind?
 [ Your Apartment                                          Score: 0  Moves: 8 ]
 Good.  That means I don't have to describe it.  I've haven't a clue how any outfit could be all those things.
 
-If YOU can picture it, maybe you should consider a job in the fashion
-industry.
+If YOU can picture it, maybe you should consider a job in the fashion industry.
   1 --  Continue
 
 > 1
@@ -154,7 +153,8 @@ Amongst the dozen deep red roses, you notice a single white rose, with a note at
 
 With wings on your feet and a song in your heart, you get dressed and give extra loving care to your make-up.  And now...
 
-1 --  I stand by the door, holding the rose. 2 --  I happen to HATE continental cuisine, so I ditch the rose.
+  1 --  I stand by the door, holding the rose.
+  2 --  I happen to HATE continental cuisine, so I ditch the rose.
 
 > 1
 [ Your Apartment                                         Score: 0  Moves: 12 ]
@@ -244,8 +244,7 @@ You both laugh lightly, and you relax.
 "Okay, the restaurant's about 20 minutes away," says Bill.  "I'm afraid it gets a little noisey in an open car like this, so ... is there anything you want to say before we leave?"  His playful grin melts your heart.
 
   1 --  I tell him I've changed my mind and we should go for 'burgers.
-  2 --  I make small-talk for a few minutes then say, "Okay, show me what
-        this baby can do!"
+  2 --  I make small-talk for a few minutes then say, "Okay, show me what this baby can do!"
   3 --  I make small-talk for a few minutes then say, "Okay, let's go!"
 
 > 3
@@ -277,7 +276,9 @@ There's a gleam in his eyes.  It seems like a challenge to all those who are ass
 
 Oh, MEN!  *GIGGLE!*  Like, you really hate this, don't you?
 
-1 --  His attitude is terribly demeaning. 2 --  Oh, you know men! 3 --  Maybe I'm reading a little too much into his strut.
+  1 --  His attitude is terribly demeaning.
+  2 --  Oh, you know men!
+  3 --  Maybe I'm reading a little too much into his strut.
 
 > 2
 [ At the Restaurant                                      Score: 0  Moves: 20 ]
@@ -308,7 +309,8 @@ Bill's expression clouds briefly and he stares at the table.  "My parents are ..
 
 Mortified, you stutter, "Oh, I'm so sorry.  What ... happened?"
 
-He looks up at you.  "The past is the past.  I'd rather not go into it. Perhaps some day we can discuss it.  But for now, let's enjoy our meal." He tries to maintain a stoney expression, but you notice the pained furrowing of his brow.
+He looks up at you.  "The past is the past.  I'd rather not go into it. Perhaps some day we can discuss it.  But for now, let's enjoy our meal."
+He tries to maintain a stoney expression, but you notice the pained furrowing of his brow.
 
 Hastily opening your menu, you exclaim, "There sure seems to be a good selection, doesn't there?"  You feel crass; you feel heartless.  You know there's no way you could have known, but you feel bad anyway.
 
@@ -334,12 +336,13 @@ Bill replies, "Pour nous, numero cinquante".  The waiter bows slightly and scurr
 
 His eyes shine as he says, "Get your taste-buds ready for the experience of a life-time!  French restaurants aren't known for their pasta, but this is an incredible concoction of Fettucine Verdi avec Jambon et Fromage."  He leans forward in his enthusiasm.  "It's not the basics that make this dish special.  It's the spices!  I've had this dish many times and -- for the life of me -- I can't figure out what the spices are!  Oh, sure, I can spot the obvious ones, such as oregano and estragon -- pepper, of course -- but there's something extra they add, and I JUST can't figure what it is!"
 
-1 --  I suggest that the secret ingredient is salt. 2 --  I nod a lot. 3 --  I'm a gourmet, and I can probably figure out the magic formula.
+  1 --  I suggest that the secret ingredient is salt.
+  2 --  I nod a lot.
+  3 --  I'm a gourmet, and I can probably figure out the magic formula.
 
 > 2
 [ At the Restaurant                                      Score: 0  Moves: 22 ]
-That's a considerate reaction.  And let's face it:  why get into a big debate
-when there's a yummy meal coming up?
+That's a considerate reaction.  And let's face it:  why get into a big debate when there's a yummy meal coming up?
   1 --  Continue
 
 > 1
@@ -416,9 +419,12 @@ His head snaps up and he replies, somewhat savagely, "The past is the past. I'd 
 
 You follow after him meekly, mumbling platitudes.
 
-Once outside, Bill takes a deep breath of fresh air.  His dark mood has passed like a brief summer thundershower.  "Let's head into town," he suggests. "I think San Franscisco has some of the best window-shopping around."
+Once outside, Bill takes a deep breath of fresh air.  His dark mood has passed like a brief summer thundershower.  "Let's head into town," he suggests.
+"I think San Franscisco has some of the best window-shopping around."
 
-1 --  I press him on the subject of his ex-fiancee. 2 --  I agree with him because I like window-shopping. 3 --  I agree with him even though I abhor window-shopping.
+  1 --  I press him on the subject of his ex-fiancee.
+  2 --  I agree with him because I like window-shopping.
+  3 --  I agree with him even though I abhor window-shopping.
 
 > 2
 [ In Bill's Car                                          Score: 0  Moves: 28 ]
@@ -482,15 +488,15 @@ Bill puts on a stoney face.  "Let's move on," he grumbles.
 
 You deduce that Bill is one of those fanatic cat-lovers.  You resolve to ignore any pet shops that don't give prominence to adorable cutesy-wutsey itsy-bitsy snuggle-soft huggable playful galavanting kitty-kats!
 
-You suddenly note that -- quite naturally -- his arm has slipped around your
-waist.  You're walking close together, and passers-by nod knowingly.
+You suddenly note that -- quite naturally -- his arm has slipped around your waist.  You're walking close together, and passers-by nod knowingly.
   1 --  Continue
 
 > 1
 [ Shopping                                               Score: 0  Moves: 33 ]
 Guess what happens next?
 
-1 --  I've got a good idea, but I'll wait and see. 2 --  I have no idea whatsoever, so I HAVE to wait and see. 3 --  We spend another hour window-shopping.
+  1 --  I've got a good idea, but I'll wait and see.
+  2 --  I have no idea whatsoever, so I HAVE to wait and see. 3 --  We spend another hour window-shopping.
 
 > 1
 [ Shopping                                               Score: 0  Moves: 34 ]
@@ -526,7 +532,8 @@ The lights of San Franscisco are sparkling magically.  It's as if you're seeing 
 
 "A movie, perhaps?" suggests Bill.
 
-1 --  I agree that a movie would be nice. 2 --  I suggest we head back to my place; there's a really good show on TV.
+  1 --  I agree that a movie would be nice.
+  2 --  I suggest we head back to my place; there's a really good show on TV.
 
 > 2
 [ By Bill's Car                                          Score: 0  Moves: 36 ]
@@ -547,7 +554,8 @@ Get into the car, you rascal!
 [ In Bill's Car                                          Score: 0  Moves: 38 ]
 You settle into the seat as Bill cranks the engine to life.  Once again, because of the noise of the engine and the slipstream, you're alone with your thoughts.
 
-1 --  What the heck IS a slipstream, anyway? 2 --  I already know what it is.  What am I thinking about so hard? 3 --  I don't know and I don't care.  What's on my mind?
+  1 --  What the heck IS a slipstream, anyway?
+  2 --  I already know what it is.  What am I thinking about so hard? 3 --  I don't know and I don't care.  What's on my mind?
 
 > 2
 [ In Bill's Car                                          Score: 0  Moves: 39 ]
@@ -586,7 +594,8 @@ But your blissful mood is momentarily soured by a passing thought:  What do you 
 There's only one way to find out, Amy!  See if you can pick the right one:
 
   1 --  Mail him a questionnaire.
-  2 --  Go on out there! 3 --  Lock the bathroom and hope he forgets you're in there.
+  2 --  Go on out there!
+  3 --  Lock the bathroom and hope he forgets you're in there.
 
 > 2
 [ Your Apartment                                         Score: 0  Moves: 42 ]
@@ -662,8 +671,7 @@ Bill recently saved a friend from some extremely unpleasant side-effects by insi
 
 Bill has lots of money, moves in high circles, knows all the right people, is utterly brilliant, and really wants what he calls "a girl with a good heart".
 
-(Be sure to write letters to all your girl-friends about this, Amy.  I think
-the basic premise of each letter should be something like:  "Nyah-nyahh!")
+(Be sure to write letters to all your girl-friends about this, Amy.  I think the basic premise of each letter should be something like:  "Nyah-nyahh!")
   1 --  Continue
 
 > 1
@@ -729,7 +737,8 @@ I strongly suspect you didn't get around to making breakfast until noon.
 
 ***** You have won! *****
 
-Your score is 10000 (out of 10000 possible). You have visited 50 locations (out of 149 in the game)
+Your score is 10000 (out of 10000 possible).
+You have visited 50 locations (out of 149 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

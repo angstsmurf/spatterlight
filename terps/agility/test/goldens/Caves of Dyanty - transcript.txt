@@ -677,7 +677,8 @@ You've done it!  You have escaped the caves of Dyanty, and with the arcaeologica
 
 ***** You have won! *****
 
-Your score is 510 (out of 440 possible). You have visited 42 locations (out of 47 in the game)
+Your score is 510 (out of 440 possible).
+You have visited 42 locations (out of 47 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

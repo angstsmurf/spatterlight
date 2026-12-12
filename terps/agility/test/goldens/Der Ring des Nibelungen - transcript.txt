@@ -237,7 +237,11 @@ The terrain is getting rocky; as evidence, you're now standing on a wide shelf o
 Suddenly, you hear a piercing cry, and instinctively look upward to see two huge, black ravens circling overhead. Amazed, you find yourself able to understand their speech!
 
 "Beware the Tarnhelm!" cries one.
-"Ignore him, he's lying!" cries the other. "Am not!" "Am too!" "Am not!" "Liar!" "Liar!"
+"Ignore him, he's lying!" cries the other. "Am not!"
+"Am too!"
+"Am not!"
+"Liar!"
+"Liar!"
 
 Gradually, their speech fades in the distance.
 
@@ -264,7 +268,8 @@ You're standing in a large stone hall with a high (for dwarves) ceiling, and row
 
 > s
 [ Dwarf Throne Room, South End                          Score: 95  Moves: 46 ]
-This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale. A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
+This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale.
+A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
    A dwarf-king's empty throne is here.
 
 > push throne
@@ -282,7 +287,8 @@ Inside, you see the following:
 
 > light matches
 [ Sweat Shop                                           Score: 105  Moves: 49 ]
-As you strike the match, it bursts into flames, crackling in a lively and reassuring manner. But it looks like it won't last long. The chimpanzee seems to be getting angrier.
+As you strike the match, it bursts into flames, crackling in a lively and reassuring manner. But it looks like it won't last long.
+The chimpanzee seems to be getting angrier.
 
 > light program
 [ Sweat Shop                                           Score: 130  Moves: 50 ]
@@ -325,7 +331,8 @@ You pick up the letter opener.
 
 > u
 [ Dwarf Throne Room, South End                         Score: 230  Moves: 56 ]
-This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale. A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
+This is the south end of a long stone hallway. Before you stands a throne, or what you expect must be a throne in dwarf scale.
+A few torches glow dimly on the wall. Faintly, so faint that it's more of a feeling than a sensory preception, you hear a ringing sound. Doesn't seem to be anything interesting here --- might as well leave.
    A dwarf-king's empty throne is here.
 
 > n
@@ -445,7 +452,8 @@ You get another kick. "Wake up! The opera's over, and you snored the entire time
 
 ***** You have won! *****
 
-Your score is 315 (out of 315 possible). You have visited 23 locations (out of 27 in the game)
+Your score is 315 (out of 315 possible).
+You have visited 23 locations (out of 27 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

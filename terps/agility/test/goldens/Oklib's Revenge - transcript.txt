@@ -81,7 +81,8 @@ This is the entrance hall of the building. The main doorway is to the south and 
 
 > exam armour
 [ Entrance Hall                                           Score: 4  Moves: 9 ]
-The suit of armour must have been lovingly tended because, though you can see it is old, it hasn't a speck of rust on it. A small plaque attached to the front of it reads 'Worn by Hugo XII at the Great Battle'. "What Great Battle?" you wonder, not being a student of history, especially giant history. Hanging on one arm of the armour is an umbrella.
+The suit of armour must have been lovingly tended because, though you can see it is old, it hasn't a speck of rust on it. A small plaque attached to the front of it reads 'Worn by Hugo XII at the Great Battle'. "What Great Battle?" you wonder, not being a student of history, especially giant history.
+Hanging on one arm of the armour is an umbrella.
 
 > get umbrella
 [ Entrance Hall                                          Score: 4  Moves: 10 ]
@@ -163,7 +164,8 @@ The wardrobe is made of a dark wood. There's a full-length door on the front.
 
 > get cloak and book
 [ Small Bedroom                                         Score: 10  Moves: 29 ]
-You reach in and take the cloak from the wardrobe. As you reach into the wardrobe and take the book, the dog realises something is going on and that he ought to stop it! With a tremendous shake of his head, he throws off the blanket and it lands in a heap on the other side of the room. The animal swings his head round and you could swear you see his eyes gleam as they alight on you. Crouching, he prepares to pounce but you're too quick for him. Leaping back from the wardrobe, and slamming the door shut in the process, you get out of his way just in time and drop the book in your panic. The dog's teeth clash together on the space which was, until a second ago, occupied by your left leg! Phew - that was close...
+You reach in and take the cloak from the wardrobe.
+As you reach into the wardrobe and take the book, the dog realises something is going on and that he ought to stop it! With a tremendous shake of his head, he throws off the blanket and it lands in a heap on the other side of the room. The animal swings his head round and you could swear you see his eyes gleam as they alight on you. Crouching, he prepares to pounce but you're too quick for him. Leaping back from the wardrobe, and slamming the door shut in the process, you get out of his way just in time and drop the book in your panic. The dog's teeth clash together on the space which was, until a second ago, occupied by your left leg! Phew - that was close...
 
 > exam book
 [ Small Bedroom                                         Score: 10  Moves: 30 ]
@@ -377,7 +379,8 @@ The beach ends here in a jumbled pile of boulders which have presumably fallen f
 
 > exam boulders
 [ West End of Beach                                     Score: 12  Moves: 72 ]
-The boulders come in a whole range of sizes. There are enormous boulders which a team of giants would find hard to shift, huge boulders that are encrusted with lichen, medium boulders which would squash you if they rolled onto you and small boulders which would probably do you a lot of damage too. Right at the bottom of the pile of boulders, you find a really small rock.
+The boulders come in a whole range of sizes. There are enormous boulders which a team of giants would find hard to shift, huge boulders that are encrusted with lichen, medium boulders which would squash you if they rolled onto you and small boulders which would probably do you a lot of damage too.
+Right at the bottom of the pile of boulders, you find a really small rock.
 
 > get rock
 [ West End of Beach                                     Score: 12  Moves: 73 ]
@@ -451,18 +454,11 @@ Now you can see the reason why this section of the caves is so warm. Sitting in 
    An enormous dragon stares at you, unblinking.
 
 > wait
-You almost jump out of your skin when a mellow voice speaks and you realise
-it's the dragon!
+You almost jump out of your skin when a mellow voice speaks and you realise it's the dragon!
    "Excuse me, I don't suppose you've got a moment, have you?"
 You splutter a few times, then manage to nod your head frantically.
-   "Oh good. You see, I've got a bit of a problem. Silly of me, I know, but a
-few hours ago, I was flying around when I saw this dwarf walking along the
-path through the forest up near the giants' place ... you know where I mean?"
-You nod again, inanely.
-   "Well, disgusting I know, but I was a mite peckish so - well, I ate him,
-let's be frank about it." He smiles again. "Small, but quite tasty apart from
-one thing, his shield. I've got the darn thing caught between my back teeth.
-You haven't got anything I could use to pick it out with, have you?"
+   "Oh good. You see, I've got a bit of a problem. Silly of me, I know, but a few hours ago, I was flying around when I saw this dwarf walking along the path through the forest up near the giants' place ... you know where I mean?" You nod again, inanely.
+   "Well, disgusting I know, but I was a mite peckish so - well, I ate him, let's be frank about it." He smiles again. "Small, but quite tasty apart from one thing, his shield. I've got the darn thing caught between my back teeth. You haven't got anything I could use to pick it out with, have you?"
 He holds out a huge clawed foot, and cocks his head on one side, expectantly.
 
 [Press any key...]
@@ -476,10 +472,7 @@ Now you can see the reason why this section of the caves is so warm. Sitting in 
 [ Dragon's Lair                                         Score: 21  Moves: 89 ]
 You hold out the branch to the dragon and he grasps it between two talons.
    "Oh, I say, this looks ideal. Thank you SO much. Excuse me a second."
-He turns his back on you and you hear muffled scraping noises and a few grunts.
-Then there's a popping sound and a small shield flies across the room and out
-through the west exit. The dragon turns back with a huge grin and hands the
-branch back to you.
+He turns his back on you and you hear muffled scraping noises and a few grunts. Then there's a popping sound and a small shield flies across the room and out through the west exit. The dragon turns back with a huge grin and hands the branch back to you.
 
 "You've really saved my life. I can't thank you enough, that shield was driving me crazy. Perhaps I can do you a favour in return ..."
 
@@ -489,10 +482,7 @@ branch back to you.
     My third keeps you dry, my fourth covers your knees,
     My fifth gives you knowledge, my last covets wealth,
     An excellent riddle, I made it myself."
-He grins at you again and says, "Not bad for spur-of-the-moment, what? Oh, and
-take this. It will give you another clue and be invaluable in your travels."
-Something drops from his foot with a muffled 'plunk' onto the floor. Looking
-down, you see a small, brown marble.
+He grins at you again and says, "Not bad for spur-of-the-moment, what? Oh, and take this. It will give you another clue and be invaluable in your travels." Something drops from his foot with a muffled 'plunk' onto the floor. Looking down, you see a small, brown marble.
 
 > drop branch
 [ Dragon's Lair                                         Score: 21  Moves: 90 ]
@@ -540,7 +530,8 @@ This is the farthest western edge of the lake. The shingle beach and the water s
 
 > exam boat
 [ Lake Shore                                           Score: 21  Moves: 100 ]
-The boat is rather primitively constructed of rough planks of wood and has a short mast on which is hanging a red sail. On the side is painted the name "Fremont". A chunky seat has been cobbled together out of a few odds and ends of wood and fitted into the middle of the boat, just below the mast. The sail of the boat is lowered and the small craft lies still in the water.
+The boat is rather primitively constructed of rough planks of wood and has a short mast on which is hanging a red sail. On the side is painted the name "Fremont". A chunky seat has been cobbled together out of a few odds and ends of wood and fitted into the middle of the boat, just below the mast.
+The sail of the boat is lowered and the small craft lies still in the water.
 
 > enter it
 [ Lake                                                 Score: 21  Moves: 101 ]
@@ -636,7 +627,8 @@ You lower the sail again and the wind dies to a soft breeze, then fades complete
 [ Sandy Beach                                          Score: 23  Moves: 118 ]
 You step out of the boat and back onto dry land.
 
-Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ...
+in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
 
 > u
 [ Top of pinnacle                                      Score: 23  Moves: 119 ]
@@ -644,25 +636,19 @@ The ceiling of the underground cave is still high above you, its surface undulat
 
 > exam carving
 [ Top of pinnacle                                      Score: 25  Moves: 120 ]
-There is a carving crudely etched into the rock. It consists of just two short
-sentences.
+There is a carving crudely etched into the rock. It consists of just two short sentences.
    'So you think you're so clever? Remember, pride comes before a fall.'
-As you ponder these words, you hear a strange noise from above and, looking up,
-see a large boulder falling from a ledge in the sloping ceiling high above you.
-Just in time, you leap back out of the way and the boulder falls with a huge
-splash into the water below.  Glancing up again, you are just in time to see a
-figure disappearing into the shadows and a muffled curse of 'Darn it!' reaches
-your ears.
+As you ponder these words, you hear a strange noise from above and, looking up, see a large boulder falling from a ledge in the sloping ceiling high above you. Just in time, you leap back out of the way and the boulder falls with a huge splash into the water below.  Glancing up again, you are just in time to see a figure disappearing into the shadows and a muffled curse of 'Darn it!' reaches your ears.
 
 > exam carving
 [ Top of pinnacle                                      Score: 25  Moves: 121 ]
-Looking again, you see that the boulder must have struck the carving as it fell
-because only a few letters remain.
+Looking again, you see that the boulder must have struck the carving as it fell because only a few letters remain.
    '......o......? ........i........b.........'
 
 > d
 [ Sandy Beach                                          Score: 25  Moves: 122 ]
-Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ... in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
+Walking on this sandy beach brings back memories of your childhood when you used to search for shells or pretty stones. But the sand soon gives way to rocks and out of these rises a huge pillar of rock. It looks man-made ...
+in fact, you fancy you can see small hand-holds leading up to the top.  Back to the south, the small boat awaits you.
 
 > s
 [ Lake                                                 Score: 25  Moves: 123 ]
@@ -741,7 +727,8 @@ You pick up the silver ring.
 
 > exam it
 [ Underground Room                                     Score: 29  Moves: 138 ]
-The ring looks about your size. It looks as though it's made of silver but you sense it's really made from some metal which is far more valuable than that and possibly magical, you deduce, from the strange glow which emanates from it. On the front is fixed a round seal with an intricate carving of a faun and a dancing nymph on it.
+The ring looks about your size. It looks as though it's made of silver but you sense it's really made from some metal which is far more valuable than that and possibly magical, you deduce, from the strange glow which emanates from it.
+On the front is fixed a round seal with an intricate carving of a faun and a dancing nymph on it.
 
 > wear it
 [ Underground Room                                     Score: 29  Moves: 139 ]
@@ -788,10 +775,7 @@ On top of the hill is a large, stone castle, heavily-fortified against intruders
 [ Outside a Castle                                     Score: 31  Moves: 147 ]
 Suddenly a voice from above bellows forth.
    "Haw, haw, haw. What have we here?"
-A chorus of chuckles joins in and you look up to see a particularly
-obnoxious-looking knight and a few other unsavoury characters leaning over the
-battlements. He picks at his teeth with the point of his dagger, grins at
-you and adds,
+A chorus of chuckles joins in and you look up to see a particularly obnoxious-looking knight and a few other unsavoury characters leaning over the battlements. He picks at his teeth with the point of his dagger, grins at you and adds,
 
 "Looking for something? Not in here, sonny." He runs his hand over the breastplate of his rusting suit of armour. "Only knights can come in here." Then as an afterthought he adds, somewhat sarcastically you feel,
 
@@ -885,7 +869,8 @@ The depression is round and incised into the front of the box.
 
 > put ring in depression
 [ Rear of Castle                                       Score: 35  Moves: 167 ]
-You fit the ring into the depression in the front of the box. It fits and you give it a slight push and a twist. The lid of the box flies open! The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
+You fit the ring into the depression in the front of the box. It fits and you give it a slight push and a twist. The lid of the box flies open!
+The box is small and made from a dark brown wood. Its surface is intricately carved with a pastoral scene featuring dancing fauns and nymphs. It has a round depression on the front where you'd expect the lock to be.
       There's a small blue marble rolling around. (in the box)
       There's a small red marble rolling about here. (in the box)
       There's a small black marble rolling about here. (in the box)
@@ -1346,23 +1331,14 @@ Okay.
 
 > wait
 [ Outside a Castle                                     Score: 52  Moves: 256 ]
-"Hey, look lads! He's found some armour, and ain't it pretty!" shouts the obnoxious knight to his fellow knights on the battlements. There are several guffaws from his cronies. Then a more refined and forceful voice shouts "Lower the drawbridge!" Several of the men run to the mechanism and with much puffing and groaning get it into action. The huge drawbridge starts to drop and you step back to avoid getting squashed. It seems to take forever but finally the drawbridge settles in place and you can see into the main part of the castle to the northwest.
+"Hey, look lads! He's found some armour, and ain't it pretty!" shouts the obnoxious knight to his fellow knights on the battlements. There are several guffaws from his cronies.
+Then a more refined and forceful voice shouts "Lower the drawbridge!" Several of the men run to the mechanism and with much puffing and groaning get it into action. The huge drawbridge starts to drop and you step back to avoid getting squashed. It seems to take forever but finally the drawbridge settles in place and you can see into the main part of the castle to the northwest.
 
 > nw
-You walk over the drawbridge and are greeted by a tall soldier who bows and
-introduces himself as the Captain of the Guard.
-   "My Lord is waiting inside the castle to greet you, we're so glad you've
-come at last," he says. Naturally you have no idea what he's talking about but
-decide to play along so you bow, mutter a few pleasantries and smile in what
-you hope is a relaxed fashion.
-Taking you casually but firmly by the arm, he leads you down a passage and into
-a large hall where an elderly gentleman in rich robes is pacing back and forth
-in front of a fireplace. Seeing you, he rushes forward and pumps your arm up
-and down in vigorous greeting.
-   "She tried to help you," he babbles, "but he was too strong for her and now
-.... oh, it's too awful to think about. I knew you'd come eventually to rescue
-my poor Reya. You will help, won't you?" He looks at you with great hope in his
-eyes.
+You walk over the drawbridge and are greeted by a tall soldier who bows and introduces himself as the Captain of the Guard.
+   "My Lord is waiting inside the castle to greet you, we're so glad you've come at last," he says. Naturally you have no idea what he's talking about but decide to play along so you bow, mutter a few pleasantries and smile in what you hope is a relaxed fashion.
+Taking you casually but firmly by the arm, he leads you down a passage and into a large hall where an elderly gentleman in rich robes is pacing back and forth in front of a fireplace. Seeing you, he rushes forward and pumps your arm up and down in vigorous greeting.
+   "She tried to help you," he babbles, "but he was too strong for her and now .... oh, it's too awful to think about. I knew you'd come eventually to rescue my poor Reya. You will help, won't you?" He looks at you with great hope in his eyes.
 
 Yes or no?  y
 "Thank heavens!" says the man, clapping his hands and shouting for a glass of wine for each of you. Draining your glasses, you smash them in the fireplace in what you're assured is an old custom. Then his face gets serious again.
@@ -1499,7 +1475,8 @@ Ah, the kitchen. Presumably it is usually a hive of activity but, today, it is e
 
 > s
 [ Vegetable Garden                                     Score: 52  Moves: 282 ]
-The narrow path from the back door leads you through a small vegetable garden. Despite its small size, it contains an amazing array of plants. Carrots, onions, cabbage, lettuce and sundry other vegetables grow in neat rows. A narrow stream runs along the end of the garden, cutting off a small island to the south.
+The narrow path from the back door leads you through a small vegetable garden. Despite its small size, it contains an amazing array of plants. Carrots, onions, cabbage, lettuce and sundry other vegetables grow in neat rows.
+A narrow stream runs along the end of the garden, cutting off a small island to the south.
    By your side is a large, friendly doberman.
 
 > s
@@ -1527,7 +1504,8 @@ You pick up the gardening gloves.
 [ Vegetable Garden                                     Score: 52  Moves: 287 ]
 You scuttle across the plank, back to dry land.
 
-The narrow path from the back door leads you through a small vegetable garden. Despite its small size, it contains an amazing array of plants. Carrots, onions, cabbage, lettuce and sundry other vegetables grow in neat rows. A narrow stream runs along the end of the garden, cutting off a small island to the south.
+The narrow path from the back door leads you through a small vegetable garden. Despite its small size, it contains an amazing array of plants. Carrots, onions, cabbage, lettuce and sundry other vegetables grow in neat rows.
+A narrow stream runs along the end of the garden, cutting off a small island to the south.
    A plank makes a bridge to the island.
    By your side is a large, friendly doberman.
 
@@ -1608,12 +1586,8 @@ This room is pretty unremarkable. A small, square room made of closely-fitted st
 
 > wait
 [ Small Room                                           Score: 55  Moves: 303 ]
-Before you can move, a strange cloud appears above the crystal. Vague shapes
-move within it, initially none of them identifiable. Then one becomes more
-distinct ... the face of a young woman. She smiles at you and speaks.
-     "At last, you have come ... you followed the trail. But beware. Touch
-nothing that you do not understand for it may even yet be your undoing."
-With a final smile, she is gone and the cloud dissipates once more.
+Before you can move, a strange cloud appears above the crystal. Vague shapes move within it, initially none of them identifiable. Then one becomes more distinct ... the face of a young woman. She smiles at you and speaks.
+     "At last, you have come ... you followed the trail. But beware. Touch nothing that you do not understand for it may even yet be your undoing." With a final smile, she is gone and the cloud dissipates once more.
 
 > exam crystal
 [ Small Room                                           Score: 55  Moves: 304 ]
@@ -1651,7 +1625,8 @@ You have company. This courtyard is filled with wolves - you estimate 15 or so o
 
 > blow whistle
 [ Wolf Compound                                        Score: 59  Moves: 311 ]
-You give a sharp blow on the whistle. The wolves look at you expectantly. One blinks, another wags his tail, a third goes so far as to sniff your foot and look up at you. The rest just wait. The doberman cocks his head to one side and watches you intently.
+You give a sharp blow on the whistle. The wolves look at you expectantly. One blinks, another wags his tail, a third goes so far as to sniff your foot and look up at you. The rest just wait.
+The doberman cocks his head to one side and watches you intently.
 
 > e
 [ Statue Room                                          Score: 59  Moves: 312 ]
@@ -1665,21 +1640,8 @@ Only one exit leads out of this room, to the west, back to the courtyard. The ro
 The statue is incredibly life-like. It's of a beautiful young woman.
 
 > cast flesh at statue
-You recite the words of the spell, directing them at the statue. A shimmer
-forms in the air around you and a bright globe of light appears in the middle
-of it. The light hovers for a minute then darts forwards and strikes the
-statue! A glow passes from the top to the bottom of it ... it's too bright for
-you to look at it and you are forced to turn away until it fades. When it does
-you can see that the woman has become flesh and blood.
-     "My name is Reya. Thank you for saving me," she says. "Alas, the magic
-held by the staff, when used by the wrong person, can have dire consequences as
-you can see." She waves a hand to encompass the remaining statues. "Luckily I
-have some magical knowledge of my own and can now restore these poor people to
-normality. You must ensure the staff can never be used for evil again. Find it
-as quickly as you can and return it to the King, for I fear time is running
-out. Take this," she adds, passing you a shawl of fine net. "It will help you
-in your quest. But for now, please take me back to my father so I can show him
-that I am myself again." She looks at you expectantly.
+You recite the words of the spell, directing them at the statue. A shimmer forms in the air around you and a bright globe of light appears in the middle of it. The light hovers for a minute then darts forwards and strikes the statue! A glow passes from the top to the bottom of it ... it's too bright for you to look at it and you are forced to turn away until it fades. When it does you can see that the woman has become flesh and blood.
+     "My name is Reya. Thank you for saving me," she says. "Alas, the magic held by the staff, when used by the wrong person, can have dire consequences as you can see." She waves a hand to encompass the remaining statues. "Luckily I have some magical knowledge of my own and can now restore these poor people to normality. You must ensure the staff can never be used for evil again. Find it as quickly as you can and return it to the King, for I fear time is running out. Take this," she adds, passing you a shawl of fine net. "It will help you in your quest. But for now, please take me back to my father so I can show him that I am myself again." She looks at you expectantly.
 
 [Press any key...]
 e
@@ -1719,9 +1681,7 @@ The walls of this imposing room are panelled in carved walnut, designs of fruit 
 > wait
 [ Great Hall                                           Score: 63  Moves: 319 ]
 Suddenly the man notices you and your companion.
-     "Reya!" he cries, holding out his arms. She rushes into them and they
-embrace. It is a touching reunion and you are forced to hide a tear or two.
-Then he turns to you.
+     "Reya!" he cries, holding out his arms. She rushes into them and they embrace. It is a touching reunion and you are forced to hide a tear or two. Then he turns to you.
 
 "Thank you for returning my daughter to me. I will be forever grateful to you. I fear that there is little more that I can do to help you in your search for the King's staff and the scoundrel who stole it. Our good wishes will go with you and we will pray for your success for I fear that if you fail, the fate that befell Reya for opposing him will be nothing compared to the fate we will suffer if HE takes charge, wielding the staff, and using it for evil, not good."
 
@@ -1791,10 +1751,8 @@ The walls of this imposing room are panelled in carved walnut, designs of fruit 
 
 > nw
 [ Great Hall                                           Score: 67  Moves: 332 ]
-As you walk through the hall, the man suddenly looks at you and catches hold of
-your arm.
-   "I just remembered this - you may find it useful," he says, as he presses a
-small vial of red liquid into your hand.
+As you walk through the hall, the man suddenly looks at you and catches hold of your arm.
+   "I just remembered this - you may find it useful," he says, as he presses a small vial of red liquid into your hand.
 
 > w
 [ Dining Room                                          Score: 67  Moves: 333 ]
@@ -1821,7 +1779,8 @@ The bottle is carved from delicate crystal and contains a pale blue potion. It f
 
 > drink potion
 [ Passage                                              Score: 67  Moves: 338 ]
-Opening the blue bottle, you sniff cautiously at the oily blue potion inside. It smells slightly minty. You sip it; it tastes alright, so you keep drinking until you have drained the bottle. You feel fine for a moment, then a chill starts to spread through your body until your teeth are chattering and you're shivering uncontrollably. The bottle drops from your numb fingers and shatters. A sphere of coldness, about 6 feet wide, surrounds you. The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
+Opening the blue bottle, you sniff cautiously at the oily blue potion inside. It smells slightly minty. You sip it; it tastes alright, so you keep drinking until you have drained the bottle. You feel fine for a moment, then a chill starts to spread through your body until your teeth are chattering and you're shivering uncontrollably. The bottle drops from your numb fingers and shatters. A sphere of coldness, about 6 feet wide, surrounds you.
+The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
 
 > s
 [ Passage                                              Score: 68  Moves: 339 ]
@@ -1843,7 +1802,8 @@ The vial is a long, clear tube of plain glass with a stopper. It contains a red 
 
 > drink liquid
 [ Passage                                              Score: 68  Moves: 342 ]
-You open the red vial. The smell that emanates from the liquid within reminds you of hot chilli, curry sauces and anything with peppers in it. The liquid burns like fire as you swallow it and heat radiates from your skin, causing the vial to shatter into minute pieces of glass dust. Your forehead burns as though you were fighting a fierce fever and you see a red glow spread out from your body. It's like walking in a big, red bubble of warmth! The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
+You open the red vial. The smell that emanates from the liquid within reminds you of hot chilli, curry sauces and anything with peppers in it. The liquid burns like fire as you swallow it and heat radiates from your skin, causing the vial to shatter into minute pieces of glass dust. Your forehead burns as though you were fighting a fierce fever and you see a red glow spread out from your body. It's like walking in a big, red bubble of warmth!
+The dog keeps close to you and is, fortunately, enclosed within the 'temperature bubble'.
 
 > s
 [ End of Passage                                       Score: 69  Moves: 343 ]
@@ -1863,10 +1823,8 @@ The air in this small stone-walled room is damp. You realise why when you look t
 
 > get shield
 [ Small Room                                           Score: 69  Moves: 345 ]
-As you pick up the shield, you feel a warmth enfold you and a faint musical
-sound fills the air before dying away.
-   Outside the grille, you hear a muffled voice say, "Darn it!" and a sploshing
-sound as someone swims away across the moat.
+As you pick up the shield, you feel a warmth enfold you and a faint musical sound fills the air before dying away.
+   Outside the grille, you hear a muffled voice say, "Darn it!" and a sploshing sound as someone swims away across the moat.
 
 > open grille
 [ Small Room                                           Score: 69  Moves: 346 ]
@@ -2222,36 +2180,23 @@ Time passes...
 
 > wait
 [ Throne Room                                          Score: 91  Moves: 413 ]
-Oklib whirls the King's staff above his head and points it towards you like a lance. A look of intense concentration crosses his face and you see his hand grip the staff more firmly. A ball of light flashes from the end of the staff, rises into the air and hovers by the ceiling, changing shape into a lightning bolt. It's going to drop any moment and strike you if you don't do something quickly! Time passes...
+Oklib whirls the King's staff above his head and points it towards you like a lance. A look of intense concentration crosses his face and you see his hand grip the staff more firmly. A ball of light flashes from the end of the staff, rises into the air and hovers by the ceiling, changing shape into a lightning bolt. It's going to drop any moment and strike you if you don't do something quickly!
+Time passes...
 
 > reflect bolt
 [ Throne Room                                          Score: 93  Moves: 414 ]
-You hold the shield above your head. The lightning zaps down from the ceiling,
-strikes the shield and rebounds, hitting the ceiling with a spectacular display
-of pyrotechnics. Cautiously you lower the shield and a strange sound reaches
-your ears ... sobbing.  Oklib is weeping, his head buried in his hands.
-     "All I wanted was to be famous," he sobs. "And you drove me crazy with
-your nit-picking! I thought I could steal the staff, get the power I wanted and
-get rid of YOU at the same time. But it's all gone wrong." He throws off his
-robes and hurls the staff to the floor.
-     "What can I do? I can't go back. And everyone hates me. I don't blame
-them, but I wish somebody liked me ... that I had a friend ... "
+You hold the shield above your head. The lightning zaps down from the ceiling, strikes the shield and rebounds, hitting the ceiling with a spectacular display of pyrotechnics. Cautiously you lower the shield and a strange sound reaches your ears ... sobbing.  Oklib is weeping, his head buried in his hands.
+     "All I wanted was to be famous," he sobs. "And you drove me crazy with your nit-picking! I thought I could steal the staff, get the power I wanted and get rid of YOU at the same time. But it's all gone wrong." He throws off his robes and hurls the staff to the floor.
+     "What can I do? I can't go back. And everyone hates me. I don't blame them, but I wish somebody liked me ... that I had a friend ... "
 
 > unlock door
 [ Throne Room                                          Score: 93  Moves: 415 ]
 You insert the glass key in the keyhole and turn it. The door slides back, silently, and disappears from view. From the room beyond, you catch a glimpse of a huge mirror which covers the far wall.
 
 > give whistle to oklib
-You hand the whistle to Oklib. He looks at it for a moment, then gives it an
-experimental blow. The glass key shatters! The doberman pricks up its ears and
-looks at you.
-     "It's okay, boy," you say. "Thanks for all your help but now you must go
-with Oklib." You pat his head and watch, sadly, as your faithful companion
-walks across to Oklib and stands by him.  The Sergeant pats the dog tentatively
-on the head. Slowly the dog wags his tail and Oklib smiles.
-     "I think I'll call you Doberman," he says to the dog. "I know it's not
-very original for you but it seems appropriate." The dog thumps his tail in
-agreement.
+You hand the whistle to Oklib. He looks at it for a moment, then gives it an experimental blow. The glass key shatters! The doberman pricks up its ears and looks at you.
+     "It's okay, boy," you say. "Thanks for all your help but now you must go with Oklib." You pat his head and watch, sadly, as your faithful companion walks across to Oklib and stands by him.  The Sergeant pats the dog tentatively on the head. Slowly the dog wags his tail and Oklib smiles.
+     "I think I'll call you Doberman," he says to the dog. "I know it's not very original for you but it seems appropriate." The dog thumps his tail in agreement.
 
 [Press any key...]
 g
@@ -2272,7 +2217,8 @@ There is only one exit from this room, to the west. The only object of note is a
 
 > wait
 [ Mirror Room                                          Score: 95  Moves: 419 ]
-"It's time I went," says Oklib. "I hope you've forgiven me." You assure him that you have and solemnly the two of you shake hands. You give the dog a final pat and are rewarded with a big, sloppy lick across the face.
+     "It's time I went," says Oklib. "I hope you've forgiven me."
+You assure him that you have and solemnly the two of you shake hands. You give the dog a final pat and are rewarded with a big, sloppy lick across the face.
 
 "All you have to do to leave is touch the mirror with the staff and it will take you home. I've been experimenting with the mirror and I've found a strange world where they don't believe in magic but they have something that looks like magic called 'television'. I think I might fit in there because they said they were looking for a Sergeant for an idea they had. They didn't like my name much but they said they'll change it to Bliko or something like that. Perhaps they could find a part for you too, eh, Doberman?"
 
@@ -2281,7 +2227,8 @@ The dog barks loudly and the two of them step through the mirror. As they do, yo
 "Finished in 'Make Up', Bilko?" says a voice, as an harassed-looking man strides into view. "Just put these glasses on. Now, who's this?"
 
      "Erm, his name's Doberman," says your old Sergeant.
-     "Great name! We'll write him in. Come on, time means money and you're going to be famous!" The three of them disappear into the milling crowd.
+     "Great name! We'll write him in. Come on, time means money and you're going to be famous!"
+The three of them disappear into the milling crowd.
 
 > wait
 [ Mirror Room                                          Score: 95  Moves: 420 ]
@@ -2291,24 +2238,15 @@ Time passes...
 [Press any key...]
 
 [ Mirror Room                                         Score: 100  Moves: 420 ]
-You touch the staff to the surface of the mirror. It shimmers as the vision of
-the television studio vanishes from view and an image of the great hall of King
-Arcon's court appears. You step forward and ...
-     ... You reappear in front of King Arcon's throne, giving the poor old
-geezer (I mean, king) quite a shock! You hold out the staff and blurt out that
-you've recovered it. But you don't mention Oklib's part in its disappearance.
-     Oklib's vanishing trick remains a mystery, to be talked about by new
-recruits for many years to come as you, their Sergeant (promoted due to your
-heroism in recovering the King's staff from person or persons unknown) put them
-through their paces.
-     Occasionally you wonder how Oklib got on in his new job. Did he get to be
-famous? You'd like to think so. Even though he'd hoped to find fame and fortune
-and get his revenge on you, maybe he'd found something even better - fame,
-fortune and a loyal friend like Doberman.
+You touch the staff to the surface of the mirror. It shimmers as the vision of the television studio vanishes from view and an image of the great hall of King Arcon's court appears. You step forward and ...
+     ... You reappear in front of King Arcon's throne, giving the poor old geezer (I mean, king) quite a shock! You hold out the staff and blurt out that you've recovered it. But you don't mention Oklib's part in its disappearance.
+     Oklib's vanishing trick remains a mystery, to be talked about by new recruits for many years to come as you, their Sergeant (promoted due to your heroism in recovering the King's staff from person or persons unknown) put them through their paces.
+     Occasionally you wonder how Oklib got on in his new job. Did he get to be famous? You'd like to think so. Even though he'd hoped to find fame and fortune and get his revenge on you, maybe he'd found something even better - fame, fortune and a loyal friend like Doberman.
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 101 locations (out of 121 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 101 locations (out of 121 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

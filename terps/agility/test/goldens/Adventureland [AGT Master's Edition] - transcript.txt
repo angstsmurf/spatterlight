@@ -1027,7 +1027,8 @@ You are in the middle of a dismal swamp.  There is a meadow to the north.
 > score
 You are a noble and brave adventurer!  You are also a winner!
 
-Your score is 100 (out of 108 possible). You have visited 26 locations (out of 32 in the game)
+Your score is 100 (out of 108 possible).
+You have visited 26 locations (out of 32 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

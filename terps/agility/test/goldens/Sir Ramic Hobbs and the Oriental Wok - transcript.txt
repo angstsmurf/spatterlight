@@ -57,9 +57,7 @@ I,  Wizard Prang,  read you this agreement, since you appear to have mislaid you
 
 "Being of sound mind  <THAT'S A LAUGH! AFTER ALL THAT MEAD!>  I, Sir Ramic Hobbs  <THAT'S YOU, REMEMBER>  agree to retrieve the Title Deeds to the castle recently spirited away by the magician formerly known as Quince, but now known simply as 'The Magician Formerly Known As Quince'.
 
-  "Signed,   Sir Ramic Hobbs" ...  <SIGNATURE'S A LITTLE SUSPECT, BUT
-  THAT'S TO BE EXPECTED.  AT ANY RATE, THERE WERE DOZENS OF WITNESSES,
-  SO YOU'RE COMMITTED> .
+"Signed,   Sir Ramic Hobbs" ...  <SIGNATURE'S A LITTLE SUSPECT, BUT THAT'S TO BE EXPECTED.  AT ANY RATE, THERE WERE DOZENS OF WITNESSES, SO YOU'RE COMMITTED> .
 
 > e
 [ The Anteroom                                            Score: 0  Moves: 2 ]
@@ -453,9 +451,7 @@ I hope you plan to minimise the indignities you visit upon that innocent instrum
 
   There's nothing like a Sunday afternoon rest in a comfy armchair.
   .................
-  And being propelled through space and solid objects at 200 leagues
-  a second is nothing like a Sunday afternoon rest in a comfy armchair.
-  However, it's soon over.  We're there.
+  And being propelled through space and solid objects at 200 leagues a second is nothing like a Sunday afternoon rest in a comfy armchair. However, it's soon over.  We're there.
 
 Pinnacle
   You are on a flat-topped pinnacle, one of many rising out of a deep valley.  Your pinnacle is about 200 feet high, and there's no way down other than the suicide option, which I'm not allowing you to take.
@@ -754,7 +750,8 @@ Oops!  Amazing what someone of your stature can do, isn't it?  The previously st
 
   I think it's safe to say that you dealt with THAT obstacle, Sir Ramic.
 
-As soon he sees his fence has gone, however, there is a small flash and a tiny cloud of malodorous smoke as Quince turns into a mouse. At the same time, the palace door shrinks to the size of a mouse hole.
+As soon he sees his fence has gone, however, there is a small flash and a tiny cloud of malodorous smoke as Quince turns into a mouse.
+  At the same time, the palace door shrinks to the size of a mouse hole.
 
 > say compress
 [ The Courtyard of ... you know.                        Score: 50  Moves: 94 ]
@@ -884,9 +881,7 @@ Now you are no longer a frog, the leopard is going to take an interest in you ag
 [ The Palace of ... old whatsit                        Score: 55  Moves: 108 ]
 You suddenly realise that you are not holding a mouldy pre-war Yearbook from the Frog Husbandry Society, but a set of Deeds. How could you have been so foolish?  Don't ask..
 
-  It is clear from these deeds that Quince is, in fact, the elder
-  but illegitimate, son of the Dowager Baroness of Doar (now deceased),
-  and that she willed the castle to him, and not to the current Baron.
+It is clear from these deeds that Quince is, in fact, the elder but illegitimate, son of the Dowager Baroness of Doar (now deceased), and that she willed the castle to him, and not to the current Baron.
   ____________________________________________________________________
 
 As soon as he realises you have read the deeds, Quince appears as himself, looking even more like the Baron's mother.  He rewards you by giving you a dispensation from hangovers for the next year, and together you return to Castle Doar by a process of translocation, or some other such mumbo-jumbo.
@@ -897,8 +892,7 @@ You explain the terms of the deeds to the Baron, whose reading level, as you wil
 
 Quince generously allows the Baron to retain the Castle in return for a bag of gold (the real stuff, not that fairy crap he makes himself), a subscription to Reader's Digest (whatever that is.. it sounds ideal for voracious readers) and a permit to cause malodorous explosions in the street (I didn't know you needed a permit for that, Sir Ramic - you seem to be doing it all the time).
 
-  And so, they all start to live happily ever after... until the
-  next time...
+And so, they all start to live happily ever after... until the next time...
   _____________________________________________________________________
 
 Your score is 55 (out of 55 possible).

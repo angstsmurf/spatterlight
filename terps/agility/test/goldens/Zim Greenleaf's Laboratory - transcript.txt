@@ -1314,7 +1314,8 @@ You have mounted the silver bird's back.  Set in its back before you are a silve
 
 > push amethyst
 [ Silver bird hovering in the la                     Score: 1121  Moves: 272 ]
-With a silvery cry, the silver bird takes wing to hover over the laboratory. Pushing its control stick N will take you back to the cabinet.  S, SE, and NE to the floor.  E to the bookcase.  W to the top of the round table.  NW to the workbench.  SW to the date palm.  Up to the shining glass globe hanging from the ceiling.  And down will take you to the oaken table directly below. Choose carefully! The bird will fly back to its covy when you disembark!
+With a silvery cry, the silver bird takes wing to hover over the laboratory. Pushing its control stick N will take you back to the cabinet.  S, SE, and NE to the floor.  E to the bookcase.  W to the top of the round table.  NW to the workbench.  SW to the date palm.  Up to the shining glass globe hanging from the ceiling.  And down will take you to the oaken table directly below.
+Choose carefully! The bird will fly back to its covy when you disembark!
 
 > w
 [ Round Tabletop                                     Score: 1321  Moves: 273 ]
@@ -1345,25 +1346,17 @@ A tall oak table loaded with bottles, elixirs, retorts, boxes, test tubes, potte
     Zim the Flying Sorcerer
 
 > give all to zim
- A warm smile deeply etches Zim's lean face.  "Thank you for wishing to return
-what you have taken.  That is quite all right.  In this land, precious metals
-and gems are quite common, so take those things with you."
-  He graciously motions at the portal.  You step through.  "Thank -- "  You
-face a solid sheetrock wall. " -- you."
-  "Where have you BEEN!"  Veebris breaks into your thoughts.  "Who were you
-talking to?"
-  When you tell, showing him your loot (it enlarged when you did), he trembles
-and shakes and leaps for joy!  "My Warp Transporter!  It took you to another
-dimension!  A wonderful, magical dimension!  It works, it works, IT WORKS!
-Ha-HAA!"  Veebris punches the button.  But this time the Transporter doesn't
-warp worth a lick.  "Blast!  Ah, well, it worked once -- maybe it will work
-again someday."
+A warm smile deeply etches Zim's lean face.  "Thank you for wishing to return what you have taken.  That is quite all right.  In this land, precious metals and gems are quite common, so take those things with you."
+  He graciously motions at the portal.  You step through.  "Thank -- "  You face a solid sheetrock wall. " -- you."
+  "Where have you BEEN!"  Veebris breaks into your thoughts.  "Who were you talking to?"
+  When you tell, showing him your loot (it enlarged when you did), he trembles and shakes and leaps for joy!  "My Warp Transporter!  It took you to another dimension!  A wonderful, magical dimension!  It works, it works, IT WORKS! Ha-HAA!"  Veebris punches the button.  But this time the Transporter doesn't warp worth a lick.  "Blast!  Ah, well, it worked once -- maybe it will work again someday."
 
 As you think of all you want to buy with your treasure -- perhaps including better parts for Veebris' machine -- you wonder if you might see Zim the Flying Sorcerer again someday.
 
 ***** You have won! *****
 
-Your score is 1821 (out of 1871 possible). You have visited 172 locations (out of 176 in the game)
+Your score is 1821 (out of 1871 possible).
+You have visited 172 locations (out of 176 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -181,7 +181,14 @@ Well, you've made it to the School Book Depository. There are people hanging aro
 > push camera
 [ Outside the SBD                                      Score: 105   12:30 pm ]
  The parade is passing by.
-And here's the president. Wait. He's been shot. More shots are ringing out. He's been shot in the head. The limo drives on. As you push the button in this location, the man standing here says, "Hey! You found it! My Camera! Thanks a lot!" And you get a warm, fuzzy feeling inside.
+And here's the president.
+Wait.
+He's been shot.
+More shots are ringing out.
+He's been shot in the head.
+The limo drives on.
+As you push the button in this location, the man standing here says, "Hey! You found it! My Camera! Thanks a lot!"
+And you get a warm, fuzzy feeling inside.
 
 > sw
 [ Pergolas                                             Score: 105   12:32 pm ]
@@ -211,7 +218,8 @@ This appears to be a grassy knoll. As with everything today, there are a lot of 
 
 > ask name
 [ Grassy Knoll                                         Score: 205   12:33 pm ]
-There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents. "Don't you recognize me? I'm Dana Wilkins!"
+There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
+"Don't you recognize me? I'm Dana Wilkins!"
 
 > s
 [ Triple Underpass                                     Score: 205   12:36 pm ]
@@ -352,7 +360,8 @@ Texas Theater
 
 > n
 [ Jail Cell                                            Score: 700    2:30 pm ]
-"Well, since you obviously saw the incident, we have to take you in for questioning," says Officer Bill Cook. And with that, you are taken to jail.
+"Well, since you obviously saw the incident, we have to take you in for questioning," says Officer Bill Cook.
+And with that, you are taken to jail.
 
 Jail Cell
  This is a jail cell in the Dallas Police Department, and you are alone. It is obvious that you will be here for a while.
@@ -363,12 +372,14 @@ Jail Cell
 > z
 [z -> wait]
 [ Game Over.                                           Score: 700    2:30 pm ]
-Well, since this is a dark day in the history of America, it will take some time to sort things out. In Addition, it will be a long time, if ever, to prove that the man that you followed killed Kennedy. But you've got a date next weekend with Dana, so things could be worse. Time passes...
+Well, since this is a dark day in the history of America, it will take some time to sort things out. In Addition, it will be a long time, if ever, to prove that the man that you followed killed Kennedy. But you've got a date next weekend with Dana, so things could be worse.
+Time passes...
 
 Game Over.
    There is a woman here, staring at you.
 
-Your score is 700 (out of 715 possible). You have visited 27 locations (out of 48 in the game)
+Your score is 700 (out of 715 possible).
+You have visited 27 locations (out of 48 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

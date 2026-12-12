@@ -130,7 +130,9 @@ The V in the path leads to a mountain to the northwest and a forest to the north
 > give biscuit to elf
 [ V in Path.                                           Score: 970  Moves: 20 ]
 The elf grabs the biscuit and says,
-"MMMMM, a BEEFE (this is a copyrighted name) biscuit." He places it in his mouth, "MMMMM, a tasty tit-bit for my tummy." He pulls a map out of his coat and gives it to you, he disappears in a puff of smoke.
+"MMMMM, a BEEFE (this is a copyrighted name) biscuit."
+He places it in his mouth, "MMMMM, a tasty tit-bit for my tummy."
+He pulls a map out of his coat and gives it to you, he disappears in a puff of smoke.
 
 > drop map
 [ V in Path.                                           Score: 970  Moves: 21 ]

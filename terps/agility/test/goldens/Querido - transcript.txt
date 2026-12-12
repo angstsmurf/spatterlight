@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/querido/QU
-ERIDO
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/querido/QU ERIDO
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 
@@ -223,7 +222,8 @@ In een donker bos. Rode mieren zorgen hier voor een bloeiende bedrijfscultuur.
 
 Wat ga je nu doen? > klim in boom
 [ boven in een boom                                      Score: 6  Moves: 36 ]
-Na een flinke klimpartij heb je de top van de boom bereikt. Je hebt een prachtig uitzicht. Ten oosten van het bos zie je een oud landhuis. In het westen loopt een rivier. Ten westen daarvan ligt o.a. een dorp en een meer. Heel ver weg zie je in het westen de vage omtrekken van een kasteel. Het maakt iets los in je herinnering, maar je hebt geen idee wat en waarom.
+Na een flinke klimpartij heb je de top van de boom bereikt. Je hebt een prachtig uitzicht. Ten oosten van het bos zie je een oud landhuis. In het westen loopt een rivier. Ten westen daarvan ligt o.a. een dorp en een meer. Heel ver weg zie je in het westen de vage omtrekken van een kasteel.
+Het maakt iets los in je herinnering, maar je hebt geen idee wat en waarom.
 
 Vlak onder je bevindt zich een vogelnest, zo te zien toebehorend aan een vogel met een gepassioneerde verzameldrift, zich voornamelijk richtend op blinkende voorwerpen.
    Je ziet een gouden broche.
@@ -513,7 +513,8 @@ Je opent de KLOK.
 
 Wat ga je nu doen? > draai slinger
 [ woonkamer                                             Score: 23  Moves: 89 ]
-Je draait de slinger een aantal malen en de klok begint weer te lopen. Even later slaat de klok luid driemaal. Het onverwachte geluid doet je schrikken. Er valt iets op de grond, blijkbaar losgeraakt door dit geweld. * Je ziet een gouden ketting.
+Je draait de slinger een aantal malen en de klok begint weer te lopen. Even later slaat de klok luid driemaal. Het onverwachte geluid doet je schrikken. Er valt iets op de grond, blijkbaar losgeraakt door dit geweld.
+* Je ziet een gouden ketting.
 
 Wat ga je nu doen? > pak gouden ketting
 [ woonkamer                                             Score: 23  Moves: 90 ]
@@ -807,7 +808,8 @@ Je geeft de gouden BROCHE aan de bootsman.
 
 Wat ga je nu doen? > geef oorbel aan bootsman
 [ op de oever                                          Score: 35  Moves: 144 ]
-Je geeft de gouden OORBEL aan de bootsman. De man is tevreden met de ontvangen voorwerpen en biedt je de gelegenheid naar de overkant van de rivier te varen...
+Je geeft de gouden OORBEL aan de bootsman.
+De man is tevreden met de ontvangen voorwerpen en biedt je de gelegenheid naar de overkant van de rivier te varen...
 
 Wat ga je nu doen? > w
 
@@ -1102,7 +1104,8 @@ Bij een aanlegsteiger aan de oever van het meer. Naar het zuiden loopt een small
 
 Wat ga je nu doen? > bekijk boot
 [ aanlegsteiger                                        Score: 44  Moves: 197 ]
-De boot heeft weliswaar een respectabele leeftijd, maar lijkt op het eerste gezicht als vaartuig nog wel bruikbaar. * Vlak boven de waterspiegel zie je een klein gat.
+De boot heeft weliswaar een respectabele leeftijd, maar lijkt op het eerste gezicht als vaartuig nog wel bruikbaar.
+* Vlak boven de waterspiegel zie je een klein gat.
 
 Wat ga je nu doen? > stop kurk in gat
 [ aanlegsteiger                                        Score: 45  Moves: 198 ]
@@ -1634,7 +1637,8 @@ Je bevindt je in het zuidelijke gedeelte van het kerkhof. Dit gedeelte ligt in d
 
 Wat ga je nu doen? > geef halsdoek aan doodgraver
 [ kerkhof                                              Score: 60  Moves: 297 ]
-Opgewonden laat de doodgraver blijken dat de halsdoek van hem is. De doodgraver neemt de halsdoek dankbaar in ontvangst en toont zich vervolgens bereid u op zijn beurt ergens mee van dienst te zijn. Hij veegt zijn bezwete gezicht af met de halsdoek en hervat zijn bijna voltooide arbeid.
+Opgewonden laat de doodgraver blijken dat de halsdoek van hem is.
+De doodgraver neemt de halsdoek dankbaar in ontvangst en toont zich vervolgens bereid u op zijn beurt ergens mee van dienst te zijn. Hij veegt zijn bezwete gezicht af met de halsdoek en hervat zijn bijna voltooide arbeid.
 
 Wat ga je nu doen? > Doodgraver, draai vaas
 [ kerkhof                                              Score: 60  Moves: 298 ]
@@ -2729,7 +2733,8 @@ Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar
 Wat ga je nu doen? > n
 
 [ in een gangenstelsel                                 Score: 83  Moves: 501 ]
-Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
+Je bevindt je in een vochtig en kil onderaards gangenstelsel.
+De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
 
 Wat ga je nu doen? > n
 
@@ -2889,7 +2894,8 @@ Je bevindt je in een soort voorportaal. In het westen ligt de hal.
 Wat ga je nu doen? > w
 
 [ in hal kasteel                                       Score: 87  Moves: 533 ]
-Na het betreden van de ruimte staat u oog in oog met een man die door u ogenblikkelijk wordt herkend. Het is Malwin, met wie u gezamenlijk hebt geschuild tegen de regen in een oude schuur aan de overzijde van de rivier in het oosten. U herinnert zich in dit verband ook het verhaal van de heks. Ook de man toont duidelijk tekenen van herkenning. Deze gaan bij hem echter gepaard met een ongelovige en steeds boosaardiger blik.
+Na het betreden van de ruimte staat u oog in oog met een man die door u ogenblikkelijk wordt herkend. Het is Malwin, met wie u gezamenlijk hebt geschuild tegen de regen in een oude schuur aan de overzijde van de rivier in het oosten. U herinnert zich in dit verband ook het verhaal van de heks.
+Ook de man toont duidelijk tekenen van herkenning. Deze gaan bij hem echter gepaard met een ongelovige en steeds boosaardiger blik.
 
 Je bevindt je in een soort hal. Toortsen flakkeren en geven zicht op met jachttrofeeën gesierde muren. In het oosten zie je het voorportaal waardoor je bent binnengekomen. Een open deur in het westen geeft uitzicht op een grotere ruimte.
    Je ziet Malwin.
@@ -3290,7 +3296,8 @@ Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar
 Wat ga je nu doen? > n
 
 [ in een gangenstelsel                                 Score: 92  Moves: 597 ]
-Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
+Je bevindt je in een vochtig en kil onderaards gangenstelsel.
+De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
 
 Wat ga je nu doen? > n
 
@@ -3428,7 +3435,8 @@ Het is een zeer massieve en vrijwel lege mahoniehouten tafel.
    Je ziet een verkreukeld dokument liggen.
 
 Wat ga je nu doen? > lees dokument
-De laatste sluiers voor uw geheugen vallen nu weg. Het dokument is een soort testament, waaruit blijkt dat de eigenaar van het kasteel dit aan u heeft nagelaten. U herinnert zich dit dokument na diens overlijden in handen te hebben gekregen en op weg gegaan te zijn naar het kasteel. Het dokument moet u zijn ontfutseld door Malwin in de oude schuur. Denkend aan de capsule die u daar hebt gevonden moet hij u daar verdoofd hebben door ongemerkt iets in uw drankje te hebben gestopt.
+De laatste sluiers voor uw geheugen vallen nu weg. Het dokument is een soort testament, waaruit blijkt dat de eigenaar van het kasteel dit aan u heeft nagelaten. U herinnert zich dit dokument na diens overlijden in handen te hebben gekregen en op weg gegaan te zijn naar het kasteel.
+Het dokument moet u zijn ontfutseld door Malwin in de oude schuur. Denkend aan de capsule die u daar hebt gevonden moet hij u daar verdoofd hebben door ongemerkt iets in uw drankje te hebben gestopt.
 
 [Press any key...]
 

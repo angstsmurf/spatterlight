@@ -22,13 +22,15 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-You have dreamt it for many nights now.  The shadowy figure of a woman appearing in your bedroom, waking you from your sleep.  She fades in and out in a white haze and tells you of a story of a small town, called Tamoret, that has been taken over by an evil being from the fourth dimension.  You toss and turn as she explains a scientist, named Dr. Braindead, had built a gateway to the fourth dimension and released this being who is now planning to spread his evil across your world.  Her voice quivers as she tells you that she is powerless in your dimension and she needs you to help send this being back to where he belongs. Then you wake up to find that the white shadow of a woman to be gone. That is until tonight.  As you slowly open your eyes, there she is, standing next to your bed, more solid than you had ever seen her before.  She leans close to you and says, "Please help us.  We are desperate and he must be returned to where he belongs.  Time is short now.  Within three of your weeks he will be strong and nothing will be able to stop him.  Take my hand and come with me to Tamoret.  You our are last hope."  You hesitate, but something deep from within you makes you stretch out your hand and slowly touch hers.  All goes black for a moment and then.......
+You have dreamt it for many nights now.  The shadowy figure of a woman appearing in your bedroom, waking you from your sleep.  She fades in and out in a white haze and tells you of a story of a small town, called Tamoret, that has been taken over by an evil being from the fourth dimension.  You toss and turn as she explains a scientist, named Dr. Braindead, had built a gateway to the fourth dimension and released this being who is now planning to spread his evil across your world.  Her voice quivers as she tells you that she is powerless in your dimension and she needs you to help send this being back to where he belongs.
+Then you wake up to find that the white shadow of a woman to be gone. That is until tonight.  As you slowly open your eyes, there she is, standing next to your bed, more solid than you had ever seen her before.  She leans close to you and says, "Please help us.  We are desperate and he must be returned to where he belongs.  Time is short now.  Within three of your weeks he will be strong and nothing will be able to stop him.  Take my hand and come with me to Tamoret.  You our are last hope."  You hesitate, but something deep from within you makes you stretch out your hand and slowly touch hers.  All goes black for a moment and then.......
 
 [Press any key...]
 x
 
 [ North Main Street                                       Score: 0  Moves: 0 ]
-You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement.
+A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
 
 > s
 [ North Main Street                                       Score: 0  Moves: 1 ]
@@ -221,7 +223,8 @@ You watch the dog very closely in hopes that it may lead you somewhere.
 > z
 [z -> wait]
 [ Cemetery                                              Score: 40  Moves: 40 ]
-Suddenly the dog jumps up, with the bone firmly in its jaw, and runs out the door.  You quickly follow the dog out of the building and into the street.  You follow the dog up Main Street and then west on Park Drive.  Picking up speed, the dog enters a cemetery and zigzags its way through old tombstones, finally stopping in front of a small, worn stone. As you try to catch your breath, you notice the dog drop the bone and begin to dig a hole in front of the stone.  Within minutes the dog buries the bone and, satisfied with its work, darts off into the tall weeds of the cemetery.  You are too tired to follow it.
+Suddenly the dog jumps up, with the bone firmly in its jaw, and runs out the door.  You quickly follow the dog out of the building and into the street.  You follow the dog up Main Street and then west on Park Drive.  Picking up speed, the dog enters a cemetery and zigzags its way through old tombstones, finally stopping in front of a small, worn stone.
+As you try to catch your breath, you notice the dog drop the bone and begin to dig a hole in front of the stone.  Within minutes the dog buries the bone and, satisfied with its work, darts off into the tall weeds of the cemetery.  You are too tired to follow it.
 
 You are standing among tall weeds in a cemetery.  Visibility is very limited and you have a feeling that all is not well.  You notice the top of a large spiked iron fence some distance away, but you are not sure in what direction.
 
@@ -636,7 +639,8 @@ You are on the main street of Tamoret.  To the north and south the street contin
 
 > n
 [ North Main Street                                   Score: 105  Moves: 125 ]
-You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement.
+A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
 
 > e
 [ Gas Pumps                                           Score: 105  Moves: 126 ]
@@ -670,7 +674,8 @@ The lamp glows softly after you light it.
 
 > w
 [ North Main Street                                   Score: 105  Moves: 132 ]
-You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement.
+A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
 
 > s
 [ North Main Street                                   Score: 105  Moves: 133 ]
@@ -748,7 +753,8 @@ You are in the standing beside a very strange statue.
 
 > open hatbox
 [ Statue                                              Score: 120  Moves: 150 ]
-From the statue you hear a deep chuckle and then it says, "Another one.  I shall destroy you like I destroyed the rest.".  Suddenly the statue takes a powerful swing at you, barely missing your head. You tear off the lid of the box and thrust the box toward the statue. The pigeon, sensing its freedom, nearly knocks the box out of you hand as it madly departs its jail.  Rising high above you the pigeon swoops back down and comes to rest on the head of the statue.  The statue lets out a death defying shriek and yells, "Blasted Pigeons!"  The pigeon gently lifts off the head, circles the statue and lands on a shoulder. Filled with raged the statue takes a powerful swing at the pigeon, but misses and hits its shoulder, breaking the arm off.  The pigeon soars up, but swoops right back down and lands back on the statue's head.  Again the statue strikes out at the pigeon, missing completely, but striking its own head so powerful that the head goes flying to the ground.  You hear a soft moan and then silence.  As the statue slowly grows rigid the hand opens and a small key falls from it.
+From the statue you hear a deep chuckle and then it says, "Another one.  I shall destroy you like I destroyed the rest.".  Suddenly the statue takes a powerful swing at you, barely missing your head.
+You tear off the lid of the box and thrust the box toward the statue. The pigeon, sensing its freedom, nearly knocks the box out of you hand as it madly departs its jail.  Rising high above you the pigeon swoops back down and comes to rest on the head of the statue.  The statue lets out a death defying shriek and yells, "Blasted Pigeons!"  The pigeon gently lifts off the head, circles the statue and lands on a shoulder. Filled with raged the statue takes a powerful swing at the pigeon, but misses and hits its shoulder, breaking the arm off.  The pigeon soars up, but swoops right back down and lands back on the statue's head.  Again the statue strikes out at the pigeon, missing completely, but striking its own head so powerful that the head goes flying to the ground.  You hear a soft moan and then silence.  As the statue slowly grows rigid the hand opens and a small key falls from it.
 
 > get key
 [ Statue                                              Score: 120  Moves: 151 ]
@@ -814,7 +820,8 @@ A foul odor of death greets you as you enter this deep hole.  At your feet you n
 
 > wave cross at vampire
 [ Under the Grave                                     Score: 120  Moves: 165 ]
-You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs.
+You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
 
 > s
 [ Under Cemetery                                      Score: 120  Moves: 166 ]
@@ -831,7 +838,8 @@ You walk aimlessly around small passages until you finally come out under a cave
 
 > open coffin
 [ Under Cemetery                                      Score: 120  Moves: 169 ]
-You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You struggle to open the coffin and are about ready to give up when the lid suddenly pops open letting out a horrible stench.  From inside the coffin a corpse rolls out, stopping at your feet.
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs.
+You struggle to open the coffin and are about ready to give up when the lid suddenly pops open letting out a horrible stench.  From inside the coffin a corpse rolls out, stopping at your feet.
 
 > search corpse
 [ Under Cemetery                                      Score: 140  Moves: 170 ]
@@ -847,11 +855,13 @@ You pull the silver cross out of your pocket and wave it at the vampire. The vam
 
 > wave cross at vampire
 [ Under Cemetery                                      Score: 140  Moves: 173 ]
-You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs.
+You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
 
 > wave cross at vampire
 [ Under Cemetery                                      Score: 140  Moves: 174 ]
-You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs. You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
+You hear something behind you.  You quickly spin around and gasps as you see a figure directly in front of you, dressed in a black cape with blood dripping from his two, very large fangs.
+You pull the silver cross out of your pocket and wave it at the vampire. The vampire lunges toward you, but when he sees the cross he stops abruptly.  His eyes glows red as he pulls his cape over them and says, "Mere tokens! I will get you sooner or later."  Suddenly his body changes shape and he becomes a bat, flying off into one of the passageways.
 
 > n
 [ Under Cemetery                                      Score: 140  Moves: 175 ]
@@ -903,7 +913,8 @@ You are on the main street of Tamoret.  To the north and south the street contin
 
 > n
 [ North Main Street                                   Score: 140  Moves: 186 ]
-You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement.
+A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
 
 > e
 [ Gas Pumps                                           Score: 140  Moves: 187 ]
@@ -925,7 +936,8 @@ When you lift the handle from the gasoline pump, you hear a soft whirl. Carefull
 
 > w
 [ North Main Street                                   Score: 140  Moves: 191 ]
-You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement.
+A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
 
 > s
 [ North Main Street                                   Score: 140  Moves: 192 ]
@@ -1145,7 +1157,8 @@ You are wandering around in a very dense forest.
 
 > wait
 [ Forest                                              Score: 180  Moves: 238 ]
-From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh. The fly swoops at you from behind, but you manage to duck its blow. Missing, the fly flies directly into the web.  Its wings beat furiously as it tries to free itself, but the harder it struggles the more entangled it becomes.  In its struggle, it manages to break a few of the sticky strands. but eventually the web wins out and the fly settles down to a half hearted struggle.  During the struggle you notice that the fly has broken a scepter partly free.  It now hangs from the web by just one strand.
+From behind the fly dive bombs you, grazing you with its feet and cutting into your flesh.
+The fly swoops at you from behind, but you manage to duck its blow. Missing, the fly flies directly into the web.  Its wings beat furiously as it tries to free itself, but the harder it struggles the more entangled it becomes.  In its struggle, it manages to break a few of the sticky strands. but eventually the web wins out and the fly settles down to a half hearted struggle.  During the struggle you notice that the fly has broken a scepter partly free.  It now hangs from the web by just one strand.
 
 > wait
 [ Forest                                              Score: 180  Moves: 239 ]
@@ -1185,7 +1198,8 @@ You are wandering around in a very dense forest.
 
 > look
 [ Forest                                              Score: 200  Moves: 244 ]
-You look behind you and are almost overcome with panic as you see a giant spider is following you. The mantis slowly turns its head as it sees the spider.  The spider moves for you but the mantis is quicker and catches the spider in its powerful front legs.  Raising it up to it jaws, it pauses for a moment to inspect its catch and then jams the spider in its mouth.  You hear the sound of bone being crushed as the mantis slowly chews on it catch.  Satisfied, the mantis spreads its massive wings and slowly flies back up into the trees, out of sight.
+You look behind you and are almost overcome with panic as you see a giant spider is following you.
+The mantis slowly turns its head as it sees the spider.  The spider moves for you but the mantis is quicker and catches the spider in its powerful front legs.  Raising it up to it jaws, it pauses for a moment to inspect its catch and then jams the spider in its mouth.  You hear the sound of bone being crushed as the mantis slowly chews on it catch.  Satisfied, the mantis spreads its massive wings and slowly flies back up into the trees, out of sight.
 
 You are wandering around in a very dense forest.
 
@@ -1292,7 +1306,8 @@ You enter a small clearing in the forest.  Ahead of you, you see a very large st
 
 > w
 [ Back Porch                                          Score: 230  Moves: 267 ]
-You are standing on the small back porch of the house.  A door to the west leads into the house and to east there is a gate in a stone wall that looks to have been heavily damaged.  A path leads to the north from here. To the left of the porch is a pair of metal doors on the ground. A sign beside the back door reads:
+You are standing on the small back porch of the house.  A door to the west leads into the house and to east there is a gate in a stone wall that looks to have been heavily damaged.  A path leads to the north from here. To the left of the porch is a pair of metal doors on the ground.
+A sign beside the back door reads:
 
                   Dr. Samuel U. Braindead's Residence
                Laboratory deliveries, please press button.
@@ -1304,7 +1319,8 @@ You are standing on the small back porch of the house.  A door to the west leads
 [ Delivery Room                                       Score: 230  Moves: 268 ]
 You push the button and hear a soft whirling sound.  Suddenly, the metal doors swing open and a platform rises from beneath them.  You step on the platform and it slowly descends, the doors closing behind you.
 
-You are standing in a large brick room.  All about you are large boxes and crates and packing material, left from previous deliveries. A platform sits snugly on the floor next to the east wall.
+You are standing in a large brick room.  All about you are large boxes and crates and packing material, left from previous deliveries.
+A platform sits snugly on the floor next to the east wall.
 
    There is a small button on the wall here.
    Sitting along the north wall is small white rat.
@@ -1518,9 +1534,12 @@ Strange mist curls about your body in this chamber which seems to have no walls,
 [ Chamber of Mist                                     Score: 270  Moves: 316 ]
 The black shadow fades in, more solid than you have ever seen him. "You annoy me, human.  It is time I make short work of you so I can continue with my work in world domination.
 
-The white shadow slowly fades in to reveal that it is the same vision that visited you in your bedroom.  She floats down close to you and says, "It is fortunate that you have made it this far, but you must now heed my warnings.  This land is unlike any you have ever seen. We created it to hold him as a prisoner for all time.  You will find several sections here, each a different fold in time and each controlled by an artifact that Dr. Braindead has removed.  You must return those artifacts to their proper place but be careful.  Taking the wrong artifact into the wrong area will create an imbalance in the fabric it was created out of.  This can result in a terrible collapse of this dimension.  You must hurry now, but before you close the portal make sure that he is safely locked in in a section.  Remember that he is very dangerous now and do not trust him." Suddenly the whole area shakes violently, knocking you down. The shadow continues, "I must leave.  My very presence here is helping to destroy this fabric.  Please hurry and good luck.  I can help you no more."  With that she slowly fades out.
+The white shadow slowly fades in to reveal that it is the same vision that visited you in your bedroom.  She floats down close to you and says, "It is fortunate that you have made it this far, but you must now heed my warnings.  This land is unlike any you have ever seen.
+We created it to hold him as a prisoner for all time.  You will find several sections here, each a different fold in time and each controlled by an artifact that Dr. Braindead has removed.  You must return those artifacts to their proper place but be careful.  Taking the wrong artifact into the wrong area will create an imbalance in the fabric it was created out of.  This can result in a terrible collapse of this dimension.  You must hurry now, but before you close the portal make sure that he is safely locked in in a section.  Remember that he is very dangerous now and do not trust him." Suddenly the whole area shakes violently, knocking you down.
+The shadow continues, "I must leave.  My very presence here is helping to destroy this fabric.  Please hurry and good luck.  I can help you no more."  With that she slowly fades out.
 
-You gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area. You find that inside the hole is a dull stone that you remove then you gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area.
+You gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area.
+You find that inside the hole is a dull stone that you remove then you gently place the orb in the hole.  It fits perfectly and radiates a soft while light throughout the area.
 
 > get stone
 [ Chamber of Mist                                     Score: 270  Moves: 317 ]
@@ -1598,7 +1617,8 @@ You are inside a large stone structure with no obvious exits from it. You have t
 
 > put cross on altar
 [ Chamber of Mist                                     Score: 290  Moves: 333 ]
-As you place the cross on the altar, the room begins to vibrate violently.  From under the altar a small door knob rolls out. You pick it up just as a multitude of silver lights explode from the mirrors.  You reach for the cross, but it is too late.  The room violently erupts, flinging you outward and into darkness.  Suddenly you land with a thud and find yourself back in the chamber.
+As you place the cross on the altar, the room begins to vibrate violently.  From under the altar a small door knob rolls out.
+You pick it up just as a multitude of silver lights explode from the mirrors.  You reach for the cross, but it is too late.  The room violently erupts, flinging you outward and into darkness.  Suddenly you land with a thud and find yourself back in the chamber.
 
 Strange mist curls about your body in this chamber which seems to have no walls, floors, or ceilings, yet you feel that if you should take a step in any direction you would be somewhere else.  Strange sounds echo throughout the chamber as if a million people were whispering all at once. In the middle of the room is a strange triangular object with a hole near its apex.  The object is emitting a faint white light.
    There is a blue disposable lighter here.
@@ -1712,7 +1732,8 @@ You awake to find yourself in a vault of some sort.  The walls of the vault are 
 
 > put amulet on stand
 [ Chamber of Mist                                     Score: 330  Moves: 353 ]
-As you place the amulet on the table, the walls begin to pulsate. From one of the honeycombs section a golden horn drops out.  You pick up the horn and notice that from the honeycomb section where the horn appeared, a dark opening is there now.  Without reason you slowly enter the opening.  Suddenly the pulsating stops and you find yourself back in the chamber.
+As you place the amulet on the table, the walls begin to pulsate.
+From one of the honeycombs section a golden horn drops out.  You pick up the horn and notice that from the honeycomb section where the horn appeared, a dark opening is there now.  Without reason you slowly enter the opening.  Suddenly the pulsating stops and you find yourself back in the chamber.
 
 Strange mist curls about your body in this chamber which seems to have no walls, floors, or ceilings, yet you feel that if you should take a step in any direction you would be somewhere else.  Strange sounds echo throughout the chamber as if a million people were whispering all at once. In the middle of the room is a strange triangular object with a hole near its apex.  The object is emitting a faint white light.
    There is a blue disposable lighter here.
@@ -1965,7 +1986,9 @@ You're standing in a large structure, its walls glowing a bright green. Floating
 
 > give talisman to statue
 [ Chamber of Mist                                     Score: 380  Moves: 397 ]
-You hand the talisman to the statue, who takes it and smiles at you. The smile quickly fades as the statue turns and faces the shadow. It waves the talisman at the shadow and brilliant green light shoots from it and surrounds the shadow.  "Hurry," she says, "I cannot not hold him long.  You have done well so far but your work is not done." The statue raises her left hand and flicks a finger at you.  You suddenly find yourself back in the chamber.
+You hand the talisman to the statue, who takes it and smiles at you.
+The smile quickly fades as the statue turns and faces the shadow.
+It waves the talisman at the shadow and brilliant green light shoots from it and surrounds the shadow.  "Hurry," she says, "I cannot not hold him long.  You have done well so far but your work is not done." The statue raises her left hand and flicks a finger at you.  You suddenly find yourself back in the chamber.
 
 Strange mist curls about your body in this chamber which seems to have no walls, floors, or ceilings, yet you feel that if you should take a step in any direction you would be somewhere else.  Strange sounds echo throughout the chamber as if a million people were whispering all at once. In the middle of the room is a strange triangular object with a hole near its apex.  The object is emitting a faint white light.
    There is a blue disposable lighter here.
@@ -2004,7 +2027,8 @@ You are standing in a enormous cavern.  A thick, orange colored mist fills the c
 
 > put ring on finger
 [ Chamber of Mist                                     Score: 400  Moves: 404 ]
-You slip the ring on the finger of the hand.  The hand slowly closes and the reopens to reveal a small orange circle of light.  The circle lifts off the hand and grows larger until it is about your size. The circle drifts over you, lifting you up.  In an instant the circle disappears and you find yourself back in the chamber.
+You slip the ring on the finger of the hand.  The hand slowly closes and the reopens to reveal a small orange circle of light.  The circle lifts off the hand and grows larger until it is about your size.
+The circle drifts over you, lifting you up.  In an instant the circle disappears and you find yourself back in the chamber.
 
 Strange mist curls about your body in this chamber which seems to have no walls, floors, or ceilings, yet you feel that if you should take a step in any direction you would be somewhere else.  Strange sounds echo throughout the chamber as if a million people were whispering all at once. In the middle of the room is a strange triangular object with a hole near its apex.  The object is emitting a faint white light.
    There is a blue disposable lighter here.
@@ -2025,11 +2049,13 @@ Standing in the laboratory, you a dwarfed by an object that stands in the middle
 
 > wait
 [ Laboratory                                          Score: 500  Moves: 405 ]
-You are back in the lab, sweaty and dirty from your work.  Seeing Dr. Braindead at the control console you motion for him to shut off the archway.  He quickly punches a button and the archway shuts down. A voice from within your head says, "You have succeeded in saving my world and your world.  You shall always be a hero here but I doubt whether your world will ever know what you did.  I shall now transport you back to your home."  In an instant you find yourself back in your bedroom.  A smile crosses your face, a testament to what you have done.
+You are back in the lab, sweaty and dirty from your work.  Seeing Dr. Braindead at the control console you motion for him to shut off the archway.  He quickly punches a button and the archway shuts down.
+A voice from within your head says, "You have succeeded in saving my world and your world.  You shall always be a hero here but I doubt whether your world will ever know what you did.  I shall now transport you back to your home."  In an instant you find yourself back in your bedroom.  A smile crosses your face, a testament to what you have done.
 
 ***** You have won! *****
 
-Your score is 500 (out of 500 possible). You have visited 126 locations (out of 198 in the game)
+Your score is 500 (out of 500 possible).
+You have visited 126 locations (out of 198 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

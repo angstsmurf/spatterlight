@@ -25,13 +25,17 @@ Everything depends on you, to save your people from having to live without the p
 [Press any key...]
 
 [ Introduction.                                           Score: 0  Moves: 0 ]
-In this exciting adventure, you will be the star. Your father, King Daddy, has had the valuable Ruby of Rashmik stolen by the local wicked wizard. You have to get it back. Before we start, are you a BOY or a GIRL?
+In this exciting adventure, you will be the star. Your father, King Daddy, has had the valuable Ruby of Rashmik stolen by the local wicked wizard. You have to get it back.
+Before we start, are you a BOY or a GIRL?
 
 > boy
 are you a BOY or a GIRL?
 
 [ On the Road.                                            Score: 0  Moves: 1 ]
-You are the handsome Prince Charming. Your father is King Daddy. (That's not his real name, that's what you call him.) The symbol of the realm, the Royal Ruby of Rashmik, has been stolen by the local evil wizard, and your daddy has sent you to ask for it back. You have dressed in your shiniest armour. As you walk along you realize that it might have been a good idea to bring your horse, and some sort of weapon. Being a Prince, you have never had to think before... or do anything! At least you did your morning push-up to keep fit in case of trouble, and had your valet comb your hair! The road is long, from north to south, and there is forest to the sides. Let's see, which way were you going?..
+You are the handsome Prince Charming. Your father is King Daddy. (That's not his real name, that's what you call him.) The symbol of the realm, the Royal Ruby of Rashmik, has been stolen by the local evil wizard, and your daddy has sent you to ask for it back. You have dressed in your shiniest armour. As you walk along you realize that it might have been a good idea to bring your horse, and some sort of weapon.
+Being a Prince, you have never had to think before... or do anything! At least you did your morning push-up to keep fit in case of trouble, and had your valet comb your hair!
+The road is long, from north to south, and there is forest to the sides.
+Let's see, which way were you going?..
 
 This is the long, dusty road to the famous castle of the Weird Wizard. To the East are the terrible woods. To the West is a peasant's cottage.
 
@@ -166,7 +170,11 @@ This is the main corridor of this part of the castle. The North wall is solid st
 
 > attack knight
 [ The main corridor.                                     Score: 0  Moves: 30 ]
-The Black Knight lunges back at you, and a flurry of blows are exchanged. You are briefly beaten backwards... You thrust forward again! The Knight defends with his shield, but staggers back and collapses, wounded to the floor. He yields to you and lowers his shield to the ground.
+The Black Knight lunges back at you, and a flurry of blows are exchanged.
+You are briefly beaten backwards...
+You thrust forward again!
+The Knight defends with his shield, but staggers back and collapses, wounded to the floor.
+He yields to you and lowers his shield to the ground.
 
 > w
 [ The dragon cage.                                       Score: 0  Moves: 31 ]
@@ -281,7 +289,8 @@ This is the long, dusty road to the famous castle of the Weird Wizard. To the Ea
 
 > cast spell
 [ Home!                                                  Score: 0  Moves: 51 ]
-The army of skeletons is turned into a small coral reef! This will be a hazard to travelers and a puzzle to geologists! Was the nullarbor once a giant skeleton army??
+The army of skeletons is turned into a small coral reef!
+This will be a hazard to travelers and a puzzle to geologists! Was the nullarbor once a giant skeleton army??
 
 After defeating the skeleton army, you ride triumphantly home. King Daddy is so impressed that he abdicates immediately and allows you to rule the kingdom!
 

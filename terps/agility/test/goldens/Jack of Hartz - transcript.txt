@@ -150,7 +150,8 @@ You pick up the dead snake.
 > x undergrowth
 [x -> examine]
 [ SHADY TRAIL                                            Score: 4  Moves: 25 ]
-The undergrowth is a dense green tangle of shrubs and bushes. As you look at the undergrowth, you notice a few odd plants that you hadn't seen before.
+The undergrowth is a dense green tangle of shrubs and bushes.
+As you look at the undergrowth, you notice a few odd plants that you hadn't seen before.
 
 > n
 [ FOREST PATH                                            Score: 4  Moves: 26 ]
@@ -1406,16 +1407,15 @@ You enter the palace courtyard with Zandria at your side, and as you approach th
 > look
 [Press any key...]
 
-CONGRATULATIONS!! YOU HAVE RESCUED PRINCESS ZANDRIA, FOUND THE QUEEN'S BROOCH
-AND FINISHED THE GAME FLUSHED WITH SUCCESS AND GLORY! YOU ARE A TRUE HERO, A
-WORTHY NOBLEMAN OF THE REALM OF HARTZ!
+CONGRATULATIONS!! YOU HAVE RESCUED PRINCESS ZANDRIA, FOUND THE QUEEN'S BROOCH AND FINISHED THE GAME FLUSHED WITH SUCCESS AND GLORY! YOU ARE A TRUE HERO, A WORTHY NOBLEMAN OF THE REALM OF HARTZ!
 
 You enter the palace courtyard with Zandria at your side, and as you approach the great wooden doors leading into the palace the King and Queen walk out to greet you. The King is overjoyed to see his precious Zandria safe and sound once more. He hugs and pats her, and is rewarded with a swift nip on the shoulder. Typical. You can't help thinking what an obnoxious little beast she is, but the King is so pleased to have Zandria back that he promises you riches and titles beyond your wildest dreams!
    The lovely Princess Zandria is here.
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 45 locations (out of 47 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 45 locations (out of 47 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

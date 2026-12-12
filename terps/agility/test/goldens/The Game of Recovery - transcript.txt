@@ -28,7 +28,8 @@ This game is intended for entertainment purposes only and is not intended to sup
 The game is complex at times...this version has an expanded help message base. Use the HELP command to get hints when you're stuck.
 
 If you wish to contact the author --
-Cleveland FreeNet (216) 368-3888, mailbox # aa526. Compuserve: 73043,2422 Internet: 73043.2422@compuserve.com (or) aa526@cleveland.freenet.edu
+Cleveland FreeNet (216) 368-3888, mailbox # aa526.
+Compuserve: 73043,2422 Internet: 73043.2422@compuserve.com (or) aa526@cleveland.freenet.edu
 
 Have fun!
 
@@ -64,7 +65,8 @@ You are on the shore of a misty lake, on a small beach.
 
 > ask stranger about help
 [ Shore of Misty Lake                                    Score: 10  Moves: 2 ]
-The stranger hands you a large burlap sack. "You now have everything you need to fulfill your tasks."
+The stranger hands you a large burlap sack.
+"You now have everything you need to fulfill your tasks."
 
 You notice that a new line of words has appeared on the glowing paper.
 
@@ -170,7 +172,8 @@ A sudden cross-current has pushed the boat into the outer edge of a fast-spinnin
 [ Dock                                                  Score: 10  Moves: 12 ]
 Your rowing has brought you to safe harbor.  The stranger steers the boat alongside a weatherbeaten old dock, and ties the boat to a post.
 
-An ancient boat landing slopes down to the lake at this place. A cobbled road leads west.  In the distance you can see a high mountain.
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
    There is a misty lake here.
       There is a rowboat here. (in the lake)
          A rudder is attached to the back of the boat. (in the rowboat)
@@ -241,13 +244,15 @@ A cobbled road leads both east and west here.
 [ Chapel                                                Score: 10  Moves: 25 ]
 The shackles on your legs force you to hobble painfully.
 
-You are in a small chapel built of white limestone.  The place is cold and dusty.  Cobwebs adorn the walls and cover the small windows. There is an archway to the north.
+You are in a small chapel built of white limestone.  The place is cold and dusty.  Cobwebs adorn the walls and cover the small windows.
+There is an archway to the north.
    A little shrine is cut into the east wall.
    Kneeling at the altar is a monk.
 
 > surrender
 [ Chapel                                                Score: 40  Moves: 26 ]
-The monk goes through a doorway to the north and returns with an iron key, which he gives to you. "I think this may solve one of your problems," he says.
+The monk goes through a doorway to the north and returns with an iron key, which he gives to you.
+"I think this may solve one of your problems," he says.
 
 You notice that a new line of words has appeared on the glowing paper.
 
@@ -275,7 +280,8 @@ A cobbled road leads both east and west here.
 
 > tell beggar about merchant
 [ Village                                               Score: 60  Moves: 31 ]
-"I can see you're down and out," says the beggar. "If you go over and rob that merchant, I'll split the take with you!"
+"I can see you're down and out," says the beggar.
+"If you go over and rob that merchant, I'll split the take with you!"
 
 > no
 [ Village                                               Score: 60  Moves: 32 ]
@@ -291,7 +297,8 @@ With that, he takes you into the inn and gives some coins to the innkeeper. "Giv
 
 You notice that a new line of words has appeared on the glowing paper.
 
-This is the dark, shadowy main room of a typical country inn. The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
    There is a bar here.
    Wooden stairs lead up in the corner of the room.
    There is a large tankard here. ( on the bar )
@@ -314,7 +321,8 @@ The lantern begins to glow.
 [ Rented Room                                           Score: 60  Moves: 36 ]
 The innkeeper wrinkles his nose as he stares at you.  "You'd better get a bath, stranger," he mutters.  "You smell like a goat!"
 
-This is a little room at the inn.  The room is quite small, no more than 15' square, with a wooden bed against the north wall. There is a doorway to the east.
+This is a little room at the inn.  The room is quite small, no more than 15' square, with a wooden bed against the north wall.
+There is a doorway to the east.
    There is a wooden bed against the north wall.
    There is a straw mattress here. ( on the bed )
    There is a patchwork quilt here. ( on the mattress )
@@ -348,7 +356,9 @@ You take off the rags.
 
 > get water
 [ Bathroom                                              Score: 60  Moves: 40 ]
-All the dirt and grime that has accumulated on you washes away, leaving you feeling squeaky-clean and happy. The innkeeper steps in and takes away your old, filthy clothes. "Got to burn these," he mutters on his way out.  "Gonna have to drain that tub right away, too.  Phew!"
+All the dirt and grime that has accumulated on you washes away, leaving you feeling squeaky-clean and happy.
+The innkeeper steps in and takes away your old, filthy clothes.
+"Got to burn these," he mutters on his way out.  "Gonna have to drain that tub right away, too.  Phew!"
 
 > get all
 [ Bathroom                                              Score: 60  Moves: 41 ]
@@ -367,7 +377,8 @@ You pick up the glowing paper.
 
 > w
 [ Rented Room                                          Score: 100  Moves: 42 ]
-This is a little room at the inn.  The room is quite small, no more than 15' square, with a wooden bed against the north wall. There is a doorway to the east.
+This is a little room at the inn.  The room is quite small, no more than 15' square, with a wooden bed against the north wall.
+There is a doorway to the east.
    There is a set of new clothes here.
    There is a pair of shoes here.
    There is a gray cloak here.
@@ -394,7 +405,8 @@ You put on the cloak.
 
 > d
 [ Inn and Tavern                                       Score: 100  Moves: 47 ]
-This is the dark, shadowy main room of a typical country inn. The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
    There is a bar here.
    Wooden stairs lead up in the corner of the room.
    There is a large tankard here. ( on the bar )
@@ -450,7 +462,8 @@ The shopkeeper looks closely at your TAR.  "Hmm..." he says. "That looks interes
 
 > show rod to trader
 [ Trading Post                                         Score: 150  Moves: 57 ]
-"I've seen all I need to see," says the trader.  "I'll take the lock picks." He reaches over and takes the lock picks from you. "You can take any two things from the shelf as payment," he says.
+"I've seen all I need to see," says the trader.  "I'll take the lock picks." He reaches over and takes the lock picks from you.
+"You can take any two things from the shelf as payment," he says.
 
 You notice that a new line of words has appeared on the glowing paper.
 
@@ -522,7 +535,8 @@ This passage is so narrow, you feel like thread in a needle. An underground stre
 
 > s
 [ Crevasse                                             Score: 150  Moves: 72 ]
-You are barely able to move, it is so narrow here. A waterfall cascades from the high reaches of this crevasse, and becomes an underground stream that runs to the north.
+You are barely able to move, it is so narrow here.
+A waterfall cascades from the high reaches of this crevasse, and becomes an underground stream that runs to the north.
    There is a warped wooden bucket here.
 
 > get bucket
@@ -578,7 +592,8 @@ Paths lead off in all directions through the tall pine trees and undergrowth.
 
 > sw
 [ Pond                                                 Score: 150  Moves: 84 ]
-This is a little round clearing in the dark forest. You are standing at the edge of a small pond.  Lily pads cover the water.
+This is a little round clearing in the dark forest.
+You are standing at the edge of a small pond.  Lily pads cover the water.
 
 > fill bucket
 [ Pond                                                 Score: 150  Moves: 85 ]
@@ -667,7 +682,8 @@ A cobbled road leads both east and west here.
 
 > n
 [ Chapel                                              Score: 210  Moves: 100 ]
-You are in a small chapel built of white limestone.  The place is cold and dusty.  Cobwebs adorn the walls and cover the small windows. There is an archway to the north.
+You are in a small chapel built of white limestone.  The place is cold and dusty.  Cobwebs adorn the walls and cover the small windows.
+There is an archway to the north.
    You see a set of leg irons.
    A little shrine is cut into the east wall.
    Kneeling at the altar is a monk.
@@ -736,7 +752,8 @@ Time passes...
 
 > wait
 [ Chapel                                              Score: 280  Moves: 115 ]
-Suddenly, you see someone to whom you owe ten silver pieces, shaking his fist.  "Hey!" he shouts.  "I've been looking for you!  I've given you every chance in the world to pay me, and you're not getting away this time! I'll have you thrown in jail!"  The bill collector is very red in the face.
+Suddenly, you see someone to whom you owe ten silver pieces, shaking his fist.  "Hey!" he shouts.  "I've been looking for you!  I've given you every chance in the world to pay me, and you're not getting away this time!
+I'll have you thrown in jail!"  The bill collector is very red in the face.
 
 All you have on you is 6 silver pieces, and you need those to buy food at the inn...
 
@@ -744,9 +761,11 @@ All you have on you is 6 silver pieces, and you need those to buy food at the in
 [ Jail Cell                                           Score: 360  Moves: 116 ]
 You notice that a new line of words has appeared on the glowing paper.
 
-The collector takes your 6 silver coins.  "This isn't enough!" he yells.  "You've caused me enough trouble!  I'm having you arrested! Constable!  Constable!"
+The collector takes your 6 silver coins.  "This isn't enough!"
+he yells.  "You've caused me enough trouble!  I'm having you arrested! Constable!  Constable!"
 
-Suddenly, someone grabs your arm.  It's the constable! "You're under arrest for non-payment of debts," he says.  "Let's go."
+Suddenly, someone grabs your arm.  It's the constable!
+"You're under arrest for non-payment of debts," he says.  "Let's go."
 
 You are taken to the village jail.  The constable takes away your iron rod. "Can't let you keep this," he says.  "You'd break out in no time!"
 
@@ -771,7 +790,8 @@ The guard returns with the bill collector, who is still red-faced. "Make it fast
 
 > apologize to collector
 [ Jail Cell                                           Score: 450  Moves: 119 ]
-The bill collector's harsh expression softens. "Well, I suppose you did pay me something," he says.  "If you can make up the difference somehow, I'll get you out of here."
+The bill collector's harsh expression softens.
+"Well, I suppose you did pay me something," he says.  "If you can make up the difference somehow, I'll get you out of here."
 
 You notice that a new line of words has appeared on the glowing paper.
 
@@ -781,9 +801,11 @@ The collector takes the whip and examines it.  "Well, I might be able to sell th
 
 The collector smiles at you and departs.
 
-Later, the constable returns and unlocks your cell. "You're free to go," he says.  "Try to stay out of trouble."
+Later, the constable returns and unlocks your cell.
+"You're free to go," he says.  "Try to stay out of trouble."
 
-This jail is built of large rough fieldstones. The only opening is a narrow doorway to the south.
+This jail is built of large rough fieldstones.
+The only opening is a narrow doorway to the south.
    A wall of iron bars is to the north.
    There is an iron door here.
    A stern constable is standing here.
@@ -809,7 +831,8 @@ A cobbled road leads both east and west here.
 
 > s
 [ Inn and Tavern                                      Score: 450  Moves: 125 ]
-This is the dark, shadowy main room of a typical country inn. The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
+This is the dark, shadowy main room of a typical country inn.
+The plaster walls are supported by beams of roughly-finished dark wood. The smell of ale pervades the place, and sawdust covers the floor.
    There is a bar here.
    Wooden stairs lead up in the corner of the room.
    There is a large tankard here. ( on the bar )
@@ -850,7 +873,8 @@ A cobbled road leads both east and west here.
 [ Dock                                                Score: 660  Moves: 130 ]
 A faint cry for help echoes from across the lake.
 
-An ancient boat landing slopes down to the lake at this place. A cobbled road leads west.  In the distance you can see a high mountain.
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
    There is a misty lake here.
       There is a rowboat here. (in the lake)
          There are two oars here. (in the rowboat)
@@ -1106,7 +1130,8 @@ The person smiles at you and says, "Thanks for your help," then takes the sack a
 
 You see a light shining on the mountain to the west.
 
-An ancient boat landing slopes down to the lake at this place. A cobbled road leads west.  In the distance you can see a high mountain.
+An ancient boat landing slopes down to the lake at this place.
+A cobbled road leads west.  In the distance you can see a high mountain.
    There is a rowboat here.
       There are two oars here. (in the rowboat)
       A rudder is attached to the back of the boat. (in the rowboat)
@@ -1174,7 +1199,8 @@ The mountain is nearly impossible to climb here. You could fall to your death at
 
 > climb mountain
 [ Top of Mountain                                     Score: 660  Moves: 162 ]
-Here, on the mountain peak, you would be able to see the entire countryside if not for the thick mist that surrounds you. Snow and ice cover the rocks here -- it is very slippery.
+Here, on the mountain peak, you would be able to see the entire countryside if not for the thick mist that surrounds you.
+Snow and ice cover the rocks here -- it is very slippery.
 
 > w
 [ Mountain Pass                                       Score: 780  Moves: 163 ]

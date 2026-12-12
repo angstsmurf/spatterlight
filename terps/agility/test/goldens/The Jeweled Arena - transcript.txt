@@ -196,14 +196,16 @@ You are in the foyer to the Vered County coroner's offices. A large pair of door
 
 > e
 [ Vered County Offices                                  Score: 10    6:25 pm ]
-As you step outside, you hear the crash of thunder in the distance. The rain that's been threatening all day has finally arrived. Along with the rain you feel a chilled breeze. It seems that a cold front is passing through the city. You can use the break from the heat, though you would have preferred if it waited until you were safely home.
+As you step outside, you hear the crash of thunder in the distance.
+The rain that's been threatening all day has finally arrived. Along with the rain you feel a chilled breeze. It seems that a cold front is passing through the city. You can use the break from the heat, though you would have preferred if it waited until you were safely home.
 
 From down the road, you hear the sound of horses. A few moments later, an omnibus comes to a halt before you. "Route to Kumer," says the driver.
 
 Regalo says, "Well, good night, ma'am, I'll see you tomorrow." He then opens his umbrella and heads for home.
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    An omnibus heading towards the south is here.
    Rain is falling all about you.
@@ -214,7 +216,9 @@ Needing protection from the rain, you open your umbrella.
 
 > s
 [ Vered Road                                            Score: 10    6:37 pm ]
-You see a flash of light in the distance, soon followed by the rumble of thunder. The storm shows no sign of abating. Your tunic is getting a little damp from the rain. The northbound bus fades into the distance.
+You see a flash of light in the distance, soon followed by the rumble of thunder. The storm shows no sign of abating.
+Your tunic is getting a little damp from the rain.
+The northbound bus fades into the distance.
 
 Vered Road
 You are on the main road of Vered County. The road continues to the north and south. Amongst the shops here, there are several places of interest. To the east is Linda's Kitchen, a popular local restaurant. To the southeast is a cobbler's shop, and the southwest is a dry goods shop. To the west is the Vered Golden Harp, the best inn in the county.
@@ -231,7 +235,9 @@ You are in a cobbler's shop. There are a dozen pairs of boots and shoes on displ
 
 > buy boots
 [ Cobbler's Shop                                        Score: 20    6:39 pm ]
-You take 50 penas from your purse and make the payment. You have 7 penas in your purse. "Thank you, ma'am," says the cobbler. "If you have any problems, you know where to find me." He then places the boots before you.
+You take 50 penas from your purse and make the payment.
+You have 7 penas in your purse.
+"Thank you, ma'am," says the cobbler. "If you have any problems, you know where to find me." He then places the boots before you.
 
 > remove sandals
 [ Cobbler's Shop                                        Score: 20    6:40 pm ]
@@ -400,7 +406,9 @@ You are in the entrance to an omnibus. The seats are to the rear.
 
 > buy fare
 [ Front of Omnibus                                      Score: 20    7:35 pm ]
-You take a single pena from your purse and make the necessary payment. You have 6 penas in your purse. You drop the coin into the fare box. "Thank you," says the driver. The northbound bus fades into the distance.
+You take a single pena from your purse and make the necessary payment. You have 6 penas in your purse.
+You drop the coin into the fare box. "Thank you," says the driver.
+The northbound bus fades into the distance.
 
 The southbound bus fades into the distance.
 
@@ -414,7 +422,8 @@ The bus continues along its journey and arrives at Vered Road and Talen Avenue.
 [ Rear of Omnibus                                       Score: 20    7:36 pm ]
 
 Rear of Omnibus
-You are in the rear area of an omnibus. Several people, also preferring to ride instead of walk, take up most of the seats. The driver is in the front of the bus. An exit leads to the street. The only empty seat you find is next to a scruffy-looking boy with a stones set on his lap. Since you need a rest, you sit next to him. "Care for a game, miss?" he asks, "We can play for a pena a point."
+You are in the rear area of an omnibus. Several people, also preferring to ride instead of walk, take up most of the seats. The driver is in the front of the bus. An exit leads to the street.
+The only empty seat you find is next to a scruffy-looking boy with a stones set on his lap. Since you need a rest, you sit next to him. "Care for a game, miss?" he asks, "We can play for a pena a point."
 
 > play game
 [ Rear of Omnibus                                       Score: 30    7:51 pm ]
@@ -452,7 +461,8 @@ Needing protection from the rain, you open your umbrella.
 [ Stone Road                                            Score: 30    7:57 pm ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
    Rain is falling all about you.
 
 > s
@@ -542,7 +552,8 @@ You are on Higal Road. The road continues to the north and south. Various shops 
 
 > open umbrella
 [ Higal Road                                            Score: 50    8:14 pm ]
-Needing protection from the rain, you open your umbrella. Your tunic is getting wet. This is not good for your health, considering that this is your first day out of bed after a bout with the flu.
+Needing protection from the rain, you open your umbrella.
+Your tunic is getting wet. This is not good for your health, considering that this is your first day out of bed after a bout with the flu.
 
 > s
 [ Higal and Stone                                       Score: 50    8:17 pm ]
@@ -558,7 +569,8 @@ You are at the intersection of Stone Road and Higal Road. Stone Road continues t
 [ Stone Road                                            Score: 50    8:20 pm ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
    Rain is falling all about you.
    Leron, a county protector stands here, curious as to what has happened.
       A dazzling gold necklace set with thirteen sapphires is here.
@@ -697,7 +709,8 @@ You are in Gwenden's bedroom. To the west is a jeweler's workshop.
 
 > remove all
 [ Gwenden's Room                                        Score: 70    8:53 pm ]
-You take off your dirty tunic and place it into a hamper. You then get out a fresh tunic and place them aside for a later time. You remove the town backpack.
+You take off your dirty tunic and place it into a hamper.
+You then get out a fresh tunic and place them aside for a later time. You remove the town backpack.
 
 > get dry
 [ Gwenden's Room                                        Score: 70    8:54 pm ]
@@ -755,7 +768,8 @@ You are now wearing the town backpack.
 
 > get all
 [ Bedroom                                               Score: 70   10:04 am ]
-You are now carrying the bursday newspaper. You are now carrying the ceramic jar. You are now carrying the sheathed cutter.
+You are now carrying the bursday newspaper. You are now carrying the ceramic jar.
+You are now carrying the sheathed cutter.
 
 > i
 [i -> inventory]
@@ -803,7 +817,8 @@ You are in kitchen. Presently, Estra and Leron share the kitchen chores. They ar
 
 > open cabinet
 [ Kitchen                                               Score: 70   10:10 am ]
-As you open the cabinet, a grasshopper jumps out. The kitchen cabinet is now open. Inside, you see the following:
+As you open the cabinet, a grasshopper jumps out. The kitchen cabinet is now open.
+Inside, you see the following:
    A bag of oats is here.
 
 Kitchen
@@ -865,7 +880,8 @@ You are at the intersection of Stone Road and Higal Road. Stone Road continues t
 [ Stone Road                                            Score: 90   10:27 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > ne
 [ Kumer and Stone                                       Score: 90   10:30 am ]
@@ -878,7 +894,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                  Score: 90   10:31 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > e
 [ Kumer Protector's Office                              Score: 90   10:32 am ]
@@ -963,7 +980,8 @@ You are in the Kumer Protector's Office. To the west is the case morgue, where r
 [ Kumer County Offices                                  Score: 90   10:58 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > w
 [ Kumer and Stone                                       Score: 90   10:59 am ]
@@ -1019,7 +1037,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                  Score: 90   11:21 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    An artist who specializes in making sketches is here.
 
 > sw
@@ -1034,7 +1053,8 @@ You are in the Kumer County Jail.
 [ Kumer County Offices                                 Score: 100   11:23 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > w
 [ Kumer and Stone                                      Score: 100   11:24 am ]
@@ -1047,7 +1067,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Stone Road                                           Score: 100   11:27 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > n
 [ Filipe's Goldsmith Shop                              Score: 100   11:28 am ]
@@ -1066,7 +1087,8 @@ You hand the drawing to Filipe, who examines it for a moment.
 [ Stone Road                                           Score: 100   11:30 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > ne
 [ Kumer and Stone                                      Score: 100   11:33 am ]
@@ -1133,7 +1155,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Stone Road                                           Score: 100   11:57 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > w
 [ Higal and Stone                                      Score: 100   12:00 pm ]
@@ -1156,7 +1179,8 @@ You are in a bakery off Higal Road. The room has the smell of fresh bread and mu
 
 > buy muffin
 [ Bakery                                               Score: 110   12:05 pm ]
-You take a single pena from your purse and make the necessary payment. You have 9 penas in your purse. The baker places a piping hot blueberry muffin on the counter.
+You take a single pena from your purse and make the necessary payment. You have 9 penas in your purse.
+The baker places a piping hot blueberry muffin on the counter.
 
 > get muffin
 [ Bakery                                               Score: 110   12:06 pm ]
@@ -1224,7 +1248,8 @@ She then heads for a red house numbered 212 and goes inside.
 
 > score
 [ Bayside Street                                       Score: 120   12:28 pm ]
-Your score is 120 (out of 300 possible). You have visited 40 locations (out of 124 in the game)
+Your score is 120 (out of 300 possible).
+You have visited 40 locations (out of 124 in the game)
 
 > w
 [ Kumer and Bayside                                    Score: 120   12:31 pm ]
@@ -1244,7 +1269,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                 Score: 120   12:40 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > s
 [ Courthouse                                           Score: 120   12:41 pm ]
@@ -1261,7 +1287,8 @@ The magistrate issues a warrant to search Ruben's home on Bayside Street.
 [ Kumer County Offices                                 Score: 120   12:52 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > w
 [ Kumer and Stone                                      Score: 120   12:53 pm ]
@@ -1308,7 +1335,8 @@ The southbound bus fades into the distance.
 From down the road, you hear the sound of horses. A few moments later, an omnibus comes to a halt before you. "Route to Vered," says the driver.
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    An omnibus heading towards the north is here.
 
@@ -1336,7 +1364,8 @@ You tell her about her husband's arrest.
 
 "Let me guess, Gwenden put you up to this. Well played. You actually had me going for a while. I suppose it's only fair after what I did with her sandals. I'll let her know."
 
-"You're right about Dame Gwenden's involvement, but wrong about the jest. You did read this morning's paper about Gwenden's capture of a jewelry thief? That was your husband. I have a warrant to search your house for other items that he has recently stolen." You show her the warrant.
+"You're right about Dame Gwenden's involvement, but wrong about the jest.
+You did read this morning's paper about Gwenden's capture of a jewelry thief? That was your husband. I have a warrant to search your house for other items that he has recently stolen." You show her the warrant.
 
 She takes the warrant and reads through it. "Signed by a Kumer County magistrate, I see. It looks real enough, I must admit." She hands the warrant back to you. "But the papers said he was married to a baker on Higal Road."
 
@@ -1367,7 +1396,8 @@ You are in the foyer to the Vered County coroner's offices. A large pair of door
 [ Vered County Offices                                 Score: 120    1:47 pm ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    Miranda is here.
 
@@ -1460,7 +1490,8 @@ There are dozens of pieces of poetry here. The first you read goes something lik
 
 So much for the efficacy of the queen's literacy program. Do you dare read another one? Well, there can't possibly be one worse than the first. You decide to try one more.
 
-As I watch the bird that sails across the sky, I lift my heart with joy and begin to sing; And if I could change myself and then take wing, I'll be free from the world as I glide through the clouds up high. I'll light in the forest and gaze upon the trees, Away from the crowds of dirty Kumeran, Where the canopy protects me from the sun And no sound stirs but the wind, the brook, and the bees. Away from the city that's infested with plague and guilt, Away from the bustle that makes you tired so soon, Away from the rain that remains well past its need, We have our freedom in a place where nothing's built We have our freedom to chant a lovely tune, We have our freedom from temptation and from greed.
+As I watch the bird that sails across the sky, I lift my heart with joy and begin to sing; And if I could change myself and then take wing, I'll be free from the world as I glide through the clouds up high. I'll light in the forest and gaze upon the trees, Away from the crowds of dirty Kumeran, Where the canopy protects me from the sun And no sound stirs but the wind, the brook, and the bees.
+    Away from the city that's infested with plague and guilt, Away from the bustle that makes you tired so soon, Away from the rain that remains well past its need, We have our freedom in a place where nothing's built We have our freedom to chant a lovely tune, We have our freedom from temptation and from greed.
 
                                  - Miranda Tesen
 
@@ -1494,7 +1525,8 @@ You are now carrying the bronze pen.
 
 > put pen in hole
 [ Den                                                  Score: 120    2:44 pm ]
-"You place the pen into the hole for a moment and take it back out." You hear a slight click and you hear a movement on the side of the desk.
+"You place the pen into the hole for a moment and take it back out."
+You hear a slight click and you hear a movement on the side of the desk.
 
 You look at the side of a desk and see a secret compartment. You notice several pieces of jewelry there.
 
@@ -1590,7 +1622,8 @@ You are on the main road of Vered County. The road continues to the north and so
 The northbound bus fades into the distance.
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
 
 > n
@@ -1624,7 +1657,8 @@ You knock solidly on the door for a moment. A butler answers the door promptly. 
 
 > buy butler
 [ Drawing Room                                         Score: 120    3:53 pm ]
-You decide that a little gratuity may help you in your quest. You take a single pena from your purse and make the necessary payment. You have 8 penas in your purse.
+You decide that a little gratuity may help you in your quest.
+You take a single pena from your purse and make the necessary payment. You have 8 penas in your purse.
 
 He accepts the coin and says, "I shall see if she is available." He returns in a couple minutes and says, "The Lady Arena shall see you. Follow me."
 
@@ -1640,7 +1674,8 @@ The count looks over your for a few moments and sniffs. "Not even a full master 
 
 "Oh, very well. Just don't let him waste too much of your time either." The count then leaves the room.
 
-"Don't mind my husband," says Arena. "He's a bit sore about the robbery. I presume that's what the visit is about. Please sit down and tell me what you've found."
+"Don't mind my husband," says Arena. "He's a bit sore about the robbery.
+I presume that's what the visit is about. Please sit down and tell me what you've found."
 
 Drawing Room
 You are in the drawing room of the Vered County Mansion.
@@ -1674,7 +1709,8 @@ You are at the southernmost part of the Royal Circle. The circle continues to th
 [ Vered County Offices                                 Score: 120    4:04 pm ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
 
 > s
@@ -1729,7 +1765,8 @@ You are on Bayside Street, on the summit of South Hill. To the east, the road he
 
 > enter alley
 [ Alley next to 212 Bayside                            Score: 120    4:56 pm ]
-You glance into the alley next to 212 Bayside Street. Since you cannot give up on finding the pin yet, you should check even the smelliest of places.
+You glance into the alley next to 212 Bayside Street.
+Since you cannot give up on finding the pin yet, you should check even the smelliest of places.
 
 Alley next to 212 Bayside
 You are in an alley next to 212 Bayside Street. The way to the next street is blocked by a mound of trash with a hole burrowed in it. It appears to be some sort of nest. From the stench, you can conclude that only one type of animal could be living in the nest. The exit, and better air, is to the north.
@@ -1773,7 +1810,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                 Score: 130    5:11 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > e
 [ Kumer Protector's Office                             Score: 130    5:12 pm ]
@@ -1790,7 +1828,8 @@ You are in the office of Thered, the highmaster of Kumer.
 
 > give jewelry to thered
 [ Highmaster's Office                                  Score: 140    5:14 pm ]
-You hand over all the jewelry you recovered to the highmaster. He looks over it for a few minutes and decides how satisfactory your work was. "Very good work, Master Leron. I knew you were the right choice. Go home and get some rest. You can start on the normal day shift tomorrow. There'll probably be a hearing for Ruben tomorrow, so be prompt."
+You hand over all the jewelry you recovered to the highmaster.
+He looks over it for a few minutes and decides how satisfactory your work was. "Very good work, Master Leron. I knew you were the right choice. Go home and get some rest. You can start on the normal day shift tomorrow. There'll probably be a hearing for Ruben tomorrow, so be prompt."
 
 > n
 [ Kumer Protector's Office                             Score: 140    5:15 pm ]
@@ -1802,7 +1841,8 @@ You are in the Kumer Protector's Office. To the west is the case morgue, where r
 [ Kumer County Offices                                 Score: 140    5:16 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > w
 [ Kumer and Stone                                      Score: 140    5:17 pm ]
@@ -1815,7 +1855,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Stone Road                                           Score: 140    5:20 pm ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > w
 [ Higal and Stone                                      Score: 140    5:23 pm ]
@@ -1904,7 +1945,8 @@ You are now wearing the town backpack.
 
 > get all
 [ Gwenden's Room                                       Score: 140    7:05 am ]
-You are now carrying the closed umbrella. You are now carrying the dry towel. You are now carrying the wooden nightstick.
+You are now carrying the closed umbrella. You are now carrying the dry towel.
+You are now carrying the wooden nightstick.
 
 > i
 [i -> inventory]
@@ -1950,7 +1992,8 @@ You are in The Jeweled Arena, one of the finest jewelry shops in Kumeran. Though
 [ Stone Road                                           Score: 140    7:20 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
 
 > ne
 [ Kumer and Stone                                      Score: 140    7:23 am ]
@@ -1963,7 +2006,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                 Score: 140    7:24 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
 
 > s
 [ Courthouse                                           Score: 140   10:00 am ]
@@ -2036,7 +2080,8 @@ If the Restday newspaper does not include an official statement by her loftiness
 [ Kumer County Offices                                 Score: 140   10:02 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    Miranda is here.
 
 > w
@@ -2088,7 +2133,8 @@ You are on the main road of Vered County. The road continues to the north and so
 [ Vered County Offices                                 Score: 140   10:43 am ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    Miranda is here.
 
@@ -2182,7 +2228,8 @@ You are in a smithy. All about you are the various implements of the blacksmith'
 
 > move anvil with fernando
 [ Smithy                                               Score: 140   11:29 am ]
-The two of you work together to lift the anvil and move it. When the anvil and its block are moved aside, you notice a hole in the floor that was covered by the anvil block.
+The two of you work together to lift the anvil and move it.
+When the anvil and its block are moved aside, you notice a hole in the floor that was covered by the anvil block.
 
 Smithy
 You are in a smithy. All about you are the various implements of the blacksmith's trade. The place looks much the same as it has over the past twenty years, except that the floor looks new.
@@ -2417,7 +2464,8 @@ You are at the southernmost part of the Royal Circle. The circle continues to th
 [ Vered County Offices                                 Score: 170    1:03 pm ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    Miranda is here.
 
@@ -2439,7 +2487,9 @@ You are in a dry goods shop. About you are various goods that are for sale. Thes
 
 > buy whistle
 [ Dry Goods Shop                                       Score: 170    1:13 pm ]
-"That'll be three penas, please," says the clerk. You take 3 penas from your purse and make the payment. You have 3 penas in your purse. After you pay the clerk, he hands you the whistle.
+"That'll be three penas, please," says the clerk.
+You take 3 penas from your purse and make the payment. You have 3 penas in your purse.
+After you pay the clerk, he hands you the whistle.
 
 > ne
 [ Vered Road                                           Score: 170    1:14 pm ]
@@ -2453,7 +2503,8 @@ You are on the main road of Vered County. The road continues to the north and so
 [ Vered County Offices                                 Score: 170    1:22 pm ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    Miranda is here.
 
@@ -2712,7 +2763,8 @@ Yes or no?  y
 [ Main Lawn of Valda Hall                              Score: 210    7:12 am ]
 Well, don't say I didn't warn you. While he can naturally figure out what you are planning from your thoughts, you decide it's best to state your proposal aloud. "Your highness, I read about telepathic bonding while I was studying at Magician Hall, but I've never experienced it. I feel as if I belong near you, but it's a different form of desire than I've ever known."
 
-"Telepathic bonding is an irresistible force," says the king, "and it inevitably leads to some strong relationship. What type is for us to decide. I know that you are strongly attached to another, a mastercrafter, I believe."
+"Telepathic bonding is an irresistible force," says the king, "and it inevitably leads to some strong relationship. What type is for us to decide.
+I know that you are strongly attached to another, a mastercrafter, I believe."
 
 "Her name is Dora, and not even a telepathic bond can overcome that. She and I are planning to get married on the first day of the festival. Perhaps our relationship should be a merely professional one."
 
@@ -2838,7 +2890,8 @@ As you leave, the king says, "Good morning my love.  I look forward to when you 
 You step into the carriage. As soon as you enter, the driver cracks his whip and you head off towards the south. After several minutes, you arrive just outside The Jeweled Arena on Stone Road. You then get out of the carriage and it heads back towards Valda Hall.
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
    Miranda is here.
 
 > s
@@ -2969,7 +3022,8 @@ You are at the southernmost part of the Royal Circle. The circle continues to th
 [ Vered County Offices                                 Score: 220    8:16 am ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
 
 > w
@@ -2996,7 +3050,9 @@ The boy you played stones with a couple days ago waits in the foyer. He stands u
 
 > buy boy
 [ Coroner's Foyer                                      Score: 230    8:18 am ]
-You take 10 penas from your purse and make the payment. You have no money in your purse. "Thanks ma'am," says the boy, accepting your payment. "It's good doing business with you. Perhaps we can have a rematch some day. Here's your puzzle." He then hands you back the wooden puzzle, fully assembled.
+You take 10 penas from your purse and make the payment.
+You have no money in your purse.
+"Thanks ma'am," says the boy, accepting your payment. "It's good doing business with you. Perhaps we can have a rematch some day. Here's your puzzle." He then hands you back the wooden puzzle, fully assembled.
 
 > w
 [ Assistant Coroner's Office                           Score: 230    8:19 am ]
@@ -3069,7 +3125,8 @@ You are in the foyer to the Vered County coroner's offices. A large pair of door
 [ Vered County Offices                                 Score: 240   10:53 am ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    The duchess's carriage stands in the street.
    A scruffy-looking boy is here.
@@ -3132,7 +3189,8 @@ You are at the southernmost part of the Royal Circle. The circle continues to th
 [ Vered County Offices                                 Score: 240   11:16 am ]
 
 Vered County Offices
-You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall. To the northeast is the protector's office and to the east is the county jail.
+You are at the northern part of Vered Road, where most of the offices for Vered County are located. To the north, Vered Road comes to an end at the Royal Circle. To the south, the road continues into the heart of the county. To the west are the coroner's offices. To the southwest is a path leading behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
    A sign indicates that the city bus line has a stop here.
    The duchess's carriage stands in the street.
    A scruffy-looking boy is here.
@@ -3160,7 +3218,8 @@ You are in a carriage in the courtyard of the Kumer County Offices.
 You step out of the carriage.
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    A scruffy-looking boy is here.
 
@@ -3202,7 +3261,8 @@ You are in the Kumer Protector's Office. To the west is the case morgue, where r
 [ Kumer County Offices                                 Score: 240   11:42 am ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    Master Leron, the highmaster's case assistant, is helping you today.
    A scruffy-looking boy is here.
@@ -3220,7 +3280,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Stone Road                                           Score: 240   11:46 am ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
    Master Leron, the highmaster's case assistant, is helping you today.
    A scruffy-looking boy is here.
 
@@ -3492,7 +3553,8 @@ You are in The Jeweled Arena, one of the finest jewelry shops in Kumeran. Though
 [ Stone Road                                           Score: 260   12:45 pm ]
 
 Stone Road
-You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street. To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
+You are at Stone Road, a street noted for its master crafters (especially those involved in the jewelry trade, hence the name). The two most prominent shops are number 11 (Filipe's Goldsmith Shop) on the north side and number 18 (The Jeweled Arena) on the south side of the street.
+To the northeast, the road continues until it intersects with Kumer Road. To the west, the road intersects with Higal Road.
    Master Leron, the highmaster's case assistant, is helping you today.
    A scruffy-looking boy is here.
 
@@ -3509,7 +3571,8 @@ You are at the intersection of Kumer Road and Stone Road. You are now in the mos
 [ Kumer County Offices                                 Score: 260   12:49 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    Master Leron, the highmaster's case assistant, is helping you today.
    A scruffy-looking boy is here.
@@ -3565,7 +3628,8 @@ You are in the west wing of the capitol. The capitol's foyer is to the east. Var
 
 > w
 [ Committee Room                                       Score: 260    1:13 pm ]
-Leron hands his sword to one of the knight and follows. When you enter the conclave room, you quickly realize that they are debating the question of the succession of the crown. The present speaker is Hudan, count of Vered, and he is speaking against the marriage.
+Leron hands his sword to one of the knight and follows.
+When you enter the conclave room, you quickly realize that they are debating the question of the succession of the crown. The present speaker is Hudan, count of Vered, and he is speaking against the marriage.
 
 "Your Grace," he says, addressing the chair, "I am alarmed to hear that such a childish pair is to rule our kingdom. The pair of them is barely of age, and in fact I believe that the king is only of age through declaration. How can we do this during a time of crisis?"
 
@@ -3652,7 +3716,8 @@ You are in a carriage in the courtyard of the Kumer County Offices.
 You step out of the carriage.
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    Master Leron, the highmaster's case assistant, is helping you today.
    A scruffy-looking boy is here.
@@ -3696,7 +3761,8 @@ You are in the Kumer Protector's Office. To the west is the case morgue, where r
 [ Kumer County Offices                                 Score: 280    2:08 pm ]
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    Gwenden, Queen of Valdalan, is here.
    A scruffy-looking boy is here.
@@ -3784,7 +3850,8 @@ You are in a carriage in the courtyard of the Kumer County Offices.
 You step out of the carriage.
 
 Kumer County Offices
-You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic. To the west is the intersection of Kumer Road and Stone Road.
+You are in a courtyard surrounded by several county offices. To the east are the offices of the County Protectorate. To the southeast is the county records hall. To the south is the county courthouse. Next to the courthouse to the southwest, is the county jail. To the north is a healing clinic.
+To the west is the intersection of Kumer Road and Stone Road.
    The duchess's carriage stands in the street.
    Gwenden, Queen of Valdalan, is here.
    Amanda Green, a master healer from Panuchet, is here.
@@ -3848,7 +3915,8 @@ You are in the principal healing center in Kumer County.
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 300 (out of 300 possible). You have visited 82 locations (out of 124 in the game)
+Your score is 300 (out of 300 possible).
+You have visited 82 locations (out of 124 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

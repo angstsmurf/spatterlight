@@ -57,7 +57,8 @@ Halfway down the stairs you decide wether or not to continue. It is decision tim
 
 > d
 [ Bottom of stairs                                        Score: 0  Moves: 2 ]
-You are now at the entrance to the labyrinth. Everywhere has a dark, dank look and feel. A cold shiver runs up and down your back. There are tunnels leading off to the EAST and SOUTH.
+You are now at the entrance to the labyrinth. Everywhere has a dark, dank look and feel. A cold shiver runs up and down your back.
+There are tunnels leading off to the EAST and SOUTH.
 
 > s
 [ Dungeon                                                 Score: 0  Moves: 3 ]
@@ -164,7 +165,8 @@ You have entered the remnants of large room, which was painted in a purple colou
 > x picture
 [x -> examine]
 [ Purple Room                                            Score: 0  Moves: 24 ]
-This appears to be a picture of the resident. from his outfit, he was either in fancy dress or was a magician. Upon his robe, lies a strange symbol with the word SHAZAAM written in large letters upon the bottom of the symbol. The picture description in the bottom corner says, 'Elbereth of Time & Knowledge'.
+This appears to be a picture of the resident. from his outfit, he was either in fancy dress or was a magician. Upon his robe, lies a strange symbol with the word SHAZAAM written in large letters upon the bottom of the symbol.
+The picture description in the bottom corner says, 'Elbereth of Time & Knowledge'.
 
 > shazaam
 [ Cavern                                                 Score: 0  Moves: 25 ]
@@ -282,12 +284,8 @@ You have walked into a clearing. Another river flows to the EAST. The clearing h
 
 > cut tree
 [ Clearing                                               Score: 0  Moves: 47 ]
-You hack and slash at the large tree until it tumbles to the ground. The tree
-is tall enough to be used as a makeshift bridge. You bravely stride across
-until you reach the other side.
-   Just in time the bank is unable to take the weight of such a tree and
-starts to crumble. The tree starts to shift and it's within seconds that the
-tree starts to sail down the river.
+You hack and slash at the large tree until it tumbles to the ground. The tree is tall enough to be used as a makeshift bridge. You bravely stride across until you reach the other side.
+   Just in time the bank is unable to take the weight of such a tree and starts to crumble. The tree starts to shift and it's within seconds that the tree starts to sail down the river.
 
 You are on the other bank, and it's appearence is like that of the other clearing. To the NORTH lies a small wooden hut.
 

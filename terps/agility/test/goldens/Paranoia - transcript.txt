@@ -27,13 +27,18 @@ YOUR MISSION:
   It is the era of 2467.  You are a Troubleshooter clone unit on a secret assignment on GDH7-beta.  You have specially selected to single handedly wipe out a den of traitorous Christmas activity.  Your mission is to go to Goods Distribution Hall 7-beta and assess any Christmas activity you find there.  You are to infiltrate these Christmas celebrants, locate their ringleader, an unknown master retailer, and bring him back for execution and trial.
 
 HOW TO PLAY:
-  Just press <RETURN> until you are asked to make a choice. Select '1' or '2' or whatever for your choice, then press <RETURN>. You may select 'S' at any time to get a display of your status. Always choose the least dangerous option.  Continue doing this until you win. At times you will use a skill or engage in combat and and will be informed of the outcome.  These sections will be self explanatory.
+  Just press <RETURN> until you are asked to make a choice.
+  Select '1' or '2' or whatever for your choice, then press <RETURN>.
+  You may select 'S' at any time to get a display of your status.
+  Always choose the least dangerous option.  Continue doing this until you win. At times you will use a skill or engage in combat and and will be informed of the outcome.  These sections will be self explanatory.
 
 HOW TO DIE:
-  As Philo-R-DMD you will die at times during the adventure. When this happens you will be given an new clone at a particular location. The new Philo-R will usually have to retrace some of the old Philo-R's path; hopefully he won't make the same mistake as his predecessor.
+  As Philo-R-DMD you will die at times during the adventure.
+  When this happens you will be given an new clone at a particular location. The new Philo-R will usually have to retrace some of the old Philo-R's path; hopefully he won't make the same mistake as his predecessor.
 
 HOW TO WIN:
-  Simply complete the mission before you expend all six clones. If you make it, congratulations, you win. If not, you lose and must try again.
+  Simply complete the mission before you expend all six clones. If you make it, congratulations, you win.
+  If not, you lose and must try again.
 
 [Press any key...]
 
@@ -55,20 +60,16 @@ The printing on the folder says "Experimental Self Briefing."
 You open it and begin to read the following:
 Step 1: Compel the briefing subject to attend the briefing.
         Note: See Experimental Briefing Sub Form Indigo-WY-2,
-        'Experimental Self Briefing Subject Acquisition Through The Use Of
-         Neurotoxin Room Foggers.'
+        'Experimental Self Briefing Subject Acquisition Through The Use Of Neurotoxin Room Foggers.'
 Step 2: Inform the briefing subject that the briefing has begun.
         ATTENTION: THE BRIEFING HAS BEGUN.
 Step 3: Present the briefing material to the briefing subject.
         GREETINGS TROUBLESHOOTER.
         YOU HAVE BEEN SPECIALLY SELECTED TO SINGLEHANDEDLY
         WIPE OUT A DEN OF TRAITOROUS CHRISTMAS ACTIVITY.  YOUR MISSION IS TO
-        GO TO GOODS DISTRIBUTION HALL 7-BETA AND ASSESS ANY CHRISTMAS ACTIVITY
-        YOU FIND THERE.  YOU ARE TO INFILTRATE THESE CHRISTMAS CELEBRANTS,
-        LOCATE THEIR RINGLEADER, AN UNKNOWN MASTER RETAILER, AND BRING HIM
+        GO TO GOODS DISTRIBUTION HALL 7-BETA AND ASSESS ANY CHRISTMAS ACTIVITY YOU FIND THERE.  YOU ARE TO INFILTRATE THESE CHRISTMAS CELEBRANTS, LOCATE THEIR RINGLEADER, AN UNKNOWN MASTER RETAILER, AND BRING HIM
         BACK FOR EXECUTION AND TRIAL.  THANK YOU.  THE COMPUTER IS YOUR FRIEND.
-Step 4: Sign the briefing subject's briefing release form to indicate that
-        the briefing subject has completed the briefing.
+Step 4: Sign the briefing subject's briefing release form to indicate that the briefing subject has completed the briefing.
         ATTENTION: PLEASE SIGN YOUR BRIEFING RELEASE FORM.
 Step 5: Terminate the briefing
         ATTENTION: THE BRIEFING IS TERMINATED.
@@ -95,7 +96,8 @@ Before too long the car comes to a stop.  You can see signs for GDH7-beta throug
 
 > 1
 [ Goods Centre 7-beta                                   Score: 100  Moves: 5 ]
-You manage to pull yourself out of the tubecar and look around.  Before you is one of the most confusing things you have ever seen, a hallway that is simultaneously both red and green clearance.  If this is the result of Christmas then it's easy to see the evils inherent in its practice. You are in the heart of a large goods distribution centre.  You can see all about you evidence of traitorous secret society Christmas celebration; rubber faced robots whiz back and forth selling toys to holiday shoppers, simul-plast wreaths hang from every light fixture, while ahead in the shadows is a citizen wearing a huge red synthetic flower.
+You manage to pull yourself out of the tubecar and look around.  Before you is one of the most confusing things you have ever seen, a hallway that is simultaneously both red and green clearance.  If this is the result of Christmas then it's easy to see the evils inherent in its practice.
+You are in the heart of a large goods distribution centre.  You can see all about you evidence of traitorous secret society Christmas celebration; rubber faced robots whiz back and forth selling toys to holiday shoppers, simul-plast wreaths hang from every light fixture, while ahead in the shadows is a citizen wearing a huge red synthetic flower.
 
   1 - Continue with game
 
@@ -107,7 +109,8 @@ You are searching Goods Distribution Hall 7-beta.
 
 > 1
 [ Goods Centre 7-beta                                   Score: 100  Moves: 7 ]
-You walk to the centre of the hall, ogling like an infrared fresh from the clone vats.  Towering before you is the most unearthly thing you have ever seen, a green multi armed mutant horror hulking 15 feet above your head. Its skeletal body is draped with hundreds of metallic strips (probably to negate the effects of some insidious mutant power), and the entire hideous creature is wrapped in a thousand blinking hazard lights.  It's times like this when you wish you'd had some training for this job.  Luckily the creature doesn't take notice of you but stands unmoving, as though waiting for a summons from its dark lord, the Master Retailer.
+You walk to the centre of the hall, ogling like an infrared fresh from the clone vats.  Towering before you is the most unearthly thing you have ever seen, a green multi armed mutant horror hulking 15 feet above your head.
+Its skeletal body is draped with hundreds of metallic strips (probably to negate the effects of some insidious mutant power), and the entire hideous creature is wrapped in a thousand blinking hazard lights.  It's times like this when you wish you'd had some training for this job.  Luckily the creature doesn't take notice of you but stands unmoving, as though waiting for a summons from its dark lord, the Master Retailer.
 
 WHAM, suddenly you are struck from behind.
 
@@ -154,18 +157,20 @@ You release the megabolts on the blast door, then strain against it with your aw
 
   1 - You appreciate his courtesy and voice an objection
   2 - After your head is removed from the cannon, you register as a mutant
-  3 - After your head is removed from the cannon, you go to the unregistered
-      mutant identification and elimination seminar
+  3 - After your head is removed from the cannon, you go to the unregistered mutant identification and elimination seminar
 
 > 3
 [ Lecture Hall                                         Score: 100  Moves: 14 ]
-"Come with me please, Troubleshooter," says the Green clearance technician after he has dislodged your head from the cannon.  "You have been participating in the Troubleshooter Training Course since you got off the tube car in GDH7-beta," he explains as he leads you down a corridor.  "The entire Christmas assignment was a test mission to assess your current level of training.  You didn't do so well.  We're going to start at the beginning with the other student.  Ah, here we are, the mutant identification and elimination lecture."  He shows you into a vast lecture hall filled with empty seats. There is only one other student here, a Troubleshooter near the front row playing with his Action Troubleshooter(tm) figure.  "Find a seat and I will begin," says the instructor.
+"Come with me please, Troubleshooter," says the Green clearance technician after he has dislodged your head from the cannon.  "You have been participating in the Troubleshooter Training Course since you got off the tube car in GDH7-beta," he explains as he leads you down a corridor.  "The entire Christmas assignment was a test mission to assess your current level of training.  You didn't do so well.  We're going to start at the beginning with the other student.  Ah, here we are, the mutant identification and elimination lecture."  He shows you into a vast lecture hall filled with empty seats.
+There is only one other student here, a Troubleshooter near the front row playing with his Action Troubleshooter(tm) figure.  "Find a seat and I will begin," says the instructor.
 
   1 - Continue with game
 
 > 1
 [ Lecture Hall                                         Score: 100  Moves: 15 ]
-"I am Plato-B-PHI, head of mutant propaganda here at the training course. If you have any questions about mutants please come to me.  Today I will be talking about mutant detection.  Detecting mutants is very easy.  One simply watches for certain tell tale signs, such as the green scaly skin, the third arm growing from the forehead, or other similar disfigurements so common with their kind.  There are, however, a few rare specimens that show no outward sign of their treason.  This has been a significant problem, so our researchers have been working on a solution.  I would like a volunteer to test this device," he says, holding up a ray gun looking thing.  "It is a mutant detection ray. This little button detects for mutants, and this big button stuns them once they are discovered.  Who would like to volunteer for a test?"
+"I am Plato-B-PHI, head of mutant propaganda here at the training course.
+If you have any questions about mutants please come to me.  Today I will be talking about mutant detection.  Detecting mutants is very easy.  One simply watches for certain tell tale signs, such as the green scaly skin, the third arm growing from the forehead, or other similar disfigurements so common with their kind.  There are, however, a few rare specimens that show no outward sign of their treason.  This has been a significant problem, so our researchers have been working on a solution.  I would like a volunteer to test this device,"
+he says, holding up a ray gun looking thing.  "It is a mutant detection ray. This little button detects for mutants, and this big button stuns them once they are discovered.  Who would like to volunteer for a test?"
 
 The Troubleshooter down the front squirms deeper into his chair.
 
@@ -202,7 +207,8 @@ In a week you receive a detailed Training Course bill totalling 1,523 credits.
 
                                    THE END
 
-Your score is 100 (out of 100 possible). You have visited 19 locations (out of 55 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 19 locations (out of 55 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

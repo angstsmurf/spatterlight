@@ -27,14 +27,12 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 In a not too distant future, next Sunday A.D.,
      there was a guy named Joel, not too different from you or me.
-He worked at Gizmonic Institute, just another face in a red jumpsuit.
-He did a good job cleaning up the place,
+He worked at Gizmonic Institute, just another face in a red jumpsuit. He did a good job cleaning up the place,
 
      but his bosses didn't like him so they shot him into space.
 
 "We'll send him cheesy movies, the worst we can find." (La la la)
-"He'll have to sit and watch them all, and we'll monitor his mind." (La la la)
-Now keep in mind Joel can't control when the movies begin or end, (La la la)
+"He'll have to sit and watch them all, and we'll monitor his mind." (La la la) Now keep in mind Joel can't control when the movies begin or end, (La la la)
      because he used those special parts to make his robot friends.
 
 Robot Roll Call:  Cambot (pan left), Gypsy (Hi, girl),
@@ -218,10 +216,8 @@ CROW:  (falsetto voice) "When I bite into a York Peppermint Patty..."
 He wonders where he has gone.
 
 TOM:   Never mind about Max, what about us?
-JOEL:  Uh, Tom.  This game seems to be written in third person.  So that
-       would mean that we're Max.
-TOM:   Third person?  In a text game?  Joel, isn't that kinda fruity?
-JOEL:  Oh, I don't know.  I never thought about it.
+JOEL:  Uh, Tom.  This game seems to be written in third person.  So that would mean that we're Max.
+TOM:   Third person?  In a text game?  Joel, isn't that kinda fruity? JOEL:  Oh, I don't know.  I never thought about it.
 CROW:  Joel.  It is.
 
 > n
@@ -240,7 +236,8 @@ But there is a panic inside him, growing more desparate by the moment. He begins
 
 CROW:  Bad game?  Relax, you're soaking in it.
 
-he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air. A huge fish flies across the stage and lands wetly a few feet away. Everyone is suddenly very quiet.
+he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air. A huge fish flies across the stage and lands wetly a few feet away.
+Everyone is suddenly very quiet.
 
 TOM:   What the Sam Scratch is goin' on?
 
@@ -252,7 +249,9 @@ You are now carrying the huge fish.
 
 > open fish
 [ the theatre                                            Score: 20  Moves: 3 ]
-The huge fish opens easily in your hands. Inside the fish there is a silver key. The huge fish is now open. Inside, you see the following:
+The huge fish opens easily in your hands. Inside the fish there is a silver key.
+The huge fish is now open.
+Inside, you see the following:
    Silver key
 
 > get key
@@ -275,7 +274,8 @@ TOM:   Shut up, Crow.
 CROW:  Whaaat?  I didn't say anything!
 JOEL:  Well, just don't.
 
-Willie is snoring quite loudly. Max turns over to tell his grandfather to be quiet when he is assailed by the smell of grandfather's breath. Willie is fond of cigars and they give his breath the aroma of used dragon smoke. Max starts to get out of bed, but finds he is surrounded by an impenetrable darkness. The bed seems to be floating.
+Willie is snoring quite loudly. Max turns over to tell his grandfather to be quiet when he is assailed by the smell of grandfather's breath. Willie is fond of cigars and they give his breath the aroma of used dragon smoke.
+Max starts to get out of bed, but finds he is surrounded by an impenetrable darkness. The bed seems to be floating.
 
 TOM:   (in Max voice) I knew I should have gone before I came to bed.
 
@@ -394,8 +394,7 @@ and that center is calm. He thinks of Morris Diamond. Max can hear the faint sou
 the front door
 Quite unexpectedly, Max finds himself at his front door. How long has he been walking, he wonders. And what was he doing out on a night like this?
 
-JOEL:  And why does he have this splitting headache?  And where did he get that
-       policeman's badge?  And the traffic cone?
+JOEL:  And why does he have this splitting headache?  And where did he get that policeman's badge?  And the traffic cone?
 
 He can't remember. The fog has obliterated the street behind him. He fumbles for his house keys, opens his door and climbs the steps.
 
@@ -434,8 +433,7 @@ CROW:  But Joel, a maze isn't a game.  It's just part of a game.  And a really c
 
 JOEL:  Don't you understand?  The silver key said "Wisdom".  And the locked book said "Understanding."  So, "Wisdom" is the "Key" to "Understanding."  You get it?
 
-TOM:   YOU MEAN WE PLAYED THROUGH THAT STINKBURGER JUST SO WE COULD GET A
-FORTUNE COOKIE MESSAGE!!!
+TOM:   YOU MEAN WE PLAYED THROUGH THAT STINKBURGER JUST SO WE COULD GET A FORTUNE COOKIE MESSAGE!!!
 
 JOEL:  Hey yeah, what's the big idea sirs?
 
@@ -443,7 +441,8 @@ JOEL:  Hey yeah, what's the big idea sirs?
 
 DR. FORRESTER:  Boobie, look.  The games are supposed to taste bad.  Otherwise they wouldn't be good for you.
 
-FRANK:  Yeah, I liked it.  It was bold.  It was stark.  It was progressive. A statement for the ages.  A bold and plucky expose of life in modern society.
+FRANK:  Yeah, I liked it.  It was bold.  It was stark.  It was progressive.
+A statement for the ages.  A bold and plucky expose of life in modern society.
 
      SATELLITE OF LOVE
 

@@ -286,7 +286,8 @@ Stumbling from a journey through dark blue light, you finally managed to pass th
 
 You travelled for some time through a twisty, jagged stone passageway that kept cutting and bruising you as you bumped against protruding sharp stones from the ancient wet stone walls.  The corridor became darker and darker, and you now stand in a grotto lit by a single candle.  Drops of water keep hitting you on the head.  You smell a corpse but don't see it.
 
-Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels. As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
+Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels.
+As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
 
 > n
 [ Art room                                             Score: 780  Moves: 39 ]
@@ -600,7 +601,8 @@ You dropped through the darkness, much to your surprise!  With a deafening "splo
 
 Candles flicker and illuminate a deep subterranean cavern.  These candles are set into the rock of the cave walls--roughly spaced about ten feet apart.  You see rough rock for a ceiling, and you notice a hole directly above you as you tread water.  Maybe you dropped through it.
 
-You look for a safe shore.  Finding an open area, you head directly toward it.  You pull yourself up on a low rock at the underground stream's shore.  Next to you in the shadows is a rowboat!  You move toward it, starting to get chilled.  In the bottom of the boat is a blanket.  You use it to warm yourself, then get in the boat.  Pushing out from shore, you use the oar. You may row upstream or down, because the current is slow.
+You look for a safe shore.  Finding an open area, you head directly toward it.  You pull yourself up on a low rock at the underground stream's shore.  Next to you in the shadows is a rowboat!  You move toward it, starting to get chilled.  In the bottom of the boat is a blanket.  You use it to warm yourself, then get in the boat.  Pushing out from shore, you use the oar.
+You may row upstream or down, because the current is slow.
 
 > n
 [ Underground river                                   Score: 5400  Moves: 93 ]
@@ -608,7 +610,9 @@ You are floating in an underground river in a small boat.  The current is not ha
 
 > s
 [ Rapids                                              Score: 5400  Moves: 94 ]
-You've headed down the underground river, and now rapids sound close! The rushing water grows louder, and the small boat moves swifter.  If you turn the craft around now, and paddle upstream, you might escape the rapids. There is no shore, only cliffs leading to the rock ceiling.  The river, the rocks, and the ceiling all narrow into a gorge.  The river is turning into an underground tunnel.  There is no telling which direction is upstream!
+     You've headed down the underground river, and now rapids sound close!
+The rushing water grows louder, and the small boat moves swifter.  If you turn the craft around now, and paddle upstream, you might escape the rapids.
+There is no shore, only cliffs leading to the rock ceiling.  The river, the rocks, and the ceiling all narrow into a gorge.  The river is turning into an underground tunnel.  There is no telling which direction is upstream!
 
 > s
 [ Rushing rapids!                                     Score: 5400  Moves: 95 ]
@@ -644,7 +648,8 @@ Stumbling from a journey through dark blue light, you finally managed to pass th
 
 You travelled for some time through a twisty, jagged stone passageway that kept cutting and bruising you as you bumped against protruding sharp stones from the ancient wet stone walls.  The corridor became darker and darker, and you now stand in a grotto lit by a single candle.  Drops of water keep hitting you on the head.  You smell a corpse but don't see it.
 
-Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels. As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
+Tiny tunnels seem to leave the grotto at eight points.  As you near the shafts, you hear a distinct humming sound emanating from the tunnels.
+As you look into one of them, you see that it lights up--a pale electric blue.  Could these small tunnels be time warps?  The humming intensifies.  As you crouch even closer to a tunnel, you see that it glows even brighter.  You feel a wind.  Dare you step through one of these phenomenal entrances?  You can see nothing in the tunnels but a misty blue.
 
    Gunther is with you.
 
@@ -798,7 +803,8 @@ All at once, there is an almost silent roar of blinding crimson light and reverb
 
      Gunther is not here with you!  You don't know where he is!
 
-You find yourself quite surprised to be in a stone-lined entryway.  You see before you a heavy, large door at one end of the room.  You notice a bookcase pushed away from the wall and a single, ancient chair.  A large stone is set into one wall and would normally be hidden by the bookcase. The stone looks like a hidden doorway.
+You find yourself quite surprised to be in a stone-lined entryway.  You see before you a heavy, large door at one end of the room.  You notice a bookcase pushed away from the wall and a single, ancient chair.  A large stone is set into one wall and would normally be hidden by the bookcase.
+The stone looks like a hidden doorway.
 
 > 
 
@@ -854,7 +860,8 @@ Gunther looks over at you with a big grin and howls with delight!  "You did it!"
 
 ***** You have won! *****
 
-Your score is 10520 (out of 12000 possible). You have visited 51 locations (out of 77 in the game)
+Your score is 10520 (out of 12000 possible).
+You have visited 51 locations (out of 77 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

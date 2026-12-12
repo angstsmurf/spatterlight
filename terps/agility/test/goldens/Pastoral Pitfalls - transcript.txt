@@ -360,7 +360,9 @@ Center of School Hall
 > wait
 I find it hard to believe that you couldn't find something constructive to do right now.  But time is obviously not going quickly enough for you.  How long would you like to wait?
 
-1) Long enough to recite the Greek alphabet twenty times. (5 minutes) 2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour) 4) Never mind.  I'll find something better to do.
+1) Long enough to recite the Greek alphabet twenty times. (5 minutes)
+2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour)
+4) Never mind.  I'll find something better to do.
 
 Enter a number from 1 to 4: 2
 [ Center Hall                                           Score: 65  Moves: 51 ]
@@ -369,7 +371,9 @@ Time passes...
 > wait
 I find it hard to believe that you couldn't find something constructive to do right now.  But time is obviously not going quickly enough for you.  How long would you like to wait?
 
-1) Long enough to recite the Greek alphabet twenty times. (5 minutes) 2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour) 4) Never mind.  I'll find something better to do.
+1) Long enough to recite the Greek alphabet twenty times. (5 minutes)
+2) As long as I expect my parishioners to listen to my sermon. (20 minutes) 3) The amount of time Peter couldn't watch and pray with Jesus. (1 hour)
+4) Never mind.  I'll find something better to do.
 
 Enter a number from 1 to 4: 2
 [ Center Hall                                           Score: 65  Moves: 52 ]
@@ -908,7 +912,8 @@ You and Mrs. Kowalski just sit and chat for a while.  She has many stories to sh
 [You received 10 points just for listening to Lois Kowalski.]
 
 > score
-Your score is 170 (out of 500 possible). You have visited 33 locations (out of 57 in the game)
+Your score is 170 (out of 500 possible).
+You have visited 33 locations (out of 57 in the game)
 
 > out
 [ Family Minivan                                      Score: 170  Moves: 132 ]
@@ -980,7 +985,8 @@ Family Minivan
    Where do you want to go?
 
 > score
-Your score is 225 (out of 500 possible). You have visited 34 locations (out of 57 in the game)
+Your score is 225 (out of 500 possible).
+You have visited 34 locations (out of 57 in the game)
 
 > time
 [ Family Minivan                                      Score: 225  Moves: 138 ]
@@ -1207,7 +1213,8 @@ You read to George Wilson from Psalm 27, "Wait for the Lord; be strong and take 
 
 > pray
 [ Patient's Room                                      Score: 270  Moves: 171 ]
-You pray with George Wilson, "Heavenly Father, your patience and mercy are beyond our understanding.  You loved us even when we were your enemies. Your Son died for mankind, even though mankind was more than willing to kill him. Help us to learn from your patience, so that we are ready to walk the path you show us, no matter how dark it may appear at first. Strengthen our faith in you, and keep us from questioning and doubting your love for us.  We confidently approach your throne to ask this as those who have been bought with the blood of your Son.  Amen."
+You pray with George Wilson, "Heavenly Father, your patience and mercy are beyond our understanding.  You loved us even when we were your enemies. Your Son died for mankind, even though mankind was more than willing to kill him. Help us to learn from your patience, so that we are ready to walk the path you show us, no matter how dark it may appear at first.
+Strengthen our faith in you, and keep us from questioning and doubting your love for us.  We confidently approach your throne to ask this as those who have been bought with the blood of your Son.  Amen."
 
 [You received 10 points for praying with George Wilson.]
 
@@ -1234,7 +1241,8 @@ The man seems almost surprised to hear someone talking to him.  After chatting b
 [You received 15 points for talking with George Wilson's roommate.]
 
 > score
-Your score is 330 (out of 500 possible). You have visited 41 locations (out of 57 in the game)
+Your score is 330 (out of 500 possible).
+You have visited 41 locations (out of 57 in the game)
 
 > out
 [ Entrance to Intensive Care                          Score: 330  Moves: 175 ]
@@ -1347,7 +1355,8 @@ Family Minivan
 
 > go to parsonage
 [ Garage                                              Score: 385  Moves: 193 ]
-Because of rush-hour traffic, it takes you a little more time than you expected, but still.... Before you know it, you're at your destination.
+Because of rush-hour traffic, it takes you a little more time than you expected, but still....
+Before you know it, you're at your destination.
 
 Garage
    The walls of the garage contain various tools (mostly unused) along with the usual miscellaneous items that a family tends to collect over the years.  Most of the space is taken up, however, by the family minivan.  The driveway is to the north and a door into the house is to the west.
@@ -2625,7 +2634,8 @@ Your Office
 
 What do you say to Joe?
 
-1) "It doesn't matter, you thief!  You're going to hell for stealing!" 2) "Forget about the CD, he'll never miss it anyway." 3) "What do you think is the right thing to do, Joe?"
+1) "It doesn't matter, you thief!  You're going to hell for stealing!" 2) "Forget about the CD, he'll never miss it anyway."
+     3) "What do you think is the right thing to do, Joe?"
 
 Enter a number from 1 to 3: 3
 [ Pastor's Office                                     Score: 465  Moves: 354 ]
@@ -2910,7 +2920,8 @@ I'll gladly accept any criticism you have, but "To God alone the glory!"
 
 ***** You have won! *****
 
-Your score is 505 (out of 500 possible). You have visited 46 locations (out of 57 in the game)
+Your score is 505 (out of 500 possible).
+You have visited 46 locations (out of 57 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

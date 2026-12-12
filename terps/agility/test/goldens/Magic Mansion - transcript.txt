@@ -47,7 +47,8 @@ The door to the hallway, locked securely, is in the east. The door to the bathro
 
 > look floor
 [ Your Bedroom                                            Score: 1  Moves: 1 ]
-You look closely at the cracked stone floor. Suddenly you notice a ring wedged into one of the cracks. You pick it up.
+    You look closely at the cracked stone floor.
+    Suddenly you notice a ring wedged into one of the cracks. You pick it up.
 
 > wear ring
 [ Your Bedroom                                            Score: 1  Moves: 2 ]
@@ -89,7 +90,8 @@ You are standing in the middle of a long east-west hallway. Odd spotlights follo
 
 > look
 [ Hallway                                                 Score: 2  Moves: 8 ]
-A mean-looking black cat storms into the room. Out of the corner of your eye, you see someone come into the room.
+    A mean-looking black cat storms into the room.
+    Out of the corner of your eye, you see someone come into the room.
 
 You are standing in the middle of a long east-west hallway. Odd spotlights follow you as you walk, seeming to watch every move. But you hope it is just another odd lighting technique. You know that at the west end is the locked door to your so-called bedroom. There are no doorways to the north or south, but you can see a green room through the open doorway at the east end.
    There is a large, snarling cat here.
@@ -358,7 +360,12 @@ You are in a small pink bedroom. Two bunk beds stand by opposite walls, both sic
 
 > drop all
 [ Pink Servants' Room                                   Score: 16  Moves: 54 ]
-Out of the corner of your eye, you see someone come into the room. You drop the ring. You drop the bracelet. You drop the book. You drop the dollars. You drop the box. You drop the eraser.
+Out of the corner of your eye, you see someone come into the room. You drop the ring.
+You drop the bracelet.
+You drop the book.
+You drop the dollars.
+You drop the box.
+You drop the eraser.
 
 > get apron
 [ Pink Servants' Room                                   Score: 16  Moves: 55 ]
@@ -752,7 +759,8 @@ You unlock the box with the key.
 
 > open box
 [ Pink Servants' Room                                  Score: 17  Moves: 130 ]
-Someone leaves the room, muttering, "I better go clean something." You have opened the box. Inside, you see the following:
+Someone leaves the room, muttering, "I better go clean something." You have opened the box.
+Inside, you see the following:
    A birth certificate is here.
 
 > get certificate
@@ -883,7 +891,8 @@ It is early summer, and the vegetables in the wizard's garden are just babies, n
 
 > look
 [ Wizard's Garden                                      Score: 21  Moves: 156 ]
-There is a large white rabbit grazing on the carrots. It is wearing a golden collar that seems to be choking it.
+    There is a large white rabbit grazing on the carrots.
+    It is wearing a golden collar that seems to be choking it.
 
 It is early summer, and the vegetables in the wizard's garden are just babies, not ready for eating. You see carrots, onions, lettuce, and many other things that are harder to identify. The garden stretches all the way along one side of the house, so you can go southwest to get to the front yard and southeast for the back yard. A dense forest surrounds the north and east sides of the garden. A dirt road runs by the west side.
    There is a gold collar here.
@@ -984,7 +993,14 @@ You put the giant plane on top of the dog's back. It balances nicely- it has a f
 > get all
 [ Wizard's Driveway                                    Score: 29  Moves: 175 ]
 You pick up the diamond ring.
-You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+You pick up the ruby bracelet.
+You pick up the little book.
+You pick up the five dollars.
+You pick up the silver key.
+You pick up the paper envelope.
+You pick up the gold collar.
+You're carrying too much to also carry the airplane. You pick up the deflated raft.
+You pick up the gold coin.
 
 > w
 [ Dirt Road                                            Score: 29  Moves: 176 ]
@@ -1023,7 +1039,14 @@ You drop the airplane.
 > get all
 [ Dirt Road                                            Score: 29  Moves: 181 ]
 You pick up the diamond ring.
-You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+You pick up the ruby bracelet.
+You pick up the little book.
+You pick up the five dollars.
+You pick up the silver key.
+You pick up the paper envelope.
+You pick up the gold collar.
+You're carrying too much to also carry the airplane. You pick up the deflated raft.
+You pick up the gold coin.
 
 > enter airplane
 [ Dirt Road                                            Score: 29  Moves: 182 ]
@@ -1081,7 +1104,14 @@ You put the giant plane on top of the dog's back. It balances nicely- it has a f
 > get all
 [ Dirt Road                                            Score: 31  Moves: 190 ]
 You pick up the diamond ring.
-You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+You pick up the ruby bracelet.
+You pick up the little book.
+You pick up the five dollars.
+You pick up the silver key.
+You pick up the paper envelope.
+You pick up the gold collar.
+You're carrying too much to also carry the airplane. You pick up the deflated raft.
+You pick up the gold coin.
 
 > n
 [ Dirt Road                                            Score: 31  Moves: 191 ]
@@ -1113,7 +1143,14 @@ You drop the airplane.
 > get all
 [ Dirt Road                                            Score: 31  Moves: 195 ]
 You pick up the diamond ring.
-You pick up the ruby bracelet. You pick up the little book. You pick up the five dollars. You pick up the silver key. You pick up the paper envelope. You pick up the gold collar. You're carrying too much to also carry the airplane. You pick up the deflated raft. You pick up the gold coin.
+You pick up the ruby bracelet.
+You pick up the little book.
+You pick up the five dollars.
+You pick up the silver key.
+You pick up the paper envelope.
+You pick up the gold collar.
+You're carrying too much to also carry the airplane. You pick up the deflated raft.
+You pick up the gold coin.
 
 > enter airplane
 [ Dirt Road                                            Score: 31  Moves: 196 ]

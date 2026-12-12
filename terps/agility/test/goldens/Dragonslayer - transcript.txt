@@ -27,12 +27,7 @@ This game is being executed by:
 Choose <A>GiliTy Information or <other> to start the game
 
 Oh Scourge of a thousand women's tents!  Oh slayer of Monsters!
-Oh thief of Allah's treasures!  You have finally been brought to
-the Sultan's justice. Surrounded by a crowd of your betters you
-have been brought to the Palace of the Sultan to receive your
-judgement.  No escape shall you have, nor shall the evil Sultan
-do more than punish you justly for your crimes. Except to Kill
-you with the death of the 56 rooms.  Go now and receive your reward
+Oh thief of Allah's treasures!  You have finally been brought to the Sultan's justice. Surrounded by a crowd of your betters you have been brought to the Palace of the Sultan to receive your judgement.  No escape shall you have, nor shall the evil Sultan do more than punish you justly for your crimes. Except to Kill you with the death of the 56 rooms.  Go now and receive your reward
                          - o O o -
 
 [Press any key...]
@@ -48,7 +43,9 @@ You pick up the papyrus scroll.
 
 > pull cord
 [ Gate house                                              Score: 1  Moves: 2 ]
-... A bell rings somewhere in the depths of the Palace ... B o n g ! ... and the great gate swings open long enough for you to slip, unnoticed, ... inside. ...
+... A bell rings somewhere in the depths of the Palace ... B o n g !
+... and the great gate swings open long enough for you to slip, unnoticed, ... inside.
+...
 
 The gate to the west is closed and locked. Eastward you see a Court Yard.
    There is a trash can here
@@ -524,7 +521,8 @@ The great gate to the West stands open. A cheering throng awaits to give you a H
 [ Street of Beggers                                    Score: 247  Moves: 96 ]
 As you pass through the great gates they majestically close. The great locks slam shut. The throng of peasants surrounds your with greeting. They touch you and your treasures.  You have won the game! Unfortunately they become so enthusiastic that you are trampled in the melee! You die, however, with a broad smile on your face.
 
-Your score is 247 (out of 258 possible). You have visited 46 locations (out of 55 in the game)
+Your score is 247 (out of 258 possible).
+You have visited 46 locations (out of 55 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

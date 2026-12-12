@@ -27,8 +27,7 @@ Since most of you are only going to read this once (if that), I'll keep it down 
 
 The story goes like this: it's your first day at University, and you don't know exactly what's going on (who ever does?). For reasons too complicated and confusing to delve too deeply into, the game has these basic aims:
 
- (1) Find a toilet. University is big, and finding the toilet is probably the
-     most important thing you will do in the first month.
+(1) Find a toilet. University is big, and finding the toilet is probably the most important thing you will do in the first month.
  (2) Get enrolled. This is secondary to finding a toilet. If you don't find a
 
 toilet, you'll probably do yourself some awful damage, whereas if you don't get enrolled, the worst that can happen is getting kicked out. (3) Obtain a parking sticker. You actually do own a car (I use the term loosely) and it's parked illegally, so find a sticker quickly.
@@ -161,9 +160,7 @@ As you push the button, the machine changes the pitch of its humming, from haird
 [ Physics Research                                       Score: 4  Moves: 26 ]
 The Physics researcher sees that you are actually going to step into the mirror thing, and pales visibly. Covering her ears, she runs from the room.
 
-As you get nearer to the mirror thing, it changes from blue to the bright
-yellow that I should have mentioned earlier. It crackles with even more
-energy. You step into the mirror thing....
+As you get nearer to the mirror thing, it changes from blue to the bright yellow that I should have mentioned earlier. It crackles with even more energy. You step into the mirror thing....
                      *oh*wow*ah*wow*gee*wiz*wow*oh*
                                        .... and come out the other side.
 As a cat.
@@ -387,7 +384,8 @@ You pick up the plastic waterpistol.
 
 > se
 [ A Craft Shop                                           Score: 6  Moves: 64 ]
-You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase. The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
+You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase.
+The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
 
 > e
 [ Storeroom                                              Score: 6  Moves: 65 ]
@@ -400,7 +398,8 @@ You pick up the gold glitter.
 
 > w
 [ A Craft Shop                                           Score: 6  Moves: 67 ]
-You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase. The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
+You are in a craft shop. Many leather and wooden and metal things for making other leather and wooden and metal things are all over the room. There are also some pre-made leather and wooden and metal things for sale. There is a distinct lack of fishnet stockings here. The walls are covered in racks and racks of little bits and pieces, going from buttons and studs and stuff at one end to gnarly little glass objects at the other. There is a mall to the northwest (through a doorway, naturally) and a small bead-curtained doorway to the east, which tries valiantly and just fails to conceal an ascending staircase.
+The owner of the shop is strangely absent (maybe because he or she is strangely somewhere else). They may be out searching for fishnet stockings.
 
 > nw
 [ Mall                                                   Score: 6  Moves: 68 ]
@@ -479,19 +478,8 @@ Using the Acme Super-Wiz Horsehair Reglow Applicator Paintbrush, you coat the ha
 
 > put glitter on halo
 [ Ivory Tower, Top                                      Score: 12  Moves: 86 ]
-You open the box of Acme "SparkleBack" Resparkle Powder (Gold), and sprinkle
-the golden dust all over the glowing halo. Suddenly, there is a crackle of
-energies so complex that no-one but an Engineer could possibly hope to
-understand, and the halo floats gently to its rightful position above the head
-of the now-happy Nearest Thing To God. She looks you up and down, in an
-appraising sort of way, smiles in gratitude (with lovely little dents appearing
-on her face) and says:
- "Not Prince Charming, but you have my thanks anyway." (Some people would kill
-for even that.) "Here," she says, tossing you a strange object. Suddenly she
-disappears into nothingness, singing Irish folk songs in a loud voice. You
-stand in awe as the final vestiges of her presence vanish, before looking at
-the strange object she left as a parting gift. It seems to be a mask-snorkel
-combination. You can only wonder at the wisdom of The Nearest Thing To God.
+You open the box of Acme "SparkleBack" Resparkle Powder (Gold), and sprinkle the golden dust all over the glowing halo. Suddenly, there is a crackle of energies so complex that no-one but an Engineer could possibly hope to understand, and the halo floats gently to its rightful position above the head of the now-happy Nearest Thing To God. She looks you up and down, in an appraising sort of way, smiles in gratitude (with lovely little dents appearing on her face) and says:
+ "Not Prince Charming, but you have my thanks anyway." (Some people would kill for even that.) "Here," she says, tossing you a strange object. Suddenly she disappears into nothingness, singing Irish folk songs in a loud voice. You stand in awe as the final vestiges of her presence vanish, before looking at the strange object she left as a parting gift. It seems to be a mask-snorkel combination. You can only wonder at the wisdom of The Nearest Thing To God.
 
 > drop machete
 [ Ivory Tower, Top                                      Score: 12  Moves: 87 ]
@@ -710,19 +698,15 @@ This is the foyer of the Administration building. It is large and very boring. I
 
 > u
 [ Registrar's Office                                   Score: 20  Moves: 134 ]
-There is very little light in this room, despite the large window overlooking the University. The inhabitant obviously functions better in the dark. You read the label at the top of the screen and discover that this is the Registrar's Office. The room is dingy and full of paper. On the walls are many frames, telling anyone who cares to know that the owner is a registered Registrar. The only exit is down. You feel suddenly depressed.
+There is very little light in this room, despite the large window overlooking the University. The inhabitant obviously functions better in the dark. You read the label at the top of the screen and discover that this is the Registrar's Office. The room is dingy and full of paper. On the walls are many frames, telling anyone who cares to know that the owner is a registered Registrar.
+The only exit is down. You feel suddenly depressed.
    The registrar is hunched over his desk, scribbling furiously.
 
 > give bottle to registrar
 [ Registrar's Office                                   Score: 23  Moves: 135 ]
-The Registrar looks at you dully, and then notices the lovely bottle-green
-bottle. His eyes light up like a Christmas tree in a power station.
- "I don't believe it! How did you find this? Where did it come from? Is there
-any more? No, never mind...." He grabs the bottle, rips the cork out with his
-teeth, takes a deep breath and almost seems to float off the floor. When he
-comes down, he puts the bottle away, and looks at you with a certain respect.
- "What can I do for you, little first year? Enrolment? Not a problem. Just
-go down to enrolments, and see the secretaries with all the appropriate bits.
+The Registrar looks at you dully, and then notices the lovely bottle-green bottle. His eyes light up like a Christmas tree in a power station.
+ "I don't believe it! How did you find this? Where did it come from? Is there any more? No, never mind...." He grabs the bottle, rips the cork out with his teeth, takes a deep breath and almost seems to float off the floor. When he comes down, he puts the bottle away, and looks at you with a certain respect.
+ "What can I do for you, little first year? Enrolment? Not a problem. Just go down to enrolments, and see the secretaries with all the appropriate bits.
 
 > d
 [ Administration                                       Score: 23  Moves: 136 ]
@@ -741,11 +725,7 @@ You hand the form to the secretary. She gives it a cursory glance, signs it, and
 > give money to secretary
 [ Enrolments                                           Score: 31  Moves: 139 ]
 She takes your hard-stolen money, and quickly makes it vanish.
- "I'll just have to check your eligibility with the Registrar. Back in a
-minute," she says. Half an hour later she returns, smoothing her clothing,
-and informs you that you are enrolled. You are now a proud enrollee of the
-University Of Tumbulgum. You will also have noticed that your score has
-increased quite a chunk. (You clever little Vegemite, you.)
+ "I'll just have to check your eligibility with the Registrar. Back in a minute," she says. Half an hour later she returns, smoothing her clothing, and informs you that you are enrolled. You are now a proud enrollee of the University Of Tumbulgum. You will also have noticed that your score has increased quite a chunk. (You clever little Vegemite, you.)
 
 > se
 [ Administration                                       Score: 31  Moves: 140 ]
@@ -784,21 +764,12 @@ You fire.
 A squirt of water flies across the room.
 It hits the bulge.
 Now things get interesting.
-The bulge in the nerd's pocket was never a waterpistol at all. That was just
-your inherent paranoia. The bulge in his pocket was, in fact, a (relatively)
-inoffensive Hewlett-Packard personal calculator, a brand new model HP-28s
-(serial number 2908A92032) which the nerd was using as a pocket protector. It
-used to look like a hard plastic box that opened, with keys and screen inside.
-You, however, got it wet. Silly. Very silly.
-The Hewlett-Packard fizzes for a few seconds, before exploding in a puff of
-higher calculation and vector analysis. Bits scatter across the library.
+The bulge in the nerd's pocket was never a waterpistol at all. That was just your inherent paranoia. The bulge in his pocket was, in fact, a (relatively) inoffensive Hewlett-Packard personal calculator, a brand new model HP-28s (serial number 2908A92032) which the nerd was using as a pocket protector. It used to look like a hard plastic box that opened, with keys and screen inside. You, however, got it wet. Silly. Very silly.
+The Hewlett-Packard fizzes for a few seconds, before exploding in a puff of higher calculation and vector analysis. Bits scatter across the library.
 The nerd looks down at the place where his precious calculator used to be.
  "Crumbs," he says.
-Then the enormity of the situation finally sinks in. The nerd looks at you
-with an expression of utter disbelief. Calculator withdrawal syndrome begins.
-He dies, unable to face the thought of life without his beloved HP-28s.
-The librarian frowns, seems about to say something, thinks better of it, and
-goes back to doing whatever it is that librarians do.
+Then the enormity of the situation finally sinks in. The nerd looks at you with an expression of utter disbelief. Calculator withdrawal syndrome begins. He dies, unable to face the thought of life without his beloved HP-28s.
+The librarian frowns, seems about to say something, thinks better of it, and goes back to doing whatever it is that librarians do.
 
 This is the inside of the huge ugly concrete and glass structure. It is the library. There are books here; too many to count, but that's not important since you weren't trying to. A desk marked "Loans" can be found beside the door. There are lots of shelves here, but don't bother trying to examine them; they are boring so leave them alone. It is very quiet here, for no really good reason except that the librarian is bigger than you are. From here you can go northeast or northwest. To the east is a door marked "Bathroom".
    There is a dead nerd here. (Shame!)
@@ -854,15 +825,10 @@ You have closed the hatch.
 
 > push button
 [ Lecture 2                                            Score: 36  Moves: 157 ]
-As you push the button, there is a slight hum from the machine. At first you
-think it must still be out of order, but then there is a crackle of energy.
-The lecturer looks up at you, ready to evict you from his lecture for any
-reason whatsoever. He raises his fist....
+As you push the button, there is a slight hum from the machine. At first you think it must still be out of order, but then there is a crackle of energy.
+The lecturer looks up at you, ready to evict you from his lecture for any reason whatsoever. He raises his fist....
                                           ....and suddenly disappears, replaced
-by a large cloud of steam and a rather nasty smell. All that is left is chalk
-dust and some unsolvable differential equations that nobody really cares much
-about anyway. The whole room spontaneously breaks into cheers at your heroic
-effort. It seems you have made some friends (not to mention some points).
+by a large cloud of steam and a rather nasty smell. All that is left is chalk dust and some unsolvable differential equations that nobody really cares much about anyway. The whole room spontaneously breaks into cheers at your heroic effort. It seems you have made some friends (not to mention some points).
 
 > nw
 [ Engineering Building                                 Score: 36  Moves: 158 ]

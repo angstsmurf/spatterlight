@@ -44,7 +44,8 @@ Choose <A>GiliTy Information or <other> to start the game
 [Press any key...]
 
 [ Ship's Cabin                                           Score: 15  Moves: 0 ]
-You are in a ship's cabin.  All the fittings are made of polished oak and polished brass.  However, you have little desire to appreciate your surrounds, as the whole room is swinging violently from side to side. The lantern on the ceiling is in danger of being smashed as it plummets back and forth.  Everything loose is skittering from one end of the room to the other.
+You are in a ship's cabin.  All the fittings are made of polished oak and polished brass.  However, you have little desire to appreciate your surrounds, as the whole room is swinging violently from side to side.
+The lantern on the ceiling is in danger of being smashed as it plummets back and forth.  Everything loose is skittering from one end of the room to the other.
    You see a small wooden keg.
    A heavy wooden door is to the east.
    There is a window paned with glass.
@@ -83,7 +84,8 @@ Red wine gurgles out of the keg until it is empty.
 
 > e
 [ Short corridor                                         Score: 50  Moves: 8 ]
-You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin. Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
+You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin.
+Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
 
 It is hard to balance because of the violent movement of the ship.
 
@@ -100,7 +102,8 @@ You pick up the rusty dagger.
 
 > s
 [ Short corridor                                        Score: 60  Moves: 11 ]
-You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin. Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
+You are in a short corridor ending in some stairs leading upward. To the west is a wildly swinging door leading to a cabin.
+Another door is to the north.  From behind it comes a tremendous crashing noise, as of clanging pots and pans.
 
 It is hard to balance because of the violent movement of the ship.
 
@@ -153,7 +156,8 @@ The beach is to your south.
 
 > s
 [ Beach                                                 Score: 60  Moves: 19 ]
-You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+You are on a sandy beach, which stretches to the west and east.
+To the north-west is a spit of sand which reaches out into the sea.
 
 To the south is what appears to be dense jungle.
 
@@ -182,7 +186,8 @@ The jungle is to your south, but it seems very dense.  Only to the south west an
 
 > e
 [ Beach                                                 Score: 60  Moves: 24 ]
-You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+You are on a sandy beach, which stretches to the west and east.
+To the north-west is a spit of sand which reaches out into the sea.
 
 To the south is what appears to be dense jungle.
 
@@ -254,7 +259,8 @@ You pick up the battered sword.
 
 > se
 [ Beach                                                Score: 100  Moves: 37 ]
-You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+You are on a sandy beach, which stretches to the west and east.
+To the north-west is a spit of sand which reaches out into the sea.
 
 To the south is what appears to be dense jungle.
 
@@ -328,7 +334,8 @@ You are in the midst of a stream of fresh water, with steep banks. It looks like
 
 > ne
 [ Beach                                                Score: 110  Moves: 50 ]
-You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+You are on a sandy beach, which stretches to the west and east.
+To the north-west is a spit of sand which reaches out into the sea.
 
 To the south is what appears to be dense jungle.
 
@@ -351,7 +358,8 @@ You use the loose vines to tie the keg to the plank.  You are now holding a make
 
 > se
 [ Beach                                                 Score: 95  Moves: 54 ]
-You are on a sandy beach, which stretches to the west and east. To the north-west is a spit of sand which reaches out into the sea.
+You are on a sandy beach, which stretches to the west and east.
+To the north-west is a spit of sand which reaches out into the sea.
 
 To the south is what appears to be dense jungle.
 
@@ -473,7 +481,8 @@ The door is decorated with the most fantastic carvings of daemons, faeries and m
 
 > push head
 [ Ledge Outside Cell                                   Score: 175  Moves: 75 ]
-You reach out and touch the dragon's head in the centre of the door. You feel a sudden shock, that travels all through your body, as if you have been struck by lightning. However, the gloves you are wearing seem to protect you from the worst of the shock.
+You reach out and touch the dragon's head in the centre of the door.
+You feel a sudden shock, that travels all through your body, as if you have been struck by lightning. However, the gloves you are wearing seem to protect you from the worst of the shock.
 
 The dragon moves as though alive, and begins to speak in a deep, gravelly voice:
 
@@ -1142,6 +1151,7 @@ After some time, you are re-united with your father, the King. The current Duke 
 
 ***** You have won! *****
 
-Your score is 980 (out of 930 possible). You have visited 43 locations (out of 54 in the game)
+Your score is 980 (out of 930 possible).
+You have visited 43 locations (out of 54 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

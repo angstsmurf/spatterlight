@@ -23,8 +23,7 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
                                   Squynchia!
                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      You lay relaxing in the shade of a tree as you study dawn's pearly skies
-and recall last night's dream...
+You lay relaxing in the shade of a tree as you study dawn's pearly skies and recall last night's dream...
 
 T'was the queerest creature you've ever seen.  The head, a perfect sphere, bobbed atop an equally round body made up entirely of flab.  His rubbery body, reminding you much of a large rubber ball, was bereft of any arms or legs, save for a single arm suspended over its head, seeming to grow out of the nape of its neck.  Its skin was smooth and colorless and a large thin crown stood at a tilt on its head.  A pair of pince-nez hung where a nose should have been, and wrinkles, creased from laughter, were at both sides of his twinkling blue eyes.  Sideburns adorn the sides of his face, and he stands about as high as your waist.
 
@@ -72,7 +71,8 @@ This is a sparsely furnished Squynchian home with exits to the north,west and ea
 
 > get doormat and candle
 [ Squynchian Home                                         Score: 0  Moves: 6 ]
-Removing the doormat reveals a rusty key engulfed in the glop usually found under doormats. You are now carrying the wax candle.
+Removing the doormat reveals a rusty key engulfed in the glop usually found under doormats.
+You are now carrying the wax candle.
 
 > get key
 [ Squynchian Home                                         Score: 0  Moves: 7 ]
@@ -156,8 +156,7 @@ As you pull out the block, an aged, and yellowed note flutters out and lands at 
 > read note
 [ Well                                                  Score: 55  Moves: 24 ]
 The note reads:
-       "Sorry, there are no secret passages, glorious treasures, or gory
-        monsters, and don't think you're getting any points either.
+       "Sorry, there are no secret passages, glorious treasures, or gory monsters, and don't think you're getting any points either.
 
 > get pipe
 [ Well                                                  Score: 55  Moves: 25 ]
@@ -254,7 +253,8 @@ You are standing in front of a moat lying to the east.  The rear of a cove of so
 
 > throw gold
 [ Front of Moat                                         Score: 85  Moves: 44 ]
-An orc followed you in, carefully scrutinizing your load.  Upon sighting the gold, his eyeballs bulge out revoltingly and he slowly closes in on you. With wild, and frenzied yowls of greed, the orc charges after it and takes a wild leap into the moat.  From the loud, splintering, crack of a smashing skull, and from the cease of air bubbles on the surface, you surmise he died.
+An orc followed you in, carefully scrutinizing your load.  Upon sighting the gold, his eyeballs bulge out revoltingly and he slowly closes in on you.
+With wild, and frenzied yowls of greed, the orc charges after it and takes a wild leap into the moat.  From the loud, splintering, crack of a smashing skull, and from the cease of air bubbles on the surface, you surmise he died.
 
 > s
 [ Front of Castle                                       Score: 85  Moves: 45 ]
@@ -285,7 +285,8 @@ You are in middle of the Royal Laundry Room.  The only exit is to the north.
 
 > examine clothline
 [ Royal Laundry Room                                    Score: 85  Moves: 50 ]
-There is a clothpin attached to the clothline. The clothline is made of thin hemp and stretches from wall to wall.
+There is a clothpin attached to the clothline.
+The clothline is made of thin hemp and stretches from wall to wall.
 
 > get pin
 [ Royal Laundry Room                                    Score: 85  Moves: 51 ]
@@ -600,15 +601,14 @@ You collapse.
 
 You wake up blearily, only to find yourself in the royal Crownroom.  Squeeb bounces in and cheerfully begins ejaculating, "Good show! Good show!  I can't begin to thank you for your service to the land of Squynchia, although the price was great.  Well, I trust you'll have a good morning....."  He hesitates and then adds, "..Your Highness".  Patting his head in undisguised glee, and chuckling merrily, he bounces out the room.
 
-With growing alarm and suspicion, you slowly lower your head to observe your
-present state, and quickly snap it back up with a start.  The inevitable has
-happened, as you knew it must when putting on the crown....................
+With growing alarm and suspicion, you slowly lower your head to observe your present state, and quickly snap it back up with a start.  The inevitable has happened, as you knew it must when putting on the crown....................
 
                     You have been Squynched.
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 250 (out of 250 possible). You have visited 22 locations (out of 28 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 22 locations (out of 28 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

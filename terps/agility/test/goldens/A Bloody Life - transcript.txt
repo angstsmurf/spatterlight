@@ -24,7 +24,8 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Life has been kind of strange these days....you can't really make out what the hell your hospital - sorry, Institute - is coming to. Reckless procedures, personal complications....even your own daughter is acting sort of fishy. Could it be that you, in fact, are the one to solve the mystery of this generalized unprofessional conduct?
+Life has been kind of strange these days....you can't really make out what the hell your hospital - sorry, Institute - is coming to. Reckless procedures, personal complications....even your own daughter is acting sort of fishy.
+Could it be that you, in fact, are the one to solve the mystery of this generalized unprofessional conduct?
 
 [Press any key...]
 
@@ -121,11 +122,10 @@ When you say the word 'hospital ward', it immediately conjures up images, to the
 [ General Surgery                                       Score: 15  Moves: 19 ]
 You spend a few minutes talking to the patient and discover that she seems to be suffering from a rare neurological disorder.
 
-"And they said that parietal tractotomy, whatever that is, seems
- to be the only cure, Doctor. It sounds rather nasty. What is it,
- anyway?"
+"And they said that parietal tractotomy, whatever that is, seems to be the only cure, Doctor. It sounds rather nasty. What is it, anyway?"
 
-You wonder which idiot has told her that, and remember that there are better cures....... Suddenly you remember the pill in your pocket.
+You wonder which idiot has told her that, and remember that there are better cures.......
+Suddenly you remember the pill in your pocket.
 
 "Here, try this", you say.
 
@@ -166,7 +166,8 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > talk irons about bruce
 [ Main Corridor (middle)                                Score: 45  Moves: 25 ]
-"What on earth are you talking about, Dad?", she asks you, blushing. On a wild impulse you show her the note. The result is miraculous; she rushes away to you know not where, allowing you free access to almost any room.
+"What on earth are you talking about, Dad?", she asks you, blushing. On a wild impulse you show her the note.
+The result is miraculous; she rushes away to you know not where, allowing you free access to almost any room.
 
 As she runs away, you notice something falling from the pocket of her coat.
 
@@ -249,7 +250,8 @@ Minimalist. That's the only word to describe this room. But it sure does serve i
 [ Physical Examination Hall                            Score: 120  Moves: 39 ]
 You interrogate the patient and find nothing to contradict the obvious diagnosis of jaundice. When you are done, he begins to speak slowly.
 
-"If you'll excuse me, Doc, would it be - uh - possible for me to get my treatment. Y'see, I was told to wait here for this here liver specialist - name of Rice - by some rather incompetent bloke named Bruce Something. Any idea when things get done in this place?" He looks at you expectantly.
+"If you'll excuse me, Doc, would it be - uh - possible for me to get my treatment. Y'see, I was told to wait here for this here liver specialist - name of Rice - by some rather incompetent bloke named Bruce Something. Any idea when things get done in this place?"
+He looks at you expectantly.
 
 > talk patient about rice
 [ Physical Examination Hall                            Score: 170  Moves: 40 ]
@@ -306,7 +308,8 @@ Still embolizing along the same artery, and looking for a place to impact, more 
 
 > se
 [ Doctors' Lounge                                      Score: 195  Moves: 46 ]
-In theory, this is a place where doctors can relax, unwind, swap gynaecologist jokes, have an orange juice or two, or basically be themselves. However, in medicine, theory and practice don't often coincide. It looks comfortable enough, though. But rather empty.
+In theory, this is a place where doctors can relax, unwind, swap gynaecologist jokes, have an orange juice or two, or basically be themselves.
+However, in medicine, theory and practice don't often coincide. It looks comfortable enough, though. But rather empty.
    The only thing that looks bright over here is a disposable syringe.
 
 > get syringe
@@ -357,7 +360,8 @@ This totally nondescript corner of the sidewalk is noteworth only for the fact t
 
 > s
 [ Mystery Block                                        Score: 195  Moves: 58 ]
-Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west. A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
+Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west.
+A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
    A copy of a romantic novel lies here. ( on a sofa. )
 
 > get novel
@@ -366,7 +370,8 @@ You pick up the trashy novel.
 
 > w
 [ Dining-Room                                          Score: 195  Moves: 60 ]
-If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression. South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
+If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression.
+South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
    The sign on the west wall chills you to the bone.
 
 > s
@@ -378,7 +383,8 @@ Any doubts you might have had about this being a house are permanently banished 
 
 > talk wife about irons
 [ Bedroom                                              Score: 245  Moves: 62 ]
-Well-primed by the training you got from the nauseous novel, you tell your ex-wife a terribly moving story about Candida and her 'boyfriend', Bruce, (whom you know nothing of), attributing to him all the characteristics of the hero you just read of. Unable to resist temptation, you add piles of tragic twists.
+Well-primed by the training you got from the nauseous novel, you tell your ex-wife a terribly moving story about Candida and her 'boyfriend', Bruce, (whom you know nothing of), attributing to him all the characteristics of the hero you just read of.
+Unable to resist temptation, you add piles of tragic twists.
 
 "Poor dear", she says, wiping away about 59 tears. "No one for her to cry to - except you, Willie, and you're not much comfort."
 
@@ -426,7 +432,8 @@ You shake hands. Like all violin players, George's grip is extremely tight, and 
 
 "And now", he finishes dramatically, "I am out of here! I'm through with the violin! Long live the electric guitar....."
 
-Throwing his violin - an expensive Charivari model - almost on the tiled floor, he dashes off in search of adventure. You wish you could follow him, and stop being stuck in this text non-adventure.
+Throwing his violin - an expensive Charivari model - almost on the tiled floor, he dashes off in search of adventure.
+You wish you could follow him, and stop being stuck in this text non-adventure.
 
 > get violin
 [ Bedroom                                              Score: 265  Moves: 64 ]
@@ -434,12 +441,14 @@ You pick up the charivari violin.
 
 > n
 [ Dining-Room                                          Score: 265  Moves: 65 ]
-If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression. South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
+If this isn't the dining-room of a large, spacious, well-furnished family house, it sure is an excellent imitation. For God's sake, you didn't even know that such a place existed! You start to get the strange and unnatural suspicion that you are not in a hospital but a private residence, unrelated to medicine of any sort..... but that sign on the west wall contradicts your impression.
+South leads into another seemingly well-lit room; this room is illuminated by bright orange arc-lamps.
    The sign on the west wall chills you to the bone.
 
 > e
 [ Mystery Block                                        Score: 265  Moves: 66 ]
-Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west. A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
+Even while standing right inside it, you still can't fathom the purpose of this building. It resembles, since you're interested, a group of living-quarters more than anything else; the room you're in is brightly-lit and furnished like your average drawing-room, with tables, chairs and sofas of a rather high quality liberally organized, with not the slightest touch of dust on them. Strange, though, because the Institute has no residencies. A passage, lit with orange light, leads off to the west.
+A blazing fireplace - unusual in this environmentally conscious world - warms up the east corner of the room.
 
 > n
 [ West Sidewalk                                        Score: 265  Moves: 67 ]
@@ -835,7 +844,8 @@ Yes, this is it. You're about to beard the enemy in its (actually, her) own den.
 
 > give rose to leader
 [ Hepatological O.T.                                  Score: 830  Moves: 127 ]
-Before you can do anything, the student leader stops you. "There is no way we're going to stop you from letting us make a difference", he says, and shoves you rudely away. Obviously he's willing to tolerate you, but not let you touch the patient.
+Before you can do anything, the student leader stops you.
+"There is no way we're going to stop you from letting us make a difference", he says, and shoves you rudely away. Obviously he's willing to tolerate you, but not let you touch the patient.
 
 You give the rose to Secret Man 666, hoping he's a flower-power advocate. He spits in your direction, then turns to face his admiring audience.
 
@@ -937,29 +947,19 @@ Obviously, you've done a good job.
 
 [Press any key...]
 
-You take the letter out of your pocket, smooth it out, and hand it unceremoniously to her. "Here", you say, in your best legal manner, "is the proof, Bertha." "Don't call me Bertha!" she says irritably, and reads the letter. As she reads every line, her face turns first blue, then green, then red, then brown, and finally red again, until you are forcibly reminded of Gmelin's test for bile salts. "Ah, Bruce....", she says, and collapses into the sofa.
+You take the letter out of your pocket, smooth it out, and hand it unceremoniously to her. "Here", you say, in your best legal manner, "is the proof, Bertha."
+"Don't call me Bertha!" she says irritably, and reads the letter. As she reads every line, her face turns first blue, then green, then red, then brown, and finally red again, until you are forcibly reminded of Gmelin's test for bile salts.
+"Ah, Bruce....", she says, and collapses into the sofa.
 
 Almost immediately Bruce rushes into the room.....
 
 [Press any key...]
 
-"I will not describe what happened next, for such moments are horrible
-to see, and even worse to describe...."
+"I will not describe what happened next, for such moments are horrible to see, and even worse to describe...."
                                 (with apologies to Louisa.M.Alcott),
-...but anyway, the offshoot of it is that five days later you attend
-their wedding in the hospital chapel. ("What chapel?", you ask. Well,
-I was too lazy to put it in!). At the wedding, Secret Man 666 acts as
-best man, and Candida as maid of honour. Your finest hour comes at
-the reception when you wait till he's totally drunk on punch, and
-then give him the mother of all surprise lefts. Dr. Rice, of course, is
-too absorbed in Bruce to even bother about you - thank goodness! Hugo,
-ever present, asks you if you intend to follow in their footsteps with
-his sister. "Not an eighth time, Hugo", you reply wisely. "I have the
-deepest respect for anyone who understands XOXO the Robot as well as
-she does, but not for the eighth time, please."
+...but anyway, the offshoot of it is that five days later you attend their wedding in the hospital chapel. ("What chapel?", you ask. Well, I was too lazy to put it in!). At the wedding, Secret Man 666 acts as best man, and Candida as maid of honour. Your finest hour comes at the reception when you wait till he's totally drunk on punch, and then give him the mother of all surprise lefts. Dr. Rice, of course, is too absorbed in Bruce to even bother about you - thank goodness! Hugo, ever present, asks you if you intend to follow in their footsteps with his sister. "Not an eighth time, Hugo", you reply wisely. "I have the deepest respect for anyone who understands XOXO the Robot as well as she does, but not for the eighth time, please."
 
-Well, you've done it, Bill! Saved the hospital, saved three patients,
-saved Adolf White.........and saved yourself.
+Well, you've done it, Bill! Saved the hospital, saved three patients, saved Adolf White.........and saved yourself.
 
                         THE  END
 
@@ -977,7 +977,8 @@ Copyright (C)1998, Gamma/PogeSoft International.
 
 ***** You have won! *****
 
-Your score is 1070 (out of 1020 possible). You have visited 38 locations (out of 47 in the game)
+Your score is 1070 (out of 1020 possible).
+You have visited 38 locations (out of 47 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

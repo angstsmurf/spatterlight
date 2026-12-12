@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade
-/TARK
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade /TARK
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 
@@ -308,7 +307,8 @@ You pick up the crystal vial.
 
 > cut self with sword
 [ Ruined Chapel                                         Score: 20  Moves: 48 ]
-Bumbling about with the unfamiliar weapon, you CUT yourself somewhat more deeply than you intended. Blood pours from the newly opened wound and forms a pool of blood on the ground.
+Bumbling about with the unfamiliar weapon, you CUT yourself somewhat more deeply than you intended.
+Blood pours from the newly opened wound and forms a pool of blood on the ground.
 
 > put blood in vial
 [ Ruined Chapel                                         Score: 20  Moves: 49 ]
@@ -433,7 +433,8 @@ You are in a dank dungeon cell, only four feet by four feet, without even enough
 [ Dungeon Cell                                          Score: 20  Moves: 71 ]
 The prisoner musters his reserves of dignity and calmly requests that you free him.  "My lady!  You are not one of the Demon's minions, and so you must be his enemy, as am I.  I can help you against him, if only you release me from this durance vile."
 
-Summoning your Sponsors, you concentrate your will and focus Their influence into your blessed cross, which glows, shines, and then emits a beam of brilliant pearly light, one in which the very light of Heaven seems to boil. The PRISONER is enveloped by the holy radiance, and, to the distant song of orchestral angels (good visuals are much easier on the Astral Plane), is completely and totally obliterated. Once the dust clears, you can see that the prisoner's clothes and shoes were left behind, untouched by the holy conflagration.
+Summoning your Sponsors, you concentrate your will and focus Their influence into your blessed cross, which glows, shines, and then emits a beam of brilliant pearly light, one in which the very light of Heaven seems to boil. The PRISONER is enveloped by the holy radiance, and, to the distant song of orchestral angels (good visuals are much easier on the Astral Plane), is completely and totally obliterated.
+Once the dust clears, you can see that the prisoner's clothes and shoes were left behind, untouched by the holy conflagration.
 
 > get shoes
 [ Dungeon Cell                                          Score: 20  Moves: 72 ]
@@ -733,10 +734,8 @@ You have entered a vandalized library, and are shuffling ankle deep in the debri
    There is a Summon manacord here.
    There is a Light manacord here.
    A steel bookshelf with odd transparent panels stands against the wall.
-      An untitled thin book, covered with black kid leather, is lying here. (in
-the cabinet)
-      There is a single long scroll here, unbound and loosely coiled on itself.
-(in the cabinet)
+      An untitled thin book, covered with black kid leather, is lying here. (in the cabinet)
+      There is a single long scroll here, unbound and loosely coiled on itself. (in the cabinet)
    Your paladin JenLee is standing here, looking alert and ready.
    There is an earth elemental here, wailing and thumping his chest.
 
@@ -796,11 +795,13 @@ As you chant the spell, a tiny point of black light forms and then begins to gro
 [ Ruined Chapel                                        Score: 50  Moves: 139 ]
 Suddenly, and without ceremony, the light in your magic lantern extinguishes, and the lantern itself fades into insubstantiality a moment later.
 
-The Demon of Dark Delights rants and raves at the edge of your pentagram, but is unable either to attack you or to escape your summons. As you complete the spell of Blessing, your hands begin to glow white and blue.  As you pronounce the final word of power, similarly colored beams shoot out from them and play over Demon of Dark Delight as he recoils in horror.  When the lights die down, there is no obvious physical difference, but he is wearing an expression of disgusted confusion that seems on the verge of becoming complete self-loathing.
+The Demon of Dark Delights rants and raves at the edge of your pentagram, but is unable either to attack you or to escape your summons.
+As you complete the spell of Blessing, your hands begin to glow white and blue.  As you pronounce the final word of power, similarly colored beams shoot out from them and play over Demon of Dark Delight as he recoils in horror.  When the lights die down, there is no obvious physical difference, but he is wearing an expression of disgusted confusion that seems on the verge of becoming complete self-loathing.
 
 > conjure bless on demon
 [ Ruined Chapel                                        Score: 50  Moves: 140 ]
-The Demon of Dark Delights rants and raves at the edge of your pentagram, but is unable either to attack you or to escape your summons. As you complete the spell of Blessing, your hands begin to glow white and blue.  As you pronounce the final word of power, similarly colored beams shoot out from them and play over Demon of Dark Delight as he recoils in horror.  When the lights die down, there is no obvious physical difference, but he is wearing an expression of disgusted confusion that seems on the verge of becoming complete self-loathing.
+The Demon of Dark Delights rants and raves at the edge of your pentagram, but is unable either to attack you or to escape your summons.
+As you complete the spell of Blessing, your hands begin to glow white and blue.  As you pronounce the final word of power, similarly colored beams shoot out from them and play over Demon of Dark Delight as he recoils in horror.  When the lights die down, there is no obvious physical difference, but he is wearing an expression of disgusted confusion that seems on the verge of becoming complete self-loathing.
 
 > s
 [ Library                                              Score: 50  Moves: 141 ]
@@ -838,7 +839,8 @@ You pick up the magic lantern.
 
 > pour water
 [ Demon Chamber                                        Score: 50  Moves: 147 ]
-With a rueful smile, Jeff begins to fade away, as the duration of his summoning ends. You POUR the holy water onto the glyph, and the result is an instantaneous, steaming shower of coruscating sparks.  When the steam clears, you can see that the glyph has been cleared away.  However, as you watch amazed, the door begins to sizzle and bark, burning off the last of the holy water, and then the glyph begins to re-write itself!  Hurriedly, before it can complete the spell, you pull open the cliff face door and hurry in.
+With a rueful smile, Jeff begins to fade away, as the duration of his summoning ends.
+You POUR the holy water onto the glyph, and the result is an instantaneous, steaming shower of coruscating sparks.  When the steam clears, you can see that the glyph has been cleared away.  However, as you watch amazed, the door begins to sizzle and bark, burning off the last of the holy water, and then the glyph begins to re-write itself!  Hurriedly, before it can complete the spell, you pull open the cliff face door and hurry in.
 
 You have entered the chamber of the Demon of Dark Desire.  It is sparsely furnished, with walls and floor inlaid in black tile, and a subtly incorrect representation of the night sky laid out in the ceiling, using what appear to be thumb sized diamonds to represent the stars.  A single shelf, made of ironwood died black, runs across the west and south walls.  On that shelf, on a bed of black velvet, are an assortment of crystal decanters, each in the startlingly realistic semblance of a man or woman.  You see each of the primary races (human, elf, dwarf and hobbit) represented, along with many others not immediately recognizable.  Each decanter is empty, and their plugs or tops are laid carelessly next to them, in obvious contrast to the careful arrangement of the decanters themselves in various artful poses or tableau.
 
@@ -919,7 +921,9 @@ You find yourself abruptly surrounded by empty air, shot through with sparkles o
 > l
 [l -> look]
 [ Astral Plane                                          Score: 0  Moves: 155 ]
-With a soft trill of delighted freedom, the immaculate dove, the Soul Song, launches itself from your shoulder into the Astral Plane.  You watch it fly, and as it goes it seems to grow, and stretch, and grow, and stretch, until it as huge as the observable universe and as thin as gossamer.  Eventually it seems to dissipate altogether, spreading itself through the Astral Plane, the place of dreams and hopes.  Looking down, you see yourself beginning to dissolve as well.  You soon will wake in your own bed, the events of this night a confused and unrecollectable jumble --- but still, throughout the rest of your life, especially when things seem darkest and most bleak, a dove's liquid liquid trilling will come to you and speak of hope, and you will be comforted. Your spirituality level is 95 out of a possible 100. JenLee's spirituality level is 100 out of a possible 100.
+With a soft trill of delighted freedom, the immaculate dove, the Soul Song, launches itself from your shoulder into the Astral Plane.  You watch it fly, and as it goes it seems to grow, and stretch, and grow, and stretch, until it as huge as the observable universe and as thin as gossamer.  Eventually it seems to dissipate altogether, spreading itself through the Astral Plane, the place of dreams and hopes.  Looking down, you see yourself beginning to dissolve as well.  You soon will wake in your own bed, the events of this night a confused and unrecollectable jumble --- but still, throughout the rest of your life, especially when things seem darkest and most bleak, a dove's liquid liquid trilling will come to you and speak of hope, and you will be comforted.
+Your spirituality level is 95 out of a possible 100.
+JenLee's spirituality level is 100 out of a possible 100.
 
 You find yourself abruptly surrounded by empty air, shot through with sparkles of a delicate, robin's egg blue.  The effect is vertiginous, and you find your stomach protesting as you attempt to develop some means of consistent orientation.  Off in the distance, in a direction we may as well call "down", you think you spy a wooden door, floating incongruously unanchored in the ether.
    Your paladin JenLee is standing here, looking alert and ready.

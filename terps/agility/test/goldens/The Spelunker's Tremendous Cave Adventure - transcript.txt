@@ -17,7 +17,8 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-If I were to tell you that you are going to play the very first computer adventure, you wouldn't believe me.  You wouldn't say so, of course, since I have the ability to destroy your disk drive.  But you wouldn't believe me. And you'd be wrong.  Way back at the beginning of computer history, enshrouded by the mists of time, there was a computer game called simply "Adventure".  It didn't need any other name because there were no other computer adventures. It was set in a complex of very big caves which were called simply the Very Big Caves for similar reasons.
+If I were to tell you that you are going to play the very first computer adventure, you wouldn't believe me.  You wouldn't say so, of course, since I have the ability to destroy your disk drive.  But you wouldn't believe me.
+And you'd be wrong.  Way back at the beginning of computer history, enshrouded by the mists of time, there was a computer game called simply "Adventure".  It didn't need any other name because there were no other computer adventures. It was set in a complex of very big caves which were called simply the Very Big Caves for similar reasons.
 
 Things were simple in those days, as you can see.  But nothing could be quite as simple as the minds of the people who wrote the adventure.  Indeed there are many who would argue that simple was too mild a term and that something more expressive was needed such as "cretinous", or perhaps "criminally moronic".  I shall leave others to debate these finer points of language.  The gist is that this adventure was sillier than any computer program has a right to be.  If it had been a chap rather than a length of tape, people would have rung for the men in white coats on sight.
 
@@ -100,7 +101,8 @@ The door swings open.
 
 > e
 [ A wellie house                                          Score: 0  Moves: 9 ]
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    A ring of keys is here.
    There is a spring here.
    A bomb is here.
@@ -112,7 +114,8 @@ You are in the wellie-house for a large spring.  At the centre stands the spring
 > get all
 [ A wellie house                                         Score: 0  Moves: 10 ]
 You pick up the small keyring.
-You pick up the little bomb. You're already carrying too much weight as it is. You pick up the black wellies.
+You pick up the little bomb.
+You're already carrying too much weight as it is. You pick up the black wellies.
 
 > wear wellies
 [ A wellie house                                         Score: 0  Moves: 11 ]
@@ -150,7 +153,8 @@ But enough of this old bull.  What do you want to do now?
 
 > s
 [ slit in rock                                           Score: 0  Moves: 16 ]
-All the water of the stream gurgles down a two-inch slit in the rock. Southward the streambed continues dry. West is a bog.
+All the water of the stream gurgles down a two-inch slit in the rock. Southward the streambed continues dry.
+West is a bog.
    Trixie, your guide, is here.
 
 > s
@@ -168,7 +172,8 @@ Yippee! Now we're getting to the really good bits.
 [Press any key...]
 
 [ Grate Chamber                                          Score: 0  Moves: 19 ]
-You are in a small chamber beneath a three-by-five steel grate.  A low crawl over rough, hard cobbles leads west into the darkness. (I didn't say it would be fun for you).
+You are in a small chamber beneath a three-by-five steel grate.  A low crawl over rough, hard cobbles leads west into the darkness.
+(I didn't say it would be fun for you).
    Trixie, your guide, is here.
 
 > light lamp
@@ -191,7 +196,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A black rod with a rusty star on the end is here.
    Trixie, your guide, is here.
 
@@ -207,7 +213,8 @@ You drop the cage.
 [ A wellie house                                         Score: 0  Moves: 25 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A hefty log is here.
    Trixie, your guide, is here.
@@ -225,7 +232,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A green bottle full of water is here.
@@ -258,7 +266,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A green bottle full of water is here.
@@ -278,7 +287,10 @@ You are in an awkward, sloping E/W canyon.
 
 > w
 [ Chamber with pillar                                    Score: 0  Moves: 35 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    A hefty log is here.
    Trixie, your guide, is here.
    A cheerful little songbird is here.
@@ -311,7 +323,10 @@ It is dark. You can't see anything.
 
 > e
 [ Chamber with pillar                                    Score: 0  Moves: 42 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    A shiny brass lamp is here. (Providing light)
    Trixie, your guide, is here.
    A cheerful little songbird is here.
@@ -408,7 +423,8 @@ The cave is distinguished by sackcloth curtains, a cupboard and other square pie
 
 These and other items of like nature, hideous as they look in houses, seem strangely appropriate in a cave.
 
-Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness. A pine cupboard adorns part of one wall.
+Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness.
+A pine cupboard adorns part of one wall.
 
 Exits, thankfully, are north, east, and west.
    Trixie, your guide, is here.
@@ -435,7 +451,8 @@ The cave is distinguished by sackcloth curtains, a cupboard and other square pie
 
 These and other items of like nature, hideous as they look in houses, seem strangely appropriate in a cave.
 
-Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness. A pine cupboard adorns part of one wall.
+Objectively the cave is not large but the cold bleakness of its furnishings gives it a sense of endlessness.
+A pine cupboard adorns part of one wall.
 
 Exits, thankfully, are north, east, and west.
    Trixie, your guide, is here.
@@ -488,7 +505,10 @@ At your feet is a pit breathing traces of white mist.  The passage west ends her
 
 > e
 [ Chamber with pillar                                   Score: 21  Moves: 72 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    Trixie, your guide, is here.
 
 > unlock pillar with red key
@@ -510,7 +530,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A green bottle full of water is here.
@@ -526,7 +547,8 @@ You pick up the gilded cage.
 [ A wellie house                                        Score: 31  Moves: 78 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    Trixie, your guide, is here.
    There is a little fence beside the door.
@@ -554,7 +576,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A green bottle full of water is here.
@@ -572,7 +595,10 @@ You are in an awkward, sloping E/W canyon.
 
 > w
 [ Chamber with pillar                                   Score: 31  Moves: 85 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    A key painted bright red is here.
    Trixie, your guide, is here.
 
@@ -623,7 +649,9 @@ You are in a high dark passage.  Somewhere in the blackness above you hear occas
 
 > s
 [ Bat Cave                                              Score: 31  Moves: 95 ]
-You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave. On one wall is a coin of massive proportions. On another wall, is a stuffed dinosaur.
+You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave.
+On one wall is a coin of massive proportions.
+On another wall, is a stuffed dinosaur.
 
 From a low cavern in the south glint what would seem to be the two red eyes of some monstrous creature.
    Trixie, your guide, is here.
@@ -637,7 +665,8 @@ You now see that the two red glints come from the tail lights of a powerful, low
 
 > enter
 [ Batcar                                                Score: 31  Moves: 97 ]
-You are seated in the driver's seat.  The car looks ready to roll except that there is only a blank rock face ahead. A red button is on the dashboard.
+You are seated in the driver's seat.  The car looks ready to roll except that there is only a blank rock face ahead.
+A red button is on the dashboard.
    Trixie, your guide, is here.
 
 > push button
@@ -661,7 +690,8 @@ You are in the heart of Gotham City near to the concealed ramp from which you em
 
 > se
 [ Outside infirmary                                     Score: 31  Moves: 99 ]
-You are outside the Gotham Infirmary.  Approximately every ninety seconds a man wearing a white shirt with a black tie with a slinky lady crying over him is carried in on a stretcher, riddled with bullets. Used speech bubbles litter the floor. Roads lead north, Northwest and west.
+You are outside the Gotham Infirmary.  Approximately every ninety seconds a man wearing a white shirt with a black tie with a slinky lady crying over him is carried in on a stretcher, riddled with bullets.
+Used speech bubbles litter the floor. Roads lead north, Northwest and west.
    Trixie, your guide, is here.
 
 > examine bubbles
@@ -700,7 +730,9 @@ You are on the steps of Gotham Library.  Roads lead south, east and west.
 
 > enter
 [ Gotham Library                                       Score: 31  Moves: 105 ]
-You are in the Gotham Library.  The entire literate population of Gotham city is here. The wall is full of flattish oblong things with paper inside. A corridor runs west.
+You are in the Gotham Library.  The entire literate population of Gotham city is here.
+The wall is full of flattish oblong things with paper inside.
+A corridor runs west.
    Trixie, your guide, is here.
    She has a small Pekingese dog under her arm, called Toodloo.
 
@@ -727,7 +759,9 @@ You pick up the gray pellet.
 
 > e
 [ Gotham Library                                       Score: 31  Moves: 110 ]
-You are in the Gotham Library.  The entire literate population of Gotham city is here. The wall is full of flattish oblong things with paper inside. A corridor runs west.
+You are in the Gotham Library.  The entire literate population of Gotham city is here.
+The wall is full of flattish oblong things with paper inside.
+A corridor runs west.
    Trixie, your guide, is here.
    She has a small Pekingese dog under her arm, called Toodloo.
 
@@ -816,13 +850,15 @@ An iron ladder is bolted to the wall.The station wall is tall and black.
 [ Police station roof                                  Score: 61  Moves: 121 ]
 You are on the roof of the station.
 
-A panoramic view of Gotham stretches out before you and the teeming multitudes below exemplify every field of human endeavor: protection, numbers running, bootlegging, blackmail, extortion... But why go on?  All human life is here.  The man who is tired of Gotham is tired of the rackets.
+A panoramic view of Gotham stretches out before you and the teeming multitudes below exemplify every field of human endeavor: protection, numbers running, bootlegging, blackmail, extortion...
+But why go on?  All human life is here.  The man who is tired of Gotham is tired of the rackets.
    A curious searchlight is bolted to the roof.
    Trixie, your guide, is here.
 
 > push switch
 [ Police station roof                                  Score: 61  Moves: 122 ]
-A yellow beam thrusts into the sky, projecting upon the clouds that inimitable call-to-arms, the sign of the bat-like splodge. From somewhere below you catch the words: "This is a job for... BARRROOOOOOMMM!" (this last being the roar of a mighty engine).
+A yellow beam thrusts into the sky, projecting upon the clouds that inimitable call-to-arms, the sign of the bat-like splodge.
+From somewhere below you catch the words: "This is a job for... BARRROOOOOOMMM!" (this last being the roar of a mighty engine).
 
 > d
 [ Back alley                                           Score: 61  Moves: 123 ]
@@ -907,7 +943,9 @@ The return journey begins.
 [Press any key...]
 
 [ Bat Cave                                             Score: 91  Moves: 136 ]
-You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave. On one wall is a coin of massive proportions. On another wall, is a stuffed dinosaur.
+You have entered a vast spacious cavern.  Dozens of bats wheel overhead. This is the Bat Cave.
+On one wall is a coin of massive proportions.
+On another wall, is a stuffed dinosaur.
 
 From a low cavern in the south glint what would seem to be the two red eyes of some monstrous creature.
    A utility belt is here.
@@ -956,7 +994,8 @@ Time passes...
 
 > wait
 [ The Parser Cave                                     Score: 111  Moves: 145 ]
-The troll takes a family-size cornflakes packet from his breast pocket and begins to crunch them. Time passes...
+The troll takes a family-size cornflakes packet from his breast pocket and begins to crunch them.
+Time passes...
 
 > wait
 [ The Parser Cave                                     Score: 111  Moves: 146 ]
@@ -1026,10 +1065,10 @@ As you enter the room, the door slides ominously shut behind you.
 [ Space Invaders room                                 Score: 111  Moves: 157 ]
 You are in a dark place.  High above you hover several rows of brightly-coloured craft.
 
-As you watch, you realize that they are also moving slowly, but inexorably
-. . . DOWN TOWARD YOU.
+As you watch, you realize that they are also moving slowly, but inexorably . . . DOWN TOWARD YOU.
 
-You can move LEFT(LE), RIGHT(RI), or FIRE(FI) (WEST is the same as LEFT, EAST is the same as RIGHT, and UP is the same as FIRE)
+You can move LEFT(LE), RIGHT(RI), or FIRE(FI)
+(WEST is the same as LEFT, EAST is the same as RIGHT, and UP is the same as FIRE)
    Trixie, your guide, is here.
 
 > fire
@@ -1337,7 +1376,10 @@ At your feet is a pit breathing traces of white mist.  The passage west ends her
 
 > e
 [ Chamber with pillar                                 Score: 131  Moves: 203 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    A key painted bright red is here.
    Trixie, your guide, is here.
 
@@ -1352,11 +1394,14 @@ You are in an awkward, sloping E/W canyon.
 [ Debris room                                         Score: 131  Moves: 205 ]
 A splindly balding creature with a neat ginger beard and spectacles emerges from the gloom.
 
-He throws something which lodges in the wall with a sickening thud, then rushes off cackling wildly. A sharpened zx81 is here. You are in the Debris room.
+He throws something which lodges in the wall with a sickening thud, then rushes off cackling wildly.
+A sharpened zx81 is here.
+You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A black rod with a rusty star on the end is here.
@@ -1366,7 +1411,8 @@ A low crawl becomes plugged with mud here but an awkward passage leads west. The
 [ A wellie house                                      Score: 131  Moves: 206 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A gilded cage is here.
    Bars of silver are here.
@@ -1407,7 +1453,8 @@ You are in the Debris room.
 
 The room is filled with bits and pieces washed in from the surface and has not been tidied in years.  It looks a lot like your bedroom.
 
-A low crawl becomes plugged with mud here but an awkward passage leads west. There is a very rude word on the wall.
+A low crawl becomes plugged with mud here but an awkward passage leads west.
+There is a very rude word on the wall.
    A ring of keys is here.
    Some tasty food is here.
    A black rod with a rusty star on the end is here.
@@ -1429,7 +1476,10 @@ You are in an awkward, sloping E/W canyon.
 
 > w
 [ Chamber with pillar                                 Score: 131  Moves: 216 ]
-You are in a splendid chamber thirty feet high. Here the marble flags are somewhat worn. An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet. In the centre stands a pillar adorned with ornate letters.
+You are in a splendid chamber thirty feet high.
+Here the marble flags are somewhat worn.
+An awkward passage and a good canyon exit to east and west. The walls are frozen rivers of orange sorbet.
+In the centre stands a pillar adorned with ornate letters.
    A key painted bright red is here.
    Trixie, your guide, is here.
 
@@ -1671,13 +1721,16 @@ Time passes...
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 261 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin. You fall over... Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin.
+You fall over...
+Time passes...
 
 > wait
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 262 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin. Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is tall and thin.
+Time passes...
 
 > wait
 [ Long low hall                                       Score: 183  Moves: 263 ]
@@ -1716,7 +1769,8 @@ Time passes...
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 271 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is very shy and continually looking behind it as if for encouragement. Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!"
+It is very shy and continually looking behind it as if for encouragement. Time passes...
 
 > wait
 [ Long low hall                                       Score: 183  Moves: 272 ]
@@ -1739,13 +1793,15 @@ Time passes...
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 276 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat. Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat.
+Time passes...
 
 > wait
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 277 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words. Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words.
+Time passes...
 
 > wait
 [ Long low hall                                       Score: 183  Moves: 278 ]
@@ -1763,12 +1819,14 @@ Time passes...
 [Press any key...]
 
 [ Long low hall                                       Score: 183  Moves: 281 ]
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat. Time passes...
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is short and fat.
+Time passes...
 
 > wait
 [Press any key...]
 
-A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words. A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words.
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words.
+A rabbit hops by crying: "I'm late! I'm late! I'm late!" It is giggling stupidly in between the words.
 
 [Press any key...]
 
@@ -1812,17 +1870,20 @@ Time passes...
 
 > w
 [ Dusty rock room                                     Score: 183  Moves: 284 ]
-You are in a large room full of dusty rock.  There is a big hole in the floor and a passage east. Cracks are everywhere.
+You are in a large room full of dusty rock.  There is a big hole in the floor and a passage east.
+Cracks are everywhere.
    Trixie, your guide, is here.
 
 > d
 [ A complex junction                                  Score: 183  Moves: 285 ]
-You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp. There is an old advertising poster on the wall.
+You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
    Trixie, your guide, is here.
 
 > drop food
 [ A complex junction                                  Score: 183  Moves: 286 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You drop the food.
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+You drop the food.
 
 > w
 [ Mattress                                            Score: 183  Moves: 287 ]
@@ -1849,14 +1910,14 @@ You are in mattress, a long east/west passage with holes everywhere.  To explore
 [ A complex junction                                  Score: 183  Moves: 291 ]
 The parrot flew out of the room.
 
-You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp. There is an old advertising poster on the wall.
+You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
    Some tasty food is here.
    Trixie, your guide, is here.
 
 > e
 [ An anteroom                                         Score: 183  Moves: 292 ]
-You are in an anteroom adjoining a large passage to the east.  A smaller
-passage runs west. A sign reads
+You are in an anteroom adjoining a large passage to the east.  A smaller passage runs west. A sign reads
                              Dirty Work Ahead
                          Proceed at your own risk
                       Finemess Construction Co. Ltd.
@@ -1883,7 +1944,8 @@ There you go, squire.  Fresh (well, not fresh exactly) from the land of the Eyef
 [Press any key...]
 
 [ Building site                                       Score: 187  Moves: 295 ]
-You are in the building site amid piles of sand and gravel.  As is usual in such places, nobody is working here. Two gentlemen in bowler hats, one very fat and the other very thin disappear into the distance.
+You are in the building site amid piles of sand and gravel.  As is usual in such places, nobody is working here.
+Two gentlemen in bowler hats, one very fat and the other very thin disappear into the distance.
    Many piles of sand and gravel are here.
       A large diamond is here. (in the gravel)
    Trixie, your guide, is here.
@@ -1904,8 +1966,7 @@ You are standing in a large passage.  The floor is littered with broken crockery
 
 > w
 [ An anteroom                                         Score: 187  Moves: 299 ]
-You are in an anteroom adjoining a large passage to the east.  A smaller
-passage runs west. A sign reads
+You are in an anteroom adjoining a large passage to the east.  A smaller passage runs west. A sign reads
                              Dirty Work Ahead
                          Proceed at your own risk
                       Finemess Construction Co. Ltd.
@@ -1913,7 +1974,8 @@ passage runs west. A sign reads
 
 > w
 [ A complex junction                                  Score: 187  Moves: 300 ]
-You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp. There is an old advertising poster on the wall.
+You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
    Some tasty food is here.
    Trixie, your guide, is here.
 
@@ -2067,7 +2129,8 @@ You are in the giant room.  The roof here is too high for your lamp to show it. 
 
 > get record
 [ Giant room                                          Score: 187  Moves: 328 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the lp record.
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+You pick up the lp record.
 
 > n
 [ North/south passage                                 Score: 187  Moves: 329 ]
@@ -2133,7 +2196,8 @@ A dirty word is written on the wall.
 [ A wellie house                                      Score: 207  Moves: 340 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A gilded cage is here.
    A Venusian Moon-crystal is here.
@@ -2219,7 +2283,8 @@ You are south of a deep chasm from which rises the customary white mist.
 
 > drop rod
 [ South of a deep chasm                               Score: 207  Moves: 355 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You drop the rod.
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+You drop the rod.
 
 > n
 [ North side of deep chasm                            Score: 207  Moves: 356 ]
@@ -2384,7 +2449,8 @@ You are in mattress, a long east/west passage with holes everywhere.  To explore
 
 > e
 [ A complex junction                                  Score: 229  Moves: 384 ]
-You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp. There is an old advertising poster on the wall.
+You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
    Some tasty food is here.
    Trixie, your guide, is here.
 
@@ -2435,7 +2501,8 @@ You are in a large room carved from sedimentary rock.  A tiny passage leads sout
 
 > s
 [ A complex junction                                  Score: 232  Moves: 394 ]
-You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp. There is an old advertising poster on the wall.
+You are at a complex junction. A low hands and knees passage from the north joins a higher crawl from the east to make a walking passage west.  There is a hole in the roof.  The air is damp.
+There is an old advertising poster on the wall.
    Trixie, your guide, is here.
 
 > w
@@ -2458,7 +2525,8 @@ A dirty word is written on the wall.
 [ A wellie house                                      Score: 232  Moves: 398 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A gilded cage is here.
    A Venusian Moon-crystal is here.
@@ -2544,7 +2612,8 @@ You are following a path around the edge of a deep pit.  Heavy white mist billow
 
 > get kit
 [ Path around edge of deep pit                        Score: 239  Moves: 409 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the varnish kit.
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+You pick up the varnish kit.
 
 > s
 [ Oriental Room                                       Score: 239  Moves: 410 ]
@@ -2615,7 +2684,8 @@ The parrot flew out of the room.
 [Press any key...]
 
 [ A barren room                                       Score: 244  Moves: 420 ]
-The wombat hollers "WOMBAT HO!" and leaps at you.  Its teeth are bared, its eyes blaze.  It looks like Swotpot Sally Parker when you look over her shoulder in the end-of-term math test.  Fortunately it is prevented from reaching you by the chain. A blue-nosed ferret leaps out and massacres the wombat with contemptous ease. It then returns to the chest and shuts the lid with a meaningful bang.
+The wombat hollers "WOMBAT HO!" and leaps at you.  Its teeth are bared, its eyes blaze.  It looks like Swotpot Sally Parker when you look over her shoulder in the end-of-term math test.  Fortunately it is prevented from reaching you by the chain.
+A blue-nosed ferret leaps out and massacres the wombat with contemptous ease. It then returns to the chest and shuts the lid with a meaningful bang.
 
 > drop chest
 [ A barren room                                       Score: 244  Moves: 421 ]
@@ -2623,7 +2693,8 @@ You drop the chest.
 
 > get chain
 [ A barren room                                       Score: 244  Moves: 422 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. You pick up the golden chain.
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+You pick up the golden chain.
 
 > n
 [ Entrance to barren room                             Score: 244  Moves: 423 ]
@@ -2863,9 +2934,11 @@ It is dark. You can't see anything.
 
 > dirt
 [ A wellie house                                      Score: 238  Moves: 463 ]
-A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you. There is a weird sensation and suddenly...
+A parrot flies in squacking: "Pieces of product! Pieces of product!"  It stares at you.
+There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A gilded cage is here.
    A Venusian Moon-crystal is here.
@@ -2934,7 +3007,8 @@ A dirty word is written on the wall.
 [ A wellie house                                      Score: 250  Moves: 471 ]
 There is a weird sensation and suddenly...
 
-You are in the wellie-house for a large spring.  At the centre stands the spring itself. The exit is west.
+You are in the wellie-house for a large spring.  At the centre stands the spring itself.
+The exit is west.
    There is a spring here.
    A gilded cage is here.
    A Venusian Moon-crystal is here.
@@ -3003,7 +3077,8 @@ You are the smartest spelunker in the Scrubbs.
 
 ***** You have won! *****
 
-Your score is 250 (out of 250 possible). You have visited 90 locations (out of 108 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 90 locations (out of 108 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

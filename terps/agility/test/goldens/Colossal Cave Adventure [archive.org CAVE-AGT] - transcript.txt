@@ -69,9 +69,7 @@ You pick up the wicker cage.
 
 > w
 [ Debris room                                             Score: 0  Moves: 9 ]
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -129,7 +127,8 @@ You are in the hall of the mountain king, with passages off in all directions.
 
 > release bird
 [ Hall of Mt. King                                      Score: 25  Moves: 20 ]
-You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away.
+You release the bird from the wicker cage.
+The little bird attacks the green snake, and in an astounding flurry drives the snake away.
 
 > drop cage
 [ Hall of Mt. King                                      Score: 25  Moves: 21 ]
@@ -159,7 +158,9 @@ You are in the west side chamber of the hall of the mountain king.  A passage co
 
 > get coins
 [ West side chamber                                     Score: 55  Moves: 26 ]
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! You pick up the rare coins.
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+You pick up the rare coins.
 
 > attack dwarf
 With what? Your bare hands?
@@ -222,7 +223,8 @@ You're in a small chamber lit by an eerie green light.  An extremely narrow tunn
 [ "Y2"                                                  Score: 25  Moves: 37 ]
 There are faint rustling noises from the darkness behind you.
 
-As you turn toward the noise, the beam of your lamp falls across a bearded pirate.  He is carrying a large chest.  "Shiver me timbers!"  he cries, "I've been spotted!  I'd best hide meself off to the maze and hide me chest!"  With that, he vanished into the gloom. As you say the magic word, you are instantly transported to ...
+As you turn toward the noise, the beam of your lamp falls across a bearded pirate.  He is carrying a large chest.  "Shiver me timbers!"  he cries, "I've been spotted!  I'd best hide meself off to the maze and hide me chest!"  With that, he vanished into the gloom.
+As you say the magic word, you are instantly transported to ...
 
 You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
 
@@ -266,9 +268,7 @@ You are in bedquilt, a long east/west passage with holes everywhere.  To explore
 
 > d
 [ Anteroom                                              Score: 25  Moves: 45 ]
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -297,11 +297,10 @@ The magazine disappears in a puff of green smoke as it hits the ground.  A loud 
 
 > e
 [ Anteroom                                              Score: 26  Moves: 50 ]
-You have crawled around in some little holes and found your way blocked by a recent cave-in.  You are now back in the main passage. Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
+You have crawled around in some little holes and found your way blocked by a recent cave-in.  You are now back in the main passage.
+Finally, you discover a small tunnel leading east.  You just manage to fit through and find yourself ...
 
-You are in an anteroom leading to a large passage to the east.  Small passages
-go west and up.  The remnants of recent digging are evident.  A sign in midair
-here says:
+You are in an anteroom leading to a large passage to the east.  Small passages go west and up.  The remnants of recent digging are evident.  A sign in midair here says:
        "Cave under construction beyond this point."
               "Proceed at your own risk."
               "Witt construction company"
@@ -393,7 +392,9 @@ You are at the west end of the twopit room.  There is a large hole in the wall a
 You are at the east end of the twopit room.  The floor here is littered with thin rock slabs, which make it easy to descend the pits.  There is a path here bypassing the pits to connect passages from east and west.  There are holes all over, but the only big one is on the wall directly over the west pit where you can't get at it.
 
 > attack dwarf
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! With what? Your bare hands?
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+With what? Your bare hands?
 
 Yes or no?  n
 [ E end of twopit room                                  Score: 35  Moves: 71 ]
@@ -434,9 +435,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 
 > w
 [ Giant room                                            Score: 50  Moves: 78 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -532,8 +531,7 @@ You pick up the golden chain.
 [ Entry to barren room                                  Score: 85  Moves: 97 ]
 You are being followed by a very large, tame bear.
 
-You are standing at the entrance to a large, barren room.  A sign posted above
-the entrance reads:
+You are standing at the entrance to a large, barren room.  A sign posted above the entrance reads:
        "Caution!  Bear in room!"
 
 > n
@@ -592,7 +590,8 @@ You are on the far side of the chasm.  A northeast path leads away from the chas
 
 > sw
 [ NE side of chasm                                    Score: 100  Moves: 107 ]
-You are being followed by a very large, tame bear. A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
+You are being followed by a very large, tame bear.
+A burley troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
 
 > throw bear
 [ NE side of chasm                                    Score: 110  Moves: 108 ]
@@ -727,7 +726,9 @@ You are in the soft room.  The walls are covered with heavy curtains, the floor 
 You pick up the velvet pillow.
 
 > attack dwarf
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife bounces harmlessly off your magic cloak. With what? Your bare hands?
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife bounces harmlessly off your magic cloak.
+With what? Your bare hands?
 
 Yes or no?  n
 [ Soft room                                           Score: 125  Moves: 133 ]
@@ -819,9 +820,7 @@ You are in a long, narrow corridor stretching out of sight to the west.  At the 
 
 > w
 [ Giant room                                          Score: 155  Moves: 149 ]
-You are in the giant room.  The ceiling is too high up for your lamp to show
-it.  Cavernous passages lead east, north, and south.  On the west wall is
-scrawled the inscription:
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
                Fee
                Fie
                Foe
@@ -976,9 +975,7 @@ You drop the rug.
 [ Debris room                                         Score: 195  Moves: 179 ]
 As you say the magic word, you are instantly transported to ...
 
-You are in a debris room filled with stuff washed in from the surface.  A low
-wide passage with cobbles becomes plugged with mud and debris here, but an
-awkward canyon leads upward and west.  A note on the wall says:
+You are in a debris room filled with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west.  A note on the wall says:
        Magic Word "XYZZY"
    A three foot black rod with a rusty star on an end lies nearby.
 
@@ -1025,7 +1022,9 @@ You pick up the several diamonds.
 
 > drop rod
 [ West side of fissure                                Score: 210  Moves: 189 ]
-There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you! The knife just misses you by inches! You drop the rod.
+There is a threatening little dwarf in the room with you! A sharp, nasty knife is thrown at you!
+The knife just misses you by inches!
+You drop the rod.
 
 > attack dwarf
 A sharp, nasty knife is thrown at you!
@@ -1059,7 +1058,8 @@ You are in the Pirate's den.  It is very messy and smells awful.  There is a bla
 
 > get nugget
 [ Pirate's Den                                        Score: 305  Moves: 195 ]
-A sepulchral voice reverberating through the cave says: "Cave closing soon. All adventurers exit immediately through main office." You pick up the gold nugget.
+A sepulchral voice reverberating through the cave says: "Cave closing soon. All adventurers exit immediately through main office."
+You pick up the gold nugget.
 
 > get bars
 [ Pirate's Den                                        Score: 305  Moves: 196 ]
@@ -1237,16 +1237,9 @@ Time passes...
 [ NE end of repository                                Score: 315  Moves: 225 ]
 The sepulchral voice entones, "The cave is now closed."  As the echoes fade, there is a blinding flash of light (and a small puff of orange smoke).  . . . As your eyes refocus you look around and find...
 
-You are at the northeast end of an immense room, even larger than the giant
-room.  It appears to be a repository for the "adventure" program.  Scattered
-about the room you can be seen a pile of bottles (all of them empty), a
-nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of
-black rods with rusty stars on their ends, and a collection of brass lanterns.
-Off to one side a great many Dwarves are sleeping on the floor, snoring
-loudly.  A sign nearby reads:
+You are at the northeast end of an immense room, even larger than the giant room.  It appears to be a repository for the "adventure" program.  Scattered about the room you can be seen a pile of bottles (all of them empty), a nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of black rods with rusty stars on their ends, and a collection of brass lanterns. Off to one side a great many Dwarves are sleeping on the floor, snoring loudly.  A sign nearby reads:
         "Do NOT disturb the Dwarves!" An immense mirror is hanging against one
-wall, and stretches to the other end of the room, where various other sundry
-objects can be glimpsed dimly in the distance.
+wall, and stretches to the other end of the room, where various other sundry objects can be glimpsed dimly in the distance.
    There is a lamp shining nearby.
    A three foot black rod with a rusty star on an end lies nearby.
    There is an enormous oyster here with its shell tightly closed.
@@ -1260,12 +1253,7 @@ You pick up the shining lamp.
 
 > s
 [ SW end of repository                                Score: 315  Moves: 227 ]
-You are at the southwest end of the repository.  To one side is a pit full of
-fierce green snakes.  On the other side is a row of small wicker cages, each
-of which contains a little sulking bird.  In one corner is a bundle of red
-rods with white marks on their ends.  A large number of velvet pillows are
-scattered about on the floor.  A vast mirror stretches off to the northeast.
-At your feet is a large steel grate, next to which is a sign which reads:
+You are at the southwest end of the repository.  To one side is a pit full of fierce green snakes.  On the other side is a row of small wicker cages, each of which contains a little sulking bird.  In one corner is a bundle of red rods with white marks on their ends.  A large number of velvet pillows are scattered about on the floor.  A vast mirror stretches off to the northeast. At your feet is a large steel grate, next to which is a sign which reads:
      "Treasure vault.  Keys in main office."
    An iron grate covers a hole in the pit.
    A three foot red rod with a white mark on one end lies nearby.
@@ -1279,16 +1267,9 @@ You pick up the red rod.
 
 > ne
 [ NE end of repository                                Score: 315  Moves: 229 ]
-You are at the northeast end of an immense room, even larger than the giant
-room.  It appears to be a repository for the "adventure" program.  Scattered
-about the room you can be seen a pile of bottles (all of them empty), a
-nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of
-black rods with rusty stars on their ends, and a collection of brass lanterns.
-Off to one side a great many Dwarves are sleeping on the floor, snoring
-loudly.  A sign nearby reads:
+You are at the northeast end of an immense room, even larger than the giant room.  It appears to be a repository for the "adventure" program.  Scattered about the room you can be seen a pile of bottles (all of them empty), a nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of black rods with rusty stars on their ends, and a collection of brass lanterns. Off to one side a great many Dwarves are sleeping on the floor, snoring loudly.  A sign nearby reads:
         "Do NOT disturb the Dwarves!" An immense mirror is hanging against one
-wall, and stretches to the other end of the room, where various other sundry
-objects can be glimpsed dimly in the distance.
+wall, and stretches to the other end of the room, where various other sundry objects can be glimpsed dimly in the distance.
    A three foot black rod with a rusty star on an end lies nearby.
    There is an enormous oyster here with its shell tightly closed.
    There is a small empty bottle here.
@@ -1301,12 +1282,7 @@ You drop the rod.
 
 > s
 [ SW end of repository                                Score: 315  Moves: 231 ]
-You are at the southwest end of the repository.  To one side is a pit full of
-fierce green snakes.  On the other side is a row of small wicker cages, each
-of which contains a little sulking bird.  In one corner is a bundle of red
-rods with white marks on their ends.  A large number of velvet pillows are
-scattered about on the floor.  A vast mirror stretches off to the northeast.
-At your feet is a large steel grate, next to which is a sign which reads:
+You are at the southwest end of the repository.  To one side is a pit full of fierce green snakes.  On the other side is a row of small wicker cages, each of which contains a little sulking bird.  In one corner is a bundle of red rods with white marks on their ends.  A large number of velvet pillows are scattered about on the floor.  A vast mirror stretches off to the northeast. At your feet is a large steel grate, next to which is a sign which reads:
      "Treasure vault.  Keys in main office."
    An iron grate covers a hole in the pit.
    There is a little bird in a wicker cage.
@@ -1321,7 +1297,8 @@ You are a conquering hero!  The elves carry you off to fame and glory!
 
 ***** You have won! *****
 
-Your score is 350 (out of 350 possible). You have visited 64 locations (out of 134 in the game)
+Your score is 350 (out of 350 possible).
+You have visited 64 locations (out of 134 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

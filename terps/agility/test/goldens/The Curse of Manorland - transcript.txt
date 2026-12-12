@@ -17,7 +17,11 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Your Mum has you by the arm and leads you to your room kicking and screaming "you are not to watch anything higher than a PG certificate young lady" she shouts. She shuts the door "You are not to leave your room unless to go to school or the bathroom you hear" "yes mum" you reply - bored You hear the stairs creak as she goes downstairs "hi IÆm Christina or Chrissy - IÆm 11 years old - I like rock music. Today IÆm wearing baggy jeans and "A Metal Monks" T-shirt - there my favourite band - IÆm in a band with some friends at school. I start secondary school in September - it's now august - IÆm 12 in January. Look around my room to find out more about me"
+Your Mum has you by the arm and leads you to your room kicking and screaming "you are not to watch anything higher than a PG certificate young lady"
+she shouts. She shuts the door "You are not to leave your room unless to go to school or the bathroom you hear"
+"yes mum" you reply - bored You hear the stairs creak as she goes downstairs "hi IÆm Christina or Chrissy - IÆm 11 years old - I like rock music.
+Today IÆm wearing baggy jeans and "A Metal Monks" T-shirt - there my favourite band - IÆm in a band with some friends at school. I start secondary school in September - it's now august - IÆm 12 in January.
+Look around my room to find out more about me"
 
 [Press any key...]
 
@@ -108,7 +112,13 @@ It is very cold - you could use something to warm you up
 
 > ride kart
 [ top of castle                                         Score: 14  Moves: 16 ]
-"weeee" you scream on the go kart riding down the pavement. "yow Chrissy - these are great" "yeah this is fun" you shout, laughing. going round a corner you see a puddle up ahead " avoid the puddle" you shout but Jacob was a bit up ahead, he runs straight into the puddle and disappears, you are unable to avoid the puddle "Jacob" you shout and go straight into the puddle with a splash. You find yourself dropping, there is a flash of light and you find yourself in the air. screaming you drop and drop until you land on top of a big castle, Jacob is nowhere in site. You are scared "Jacob you shout. You are still sitting on your go Kart and you look around.
+"weeee" you scream on the go kart riding down the pavement.
+"yow Chrissy - these are great"
+"yeah this is fun" you shout, laughing.
+going round a corner you see a puddle up ahead " avoid the puddle"
+you shout but Jacob was a bit up ahead, he runs straight into the puddle and disappears, you are unable to avoid the puddle "Jacob" you shout and go straight into the puddle with a splash.
+You find yourself dropping, there is a flash of light and you find yourself in the air. screaming you drop and drop until you land on top of a big castle, Jacob is nowhere in site.
+You are scared "Jacob you shout. You are still sitting on your go Kart and you look around.
 
 top of castle
 You see before you great skyÆs above and two suns above you, the castle ceiling is gold with silver stripes, there are turrets in each corner, obviously you think there must be walls on the edges.
@@ -187,7 +197,13 @@ The kingÆs room is probably about twice as large as your whole house back home,
 
 > talk to king
 [ Kings room                                            Score: 23  Moves: 32 ]
-A bit scared at first you approach the king "where am I" you stammer "you have been chosen" The king says, the princess, Sarah to the left and the young prince Phil to the right nod "chosen for what" you say "to save the world" "huh" you reply "manorland land is being taken over by the evil Rogerover - a pirate. In order to fully gain power however he needs the diamond of contrand" "where is this diamond" you say "IÆm not sure exactly - somewhere north of here - you must find this diamond and bring it to me, then you must seek out rogerover and put a final stop to his plans" You feel a tingling sensation through your stomach "then will I get to go home?" "yes the king replied" you nod "now leave" You realise you must stop this evil pirate and find Jacob before going home
+A bit scared at first you approach the king "where am I" you stammer "you have been chosen" The king says, the princess, Sarah to the left and the young prince Phil to the right nod "chosen for what" you say "to save the world"
+"huh" you reply "manorland land is being taken over by the evil Rogerover - a pirate.
+In order to fully gain power however he needs the diamond of contrand" "where is this diamond" you say "IÆm not sure exactly - somewhere north of here - you must find this diamond and bring it to me, then you must seek out rogerover and put a final stop to his plans"
+You feel a tingling sensation through your stomach "then will I get to go home?"
+"yes the king replied"
+you nod "now leave"
+You realise you must stop this evil pirate and find Jacob before going home
 
 > north
 [ castle hall                                           Score: 23  Moves: 33 ]
@@ -220,13 +236,13 @@ You bring the axe down to the tree, it topples down into the fire creating a bri
 
 MEANWHILE
 
-Jacob is sitting scared rigid at the other side of the forest. A family approach him "are you ok" A girl about his age with long brown hair says he doesn't respond, they eventually walk off. He gets up and starts towards the forest before him, looking for something to eat. He is hungry
+Jacob is sitting scared rigid at the other side of the forest. A family approach him "are you ok" A girl about his age with long brown hair says he doesn't respond, they eventually walk off.
+He gets up and starts towards the forest before him, looking for something to eat. He is hungry
 
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > east
 [ outside shop                                          Score: 26  Moves: 38 ]
@@ -258,7 +274,8 @@ It is very cold - you could use something to warm you up
 
 > break alarm
 [ inside shop                                           Score: 28  Moves: 42 ]
-Realising this is a very bad idea and you would never do anything like this in the real world you break the alarm glass, setting it off. The man at the counter walks over scalding you and starts working at turning it off.
+Realising this is a very bad idea and you would never do anything like this in the real world you break the alarm glass, setting it off.
+The man at the counter walks over scalding you and starts working at turning it off.
 
 > examine counter
 [ inside shop                                           Score: 28  Moves: 43 ]
@@ -309,7 +326,8 @@ You unlock the window with the key.
 
 > open window
 [ back of shop                                          Score: 33  Moves: 53 ]
-The rain lets up and the sun pokes through You have opened the window. Inside, you see the following:
+The rain lets up and the sun pokes through You have opened the window.
+Inside, you see the following:
    A large piece of rope is here
 
 > get rope
@@ -330,8 +348,7 @@ You are standing outside a small ramshackle shop made of un-painted bricks, to t
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > west
 [ outside hut                                           Score: 33  Moves: 57 ]
@@ -341,11 +358,14 @@ You are outside a little wooden hut, it is made up of wooden planks, unvarnished
 
 > knock hut
 [ outside hut                                           Score: 34  Moves: 58 ]
-You knock on the door and a small Dwarf answers, he has a baled head with a grey moustache and beard "what do you want" he says gruffly "I wonder if you can help me" you describe Jacob "aint seen him" "well can you help me across the mine field" you ask "well I could - but I cant not until I find the diamond"  with that he ignores you.
+You knock on the door and a small Dwarf answers, he has a baled head with a grey moustache and beard "what do you want" he says gruffly "I wonder if you can help me" you describe Jacob "aint seen him"
+"well can you help me across the mine field" you ask "well I could - but I cant not until I find the diamond"  with that he ignores you.
 
 > talk to dwarf
 [ outside hut                                           Score: 35  Moves: 59 ]
-The suns begin to set, revealing an orangey, red glow "Have you found the diamond yet" you shake your head "no" "come back when you've found the diamond"
+The suns begin to set, revealing an orangey, red glow "Have you found the diamond yet"
+you shake your head "no"
+"come back when you've found the diamond"
 
 > tie rope to tree
 [ outside hut                                           Score: 37  Moves: 60 ]
@@ -376,8 +396,7 @@ You are outside a little wooden hut, it is made up of wooden planks, unvarnished
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > east
 [ outside shop                                          Score: 39  Moves: 65 ]
@@ -389,11 +408,13 @@ You are standing outside a small ramshackle shop made of un-painted bricks, to t
 
 > talk to picnickers
 [ outside shop                                          Score: 41  Moves: 66 ]
-"excuse me" you run over pretending to be breathless "I just saw a giant vulture - you have to move" you pant. "oh no" the father gasps "quick people" they gather up their things and move
+"excuse me" you run over pretending to be breathless "I just saw a giant vulture - you have to move" you pant.
+"oh no" the father gasps "quick people" they gather up their things and move
 
 MEANWHILE
 
-Jacob is at a beach, looking out a the water at a pirate ship in the dense fog. Suddenly out of nowhere, a spectral grabs him "heeeeeeeeellllp" he shouts It takes him across the water to the ship
+Jacob is at a beach, looking out a the water at a pirate ship in the dense fog.
+Suddenly out of nowhere, a spectral grabs him "heeeeeeeeellllp" he shouts It takes him across the water to the ship
 
 > west
 [ field                                                 Score: 41  Moves: 67 ]
@@ -401,8 +422,7 @@ Jacob is at a beach, looking out a the water at a pirate ship in the dense fog. 
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > west
 [ outside hut                                           Score: 41  Moves: 68 ]
@@ -457,8 +477,7 @@ You drop the mattress.
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > east
 [ outside shop                                          Score: 42  Moves: 79 ]
@@ -531,8 +550,7 @@ The sun has now set and darkness befalls you
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > west
 [ outside hut                                           Score: 49  Moves: 93 ]
@@ -571,11 +589,15 @@ You are outside a little wooden hut, it is made up of wooden planks, unvarnished
 
 > give diamond to dwarf
 [ outside hut                                           Score: 52  Moves: 98 ]
-You hand the diamond over to the dwarf. He yipps with joy, "the diamond of contrand - I can now rule the world" "the mine field" you say "oh sure, sure" IÆll turn off MY field - so you can cross" "I don't know why your so bothered about people walking over your field" you retort.
+You hand the diamond over to the dwarf. He yipps with joy, "the diamond of contrand - I can now rule the world"
+"the mine field" you say "oh sure, sure" IÆll turn off MY field - so you can cross"
+"I don't know why your so bothered about people walking over your field" you retort.
 
 MEANWHILE BACK AT THE CASTLE
 
-13 year old Prince phil looks at his father, "father she'd be perfect" "yes maybe" he nods Princess sarah looks back shocked "sheÆs not from here - she wants to go home" "But I like her" Phil retorts" "then it shall be Christina will be the new princess"
+13 year old Prince phil looks at his father, "father she'd be perfect"
+"yes maybe" he nods Princess sarah looks back shocked "sheÆs not from here - she wants to go home" "But I like her" Phil retorts"
+"then it shall be Christina will be the new princess"
 
 > east
 [ field                                                 Score: 51  Moves: 99 ]
@@ -583,8 +605,7 @@ MEANWHILE BACK AT THE CASTLE
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
 
 > north
 [ Normal Forest                                        Score: 53  Moves: 100 ]
@@ -646,7 +667,8 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ Hotel Lobby                                          Score: 62  Moves: 109 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -658,7 +680,8 @@ You turn the heat gauge right up past 35, really hot!
 [ Dinning room                                         Score: 64  Moves: 111 ]
 
 Dinning room
-The dinning room is large with various tables and people sit around them in general chatter. Several landscape paintings line the wall. West is the door to the lobby
+The dinning room is large with various tables and people sit around them in general chatter. Several landscape paintings line the wall.
+West is the door to the lobby
    A portable fan lies here
 
 > get fan
@@ -669,7 +692,8 @@ The rain begins to fall harder and you hear thunder, then a crack of lightning Y
 [ Hotel Lobby                                          Score: 64  Moves: 113 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -685,7 +709,11 @@ The sun has now set and darkness befalls you You look over to room 1 as the boy 
 [ upstairs hall                                        Score: 66  Moves: 116 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > west
@@ -707,14 +735,19 @@ It is getting late, you put your sleeping bag on the floor and go to sleep. You 
 [ upstairs hall                                        Score: 66  Moves: 120 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > down
 [ Hotel Lobby                                          Score: 66  Moves: 121 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A plug Socket is against the east wall
    A heat gauge is here
 
@@ -759,7 +792,8 @@ You are standing at the bottom of the cliff outside a large building, painted wh
 [ Hotel Lobby                                          Score: 66  Moves: 129 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A small leather handbag is by one of the picnickers
    A plug Socket is against the east wall
    A portable fan lies here
@@ -769,14 +803,19 @@ You are standing in the hotel lobby, it is fairly ordinary with a blue carpet an
 [ upstairs hall                                        Score: 66  Moves: 130 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > east
 [ bathroom                                             Score: 66  Moves: 131 ]
 
 bathroom
-The bathroom is the usual plain grubby hotel toilet, sink and bath. A spider web lies in the corner. Good job you're not like most girls or you would have ran screaming!
+The bathroom is the usual plain grubby hotel toilet, sink and bath.
+A spider web lies in the corner. Good job you're not like most girls or you would have ran screaming!
    A Bath is here against the east wall
 
 > throw bucket in bath
@@ -791,13 +830,18 @@ You drop the bucket.
 [ upstairs hall                                        Score: 68  Moves: 134 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
    A Janitor hoovers next to you
 
 > talk to janitor
 [ upstairs hall                                        Score: 70  Moves: 135 ]
 "excuse me" you say sweetly
-The janitor looks up, unimpressed "what" "someone made a mess in the bathroom" you say a slight whine in your voice The janitor sighs and goes toward the bathroom
+The janitor looks up, unimpressed "what"
+"someone made a mess in the bathroom" you say a slight whine in your voice The janitor sighs and goes toward the bathroom
 
 > north
 [ Room 6                                               Score: 71  Moves: 136 ]
@@ -830,7 +874,8 @@ You unlock the drawer with the key.
 
 > open drawer
 [ Room 6                                               Score: 73  Moves: 142 ]
-It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed The rain lets up and the sun pokes through You have opened the drawer. Inside, you see the following:
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed The rain lets up and the sun pokes through You have opened the drawer.
+Inside, you see the following:
    A tiny key lies here (Inside desk drawer)
 
 > drop small key
@@ -845,13 +890,18 @@ You pick up the tiny key.
 [ upstairs hall                                        Score: 73  Moves: 145 ]
 
 upstairs hall
-You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you. To the north is a room labelled 6. to the east is a room labelled "bathroom" To the west is a door labelled "janitors closet" alternatively the stairs lead back down to the lobby
+You are standing in the upstairs hall, a blue carpet is under you and white walls are again peeling and cracking around you.
+To the north is a room labelled 6.
+to the east is a room labelled "bathroom"
+To the west is a door labelled "janitors closet"
+alternatively the stairs lead back down to the lobby
 
 > down
 [ Hotel Lobby                                          Score: 73  Moves: 146 ]
 
 Hotel Lobby
-You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it. east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
+You are standing in the hotel lobby, it is fairly ordinary with a blue carpet and white wallpaper and doors. To the west is a door with a 1 on it.
+east is a door labelled "Dinning room" There is also a set of stairs leading up. South is the exit.
    A small leather handbag is by one of the picnickers
    A plug Socket is against the east wall
    A portable fan lies here
@@ -1058,7 +1108,11 @@ The beach consists of layers of golden sand, to the south east leads round the s
 > talk to man
 [ Beach                                                Score: 97  Moves: 179 ]
 "hi" you say
-The man nods in response "wanna charter my boat? sort me out with some cash and it's yours" You ask about Rogerover "yeah his cronies come up here eventually" he puts a hand through his hair "he takes people back there - you don't see them for days" "huh" "you see them again, with there insides on the outside and there jaws wired shut" You shiver
+The man nods in response "wanna charter my boat? sort me out with some cash and it's yours"
+You ask about Rogerover "yeah his cronies come up here eventually" he puts a hand through his hair "he takes people back there - you don't see them for days"
+"huh"
+"you see them again, with there insides on the outside and there jaws wired shut"
+You shiver
 
 > talk to woman
 [ Beach                                                Score: 97  Moves: 180 ]
@@ -1137,14 +1191,17 @@ Time passes...
 
 > up
 [ Cell 1                                              Score: 107  Moves: 197 ]
-The suns begin to set, revealing an orangey, red glow You climb the anchor, using all your strength learnt from gym class and you eventually reach the top, only to find yourself face to face with a pirate. He grabs you "off to the cells girl" he snarls he takes you down a hatch on some very steep steps and you find yourself in a row of cells - you catch a glimpse of Jacob in a cell. "Chrissy" he shouts, some hope glimpsing on his tear stained face. The pirate stops at the cell next to his, unlocks it and throws you in -"that'll teach you" he scratches his virtually bald head and picks his nose as he slams the cell shut "executions tomorrow" With that he saunters off with a small limp "Jacob" you shout "chrissy" comes the muffled reply "there gonna kill us - you gotta get us outa here" his voice is terrified, you hear muffled sobs from the cell to the west
+The suns begin to set, revealing an orangey, red glow You climb the anchor, using all your strength learnt from gym class and you eventually reach the top, only to find yourself face to face with a pirate. He grabs you "off to the cells girl" he snarls he takes you down a hatch on some very steep steps and you find yourself in a row of cells - you catch a glimpse of Jacob in a cell. "Chrissy" he shouts, some hope glimpsing on his tear stained face. The pirate stops at the cell next to his, unlocks it and throws you in -"that'll teach you"
+he scratches his virtually bald head and picks his nose as he slams the cell shut "executions tomorrow" With that he saunters off with a small limp "Jacob" you shout "chrissy" comes the muffled reply "there gonna kill us - you gotta get us outa here" his voice is terrified, you hear muffled sobs from the cell to the west
 
 Cell 1
 You are in a small cubed room, with grey bricks surrounding you. dirt is scattered at random intervals around the floor and the occasional rat pokes his head out from the small cracks
 
 > scrape knife at wall
 [ Cell 1                                              Score: 112  Moves: 198 ]
-You get out the sharp knife and scrape out the bricks that share Jacobs cell eventually one comes loose and you push it, clattering to the floor. Jacob looks through the hole "way to go chrissy - keep going" You continue working and eventually you have made a big enough hole to the west cell.
+You get out the sharp knife and scrape out the bricks that share Jacobs cell eventually one comes loose and you push it, clattering to the floor.
+Jacob looks through the hole "way to go chrissy - keep going"
+You continue working and eventually you have made a big enough hole to the west cell.
 
 > west
 [ cell 2                                              Score: 112  Moves: 199 ]
@@ -1155,7 +1212,11 @@ You are in a small, identical to your cell, cubed room, with grey bricks surroun
 
 > stand jacob
 [ cell 2                                              Score: 114  Moves: 200 ]
-"hey we can get out by that skylight" You tell Jacob excited "but we cant reach it" Jacob says, looking up, His brown mop haircut has seen better days. "Here give me a boost" you say "huh" "oh come on, stupid bend down" Jacob does so and you stand on his shoulder "now slowly lift me up - hold onto my legs" Jacob slowly rises and you are now able to reach up to the skylight
+"hey we can get out by that skylight" You tell Jacob excited "but we cant reach it" Jacob says, looking up, His brown mop haircut has seen better days.
+"Here give me a boost" you say "huh"
+"oh come on, stupid bend down"
+Jacob does so and you stand on his shoulder "now slowly lift me up - hold onto my legs"
+Jacob slowly rises and you are now able to reach up to the skylight
 
 > up
 [ up on deck                                          Score: 114  Moves: 201 ]
@@ -1177,7 +1238,9 @@ You are standing in a room with only a locked door and a screaming Jacob for com
 
 > wedge post in walls
 [ up on deck                                          Score: 119  Moves: 203 ]
-You wedge the post between the walls. It is strong enough to stop the walls from closing in on you. "Jacob" you shout - It takes him a while t stop screaming "were saved" you say through his whimpers. "we are?" "come on" you take his hand and lead him to the door, which has unlocked itself. After a few flights of stairs, you find yourself up on deck once more. unfortunately another pirate is up on deck waiting for you.
+You wedge the post between the walls. It is strong enough to stop the walls from closing in on you. "Jacob" you shout - It takes him a while t stop screaming "were saved" you say through his whimpers.
+"we are?"
+"come on" you take his hand and lead him to the door, which has unlocked itself. After a few flights of stairs, you find yourself up on deck once more. unfortunately another pirate is up on deck waiting for you.
 
 up on deck
 It is a plain wooden deck, the hatch below you leads down to the cells while east you see the anchor, which you can climb off the ship. North you see a large set of double doors
@@ -1190,7 +1253,10 @@ you brace yourself to run
 
 > north
 [ Rogerovers Cabin                                    Score: 121  Moves: 205 ]
-"run" you say. You and Jacob make a run for the double doors. You shut the door behind you just as the pirates sword penetrates the wood. You are breathing heavily. You see Rogerover standing before you his face is hideously deformed. He grins, one side of his face is skin, the other is bone, his left eye glows red, his right eye is just a deep hole. His clothes lie in tatters over his bones, drops of flesh, are visible through the gaps. "give me the diamond" He rasps "never" you say. Jacob cowers next to you. "ok - ill fight you for it" He walks over to his desk, one of his legs dragging after the other one. He takes two swords and gives you one "lunge me" he rasps
+"run" you say. You and Jacob make a run for the double doors. You shut the door behind you just as the pirates sword penetrates the wood.
+You are breathing heavily. You see Rogerover standing before you his face is hideously deformed. He grins, one side of his face is skin, the other is bone, his left eye glows red, his right eye is just a deep hole. His clothes lie in tatters over his bones, drops of flesh, are visible through the gaps.
+"give me the diamond" He rasps "never" you say. Jacob cowers next to you.
+"ok - ill fight you for it" He walks over to his desk, one of his legs dragging after the other one. He takes two swords and gives you one "lunge me" he rasps
 
 Rogerovers Cabin
 You are in a smartly furnished cabin with gold linning walls. A door leads south
@@ -1200,15 +1266,18 @@ You are in a smartly furnished cabin with gold linning walls. A door leads south
 
 > lunge sword
 [ Rogerovers Cabin                                    Score: 121  Moves: 206 ]
-You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Don't know how to lunge here...
+You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block.
+Don't know how to lunge here...
 
 > lunge sword
 [ Rogerovers Cabin                                    Score: 121  Moves: 207 ]
-The sun has now set and darkness befalls you You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Don't know how to lunge here...
+The sun has now set and darkness befalls you You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block.
+Don't know how to lunge here...
 
 > lunge sword
 [ Rogerovers Cabin                                    Score: 131  Moves: 208 ]
-You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block. Your sword hits Rogerover. He topples to the floor - "you haven't defeated me not yet" he croaks
+You lunge your sword at Rogerover, Jacob cowers watching you against the door Rogerover makes a move - you block.
+Your sword hits Rogerover. He topples to the floor - "you haven't defeated me not yet" he croaks
 
 > pierce eye with diamond
 Do you mean the left eye or the right eye?
@@ -1337,8 +1406,7 @@ You put on the jet pack "Jacob come here" You hold him tight "this should get us
 field
 You are standing in a large field or finely cropped grass,
  - you see a forest not on fire to the north
-to the east is a small shop, to the west you see a little wooden hut,
-to the south is the fire forest
+to the east is a small shop, to the west you see a little wooden hut, to the south is the fire forest
    Jacob is with you
 
 > south
@@ -1378,14 +1446,33 @@ The kingÆs room is probably about twice as large as your whole house back home,
 
 > give diamond to king
 [ Kings room                                          Score: 158  Moves: 233 ]
-You produce the diamond to the king "excellent - you will need this to destroy Rogerover - pierce his eye with it while he is lying down - however be quick - Rogerover has much Strength" "euuuu" you say "will there be blood" "plenty" the king replies" you start to panic "I cant" "you can - to prove your success - you must bring back his skull" You quiver "skull wont he have - skin" "probably not" You turn away, your legs shake violently. You stand there for a minute to calm down.
+You produce the diamond to the king "excellent - you will need this to destroy Rogerover - pierce his eye with it while he is lying down - however be quick - Rogerover has much Strength"
+"euuuu" you say "will there be blood"
+"plenty" the king replies"
+you start to panic "I cant"
+"you can - to prove your success - you must bring back his skull"
+You quiver "skull wont he have - skin"
+"probably not"
+You turn away, your legs shake violently. You stand there for a minute to calm down.
 
 > give skull to king
 [ Kings room                                          Score: 218  Moves: 233 ]
-It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You hand the skull to King Centrall "Excellent - we are saved - and I see you found your friend" "hi" Jacob says feeling awkward Prince phil looks at his father "the queen is dying" The King says, we need a new princess as Sarah is being promoted to Queen. Phil was saying he'd be proud to have your hand in marriage" The king looks at you. You blush "thanks f-for the author" you stammer "but please take us home" "very well - IÆll call you again near your 12th birthday we'll talk about it then" "no I" the king cuts you off "walk through the door" "goodbye" Princess Sarah says, Price phil says nothing. "huh" you say confused "walk through the door" You take Jacobs hand and walk slowly to the door and open it - a flash of bright light makes you shield your eyes. You smile at Jacob "we're going home" You both jump through the light.
+It is getting late, you put your sleeping bag on the floor and go to sleep. You awake feeling refreshed You hand the skull to King Centrall "Excellent - we are saved - and I see you found your friend"
+"hi" Jacob says feeling awkward Prince phil looks at his father "the queen is dying" The King says, we need a new princess as Sarah is being promoted to Queen. Phil was saying he'd be proud to have your hand in marriage" The king looks at you.
+You blush "thanks f-for the author" you stammer "but please take us home" "very well - IÆll call you again near your 12th birthday we'll talk about it then"
+"no I"
+the king cuts you off "walk through the door"
+"goodbye" Princess Sarah says, Price phil says nothing.
+"huh" you say confused "walk through the door"
+You take Jacobs hand and walk slowly to the door and open it - a flash of bright light makes you shield your eyes. You smile at Jacob "we're going home" You both jump through the light.
 
-You find yourself next to Jacob by your house "never speak of it - theyÆll have us in a special school" Jacob nods "will you -" "huh" "become princess - youÆll make an excellent Princess" "I don't want to leave behind my family and friends" you say "I understand" Jacob kisses you lightly on the lips "don't ever speak of that either - I'll be your prince" With that he walks toward his house next door. You watch him go inside. You stand there for a minute but can't get the kings words out of your head -
-"ON YOUR 12TH BIRTHDAY"
+You find yourself next to Jacob by your house "never speak of it - theyÆll have us in a special school"
+Jacob nods "will you -"
+"huh"
+"become princess - youÆll make an excellent Princess"
+"I don't want to leave behind my family and friends" you say "I understand" Jacob kisses you lightly on the lips "don't ever speak of that either - I'll be your prince"
+With that he walks toward his house next door. You watch him go inside.
+You stand there for a minute but can't get the kings words out of your head - "ON YOUR 12TH BIRTHDAY"
 
 ***** You have won! *****
 

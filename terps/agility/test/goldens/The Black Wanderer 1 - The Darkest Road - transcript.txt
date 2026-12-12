@@ -32,9 +32,12 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 This game is distributed as "Shareware" it is copyright material and NOT free Public Domain. If you enjoy playing this game please register it. Registration costs £5.00 and will encourage the author and allow us to produce more games. See the file DARKEST.DOC for details of how to register.
 
-As the great sadness spread over the land and the darkness drew ever closer from the north, the whispers around the campfires were of some strange dark magic dispensed by the evil one known as the BLACK WANDERER. Far to the north, over the Darklen Moor and beyond the Eagleshorn, is where he is said to dwell, in a vast, grotesque fortress known as 'The Pinnacle'. From within its confines the 'Black One' deals out his awesome powers and covers the land in in the creeping darkness that threatens to envelop all who occupy it...even the beast of the field and the fowl of the air are not safe from this dark malignancy. Then one morn as the sky grew ever greyer and the sun ever weaker, a stranger entered the village...ragged and drawn he begged for sustenance and was grateful for the warm bread and cold milk that was offered him. In return he told of the darkness and of the BLACK WANDERER and his thirst for power. However, he also told of the means to prevent this happening and of the one person who could carry out this task. He told of the power of the SILENT SONG and of the bearer of this power. Of the person who could use this power...of YOU....for you possess the gift of SILENT SONG and YOU alone can drive the darkness from the land.
+As the great sadness spread over the land and the darkness drew ever closer from the north, the whispers around the campfires were of some strange dark magic dispensed by the evil one known as the BLACK WANDERER. Far to the north, over the Darklen Moor and beyond the Eagleshorn, is where he is said to dwell, in a vast, grotesque fortress known as 'The Pinnacle'. From within its confines the 'Black One' deals out his awesome powers and covers the land in in the creeping darkness that threatens to envelop all who occupy it...even the beast of the field and the fowl of the air are not safe from this dark malignancy.
+Then one morn as the sky grew ever greyer and the sun ever weaker, a stranger entered the village...ragged and drawn he begged for sustenance and was grateful for the warm bread and cold milk that was offered him. In return he told of the darkness and of the BLACK WANDERER and his thirst for power. However, he also told of the means to prevent this happening and of the one person who could carry out this task. He told of the power of the SILENT SONG and of the bearer of this power. Of the person who could use this power...of YOU....for you possess the gift of SILENT SONG and YOU alone can drive the darkness from the land.
 
-SILENT SONG was a gift inherited from your father, an elf from beyond the Forest of Forgiveness and your mother, Sharra, a princess of the Winged Elves from the distant Far Shores. It was something that you had always sensed you possessed but knew not what it was for nor how to use it. For many hours the Stranger instructed you in its arts and how best to impart its power, then finally he turned wearily to you and said "I have done all I can, it is now in your hands. Go forth and defeat the evil one who is controlling this darkness and return the land to safety." With that he clasped your hand and smiled slowly...."Goodness will always triumph..." Then turning slowly he made his way towards the spreading gloom and the coldness of the north. You must now take the Darkest Road and seek out the BLACK WANDERER. Once you have located him use the magic of the SILENT SONG to send him back to the festering pit that spewed him forth.......
+SILENT SONG was a gift inherited from your father, an elf from beyond the Forest of Forgiveness and your mother, Sharra, a princess of the Winged Elves from the distant Far Shores. It was something that you had always sensed you possessed but knew not what it was for nor how to use it. For many hours the Stranger instructed you in its arts and how best to impart its power, then finally he turned wearily to you and said "I have done all I can, it is now in your hands. Go forth and defeat the evil one who is controlling this darkness and return the land to safety."
+With that he clasped your hand and smiled slowly...."Goodness will always triumph..." Then turning slowly he made his way towards the spreading gloom and the coldness of the north.
+You must now take the Darkest Road and seek out the BLACK WANDERER. Once you have located him use the magic of the SILENT SONG to send him back to the festering pit that spewed him forth.......
 
 [Press any key...]
 
@@ -46,7 +49,8 @@ You stand outside your little farmhouse which you can see has a small sign hangi
 
 > w
 [ Inside Homestead Farmhouse                              Score: 0  Moves: 1 ]
-Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room. The bedroom lies to the west and the way out is east.
+Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room.
+The bedroom lies to the west and the way out is east.
    Some wood panelling lines the walls.
    A wooden desk is here.
    A table is in the room.
@@ -92,7 +96,8 @@ You pick up the small orb.
 
 > e
 [ Inside Homestead Farmhouse                             Score: 3  Moves: 10 ]
-Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room. The bedroom lies to the west and the way out is east.
+Well this is a homely sort of place. The walls appear to be lined with a kind of wood panelling that is badly in need of repair. An old wooden desk sits rather ornately in one corner while in another a small table stands pushed against the wall. A large chair, which has quite obviously seen much better days, sits rather forlornly in the centre of the otherwise empty room.
+The bedroom lies to the west and the way out is east.
    Some wood panelling lines the walls.
    A wooden desk is here.
    A table is in the room.
@@ -107,13 +112,15 @@ You stand outside your little farmhouse which you can see has a small sign hangi
 
 > e
 [ The Barn at Homestead                                  Score: 3  Moves: 12 ]
-The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky. The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
+The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky.
+The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
    An old barn lies ahead.
    The hinges look very rusty.
 
 > e
 [ Inside the Barn                                        Score: 3  Moves: 13 ]
-Standing inside the old barn, you can just make out a pile of hay in one dark corner with what appears to be an old manger, dried out and unused, set off to one side of the hay. A strange, musty smell fills your senses, reminding you of the cattle you once owned in those halcyon days now gone. Sadness seems to well up in you as you remember what once was and what can never come again. Ah well, you muse, brushing the hair from your eyes, what must be, must be. The exit from the barn lies west.
+Standing inside the old barn, you can just make out a pile of hay in one dark corner with what appears to be an old manger, dried out and unused, set off to one side of the hay. A strange, musty smell fills your senses, reminding you of the cattle you once owned in those halcyon days now gone. Sadness seems to well up in you as you remember what once was and what can never come again.
+Ah well, you muse, brushing the hair from your eyes, what must be, must be. The exit from the barn lies west.
    The haystack is a bit smelly.
    The manger sits within the barn.
 
@@ -123,7 +130,8 @@ Ouch! You have found the proverbial needle in a haystack. Aren't you a clever-cl
 
 > examine haystack
 [ Inside the Barn                                        Score: 5  Moves: 15 ]
-Rummaging much deeper into the haystack (risking life and limb), you discover a small book. (PROGRAMMER'S COMMENT: Pretty logical, eh?)
+Rummaging much deeper into the haystack (risking life and limb), you discover a small book.
+(PROGRAMMER'S COMMENT: Pretty logical, eh?)
 
 > get needle
 [ Inside the Barn                                        Score: 5  Moves: 16 ]
@@ -154,7 +162,8 @@ This is the secret way through Death Swamp. Guard this map well! Without it you 
 
 > w
 [ The Barn at Homestead                                  Score: 6  Moves: 22 ]
-The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky. The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
+The old barn stands anciently before you like a ramshackle old shed badly in need of repair. The doors hang forlornly from the rusty hinges leaving scuff tracks in the damp earth. You feel a sudden chill in the autumn air as a cold wind from the north begins to creep down the land. The odd gull can be seen soaring overhead as it makes its weary way homeward through the azure sky.
+The sun smiles wanly down upon the farmhouse as if it too realizes that summer has finally gone. The entrance to the barn lies to the east.
    An old barn lies ahead.
    The hinges look very rusty.
 
@@ -211,7 +220,8 @@ You find yourself in a small clearing in the forest. A strange ethereal light fi
 > z
 [z -> wait]
 [ The Clearing in the Forest                            Score: 12  Moves: 34 ]
-The Shade of the Forest approaches and his gentle voice speaks: "For thy true silence I give thee this word - 'tween the peaks of the Jagged Edge and the ancient Eagleshorn there lies a secret way. To pass, my friend, thou must say the sacred word MAJIK at the appointed place." Time passes...
+The Shade of the Forest approaches and his gentle voice speaks: "For thy true silence I give thee this word - 'tween the peaks of the Jagged Edge and the ancient Eagleshorn there lies a secret way. To pass, my friend, thou must say the sacred word MAJIK at the appointed place."
+Time passes...
 
 > s
 [ The Forest of Silence                                 Score: 12  Moves: 35 ]
@@ -270,7 +280,8 @@ The mighty trees, though impenetrable to the east, thin out to the west. A stran
 
 > w
 [ The Forest of Forgiveness                             Score: 17  Moves: 48 ]
-At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!" As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
+At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!"
+As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
    The Guardian stands before you.
 
 > s
@@ -288,7 +299,8 @@ You put on the mask.
 
 > n
 [ The Forest of Forgiveness                             Score: 17  Moves: 52 ]
-At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!" As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
+At the western edge of the great forest you find yourself surrounded by a stillness that all but fills the air. An ancient man, white beard flowing almost to the forest floor, stands before you. "I am the Guardian of this Forest," he calls in a small, broken voice. "Only those of great Goodness may pass this way!"
+As you look at the ancient form, you are aware of the purity emanating from him. Behind him, to the south, you can see the entrance to a cave.
    The Guardian stands before you.
 
 > hide mask
@@ -428,10 +440,7 @@ You stand on a small outcrop 'tween the majestic peaks of the Jagged Edge and th
 
 > say majik
 [ The Crypt of the Demon                                Score: 40  Moves: 85 ]
-As you whisper the word, a great sigh rises from the mountain and a portion of
-it seems to slide to one side. A strange, disembodied voice cries, "Behold!
-The Secret Way through the Eagleshorn. Study well thy sacred book, it contains
-many truths. Now come with me........."
+As you whisper the word, a great sigh rises from the mountain and a portion of it seems to slide to one side. A strange, disembodied voice cries, "Behold! The Secret Way through the Eagleshorn. Study well thy sacred book, it contains many truths. Now come with me........."
 
 You stand within the Crypt of the Demon which lies deep within the Eagleshorn. From this point does The Darkest Road so begin and from here to the Pinnacle thy path be fraught with danger. Take heed now but be brave - faint hearts have no place within these crypts. This chamber is empty and there would appear to be no way out!
 
@@ -567,8 +576,7 @@ In one dark corner of the room you spy a lever!
 
 > pull lever
 [ The Changeling                                       Score: 80  Moves: 116 ]
-As you pull the lever, a trapdoor opens at your feet sending you tumbling ever
-downwards...............
+As you pull the lever, a trapdoor opens at your feet sending you tumbling ever downwards...............
 
 You have tumbled safely down from the Portal of the Gods to find yourself in a green valley somewhere deep within the Eagleshorn. Towards the west you can see a tower reaching for the sky which must be the Pinnacle. As you stare in awe you become aware of a strange creature standing before you.
    The Changeling is before you.
@@ -657,33 +665,23 @@ And so the door opens...........
 
 > e
 [ The Black Wanderer's Lair                            Score: 94  Moves: 136 ]
-Here, at last, stands the Ultimate of Evils, the Darkest of Magiks, the evil
-Oppressor of Souls, the End of Days, the Black Wanderer, he who shuns all life
-forms. And so, brave adventurer, here, at the end of the Darkest Road, lies
-your true destiny. Here, in this blackest heart of places, where sunlight
-cannot reach, where all hope may be lost, where human life is valued little,
-here is where you make your stand. Humankind's final hope, you, the redeemer,
-courage now, stand your ground. Can you triumph........
+Here, at last, stands the Ultimate of Evils, the Darkest of Magiks, the evil Oppressor of Souls, the End of Days, the Black Wanderer, he who shuns all life forms. And so, brave adventurer, here, at the end of the Darkest Road, lies your true destiny. Here, in this blackest heart of places, where sunlight cannot reach, where all hope may be lost, where human life is valued little, here is where you make your stand. Humankind's final hope, you, the redeemer, courage now, stand your ground. Can you triumph........
    The Black Wanderer stands tall before you.
 
 > sing song
 
 [ The Black Wanderer's Lair                           Score: 100  Moves: 136 ]
-As thy Song shrills through the air, the Black Wanderer staggers back, total disbelief appearing upon his evil features. He who thought he was immortal, he who feasts upon the flesh of others, defeated by a song....... "NO!" he cries in anguish as he fades finally from the fair land.....
+As thy Song shrills through the air, the Black Wanderer staggers back, total disbelief appearing upon his evil features. He who thought he was immortal, he who feasts upon the flesh of others, defeated by a song.......
+"NO!" he cries in anguish as he fades finally from the fair land.....
 
-And as he does, so is the land free once more. Thy task is complete, brave
-adventurer. The darkness that threatened the land lifts and fades in the
-freshening breeze and the birdsong is heard once more. A beautiful golden sun
-emerges from behind the darkness to cast its golden light upon the greenest
-hillsides of the land.
-The Mysterious Stranger steps from behind a curtain to greet you. "Brave
-Warrior!" he cries. "The land is saved.......all hail to thee........"
+And as he does, so is the land free once more. Thy task is complete, brave adventurer. The darkness that threatened the land lifts and fades in the freshening breeze and the birdsong is heard once more. A beautiful golden sun emerges from behind the darkness to cast its golden light upon the greenest hillsides of the land.
+The Mysterious Stranger steps from behind a curtain to greet you. "Brave Warrior!" he cries. "The land is saved.......all hail to thee........"
 
-And so a chapter ends but unseen by the Stranger's all-knowing eyes, a seed is
-sown, a seed that will grow and........................
+And so a chapter ends but unseen by the Stranger's all-knowing eyes, a seed is sown, a seed that will grow and........................
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 45 locations (out of 51 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 45 locations (out of 51 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

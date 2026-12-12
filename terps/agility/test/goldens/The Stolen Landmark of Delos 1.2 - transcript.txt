@@ -124,8 +124,11 @@ Another shelf tilts wildly, blocking the priests' way. All is confusion!
 "Novice Jonathan." The quiet voice of the elder priest cuts through the chaos.
 
   "Yes, Archdeacon?" With difficulty, Jonathan matches his calm.
-  "Novice Jonathan, you are excommunicated from this monastery. Your possessions are forfeit to the Abbey. Leave this minute. Never set foot on the topsoil of this province again. Never communicate with any citizen of this province again. Take your friend with you. RUN! NOW!"
-  "Selah, Archdeacon." Expressionless, Novice Jonathan makes the sign of the ankh, turns and -- in his calm manner -- runs through the door marked EXIT. "Follow me," he calls back to you. You are now carrying the techno phaser.
+  "Novice Jonathan, you are excommunicated from this monastery.
+Your possessions are forfeit to the Abbey. Leave this minute.
+Never set foot on the topsoil of this province again. Never communicate with any citizen of this province again. Take your friend with you. RUN! NOW!"
+  "Selah, Archdeacon." Expressionless, Novice Jonathan makes the sign of the ankh, turns and -- in his calm manner -- runs through the door marked EXIT. "Follow me," he calls back to you.
+You are now carrying the techno phaser.
 
 > get book-box
 [ < Librarium >                                           Score: 0  Moves: 8 ]
@@ -184,7 +187,8 @@ You hear no sound from Jonathan. Only, coming from the north at that lower level
 
 < below sinkhole >
   Obvious exits: NW, E, SE, ( UP, S )
-  This is an intersection of tunnels freshly-dug through wet mud. Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
+  This is an intersection of tunnels freshly-dug through wet mud.
+Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
        BOOM-BOOM-BOOM-BOOOOOOOM-BOOOOOOOM-BOOOOOOOM-BOOM-BOOM-BOOM!
    Jonathan is lying unconscious -- at least, you HOPE he's just unconscious.
 
@@ -287,7 +291,8 @@ Enter a number: 1
 
 < below sinkhole >
   Obvious exits: NW, E, SE, ( UP, S )
-  This is an intersection of tunnels freshly-dug through wet mud. Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
+  This is an intersection of tunnels freshly-dug through wet mud.
+Above is a sink-hole which has just collapsed from a rock-fault passage; unfortunately unreachable.
    Jonathan is here, looking thoughtful.
    Duella is here -- peering around curiously.
 
@@ -431,7 +436,8 @@ The grotto is lined with pale yellow crystal -- it is the inside of a geode. Dif
 
 > get plant
 [ < grotto room >                                        Score: 0  Moves: 36 ]
-PLOP! A drop of water just hit you from the leaky ceiling. Or condensation from the high humidity? You are now carrying the wilted plant.
+PLOP! A drop of water just hit you from the leaky ceiling. Or condensation from the high humidity?
+You are now carrying the wilted plant.
 
 > get can
 [ < grotto room >                                        Score: 0  Moves: 37 ]
@@ -439,7 +445,8 @@ You are now carrying the water can.
 
 > burn can
 [ < grotto room >                                        Score: 0  Moves: 38 ]
-At first the water can just shrinks and melts instead of burning. But finally, after it has melted down into a lump, it bursts into flame and burns warmly for a long time.
+  At first the water can just shrinks and melts instead of burning.
+But finally, after it has melted down into a lump, it bursts into flame and burns warmly for a long time.
 
 The plant soaks up the warmth, its leaves straighten and brighten. "Thanks, I needed that!"
 
@@ -506,7 +513,8 @@ The other skeletons back off as if in fear ... then slowly begin advancing again
 
 Duella puts an arm around Jonathan, giving him herbs to smell. "I don't think he's injured, it seems to be emotional shock." She speaks to him very gently. "Jonathan, can you tell us ... we need to know...."
 
-Jonathan sobs in dry gasps. "I couldn't turn the skeletons! My cleric skill to Turn Undead -- did I lose that too, when the Archdeacon excommunicated me? The monastery ... my teachers ... AND my powers?" He stifles his sobs, becoming quiet and cold.
+Jonathan sobs in dry gasps. "I couldn't turn the skeletons! My cleric skill to Turn Undead -- did I lose that too, when the Archdeacon excommunicated me? The monastery ... my teachers ... AND my powers?"
+He stifles his sobs, becoming quiet and cold.
 
   The skeletons grab at your face!  1
 
@@ -753,10 +761,13 @@ You have a smooth flight to Upton. The Great Ankh flies straight to the peninsul
   (A few of them rub their eyes, roll dice, look again.... THEN run away!)
   The Great Ankh settles directly on the ball-field, massively CLICCKKKING into place. The ground shivers, then calms as if in relief and welcome.
   Sir Invers rushes out of his mansion, followed by a very elderly, black-robed Father of the Ankh.
-  Years of stress seem to fall away from the Father as the city people gather round the Great Ankh. The crowd begins kneel to him and he blesses them -- but his main attention is focussed toward you. "Ah, my child! How wonderfully you have served us all!" The Father hugs your shoulders. "The Great Ankh is safe, it can benefit so many people here, and we are free from the karma of causing damage to the forest--."
+  Years of stress seem to fall away from the Father as the city people gather round the Great Ankh. The crowd begins kneel to him and he blesses them -- but his main attention is focussed toward you.
+"Ah, my child! How wonderfully you have served us all!" The Father hugs your shoulders. "The Great Ankh is safe, it can benefit so many people here, and we are free from the karma of causing damage to the forest--."
   Staring up at the gigantic Great Ankh, Sir Invers stammers: "Holy Father--. My pardon. I -- my uncle's will, my dreams--. But this Ankh is a holy relic, now I can feel its power. My pardon for having thought of, er, commercializing it. But it is sitting on my land, so, er--"
-  The Father beams at him. "Even commercialization can be turned to good -- by the power of the Great Ankh. To build a great lodging house in the shadow of the Great Ankh is a good thing. Many can come and feel its influence, great councils can find safety from undead. My priests can study and practice in the libraries of the capitol. And to great good use we will put the percentage of profit which you will doubtless donate us--"
-  "Ah, er, of course. Well--" Sir Invers turns to you and says heartily. "Young man, you have served me beyond all expectations. Your reward will be increased five-fold, and I will see that you never lack suitable heroic employment." He thumps you on the back and hands you an embroidered purse heavy with gold. "See me tomorrow for the details, but now -- be off and celebrate!"
+  The Father beams at him. "Even commercialization can be turned to good -- by the power of the Great Ankh. To build a great lodging house in the shadow of the Great Ankh is a good thing.
+Many can come and feel its influence, great councils can find safety from undead. My priests can study and practice in the libraries of the capitol. And to great good use we will put the percentage of profit which you will doubtless donate us--"
+  "Ah, er, of course. Well--" Sir Invers turns to you and says heartily. "Young man, you have served me beyond all expectations.
+Your reward will be increased five-fold, and I will see that you never lack suitable heroic employment." He thumps you on the back and hands you an embroidered purse heavy with gold. "See me tomorrow for the details, but now -- be off and celebrate!"
 
 "Come on!" Duella takes your hand and draws you away from the crowd, toward a small park where neat flowerbeds surround a blossoming chestnut tree. "All is well, this is wonderful! We have got those fools out of the forest forever, good riddance!"
 
@@ -773,8 +784,7 @@ You have visited 27 locations (out of 56 in the game)
 .....
 
   This game is over ....
-  More adventures in the World Of Delos are possible (and maybe Arduin).
-  Please enter the number of your choice:
+  More adventures in the World Of Delos are possible (and maybe Arduin). Please enter the number of your choice:
       1  Read registration info
       2  Read DragonTree catalog
       3  Exit (to America, DOS, or whatever you call it)

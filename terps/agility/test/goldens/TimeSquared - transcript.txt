@@ -1,8 +1,7 @@
 
 Loading game...
 
-    There are worlds beside this world, other places with other rules; 
-    If you find the way there, take care to remember the way back home!
+There are worlds beside this world, other places with other rules; If you find the way there, take care to remember the way back home!
      ================================================================= 
      ------------------------------------------------------_______---- 
      ---------____________________________________________/  __  /`.-- 
@@ -33,11 +32,13 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-You come awake suddenly, with the frightening certainty that there is someone else in your apartment. So great is the fear that you hesitate to open your eyes, and it seems you hear your unwelcome visitor, sensing your electric unease, retreating through your front door. You sit up in bed, listening as the quick footfalls fade down the hall... you hear what could only be the slamming of the stairwell door. Charged with adrenalin, you stand  up and take measure of yourself. You seem to have slept in your clothes. You try to remember why that would be, but you can't. You glance at your watch: 6:45. You take a step and find that it is only your mind that is awake. Your body drags leadenly. You feel terriblyhungry and your tongue is dry. As you step away from your bed you experience a dislocated feeling, as if you are not sure of the layout of your apartment. Of course, you remind yourself, you only recently moved here. But still, the layout seems odd, and some of the furnishings unfamiliar. The old brown dresser against the wall seems like the best of friends. But two sleek metal-plated platforms along the south wall, and the squat, efficient console between them seemed somehow minted on the spur of the moment. You look at them, and a voice in your mind, perhaps not a familiar voice, says, "That's a holophone!"
+You come awake suddenly, with the frightening certainty that there is someone else in your apartment. So great is the fear that you hesitate to open your eyes, and it seems you hear your unwelcome visitor, sensing your electric unease, retreating through your front door. You sit up in bed, listening as the quick footfalls fade down the hall... you hear what could only be the slamming of the stairwell door. Charged with adrenalin, you stand  up and take measure of yourself. You seem to have slept in your clothes. You try to remember why that would be, but you can't. You glance at your watch: 6:45. You take a step and find that it is only your mind that is awake. Your body drags leadenly. You feel terriblyhungry and your tongue is dry.
+As you step away from your bed you experience a dislocated feeling, as if you are not sure of the layout of your apartment. Of course, you remind yourself, you only recently moved here. But still, the layout seems odd, and some of the furnishings unfamiliar. The old brown dresser against the wall seems like the best of friends. But two sleek metal-plated platforms along the south wall, and the squat, efficient console between them seemed somehow minted on the spur of the moment. You look at them, and a voice in your mind, perhaps not a familiar voice, says, "That's a holophone!"
 
 Yes, of course, holophone. Everyday household item. It's June 22 2098, and you're Nicholas MacGear, and you are about to graduate from the Chronos Academy. Eight sharp this very morning! As these simple and immediate facts of your existence assemble themselves in your mind like tired soldiers on a wintery field, you continue to stand, studying, or perhaps just staring at the details of your room. Just to get your blood flowing you walk once around the place, beginning with the little room to the northeast. You don't recognize what you see there. There is a tiny cushioned booth, and a single button on the wall. You check out the little room in the northwest corner of your apartment. There's the old standup closet you found on the street just last week. It is ajar. You reach uneasily for the antique glass doorknob and shut the closet. You glance at the damaged wall, the crookedly hanging painting, then return to the central room of your apartment. This leaves only the little room to your west. You stand in that doorway and look within. What you see there baffles you. A single complex appliance dominates the room. Again, that dislocated voice within informs you: it's your Hygenomat. Of course, you say. That's where you shower. It'll all come back to you. Meanwhile, you know what to do:
 
-Shower, eat, get yourself looking presentable, check your list of things to do. Get them done, and get to the graduation ceremony before 8:00. You glance at your watch... you have an hour and fifteen minutes... if you complete the little chores, you'll be able to make the 7:30 or the 7:45 northbound skybus, no problem. Why is it, though, that things seem a little strange and unfamiliar?
+Shower, eat, get yourself looking presentable, check your list of things to do. Get them done, and get to the graduation ceremony before 8:00. You glance at your watch... you have an hour and fifteen minutes... if you complete the little chores, you'll be able to make the 7:30 or the 7:45 northbound skybus, no problem.
+Why is it, though, that things seem a little strange and unfamiliar?
 
 [Press any key...]
 
@@ -173,7 +174,8 @@ You step up on the project platform, and call your Superintendant. The call goes
 
 > w
 [ Bathroom                                              Score: 50  Moves: 24 ]
-The main feature of your bathroom is the hygenomat, standing ready to shower you with cleansing liquids. The wall towel dispenser is a huge continuous roll of elastic abosorbant polyspongene24. There is a mirror over a sink, and lots of blinding white tile... What else should be in here?
+The main feature of your bathroom is the hygenomat, standing ready to shower you with cleansing liquids. The wall towel dispenser is a huge continuous roll of elastic abosorbant polyspongene24. There is a mirror over a sink, and lots of blinding white tile...
+What else should be in here?
 
 > shower
 [ Bathroom                                              Score: 50  Moves: 25 ]
@@ -346,20 +348,19 @@ You put the CUP in the indicated slot and the synthesizer hums a moment, then re
 
 > open door
 [ Your Apartment                                       Score: 100  Moves: 63 ]
-You are looking at the inside of your front door. There are some messages you have written on the doorframe. One says, don't forget your key. Another says, call super if anything breaks. You stand staring at this a moment... You open the DOOR and see...
+You are looking at the inside of your front door. There are some messages you have written on the doorframe. One says, don't forget your key. Another says, call super if anything breaks. You stand staring at this a moment...
+You open the DOOR and see...
 
 A man in a brown delivery uniform. It must be quite important, otherwise it would have been sent by robot. This guy looks impatient. He thrusts a pen into your hand and shows you a place on his clip board. He seems anxious to be elsewhere. He looks vaguely familiar.
 
 > return pen
 [ Your Apartment                                       Score: 100  Moves: 64 ]
-The delivery man takes his pen, and then, from a black zipper sewn he amazes you by removing a rather large package. He hands it to you, and says, "Special Delivery from Deneb... looks like you got a flenzer... and one of them little guys." he chuckles, pats the zipperr on his sleeve, and confides, "Handy thing, them flenzers. You wouldn't believe how much I'm carrying in mine. Yes siree... But as for them little guys... I let mine go back to larva, and took him back to spaceport... quick as I could. I don't trust anything that, emm, cute." He clicks the pen, drops it in his pocket, and disappears down the hall. You see the super give you an appraising look, and step out of view.
+The delivery man takes his pen, and then, from a black zipper sewn he amazes you by removing a rather large package. He hands it to you, and says, "Special Delivery from Deneb... looks like you got a flenzer... and one of them little guys." he chuckles, pats the zipperr on his sleeve, and confides, "Handy thing, them flenzers. You wouldn't believe how much I'm carrying in mine. Yes siree...
+But as for them little guys... I let mine go back to larva, and took him back to spaceport... quick as I could. I don't trust anything that, emm, cute." He clicks the pen, drops it in his pocket, and disappears down the hall. You see the super give you an appraising look, and step out of view.
 
 > open package
 [ Your Apartment                                       Score: 100  Moves: 65 ]
-You tear at the tape on the top of the box. It's fiber tape, and
-not too easy to break. It resists your efforts, then, all at once it
-tears, the box springs open and there are foam peanuts all over the
-floor. In the box, nestled among the foam pellets, is a spongy mass.
+You tear at the tape on the top of the box. It's fiber tape, and not too easy to break. It resists your efforts, then, all at once it tears, the box springs open and there are foam peanuts all over the floor. In the box, nestled among the foam pellets, is a spongy mass.
    You eye is caught by a bright yellow packing slip.
 
 > pour cup on mass
@@ -374,7 +375,9 @@ In strangely accented English it introduces itself as Gmurr, and removes from a 
 Were you raised in a barn? Your front door's wide open. Makes a mock of security, it does...
 
 [ Your Apartment                                       Score: 150  Moves: 67 ]
-The jolly looking alien demonstrates in supple gestures, how to flenz and unflenz... it appears to be easy. Even you can do it. From somewhere on himself he removes an object which looks like a hairbrush with exceedingly limp bristles. In broken English he explains that anything inorganic can be safely flenzed... He opens the zipper of the flenzer and slips the hairbrush into it. It seems to vanish as it goes through. The alien explains haltingly that the brush is now in a pocket universe... and can be removed by reaching back into the flenzer and taking it. He stretches the flenzer open and offers you a glimpse of the gray void within, and you see the hairbrush thing floating. He removes it, explaining that it will vibrate in an unpleasant way for a moment after removal. He slips the hairbrush out of sight somewhere on his own body, (perhaps he has a flenzer of his own hidden in the pudgy folds of his pinkish flesh), and explains that, actually, there is almost no limit to the size of the thing that can be slipped into the flenzer. The alien makes a few more gestures, which you don't quite get the jist of... some kind of warning. You nod, yeah, yeah, you'll be careful. Right now you are rarin' to flenz something. You cast an eye about the room.
+The jolly looking alien demonstrates in supple gestures, how to flenz and unflenz... it appears to be easy. Even you can do it.
+From somewhere on himself he removes an object which looks like a hairbrush with exceedingly limp bristles. In broken English he explains that anything inorganic can be safely flenzed... He opens the zipper of the flenzer and slips the hairbrush into it.
+It seems to vanish as it goes through. The alien explains haltingly that the brush is now in a pocket universe... and can be removed by reaching back into the flenzer and taking it. He stretches the flenzer open and offers you a glimpse of the gray void within, and you see the hairbrush thing floating. He removes it, explaining that it will vibrate in an unpleasant way for a moment after removal. He slips the hairbrush out of sight somewhere on his own body, (perhaps he has a flenzer of his own hidden in the pudgy folds of his pinkish flesh), and explains that, actually, there is almost no limit to the size of the thing that can be slipped into the flenzer. The alien makes a few more gestures, which you don't quite get the jist of... some kind of warning. You nod, yeah, yeah, you'll be careful. Right now you are rarin' to flenz something. You cast an eye about the room.
 
 > open dresser
 [ Your Apartment                                       Score: 150  Moves: 68 ]
@@ -465,7 +468,8 @@ You are at the bottom of your apartment building's stairshaft. You can go up fro
 [ East end of utility lot.                             Score: 200  Moves: 83 ]
 The super eyes your weapon with some alarm.
 
-The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport. To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
+The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport.
+To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
    There is a friendly denebian here.
 
 > drop omnibank credcard
@@ -476,7 +480,8 @@ You drop the credcard.
 [ West end of utility lot.                             Score: 200  Moves: 85 ]
 As you cross the lot to have a better look at what's on the other side, you see Bobbi, the extraterrestrial boy from down the hall. He is throwing rocks at the gray dome. There is something not at all idle about the way he does it; he seems to be studying the trajectories of the stones. He is so intent in his observations that he doesn't notice as you approach.
 
-You are at the west end of the utility lot. The weeds in this part of the lot are lusher. In some way that you cannot describe, they seem foreign, though you can't say you know enough about weeds to confidently make any such judgement. It's just a feeling. There's considerable haze here, drifting over from the industrial lots to the south, and from the space port complex across the channel that lies just beyond the fenced in western boundary of this place.
+You are at the west end of the utility lot.
+The weeds in this part of the lot are lusher. In some way that you cannot describe, they seem foreign, though you can't say you know enough about weeds to confidently make any such judgement. It's just a feeling. There's considerable haze here, drifting over from the industrial lots to the south, and from the space port complex across the channel that lies just beyond the fenced in western boundary of this place.
    There is some sort of domeshaped structure here.
    There is a very fancy hoverboard here.
    There is a friendly denebian here.
@@ -490,7 +495,9 @@ You thoughtfully give the shield to the kid.
 
 > ask kid about structure
 [ West end of utility lot.                             Score: 200  Moves: 87 ]
-Bobbi tells you that he thinks the building is some kind of inter-dimensional anomoly, which seems to you big talk coming from a kid. He says he is afraid to go near it, because of the dead grass around it, but that some of his friends have gone so far as to touch it... and all were frightened by the experience. As he tells you this, he keeps scanning the high grass. It occurs to you that you must warn him about sneaking into utility lots, and you do so. You ask him if he is here alone, and, as he answers you catch an inflection of mounting concern in his voice. "Me and the guys came in here... we're playing hide and seek. I think they're teasing me, that they've found some perfect place to hide... cause I swear I've looked everywhere. Unless they got in there..." He points to the dome.
+Bobbi tells you that he thinks the building is some kind of inter-dimensional anomoly, which seems to you big talk coming from a kid. He says he is afraid to go near it, because of the dead grass around it, but that some of his friends have gone so far as to touch it... and all were frightened by the experience. As he tells you this, he keeps scanning the high grass. It occurs to you that you must warn him about sneaking into utility lots, and you do so. You ask him if he is here alone, and, as he answers you catch an inflection of mounting concern in his voice.
+"Me and the guys came in here... we're playing hide and seek.
+I think they're teasing me, that they've found some perfect place to hide... cause I swear I've looked everywhere. Unless they got in there..." He points to the dome.
 
 As you stand there regarding the structure, something occurs that seems to confirm what the kid suggests. A tiny form appears at the apex of the dome. It grows rapidly larger, becoming a large metallic insect of some sort; just when it seems quite large enough it gets a little larger, till it is nearly man-sized. Then it strides from the top of the structure and onto the ground. It looks around... you see Bobbi ducking into high grass.
 
@@ -518,7 +525,8 @@ You open the flenzer, noting that there is a grey void behind the zipper. Turnin
 [ East end of utility lot.                             Score: 250  Moves: 91 ]
 You wisely retreat from the scene of the encounter. Bobbi needs no further prompting to leave the lot. You see him running toward the fence, and crawling under it where it crosses the end of the alleyway on the north side of your building.
 
-The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport. To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
+The lot is quite expansive. There are several structures, sheds and such, fenced off within the lot. Everywhere are weeds and piles of sand and gravel. To the west you can see some sort of pillbox shaped structure, and beyond that, through the chemical haze of the west end, you can make out the towers and ships of the starport.
+To the east you can see the narrow entrance of an alley beyond the chainlink fence. Your own apartment building borders the lot to the south, and there is a gray door on that wall, though from where you stand, it appears to be shut. A doubled wired fence runs along the northern side of the lot, and beyond, the great trucks of the intercity roar past.
    There is an Omnibank Credcard here.
 
 > e
@@ -635,7 +643,8 @@ You are crossing a bridge over the 14th East-West robo-gridway. Underneath you t
 
 > n
 [ Transportation confluence.                          Score: 250  Moves: 114 ]
-As you step out onto the confluence you run into your neighbor, the extraterrestrial woman from down the hall, Mari (you can't pronounce her last name). She is boarding a cab, but takes a moment to speak with you. She wants to know if you've seen her son Bobbi. She seems concerned that he may be playing in the utility lot behind your building. She gives you a business card with her name and work number on it, then she glances at her watch and steps into the cab; you hear her directing it to the hospital before the door slides shut. The cab lifts quickly into the sky and disappears into the busy airways.
+As you step out onto the confluence you run into your neighbor, the extraterrestrial woman from down the hall, Mari (you can't pronounce her last name). She is boarding a cab, but takes a moment to speak with you. She wants to know if you've seen her son Bobbi.
+She seems concerned that he may be playing in the utility lot behind your building. She gives you a business card with her name and work number on it, then she glances at her watch and steps into the cab; you hear her directing it to the hospital before the door slides shut. The cab lifts quickly into the sky and disappears into the busy airways.
 
 You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
 
@@ -793,18 +802,8 @@ The street in front of your building is a busy little spot. A steady flow of ped
 You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
 
 [ Slideway nexus.                                     Score: 300  Moves: 135 ]
-This is the entranceway to the intra-city slideways. Never your
-favorite way to travel... very claustrophobic, but, if you had
-some place to go in Centropolis, convenient and, very important
-sometimes, free. All you need is your central transpo card... There
-is a gate with many passageways beyond it, and a city directory.
-The directory informs you that: Slideways 8, 10, 12 and 14 will take
-you to the administrative district; 1, 3, 7 and 13 will take you to
-the business district; and 4, 11 and 15 will take you to the malls.
-Do you need to go to any of those places? From this far northwest
-corner of town, any of those trips will take about fifteen minutes
-by slideway. What interests you most is that there is a shuttle
-every fifteen minutes to the Chronos Complex.
+This is the entranceway to the intra-city slideways. Never your favorite way to travel... very claustrophobic, but, if you had some place to go in Centropolis, convenient and, very important sometimes, free. All you need is your central transpo card... There is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take you to the administrative district; 1, 3, 7 and 13 will take you to the business district; and 4, 11 and 15 will take you to the malls. Do you need to go to any of those places? From this far northwest corner of town, any of those trips will take about fifteen minutes by slideway. What interests you most is that there is a shuttle every fifteen minutes to the Chronos Complex.
     All you need to travel is a transpo card.
 
 > u
@@ -819,18 +818,8 @@ The street in front of your building is a busy little spot. A steady flow of ped
 You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
 
 [ Slideway nexus.                                     Score: 300  Moves: 138 ]
-This is the entranceway to the intra-city slideways. Never your
-favorite way to travel... very claustrophobic, but, if you had
-some place to go in Centropolis, convenient and, very important
-sometimes, free. All you need is your central transpo card... There
-is a gate with many passageways beyond it, and a city directory.
-The directory informs you that: Slideways 8, 10, 12 and 14 will take
-you to the administrative district; 1, 3, 7 and 13 will take you to
-the business district; and 4, 11 and 15 will take you to the malls.
-Do you need to go to any of those places? From this far northwest
-corner of town, any of those trips will take about fifteen minutes
-by slideway. What interests you most is that there is a shuttle
-every fifteen minutes to the Chronos Complex.
+This is the entranceway to the intra-city slideways. Never your favorite way to travel... very claustrophobic, but, if you had some place to go in Centropolis, convenient and, very important sometimes, free. All you need is your central transpo card... There is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take you to the administrative district; 1, 3, 7 and 13 will take you to the business district; and 4, 11 and 15 will take you to the malls. Do you need to go to any of those places? From this far northwest corner of town, any of those trips will take about fifteen minutes by slideway. What interests you most is that there is a shuttle every fifteen minutes to the Chronos Complex.
     All you need to travel is a transpo card.
 
 > u
@@ -853,18 +842,8 @@ The energy shield is meant to be worn under your clothing.
 You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
 
 [ Slideway nexus.                                     Score: 300  Moves: 143 ]
-This is the entranceway to the intra-city slideways. Never your
-favorite way to travel... very claustrophobic, but, if you had
-some place to go in Centropolis, convenient and, very important
-sometimes, free. All you need is your central transpo card... There
-is a gate with many passageways beyond it, and a city directory.
-The directory informs you that: Slideways 8, 10, 12 and 14 will take
-you to the administrative district; 1, 3, 7 and 13 will take you to
-the business district; and 4, 11 and 15 will take you to the malls.
-Do you need to go to any of those places? From this far northwest
-corner of town, any of those trips will take about fifteen minutes
-by slideway. What interests you most is that there is a shuttle
-every fifteen minutes to the Chronos Complex.
+This is the entranceway to the intra-city slideways. Never your favorite way to travel... very claustrophobic, but, if you had some place to go in Centropolis, convenient and, very important sometimes, free. All you need is your central transpo card... There is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take you to the administrative district; 1, 3, 7 and 13 will take you to the business district; and 4, 11 and 15 will take you to the malls. Do you need to go to any of those places? From this far northwest corner of town, any of those trips will take about fifteen minutes by slideway. What interests you most is that there is a shuttle every fifteen minutes to the Chronos Complex.
     All you need to travel is a transpo card.
 
 > u
@@ -880,18 +859,8 @@ The street in front of your building is a busy little spot. A steady flow of ped
 You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
 
 [ Slideway nexus.                                     Score: 300  Moves: 146 ]
-This is the entranceway to the intra-city slideways. Never your
-favorite way to travel... very claustrophobic, but, if you had
-some place to go in Centropolis, convenient and, very important
-sometimes, free. All you need is your central transpo card... There
-is a gate with many passageways beyond it, and a city directory.
-The directory informs you that: Slideways 8, 10, 12 and 14 will take
-you to the administrative district; 1, 3, 7 and 13 will take you to
-the business district; and 4, 11 and 15 will take you to the malls.
-Do you need to go to any of those places? From this far northwest
-corner of town, any of those trips will take about fifteen minutes
-by slideway. What interests you most is that there is a shuttle
-every fifteen minutes to the Chronos Complex.
+This is the entranceway to the intra-city slideways. Never your favorite way to travel... very claustrophobic, but, if you had some place to go in Centropolis, convenient and, very important sometimes, free. All you need is your central transpo card... There is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take you to the administrative district; 1, 3, 7 and 13 will take you to the business district; and 4, 11 and 15 will take you to the malls. Do you need to go to any of those places? From this far northwest corner of town, any of those trips will take about fifteen minutes by slideway. What interests you most is that there is a shuttle every fifteen minutes to the Chronos Complex.
     All you need to travel is a transpo card.
 
 > u
@@ -912,7 +881,8 @@ This is a little pedestrian side street. This section of town used to be posh, a
 [ 334rth Street.                                      Score: 350  Moves: 150 ]
 You step into the shop and up to the counter. The shop keeper recognizes you and tells you that your probe is repaired. He finds it under the counter and tells you about the work that he did on its sensors and floaters.
 
-The shopkeeper takes your credcard and makes a transfer on his cash console. He takes your probe from the shelf behind him and hands it over to you. You step out onto the sidewalk, thinking, of course, about how late it is getting. You must have been the only customer he was expecting, because he closes up after your departure.
+The shopkeeper takes your credcard and makes a transfer on his cash console. He takes your probe from the shelf behind him and hands it over to you. You step out onto the sidewalk, thinking, of course, about how late it is getting.
+You must have been the only customer he was expecting, because he closes up after your departure.
 
 > e
 [ Subterraine ramp.                                   Score: 350  Moves: 151 ]
@@ -945,7 +915,9 @@ You stand on a wide paved area where sky buses land. To the south you can see th
 
 > board skybus
 [ The Chronos Pavillion.                              Score: 350  Moves: 156 ]
-You board the bus, pushing your credcard into the appropriate slot. You are beginning to realize there are not many people out and about... There are seats near the front. You take one. The bus lifts off and glides along fifty feet above the ground. Behind you can see the towers and smog of Centropolis. Ahead are the gleaming buildings of the Chronos Complex. It's really a very brief ride. In a few minutes the bus puts down on the wide pavilion before the Chronos Gates. You step down the ramp and into the morning sunlight.
+You board the bus, pushing your credcard into the appropriate slot.
+You are beginning to realize there are not many people out and about... There are seats near the front. You take one. The bus lifts off and glides along fifty feet above the ground. Behind you can see the towers and smog of Centropolis. Ahead are the gleaming buildings of the Chronos Complex. It's really a very brief ride. In a few minutes the bus puts down on the wide pavilion before the Chronos Gates.
+You step down the ramp and into the morning sunlight.
 
 The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of flowers, fountains, and pools with bridges. A great effort has gone into making this place splendorous. On the north side of the pavillion are the gates of the main building, and rising above them, the magnificent Chronos Tower. By the enormous clock on the tower you see the time. All around you is the bustle of excited activity, other cadets in graduation blacks, Chronos officers in finery, parents and friends of graduates. The pavillion is set among the fragrent pine woods of the Northern Preserve. There is a lone road stretching south toward the city, though overland traffic is fairly uncommon. There are exotic gardens to the west.
    Your professor, Dr. Diggs, is here.
@@ -1017,24 +989,17 @@ The Chronos Pavillion is a wide expanse of flagstone paving. There are rows of f
 > x watch
 [x -> examine]
 [ The Great Hall                                      Score: 500  Moves: 167 ]
-The deep bells of the tower begin to toll, and the gates of the Great Hall open. The dean of the institute invites the guests and families to enter, and instructs all the graduates to line up and prepare to approach the dais. You step into line. The dean of students walks up and down the line, looking you over.
+The deep bells of the tower begin to toll, and the gates of the Great Hall open. The dean of the institute invites the guests and families to enter, and instructs all the graduates to line up and prepare to approach the dais. You step into line.
+The dean of students walks up and down the line, looking you over.
 
-At the head of the line of cadets, you march into the great hall.
-This is a proud moment for you, and though you are exhausted from
-the difficulties you encountered getting here today, you stand
-straight, strong and proud as you receive your diploma.
-   The only thing that mars the glory of the event is that, as
-Dean Grace hands you your diploma, you cut a loud and exceedingly
-odiferous fart... a result of the hot dog you ate earlier. Stick
-with your nutrisims, pal.
-   Congratulations, you are now an honored member of the timeline
-corps. In just a few days, you will receive your first assignment.
-In order to load TimeSquared Chapter Two, you will need to know
-that your partners are: Bobbi, Mari, Diggs and Gmurr.
+At the head of the line of cadets, you march into the great hall. This is a proud moment for you, and though you are exhausted from the difficulties you encountered getting here today, you stand straight, strong and proud as you receive your diploma.
+   The only thing that mars the glory of the event is that, as Dean Grace hands you your diploma, you cut a loud and exceedingly odiferous fart... a result of the hot dog you ate earlier. Stick with your nutrisims, pal.
+   Congratulations, you are now an honored member of the timeline corps. In just a few days, you will receive your first assignment. In order to load TimeSquared Chapter Two, you will need to know that your partners are: Bobbi, Mari, Diggs and Gmurr.
 
 ***** You have won! *****
 
-Your score is 500 (out of 500 possible). You have visited 21 locations (out of 31 in the game)
+Your score is 500 (out of 500 possible).
+You have visited 21 locations (out of 31 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

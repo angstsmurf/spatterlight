@@ -113,7 +113,8 @@ The forest here is thicker - positively overgrown, and you find it awkward to fo
 
 > s
 [ Clearing                                              Score: 20  Moves: 19 ]
-The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West? somewhere
+The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West?
+somewhere
 
 > e
 [ Winding Path                                          Score: 20  Moves: 20 ]
@@ -199,7 +200,8 @@ From this part of the path you have a clear view of a forest to the North, and y
 
 > w
 [ Clearing                                              Score: 40  Moves: 39 ]
-The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West? somewhere
+The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West?
+somewhere
 
 > n
 [ Thick Forest                                          Score: 40  Moves: 40 ]
@@ -1297,7 +1299,8 @@ The scenic footpath around the manor grounds is edged with clumps of moss on bot
 
 > s
 [ Crumbling Wall                                      Score: 375  Moves: 282 ]
-Your progress Southwards is brought to an abrupt halt by the manor wall, which turns at right angles to meet up with the stone boundary wall. This is a very dimly-lit area, and as you gaze about you see what appears to be a hole, half-hidden under a clump of bushes.
+Your progress Southwards is brought to an abrupt halt by the manor wall, which turns at right angles to meet up with the stone boundary wall.
+This is a very dimly-lit area, and as you gaze about you see what appears to be a hole, half-hidden under a clump of bushes.
 
 > d
 [ Large Burrow                                        Score: 375  Moves: 283 ]
@@ -1316,7 +1319,8 @@ You pick up the jade jackal.
 
 > u
 [ Crumbling Wall                                      Score: 390  Moves: 286 ]
-Your progress Southwards is brought to an abrupt halt by the manor wall, which turns at right angles to meet up with the stone boundary wall. This is a very dimly-lit area, and as you gaze about you see what appears to be a hole, half-hidden under a clump of bushes.
+Your progress Southwards is brought to an abrupt halt by the manor wall, which turns at right angles to meet up with the stone boundary wall.
+This is a very dimly-lit area, and as you gaze about you see what appears to be a hole, half-hidden under a clump of bushes.
 
 > n
 [ Mossy Path                                          Score: 390  Moves: 287 ]
@@ -1358,7 +1362,8 @@ The forest here is thicker - positively overgrown, and you find it awkward to fo
 
 > s
 [ Clearing                                            Score: 390  Moves: 296 ]
-The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West? somewhere
+The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West?
+somewhere
 
 > sw
 [ Old Conservatory                                    Score: 390  Moves: 297 ]
@@ -1631,7 +1636,8 @@ The forest here is thicker - positively overgrown, and you find it awkward to fo
 
 > s
 [ Clearing                                            Score: 450  Moves: 354 ]
-The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West? somewhere
+The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West?
+somewhere
 
 > e
 [ Winding Path                                        Score: 450  Moves: 355 ]
@@ -1764,7 +1770,8 @@ The forest here is thicker - positively overgrown, and you find it awkward to fo
 
 > s
 [ Clearing                                            Score: 495  Moves: 383 ]
-The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West? somewhere
+The tiny clearing ends abruptly to the West and South, with massive stone walls covered in ivy blocking your way. Standing near the NE corner of the derelict manor, you catch a glimpse of sunlight striking glass and reflecting briefly into your eyes. To the South, perhaps? Or was it West?
+somewhere
 
 > e
 [ Winding Path                                        Score: 495  Moves: 384 ]
@@ -1849,6 +1856,7 @@ Aha! Home again, all safe and sound! You survey the familiar surroundings with a
 
 ***** You have won! *****
 
-Your score is 550 (out of 550 possible). You have visited 110 locations (out of 140 in the game)
+Your score is 550 (out of 550 possible).
+You have visited 110 locations (out of 140 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

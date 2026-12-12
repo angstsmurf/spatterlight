@@ -21,7 +21,12 @@ This game is being executed by:
 
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
-Ah, the joys of computer journalism.  Jet-setting around the world, huge amounts of dosh, instantly attractive to members of the opposite sex... At least that's what you thought when you decided to become a freelance reviewer of PC programs. How quickly you were disillusioned! Fortunately you managed to get on the books of What Personal Computer? However work has been short recently and as you sit at your desk you wonder how you'll pay your mortgage and escape being thrown onto the harsh London streets... (Look, if this stuff was good enough for audiences of Victorian melodramas it's good enough for you!) If only, if only there was a ray of hope.  If only the phone would ring!
+Ah, the joys of computer journalism.  Jet-setting around the world, huge amounts of dosh, instantly attractive to members of the opposite sex...
+At least that's what you thought when you decided to become a freelance reviewer of PC programs.
+How quickly you were disillusioned!
+Fortunately you managed to get on the books of What Personal Computer? However work has been short recently and as you sit at your desk you wonder how you'll pay your mortgage and escape being thrown onto the harsh London streets...
+(Look, if this stuff was good enough for audiences of Victorian melodramas it's good enough for you!)
+If only, if only there was a ray of hope.  If only the phone would ring!
 
 [Press any key...]
 r
@@ -115,7 +120,11 @@ You are in your study.  Everywhere piles of papers and programs fill the floor. 
 [ Study                                                 Score: 30  Moves: 13 ]
 The phone is ringing.
 
-You pick up the phone and hear the voice of Gail from What Personal Computer?, the magazine you love to write for almost as much as you love to read it (lick, slurp). "'Ere, scrot-bags," she says.  "Would you like to review Perfect Print Version 3 for us?  We'll pay 250 quid." Your eyes light up as you realise this is the solution to your current problems. Gail continues: "We'll want the review before the end of the day though.  Bye." You look at your watch.  It's getting late.  You'd better get a move on!
+You pick up the phone and hear the voice of Gail from What Personal Computer?, the magazine you love to write for almost as much as you love to read it (lick, slurp).
+"'Ere, scrot-bags," she says.  "Would you like to review Perfect Print Version 3 for us?  We'll pay 250 quid."
+Your eyes light up as you realise this is the solution to your current problems.
+Gail continues: "We'll want the review before the end of the day though.  Bye."
+You look at your watch.  It's getting late.  You'd better get a move on!
 
 > s
 [ Hallway                                               Score: 30  Moves: 14 ]
@@ -244,7 +253,8 @@ Tough glass windows separate you from the cashiers.  Considering how much you're
 
 > give leaflet to cashier
 [ Bank Cashiers                                         Score: 70  Moves: 42 ]
-Without a flicker of interest the cashier takes the leaflet and hands you your free gift.  For a moment you feel flattered that she thought you were still young enough to be a student... then you realise her glasses appear to be made out of the ends of coke bottles and your old gran would probably look juvenile to her. You now have your free gift: a fascinating booklet about fish.
+Without a flicker of interest the cashier takes the leaflet and hands you your free gift.  For a moment you feel flattered that she thought you were still young enough to be a student... then you realise her glasses appear to be made out of the ends of coke bottles and your old gran would probably look juvenile to her.
+You now have your free gift: a fascinating booklet about fish.
 
 > get pen
 [ Bank Cashiers                                         Score: 70  Moves: 43 ]
@@ -279,11 +289,13 @@ The air is slightly clearer by the counter of the betting office. A bored lookin
 
 > get slip
 [ Betting Office                                        Score: 70  Moves: 48 ]
-The beggar speaks: "Have you got any change?" The beggar pleads: "Could you help us out with twenty pence?" You pick up the betting slip.
+The beggar speaks: "Have you got any change?"
+The beggar pleads: "Could you help us out with twenty pence?" You pick up the betting slip.
 
 > write slip
 [ Betting Office                                        Score: 70  Moves: 49 ]
-The beggar asks: "Can you spare us the price of a cuppa?" The runners are: 1 Fast Fancy; 2 Turbocharged; 3 Getalonglad; 4 Serendipity Which horse do you want?  Please Write number 1 to 4.
+The beggar asks: "Can you spare us the price of a cuppa?" The runners are:
+1 Fast Fancy; 2 Turbocharged; 3 Getalonglad; 4 Serendipity Which horse do you want?  Please Write number 1 to 4.
 
 > write 3
 [ Betting Office                                        Score: 70  Moves: 50 ]
@@ -291,7 +303,8 @@ The beggar pleads: "Could you help us out with twenty pence?" You scribble down 
 
 > give slip to clerk
 [ Betting Office                                        Score: 80  Moves: 51 ]
-The beggar speaks: "Have you got any change?" You give the slip and your five pound stake to the clerk. They're under starter's orders at Kempton and... THEY'RE OFF!
+The beggar speaks: "Have you got any change?"
+You give the slip and your five pound stake to the clerk. They're under starter's orders at Kempton and... THEY'RE OFF!
 
 And it's Turbocharged is the early leader ahead of Fast Fancy. They're followed close on by Serendipity and last is Getalonglad which was slow out of the stalls.
 
@@ -304,11 +317,15 @@ They're nearing the line and Serendipity looks set to win this...
 BUT what's this.  A sudden late burst from Getalonglad.  It's eating up the ground.  I've never seen a horse sprint like this.  It's neck and neck with Serendipity.  It's pulling ahead.  And at the line Getalonglad beats Serendipity by a short head.
 
 And the result...
-First, outsider Getalonglad at 3/1. Second, the favourite, Serendipity at 2/1 on. All four ran. A big smile on your face you go to the counter to collect your winnings.  Handing the clerk your copy of the slip she gives you a twenty-pound note.
+First, outsider Getalonglad at 3/1.
+Second, the favourite, Serendipity at 2/1 on.
+All four ran.
+A big smile on your face you go to the counter to collect your winnings.  Handing the clerk your copy of the slip she gives you a twenty-pound note.
 
 > e
 [ Betting Office                                        Score: 80  Moves: 52 ]
-The beggar speaks: "Have you got any change?" The beggar pleads: "Could you help us out with twenty pence?"
+The beggar speaks: "Have you got any change?"
+The beggar pleads: "Could you help us out with twenty pence?"
 
 Once your eyes penetrate the smoke you recognise the luxurious surroundings of the bookies.  Cigarette ends are ground into the carpet among discarded betting slips. Banks of televisions relay the odds to the waiting punters.  The walls are lined with racing papers.  To the West is the counter while the door to the High Street lies to the East.
    There is a racing paper stapled to the wall
@@ -323,7 +340,8 @@ The High Street becomes slightly run down at this end of town. The odd wino mumb
    An aged beggar shuffles along beside you
 
 > give money to beggar
-The beggar speaks: "Have you got any change?" What???  Are you crazy!!!  There you are bankrupt and you want to give him all that money?  Would your bank manager approve? Seriously, are you sure you want to make this rash (not to mention non-tax deductible) donation?
+The beggar speaks: "Have you got any change?"
+What???  Are you crazy!!!  There you are bankrupt and you want to give him all that money?  Would your bank manager approve? Seriously, are you sure you want to make this rash (not to mention non-tax deductible) donation?
 
 Yes or no?  y
 [ High Street                                           Score: 90  Moves: 54 ]
@@ -348,12 +366,14 @@ You stand on the escalator for a while until you realise you don't seem to be go
 
 > d
 [ Tube Platform                                         Score: 90  Moves: 59 ]
-The long, empty platform stretches away to either side.  On one wall there's a chocolate machine and next to it a space where a rubbish bin should be fitted and a pile of litter.  Above your head is a dot matrix train indicator.  To the South is the track. An escalator leads Up to the ticket hall.
+The long, empty platform stretches away to either side.  On one wall there's a chocolate machine and next to it a space where a rubbish bin should be fitted and a pile of litter.  Above your head is a dot matrix train indicator.  To the South is the track.
+An escalator leads Up to the ticket hall.
    There is a sweets vending machine ( on the wall )
 
 > buy sweets
 The drawers contain:
-1) chocolate raisins 2) extra strong mints 3) fruit and nut chocolate bars 4) hand made Belgian truffles... sorry, they're liquorice allsorts after all.
+1) chocolate raisins 2) extra strong mints 3) fruit and nut chocolate bars 4) hand made Belgian truffles...
+sorry, they're liquorice allsorts after all.
 
 Which drawer do you want?  Please input a figure from 1 to 4.
 
@@ -367,12 +387,8 @@ You pull at the machine's drawer to no avail.  It remains firmly in place.
 
 > hit machine
 [ Tube Platform                                        Score: 100  Moves: 62 ]
-A train pulls into the station.  You can now go South to board it.
-With a rattle and wheeze a drawer finally spills open and hits you
-in the stomach.  When you pick yourself up off the platform you
-see a packet of sweets.  Admittedly they're fruit pastilles...
-not what you wanted but you should be grateful you got anything
-in this harsh and heartless world!
+A train pulls into the station.  You can now go South to board it. With a rattle and wheeze a drawer finally spills open and hits you in the stomach.  When you pick yourself up off the platform you see a packet of sweets.  Admittedly they're fruit pastilles...
+not what you wanted but you should be grateful you got anything in this harsh and heartless world!
   You see a packet of sweets.
 
 > get packet
@@ -393,24 +409,31 @@ The guard sits in his seat as the train thunders along the tunnel. As you unfurl
 
 > open box
 [ Central Line Carriage                                Score: 100  Moves: 66 ]
-The guard sits in his seat as the train thunders along the tunnel. The guard sits in his seat as the train thunders along the tunnel. You have opened the box. Inside, you see the following:
+The guard sits in his seat as the train thunders along the tunnel. The guard sits in his seat as the train thunders along the tunnel. You have opened the box.
+Inside, you see the following:
    The guard's sandwich
 
 > get sandwich
 [ Central Line Carriage                                Score: 100  Moves: 67 ]
-The train draws into a station and the guard stands.  The doors to the North open. The train draws into a station and the guard stands.  The doors to the North open. You pick up the guard's sandwich.
+The train draws into a station and the guard stands.  The doors to the North open.
+The train draws into a station and the guard stands.  The doors to the North open.
+You pick up the guard's sandwich.
 
 > swap bread with tile
 [ Central Line Carriage                                Score: 110  Moves: 68 ]
-The guard stands and looks out of the open doors.  You can now leave to the North if you wish. You now have the white bread.
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+You now have the white bread.
 
 > put sandwich in box
 [ Central Line Carriage                                Score: 110  Moves: 69 ]
-The guard stands and looks out of the open doors.  You can now leave to the North if you wish. You place the sandwich in the box.
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+You place the sandwich in the box.
 
 > read map
 [ Central Line Carriage                                Score: 110  Moves: 70 ]
-The guard stands and looks out of the open doors.  You can now leave to the North if you wish. The guard stands and looks out of the open doors.  You can now leave to the North if you wish. The map reads:
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+The map reads:
 
  Starting point            Nor this one                 Whoops!  Too Far
 ---|-------------|--------------|---------------|---------------|----
@@ -424,21 +447,28 @@ The doors close and the guard sits as the train leaves the station. Time passes.
 > z
 [z -> wait]
 [ Central Line Carriage                                Score: 110  Moves: 72 ]
-The guard sits in his seat as the train thunders along the tunnel. He scowls at his open lunch box and eyes you suspiciously. Time passes...
+The guard sits in his seat as the train thunders along the tunnel. He scowls at his open lunch box and eyes you suspiciously.
+Time passes...
 
 > z
 [z -> wait]
 [ Central Line Carriage                                Score: 110  Moves: 73 ]
-The guard sits in his seat as the train thunders along the tunnel. He scowls at his open lunch box and eyes you suspiciously. Time passes...
+The guard sits in his seat as the train thunders along the tunnel. He scowls at his open lunch box and eyes you suspiciously.
+Time passes...
 
 > z
 [z -> wait]
 [ Central Line Carriage                                Score: 110  Moves: 74 ]
-The train draws into a station and the guard stands.  The doors to the North open. According to the map this is the stop you want. Time passes...
+The train draws into a station and the guard stands.  The doors to the North open.
+According to the map this is the stop you want.
+Time passes...
 
 > n
 [ Central Line Westbound                               Score: 110  Moves: 75 ]
-The guard stands and looks out of the open doors.  You can now leave to the North if you wish. According to the map this is the stop you want. The guard stands and looks out of the open doors.  You can now leave to the North if you wish. According to the map this is the stop you want.
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+According to the map this is the stop you want.
+The guard stands and looks out of the open doors.  You can now leave to the North if you wish.
+According to the map this is the stop you want.
 
 You stand on the Westbound Platform of the Central line.  To your North is a tunnel leading to the platforms for the Jubilee Line.
 
@@ -480,7 +510,9 @@ Unlike the previous train, this one is crowded.  Bored business people and mothe
 
 > sit
 [ Jubilee Line Carriage                                Score: 110  Moves: 84 ]
-You are standing rather shakily in the crowded train. You are standing rather shakily in the crowded train. You sit down opposite the drunk who leers at you and tries to indulge in conversation, punctuated by many belches.
+You are standing rather shakily in the crowded train.
+You are standing rather shakily in the crowded train.
+You sit down opposite the drunk who leers at you and tries to indulge in conversation, punctuated by many belches.
 
 > talk to drunk
 The drunk scratches himself and asks you, "Do you like to screw?"
@@ -503,7 +535,9 @@ You step onto the tube station platform.  From here's it's only a short distance
 
 > n
 [ Ticket Barriers                                      Score: 120  Moves: 88 ]
-You can remember the days when there were real, life ticket collectors at tube stations, always ready to clip the ear of some school kid trying to sneak past without paying.  Nowadays they have automated barriers, always ready to deliver a nasty blow to the midriff if you don't get\ through them fast enough.  So much for computerisation. To the South is the platform while to the North is the street. A mysterious sign points to the East: "Back the way you came."
+You can remember the days when there were real, life ticket collectors at tube stations, always ready to clip the ear of some school kid trying to sneak past without paying.  Nowadays they have automated barriers, always ready to deliver a nasty blow to the midriff if you don't get\ through them fast enough.  So much for computerisation.
+To the South is the platform while to the North is the street.
+A mysterious sign points to the East: "Back the way you came."
 
 > n
 [ High Street                                          Score: 120  Moves: 89 ]
@@ -528,7 +562,8 @@ As you open the door to the trendy record shop your ears are assailed by what so
 
 > n
 [ Record Shop Store Room                               Score: 130  Moves: 93 ]
-"Excuse me," the salesman trills, "Is that a new fashion or are you dressed like a computer journalist for a bet." The trendy salesman takes one look at the dustbin you're dragging after you and having decided that it's not the latest fashion accessory says, "Of course, it's rubbish day.  There's a pile of junk for you to shift in the back room."  He waves you through to the North.
+"Excuse me," the salesman trills, "Is that a new fashion or are you dressed like a computer journalist for a bet."
+The trendy salesman takes one look at the dustbin you're dragging after you and having decided that it's not the latest fashion accessory says, "Of course, it's rubbish day.  There's a pile of junk for you to shift in the back room."  He waves you through to the North.
 
 The store room is full of old records and tapes by artistes nobody never played... such as Bad Finger, The Rubettes and Kylie and Jason (if only!).  Any minute you expect to run into Tony Blackburn. The exit is to the South.
    There is a Supertramp tape ( in the rubbish pile )
@@ -555,7 +590,8 @@ You drop the dustbin.
 
 > s
 [ Antique Shop                                         Score: 130  Moves: 98 ]
-The 'Olde Curiositie' shop is so dark and dusty you think it must have been there since Dickens was a lad... that is until you notice the spray can of Instant Cobweb.  You also notice that the prices are slightly more than in Dicken's day; in fact they're outrageous. At least there appears to be nobody around to hassle you while you do your business or exit to the North.
+The 'Olde Curiositie' shop is so dark and dusty you think it must have been there since Dickens was a lad... that is until you notice the spray can of Instant Cobweb.  You also notice that the prices are slightly more than in Dicken's day; in fact they're outrageous.
+At least there appears to be nobody around to hassle you while you do your business or exit to the North.
    There is an antique compass ( in the window )
 
 > open compass
@@ -586,7 +622,8 @@ As the High Street comes to an end there is a an office building, to the North. 
 
 > s
 [ Ben's Bargain Emporium                              Score: 140  Moves: 104 ]
-As the sign outside proclaims: 'We don't sell any old crap!'  No, Ben specialises in new crap.  He has Middle Aged Mutant Hero Turtle T-shirts.  He has Channel Number 5 ('as worn by Chunnel workers'). He has job lots of every kind at prices just too good to resist! It really is an Aladdin's cave... but only if Aladdin is addicted to cheap Far Eastern rip-offs.  The door is to the North.
+As the sign outside proclaims: 'We don't sell any old crap!'  No, Ben specialises in new crap.  He has Middle Aged Mutant Hero Turtle T-shirts.  He has Channel Number 5 ('as worn by Chunnel workers'). He has job lots of every kind at prices just too good to resist!
+It really is an Aladdin's cave... but only if Aladdin is addicted to cheap Far Eastern rip-offs.  The door is to the North.
    There is a sardine tin ( on the shelf )
    The shop owner, 'Bargains' Ben, pounds the floor determinedly
 
@@ -614,14 +651,18 @@ The lobby to the office building is sparsely decorated with a lift to North.  Th
 
 > n
 [ Express Lift                                        Score: 140  Moves: 110 ]
-The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts? There is a control panel with operating instructions on the wall. The doors are to the South.
+The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts?
+There is a control panel with operating instructions on the wall.
+The doors are to the South.
    There is a control panel ( on the wall )
 
 > press 3
 [ Express Lift                                        Score: 140  Moves: 111 ]
 The doors glide shut and with a brief start the lift shudders into action.  As they pass the second floor they temporarily stop, then move on again.  The doors glide open again to reveal your destination.
 
-The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts? There is a control panel with operating instructions on the wall. The doors are to the South.
+The lift is shiny and stainless steel and inevitably contains a selection of graffiti.  You sometimes wonder if there are specially trained squads of elevator defacers sent out to provide reading between the floors.  Would Oscar Wilde be scribbling aphorisms in lifts all over London if he was alive today?  Why are you standing there pondering such pointless thoughts?
+There is a control panel with operating instructions on the wall.
+The doors are to the South.
    There is a control button ( on the wall )
 
 > s
@@ -653,7 +694,9 @@ Time passes...
 > z
 [z -> wait]
 [ Software Company Reception                          Score: 135  Moves: 117 ]
-Suddenly the door behind the receptionist bursts open and the PR person, wearing an expensively casual suit and carrying a glass of warm lager, bounds into the room.  "Good to see you," he chirps. "Being taken care of?  Good.  You're here about the new version of Word Wonderful aren't you?  Well, there's some good news and some bad news.  (Ha, ha)  It's not quite finished yet but you're more than welcome to wait here if you want.  Here's a drink to keep you going... but we would be grateful if you could leave at 7.00pm and return at 8.30 am if you intend to persist in your vigil.  I'm sorry I can't chat with you any longer but I've just reached level 12 of Zarquon Alien Invaders and want to get back to it.  See you." And as quickly as he appeared he's gone again, leaving you with the warm lager. Time passes...
+Suddenly the door behind the receptionist bursts open and the PR person, wearing an expensively casual suit and carrying a glass of warm lager, bounds into the room.  "Good to see you," he chirps. "Being taken care of?  Good.  You're here about the new version of Word Wonderful aren't you?  Well, there's some good news and some bad news.  (Ha, ha)  It's not quite finished yet but you're more than welcome to wait here if you want.  Here's a drink to keep you going... but we would be grateful if you could leave at 7.00pm and return at 8.30 am if you intend to persist in your vigil.  I'm sorry I can't chat with you any longer but I've just reached level 12 of Zarquon Alien Invaders and want to get back to it.  See you."
+And as quickly as he appeared he's gone again, leaving you with the warm lager.
+Time passes...
 
 > drink lager
 [ Software Company Reception                          Score: 135  Moves: 118 ]
@@ -661,7 +704,8 @@ As you drink the lager a tipsy warm glow spreads through your body.
 
 > n
 [ Software Company Toilet                             Score: 135  Moves: 119 ]
-The lager's tipsy warm glow is followed by an associated feeling in the region of your bladder. At this stage of the game I shall take over and spare you the embarrassment of seeking synonyms for utilising the urinal!  You relieve yourself and as your eyeballs stop swimming, wash your hands. Then you look round for something to dry them on...
+The lager's tipsy warm glow is followed by an associated feeling in the region of your bladder.
+At this stage of the game I shall take over and spare you the embarrassment of seeking synonyms for utilising the urinal!  You relieve yourself and as your eyeballs stop swimming, wash your hands. Then you look round for something to dry them on...
 
 The company toilet is very stylish, all gleaming porcelain and chrome with shiny black tiles.  Subdued lighting adds a discrete atmosphere and gentle melodies drift from concealed speakers... Handel's Water Music, natch.  It seems far too classy a place for mere bodily functions!  The exit is to the South and there's a frosted glass window in the wall opposite.
    There is a toilet bowl ( in the cubicle )
@@ -698,15 +742,23 @@ Without something in his rumbling stomach the progammer won't continue. "I need 
 
 > give screwdriver to programmer
 [ The Programmer's Cell                               Score: 130  Moves: 126 ]
-"I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back. "I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back. The programmer accepts it.
+"I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back.
+"I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back.
+The programmer accepts it.
 
 > give tape to programmer
 [ The Programmer's Cell                               Score: 120  Moves: 127 ]
-"I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back. Adeptly the programmer unscrews the PC case and slides off the lid to reveal the usual circuit board, hard and floppy drives, a buzzing fan and two empty slots.  He unplugs the wires that connect the fan to the PSU and it stops whirring.  Slowly the temperature of the PC rises.  Then with a chuckle the programmer inserts the bread into the slots and leaves it for a couple of minutes.  To your amazement the spongy white bread begins to brown and becomes a couple of pieces of golden toast! The programmer takes the toast and other ingredients to create the most disgusting sandwich you have ever seen.  He loves it... but then again he is a programmer. "Yum," he smiles.  "Fish for my cerebellum, peanuts to give me energy and toast to fill the aching void... burp!" "I need some really sublime sounds for my head," moans the programmer. The programmer accepts it.
+"I need some really sublime sounds for my head," moans the programmer. "Looking at the piece of bread the programmer whinges: "Of course I'd really love a bit of toast," and starts singing that dreadful novelty pop song of a few years back.
+Adeptly the programmer unscrews the PC case and slides off the lid to reveal the usual circuit board, hard and floppy drives, a buzzing fan and two empty slots.  He unplugs the wires that connect the fan to the PSU and it stops whirring.  Slowly the temperature of the PC rises.  Then with a chuckle the programmer inserts the bread into the slots and leaves it for a couple of minutes.  To your amazement the spongy white bread begins to brown and becomes a couple of pieces of golden toast!
+The programmer takes the toast and other ingredients to create the most disgusting sandwich you have ever seen.  He loves it... but then again he is a programmer.
+"Yum," he smiles.  "Fish for my cerebellum, peanuts to give me energy and toast to fill the aching void... burp!"
+"I need some really sublime sounds for my head," moans the programmer. The programmer accepts it.
 
 > get disk
 [ The Programmer's Cell                               Score: 170  Moves: 128 ]
-His culinary needs attended to the programmer surveys the tape. "Oh, wow, my all-time favourite.  He slips it into the personal stereo and pretty soon an unearthly wailing of the sort made by tone deaf people who are oblivious to listeners can be heard.  At least he's happy though and his fingers fly around the keyboard as he types in the last lines of code required for Word Wonderful. Eventually he holds the disk aloft.  "There you are.  It's completed." Hardly able to believe your luck you watch as he loads the program and it runs.  He quickly demonstrates all its features them moves aside for you to have a go.  All your training as a computer journalist comes into play as you rush though the program but pretty soon you feel you've mastered the major points. You pick up the program disk.
+His culinary needs attended to the programmer surveys the tape.
+"Oh, wow, my all-time favourite.  He slips it into the personal stereo and pretty soon an unearthly wailing of the sort made by tone deaf people who are oblivious to listeners can be heard.  At least he's happy though and his fingers fly around the keyboard as he types in the last lines of code required for Word Wonderful. Eventually he holds the disk aloft.  "There you are.  It's completed." Hardly able to believe your luck you watch as he loads the program and it runs.  He quickly demonstrates all its features them moves aside for you to have a go.  All your training as a computer journalist comes into play as you rush though the program but pretty soon you feel you've mastered the major points.
+You pick up the program disk.
 
 > s
 [ Software Company Corridor                           Score: 170  Moves: 129 ]
@@ -732,15 +784,18 @@ You sit back into the taxi's seat.  The glass window between you and the driver 
 
 > write review
 [ Taxi                                                Score: 180  Moves: 134 ]
-"You work with computers then, do you?" asks the cabbie like the cheerful cockney cliche he is. You have to produce 1,000 words.  That's taken care of the first 250.
+"You work with computers then, do you?" asks the cabbie like the cheerful cockney cliche he is.
+You have to produce 1,000 words.  That's taken care of the first 250.
 
 > write review
 [ Taxi                                                Score: 180  Moves: 135 ]
-"What do you think of that Madonna then?  Still, they don't write songs like they used to."  Something tells you that the cabbie is trying to engage you in conversation. Congratulations.  500 words and every one a beauty.  You're half-way there.
+"What do you think of that Madonna then?  Still, they don't write songs like they used to."  Something tells you that the cabbie is trying to engage you in conversation.
+Congratulations.  500 words and every one a beauty.  You're half-way there.
 
 > write review
 [ Taxi                                                Score: 180  Moves: 136 ]
-"You'll never guess who I had in the back of here," observes the cabbie.  Considering the current population of the world this seems like a fair surmise but he still challenges you.  "Go on then, have a guess." Inspiration has struck.  Only another 250 words to go.
+"You'll never guess who I had in the back of here," observes the cabbie.  Considering the current population of the world this seems like a fair surmise but he still challenges you.  "Go on then, have a guess."
+Inspiration has struck.  Only another 250 words to go.
 
 > write review
 [ Taxi                                                Score: 230  Moves: 137 ]
@@ -748,7 +803,8 @@ You sit back into the taxi's seat.  The glass window between you and the driver 
 
 > n
 [ EMAP reception                                      Score: 200  Moves: 138 ]
-"Here you are then... What Personal Computer?  That'll cost you 15 quid" Grudgingly you pay the cabbie.  He grabs the last few coins from your hand.  "Generous tip, thanks guv."  The door flies open and you're ejected onto the pavement as he roars off.
+"Here you are then... What Personal Computer?  That'll cost you 15 quid"
+Grudgingly you pay the cabbie.  He grabs the last few coins from your hand.  "Generous tip, thanks guv."  The door flies open and you're ejected onto the pavement as he roars off.
 
 As you enter the reception area the receptionist is busy with a phone call and you manage to sneak past her.  From here stairs lead Up to the offices of the various magazines including the one that interests you at the moment - What Personal Computer?
 
@@ -758,7 +814,9 @@ These are the offices of PC Abuser magazine.  They're full of hard working, seri
 
 > u
 [ Advertising Sales                                   Score: 200  Moves: 140 ]
-The air starts becomes thin as you reach the advertising sales floor and you wish you'd brought some sherpas with you.  Here the hard selling sales staff hit targets and occasionally each other as they strive to fill pages which would otherwise be taken up with boring editorial. (Note: we have to say this sort of thing.  Ad sales people believe you buy magazines for the adverts.) Stairs lead up to the What Personal Computer? office and down to the other offices and reception.
+The air starts becomes thin as you reach the advertising sales floor and you wish you'd brought some sherpas with you.  Here the hard selling sales staff hit targets and occasionally each other as they strive to fill pages which would otherwise be taken up with boring editorial.
+(Note: we have to say this sort of thing.  Ad sales people believe you buy magazines for the adverts.)
+Stairs lead up to the What Personal Computer? office and down to the other offices and reception.
 
 > u
 [ WPC? Ante Room                                      Score: 200  Moves: 141 ]
@@ -766,15 +824,9 @@ At the top of the stairs the air is thin and the odd low flying plane passes by 
 
 > n
 [ WPC? Ante Room                                      Score: 200  Moves: 142 ]
-As you start to walk forward a mysterious figure approaches.  It's
-none other than Mystic Mavis.
+As you start to walk forward a mysterious figure approaches.  It's none other than Mystic Mavis.
 "Cross my palm with silver..." she croaks, then recognises you.
-"Oh, you freelances never have any cash to spare.  Never mind, I
-can still do you a favour.  You stole some pearls from a compass?"
-"Yes," you reply.  "The ones from south and west."  Mystic Mavis
-casts her hands above them.  In a cloud of smoke they're transformed
-into a bright yellow sou'wester.  Mystic Mavis cackles wildly at
-her joke, but could there be method in her madness?
+"Oh, you freelances never have any cash to spare.  Never mind, I can still do you a favour.  You stole some pearls from a compass?" "Yes," you reply.  "The ones from south and west."  Mystic Mavis casts her hands above them.  In a cloud of smoke they're transformed into a bright yellow sou'wester.  Mystic Mavis cackles wildly at her joke, but could there be method in her madness?
   There is a waterproof sou'wester here
 
 > get sou'wester
@@ -791,7 +843,9 @@ As you step forward a sudden gust of wind blows you off your feet and torrential
 [Press any key...]
 
 [ WPC? Office                                         Score: 300  Moves: 144 ]
-As the staff of What Personal Computer? busily slave away they sing a happy song.  "Hi ho, hi ho..." Sorry, that's Snow White And The Seven Dwarves! As the staff of What Personal Computer? slave away they barely have time to greet you.  Eventually Gail glances up and her ferocious look turns into a smile.  "I didn't think you'd manage," she says, as you hand over the pocket computer with the review safe in its RAM (okay, this is a work of fiction so we won't mention things like batteries running down).  She hands over the cheque for 250 pounds and your flat is safe...
+As the staff of What Personal Computer? busily slave away they sing a happy song.  "Hi ho, hi ho..."
+Sorry, that's Snow White And The Seven Dwarves!
+As the staff of What Personal Computer? slave away they barely have time to greet you.  Eventually Gail glances up and her ferocious look turns into a smile.  "I didn't think you'd manage," she says, as you hand over the pocket computer with the review safe in its RAM (okay, this is a work of fiction so we won't mention things like batteries running down).  She hands over the cheque for 250 pounds and your flat is safe...
 
 For this month at least...
 
@@ -799,7 +853,8 @@ Now if you can only find another easy assignment like this one for the next issu
 
 ***** You have won! *****
 
-Your score is 300 (out of 300 possible). You have visited 55 locations (out of 71 in the game)
+Your score is 300 (out of 300 possible).
+You have visited 55 locations (out of 71 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

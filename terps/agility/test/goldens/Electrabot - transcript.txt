@@ -96,7 +96,8 @@ You see three tunnels leading North, South, and West.
 > w
 [ LABORATORY                                            Score: 10  Moves: 14 ]
 You are in a fairly big lab.
-Exits are North, South, and East. There are a bunch of contraptions on a table.
+Exits are North, South, and East.
+There are a bunch of contraptions on a table.
    You see a crowbar.
 
 > get crowbar
@@ -115,7 +116,8 @@ You pick up the plastic flashlight.
 > s
 [ LABORATORY                                            Score: 15  Moves: 18 ]
 You are in a fairly big lab.
-Exits are North, South, and East. There are a bunch of contraptions on a table.
+Exits are North, South, and East.
+There are a bunch of contraptions on a table.
 
 > s
 [ LAB ANIMAL EXPIRIMENTAL ROOM                          Score: 15  Moves: 19 ]
@@ -184,7 +186,10 @@ You kill the rat; it vanishes in a cloud of red smoke.
 
 > d
 [ OUTSIDE HOUSE                                         Score: 25  Moves: 32 ]
-You see the sewage pipe that you came out of, above you. You can't reach it because its too high. You are surrounded by fences on the East and West. There is a wall to the South. To the North is a large, purple house.
+You see the sewage pipe that you came out of, above you. You can't reach it because its too high.
+You are surrounded by fences on the East and West.
+There is a wall to the South.
+To the North is a large, purple house.
 
 > n
 [ FRONT HALL                                            Score: 25  Moves: 33 ]
@@ -283,7 +288,8 @@ Exits are back down and South.
 
 > s
 [ SMALL BEDROOM                                         Score: 40  Moves: 53 ]
-This bedroom has room for one bed and nothing else. Exits are to the North-East, North-West, South, and West.
+This bedroom has room for one bed and nothing else.
+Exits are to the North-East, North-West, South, and West.
 
 > ne
 [ CLOSET                                                Score: 45  Moves: 54 ]
@@ -292,7 +298,8 @@ You can also go back South.
 
 > s
 [ SMALL BEDROOM                                         Score: 45  Moves: 55 ]
-This bedroom has room for one bed and nothing else. Exits are to the North-East, North-West, South, and West.
+This bedroom has room for one bed and nothing else.
+Exits are to the North-East, North-West, South, and West.
 
 > s
 [ WALL SAFE ROOM                                        Score: 45  Moves: 56 ]
@@ -324,7 +331,8 @@ You saved your creator!!
 
 ***** You have won! *****
 
-Your score is 100 (out of 100 possible). You have visited 32 locations (out of 34 in the game)
+Your score is 100 (out of 100 possible).
+You have visited 32 locations (out of 34 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

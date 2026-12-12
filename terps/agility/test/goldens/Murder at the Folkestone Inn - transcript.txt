@@ -21,7 +21,8 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 You are Vita Sackville West, the lively and elegant British heiress who is married to the Foreign Office diplomat, Harold Nicholson.  You are in love with Violet Trefusis, a woman from a family not unused to scandal; Violet's mother had been the mistress of King Edward.
 
-The year is 1918.  Though both you and Violet have remarkably understanding husbands, it still remains a fact that in order for you to spend anything more than fleeting moments together, you and your lover must create the most elaborate of ruses. Some of these can be rather fun, however, and you look forward to the coming weekend's scenario with particular relish.  You will dress as a man and accompany your lover by train to the sea-side town of Folkestone.  There you will spend the weekend at a quiet inn, and whenever you appear outside your room you will do so in your role as Julian North.  Both you and Violet are aching for the freedom to move about and act like lovers, to pretend for even a short while that yours is a world where you can love as you choose.  You are also both excited by the prospect of pulling off such a gigantic charade, and only hope you can stay out of the bedroom long enough to show off what a handsome, well-bred couple you are.
+The year is 1918.  Though both you and Violet have remarkably understanding husbands, it still remains a fact that in order for you to spend anything more than fleeting moments together, you and your lover must create the most elaborate of ruses.
+        Some of these can be rather fun, however, and you look forward to the coming weekend's scenario with particular relish.  You will dress as a man and accompany your lover by train to the sea-side town of Folkestone.  There you will spend the weekend at a quiet inn, and whenever you appear outside your room you will do so in your role as Julian North.  Both you and Violet are aching for the freedom to move about and act like lovers, to pretend for even a short while that yours is a world where you can love as you choose.  You are also both excited by the prospect of pulling off such a gigantic charade, and only hope you can stay out of the bedroom long enough to show off what a handsome, well-bred couple you are.
 
 You and Violet head off for Folkestone on the train.  You are dressed as a gentleman and very much look the part with your well-cut clothes and strong, clear features.  You sport a small beard to divert attention from your fair skin, a wig to cover your long curls, and gloves to hide your small, feminine hands.  In all other ways you are most natural in the masculine role.  You laugh boisterously, flirt with and tease Violet, and handle her with a relaxed but possessive hand, to which Violet responds most gaily.  You are both deliriously happy.
 
@@ -88,7 +89,8 @@ Mr. Humphries welcomes you to his establishment and asks you to register in the 
 
 > u
 [ Vita and Violet's room                                Score: 30  Moves: 10 ]
-You and Violet enter your room and fall onto the bed in a fit of laughter.  No one suspected for a moment that you are not really a man! You have been given the largest of the guest rooms, the southern-most room on the side over-looking the Strait of Dover.  When you get up and look out the window you see that the night looks windy and foreboding.  Violet suggests that before you get out of your costume you go downstairs and get some food and drink from the pub.  "When you come back, Mitya," Violet purrs, using her favorite pet name for you, "we'll lock the door and have our picnic in bed.  I'll wait for your there, darling."  You happily agree to the errand.
+You and Violet enter your room and fall onto the bed in a fit of laughter.  No one suspected for a moment that you are not really a man!
+You have been given the largest of the guest rooms, the southern-most room on the side over-looking the Strait of Dover.  When you get up and look out the window you see that the night looks windy and foreboding.  Violet suggests that before you get out of your costume you go downstairs and get some food and drink from the pub.  "When you come back, Mitya," Violet purrs, using her favorite pet name for you, "we'll lock the door and have our picnic in bed.  I'll wait for your there, darling."  You happily agree to the errand.
 
    Your book bag has been tossed into a corner
 
@@ -447,6 +449,7 @@ At last you've made it safely back to your room, alone at last.  But the night h
 
 ***** You have won! *****
 
-Your score is 215 (out of 235 possible). You have visited 20 locations (out of 21 in the game)
+Your score is 215 (out of 235 possible).
+You have visited 20 locations (out of 21 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

@@ -76,7 +76,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                      Score: 5  Moves: 7 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > e
 [ Winter Park                                             Score: 5  Moves: 8 ]
@@ -109,7 +110,8 @@ You are standing underneath an elaborately carved gate. Trimmed hedges and bushe
 
 > w
 [ Creek Road/Fleming                                     Score: 8  Moves: 14 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
 [ Fleming Avenue                                         Score: 8  Moves: 15 ]
@@ -163,7 +165,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                     Score: 8  Moves: 27 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
 [ Creek Road                                             Score: 8  Moves: 28 ]
@@ -193,7 +196,8 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > e
 [ Creek Road/Fleming                                     Score: 8  Moves: 33 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
 [ Fleming Avenue                                         Score: 8  Moves: 34 ]
@@ -266,7 +270,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                     Score: 8  Moves: 50 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
 [ Creek Road                                             Score: 8  Moves: 51 ]
@@ -307,7 +312,8 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > e
 [ Creek Road/Fleming                                    Score: 18  Moves: 59 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
 [ Fleming Avenue                                        Score: 18  Moves: 60 ]
@@ -528,7 +534,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                   Score: 28  Moves: 113 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
 [ Creek Road                                           Score: 28  Moves: 114 ]
@@ -713,7 +720,8 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > e
 [ Creek Road/Fleming                                   Score: 38  Moves: 155 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
 [ Fleming Avenue                                       Score: 38  Moves: 156 ]
@@ -1685,7 +1693,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                   Score: 78  Moves: 385 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > e
 [ Winter Park                                          Score: 78  Moves: 386 ]
@@ -1740,7 +1749,8 @@ You are standing underneath an elaborately carved gate. Trimmed hedges and bushe
 
 > w
 [ Creek Road/Fleming                                   Score: 83  Moves: 397 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
 [ Fleming Avenue                                       Score: 83  Moves: 398 ]
@@ -1929,7 +1939,8 @@ You are standing on a long road stretching out of sight to the south. The grass 
 
 > n
 [ Creek Road/Fleming                                   Score: 98  Moves: 433 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
 [ Creek Road                                           Score: 98  Moves: 434 ]
@@ -2042,7 +2053,8 @@ This is the middle of Creek Road. Tall trees line the street on each side, shadi
 
 > e
 [ Creek Road/Fleming                                   Score: 98  Moves: 458 ]
-The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
+The road turns south to an intersection here, and continues on to the west.
+A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
    Professor Nightshade is here.
 
 > s
@@ -2486,7 +2498,8 @@ You have entered a hexagonally-shaped room. Four windows overlook the town of Wi
    Professor Nightshade is here.
    A cute green cat is here.
 
-Your score is 133 (out of 120 possible). You have visited 102 locations (out of 145 in the game)
+Your score is 133 (out of 120 possible).
+You have visited 102 locations (out of 145 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

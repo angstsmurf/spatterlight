@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade
-/FABLE
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade /FABLE
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 

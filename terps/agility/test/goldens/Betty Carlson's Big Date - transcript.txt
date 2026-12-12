@@ -448,7 +448,8 @@ This is your bedroom!  You know your way around in here.  Exits go South and Eas
 [ Betty's bedroom                                      Score: 160  Moves: 92 ]
 You did it!  Good luck on your date!
 
-Your score is 160 (out of 170 possible). You have visited 27 locations (out of 29 in the game)
+Your score is 160 (out of 170 possible).
+You have visited 27 locations (out of 29 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

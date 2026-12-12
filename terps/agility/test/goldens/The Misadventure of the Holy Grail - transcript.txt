@@ -766,7 +766,8 @@ Time passes...
 [ In the Mystical Boat                                 Score: -15  Moves: 85 ]
 You wade out to investigate, and enter the boat.  You companions hang back, fearful of any loose magic.  Suddenly, with a wailing noise louder than a banshee, a mysterious white vehicle carrying a number of white-clad people screaming things such as: 'Hey, you people, halt! Stop!', and "I don't have the strait-jackets, I thought YOU had them!"
 
-An even larger vehicle screams to a stop, and your companions are all forced inside.  The demons see you and start yelling, 'You there, you are under arrest!'.  You can't oblige them, however, as the boat seems to be pulling away of its own volition.  All too soon, it covers the distance to the island whereupon the Castle of Oops! lies.  It stops at a shabby dock. You may exit to the east, or sit here and starve.
+An even larger vehicle screams to a stop, and your companions are all forced inside.  The demons see you and start yelling, 'You there, you are under arrest!'.  You can't oblige them, however, as the boat seems to be pulling away of its own volition.  All too soon, it covers the distance to the island whereupon the Castle of Oops! lies.  It stops at a shabby dock.
+You may exit to the east, or sit here and starve.
 
 You are in the Mystical Boat.  It must be a Mystical Boat, because no one is driving!  There is a rather decrepit dock to the east.
 
@@ -803,7 +804,8 @@ You scream and attack the Scottish knights like a mad-man.  Two of the knights a
 
 > attack knight
 [ Inside the Castle Oops                              Score: 9979  Moves: 90 ]
-You try the scream again!  Unfortunately, your throat is so hoarse from the last one that all that comes out is a strangled high-pitched whine. The Scottish Knights start yelling, 'Mosquitos!  Mosquitos!  Help! Arrrr!', and two of remaining soldiers succeed in taking themselves out of the fray as they wave their weapons about madly, trying to swat non-existent insects.
+You try the scream again!  Unfortunately, your throat is so hoarse from the last one that all that comes out is a strangled high-pitched whine.
+The Scottish Knights start yelling, 'Mosquitos!  Mosquitos!  Help! Arrrr!', and two of remaining soldiers succeed in taking themselves out of the fray as they wave their weapons about madly, trying to swat non-existent insects.
 
 > attack knight
 [ Inside the Castle Oops                              Score: 9978  Moves: 91 ]
@@ -832,7 +834,8 @@ Oh, well......
 
 ***** You have won! *****
 
-Your score is 9992 (out of 10000 possible). You have visited 47 locations (out of 74 in the game)
+Your score is 9992 (out of 10000 possible).
+You have visited 47 locations (out of 74 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

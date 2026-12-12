@@ -554,11 +554,7 @@ This looks like another waiting room outside somebody's office. If it is, the of
 [ Eighth Floor: Reception Room                          Score: 10  Moves: 81 ]
 I remember an article in The National Geographic saying:
 
-  "The late Dr. Alexander Motham discovered an interesting characteristic of
-   the South American piranha when his partner, Prof. Richard Wallerton dis-
-   covered the fish in his sleeping bag. Wallerton reached in, grabbed the
-   piranha, and threw it; discovering two additional facts. (1), he had just
-   thrown the piranha at Motham and, (2), piranhas hate being thrown about."
+"The late Dr. Alexander Motham discovered an interesting characteristic of the South American piranha when his partner, Prof. Richard Wallerton discovered the fish in his sleeping bag. Wallerton reached in, grabbed the piranha, and threw it; discovering two additional facts. (1), he had just thrown the piranha at Motham and, (2), piranhas hate being thrown about."
 
 This fish was no exception to the latter and, spinning about in mid-air, went directly for the throat of the huge dog. Even half asleep, the piranha went at it tooth and ... tooth. The doberman had no chance to escape being eaten alive, and could only yip once as he died in a flurry of flashing scales. The piranha, on the other hand, belched four times, crawled into a corner and fell asleep.
 
@@ -1054,10 +1050,7 @@ The hallway turns a corner here and continues to the east.
 [ Fifth Floor: West Hall                              Score: 100  Moves: 159 ]
 Before opening the door, I look up to see Tatiana and the other women standing in the hall. Tatiana smiles as she shakes her beautiful blonde hair. Looking directly at me, she whispers to me in a light European accent.
 
- "I could tell you were in a hurry, darling. You needed the key, and my sis-
-  ters and I were just too tired to keep you from it. Do not worry, darling.
-  You are headed in the right direction. Go through that door and down the
-  hall. The stairs will take you down to the next floor."
+"I could tell you were in a hurry, darling. You needed the key, and my sisters and I were just too tired to keep you from it. Do not worry, darling. You are headed in the right direction. Go through that door and down the hall. The stairs will take you down to the next floor."
 
 As the women turn and start back up the hall, Tatiana pauses to look back over her shoulder. Slowly, she takes one last, long look at me.
 
@@ -1112,10 +1105,7 @@ A bookshelf along the north wall contains several current swimming magazines inc
 [ Fourth Floor: Pool Office                           Score: 150  Moves: 165 ]
 After the customary FBI warnings and a reminder that breathing is very important in these lessons, chapter one begins; Diving "Fun" - damentals.
 
- "...there's no need to be afraid of the water. The water is there to support
-  you, not insult you. We're almost 98% water, so you shouldn't really have
-  any trouble introducing yourself. Now, take a deep breath, bend your knees,
-  and dive straight into that friend of yours."
+"...there's no need to be afraid of the water. The water is there to support you, not insult you. We're almost 98% water, so you shouldn't really have any trouble introducing yourself. Now, take a deep breath, bend your knees, and dive straight into that friend of yours."
 
 You know, as stupid as this guy looks (that suit he's almost wearing is about one size too small for him), he's right about diving. It's merely a matter of mental conditioning.
 
@@ -1147,9 +1137,7 @@ There are open doorways to the north and south and an open area to the east.
 
 > e
 [ Fourth Floor: Pool, West                            Score: 150  Moves: 170 ]
-This room opens onto the largest, privately-owned, olympic-size pool I've ever
-seen. The pool runs from the north side of the building to the south and pro-
-vides eight regulation swimming lanes.
+This room opens onto the largest, privately-owned, olympic-size pool I've ever seen. The pool runs from the north side of the building to the south and provides eight regulation swimming lanes.
                                                                 ┌───────┐
 The only depth marker along the edge of the pool is right here: │ 10 Ft │
     (it's part of the floor, made out of small black tiles)     └───────┘
@@ -1270,9 +1258,7 @@ From the south side of the hall comes the faint aroma of that cheap lemonade dri
 
 > open door
 [ Third Floor: Hall                                   Score: 210  Moves: 185 ]
-I reach out and take hold of the doorknob. Now at first, I intend to rotate the knob and open the door. But the knob refuses to turn and I WIND UP RIPPING THE
-SOLID OAK DOOR CLEAN OFF ITS HINGES!!  MY POWER-CHARGED MIND TELLS ME TO THROW
-THE DOOR DOWN THE HALL AND SCREAM AT THE TOP OF MY LUNGS... but I decide to just set what's left of the door over against the wall, nice and quiet-like.
+I reach out and take hold of the doorknob. Now at first, I intend to rotate the knob and open the door. But the knob refuses to turn and I WIND UP RIPPING THE SOLID OAK DOOR CLEAN OFF ITS HINGES!!  MY POWER-CHARGED MIND TELLS ME TO THROW THE DOOR DOWN THE HALL AND SCREAM AT THE TOP OF MY LUNGS... but I decide to just set what's left of the door over against the wall, nice and quiet-like.
 
 > s
 [ Third Floor: Zami's Day Care                        Score: 210  Moves: 186 ]
@@ -1462,10 +1448,7 @@ Circus stars from around the world are paid tribute in a video exhibit of their 
 [ First Floor: West Gallery                           Score: 360  Moves: 213 ]
 That's Miss Bishop, preparing for her performance. She's a beautiful lady, in her early thirties. An off-camera voice asks her how she prepares herself for a tightrope walk over an alligators filled pit, performance after performance.
 
-  "...there's no need for extensive preparation before an act like this. I
-   simply condition myself to believe that I'm walking on a sidewalk. I'll
-   be quite frank with you, Bob, I'm more worried about walking down a real
-   sidewalk than when I have to go out there and walk the rope."
+"...there's no need for extensive preparation before an act like this. I simply condition myself to believe that I'm walking on a sidewalk. I'll be quite frank with you, Bob, I'm more worried about walking down a real sidewalk than when I have to go out there and walk the rope."
 
 There's a crash of cymbals as the band begins to play. Miss Bishop waves to the camera and runs out through the open curtain, into the spotlight.
 
@@ -1506,7 +1489,8 @@ Let's see, first over to the office to change into fresh clothes, then over to D
 
 ***** You have won! *****
 
-Your score is 450 (out of 450 possible). You have visited 87 locations (out of 113 in the game)
+Your score is 450 (out of 450 possible).
+You have visited 87 locations (out of 113 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

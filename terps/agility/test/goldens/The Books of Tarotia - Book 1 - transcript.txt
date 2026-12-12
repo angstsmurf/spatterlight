@@ -45,8 +45,7 @@ TAROTIA(c) is a registered trademark of JENSEN CORP. All rights reserved.
 
 You are playing the first book in a series of three called the Books of Tarotia. If you enjoy playing the game, and play it often, please keep the shareware concept alive by registering it. The cost is only $10.00, and with that you will recieve.
 
-*       The manual for the game, with codes nessacary for completing your
-        adventure.
+*       The manual for the game, with codes nessacary for completing your adventure.
 
 *       A detailed map deplicting the land of Tarotia.
 
@@ -104,7 +103,8 @@ This is the northeastern corner of the forest. There appears to be a small clear
 [ Tree top                                                Score: 0  Moves: 9 ]
 You wrap your arms around the sturdy tree, and climb up, branch by branch, until you finally reach the top.
 
-You are in the top of the massive tree. From here, you can see many things. To the north, is a large castle, with a tiny village in front of it. There are many peasants and merchants running around in the village streets. Just below you is a forest, and to the south there is a high plateau.
+You are in the top of the massive tree. From here, you can see many things.
+To the north, is a large castle, with a tiny village in front of it. There are many peasants and merchants running around in the village streets. Just below you is a forest, and to the south there is a high plateau.
    A small bird's next is snug between two branches.
       A little red bird is sleeping. (in the nest)
 
@@ -133,7 +133,8 @@ This is a small cave, and also the home of an old hermit. He has many items lyin
 
 > give feather to hermit
 [ Cave                                                   Score: 5  Moves: 14 ]
-Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away. You hand the feather to the hermit, and he gratefully accepts it. He says, "I have been waiting for a pure, red quill for many years, and now I finally have one. Thank you. I'm sure you will be happy with your reward."
+Suddenly, you hear a whistle coming from behind you, and a carefree fool skips by. He stops and looks at you for a moment, then skips away.
+You hand the feather to the hermit, and he gratefully accepts it. He says, "I have been waiting for a pure, red quill for many years, and now I finally have one. Thank you. I'm sure you will be happy with your reward."
 
 He drops the feather into the brew, and it starts bubbling. He waits a few minutes, and finally takes a small vial from his pocket, and fills it with the new potion. Here, he exclaims, and hands it to you.
 
@@ -183,7 +184,9 @@ This is a beautiful courtyard. To the west is the temple. Many small hedges litt
 
 > give cup to beggar
 [ Temple courtyard                                       Score: 5  Moves: 24 ]
-The beggar's eye open widely at the sight of the valuable cup. He reaches his hands out and takes it from you. "Thank you, kind traveler." he says. "I will greatly repay you soon enough for your generousity."
+The beggar's eye open widely at the sight of the valuable cup. He reaches his hands out and takes it from you.
+"Thank you, kind traveler." he says.
+"I will greatly repay you soon enough for your generousity."
 
 Those are his last words as he ducks away into an alley of darkness.
 
@@ -292,7 +295,8 @@ You are currently standing on the middle of the stairwell. It continues up to th
 
 > get step
 [ stairwell                                             Score: 45  Moves: 49 ]
-You lift the step, and peer under it. There is a small sea shell. How did that get there? You pick up the false step.
+You lift the step, and peer under it. There is a small sea shell. How did that get there?
+You pick up the false step.
 
 > get shell
 [ stairwell                                             Score: 45  Moves: 50 ]
@@ -433,7 +437,8 @@ What creature did the original hero convince to do the same thing you are trying
 
 > imp
 [ Study                                                 Score: 70  Moves: 75 ]
-You answer the bookworm, "It was an Imp." "Very impressive, traveler.", answers the bookworm, "I now trust myself that I am doing the correct thing by letting you enter the forgotten library, where all of the true, valuable knowledge of Tarotia can be found.
+You answer the bookworm, "It was an Imp."
+"Very impressive, traveler.", answers the bookworm, "I now trust myself that I am doing the correct thing by letting you enter the forgotten library, where all of the true, valuable knowledge of Tarotia can be found.
 
 Then suddenly the western wall splits in two and moves apart, forming a passage leading west.
 
@@ -492,7 +497,11 @@ This is the throne room for the King and Queen of Cups. The two marbel thrones a
 [ Throne room                                           Score: 80  Moves: 85 ]
 Suddenly the king notices that the girl that is traveling with you is his daughter, and he calls you over.
 
-"Where did you find my daughter?", he questions. "She was inside the painting upstairs." "Inside the painting? Well, I guess I have seen stranger things happen in Tarotia.  Thank you for returning my daughter." "Father, this traveler saved my life!", interrupts the princess. "Indeed, and the traveler will be rewarded. Here, take this cup, and he removes his crown to reveal a small, marble cup."
+"Where did you find my daughter?", he questions.
+"She was inside the painting upstairs."
+"Inside the painting? Well, I guess I have seen stranger things happen in Tarotia.  Thank you for returning my daughter."
+"Father, this traveler saved my life!", interrupts the princess.
+"Indeed, and the traveler will be rewarded. Here, take this cup, and he removes his crown to reveal a small, marble cup."
 
 He hands it to you, and you gratefully accept it.
 
@@ -938,7 +947,8 @@ This is the eastern end of the upstairs hallway. A doorway leads north to a dini
 [ Ice room                                            Score: 135  Moves: 165 ]
 You enter the painting. Suddenly, the faerie flies away from the ring and looks at you. She begins to speak.
 
-"Thank you for returning me to my home amongst the other faeries of the land. In return for helping me, I will turn this ice cup into a grail made of crystal, so that it will not melt."
+"Thank you for returning me to my home amongst the other faeries of the land.
+In return for helping me, I will turn this ice cup into a grail made of crystal, so that it will not melt."
 
 She drops some dust onto the ice, and it transforms into pure crystal.
 
@@ -990,7 +1000,8 @@ This is the throne room for the King and Queen of Cups. The two marbel thrones a
 [ Throne room                                         Score: 140  Moves: 174 ]
 You present the nine cups to the Queen.
 
-"Here you are, madam. I have brought you your nine cups.", you say. "It cannot be true", she claims, "but yes, it is. I can tell they are all real Thank you kind traveler."
+"Here you are, madam. I have brought you your nine cups.", you say.
+"It cannot be true", she claims, "but yes, it is. I can tell they are all real Thank you kind traveler."
 
 Suddenly, a vision of an angel appears above the ground.
 

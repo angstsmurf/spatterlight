@@ -51,8 +51,7 @@ You flip the ticket over and read the back:
  CHEAP AND FAST!
 
  Under the beautiful ad is something your friend scribbled in black ink:
-  Hey, Dude, the party was great. Too bad you got wasted. Listen, We took your
-  car out because mine ran outta gas. If ya need a ride call me!
+  Hey, Dude, the party was great. Too bad you got wasted. Listen, We took your car out because mine ran outta gas. If ya need a ride call me!
    -Johnny
 
 > open mailbox
@@ -109,19 +108,15 @@ It is dark. You can't see anything.
 
 > dial phone
 [ Inside Cab                                            Score: 68  Moves: 15 ]
-You pick up the phone and wait for a dial tone. You dial Johnny's number,
-straining to remember it. The phone rings.
+You pick up the phone and wait for a dial tone. You dial Johnny's number, straining to remember it. The phone rings.
   "Hello?" You hear come from the other end.
   "Hello, Johnny?"  You say.
-  "Hey, good buddy. How is everything, man? Dude, we had the best party and it
- continued on til 3AM!"
+  "Hey, good buddy. How is everything, man? Dude, we had the best party and it continued on til 3AM!"
   "Yea, in my car."
-  "Ummm..yea, about that car. Well ya see, umm, it kinda got a little bent."
-  "Bent?"
+  "Ummm..yea, about that car. Well ya see, umm, it kinda got a little bent." "Bent?"
   "Yea, but don't worry, it's in the shop."
   "Well, I need to get to the airport."
-  "Woah. Okey, listen. Old Johnny will do you a favor. I'll call ya up a cab.
- The guys and I are paying for your car."
+  "Woah. Okey, listen. Old Johnny will do you a favor. I'll call ya up a cab. The guys and I are paying for your car."
 
 Before you really have time to protest you find yourself sitting in a cab in the middle of your driveway.
 
@@ -209,22 +204,16 @@ You insert the ticket into the slot. Saying your final goodbyes, the ticket exit
 
 > pull lever
 [ Inside plane                                         Score: 122  Moves: 31 ]
-You pull the lever and a loud alarm is heard. For a split second you think you
-might have made a mistake until a Fran-Tastic Rep. walks up to you.
- "Ahh, I see you have been using our newest addition," She says, patting the
-machine.
+You pull the lever and a loud alarm is heard. For a split second you think you might have made a mistake until a Fran-Tastic Rep. walks up to you.
+ "Ahh, I see you have been using our newest addition," She says, patting the machine.
  "Yes, it works quite well," You say.
  "Yes, and it puts less strain on us."
 She looks at a small screen located on the back of the machine.
  "I see your going to France Via. a winner pass?"
- "That's right. I was chosen out of millions," You say, trying to sound a
-little excited, but not.
+ "That's right. I was chosen out of millions," You say, trying to sound a little excited, but not.
  "Well, let me show you on the plane."
- She brings you around a few corners that are near invisible from this area.
-After a small walk you find yourself boarding a small ramp and then entering
-the plane.
- "Have a nice trip," She says, turning and exiting the ramp before you have
-time to reply.
+ She brings you around a few corners that are near invisible from this area. After a small walk you find yourself boarding a small ramp and then entering the plane.
+ "Have a nice trip," She says, turning and exiting the ramp before you have time to reply.
 
 This is the inside of the plane. It looks much like any other plane. The walls are covered with an ugly brown covering of some sort that looks much like they plastered a rug to the walls of this plane. The actual plane, in itself, is really kind of big compared to the others you've been in. Three rows of seats, all covered in the same brown material, fill the inside of this plane. From this point, you can see the doors to the pit of the plane. Though, no one in in there. It would be nice to actually meet who will be flying this thing. Besides a few compartments, there is nothing elce too unusual about this plane.
 
@@ -247,7 +236,8 @@ This is the seating section for the passengers of the plane. Some people have al
 [ Seating                                              Score: 130  Moves: 34 ]
 You walk up to here and begin to speak.
  "I'll take a drink," You say.
- "How nice." Is her only reply. You hand her your wad of money and she takes off $15.00. She hands you a bottle of soda.
+ "How nice." Is her only reply.
+You hand her your wad of money and she takes off $15.00. She hands you a bottle of soda.
  "$15.00 for this?" You ask.
  "Yep, inflation does wonders."
  "Well, this had better be the best damn soda I have ever had."
@@ -288,30 +278,12 @@ Time passes...
 
 > fix robot
 [ Red Room                                             Score: 143  Moves: 41 ]
-Suddenly, the wall of the airplane just vanishes. You look around, seeing if
-anyone else notices this. Your first thought is that something plowed through
-the side of the plane but that is quickly forgotten when you notice there are
-no rough edges to the hole. It just looks as though a big black hole opened in
-the side of the plane. Before you have time to think about it any longer you
-are sucked in. You find yourself floating though total blackness. You can't
-really tell what direction or speed you are moving at. As far as you know your
-moving sideways at 400 miles an hour. You look back and see the hole, with the
-interior of the plane still visible, vanish into the distance. You look forward
-and see a new hole open. You are flooded with red light and you pass out.
+Suddenly, the wall of the airplane just vanishes. You look around, seeing if anyone else notices this. Your first thought is that something plowed through the side of the plane but that is quickly forgotten when you notice there are no rough edges to the hole. It just looks as though a big black hole opened in the side of the plane. Before you have time to think about it any longer you are sucked in. You find yourself floating though total blackness. You can't really tell what direction or speed you are moving at. As far as you know your moving sideways at 400 miles an hour. You look back and see the hole, with the interior of the plane still visible, vanish into the distance. You look forward and see a new hole open. You are flooded with red light and you pass out.
 Time passes...
-You walk up to the robot and open a small panel in the front of him. You notice
-two exposed wires. you strip the ends of the two wires and wrap them around
-each prong in the 9-volt battery. You then close the panel and step back.
-Nothing happens. You walk up to the robot again and find a small knob under his
-arm. You turn it as far as it will go and the robots eyes light up. He sort of
-wobbles around the room, as if he was getting used to walking. Then he lifts
-his head and speaks.
+You walk up to the robot and open a small panel in the front of him. You notice two exposed wires. you strip the ends of the two wires and wrap them around each prong in the 9-volt battery. You then close the panel and step back. Nothing happens. You walk up to the robot again and find a small knob under his arm. You turn it as far as it will go and the robots eyes light up. He sort of wobbles around the room, as if he was getting used to walking. Then he lifts his head and speaks.
  "You can't imagine how much that helps. What did you do anyway?"
  "I put a 9-volt into you," You say.
- "9-VOLTS?!?! Your lucky I don't overload. My whole system runs on only .00001
-volts. My god, with this power I should be up and running for a good," He seems
-to stop, as if thinking, then continues, "302.1 years 15 minutes and 2
-seconds."
+ "9-VOLTS?!?! Your lucky I don't overload. My whole system runs on only .00001 volts. My god, with this power I should be up and running for a good," He seems to stop, as if thinking, then continues, "302.1 years 15 minutes and 2 seconds."
  "Wow."
  "I am grateful and will follow you everywhere."
  Great, now you have a robot sidekick.
@@ -532,34 +504,26 @@ This cavern is filled with three beautiful lakes. One of these lakes look like i
 
 > drop fish
 [ Metan's Lair                                         Score: 214  Moves: 72 ]
-You drop the fish and he lands in a pile of the water. You watch him float there
-for a few seconds and then he springs to life.
+You drop the fish and he lands in a pile of the water. You watch him float there for a few seconds and then he springs to life.
  "Well, thank you for bringing me to the springs of like," The fish says.
  "Is that what these waters are called?"
  "Yes, and is there any way I can thank you for what you have done?"
- "Well, we are in search for a scientist who says to have a device named the
-Spatent Obstruction," Lexter says, answering for you.
+ "Well, we are in search for a scientist who says to have a device named the Spatent Obstruction," Lexter says, answering for you.
  "I have no knowledge of such a device."
  "Well, we do need a passage out of this room."
- The fish swims under the water and vanishes for a few minutes before coming
-back.
- "There is an underwater exit. But, I'm afraid the opening contains a dangerous
-beast."
+ The fish swims under the water and vanishes for a few minutes before coming back.
+ "There is an underwater exit. But, I'm afraid the opening contains a dangerous beast."
  You look at Lexter and notice he is actually showing a sign of fear.
  "Sir, we really have no choice. But, I can not go," Lexter says.
  "Lexter, what do you mean. We are a team."
  "Sir, you must realize I will rust if I enter that water."
  "Oh, I see."
- "Sir, I want you to go. If ever there is a way to get me out of here, please
-do so."
+ "Sir, I want you to go. If ever there is a way to get me out of here, please do so."
  "Lexter, you can't ask me to leave you. I won't do it."
- "Sir, I can shut myself down for an infinite number of years with no damage. I
-will be fine."
+ "Sir, I can shut myself down for an infinite number of years with no damage. I will be fine."
  "Are you sure?"
  "I am positive."
- You give your final goodbyes to Lexter before jumping into the water and
-swimming through an underwater cavern. You come out and thank the fish before
-he swims back.
+ You give your final goodbyes to Lexter before jumping into the water and swimming through an underwater cavern. You come out and thank the fish before he swims back.
 
 This room is made of  glass. with the glass positioned in a way so it reflects all the ligh entering the room you are able to see hundreds of reflections of youself. You now notice haw bad you really look. It's about time for a shave and maybe a nice hot meal. Besides that glass the rooms ceiling is not visible and the floor seems to be made of a black marble.
    There is a huge Metan here.
@@ -660,7 +624,9 @@ You pick up the business card.
 > read card
 [ Ship's Bathroom                                      Score: 219  Moves: 85 ]
 The Matapola Co.
-Leading in HoloDeck Entertainment. Call us at: Magawyrdy Only from location of preplaced business card does this calling apply.
+Leading in HoloDeck Entertainment.
+Call us at:
+Magawyrdy Only from location of preplaced business card does this calling apply.
 
 > magawyrdy
 [ HoloDeck Entertainment Co.                           Score: 219  Moves: 86 ]
@@ -672,10 +638,12 @@ This is the HoloDeck Entertainment Company. A robot sits in the center of the ro
 > talk droid
 [ HoloDeck Entertainment Co.                           Score: 219  Moves: 87 ]
 The robot finally begins to speak.
- "Well, so you are an interested customer are you. Well, well, well, have I got one hell of a deal for you, my fine human friend. How many times have you wanted to go play in a HoloDeck? How many times have you wanted to go out with theat cutie from accounting? How many times have you wanted to win the interstellar lotto? Well, now it's all possible with the new HoloDeck 8000. With this little beauty you can progran any living creature, and location, and any weather! That's right, the HoloDeck 8000 IS the HoloDeck for you. With it's added Brap17 chip the HoloDeck will understand 170,000 languages! What does this beauty cost you? Well, act now and you can get it for only 1 million! Plus, we will install it, withing 2 weeks, on your ship. Any make and any model ship will work!"
+ "Well, so you are an interested customer are you. Well, well, well, have I got one hell of a deal for you, my fine human friend. How many times have you wanted to go play in a HoloDeck? How many times have you wanted to go out with theat cutie from accounting? How many times have you wanted to win the interstellar lotto? Well, now it's all possible with the new HoloDeck 8000.
+With this little beauty you can progran any living creature, and location, and any weather! That's right, the HoloDeck 8000 IS the HoloDeck for you. With it's added Brap17 chip the HoloDeck will understand 170,000 languages! What does this beauty cost you? Well, act now and you can get it for only 1 million! Plus, we will install it, withing 2 weeks, on your ship. Any make and any model ship will work!"
 
  The robot stops, waiting for a reply.
- "I don't think i'm interested," You say. "Well, think about it. Here is a pen just for attending." He hands you a pen and you tuck it into your pocket.
+ "I don't think i'm interested," You say.
+ "Well, think about it. Here is a pen just for attending." He hands you a pen and you tuck it into your pocket.
 
 > magawyrdy
 [ Ship's Bathroom                                      Score: 219  Moves: 88 ]
@@ -689,15 +657,11 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
 
  "Ahhh, I see you've been looking around my ship. What do you think?"
  "It's very nice," You answer.
- "Thank you. I thought I would warn you that we are 1700 light years away from
-you destination. I believe you are heading toward the planet Eukaria in search
-of a certain Dr. Lexter?"
-  "That's correct. Can you tell me how long 1700 light years will take to
-travel?"
+ "Thank you. I thought I would warn you that we are 1700 light years away from you destination. I believe you are heading toward the planet Eukaria in search of a certain Dr. Lexter?"
+  "That's correct. Can you tell me how long 1700 light years will take to travel?"
   "Sure can. It's about 17,890 milliparsecs."
   "How about in earth minutes?"
-  "Oh. God, bringing up ancient history. Please hold...... Well, about 5 hours
-23 minutes."
+  "Oh. God, bringing up ancient history. Please hold...... Well, about 5 hours 23 minutes."
   "Thank you, MIC.
 
 This is the sleeping quarters. Small cots, about 10 of them, fill the room. In one corner of the room is a huge stack of clothes, blankets, and pillows. It's nothing special but it's a place to sleep.
@@ -758,7 +722,8 @@ Suddenly, out of a small grate in the room, a computerized voice is heard:
   "Well, I suggest a vist to the enemy computer. There`s a button located on the front. Push it and he'll help you a bit more?"
   "How about weapons? Can we shoot this ship?"
   "Sorry, no weapons are located on the ship. I'll keep you informed of any other findings."
-  You thank the computer before he shuts off. Your in some deep trouble now, Aber. Time passes...
+  You thank the computer before he shuts off. Your in some deep trouble now, Aber.
+Time passes...
 
 > z
 [z -> wait]
@@ -770,7 +735,8 @@ Time passes...
 You push the button and a display lights up reading:
 SHIP IS UNDER ATTACK!
 
-That really doesn't help you at all, but at least it's offical. After you start to leave the room a slip of paper drops out of the computer. You take it and the display changes on the computer:
+That really doesn't help you at all, but at least it's offical.
+After you start to leave the room a slip of paper drops out of the computer. You take it and the display changes on the computer:
 READ IT!
 
 > e
@@ -824,7 +790,8 @@ The computer begins to speak:
  "I am ready."
  "Sir, I'd just like to say it's been a good trip. I had a very good time."
  "Same here."
- You see yourself turn a light blue and them start to shine. Suddenly, light erupts from your insides and you feel yourself as light, traveling through space. You are transformed from light matter back to yourself and find you are on the planet. Time passes...
+ You see yourself turn a light blue and them start to shine. Suddenly, light erupts from your insides and you feel yourself as light, traveling through space. You are transformed from light matter back to yourself and find you are on the planet.
+Time passes...
 
 This is planet Eukaria. Somewhere on this planet is said to live Dr. Lexter, the creator of the robot and holder of the Spatent Obstruction. There are no real features to this part of the planet. That's probably a good reason why MIC beamed you down here. Things seem to get less interesting to the east, where no detail cen be seen at all.
 
@@ -852,8 +819,7 @@ The ground here is dirt, just like the stuff that comes from back home. But, no 
 
 > get keycard
 [ Burial Grounds                                      Score: 219  Moves: 115 ]
-You take the keycard and hear bells in the distance. Suddeny a ghost appears
-out of the sky.
+You take the keycard and hear bells in the distance. Suddeny a ghost appears out of the sky.
  "Nobody takes my property and lives!"
 
 The ghost seems to be getting angrier.
@@ -917,8 +883,7 @@ This Cavern seems to have been built. Unlike the other caverns, this one has no 
 
 > insert keycard
 [ Spatent Hall                                        Score: 219  Moves: 128 ]
-You insert the keycard into the door and you hear a click the door opens and
-you hear the doctor yell, as you walk through:
+You insert the keycard into the door and you hear a click the door opens and you hear the doctor yell, as you walk through:
  "GOOD LUCK!"
 
 CHAPTER 5: THE SPATENT OBSTRUCTION
@@ -944,7 +909,10 @@ PREVIEW OF SPATENT II- Abers 5 years.
 You wake up one mourning to find that your room is not there. You are surrounded by total darkness and in the center of all this darkness is the Spatent Device. But, something is different about it. On close examination you notice that it contains dozens of buttons instead of just one green one.
 
   Is this some sort of gift?
-Use the Spatent Device to travel to hundreds of alien worlds. Visit the worst bar this side of the universe. Rescue and reunite with Lexter The Robot. Travel on a ship and use it's computers to have various battels. Creatures have minds of thir own and travel and speak on their own:
+Use the Spatent Device to travel to hundreds of alien worlds.
+Visit the worst bar this side of the universe.
+Rescue and reunite with Lexter The Robot.
+Travel on a ship and use it's computers to have various battels. Creatures have minds of thir own and travel and speak on their own:
 
   Learn to teach a hostile alien to be friends.
   Gain a large party to assist you on your mission.
@@ -958,7 +926,8 @@ Thank you for playing The Spatent Obstruction.
 
 [Press any key...]
 
-Your score is 219 (out of 254 possible). You have visited 57 locations (out of 67 in the game)
+Your score is 219 (out of 254 possible).
+You have visited 57 locations (out of 67 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

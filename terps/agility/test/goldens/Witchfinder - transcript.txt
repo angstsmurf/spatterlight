@@ -28,7 +28,8 @@ Registered version
 
                              The Story so far...
 
-Your name is Bertrand, but most people call you Bertie. You were on your way home to the small village beyond the mountains when it began to rain, at first lightly, then more heavily. As lightning streaked the sky ahead you heard the first ominous rumbling of thunder, and looking around for shelter of some kind you noticed a mansion looming in the distance, at the end of a rough track branching off from the road you were travelling. You hurried along the track and passed through an imposing gateway. Now, with the rain still pelting down, you run along the gravelled driveway flanked with shrubs and bushes, towards the front porch of a surprisingly imposing residence.
+Your name is Bertrand, but most people call you Bertie. You were on your way home to the small village beyond the mountains when it began to rain, at first lightly, then more heavily. As lightning streaked the sky ahead you heard the first ominous rumbling of thunder, and looking around for shelter of some kind you noticed a mansion looming in the distance, at the end of a rough track branching off from the road you were travelling.
+  You hurried along the track and passed through an imposing gateway. Now, with the rain still pelting down, you run along the gravelled driveway flanked with shrubs and bushes, towards the front porch of a surprisingly imposing residence.
 
 [Press any key...]
 n
@@ -67,16 +68,8 @@ You are standing on the front porch of a modestly-sized mansion. There is a bras
 > push button
 
 [ Lounge Room                                             Score: 5  Moves: 8 ]
-  You reach out and push the button, intending to ask for shelter here
-  until the storm passes...............
-  A short while later you hear bolts sliding and the door being unlocked,
-  then a butler opens the door and welcomes you inside. Apparently
-  expecting someone, he shows you into a room just off the hallway.
-  "Welcome Sir, I am Charles the butler. We are all so relieved you have
-  arrived. King Claude has a task for you, and has been eagerly awaiting
-  your arrival. Remain here, and I will inform him of your whereabouts."
-  The butler has obviously mistaken your identity, but you have no chance
-  to explain anything as he quickly leaves the room.
+You reach out and push the button, intending to ask for shelter here until the storm passes...............
+  A short while later you hear bolts sliding and the door being unlocked, then a butler opens the door and welcomes you inside. Apparently expecting someone, he shows you into a room just off the hallway. "Welcome Sir, I am Charles the butler. We are all so relieved you have arrived. King Claude has a task for you, and has been eagerly awaiting your arrival. Remain here, and I will inform him of your whereabouts." The butler has obviously mistaken your identity, but you have no chance to explain anything as he quickly leaves the room.
 
 Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
 
@@ -95,7 +88,8 @@ The Queen takes the locket, and begins to cry as she sees the miniature picture 
 
 > tell king
 [ Lounge Room                                           Score: 15  Moves: 11 ]
-You talk to the King and discover that his daughter was recently kidnapped by an evil Witch. He assumes you have arrived to rescue her from the Witch's clutches, obviously mistaking you for someone else. You try telling him your reasons for seeking shelter at his mansion, but when he mentions that whoever returns the Princess safely will be well rewarded, your protests grind to a sudden halt, and you decide to set out immediately on a rescue attempt. The King looks a bit more hopeful, and after wishing you good luck, he leaves the room.
+You talk to the King and discover that his daughter was recently kidnapped by an evil Witch. He assumes you have arrived to rescue her from the Witch's clutches, obviously mistaking you for someone else. You try telling him your reasons for seeking shelter at his mansion, but when he mentions that whoever returns the Princess safely will be well rewarded, your protests grind to a sudden halt, and you decide to set out immediately on a rescue attempt.
+  The King looks a bit more hopeful, and after wishing you good luck, he leaves the room.
 
 > e
 [ North Hall                                            Score: 15  Moves: 12 ]
@@ -165,13 +159,8 @@ As you start to climb the stairs, Charles the Butler walks into the hall. "Sorry
 
 > tell butler
 [ South Hall                                            Score: 20  Moves: 27 ]
-  "Sir, has the King told you that some valuable possessions were stolen
-  during the last century? If you were able to find them, I'm sure a
-  substantial reward would be offered for their safe return............
-  and by the way, I don't think the King would approve of you removing the
-  family photo."
-  Sheepishly you hand the photo to the Butler, and he wanders off towards
-  the kitchen.
+"Sir, has the King told you that some valuable possessions were stolen during the last century? If you were able to find them, I'm sure a substantial reward would be offered for their safe return............ and by the way, I don't think the King would approve of you removing the family photo."
+  Sheepishly you hand the photo to the Butler, and he wanders off towards the kitchen.
 
 > w
 [ Dining Room                                           Score: 20  Moves: 28 ]
@@ -378,7 +367,8 @@ You are at the north end of the hall of the mansion. The front door leads outsid
 
 > pull lever
 [ Forgotten Cellar                                      Score: 20  Moves: 72 ]
-You pull the lever down, and a rectangular hole silently opens beneath your feet. You are caught by surprise, and plummet downwards, arms flailing the air in an effort to find something to grip. Luckily your fall is broken by something on the ground, but you keep on tumbling and rolling down an incline, losing any possessions you had in the process.
+You pull the lever down, and a rectangular hole silently opens beneath your feet. You are caught by surprise, and plummet downwards, arms flailing the air in an effort to find something to grip.
+  Luckily your fall is broken by something on the ground, but you keep on tumbling and rolling down an incline, losing any possessions you had in the process.
 
 It is dark. You can't see anything.
 
@@ -519,7 +509,8 @@ The Wombat rambles on about Princess Gertrude, reminiscing about the good old da
 
 > pat wombat
 
-You pat her back vigorously with your curved claws. She smiles and says... "If you answer my question correctly, I'll give you something interesting that I found near the fountain......."
+  You pat her back vigorously with your curved claws.
+  She smiles and says... "If you answer my question correctly, I'll give you something interesting that I found near the fountain......."
   "WHAT IS MY NAME?"
 
 wilhelmina
@@ -588,11 +579,7 @@ You put on the boots.
 
 > throw coins in fountain
 [ Sunny Rome                                           Score: 46  Moves: 108 ]
-  As the coins land in the water it begins to bubble, and a strange mist
-  rises from the surface. You are soon engulfed by it, all vision and
-  sight completely muffled. The mist suddenly vanishes as quickly as it
-  appeared, and as you look around you discover you are no longer in the
-  garden - you have been magically teleported somewhere else..........
+As the coins land in the water it begins to bubble, and a strange mist rises from the surface. You are soon engulfed by it, all vision and sight completely muffled. The mist suddenly vanishes as quickly as it appeared, and as you look around you discover you are no longer in the garden - you have been magically teleported somewhere else..........
 
 You are standing close to a fountain in a place that looks remarkably like a village square on the outskirts of Rome. A wide road meanders northeast towards seven hills in the distance, and a smaller cobbled road runs south. To the east is a cafe, but it must be a holiday or something, as everything looks locked up and deserted. The sun shines brilliantly from a clear blue sky, and pigeons wander about pecking at scraps of food.
 
@@ -1128,7 +1115,8 @@ The carpet hovers high in the air close to some fluffy white clouds, and to your
 
 > n
 [ On Carpet At North Pole                             Score: 129  Moves: 217 ]
-The carpet zooms off northwards, and after a few minutes you see snow-capped mountains glistening below you, blindingly white in the reflected sunlight. Gradually the carpet begins to descend, coming to rest near a small chalet surrounded by deep drifts of snow.
+The carpet zooms off northwards, and after a few minutes you see snow-capped mountains glistening below you, blindingly white in the reflected sunlight.
+  Gradually the carpet begins to descend, coming to rest near a small chalet surrounded by deep drifts of snow.
 
 You are sitting on a magic Persian carpet. There is snow all around and it is freezing cold here. There is a chalet a short distance away.
 
@@ -1225,7 +1213,8 @@ You pick up the devilblood sprig.
 
 > n
 [ On Carpet In Forest                                 Score: 143  Moves: 236 ]
-Unexpectedly the orb begins to glow with a soft golden radiance which spreads out and envelopes both you and the carpet. Without warning the carpet takes off at a tremendous speed, and you just manage to grab the edges as it zooms upwards. The carpet soars over hills and valleys, over cities large and small, past mountain ranges and through clouds, until finally it lands in a dark and gloomy place.
+Unexpectedly the orb begins to glow with a soft golden radiance which spreads out and envelopes both you and the carpet.
+  Without warning the carpet takes off at a tremendous speed, and you just manage to grab the edges as it zooms upwards. The carpet soars over hills and valleys, over cities large and small, past mountain ranges and through clouds, until finally it lands in a dark and gloomy place.
 
 You are sitting on a magic carpet deep in a gloomy forest. There is a path to the south, running between twisted and blackened trees. The path to the north disappears deeper into the forest.
 
@@ -1311,11 +1300,9 @@ You are in a cold pool close to the base of a cliff, where the water pours down 
 
 > get out
 [ By Waterfall                                        Score: 143  Moves: 251 ]
-  You clamber out of the rock pool, chilled to the bone. You sit by the
-  waterfall for a while, feeling the warmth of the sun.
+You clamber out of the rock pool, chilled to the bone. You sit by the waterfall for a while, feeling the warmth of the sun.
   Time passes...............
-  That's better! Feeling drier and warmer, you decide to continue with
-  your adventure.
+  That's better! Feeling drier and warmer, you decide to continue with your adventure.
 
 To the east the river tumbles over the edge of a cliff in a small but spectacular waterfall, and drops into a deep rock pool filled with cold champagne-coloured water. There is no obvious way past the waterfall, but huge moss-covered rocks to the northeast might provide a way out of the gorge.
    You see a huge diamond
@@ -1718,7 +1705,9 @@ Inside, you see the following:
 [ Spell Room                                          Score: 197  Moves: 314 ]
                     To Find and Destroy Ye Olde Witch:
                   ─────────────────────────────────────
-   1) This book must be in your possession. 2) You must be holding the Magic Orb called "Witchfinder". 3) You must be carrying a sprig of Devilblood herb. 4) Then utter the magic word "OWATTAGOOSIAM".
+   1) This book must be in your possession.
+   2) You must be holding the Magic Orb called "Witchfinder". 3) You must be carrying a sprig of Devilblood herb.
+   4) Then utter the magic word "OWATTAGOOSIAM".
 
 > read second page
 [ Spell Room                                          Score: 197  Moves: 315 ]
@@ -1891,10 +1880,7 @@ You say the magic word backwards and a section of hedge to the north begins to s
 [ Happy Ever After!                                   Score: 310  Moves: 347 ]
 You both run swiftly through the opening, and find yourselves back in the Royal gardens.
 
-  Gertrude spots the King and Queen wandering sadly around, and quickly
-  tells her story. After much hugging and kissing they walk over to where
-  you wait. The Queen is overjoyed to see her daughter again, and the King
-  smiles broadly..........
+Gertrude spots the King and Queen wandering sadly around, and quickly tells her story. After much hugging and kissing they walk over to where you wait. The Queen is overjoyed to see her daughter again, and the King smiles broadly..........
 
 Then he tells you that your reward is his best holiday cottage high in the hills, and Gertrude's hand in marriage.
 
@@ -1902,10 +1888,10 @@ Your adventure appears to have ended happily....now type SCORE <enter>.
 
 > score
 [ Happy Ending!                                       Score: 310  Moves: 347 ]
-Your score is 310 (out of 310 possible). You have visited 101 locations (out of 117 in the game)
+Your score is 310 (out of 310 possible).
+You have visited 101 locations (out of 117 in the game)
 
-  Your adventure has ended, but you might like to know what happens further
-  into the future..........
+Your adventure has ended, but you might like to know what happens further into the future..........
 
                                 Postscript
                   ┌────────────────────────────────────┐
@@ -1924,7 +1910,8 @@ Your score is 310 (out of 310 possible). You have visited 101 locations (out of 
 
 ***** You have won! *****
 
-Your score is 310 (out of 310 possible). You have visited 101 locations (out of 117 in the game)
+Your score is 310 (out of 310 possible).
+You have visited 101 locations (out of 117 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

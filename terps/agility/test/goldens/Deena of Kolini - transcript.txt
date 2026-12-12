@@ -26,11 +26,7 @@ Choose <A>GiliTy Information or <other> to start the game
 
 You are a Woman warrier of the tribe of Koloni. You fought in a terrible war with the evil Gendi who would conquor the free Earth and enslave it's peoples. Many tribes had banded together to fight this horrible invasion you you alone were captured. Most of the others were killed outright. The Castle in which you are imprisoned once was that of a handsom prince, but is now in the hands of the monster Gendi warriors and their letcherous band.
 
-    There is an opportunity to escape or die, here. You have stolen a small
-bit of metal from a serving tray and have been scraping at the morter
-around the stones that make your dungeon. Soon the horrible Gendi General
-will come for you. His evil plans do not include your immediate death. You
-must escape ... if you can ....
+There is an opportunity to escape or die, here. You have stolen a small bit of metal from a serving tray and have been scraping at the morter around the stones that make your dungeon. Soon the horrible Gendi General will come for you. His evil plans do not include your immediate death. You must escape ... if you can ....
                                   -oOo-
                                     *
 
@@ -447,8 +443,7 @@ You are in a cave. The river flows from North through an Iron Grill East.
 [ Freedom                                              Score: 241  Moves: 75 ]
 You blow the flute. A magical sound is heard and the grill opens. You step thru and the grill crashes down behind you.
 
-You have reached freedom. You dash across the field toward the forest
-and escape. You have won the game fairly ....
+You have reached freedom. You dash across the field toward the forest and escape. You have won the game fairly ....
          * * * * * * * * * * * * * * * * * * *
          *   C O N G R A T U L A T I O N S   *
          * * * * * * * * * * * * * * * * * * *
@@ -458,4 +453,5 @@ Please Enter 'Q' to End the game .......................
 [q -> quit]
 
 Are you sure you want to quit?  y
-Your score is 241 (out of 241 possible). You have visited 34 locations (out of 50 in the game)
+Your score is 241 (out of 241 possible).
+You have visited 34 locations (out of 50 in the game)

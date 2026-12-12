@@ -28,7 +28,8 @@ Despite the meal to come you are looking forward to returning home to your famil
 [Press any key...]
 
 [ Conservatory                                            Score: 0  Moves: 0 ]
-A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception. A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
+A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception.
+A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
 
 > w
 [ Car Park                                                Score: 0  Moves: 1 ]
@@ -73,7 +74,8 @@ You are parked to the North of this gravel covered Car Park in front of an old s
 
 > e
 [ Conservatory                                           Score: 25  Moves: 9 ]
-A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception. A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
+A sliding glass door from  the car park to the west leads gently into the verdant conservatory which doubles as the hotel reception.
+A charming desk, carved from the stump of an old gnarled oak, highlights the foyer entrance to the north. A shallow pond, fed from a gushing waterfall, reflects the many small lights strung between the ivy covered cast iron roof supports above.
 
 > n
 [ FOYER                                                 Score: 25  Moves: 10 ]
@@ -282,7 +284,8 @@ You can see from your map that the eastward path will take you towards the docks
 
 > e
 [ GINNEL                                               Score: 135  Moves: 49 ]
-This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
 
 > ne
 [ RUTTED ROAD                                          Score: 135  Moves: 50 ]
@@ -312,7 +315,8 @@ This well used track runs between a grain store to the South east and the Harbou
 [ GINNEL                                               Score: 145  Moves: 55 ]
 In a surprising fit of generosity you give the silver coins to the old tramp.  Grudgingly he shuffles off towards the alehouse leaving only his smell behind.  Expecting some thanks you follow him a short distance and watch him enter the pub. You are dissapointed.
 
-This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
 
 > w
 [ BOULTINGS YARD                                       Score: 145  Moves: 56 ]
@@ -346,7 +350,8 @@ You manage to push the Barrel into the alley. You manouvre it, but find that it 
 
     Once empty the barrel is easily upended.
 
-This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
    You can see a large beer barrel
 
 > u
@@ -370,7 +375,8 @@ You pick up the naval uniform.
 
 > d
 [ GINNEL                                               Score: 165  Moves: 63 ]
-This long and very narrow alleyway is replete with unsavoury odours. You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
+  This long and very narrow alleyway is replete with unsavoury odours.
+You are relieved that light is visible both to the West and the North East because it is too dark to see the ground. The high walls magnify the shrieks and laughter coming from an open window on the first floor of the ale house.
    You can see a large beer barrel
 
 > remove breeches
@@ -453,7 +459,8 @@ You are in a soft warm bed. Light streams in from the unshuttered windows and th
 
 > stand
 [ Master Bedroom                                       Score: 210  Moves: 76 ]
-This Austerely decorated room is brightly lit by the sun streaming in through opened shutters. It is dominated by a large four poster bed which shows signs of recent use. There is fresh ,feminine smell. Two well burned candles stand next to a bunch of flowers on a lace covered sidetable. The door to the south is slightly open. You can hear the gentle sound of a Lady singing.
+This Austerely decorated room is brightly lit by the sun streaming in through opened shutters. It is dominated by a large four poster bed which shows signs of recent use. There is fresh ,feminine smell. Two well burned candles stand next to a bunch of flowers on a lace covered sidetable.
+The door to the south is slightly open. You can hear the gentle sound of a Lady singing.
 
 > s
 [ White Space                                          Score: 250  Moves: 77 ]
@@ -481,7 +488,8 @@ You slowly walk away from your past, which is now no more than a faded memory.  
 
                      "THE LADY IN GREEN"
 
-Your score is 250 (out of 250 possible). You have visited 42 locations (out of 49 in the game)
+Your score is 250 (out of 250 possible).
+You have visited 42 locations (out of 49 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

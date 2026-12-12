@@ -57,7 +57,9 @@ This is the (in)famous Duffy's Donuts, home of the Deep Fried Maple Bar Munchie,
 
 > e
 [ W.C.                                                    Score: 0  Moves: 7 ]
-Duffy's washroom is even more reviled than the contents of the various filled puff pasteries to be found in the roating dais next to the till. One entire corner seems to have had inflicted upon it a sort of fungus that Duffy once attempted to kill with battery acid and a sharp stick.  It survived and has spent most of it's time seething.  The bowl is encrusted with a different colored fungus that has been there at least since the Roman occupation.  The safest thing to use is the sink, and even then it usually sprays a litre of water onto your crotch. It's a loo.  It really stinks in here. You can return to the Duffy's to the west.
+Duffy's washroom is even more reviled than the contents of the various filled puff pasteries to be found in the roating dais next to the till.
+One entire corner seems to have had inflicted upon it a sort of fungus that Duffy once attempted to kill with battery acid and a sharp stick.  It survived and has spent most of it's time seething.  The bowl is encrusted with a different colored fungus that has been there at least since the Roman occupation.  The safest thing to use is the sink, and even then it usually sprays a litre of water onto your crotch.
+It's a loo.  It really stinks in here. You can return to the Duffy's to the west.
    There is a toilet plunger hiding behind the bog.
    On the wall is inscribed, "For a beefy time, call 155899817.
 
@@ -79,7 +81,8 @@ A large stained yellow banner proclaims your location as to be outside North Ame
 
 > s
 [ Picadilly Circus                                       Score: 0  Moves: 12 ]
-Great neon signs loom above you as you try to press your way through the crowds of Picadilly Circus. As you walk past the Trocadero you notice an anomoly south of you, next to the Rock Circus: a coin-op telephone! This surely must be your destination. The tube station is back to the east, and a distinctly donut-y smell can be scented to the north.
+Great neon signs loom above you as you try to press your way through the crowds of Picadilly Circus. As you walk past the Trocadero you notice an anomoly south of you, next to the Rock Circus: a coin-op telephone! This surely must be your destination.
+The tube station is back to the east, and a distinctly donut-y smell can be scented to the north.
 
 > s
 [ TARDIS                                                 Score: 0  Moves: 13 ]

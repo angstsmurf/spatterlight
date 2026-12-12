@@ -69,7 +69,8 @@ Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, bu
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
      Floating in front of you, slowly turning, is the door's manual handle.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
@@ -78,7 +79,8 @@ In front of you is the open door to the control room. On either side of you the 
 [ Section D Link Corridor                                 Score: 5  Moves: 5 ]
 You are having great trouble breathing.  The air here is very thin. You take a deep breath and hold it.
 
-You catch hold of the HANDLE and slip it into an empty slot on your tool belt. You pick up the manual handle.
+You catch hold of the HANDLE and slip it into an empty slot on your tool belt.
+You pick up the manual handle.
 
 > left
 [ Section D Link Corridor                                 Score: 5  Moves: 6 ]
@@ -112,7 +114,8 @@ Inside, you see the following:
 
 > take gun
 [ Medical Bay                                             Score: 5  Moves: 9 ]
-You catch hold of the GUN and slip it into an empty slot on your tool belt. You pick up the automatic gun.
+You catch hold of the GUN and slip it into an empty slot on your tool belt.
+You pick up the automatic gun.
 
 > back
 [ Section D Link Corridor                                Score: 5  Moves: 10 ]
@@ -133,7 +136,8 @@ You jump back down the main link corridor towards the door to the deep sleep con
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
 
@@ -257,7 +261,8 @@ You pull yourself along the narrow corridor for over ten minuets.  All the time 
 
 In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
 
-Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    Above and below you a corridor stretches into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > down
 [ Engineering Maintenance Corr                           Score: 5  Moves: 29 ]
@@ -265,7 +270,8 @@ You float in a small room with a long bank of control panels along one wall and 
 
 All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
 
-Above you is the open door to engineering airlock 1. Below you is the corridor that leads back towards cargo hold 3.
+    Above you is the open door to engineering airlock 1.
+    Below you is the corridor that leads back towards cargo hold 3.
      On the opposite wall from the controls is a locker.
 
 > open locker
@@ -276,7 +282,8 @@ Inside, you see the following:
 
 > take spacesuit
 [ Engineering Maintenance Corr                           Score: 5  Moves: 31 ]
-You catch hold of the SPACESUIT and slip it into an empty slot on your tool belt. You pick up the green spacesuit.
+You catch hold of the SPACESUIT and slip it into an empty slot on your tool belt.
+You pick up the green spacesuit.
 
 > wear spacesuit
 [ Engineering Maintenance Corr                           Score: 5  Moves: 32 ]
@@ -286,7 +293,8 @@ You put on the spacesuit.
 [ Cargo Access Corridor 3                                Score: 5  Moves: 33 ]
 In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
 
-Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    Above and below you a corridor stretches into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > ahead
 [ Cargo Hold 3                                           Score: 5  Moves: 34 ]
@@ -356,7 +364,8 @@ You catch hold of the edge of the door and pull yourself back out into the cargo
 
 In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
 
-Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    Above and below you a corridor stretches into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > up
 [ Forward Link Corridor                                 Score: 15  Moves: 44 ]
@@ -393,7 +402,8 @@ You pull yourself along the narrow corridor for over ten minuets.  All the time 
 
 In front of you is the mutilated door into cargo hold number 4.  The bottom half of the door has been torn off its runners and bent nearly double upon itself.
 
-To your left and right a corridor curves away into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    To your left and right a corridor curves away into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > ahead
 [ Cargo Hold 4                                          Score: 45  Moves: 49 ]
@@ -446,7 +456,8 @@ Behind, above and below you are more narrow tunnels formed by the removal of pac
 [ Cargo Hold 4                                          Score: 75  Moves: 55 ]
 You grab hold of a crate and pull yourself along the narrow tunnel and out into a quite sizable chamber.  You begin to wonder what happened to all the crates that have been removed to make this warren.   Maybe you need help to remember what was supposed to be the cargo for this voyage.
 
-Most of the crates around you seem to be covered with orange mould. Below you is the tunnel that leads back towards the entrance. Above you is another.
+Most of the crates around you seem to be covered with orange mould. Below you is the tunnel that leads back towards the entrance.
+    Above you is another.
 
 > help
 [ Cargo Hold 4                                          Score: 95  Moves: 56 ]
@@ -477,7 +488,8 @@ You catch hold of the edge of the door and pull yourself back out into the cargo
 
 In front of you is the mutilated door into cargo hold number 4.  The bottom half of the door has been torn off its runners and bent nearly double upon itself.
 
-To your left and right a corridor curves away into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    To your left and right a corridor curves away into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > back
 [ Cargo Access Corridor                                 Score: 95  Moves: 60 ]
@@ -491,7 +503,8 @@ Catching hold of the edge of the side corridor you pull yourself through using t
 
 You pull yourself out of the narrow corridor into the bulge formed by the junction.  In front of you the corridor stretches into the darkness and seems to end in a door.  Behind you the corridor leads back to the section C link corridor.
 
-To your left is the access corridor to cargo hold number 2. And to your right is the access corridor to cargo hold number 1.
+    To your left is the access corridor to cargo hold number 2.
+    And to your right is the access corridor to cargo hold number 1.
 
 > ahead
 [ Cargo Access Corridor                                 Score: 95  Moves: 62 ]
@@ -526,7 +539,8 @@ All the lights in this section of corridor have been smashed.  As you pull yours
 [ Cargo Access Corridor                                Score: 120  Moves: 66 ]
 You pull yourself out of the narrow corridor into the bulge formed by the junction.  In front of you the corridor stretches into the darkness and seems to end in a door.  Behind you the corridor leads back to the section C link corridor.
 
-To your left is the access corridor to cargo hold number 2. And to your right is the access corridor to cargo hold number 1.
+    To your left is the access corridor to cargo hold number 2.
+    And to your right is the access corridor to cargo hold number 1.
 
 > right
 [ Cargo Entrance Corridor 1                            Score: 120  Moves: 67 ]
@@ -642,16 +656,10 @@ You look at the curled up body in the dim light and you realise that it is weari
 It's Baxter, your fellow crewmate.  You've finally found her.  But she dosen't look very well.
 
     You take her in your arms and hold her frail body close to yours.
-    She seems to be talking, but her voice is so low that you have to
-put your ear next to her mouth before you can hear what she is saying.
+    She seems to be talking, but her voice is so low that you have to put your ear next to her mouth before you can hear what she is saying.
     Her voice is broken and dry but you can just make out her words.
-     "Have to stop them ..... stop working .... program droids to fix it
-up ..... get out alone ...." Her words fade and come back as she mumbles
-to herself.
-    Then she seems to waken, as if from a light sleep.  She opens her eyes
-and notices you.  She trys to swallow, but her mouth is too dry.  Her breath
-is a hiss as she trys to speak, but no words come out.  She trys to swallow
-and talk again.  This time you can just make out these words.
+     "Have to stop them ..... stop working .... program droids to fix it up ..... get out alone ...." Her words fade and come back as she mumbles to herself.
+    Then she seems to waken, as if from a light sleep.  She opens her eyes and notices you.  She trys to swallow, but her mouth is too dry.  Her breath is a hiss as she trys to speak, but no words come out.  She trys to swallow and talk again.  This time you can just make out these words.
     "Is that .... John .... is that you Johnny?"
         ?
 
@@ -661,8 +669,7 @@ yes
 > talk to baxter
 As she floats in your arms you realise just how thin and frail she is. She mustn't have eaten very much for weeks.
 
-    She trys to swallow again and manages to say these words.
-    "Do you have .... got ... any water, Johnny?"
+She trys to swallow again and manages to say these words. "Do you have .... got ... any water, Johnny?"
         ?
 
 don't
@@ -682,7 +689,9 @@ It stops as suddenly as it began.  She floats in your arms for a while silent.  
 yes
 [ Cargo Hold 1                                         Score: 180  Moves: 84 ]
     She smiles as she floats in your arms.
-    "That's good,"  She whispers. The hiss of her breath slowly fades as she smiles up at you. You wait for her to say more.  Then you realise that she has died. Slowly you push yourself away from her body.
+    "That's good,"  She whispers.
+    The hiss of her breath slowly fades as she smiles up at you.
+    You wait for her to say more.  Then you realise that she has died. Slowly you push yourself away from her body.
 
 You are floating in a very small chamber.  The mould here is much thicker than you have seen it before, so it is slightly brighter, though still very dark.  The air here is very stale.
 
@@ -729,7 +738,8 @@ Ignoring the sound of escaping air is a dangerous thing to do on a spaceship, bu
 
 You struggle for breath as you grip a handhold in the wall of the main link corridor.  The air pressure here is dropping fast, you will not be able to breathe for long.
 
-In front of you is the open door to the control room. On either side of you the link corridor curves away into the darkness.
+    In front of you is the open door to the control room.
+    On either side of you the link corridor curves away into the darkness.
      Behind you is the closed door to the emergency equipment locker.
      Above you is an air vent with a smashed grill.
 
@@ -891,7 +901,8 @@ You pull yourself along the narrow corridor for over ten minuets.  All the time 
 
 In front of you is the open door to cargo hold number 3.  The door's control panel has been smashed beyond all chance of repair.
 
-Above and below you a corridor stretches into darkness. Behind you a corridor leads back to the main cargo access corridor.
+    Above and below you a corridor stretches into darkness.
+    Behind you a corridor leads back to the main cargo access corridor.
 
 > down
 [ Engineering Maintenance Corr                        Score: 190  Moves: 109 ]
@@ -899,7 +910,8 @@ You float in a small room with a long bank of control panels along one wall and 
 
 All the control panels are dead and on close inspection you see that in places the mould seems to have forced its way out from inside the panel, which indicates that they are beyond repair.
 
-Above you is the open door to engineering airlock 1. Below you is the corridor that leads back towards cargo hold 3.
+    Above you is the open door to engineering airlock 1.
+    Below you is the corridor that leads back towards cargo hold 3.
      On the opposite wall from the controls is a locker.
 
 > up
@@ -1047,7 +1059,8 @@ You have gotten this far so I have to assume that you did like it and ask you a 
 
 ***** You have won! *****
 
-Your score is 235 (out of 235 possible). You have visited 63 locations (out of 112 in the game)
+Your score is 235 (out of 235 possible).
+You have visited 63 locations (out of 112 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

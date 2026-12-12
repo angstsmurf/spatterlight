@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade
-/QUEST
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/st_crusade /QUEST
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 
@@ -270,7 +269,8 @@ Before you, spiralling downward, lies the great black maw of Blackwing's Pit.
 
 > n
 [ Front of Pit                                          Score: 50  Moves: 49 ]
-A portly gorilla emerges from the Pit's depths and bars your way. "Comin' to see the old boy, eh?" the gorilla chuckles, " Jolly good!  Er - there is the small matter of a tiny fee, of course. Purely for entry purposes, you understand..." He beams good-naturedly.
+A portly gorilla emerges from the Pit's depths and bars your way.
+"Comin' to see the old boy, eh?" the gorilla chuckles, " Jolly good!  Er - there is the small matter of a tiny fee, of course. Purely for entry purposes, you understand..." He beams good-naturedly.
 
 > give banana to gorilla
 Do you mean the green banana or the golden banana?
@@ -408,7 +408,8 @@ This is a tremendous cavern.  There is a stifling stench in the air.
 
 > wake bird
 [ Large Cavern                                         Score: 100  Moves: 78 ]
-With a deafening SKRAKIT, the bird spreads its wings and flies away. The eyes of the giant open wide.  Then, upon catching sight of you, they open wider.  Wildy and speechlessly gesticulating in horror, it bounds to its feet and scrambles bellowing out of the room.
+With a deafening SKRAKIT, the bird spreads its wings and flies away.
+The eyes of the giant open wide.  Then, upon catching sight of you, they open wider.  Wildy and speechlessly gesticulating in horror, it bounds to its feet and scrambles bellowing out of the room.
 
 Congratulations!  Your cleverness has been rewarded with some more points.
 
@@ -428,6 +429,7 @@ This is Blackwing's safe.  Buried among his various treasures is your precious f
 
 ***** You have won! *****
 
-Your score is 150 (out of 150 possible). You have visited 24 locations (out of 24 in the game)
+Your score is 150 (out of 150 possible).
+You have visited 24 locations (out of 24 in the game)
 
 Would you like to restart, restore, undo, or quit? quit

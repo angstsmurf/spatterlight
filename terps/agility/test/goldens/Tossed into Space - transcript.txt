@@ -22,33 +22,10 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 --------------------------------------------
 BACKGROUND TO TOSSED INTO SPACE ADVENTURE
 --------------------------------------------
-     Year:  2005.  You are Dr. Thackery Schmidt.  It's been eight years since
-you became trapped aboard the "Jumpin'" Jupiter 8 with the tiresome
-Rob-&-Son family.  After your early attempts to convince them to return to
-Earth turned rather nasty, you've been lying low ever since, playing the
-buffoon and waiting for your opportunity.  You thought you had it two years
-ago when you traded the ship's fuel supply to the circusmaster Farnum for a
-starchart.  Boy was Major Pest angry, but it was for his own good as well as
-yours.  Then what did that irritating lot do?  They took the charts and went
-to Alpha Centauri, their original destination, refusing to do a simple
-neighborly thing like drop you off at Earth on the way.
-     Since they were six years behind schedule, they expected to find an
-Earth colony already established, but the planet that had been discovered
-years before was still empty.  Apparently your sabotage of the Jupiter set
-the U.S. space program back farther than you had thought.  At least you were
-well paid for that job, by Alveoli 14 Penumbra, an agent from the nation of
-[CENSORED FOR YOUR PROTECTION].  Now all that beautiful money lies rotting in
-a Swiss account and you can't get back to spend it.
-     But now your opportunity has arrived.  After two years of colonization
-the Rob-&-Son family has established themselves firmly on Alpha Centauri.
-With aid from you they have built several shelters, and are living off the
-land quite comfortably.  Surely they wouldn't mind too much if you borrowed
-the ship, just to go back and inform Alphabet Control where they are, mind
-you.
-     The Rob-&-Sons are just setting off in the chariot to check the weather
-station, or dust the atomic pile, or some fool thing.  You have learned
-enough to pilot the ship, but you must fuel it up, find the course data to
-Earth and make the ship spaceworthy before they return.
+Year:  2005.  You are Dr. Thackery Schmidt.  It's been eight years since you became trapped aboard the "Jumpin'" Jupiter 8 with the tiresome Rob-&-Son family.  After your early attempts to convince them to return to Earth turned rather nasty, you've been lying low ever since, playing the buffoon and waiting for your opportunity.  You thought you had it two years ago when you traded the ship's fuel supply to the circusmaster Farnum for a starchart.  Boy was Major Pest angry, but it was for his own good as well as yours.  Then what did that irritating lot do?  They took the charts and went to Alpha Centauri, their original destination, refusing to do a simple neighborly thing like drop you off at Earth on the way.
+     Since they were six years behind schedule, they expected to find an Earth colony already established, but the planet that had been discovered years before was still empty.  Apparently your sabotage of the Jupiter set the U.S. space program back farther than you had thought.  At least you were well paid for that job, by Alveoli 14 Penumbra, an agent from the nation of [CENSORED FOR YOUR PROTECTION].  Now all that beautiful money lies rotting in a Swiss account and you can't get back to spend it.
+     But now your opportunity has arrived.  After two years of colonization the Rob-&-Son family has established themselves firmly on Alpha Centauri. With aid from you they have built several shelters, and are living off the land quite comfortably.  Surely they wouldn't mind too much if you borrowed the ship, just to go back and inform Alphabet Control where they are, mind you.
+     The Rob-&-Sons are just setting off in the chariot to check the weather station, or dust the atomic pile, or some fool thing.  You have learned enough to pilot the ship, but you must fuel it up, find the course data to Earth and make the ship spaceworthy before they return.
 
 PLAYTESTERS:  Dr. Anne Smith   Debi Flummer   Tony Steele
               Paul Pence       Cindy Yans     Mark Gillespie
@@ -63,12 +40,7 @@ Jody and the Robot have remained behind with you, and would undoubtedly wish to 
 [ Campsite                                                Score: 0  Moves: 0 ]
 
 CAMPSITE
-You are standing in front of the Jupiter 8 on a bleak and arid plain.  The
-wind blows gently and you can see mountain peaks in the distance.  To the
-southwest is the airlock to the Jupiter.  A button is on the hull next to the
-airlock.  Over the next hill is the hydroponic garden, and several buildings
-the Rob-&-Sons have constructed over the last two years, but you don't know if
-your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+You are standing in front of the Jupiter 8 on a bleak and arid plain.  The wind blows gently and you can see mountain peaks in the distance.  To the southwest is the airlock to the Jupiter.  A button is on the hull next to the airlock.  Over the next hill is the hydroponic garden, and several buildings the Rob-&-Sons have constructed over the last two years, but you don't know if your delicate back could stand the hike to get there.  Oh the pain.  The pain..
                      [You can walk:  SW (to enter the ship)]
    There is a Force-Field Projector here.
 
@@ -82,8 +54,7 @@ You turn on the Force Field.  You hear a slight humming and a crackle in the air
 [ Jupiter 8 Airlock                                       Score: 0  Moves: 2 ]
 
 JUPITER 8 AIRLOCK
-You are in the Jupiter 8's airlock.  You can go northeast to the campsite
-or southwest to enter the ship.
+You are in the Jupiter 8's airlock.  You can go northeast to the campsite or southwest to enter the ship.
                          [You can walk:  NE, SW]
    There is an airlock-control button here.
 
@@ -91,15 +62,7 @@ or southwest to enter the ship.
 [ Main Control Room                                       Score: 0  Moves: 3 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -110,7 +73,8 @@ figured what it's for.
 [ Main Control Room                                       Score: 0  Moves: 4 ]
      The Robot frets about the possibility of his batteries failing.
 
-You pull the Robot's power pack.  Its lights go out, and it slumps forward, deactivated. You pick up the power pack.
+You pull the Robot's power pack.  Its lights go out, and it slumps forward, deactivated.
+You pick up the power pack.
 
 > x scope
 [x -> examine]
@@ -119,22 +83,15 @@ Peering through the scope you scour the countryside.  Finally, you spot the dutr
 
 > use scope
 [ Main Control Room                                       Score: 0  Moves: 6 ]
-Peering through the scope, you see a cloud of dust on the horizon at extreme range.  Increasing the magnification to the limit, you can make out the outline of the chariot, heading in this direction.  The Rob-&-Sons are on their way back.  You'd better hurry! You see nothing unexpected.
+Peering through the scope, you see a cloud of dust on the horizon at extreme range.  Increasing the magnification to the limit, you can make out the outline of the chariot, heading in this direction.  The Rob-&-Sons are on their way back.  You'd better hurry!
+You see nothing unexpected.
 
 > turn knob
 [ Main Control Room                                       Score: 0  Moves: 7 ]
      The elevator arrives.  You can go South to board it.
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -152,10 +109,7 @@ FOOD:       4 Year Supply for one person
 [ Space Pod                                               Score: 0  Moves: 9 ]
 
 SPACE POD
-     This is the Space Pot, a cramped, closet-size, toilet-like landing
-vehicle constructed by the Rob-&-Sons to scout out a planets surface without
-having to land the Jupiter.  They could always use the personal pair-o-jets
-to do the same job, but for some reason they don't trust those anymore.
+     This is the Space Pot, a cramped, closet-size, toilet-like landing vehicle constructed by the Rob-&-Sons to scout out a planets surface without having to land the Jupiter.  They could always use the personal pair-o-jets to do the same job, but for some reason they don't trust those anymore.
                            [You can walk:  SE]
    There is a laser pistol here.
    There is a launch switch here.
@@ -168,15 +122,7 @@ You pick up the pistol laser.
 [ Main Control Room                                      Score: 0  Moves: 11 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -187,17 +133,14 @@ figured what it's for.
 [ Lower Deck                                             Score: 0  Moves: 12 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > s
 [ Elevator Shaft                                         Score: 0  Moves: 13 ]
 
 ELEVATOR SHAFT
-This is the area where the Jupiter 8's elevator connects with the lower level.
-Since the elevator is currently on the upper level, this area is empty.
+This is the area where the Jupiter 8's elevator connects with the lower level. Since the elevator is currently on the upper level, this area is empty.
                              [You can walk:  N]
    The key to your trunk is here!
 
@@ -209,17 +152,14 @@ You pick up the trunk key.
 [ Lower Deck                                             Score: 0  Moves: 15 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > se
 [ Galley                                                 Score: 0  Moves: 16 ]
 
 GALLEY
-This is the Jupiters mess, where that darling Mrs. Rob-&-Son creates her
-culinary masterpieces (Chicken Kiev pills are her specialty).
+This is the Jupiters mess, where that darling Mrs. Rob-&-Son creates her culinary masterpieces (Chicken Kiev pills are her specialty).
                             [You can walk:  NW]
    There is a pile of shredded lettuce here.
    Jody Rob-&-Son is bending over the counter slicing and dicing some carrots.
@@ -242,18 +182,14 @@ She hands you an apple.  "Here, if you're so hungry eat this, and try to stay ou
 [ Lower Deck                                             Score: 0  Moves: 19 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > ne
 [ Major (Ugg) Pest's Cabin                               Score: 0  Moves: 20 ]
 
 MAJOR (UGG) WEST'S CABIN
-This is the domicile of your erstwhile pilot, Major Donald Pest, a military
-moron who has never appreciated the value of having a man of your bearing on
-the ship.
+This is the domicile of your erstwhile pilot, Major Donald Pest, a military moron who has never appreciated the value of having a man of your bearing on the ship.
                             [You can walk:  SW]
    An empty Dutronium Canister is here.
 
@@ -265,18 +201,14 @@ You pick up the fuel bottle.
 [ Lower Deck                                             Score: 0  Moves: 22 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > nw
 [ Pill Rob-&-Son's Cabin                                 Score: 0  Moves: 23 ]
 
 PILL ROB-&-SON'S CABIN
-This is young Pilliam's cabin.  A fine lad whom you've gotten out of many a
-scrape.  The room is strewn with junk that he has collected from the many
-planets you've visited.
+This is young Pilliam's cabin.  A fine lad whom you've gotten out of many a scrape.  The room is strewn with junk that he has collected from the many planets you've visited.
                              [You can walk:  SE]
    There is a rock specimen here.
 
@@ -288,17 +220,14 @@ You pick up the glittering rock.
 [ Lower Deck                                             Score: 0  Moves: 25 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > w
 [ Your Cabin                                             Score: 0  Moves: 26 ]
 
 YOUR CABIN
-You are in your cabin.  The Jupiters living quarters are rather cramped, with
-only a bed along one wall and a writing desk on the other.
+You are in your cabin.  The Jupiters living quarters are rather cramped, with only a bed along one wall and a writing desk on the other.
                              [You can walk:  E]
    Your trunk is here.
 
@@ -332,19 +261,14 @@ You put on the spacesuit.
 [ Lower Deck                                             Score: 0  Moves: 32 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > d
 [ Secondary Exit                                         Score: 0  Moves: 33 ]
 
 SECONDARY EXIT
-     This is the alternate exit from the ship, through which passengers
-debark when the landing gear is extended.  Since the landing gear is not
-currently extended, this room is a dead end.  It doubles as a storage area for
-the heavier equipment, and the chariot is stored here when disassembled.
+     This is the alternate exit from the ship, through which passengers debark when the landing gear is extended.  Since the landing gear is not currently extended, this room is a dead end.  It doubles as a storage area for the heavier equipment, and the chariot is stored here when disassembled.
                             [You can walk:  U]
    There is a neato jetpack here.
 
@@ -360,24 +284,14 @@ You put on the jetpack.
 [ Lower Deck                                             Score: 0  Moves: 36 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > u
 [ Main Control Room                                      Score: 0  Moves: 37 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -388,8 +302,7 @@ figured what it's for.
 [ Jupiter 8 Airlock                                      Score: 0  Moves: 38 ]
 
 JUPITER 8 AIRLOCK
-You are in the Jupiter 8's airlock.  You can go northeast to the campsite
-or southwest to enter the ship.
+You are in the Jupiter 8's airlock.  You can go northeast to the campsite or southwest to enter the ship.
                          [You can walk:  NE, SW]
    There is an airlock-control button here.
 
@@ -397,12 +310,7 @@ or southwest to enter the ship.
 [ Campsite                                               Score: 0  Moves: 39 ]
 
 CAMPSITE
-You are standing in front of the Jupiter 8 on a bleak and arid plain.  The
-wind blows gently and you can see mountain peaks in the distance.  To the
-southwest is the airlock to the Jupiter.  A button is on the hull next to the
-airlock.  Over the next hill is the hydroponic garden, and several buildings
-the Rob-&-Sons have constructed over the last two years, but you don't know if
-your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+You are standing in front of the Jupiter 8 on a bleak and arid plain.  The wind blows gently and you can see mountain peaks in the distance.  To the southwest is the airlock to the Jupiter.  A button is on the hull next to the airlock.  Over the next hill is the hydroponic garden, and several buildings the Rob-&-Sons have constructed over the last two years, but you don't know if your delicate back could stand the hike to get there.  Oh the pain.  The pain..
                      [You can walk:  SW (to enter the ship)]
    There is a Force-Field Projector here.
 
@@ -415,9 +323,7 @@ your delicate back could stand the hike to get there.  Oh the pain.  The pain..
 With a WHOOOOOSH, the jetpack flares to life.  You shoot up in the air! You haven't flown one of these in a long time, but of course it's a part of every officer's basic training.  You steer for the drillsite you spotted through the scope.  Once overhead, you reduce thrust and land.
 
 DRILLSITE
-You are on a hilltop where the Rob-&-Son's have established a drilling site
-for dutronium fuel which will power the ship.  You can see the Jupiter 8 far
-away in the distance.  The hill looks far too steep for you to climb down.
+You are on a hilltop where the Rob-&-Son's have established a drilling site for dutronium fuel which will power the ship.  You can see the Jupiter 8 far away in the distance.  The hill looks far too steep for you to climb down.
                            [No Obvious Directions]
    There is a pool of dutronium here.
    There is a dutronium drilling rig set up here.
@@ -426,9 +332,7 @@ away in the distance.  The hill looks far too steep for you to climb down.
 [ Drillsite                                              Score: 0  Moves: 42 ]
 
 DRILLSITE
-You are on a hilltop where the Rob-&-Son's have established a drilling site
-for dutronium fuel which will power the ship.  You can see the Jupiter 8 far
-away in the distance.  The hill looks far too steep for you to climb down.
+You are on a hilltop where the Rob-&-Son's have established a drilling site for dutronium fuel which will power the ship.  You can see the Jupiter 8 far away in the distance.  The hill looks far too steep for you to climb down.
                            [No Obvious Directions]
    There is a pool of dutronium here.
    There is a dutronium drilling rig set up here.
@@ -450,12 +354,7 @@ You pick up the bottle full of bottle.
 You activate the jetpack again.  As you rise into the air, you quickly spot the Jupiter 8 in the distance.  After a pleasant flight, you touch down in front of the ship.
 
 CAMPSITE
-You are standing in front of the Jupiter 8 on a bleak and arid plain.  The
-wind blows gently and you can see mountain peaks in the distance.  To the
-southwest is the airlock to the Jupiter.  A button is on the hull next to the
-airlock.  Over the next hill is the hydroponic garden, and several buildings
-the Rob-&-Sons have constructed over the last two years, but you don't know if
-your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+You are standing in front of the Jupiter 8 on a bleak and arid plain.  The wind blows gently and you can see mountain peaks in the distance.  To the southwest is the airlock to the Jupiter.  A button is on the hull next to the airlock.  Over the next hill is the hydroponic garden, and several buildings the Rob-&-Sons have constructed over the last two years, but you don't know if your delicate back could stand the hike to get there.  Oh the pain.  The pain..
                      [You can walk:  SW (to enter the ship)]
    There is a Force-Field Projector here.
 
@@ -467,8 +366,7 @@ You turn on the Force Field.  You hear a slight humming and a crackle in the air
 [ Jupiter 8 Airlock                                      Score: 0  Moves: 48 ]
 
 JUPITER 8 AIRLOCK
-You are in the Jupiter 8's airlock.  You can go northeast to the campsite
-or southwest to enter the ship.
+You are in the Jupiter 8's airlock.  You can go northeast to the campsite or southwest to enter the ship.
                          [You can walk:  NE, SW]
    There is an airlock-control button here.
 
@@ -476,15 +374,7 @@ or southwest to enter the ship.
 [ Main Control Room                                      Score: 0  Moves: 49 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -495,9 +385,7 @@ figured what it's for.
 [ Lower Deck                                             Score: 0  Moves: 50 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > sw
@@ -513,12 +401,7 @@ STORAGE AREA
 [ Power Core                                             Score: 0  Moves: 52 ]
 
 POWER CORE
-This is the ship's engine room.  The machinery here is rather sophisticated,
-and the automatic maintenance devices preclude the necessity of anyone ever
-having to come down here, save to refuel the ship.  Several computer units
-line the walls, which you don't dare mess with.  In the center of the room is
-a large hole, the Power Core itself (which resembles a hot tub more than
-anything else), where new dutronium fuel is placed.
+This is the ship's engine room.  The machinery here is rather sophisticated, and the automatic maintenance devices preclude the necessity of anyone ever having to come down here, save to refuel the ship.  Several computer units line the walls, which you don't dare mess with.  In the center of the room is a large hole, the Power Core itself (which resembles a hot tub more than anything else), where new dutronium fuel is placed.
                              [You can walk:  U]
    The ships Navigation Chart Book is here!
 
@@ -554,24 +437,14 @@ STORAGE AREA
 [ Lower Deck                                             Score: 0  Moves: 57 ]
 
 LOWER DECK
-You are on the lower deck of the Jupiter 8.  Living quarters lie to the west,
-northwest, north, northeast and east.  A door marked Radioactive lies to
-the southwest.  The Galley lies to the southeast, and a passage leads down.
+You are on the lower deck of the Jupiter 8.  Living quarters lie to the west, northwest, north, northeast and east.  A door marked Radioactive lies to the southwest.  The Galley lies to the southeast, and a passage leads down.
                  [You can walk:  N, S, E, W, NW, NE, SW, SE, U, D]
 
 > u
 [ Main Control Room                                      Score: 0  Moves: 58 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -586,8 +459,7 @@ You enter the course from the logbook into the astrogator.  The course for Earth
 [ Jupiter 8 Airlock                                      Score: 0  Moves: 60 ]
 
 JUPITER 8 AIRLOCK
-You are in the Jupiter 8's airlock.  You can go northeast to the campsite
-or southwest to enter the ship.
+You are in the Jupiter 8's airlock.  You can go northeast to the campsite or southwest to enter the ship.
                          [You can walk:  NE, SW]
    There is an airlock-control button here.
 
@@ -595,12 +467,7 @@ or southwest to enter the ship.
 [ Campsite                                               Score: 0  Moves: 61 ]
 
 CAMPSITE
-You are standing in front of the Jupiter 8 on a bleak and arid plain.  The
-wind blows gently and you can see mountain peaks in the distance.  To the
-southwest is the airlock to the Jupiter.  A button is on the hull next to the
-airlock.  Over the next hill is the hydroponic garden, and several buildings
-the Rob-&-Sons have constructed over the last two years, but you don't know if
-your delicate back could stand the hike to get there.  Oh the pain.  The pain..
+You are standing in front of the Jupiter 8 on a bleak and arid plain.  The wind blows gently and you can see mountain peaks in the distance.  To the southwest is the airlock to the Jupiter.  A button is on the hull next to the airlock.  Over the next hill is the hydroponic garden, and several buildings the Rob-&-Sons have constructed over the last two years, but you don't know if your delicate back could stand the hike to get there.  Oh the pain.  The pain..
                      [You can walk:  SW (to enter the ship)]
    There is a Force-Field Projector here.
 
@@ -612,8 +479,7 @@ your delicate back could stand the hike to get there.  Oh the pain.  The pain..
 [ Jupiter 8 Airlock                                      Score: 0  Moves: 63 ]
 
 JUPITER 8 AIRLOCK
-You are in the Jupiter 8's airlock.  You can go northeast to the campsite
-or southwest to enter the ship.
+You are in the Jupiter 8's airlock.  You can go northeast to the campsite or southwest to enter the ship.
                          [You can walk:  NE, SW]
    There is an airlock-control button here.
 
@@ -621,15 +487,7 @@ or southwest to enter the ship.
 [ Main Control Room                                      Score: 0  Moves: 64 ]
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -641,15 +499,7 @@ figured what it's for.
 The outer airlock door slides shut.
 
 MAIN CONTROL ROOM
-     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands
-in the middle of the room.  A giant viewport covers most of the north wall.
-Below the viewport is a status panel that lists the ships condition.  The
-ships astrogator stands in the middle of the room.  Six cryogenic freezing
-tubes line the west wall.  A lift to the lower level lies to the south, and a
-ladder leads downwards for people who insist on doing it the hard way.  The
-east wall contains various devices; a 2-way radio, an electronic surveillance
-scope, and a box with a globular head that moves around.  Nobody's ever
-figured what it's for.
+     This is the "bridge" of the Jupiter 8.  A large domed astrogator stands in the middle of the room.  A giant viewport covers most of the north wall. Below the viewport is a status panel that lists the ships condition.  The ships astrogator stands in the middle of the room.  Six cryogenic freezing tubes line the west wall.  A lift to the lower level lies to the south, and a ladder leads downwards for people who insist on doing it the hard way.  The east wall contains various devices; a 2-way radio, an electronic surveillance scope, and a box with a globular head that moves around.  Nobody's ever figured what it's for.
                    [You can walk:  NE, NW, S, D, ENTER]
    There is an Elevator Knob here.
    There is an airlock button here.
@@ -668,10 +518,7 @@ Never fear.  Schmidt is here!  You sit down, strap yourself in, and apprehensive
 [ Freezing Tube                                          Score: 0  Moves: 68 ]
 
 FREEZING TUBE
-     You pick a cryogenic tube at random and enter it, since they're all the
-same.  This is a small, transparent, cylindrical glass case.  When activated,
-it will put you into a state of suspended animation until the ship enters a
-new solar system, or until it is opened from the outside.
+     You pick a cryogenic tube at random and enter it, since they're all the same.  This is a small, transparent, cylindrical glass case.  When activated, it will put you into a state of suspended animation until the ship enters a new solar system, or until it is opened from the outside.
                             [You can walk:  EXIT]
    There is a freeze activation button here.
 

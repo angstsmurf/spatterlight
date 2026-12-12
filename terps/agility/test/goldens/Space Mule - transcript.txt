@@ -20,7 +20,8 @@ Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 You are the fourth child of a family of mid-level administrators.
 
-Unfortunately, the society into which you were born maintains the archaic custom of leaving just about everything to the first-born. You have had the not uncommon experience of watching two older siblings take their meager inheritance and quickly squander it, leaving them to scrabble out a woeful existence.
+Unfortunately, the society into which you were born maintains the archaic custom of leaving just about everything to the first-born.
+You have had the not uncommon experience of watching two older siblings take their meager inheritance and quickly squander it, leaving them to scrabble out a woeful existence.
 
 So, with nothing to look forward to on this world, you set your sights on other worlds and take a job as a loader on a freighter.  Many years of hard labor on the intra-world freighters allows you to save enough to buy your own ship.  It used to be a bio-freighter, carrying exotic foodstuffs between planets, then it was used as a repair scow.
 
@@ -41,10 +42,8 @@ B. You were en-route to your latest dig. An asteroid belt around an obscure
           planetary system.
 C. The MULE was in Skip-Space when you went to bed and should not have
           emerged for another 12 hours.
-D. As far as anyone knew, there was nothing that could harm a ship
-          while it was in Skip-Space.
-E. If you do not turn that damn klaxon off immediately, your head is going to
-          split into little pieces.
+D. As far as anyone knew, there was nothing that could harm a ship while it was in Skip-Space.
+E. If you do not turn that damn klaxon off immediately, your head is going to split into little pieces.
 
 [Press any key...]
 
@@ -57,20 +56,25 @@ This is your sleeping quarters, there is a bunk which folds down from the wall a
 
 > s
 [ Center Shaft Level 1                                    Score: 0  Moves: 1 ]
-The ship is filled with the sound of alarm klaxons. You have a splitting headache. Your arm hurts
+The ship is filled with the sound of alarm klaxons. You have a splitting headache.
+Your arm hurts
 
 The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads downward.
 
 > s
 [ Control Room                                            Score: 0  Moves: 2 ]
-The ship is filled with the sound of alarm klaxons. You have a splitting headache. Your arm hurts
+The ship is filled with the sound of alarm klaxons. You have a splitting headache.
+Your arm hurts
 
-Here is the main control room for the MULE. This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
+Here is the main control room for the MULE.
+This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
    Facing the chair is the Main Control console.
 
 > turn on console
 [ Control Room                                            Score: 5  Moves: 3 ]
-The ship is filled with the sound of alarm klaxons. You have a splitting headache. Your arm hurts Finally the alarms are quieted. The console is now on.
+The ship is filled with the sound of alarm klaxons. You have a splitting headache.
+Your arm hurts Finally the alarms are quieted.
+The console is now on.
 
 > read console
 [ Control Room                                            Score: 5  Moves: 4 ]
@@ -156,7 +160,8 @@ The center shaft allows access through the length of the ship. From here you may
 You have a splitting headache.
 Your arm hurts
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > w
 [ Maintenance Supplies                                   Score: 5  Moves: 12 ]
@@ -202,7 +207,8 @@ You pick up the packet patches.
 You have a splitting headache.
 Your arm hurts
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > u
 [ Center Shaft Level 1                                   Score: 5  Moves: 18 ]
@@ -224,11 +230,14 @@ This is your sleeping quarters, there is a bunk which folds down from the wall a
 
 > get pillow
 [ Quarters                                               Score: 5  Moves: 20 ]
-You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache. Your arm hurts Behind the pillow you see a small ration bar. You pick up the stuffed pillow.
+You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache.
+Your arm hurts Behind the pillow you see a small ration bar.
+You pick up the stuffed pillow.
 
 > get ration bar
 [ Quarters                                               Score: 5  Moves: 21 ]
-You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache. Your arm hurts You pick up the ration bar.
+You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache.
+Your arm hurts You pick up the ration bar.
 
 > drop pillow
 [ Quarters                                               Score: 5  Moves: 22 ]
@@ -344,12 +353,15 @@ You pick up the oval cylinder.
 
 > open vial
 [ Medical Center                                        Score: 30  Moves: 40 ]
-You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache. You have opened the vial. Inside, you see the following:
+You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache.
+You have opened the vial.
+Inside, you see the following:
    A small white pill with a large 'M' on it.
 
 > get pill
 [ Medical Center                                        Score: 30  Moves: 41 ]
-You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache. You pick up the white pill.
+You feel discomfort in your ears, You yawn and it goes away. You have a splitting headache.
+You pick up the white pill.
 
 > eat pill
 [ Medical Center                                        Score: 40  Moves: 42 ]
@@ -374,7 +386,8 @@ The center shaft allows access through the length of the ship. From here you may
 
 > d
 [ Center Shaft Level 2                                  Score: 40  Moves: 46 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > w
 [ Maintenance Supplies                                  Score: 40  Moves: 47 ]
@@ -386,7 +399,8 @@ The Maintenance supplies area dedicated to holding all the little parts and tool
 
 > get third drawer
 [ Maintenance Supplies                                  Score: 40  Moves: 48 ]
-Recessed into the wall is the door of your Safe.  There is an oval opening in the middle of the door. Pulling out the drawer releases a cloud of dust that quickly fills the room. You pick up the third drawer.
+Recessed into the wall is the door of your Safe.  There is an oval opening in the middle of the door.
+Pulling out the drawer releases a cloud of dust that quickly fills the room. You pick up the third drawer.
 
 > unlock safe with cylinder
 [ Maintenance Supplies                                  Score: 40  Moves: 49 ]
@@ -426,7 +440,8 @@ You drop the bag.
 
 > e
 [ Center Shaft Level 2                                  Score: 65  Moves: 57 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > e
@@ -443,7 +458,8 @@ One of the large holds used for storing the results of your mining efforts. The 
 
 > affix patch
 [ Hold                                                  Score: 75  Moves: 60 ]
-You feel discomfort in your ears, You yawn and it goes away. You distinctly hear a high pitched whistling. The patch fits over the hole and effectively plugs it.
+You feel discomfort in your ears, You yawn and it goes away. You distinctly hear a high pitched whistling.
+The patch fits over the hole and effectively plugs it.
 
 > push boxes
 [ Hold                                                  Score: 75  Moves: 61 ]
@@ -475,84 +491,102 @@ The external access area is where you prepare to exit the MULE. Corridors lead t
 
 > w
 [ Center Shaft Level 2                                  Score: 85  Moves: 67 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > d
 [ Center Shaft Level 3                                  Score: 85  Moves: 68 ]
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
    A cloud of dust motes joyfully dances around your head.
 
 > s
 [ Storage Cells                                         Score: 85  Moves: 69 ]
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the east wall.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the east wall.
 
 Unfortunately these accumulators are obviously reacting to a massive overload. If they ever discharge enough to allow you to approach them, you would still need equipment only available at a space dock to make repairs.
 
-There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up. You may follow the cables or return north to the central shaft.
+There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up.
+You may follow the cables or return north to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
    A cloud of dust motes joyfully dances around your head.
 
 > affix patch
 [ Storage Cells                                         Score: 95  Moves: 70 ]
-You distinctly hear a high pitched whistling. The patch fits over the hole and effectively plugs it.
+You distinctly hear a high pitched whistling.
+The patch fits over the hole and effectively plugs it.
 
 > n
 [ Center Shaft Level 3                                  Score: 95  Moves: 71 ]
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
    A cloud of dust motes joyfully dances around your head.
 
 > n
 [ Storage Cells                                         Score: 95  Moves: 72 ]
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
    A cloud of dust motes joyfully dances around your head.
 
 > w
 [ NSE North Area                                        Score: 95  Moves: 73 ]
-This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space. Huge cables lead out of the room through the east wall. You may follow them or exit to the south.
+This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space.
+Huge cables lead out of the room through the east wall.
+You may follow them or exit to the south.
    A cloud of dust motes joyfully dances around your head.
 
 > s
 [ Normal Space Engine Room                              Score: 95  Moves: 74 ]
-This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space. This room continues to the north and south.
+This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space.
+This room continues to the north and south.
    A small metal plaque is affixed to the wall.
    A cloud of dust motes joyfully dances around your head.
 
 > s
 [ NSE South Area                                        Score: 95  Moves: 75 ]
-This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space. This large room continues to the north.
+This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space.
+This large room continues to the north.
    A cloud of dust motes joyfully dances around your head.
 
 > affix patch
 [ NSE South Area                                       Score: 105  Moves: 76 ]
-You distinctly hear a high pitched whistling. The patch fits over the hole and effectively plugs it.
+You distinctly hear a high pitched whistling.
+The patch fits over the hole and effectively plugs it.
 
 > n
 [ Normal Space Engine Room                             Score: 130  Moves: 77 ]
-This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space. This room continues to the north and south.
+This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space.
+This room continues to the north and south.
    A small metal plaque is affixed to the wall.
    A cloud of dust motes joyfully dances around your head.
 
 > n
 [ NSE North Area                                       Score: 130  Moves: 78 ]
-This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space. Huge cables lead out of the room through the east wall. You may follow them or exit to the south.
+This is a large open area filled with the massive engines necessary to move the MULE through normal space.  Power flows from the accumulator cells and is converted into an energy field, which pushes the MULE through space.
+Huge cables lead out of the room through the east wall.
+You may follow them or exit to the south.
    A cloud of dust motes joyfully dances around your head.
 
 > e
 [ Storage Cells                                        Score: 130  Moves: 79 ]
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
    A cloud of dust motes joyfully dances around your head.
 
 > s
 [ Center Shaft Level 3                                 Score: 130  Moves: 80 ]
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
    A cloud of dust motes joyfully dances around your head.
 
 > u
 [ Center Shaft Level 2                                 Score: 130  Moves: 81 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > w
@@ -588,7 +622,8 @@ You pick up the silver ball.
 
 > e
 [ Center Shaft Level 2                                 Score: 130  Moves: 87 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > u
@@ -828,12 +863,14 @@ The center shaft allows access through the length of the ship. From here you may
 
 > d
 [ Center Shaft Level 2                                Score: 140  Moves: 131 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > s
 [ Mining Control                                      Score: 140  Moves: 132 ]
-The mining control area is where you operate the Mule's automated mining equipment.  Here you attempt to extract valuable minerals from floating asteroids. Exits lead off to the north and south.
+The mining control area is where you operate the Mule's automated mining equipment.  Here you attempt to extract valuable minerals from floating asteroids.
+Exits lead off to the north and south.
    Facing the chair is the Mining control console.
    A cloud of dust motes joyfully dances around your head.
 
@@ -874,7 +911,8 @@ Life Signs          -         Present
 
 > n
 [ Center Shaft Level 2                                Score: 140  Moves: 136 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > u
@@ -884,7 +922,8 @@ The center shaft allows access through the length of the ship. From here you may
 
 > s
 [ Control Room                                        Score: 140  Moves: 138 ]
-Here is the main control room for the MULE. This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
+Here is the main control room for the MULE.
+This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
    Facing the chair is the Main Control console. (Providing light)
    A cloud of dust motes joyfully dances around your head.
 
@@ -965,12 +1004,14 @@ The center shaft allows access through the length of the ship. From here you may
 
 > d
 [ Center Shaft Level 2                                Score: 140  Moves: 149 ]
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
    A cloud of dust motes joyfully dances around your head.
 
 > n
 [ EVA Storage Area                                    Score: 140  Moves: 150 ]
-This is the storage room for your EVA Suit. (EVA stands for 'Extra-Vehicular-Activity', in other words outside) The only exit is to the south.
+This is the storage room for your EVA Suit.
+(EVA stands for 'Extra-Vehicular-Activity', in other words outside) The only exit is to the south.
    An EVA-Suit designed to allow you to work in vacuum conditions.
    A massive air cylinder is welded to one wall.
    A cloud of dust motes joyfully dances around your head.
@@ -1002,7 +1043,8 @@ You put on the suit.
 EVA air supply - 100%
 The air filtration system of the EVA-Suit sucks up the dust motes.
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > e
 [ External Access Area                                Score: 150  Moves: 157 ]
@@ -1020,7 +1062,9 @@ Massive pumps suck all the air into storage containers.  You feel the EVA-Suit s
 [ In Space                                            Score: 150  Moves: 159 ]
 EVA air supply - 99%
 
-You are floating outside the MULE.  A tether line connects you to the hatch which remains open.  You have an incredible view of the galaxy. Nearby you see an object tumbling slowly. It looks like a double pyramid made of soap bubbles each about 35' wide.  As it tumbles, you can make out that some of the bubbles seem to have collapsed. You should be able to jump across to it.
+You are floating outside the MULE.  A tether line connects you to the hatch which remains open.  You have an incredible view of the galaxy.
+Nearby you see an object tumbling slowly. It looks like a double pyramid made of soap bubbles each about 35' wide.  As it tumbles, you can make out that some of the bubbles seem to have collapsed.
+You should be able to jump across to it.
 
 > jump
 [ Broken Bubble                                       Score: 150  Moves: 160 ]
@@ -1147,7 +1191,9 @@ You are inside a ring of large bubbles.  The walls are multicolored and covered 
 [ In Space                                            Score: 200  Moves: 180 ]
 EVA air supply - 92%
 
-You are floating outside the MULE.  A tether line connects you to the hatch which remains open.  You have an incredible view of the galaxy. Nearby you see an object tumbling slowly. It looks like a double pyramid made of soap bubbles each about 35' wide.  As it tumbles, you can make out that some of the bubbles seem to have collapsed. You should be able to jump across to it.
+You are floating outside the MULE.  A tether line connects you to the hatch which remains open.  You have an incredible view of the galaxy.
+Nearby you see an object tumbling slowly. It looks like a double pyramid made of soap bubbles each about 35' wide.  As it tumbles, you can make out that some of the bubbles seem to have collapsed.
+You should be able to jump across to it.
 
 > enter
 [ External Access Area                                Score: 200  Moves: 181 ]
@@ -1161,7 +1207,8 @@ The external access area is where you prepare to exit the MULE. Corridors lead t
 [ Center Shaft Level 2                                Score: 200  Moves: 182 ]
 EVA air supply - 91%
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > u
 [ Center Shaft Level 1                                Score: 200  Moves: 183 ]
@@ -1173,7 +1220,8 @@ The center shaft allows access through the length of the ship. From here you may
 [ Control Room                                        Score: 200  Moves: 184 ]
 EVA air supply - 91%
 
-Here is the main control room for the MULE. This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
+Here is the main control room for the MULE.
+This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
    Facing the chair is the Main Control console. (Providing light)
 
 > read console
@@ -1444,29 +1492,35 @@ The center shaft allows access through the length of the ship. From here you may
 > eat meal
 [ Center Shaft Level 1                                Score: 200  Moves: 209 ]
 EVA air supply - 82%
-You are feeling hungry. You are feeling ravenous! AHH...That hits the spot!  Refreshed, you carry on.
+You are feeling hungry.
+You are feeling ravenous!
+AHH...That hits the spot!  Refreshed, you carry on.
 
 > d
 [ Center Shaft Level 2                                Score: 200  Moves: 210 ]
 EVA air supply - 82%
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > d
 [ Center Shaft Level 3                                Score: 200  Moves: 211 ]
 EVA air supply - 82%
 
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
 
 > s
 [ Storage Cells                                       Score: 200  Moves: 212 ]
 EVA air supply - 81%
 
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the east wall.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the east wall.
 
 Unfortunately these accumulators are obviously reacting to a massive overload. If they ever discharge enough to allow you to approach them, you would still need equipment only available at a space dock to make repairs.
 
-There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up. You may follow the cables or return north to the central shaft.
+There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up.
+You may follow the cables or return north to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
 
 > turn switch
@@ -1478,13 +1532,15 @@ The switch slowly clicks over into the next position.
 [ Center Shaft Level 3                                Score: 200  Moves: 214 ]
 EVA air supply - 81%
 
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
 
 > n
 [ Storage Cells                                       Score: 200  Moves: 215 ]
 EVA air supply - 80%
 
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the west wall.  You may follow the cables or return south to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
 
 > turn switch
@@ -1496,17 +1552,20 @@ The switch slowly clicks over into the next position.
 [ Center Shaft Level 3                                Score: 200  Moves: 217 ]
 EVA air supply - 80%
 
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
 
 > s
 [ Storage Cells                                       Score: 200  Moves: 218 ]
 EVA air supply - 79%
 
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the east wall.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the east wall.
 
 Unfortunately these accumulators are obviously reacting to a massive overload. If they ever discharge enough to allow you to approach them, you would still need equipment only available at a space dock to make repairs.
 
-There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up. You may follow the cables or return north to the central shaft.
+There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up.
+You may follow the cables or return north to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
 
 > e
@@ -1519,14 +1578,16 @@ This is one end of the Skip-Space drive area.  Here are the power converters tha
 [ Skip Drive Engine Room                              Score: 200  Moves: 220 ]
 EVA air supply - 79%
 
-This is the main part of the Skip-Space drive area.  Located here are the massive field generation coils that move the MULE through the unreal zone called Skip-Space. This large room continues to the north and south.
+This is the main part of the Skip-Space drive area.  Located here are the massive field generation coils that move the MULE through the unreal zone called Skip-Space.
+This large room continues to the north and south.
    A small portable air filter. ( behind massive coils )
 
 > n
 [ SD North Area                                       Score: 200  Moves: 221 ]
 EVA air supply - 78%
 
-This is one end of the Skip-Space drive area.  Here are the massive calculation cores required to navigate in that unreal zone known as Skip-Space. The rest of this room is off to the south.
+This is one end of the Skip-Space drive area.  Here are the massive calculation cores required to navigate in that unreal zone known as Skip-Space.
+The rest of this room is off to the south.
    E Core, computes vectors required to enter skip-space.
    N Core, computes vectors required to move through skip-space.
    X Core, computes vectors required to return to normal space.
@@ -1616,7 +1677,8 @@ EVA air supply - 74%
 
 The status display shows that this core is functioning properly.
 
-Within the panel you see rows of tightly spaced computer cards.  The wiring is so dense that it is very hard to make out individual components clearly. This is one of three massive parallel calculators required to navigate through skip-space.  Each is the size of a large filing cabinet and are connected together with massive multi-strand cables.
+Within the panel you see rows of tightly spaced computer cards.  The wiring is so dense that it is very hard to make out individual components clearly.
+This is one of three massive parallel calculators required to navigate through skip-space.  Each is the size of a large filing cabinet and are connected together with massive multi-strand cables.
       A Circuit Card (in the core)
          A Grey-Blue computer chip. (in the card)
          A Grey-Black computer chip. (in the card)
@@ -1635,7 +1697,8 @@ You have closed the tray.
 [ Skip Drive Engine Room                              Score: 200  Moves: 237 ]
 EVA air supply - 73%
 
-This is the main part of the Skip-Space drive area.  Located here are the massive field generation coils that move the MULE through the unreal zone called Skip-Space. This large room continues to the north and south.
+This is the main part of the Skip-Space drive area.  Located here are the massive field generation coils that move the MULE through the unreal zone called Skip-Space.
+This large room continues to the north and south.
    A small portable air filter. ( behind massive coils )
 
 > s
@@ -1648,24 +1711,28 @@ This is one end of the Skip-Space drive area.  Here are the power converters tha
 [ Storage Cells                                       Score: 200  Moves: 239 ]
 EVA air supply - 72%
 
-This room holds the accumulators that store the energy required to move the MULE through space. Huge cables lead out of the room through the east wall.
+This room holds the accumulators that store the energy required to move the MULE through space.
+Huge cables lead out of the room through the east wall.
 
 Unfortunately these accumulators are obviously reacting to a massive overload. If they ever discharge enough to allow you to approach them, you would still need equipment only available at a space dock to make repairs.
 
-There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up. You may follow the cables or return north to the central shaft.
+There are sparks flying from the broken storage cells.  The air is filled with the odor of ozone.  The hair on your arms rises straight up.
+You may follow the cables or return north to the central shaft.
    A Massive Switch is firmly attached to the bulkhead.
 
 > n
 [ Center Shaft Level 3                                Score: 200  Moves: 240 ]
 EVA air supply - 72%
 
-The center shaft allows access through the length of the ship. From here you may enter doorways going north and south. A ladder leads upward.
+The center shaft allows access through the length of the ship. From here you may enter doorways going north and south.
+A ladder leads upward.
 
 > u
 [ Center Shaft Level 2                                Score: 200  Moves: 241 ]
 EVA air supply - 72%
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > u
 [ Center Shaft Level 1                                Score: 200  Moves: 242 ]
@@ -1677,7 +1744,8 @@ The center shaft allows access through the length of the ship. From here you may
 [ Control Room                                        Score: 200  Moves: 243 ]
 EVA air supply - 71%
 
-Here is the main control room for the MULE. This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
+Here is the main control room for the MULE.
+This is where you spend most of your time when not actually working on an asteroid.  All major functions of the MULE are monitored and controlled from this room.  Your captains' chair sits prominently in the center of the room. A doorway leads out to the north.
    Facing the chair is the Main Control console. (Providing light)
 
 > read console
@@ -1754,7 +1822,8 @@ Facing the chair is the Main Control console.
 [ Control Room                                        Score: 200  Moves: 250 ]
 EVA air supply - 69%
 
-There is a surge of power from the engines. You feel a weird twisting sensation as your ship folds into Skip-Space.
+There is a surge of power from the engines.
+You feel a weird twisting sensation as your ship folds into Skip-Space.
 
 > n
 [ Center Shaft Level 1                                Score: 200  Moves: 251 ]
@@ -1766,7 +1835,8 @@ The center shaft allows access through the length of the ship. From here you may
 [ Center Shaft Level 2                                Score: 200  Moves: 252 ]
 EVA air supply - 68%
 
-The center shaft allows access through the length of the ship. From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
+The center shaft allows access through the length of the ship.
+From here you may follow corridors to the east and west, or enter doorways going north and south.  A ladder leads both up and downward.
 
 > e
 [ External Access Area                                Score: 200  Moves: 253 ]
@@ -1947,7 +2017,9 @@ Time passes...
 > push hatch
 [ External Access Area                                Score: 200  Moves: 278 ]
 EVA air supply - 59%
-You are feeling hungry. You are feeling ravenous! Massive pumps suck all the air into storage containers.  You feel the EVA-Suit stiffen slightly.  Finally the access hatch swings open.
+You are feeling hungry.
+You are feeling ravenous!
+Massive pumps suck all the air into storage containers.  You feel the EVA-Suit stiffen slightly.  Finally the access hatch swings open.
 
 > out
 [ Shuttle                                             Score: 200  Moves: 278 ]
@@ -1959,7 +2031,8 @@ This is the interior of the shuttle to your home world.
 
 ***** You have won! *****
 
-Your score is 200 (out of 200 possible). You have visited 39 locations (out of 81 in the game)
+Your score is 200 (out of 200 possible).
+You have visited 39 locations (out of 81 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

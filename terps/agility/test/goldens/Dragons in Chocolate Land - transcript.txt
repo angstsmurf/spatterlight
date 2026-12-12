@@ -32,7 +32,8 @@ You wake up to find yourself alone, in a dim cavern of some sort.
 g
 
 [ The First Lair                                          Score: 0  Moves: 0 ]
-The room you are in is only barely lit.  The floor is hard, like rock.  You aren't entirely sure where the walls are, but judging from the echoes of noises you make, the room is fairly large.  It also seems empty, except for a few rocks. The light in the room comes from glow stones fixed to the walls.  More light shines through an opening to the east.
+The room you are in is only barely lit.  The floor is hard, like rock.  You aren't entirely sure where the walls are, but judging from the echoes of noises you make, the room is fairly large.  It also seems empty, except for a few rocks.
+The light in the room comes from glow stones fixed to the walls.  More light shines through an opening to the east.
    There is a loose glowstone sitting nearby. (Providing light)
    There are some rocks here.
 
@@ -238,7 +239,8 @@ Dragonet pauses for a moment to scratch an itch behind her ear.
 
 You take a deep breath and dive.
 
-The dragonet takes a deep breath as well, folding her wings and scales back into a streamlined shape, and dives beside you. She seems only slightly unhappy about the chilliness of the water.
+The dragonet takes a deep breath as well, folding her wings and scales back into a streamlined shape, and dives beside you.
+She seems only slightly unhappy about the chilliness of the water.
 
 The water swishes gently around you.
    A cute, inquisitive baby dragon gazes intelligently at you.
@@ -358,7 +360,8 @@ This is a small, dimly lit room.  It continues to the West. There is a hole in t
 You're falling!  Aaaaahhhhhhhh!
 Fortunately, the floor of the room you were in happens to also be a low spot of the ceiling of the room below... a very low spot, so that you only fall a few feet, and manage to catch yourself without any damage.  Say, this place looks familiar...
 
-The room you are in is only barely lit.  The floor is hard, like rock.  You aren't entirely sure where the walls are, but judging from the echoes of noises you make, the room is fairly large.  It also seems empty, except for a few rocks. The light in the room comes from glow stones fixed to the walls.  More light shines through an opening to the east.
+The room you are in is only barely lit.  The floor is hard, like rock.  You aren't entirely sure where the walls are, but judging from the echoes of noises you make, the room is fairly large.  It also seems empty, except for a few rocks.
+The light in the room comes from glow stones fixed to the walls.  More light shines through an opening to the east.
    There are some rocks here.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
@@ -411,7 +414,8 @@ You are on the beautiful rainbow bridge with your draconic companion.  It shines
 
 > n
 [ Chocolate Land!                                       Score: 80  Moves: 72 ]
-What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you. Solid chocolate cliff faces rise to the East.
+What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you.
+Solid chocolate cliff faces rise to the East.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > get chocolate
@@ -505,7 +509,8 @@ With a mischevious sparkle in her eyes, the Dragonet crouches, wriggles, and pou
 
 You grow dizzy from being around such a think concentration of chocolate.  Slowly you begin to lose consciousness.  The world goes dark, and you sleep a dreamless sleep.  When you wake, you feel slightly disoriented.  You look around, and realize that you're no longer in the Heart of ChocolateLand.  Was it only a dream...?
 
-What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you. Solid chocolate cliff faces rise to the East.
+What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you.
+Solid chocolate cliff faces rise to the East.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > n
@@ -533,7 +538,8 @@ Eclipse gently runs a hand over the dragonet, who purrrs happily and looks up at
 
 > ask eclipse about scale
 [ Eclipse's Perch                                      Score: 228  Moves: 90 ]
-Eclipse holds out her hand, and you place the black and gold scale in it.  She examines it, and smiles at you. "Yes, that is one of mine.  Keep it with you, and I will always be able to find you."
+Eclipse holds out her hand, and you place the black and gold scale in it.  She examines it, and smiles at you.
+"Yes, that is one of mine.  Keep it with you, and I will always be able to find you."
 
 > ask eclipse about kokoleka
 [ Eclipse's Perch                                      Score: 228  Moves: 91 ]
@@ -574,7 +580,8 @@ A HUGE tower of chocolate rises before you.  A large shape is perched atop it.  
 
 > s
 [ Chocolate Land!                                      Score: 180  Moves: 95 ]
-What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you. Solid chocolate cliff faces rise to the East.
+What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you.
+Solid chocolate cliff faces rise to the East.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > drop stick
@@ -636,7 +643,8 @@ You are on a tropical beach.  Turquoise Cove shines to your north, and the south
 
 > get vine
 [ Beach Clearing                                      Score: 200  Moves: 106 ]
-You try to take a piece of an especially sturdy vine, but you just can't do it!  The Dragonet watches you struggle with it, and nudges you insistently.  You look down at her for a moment, and heft her up towards the vine.  Uhhg, she's heavy! Fortunately, it only takes a moment for her to cut loose a piece of the vine with her claws.  You set her down greatfully, taking the vine and patting her gently on the head. You pick up the thick vine.
+You try to take a piece of an especially sturdy vine, but you just can't do it!  The Dragonet watches you struggle with it, and nudges you insistently.  You look down at her for a moment, and heft her up towards the vine.  Uhhg, she's heavy! Fortunately, it only takes a moment for her to cut loose a piece of the vine with her claws.  You set her down greatfully, taking the vine and patting her gently on the head.
+You pick up the thick vine.
 
 > n
 [ In Turquoise Cove                                   Score: 200  Moves: 107 ]
@@ -685,7 +693,8 @@ You are on the beautiful rainbow bridge with your draconic companion.  It shines
 
 > n
 [ Chocolate Land!                                     Score: 200  Moves: 114 ]
-What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you. Solid chocolate cliff faces rise to the East.
+What a wonderous place!  Everything here seems to be constructed entirely of chocolate.  There are chocolate stones and chocolate trees, chocolate flowers... thick chocolate, creamy chocolate, milk chocolate, dark, light, sweet and gloriously bitter.  Simply breathing the air makes you feel intoxicated.  Ahead you see a great chocolate tower, and to the west a deep lake of caramel.  Beside the lake stands a brightly-colored sign.  The Rainbow Bridge is to the South, behind you.
+Solid chocolate cliff faces rise to the East.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > n
@@ -711,7 +720,8 @@ Eclipse soars through the clouds, diving and curving as you and your companions 
 
 She says something about going to visit a friend as you scramble off her back, and she's gone.
 
-You are in a forest filled with trees of colored glass. Small dragons of all colors fly through their tops, whistling and trilling to one another.  Sparkly vegetation blocks passageway in all directions save North.
+You are in a forest filled with trees of colored glass.
+Small dragons of all colors fly through their tops, whistling and trilling to one another.  Sparkly vegetation blocks passageway in all directions save North.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > inventory
@@ -777,7 +787,8 @@ A great purple glass tree grows here.  It is far bigger than any other tree you 
 
 > n
 [ Volcano, Southside                                  Score: 230  Moves: 127 ]
-This is the southside of Mauna'ula, the great volcano. There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
+This is the southside of Mauna'ula, the great volcano.
+There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > e
@@ -789,7 +800,8 @@ A series of caverns have been created in the side of the volcano Mauna'ula, from
 [ Mauna'ula Caverns - Statue                          Score: 230  Moves: 129 ]
 The Dragonet stretches, cat-like, her delicate blue scales prickling up and reflecting the light.  You pause for a moment to admire her, murmuring, "Awwww, how kyooooot.."
 
-You are standing in the entry way to the Mauna'ula Caverns. This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
+You are standing in the entry way to the Mauna'ula Caverns.
+This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
    A giant statue of a lizard watches over the room.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
@@ -800,11 +812,13 @@ Hot, glowing lava bubbles at the bottom of deep pits and trenches around the edg
 
 > put kokoleka on altar
 [ Tiamat's Altar                                      Score: 235  Moves: 131 ]
-As you set the kokoleka on Timat's Altar, a deep, feminine voice whispers inside your head: "Tyrk, it is most pleasing to recieve a worthy offer from a human-person; it's been a long time.  The kokoleka, however, is more valuable in your hands at the moment, and I recommend you search for something more suitable to offer for Myself."
+As you set the kokoleka on Timat's Altar, a deep, feminine voice whispers inside your head:
+"Tyrk, it is most pleasing to recieve a worthy offer from a human-person; it's been a long time.  The kokoleka, however, is more valuable in your hands at the moment, and I recommend you search for something more suitable to offer for Myself."
 
 > se
 [ Mauna'ula Caverns - Statue                          Score: 235  Moves: 132 ]
-You are standing in the entry way to the Mauna'ula Caverns. This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
+You are standing in the entry way to the Mauna'ula Caverns.
+This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
    A giant statue of a lizard watches over the room.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
@@ -837,7 +851,8 @@ This is a long, rounded tunnel, composed of a glass like material - you assume i
 
 > s
 [ Mauna'ula Caverns - Statue                          Score: 245  Moves: 137 ]
-You are standing in the entry way to the Mauna'ula Caverns. This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
+You are standing in the entry way to the Mauna'ula Caverns.
+This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
    A giant statue of a lizard watches over the room.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
@@ -848,7 +863,8 @@ A series of caverns have been created in the side of the volcano Mauna'ula, from
 
 > w
 [ Volcano, Southside                                  Score: 245  Moves: 139 ]
-This is the southside of Mauna'ula, the great volcano. There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
+This is the southside of Mauna'ula, the great volcano.
+There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > s
@@ -963,7 +979,8 @@ You pull yourself up the vine, managing to clamber onto the wide branch without 
 
 > throw water at nest
 [ Great Glass Tree                                    Score: 265  Moves: 164 ]
-You douse the flaming nest with the water--the fire is out! Smoke billows around you for a moment, and then is blown away. The nest is rather scorched, but not entirely destroyed... Scarlet throws herself at you, hugging you and squeeking.  You smile at her, nervously edging back towards, then down, the vine, afraid of slipping off of the glass tree branch. Dragonet follows you, smiling happily.  Both of you make it down just in time, as Scarlet takes the vine and uses it to repair her nest, a functional momento of your timely help.  She pauses, and tosses a small gold object down towards you.  You try to catch it, but miss, and it lands on the ground.
+You douse the flaming nest with the water--the fire is out! Smoke billows around you for a moment, and then is blown away. The nest is rather scorched, but not entirely destroyed... Scarlet throws herself at you, hugging you and squeeking.  You smile at her, nervously edging back towards, then down, the vine, afraid of slipping off of the glass tree branch.
+Dragonet follows you, smiling happily.  Both of you make it down just in time, as Scarlet takes the vine and uses it to repair her nest, a functional momento of your timely help.  She pauses, and tosses a small gold object down towards you.  You try to catch it, but miss, and it lands on the ground.
 
 > look
 [ Great Glass Tree                                    Score: 265  Moves: 165 ]
@@ -985,7 +1002,8 @@ You pick up the scarlet's pendant.
 [ Volcano, Southside                                  Score: 265  Moves: 167 ]
 Dragonet pauses for a moment to scratch an itch behind her ear.
 
-This is the southside of Mauna'ula, the great volcano. There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
+This is the southside of Mauna'ula, the great volcano.
+There is a small passage along the side of the volcano, between high rock formations, leading Northwest.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
 > e
@@ -997,7 +1015,8 @@ A series of caverns have been created in the side of the volcano Mauna'ula, from
 [ Mauna'ula Caverns - Statue                          Score: 265  Moves: 169 ]
 Dragonet pauses for a moment to scratch an itch behind her ear.
 
-You are standing in the entry way to the Mauna'ula Caverns. This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
+You are standing in the entry way to the Mauna'ula Caverns.
+This room is very dimly lit.  It is dominated by a large stone statue, in the shape of a giant lizard.  To the South is the faint light of the outside world.  To the North, a dim passageway.  Warm air drifts in from an opening to the Northwest.
    A giant statue of a lizard watches over the room.
    A cute, inquisitive baby dragon gazes intelligently at you.
 
@@ -1008,7 +1027,8 @@ Hot, glowing lava bubbles at the bottom of deep pits and trenches around the edg
 
 > put pendant on altar
 [ Tiamat's Altar                                      Score: 275  Moves: 171 ]
-You set the beautiful pendant on the altar, as an offering to Tiamat.  It is consumed by purple flames, and a deep, feminine voice whispers inside your head: "Thank you, Tyrk.  I will not forget."
+You set the beautiful pendant on the altar, as an offering to Tiamat.  It is consumed by purple flames, and a deep, feminine voice whispers inside your head:
+"Thank you, Tyrk.  I will not forget."
 
 > 
 <end of input>

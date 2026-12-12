@@ -462,7 +462,8 @@ You drop the boots.
 
 > ne
 [ Smith Hall lobby                                      Score: 25  Moves: 84 ]
-You are in the lobby of Smith Hall.  There is a window next to you with a display about studying in Spain.  Nearby are coke and junk food machines.  UD students are sitting and lying on the steps, and it's hard to get past them.  Some ELI friends are sitting on benches talking in Japanese.  Upstairs is the listening lab.  You have to hurry.  You don't want to be late. After listening lab you want to go north -- to film lab in Kirkbride .
+You are in the lobby of Smith Hall.  There is a window next to you with a display about studying in Spain.  Nearby are coke and junk food machines.  UD students are sitting and lying on the steps, and it's hard to get past them.  Some ELI friends are sitting on benches talking in Japanese.  Upstairs is the listening lab.  You have to hurry.  You don't want to be late.
+After listening lab you want to go north -- to film lab in Kirkbride .
 
 > u
 [ Smith 211 Listening lab                               Score: 25  Moves: 85 ]
@@ -563,7 +564,8 @@ You are in Washington D.C. at the Lincoln Memorial. The UD bus is north. To the 
 
 > w
 [ Meskerem Restaurant                                  Score: 38  Moves: 106 ]
-You are in the Meskerem Restaurant.  It serves Ethiopian food. The hostess has seated you in the upstairs dining room.  There are no chairs.  You and 13 others are sitting on the floor with small pillows around you. Some new customers have also just arrived.  One of them thinks you are a waiter and asks for a drink.  Linda is explaining the restaurant food to you as you look at the menu.
+You are in the Meskerem Restaurant.  It serves Ethiopian food.
+The hostess has seated you in the upstairs dining room.  There are no chairs.  You and 13 others are sitting on the floor with small pillows around you. Some new customers have also just arrived.  One of them thinks you are a waiter and asks for a drink.  Linda is explaining the restaurant food to you as you look at the menu.
    A Meskerem menu is here
    There is a small envelope here
 
@@ -668,7 +670,8 @@ You are back in your apartment now and have a lot of things to pack up.  Your Co
 
 > e
 [ Kirkbride 204 - Graduation Roo                      Score: 118  Moves: 127 ]
-You finally made it.  You are in Kirkbride 204.  The graduation ceremony has started.  Ruth's class has just performed "Madam Butterfly."  Dr. Stevens is passing out the legendary ELI T-shirts to those who are graduating with honors.  Soon he announces your name as class valedictorian and hands you your certificate .  . .  .
+You finally made it.  You are in Kirkbride 204.  The graduation ceremony has started.  Ruth's class has just performed "Madam Butterfly."  Dr. Stevens is passing out the legendary ELI T-shirts to those who are graduating with honors.  Soon he announces your name as class valedictorian and hands you your certificate .  .
+.  .
    There is a large blue envelope here
    There is an ELI T-shirt here
 
@@ -683,7 +686,8 @@ You pick up the eli certificate.
 
 ***** You have won! *****
 
-Your score is 118 (out of 133 possible). You have visited 69 locations (out of 88 in the game)
+Your score is 118 (out of 133 possible).
+You have visited 69 locations (out of 88 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

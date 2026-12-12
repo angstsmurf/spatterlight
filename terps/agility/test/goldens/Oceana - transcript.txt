@@ -27,7 +27,8 @@ In the year 2089 earth began its period of colonial expansion.  First colonized 
 
 In the year 2201, the first colonies were set up on the third and fourth planets of the Centauri system.   The planets were named PIBOS and ERANOS.  One of the most startling discovers made by the colony on PIBOS was the finding of ruins of an ancient undersea civilization.  It was decided that to make excavations easier that an undersea base would be constructed to coordinate all excavations of the ruins.  The base was named OCEANA and became fully operational in the year 2245.  OCEANA remained operational and excavations continued for 12 years.
 
-While the excavations were going on at OCEANA, political conditions between PIBOS and ERANOS decayed to the point of war between the two planets. The goal of this war, it was said, was to determine which planet would control the Centauri system.  In the year 2257, OCEANA became the main base of operations for the PIBOS war effort.  Powerful weapons were created that could destroy missiles or ships in space.  One of the most powerful was an energy cannon that was built into the structure of OCEANA itself.  The cannon could hit an destroy any object on the surface or in orbit.  The energy cannaon at OCEANA was the only on ever built.  If not for some last minute negotiations between the leaderships of the two planets, war would have been inevitable. The negotiations were successful and a joint leadership council was set up to allow both planets to control their system together.  After the peace was established, it was decided that OCEANA would be shut down.  The commander of OCEANA resisted this and tried to take control of the base, but was unsuccessful.  He did manage to let a small portion of a lethal virus loose in the base.  After releasing the virus, OCEANA's commander disappeared.  The virus killed many members of OCEANA's crew before a cure was found.  A search was undertaken to locate the commander, but he was never found.  He was finally listed as missing and presumed dead.  OCEANA was shut down after that incident and has not been visited since.
+While the excavations were going on at OCEANA, political conditions between PIBOS and ERANOS decayed to the point of war between the two planets. The goal of this war, it was said, was to determine which planet would control the Centauri system.  In the year 2257, OCEANA became the main base of operations for the PIBOS war effort.  Powerful weapons were created that could destroy missiles or ships in space.  One of the most powerful was an energy cannon that was built into the structure of OCEANA itself.  The cannon could hit an destroy any object on the surface or in orbit.  The energy cannaon at OCEANA was the only on ever built.  If not for some last minute negotiations between the leaderships of the two planets, war would have been inevitable.
+The negotiations were successful and a joint leadership council was set up to allow both planets to control their system together.  After the peace was established, it was decided that OCEANA would be shut down.  The commander of OCEANA resisted this and tried to take control of the base, but was unsuccessful.  He did manage to let a small portion of a lethal virus loose in the base.  After releasing the virus, OCEANA's commander disappeared.  The virus killed many members of OCEANA's crew before a cure was found.  A search was undertaken to locate the commander, but he was never found.  He was finally listed as missing and presumed dead.  OCEANA was shut down after that incident and has not been visited since.
 
 The year is now 2304 and political tensions between the two planets are growing.  Speculators say that war is inevitable and that with the more sophisticated weapons now available,  the results of such a war are beyond imagination.  The government of ERANOS has given indications that it is still willing to negotiate, but the government of PIBOS is refusing all attempts to negotiate.  There are rebel groups on PIBOS that have tried to overthrow the government but haven't had the power to do it.  In secret communications between ERANOS and these rebel groups, it was decided that the only way to convince the government of PIBOS to submit to negotiations was to destroy its war machines.  To do this, it was decided to send someone, you, back to OCEANA to repair, if necessary, and take control of the weapons there and use them to destroy the government's weapons.
 
@@ -256,7 +257,8 @@ You push the yellow button and the door to the west closes and seals.  Next, you
 
 > open sphere
 [ Small Room                                            Score: 15    6:40 am ]
-You are having difficulty breathing normally! The silver sphere is now open. Inside, you see the following:
+You are having difficulty breathing normally! The silver sphere is now open.
+Inside, you see the following:
    Computer module
    Blue card
    Gray mass
@@ -275,7 +277,8 @@ You are having difficulty breathing normally! The silver sphere is now closed.
 
 > push yellow button
 [ Small Room                                            Score: 15    6:44 am ]
-You are having difficulty breathing normally! You push the yellow button and the air pressure begins to drop.  Soon, the pressure has returned to normal and you are able to breath normally.  The door to the west unseals and opens.
+You are having difficulty breathing normally!
+You push the yellow button and the air pressure begins to drop.  Soon, the pressure has returned to normal and you are able to breath normally.  The door to the west unseals and opens.
 
 > w
 [ Corridor                                              Score: 15    6:45 am ]
@@ -639,7 +642,8 @@ Inside, you see the following:
 
 > look in cabinet
 [ Motor Room                                            Score: 30    7:45 am ]
-The cabinet is about six feet tall and has a door on its front.  It appears to be an ordinary cabinet.  It rests against the western wall. Which contains:
+The cabinet is about six feet tall and has a door on its front.  It appears to be an ordinary cabinet.  It rests against the western wall.
+Which contains:
    There a small rod here.
    There is an turquoise card here.
 
@@ -1484,7 +1488,8 @@ You are in a large room that might have been a gymnasium.  However, it looks lik
 
 > get red card
 [ Gym                                                   Score: 75   10:06 am ]
-The damaged robot stops its rampage when it notices the shiny robot.  It studies the shiny robot for a few seconds.  Then, without any warning, the damaged robot wildly charges the shiny robot and the two robots begin to fight. As the fight proceeds, the hole in the side of the damaged robot's head starts to smoke and spark a lot.  As you jump for cover behind a pile of scrap metal, the damaged robot explodes.  When you look again, all that's left of the robots is a pile of charred robot parts. You are now carrying the red card.
+The damaged robot stops its rampage when it notices the shiny robot.  It studies the shiny robot for a few seconds.  Then, without any warning, the damaged robot wildly charges the shiny robot and the two robots begin to fight. As the fight proceeds, the hole in the side of the damaged robot's head starts to smoke and spark a lot.  As you jump for cover behind a pile of scrap metal, the damaged robot explodes.  When you look again, all that's left of the robots is a pile of charred robot parts.
+You are now carrying the red card.
 
 > look
 [ Gym                                                   Score: 75   10:07 am ]
@@ -2068,7 +2073,8 @@ You are in a plain, pale green, featureless room.  The walls are perfectly smoot
 
 > open plain box
 [ Plain Room                                           Score: 125   11:38 am ]
-You open the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are no longer underwater. The plain box is now open.
+You open the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are no longer underwater.
+The plain box is now open.
 
 Plain Room
 You are is a plain, pale green room with perfecly smooth walls.  The room is cube shaped.  There is no ceiling in this room, and the only thing you see when you look up is absolute blackness.  There don't appear to be any exits from this room.
@@ -2099,7 +2105,8 @@ You have put the crystal in the bowl.
 
 > close plain box
 [ Plain Room                                           Score: 125   11:42 am ]
-You close the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are underwater again. The plain box is now closed.
+You close the box and it gives off a flash of blinding light.  You are momentarily disoriented, but that passes quickly.  When you recover, you notice that your surroundings have changed and that you are underwater again.
+The plain box is now closed.
 
 Plain Room
 You are in a plain, pale green, featureless room.  The walls are perfectly smooth with no marks whatsoever.  The only noteworthy thing about this room is that it is cube shaped. The only exit is to the south.
@@ -2326,9 +2333,7 @@ You are in an east-west corridor.  The corridor continues to the east and west. 
 > s
 [ Circular Room                                        Score: 135   12:20 pm ]
 The robots follow you.
-The shiny robot studies the pyramid for a moment.  After a few seconds, it
-looks at you and says, "I have translated the inscriptions on the pyramid.
-They translate as follows:
+The shiny robot studies the pyramid for a moment.  After a few seconds, it looks at you and says, "I have translated the inscriptions on the pyramid. They translate as follows:
      If my tomb you wish to find,
      Take the pyramid and go find
      The stone of rings.
@@ -2429,7 +2434,8 @@ This room was an excavation site but looks as if it was abandoned shortly after 
 
 > put pyramid on stone
 [ Abandoned Excavation Site                            Score: 145   12:31 pm ]
-As you place the pyramid on the stone, a stone door in the eastern wall swings open. You have put the pyramid on the stone.
+As you place the pyramid on the stone, a stone door in the eastern wall swings open.
+You have put the pyramid on the stone.
 
 > e
 [ Crypt                                                Score: 145   12:32 pm ]
@@ -3306,7 +3312,9 @@ You are in a room whose walls, ceiling and floor have been painted black.  The r
 
 > push triangle
 [ Black Room                                           Score: 220    2:17 pm ]
-You reach down and push the center of the triangle and a pentagon-shaped column rises silenly from its center.  At the same time, the triangle stops glowing. You jump as you hear a loud explosion somewhere nearby. The obelisk suddenly feels warm in your hands and begins to glow dimly. Moments later, the obelisk cools off and stops glowing.  It appears to be unchanged.
+You reach down and push the center of the triangle and a pentagon-shaped column rises silenly from its center.  At the same time, the triangle stops glowing. You jump as you hear a loud explosion somewhere nearby.
+The obelisk suddenly feels warm in your hands and begins to glow dimly.
+Moments later, the obelisk cools off and stops glowing.  It appears to be unchanged.
 
 Black Room
 You are in a room whose walls, ceiling and floor have been painted black.  The room almost seems to absorb the light because there is very little reflection off the walls.  There is a large opaque, white, glassy triangle in the middle of the floor.  The only exit is to the south.
@@ -3639,7 +3647,8 @@ You slip the purple card into the purple slot and the purple door slides open.
 The robots follow you.
 
 Refinery
-You are in a large room that, based on all of the equipment here, is some kind of refinery.  There's nothing here to indicate what is was that was refined. A conveyor belt with a metal bin attached to its end sticks out of the western wall.  The only exit is a closed purple door to the south.
+You are in a large room that, based on all of the equipment here, is some kind of refinery.  There's nothing here to indicate what is was that was refined.
+A conveyor belt with a metal bin attached to its end sticks out of the western wall.  The only exit is a closed purple door to the south.
    There is a purple slot in the wall next to the purple door.
       There is some black powder here. (Inside metal bin)
       There is a perfect ruby here. (Inside metal bin)
@@ -3777,7 +3786,8 @@ You are crawling in a maze of small passages all identical.
 The robots follow you.
 
 Tube Room
-You are standing in a room whose walls are made up of long thin tubes that stretch out of sight to the east.  The tubes start at the western wall. A crawl leads west.
+You are standing in a room whose walls are made up of long thin tubes that stretch out of sight to the east.  The tubes start at the western wall.
+A crawl leads west.
    A mining robot is standing next to you, quietly waiting for something to do.
    A shiny robot is here, silently studying the room.
 
@@ -3818,7 +3828,8 @@ You drop the cracked ruby.
 The robots follow you.
 
 Tube Room
-You are standing in a room whose walls are made up of long thin tubes that stretch out of sight to the east.  The tubes start at the western wall. A crawl leads west.
+You are standing in a room whose walls are made up of long thin tubes that stretch out of sight to the east.  The tubes start at the western wall.
+A crawl leads west.
    A mining robot is standing next to you, quietly waiting for something to do.
    A shiny robot is here, silently studying the room.
 
@@ -3941,7 +3952,8 @@ You have put the card in the slot.
 [ Defense/Weapon Control                               Score: 300    3:40 pm ]
 You pull the orange lever and wait.  The four large screens light up and show every military target on PIBOS.  You feel vibrations under your feet as OCEANA's energy cannon fires.  Simultaneously, the computer launches every one of OCEANA's missiles.  Firing of the cannon did reset it's systems and bypassed the damaged interfaces so the computer can now fire the cannon.  You watch as the missiles fly toward their targets.  Some are destroyed, but enough survive to reach their targets.  One by one the targets displayed vanish as PIBOS' ability to make war is destroyed.  You go to the communications room and watch the news of the attack.  No more that five minutes after the attack ended, a representative of the PIBOS government comes on and says that the government has received reports from ERANOS that detail your mission.  The representative goes on to say that the PIBOS government has surrendered to the rebel groups that have been in communication with ERANOS.  Now peace can exist in the Centauri system.  Pleased, you return to your sub and return to the surface where you are give a hero's welcome.  The new government of PIBOS give you a medal of valor and tells you that you will be put in charge of getting OCEANA fully operational.  OCEANA's new purpose will be to study the ocean and the life forms contained within it.  OCEANA will also reopen the exploration and of the ruins.  Your efforts have saved countless lives and started a new peace.
 
-Six months later, an alien vessel enters the Centauri system and contacts the colonies on PIBOS and ERANOS.  The aliens call themselves Garrelians and are a race of reptiles.  They explain that they detected a signal beacon here and came to investigate.  You recognize them as being the same race as Pzxiad, the high priest of the race of fish people that lived on PIBOS a millennia ago. You tell them of the crypt you found and of Pzxiad.  The Garrelians ask to have Pzxiad so they can finally take him home to be buried on his own planet.  They tell you that he was an explorer that was presumed lost.  He crashed on this world and became the fish peoples' high priest.  Most likely, he tried to repair his ship, but couldn't and died here.  Pzxiad is given over to his people.  Before leaving, the Garrelians tell you that the obelisk was a test. The Garrelians have explored this galaxy and others for thousands of years and have found many different races.  Since the Garrelians do not want to interfere with a race before it has matured enough, they designed the obelisk as a test to determine the maturity of the race that finds it.  The obelisks activate and emit a signal when they enounter intelligent races that have matured enough to be formally contacted.  The obelisk you found was supposed to be for the fish people but they died out hundreds of years ago.  By working for peace and unifying the planets in this system, you proved your worth to the obelisk and it sent its signal.  The Garelians say they will tell their people about humans that another ship will return to establish formal relations between humans, Garrelians and the many other races that exist in the galaxy.  Humanity is about to enter a new chapter of its existance and, thanks to you, it can enter it at peace with itself.
+Six months later, an alien vessel enters the Centauri system and contacts the colonies on PIBOS and ERANOS.  The aliens call themselves Garrelians and are a race of reptiles.  They explain that they detected a signal beacon here and came to investigate.  You recognize them as being the same race as Pzxiad, the high priest of the race of fish people that lived on PIBOS a millennia ago.
+You tell them of the crypt you found and of Pzxiad.  The Garrelians ask to have Pzxiad so they can finally take him home to be buried on his own planet.  They tell you that he was an explorer that was presumed lost.  He crashed on this world and became the fish peoples' high priest.  Most likely, he tried to repair his ship, but couldn't and died here.  Pzxiad is given over to his people.  Before leaving, the Garrelians tell you that the obelisk was a test. The Garrelians have explored this galaxy and others for thousands of years and have found many different races.  Since the Garrelians do not want to interfere with a race before it has matured enough, they designed the obelisk as a test to determine the maturity of the race that finds it.  The obelisks activate and emit a signal when they enounter intelligent races that have matured enough to be formally contacted.  The obelisk you found was supposed to be for the fish people but they died out hundreds of years ago.  By working for peace and unifying the planets in this system, you proved your worth to the obelisk and it sent its signal.  The Garelians say they will tell their people about humans that another ship will return to establish formal relations between humans, Garrelians and the many other races that exist in the galaxy.  Humanity is about to enter a new chapter of its existance and, thanks to you, it can enter it at peace with itself.
 
 *** Congratulations.  You have won the game. ***
 

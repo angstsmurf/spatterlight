@@ -1,8 +1,7 @@
 
 Loading game...
 
-/Users/administrator/spatterlight/terps/agility/test/harness/../games/apprenti/A
-PPRENTI
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/apprenti/A PPRENTI
 
 Created with Malmberg and Welch's Adventure Game Toolkit
 
@@ -15,45 +14,17 @@ This game is being executed by:
 Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
 
 My young friend, if you would be a wizard, learn to pay attention!
-The wizard came to you this morning, as you were finishing your
-kitchen chores, and told you your Initiation had been approved. He
-told you to finish with the buckets and get a fresh journeyman's tunic,
-and that you were to meet him at no sooner than midday at the common
-library. You'd been wanting this news more than expecting it, and you
-rushed about getting ready, but not thinking. You arrived at 11:59
-sharp and you've spent the last uncomfortable minute watching the
-Magii doing wierd calisthenics in a burning pentangle, combating a
-rather unpleasant spirit, and wrestling a glowing book from its talons.
-Rising from his inwardness to find you there, ogling and inadvisedly
-early, he knots his eyebrows and studies you head to foot. "And to
-think," he says... "They think you're ready." He draws heavy drapes
-and invites you into a chamber you've never seen before, despite your
-poking around.
-He opens an ornate case and hands you a pair of shoes. As you take
-them, you are struck by their weight. But when you put them on you
-find yourself amazingly nimble. "Ugly things," the mage says of
-the shoes. "But handy on some stretches of road."
+The wizard came to you this morning, as you were finishing your kitchen chores, and told you your Initiation had been approved. He told you to finish with the buckets and get a fresh journeyman's tunic, and that you were to meet him at no sooner than midday at the common library. You'd been wanting this news more than expecting it, and you rushed about getting ready, but not thinking. You arrived at 11:59 sharp and you've spent the last uncomfortable minute watching the
+Magii doing wierd calisthenics in a burning pentangle, combating a rather unpleasant spirit, and wrestling a glowing book from its talons. Rising from his inwardness to find you there, ogling and inadvisedly early, he knots his eyebrows and studies you head to foot. "And to think," he says... "They think you're ready." He draws heavy drapes and invites you into a chamber you've never seen before, despite your poking around.
+He opens an ornate case and hands you a pair of shoes. As you take them, you are struck by their weight. But when you put them on you find yourself amazingly nimble. "Ugly things," the mage says of the shoes. "But handy on some stretches of road."
    You ask him where you will be going.
 
-   "You will be going to Dardhad," the Mage tells you. He begins to
-hand items from the case. As you take and pocket them, you ask what
-they are for, but he shakes his head. "Just deliver them intact
-to the House of the Lunar Transit... Get them all there, especially
-the compass. But I haven't time or interest to tell you what they are.
-Take them, and by all means study them, play with them, see if you can
-get them to work for you." You finish pocketing the things, and he
-leads you toward what appears a shallow alcove, he steps into it, and
-gestures for you to follow. As you approach you realize he is walking
-into stone, interpenetrating it, and he expects you to follow... of
-course you know you cannot. He sees you hesitate. "Well, you'll have
-to get there the hard way... I'll see you at the Transit House."
-You ask what sort of tasks you are being set.    He studies you
-for a long moment, then replies. "If you arrive at the Transit House
-with all these treasures we are entrusting to you, arrive reasonably
-quickly and not having created any heinous offenses to society I
-suppose we will be happy enough to grant you First Apprenticeship.
+"You will be going to Dardhad," the Mage tells you. He begins to hand items from the case. As you take and pocket them, you ask what they are for, but he shakes his head. "Just deliver them intact to the House of the Lunar Transit... Get them all there, especially the compass. But I haven't time or interest to tell you what they are. Take them, and by all means study them, play with them, see if you can get them to work for you." You finish pocketing the things, and he leads you toward what appears a shallow alcove, he steps into it, and gestures for you to follow. As you approach you realize he is walking into stone, interpenetrating it, and he expects you to follow... of course you know you cannot. He sees you hesitate. "Well, you'll have to get there the hard way... I'll see you at the Transit House."
+You ask what sort of tasks you are being set.    He studies you for a long moment, then replies. "If you arrive at the Transit House with all these treasures we are entrusting to you, arrive reasonably quickly and not having created any heinous offenses to society I suppose we will be happy enough to grant you First Apprenticeship.
 
-It'll also look good on your record if you learn some magic, even if it's some dumb hidey-hands trick. If you see anyone doing any keep a close eye on them--try to figure it out without asking... Here, if you want a challenge: see if you can dream something into existence, or do some healing. Those'll get you some points. I know that the Old Guys in the High Chamber would be both grateful and sincerely impressed if you could liberate Habib's Book of passageways from the vault under the tower of the moon. Or bolder even, find and destroy the mirror of souls, liberate Dardhek from the Angry King. You'd have to find a way into the castle, get out alive. Balls needed. You would be made grand wizard of this whole kingdom if you did, but I can't imagine how you'd go about any of that. You'll be on your own if you wade out that far. Just get back alive with these things and that'll be enough for the Low Council's consideration. But don't even think of gaining admittance at the Transit door without the compass." You begin to ask what is so special about the compass, when the Magii completes his penetration into the stone. You spin around, aware suddenly that you are no longer in a corner of the library study... but rather in a chamber of crude gray blocks. A chamber with no apparrent exit or egress.
+It'll also look good on your record if you learn some magic, even if it's some dumb hidey-hands trick. If you see anyone doing any keep a close eye on them--try to figure it out without asking...
+Here, if you want a challenge: see if you can dream something into existence, or do some healing. Those'll get you some points. I know that the Old Guys in the High Chamber would be both grateful and sincerely impressed if you could liberate Habib's Book of passageways from the vault under the tower of the moon. Or bolder even, find and destroy the mirror of souls, liberate Dardhek from the Angry King.
+You'd have to find a way into the castle, get out alive. Balls needed. You would be made grand wizard of this whole kingdom if you did, but I can't imagine how you'd go about any of that. You'll be on your own if you wade out that far. Just get back alive with these things and that'll be enough for the Low Council's consideration. But don't even think of gaining admittance at the Transit door without the compass." You begin to ask what is so special about the compass, when the Magii completes his penetration into the stone. You spin around, aware suddenly that you are no longer in a corner of the library study... but rather in a chamber of crude gray blocks. A chamber with no apparrent exit or egress.
 
 You feel a momentary surge of panic. A part of you wishes to learn a little more about the tests you wil be facing. The stone walls around you tell you the test has already begun.
 
@@ -88,7 +59,8 @@ You pick apart the little bundle of fluff and a small black thing falls to the f
 [ Ruined Cell                                            Score: 33  Moves: 4 ]
 You poke a hole in the soil and drop the tiny seed in. The air seems to tingle with some kind of energy, then, to your amazement...
 
-You stand in what's left of the tiny cell... The vine's sudden burst of growth has brought down the north wall. Huge stones are scattered everywhere. The bright light pouring into the broken chamber hurts your eyes.
+You stand in what's left of the tiny cell...
+The vine's sudden burst of growth has brought down the north wall. Huge stones are scattered everywhere. The bright light pouring into the broken chamber hurts your eyes.
    The seed has grown to a saxifrage plant.
    There is an injured mouse here.
 
@@ -153,16 +125,19 @@ Time passes...
 > z
 [z -> wait]
 [ The pinnacle.                                         Score: 33  Moves: 15 ]
-Actually, you are thinking it might be a good idea to get out of here. You unconsciously edge back from the nest. You make the mistake of looking down. You are suddenly struck by the foolishness of this whole episode. You hear a sharp loud cry, and a flapping of great wings.
+Actually, you are thinking it might be a good idea to get out of here. You unconsciously edge back from the nest. You make the mistake of looking down. You are suddenly struck by the foolishness of this whole episode.
+You hear a sharp loud cry, and a flapping of great wings.
 
 Time passes...
 
 > z
 [z -> wait]
 [ Ocean.                                                Score: 33  Moves: 16 ]
-You are looking at a bird with a wing span of thirty feet. It is making an utter fool of gravity by lifting its considerable weight with apparently languid flaps of its powerful wings. It is not like any other bird you have ever seen. It has enormous talons. It begins to dawn on you that this bird is the legendary roc, and that she is probably mother of this egg, and that she thinks of you as a snack sized threat to her territory.
+You are looking at a bird with a wing span of thirty feet. It is making an utter fool of gravity by lifting its considerable weight with apparently languid flaps of its powerful wings.
+It is not like any other bird you have ever seen. It has enormous talons. It begins to dawn on you that this bird is the legendary roc, and that she is probably mother of this egg, and that she thinks of you as a snack sized threat to her territory.
 
-The roc swoops and sinks her talons into you collar. She lifts you kicking and thrashing, toward the ocean to the north. In a moment her powerful wings have put the desert behind you. You are carried far out over the ocean. Then, with a great cry, the mother roc releases you and you fall, through clouds and into the sudden chill of water.
+The roc swoops and sinks her talons into you collar. She lifts you kicking and thrashing, toward the ocean to the north.
+In a moment her powerful wings have put the desert behind you. You are carried far out over the ocean. Then, with a great cry, the mother roc releases you and you fall, through clouds and into the sudden chill of water.
 
 You flounder in the cold ocean, tossed like a leaf from wave to wave.
 
@@ -205,7 +180,8 @@ The master of this place has ingeniously converted a sunken ship to a stable. Th
 
 > ride seahorse
 [ The rocky shore.                                      Score: 33  Moves: 24 ]
-You mount the seahorse and take the reins... nothing happens for a moment, then the creature bolts out of the stable and races for the surface. In a moment, you are coursing over the waves, hanging on for dear life. The seahorse carries across the ocean to a rocky coastline. It passes within feet of the shore, then, with a mighty buck, throws you out of the saddle and onto the beach. You watch it gallop away. You sit for a while, composing yourself after your nearly fatal adventure, with your belongings spread out, drying in the sun. After a while, your gather them up and look around at the rugged coast, and the road stretching northwest. You are tired, hungry, but undaunted. At least you are out of the desert.
+You mount the seahorse and take the reins... nothing happens for a moment, then the creature bolts out of the stable and races for the surface. In a moment, you are coursing over the waves, hanging on for dear life. The seahorse carries across the ocean to a rocky coastline. It passes within feet of the shore, then, with a mighty buck, throws you out of the saddle and onto the beach. You watch it gallop away. You sit for a while, composing yourself after your nearly fatal adventure, with your belongings spread out, drying in the sun. After a while, your gather them up and look around at the rugged coast, and the road stretching northwest.
+You are tired, hungry, but undaunted. At least you are out of the desert.
 
 You look around you at a rugged coast. A road extends to the northwest. To the east, the ocean spreads... cold, deep and uninviting. The coast to the north and south is impassibly rocky. There are signs that there once was a dwelling here, a foundation and some timbers.
 
@@ -428,7 +404,11 @@ You are on a trackless desert wasteland. The relentless sun is beating down on a
 From your hovering carpet, you view your surroundings.
 
 You pick up the white stone.
-You pick up the silver flute. You pick up the tiny bottle. You pick up the pocket lint. You pick up the ceremonial shoes. You're already carrying too much weight as it is. You pick up the brass compass.
+You pick up the silver flute.
+You pick up the tiny bottle.
+You pick up the pocket lint.
+You pick up the ceremonial shoes.
+You're already carrying too much weight as it is. You pick up the brass compass.
 
 > say sundial
 [ Minaret.                                              Score: 83  Moves: 63 ]
@@ -520,7 +500,8 @@ You've come to a junction. A hallway extends to the south. There is a low arch t
 [ Behind the dungeon wall.                              Score: 73  Moves: 80 ]
 You push the brick and the catch is tripped. You push against the sign and it swings inward. You step through into darkness, and the door swings shut after you, clicking firmly into place.
 
-You are in a narrow passageway behind the dungeon wall. You know from the diagrams in Habib's book that there is a sluice at the south end of this tunnel, which will take you completely out of the palace. To get deeper into the palace you must go north. There is no light here, but having memorized the book, you are confident you can make your way by feel. Perhaps the most important feature of this tiny space is a loose board, just above your head when you come through the hinged sign.
+You are in a narrow passageway behind the dungeon wall. You know from the diagrams in Habib's book that there is a sluice at the south end of this tunnel, which will take you completely out of the palace. To get deeper into the palace you must go north.
+There is no light here, but having memorized the book, you are confident you can make your way by feel. Perhaps the most important feature of this tiny space is a loose board, just above your head when you come through the hinged sign.
 
    You have a camel at your service.
 
@@ -531,7 +512,8 @@ According to Habib's book, this shaft is the bottom of a dumb-waiter that once s
 
 > u
 [ Top of shaft.                                         Score: 73  Moves: 82 ]
-This is the top of the dumbwaiter shaft. You could go back down, or through the hinged flap into the royal banquet hall. From the silence, you sense there is noone presently in the hall. There is a little crawlway to the north.
+This is the top of the dumbwaiter shaft. You could go back down, or through the hinged flap into the royal banquet hall.
+From the silence, you sense there is noone presently in the hall. There is a little crawlway to the north.
    You have a camel at your service.
 
 > s
@@ -558,7 +540,8 @@ These are the bedchambers of the king. You expect more lavish furnishings than t
 
 > throw compass at mirror
 [ Royal bed chamber.                                    Score: 73  Moves: 86 ]
-You throw the compass at the mirror. It sails through the air and smashes into the glass. What happens next is truly remarkable. For an instant, the mirror frame seems to become a doorway, leading to the throne room. In it, you see the angry king, rising in shock from the throne. His face contorts in pain, then becomes pale... no, transparent! His royal robes collapse, and in the next instant he is gone entirely. A beam of light springs from the place where he was and passes through the mirror frame into the body of the enraptured man, who now trembles and staggers back from the mirror. He sits on the bed and holds his hands up before his face. You realise that this is the legendary Good King Habib. There is a commotion in the hallway and a pounding at the door... you realize you had best get out before anyone enters and assumes you are some sort of assassin.
+You throw the compass at the mirror. It sails through the air and smashes into the glass. What happens next is truly remarkable. For an instant, the mirror frame seems to become a doorway, leading to the throne room. In it, you see the angry king, rising in shock from the throne. His face contorts in pain, then becomes pale... no, transparent! His royal robes collapse, and in the next instant he is gone entirely. A beam of light springs from the place where he was and passes through the mirror frame into the body of the enraptured man, who now trembles and staggers back from the mirror. He sits on the bed and holds his hands up before his face. You realise that this is the legendary Good King Habib.
+There is a commotion in the hallway and a pounding at the door... you realize you had best get out before anyone enters and assumes you are some sort of assassin.
 
 > get compass
 [ Royal bed chamber.                                    Score: 73  Moves: 87 ]
@@ -592,7 +575,8 @@ You are on a tiny island of sand with the raging sea on all sides.
 
 > u
 [ The beacon.                                           Score: 73  Moves: 92 ]
-This is the top of the lighthouse tower. While you climbed the long spiraling stair, night seems to have fallen. There are dark clouds over the ocean, and unspeakable forms haunting the sky. Just the sort of night when a lighthouse beacon would come in handy.
+This is the top of the lighthouse tower. While you climbed the long spiraling stair, night seems to have fallen. There are dark clouds over the ocean, and unspeakable forms haunting the sky.
+Just the sort of night when a lighthouse beacon would come in handy.
    There is an impressive electrical switch here.
    There is a huge parabolic reflector here.
    There is a little pile here.

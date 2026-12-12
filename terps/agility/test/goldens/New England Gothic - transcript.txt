@@ -75,11 +75,13 @@ Time passes...
 
 > wait
 [ On the Train                                           Score: 0  Moves: 10 ]
-Suddenly, the conductor's voice booms out "Sea Town, next stop!  Next stop, Sea Town!" and shakes you from your reverie.  You look around, but seeing no one there, you realize that he is in another car some distance from you. Time passes...
+Suddenly, the conductor's voice booms out "Sea Town, next stop!  Next stop, Sea Town!" and shakes you from your reverie.  You look around, but seeing no one there, you realize that he is in another car some distance from you.
+Time passes...
 
 > wait
 [ On the Train                                           Score: 0  Moves: 11 ]
-The train slows and comes to rest.  The conductor announces "Sea Town!" once again.  You look out of your window and see a dusty platform that looks, even in the late afternoon sun, as if it were miles away from the ocean. Time passes...
+The train slows and comes to rest.  The conductor announces "Sea Town!" once again.  You look out of your window and see a dusty platform that looks, even in the late afternoon sun, as if it were miles away from the ocean.
+Time passes...
 
 > wait
 [ On the Train                                           Score: 0  Moves: 12 ]
@@ -98,9 +100,11 @@ You open the door and breathe in the salt air of Sea Town.
 
 > go door
 [ Station Platform                                       Score: 0  Moves: 15 ]
-The conductor cries out:  "All aboard!  Land's End!  All aboard!" You step down onto the station platform and look around at the strange, unfamiliar environment.
+The conductor cries out:  "All aboard!  Land's End!  All aboard!"
+You step down onto the station platform and look around at the strange, unfamiliar environment.
 
-The station platform is empty.  Sunlight plays over the wooden boards which creak silently as you move your feet and shift your satchel from hand to hand.  The train rattles on out of sight to the South leaving empty rails stretching away from you on both sides.  The sound of its whistle in the distance makes you feel very lost and lonely. The station to the East is made of whitewashed brick with a wood-shingled roof.  You can go East or North.
+The station platform is empty.  Sunlight plays over the wooden boards which creak silently as you move your feet and shift your satchel from hand to hand.  The train rattles on out of sight to the South leaving empty rails stretching away from you on both sides.  The sound of its whistle in the distance makes you feel very lost and lonely.
+The station to the East is made of whitewashed brick with a wood-shingled roof.  You can go East or North.
 
 > e
 [ Train Station                                          Score: 0  Moves: 16 ]
@@ -202,11 +206,7 @@ As you round the bend, the little shops yield to huge old homes, some in the gra
 
 > se
 [ Village Green                                         Score: 25  Moves: 37 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -236,11 +236,7 @@ Ahead of you is a stone church that looks as if it were imported from an English
 
 > n
 [ Village Green                                         Score: 25  Moves: 42 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -273,10 +269,7 @@ Time passes...
 
 > give lily to ghost
 [ Graveyard                                             Score: 25  Moves: 48 ]
-You find that you feel no fear of the ghost.  Surprisingly, you feel a
-great rush of love and wish not only to find out what she has to impart
-to you but also to help her in her times of anguish.  Not knowing what
-she wants, you tentatively take the tiger lily and offer it to her.
+You find that you feel no fear of the ghost.  Surprisingly, you feel a great rush of love and wish not only to find out what she has to impart to you but also to help her in her times of anguish.  Not knowing what she wants, you tentatively take the tiger lily and offer it to her.
 Her sad smile brightens as she accepts your gift, and she says:
                    "O very mild laughter of yore!"
 
@@ -286,11 +279,7 @@ You are on the Beach Road which, as its name suggests, leads to the sea.  As you
 
 > nw
 [ Village Green                                         Score: 25  Moves: 50 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -313,7 +302,8 @@ You're on the front walk which is really nothing more than flat, mossy stones se
 
 > nw
 [ Overgrown Garden                                      Score: 25  Moves: 55 ]
-You are in the garden.  It's quite overgrown since your Great Aunt Eliza was not well enough to care for it properly in her twilight years. Bright flowers spill over each other in colorful profusion, seeming almost to dance as sunlight strikes their petals unevenly, much of it filtered from the huge elms and oaks that line the picket fence. You can go North, East, or Southeast.
+You are in the garden.  It's quite overgrown since your Great Aunt Eliza was not well enough to care for it properly in her twilight years. Bright flowers spill over each other in colorful profusion, seeming almost to dance as sunlight strikes their petals unevenly, much of it filtered from the huge elms and oaks that line the picket fence.
+You can go North, East, or Southeast.
    A stone bench rests in a shady corner of the garden.
    You discover a sundial hidden in a tangle of weeds.
 
@@ -348,7 +338,8 @@ You are in the Carriage House.  It is divided into three sections.  The largest 
 
 > n
 [ Gardening Tool Room                                   Score: 50  Moves: 61 ]
-This little room is where your Great Aunt kept her gardening tools. What few items remain are rusted and clothed in cobwebs since she could no longer afford a gardener and was too old and frail to do much outside work herself.  You can exit to the South.
+This little room is where your Great Aunt kept her gardening tools.
+What few items remain are rusted and clothed in cobwebs since she could no longer afford a gardener and was too old and frail to do much outside work herself.  You can exit to the South.
    You notice a heavy shovel.
 
 > get shovel
@@ -388,7 +379,8 @@ You are in the Carriage House.  It is divided into three sections.  The largest 
 
 > s
 [ Driveway                                              Score: 50  Moves: 69 ]
-The driveway is made of loose gravel dumped over bare earth.  There are deep ruts on both sides made by the wheels of generations of horse-drawn conveyances going to and from the carriage house. You can go West, Northwest or North.
+The driveway is made of loose gravel dumped over bare earth.  There are deep ruts on both sides made by the wheels of generations of horse-drawn conveyances going to and from the carriage house.
+You can go West, Northwest or North.
 
 > w
 [ Front Lawn                                            Score: 50  Moves: 70 ]
@@ -400,7 +392,8 @@ You're on the front walk which is really nothing more than flat, mossy stones se
 
 > n
 [ Front Porch                                           Score: 50  Moves: 72 ]
-You are standing on the front porch of your Great Aunt Eliza's house. You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
    You glance with trepidation at the front door.
 
 > unlock door
@@ -730,7 +723,8 @@ You are standing in the entry hall of the house.  It has a hardwood floor covere
 [ Front Porch                                         Score: 115  Moves: 122 ]
 You go through the door and find John Ryder standing there.
 
-You are standing on the front porch of your Great Aunt Eliza's house. You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
    The front door is now open.
    John Ryder is with you.
 
@@ -755,11 +749,7 @@ As you round the bend, the little shops yield to huge old homes, some in the gra
 
 > se
 [ Village Green                                       Score: 115  Moves: 127 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -797,11 +787,7 @@ You are standing in front of the office of Ryder and Lockwood, Attorneys at Law.
 
 > se
 [ Village Green                                       Score: 115  Moves: 132 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -838,7 +824,8 @@ You're on the front walk which is really nothing more than flat, mossy stones se
 
 > n
 [ Front Porch                                         Score: 120  Moves: 140 ]
-You are standing on the front porch of your Great Aunt Eliza's house. You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
    The front door is now open.
 
 > go door
@@ -1005,7 +992,8 @@ You are standing in the entry hall of the house.  It has a hardwood floor covere
 [ Front Porch                                         Score: 150  Moves: 167 ]
 You go through the door and find that ...
 
-You are standing on the front porch of your Great Aunt Eliza's house. You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
+You are standing on the front porch of your Great Aunt Eliza's house.
+You stare at the old-fashioned bell pull and wish fervently that your Great Aunt was alive and that you had simply come to visit the delightful old lady.  You can go into the house or leave by going South.
    The front door is now open.
 
 > s
@@ -1022,11 +1010,7 @@ As you round the bend, the little shops yield to huge old homes, some in the gra
 
 > se
 [ Village Green                                       Score: 150  Moves: 171 ]
-This is the Village Green or Common, a grassy oval located in what
-was the center of the settlement in Colonial times.  In those days
-the militia trained here weekly and sheep grazed on land that belonged
-to all inhabitants.  There is a wooden fence enclosing the green, and
-tall leafy elm trees are ringed around its circumference.
+This is the Village Green or Common, a grassy oval located in what was the center of the settlement in Colonial times.  In those days the militia trained here weekly and sheep grazed on land that belonged to all inhabitants.  There is a wooden fence enclosing the green, and tall leafy elm trees are ringed around its circumference.
   You can go East, South, Southeast, Northeast, or Northwest.
    One ancient Dutch elm looks larger than the others.
    There is some soft earth here.
@@ -1060,7 +1044,8 @@ It is dark. You can't see anything.
 
 > light lantern
 [ Flood Chamber                                       Score: 150  Moves: 177 ]
-You find yourself in total darkness.  If you don't have light soon, you could seriously injure yourself. The lantern is now glowing brightly!
+You find yourself in total darkness.  If you don't have light soon, you could seriously injure yourself.
+The lantern is now glowing brightly!
 
 > n
 [ Underground Tunnel                                  Score: 150  Moves: 178 ]
@@ -1133,24 +1118,18 @@ You have reached the ocean.  This is a magnificent sight, especially for a city 
 
 > kiss john
 [ Infinite Happiness                                  Score: 255  Moves: 189 ]
-You embrace John Ryder intending to give him a quick kiss as thanks for helping you claim your inheritance.  Instead, your lips meet and the stars in the gathering darkness of the spring night seem to explode. You never believed in love at first sight, but here, on this New England beach, you definitely decide to revise your opinion.
+You embrace John Ryder intending to give him a quick kiss as thanks for helping you claim your inheritance.  Instead, your lips meet and the stars in the gathering darkness of the spring night seem to explode.
+You never believed in love at first sight, but here, on this New England beach, you definitely decide to revise your opinion.
 
-Your legacy has been fulfilled:  you have a lovely (if mysterious) home
-and the promise of a fortune to keep it maintained;  you have discovered
-a grandmother and set her ghost free in the knowledge that her child and
-grandchild have been happy;  and finally, you have found someone with
-whom you will share the rest of your days.
-  You and John will go on to buy the neglected property on the eastern
-edge of town, and your daughters Lily and Eliza will become rich in the
-future from the sale of this land.
-  For now, though, as you rest your head against his shoulder, you smile
-as you look down the corridors of the future and see that you will
-never be alone again because
+Your legacy has been fulfilled:  you have a lovely (if mysterious) home and the promise of a fortune to keep it maintained;  you have discovered a grandmother and set her ghost free in the knowledge that her child and grandchild have been happy;  and finally, you have found someone with whom you will share the rest of your days.
+  You and John will go on to buy the neglected property on the eastern edge of town, and your daughters Lily and Eliza will become rich in the future from the sale of this land.
+  For now, though, as you rest your head against his shoulder, you smile as you look down the corridors of the future and see that you will never be alone again because
    John Ryder is with you.
 
 ***** You have won! *****
 
-Your score is 255 (out of 265 possible). You have visited 58 locations (out of 85 in the game)
+Your score is 255 (out of 265 possible).
+You have visited 58 locations (out of 85 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

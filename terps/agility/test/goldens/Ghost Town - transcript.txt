@@ -22,16 +22,7 @@ This game is being executed by:
 Choose <A>GiliTy Information or <other> to start the game
 
                                   *
-You are a prospecter searching for gold and adventure. Another old
-prospector has told you a story of a fabulous mine and an even richer
-old ghost town near by the mine. While the town is supposedly deserted
-there have been rumors of strange noises, gun fights and terrifying
-screams coming from the place. One local rancher even mentioned that
-his daughter (visiting from Boston) had disappeared one night. Most
-folks suspected she had taken up with a traveling man, but who will
-ever know.  You have hiked long and hard for days only to find youself
-lost in a trackless prairie with nothing but your wits to save
-your life . . . . . . . . .
+You are a prospecter searching for gold and adventure. Another old prospector has told you a story of a fabulous mine and an even richer old ghost town near by the mine. While the town is supposedly deserted there have been rumors of strange noises, gun fights and terrifying screams coming from the place. One local rancher even mentioned that his daughter (visiting from Boston) had disappeared one night. Most folks suspected she had taken up with a traveling man, but who will ever know.  You have hiked long and hard for days only to find youself lost in a trackless prairie with nothing but your wits to save your life . . . . . . . . .
                                   *
                                   *
 
@@ -261,13 +252,12 @@ You pick up the iron axe.
 
 > s
 [ Dirt road                                            Score: 110  Moves: 52 ]
-You are on a dirt road that runs, roughly, North and South. The East and West borders of which are fenced with mean looking barbed wire strung in 4 layers on old Manzanita posts. South you see a town. It appears to be almost deserted except for a wisp of smoke coming from one of the buildings.
+You are on a dirt road that runs, roughly, North and South.
+The East and West borders of which are fenced with mean looking barbed wire strung in 4 layers on old Manzanita posts. South you see a town. It appears to be almost deserted except for a wisp of smoke coming from one of the buildings.
 
 > s
 [ Rutted street                                        Score: 110  Moves: 53 ]
-You are on a rutted street that goes North and South. On the East side of
-the street is an old Saloon. West is a Hotel. The buildings are faded and
-on the Gaudy paint is peeling from them.
+You are on a rutted street that goes North and South. On the East side of the street is an old Saloon. West is a Hotel. The buildings are faded and on the Gaudy paint is peeling from them.
                 THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
            As if it might vanish in a puff of smoke on a hot day!
 
@@ -334,9 +324,7 @@ You are in a Saloon. Dust and cobwebs lie everywhere. There are bullet holes in 
 
 > w
 [ Rutted street                                        Score: 131  Moves: 66 ]
-You are on a rutted street that goes North and South. On the East side of
-the street is an old Saloon. West is a Hotel. The buildings are faded and
-on the Gaudy paint is peeling from them.
+You are on a rutted street that goes North and South. On the East side of the street is an old Saloon. West is a Hotel. The buildings are faded and on the Gaudy paint is peeling from them.
                 THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
            As if it might vanish in a puff of smoke on a hot day!
 
@@ -390,9 +378,7 @@ You are in the lobby of the old brimstone Hotel. The threadbare carpet attests t
 
 > e
 [ Rutted street                                        Score: 143  Moves: 77 ]
-You are on a rutted street that goes North and South. On the East side of
-the street is an old Saloon. West is a Hotel. The buildings are faded and
-on the Gaudy paint is peeling from them.
+You are on a rutted street that goes North and South. On the East side of the street is an old Saloon. West is a Hotel. The buildings are faded and on the Gaudy paint is peeling from them.
                 THE ENTIRE TOWN HAS AN UNREAL FEEL ABOUT IT!
            As if it might vanish in a puff of smoke on a hot day!
 
@@ -450,8 +436,7 @@ You pick up the six gun.
 
 > w
 [ WILL'S FAR-TO-GO BANK                                Score: 149  Moves: 90 ]
-You are in the bank. West is a large, open Vault. East is the street.
-A sign on the wall says "Bank robbers will be hung, shot and otherwise
+You are in the bank. West is a large, open Vault. East is the street. A sign on the wall says "Bank robbers will be hung, shot and otherwise
                          punished severely!"
 
 > w
@@ -574,9 +559,7 @@ Inside the coffin
 [ Safety                                              Score: 284  Moves: 115 ]
 You hear a click, the coffin opens and you stand up. You help the girl to her feet as well.
 
-You have reached the safety of the girl's Father's Ranch. The Undertaker
-was actually the girl's Father in diguise. She jumps for joy and embrasses
-you.  You have won this game
+You have reached the safety of the girl's Father's Ranch. The Undertaker was actually the girl's Father in diguise. She jumps for joy and embrasses you.  You have won this game
                                 *
                                * *
 Enter "Q" to end the game.
@@ -585,4 +568,5 @@ Enter "Q" to end the game.
 [q -> quit]
 
 Are you sure you want to quit?  y
-Your score is 284 (out of 296 possible). You have visited 56 locations (out of 88 in the game)
+Your score is 284 (out of 296 possible).
+You have visited 56 locations (out of 88 in the game)
