@@ -220,6 +220,8 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
  * would have: a row runs on into the next unless a line feed ended it, or
  * it ends a sentence with three columns or more to spare, or the next row's
  * first word and a space would have fitted in it with a column to spare.
+ * A row set in runs on without its margin, unless it is set in two columns
+ * further than the one before, as a paragraph's first row is.
  * A word broken with a hyphen at a row's end is joined, keeping the hyphen
  * as hyphen_join() says, and leaving out one that starts the next row as
  * well (Subsunk's "majest-" "-ically"). Blank rows between text are one
@@ -228,7 +230,8 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 static void screen_print_prose(const screen_row *rows, int from, int nrows,
 			       int printed, int trim)
 {
-    int r, i, n, word, spare, blank = 0, prev_n = 0, skip, held = 0;
+    int r, i, n, word, spare, blank = 0, prev_n = 0, prev_lead = 0, skip;
+    int held = 0;
     const screen_row *prev = NULL;
 
     for (r = from; r < nrows; r++)
@@ -252,10 +255,20 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	{
 	    unsigned short last = prev->cells[prev_n - 1];
 
+	    int lead = skip;
+
+	    /* a row set in runs on like any other, without its margin */
+	    while (lead < n && row->cells[lead] == ' ')
+		lead++;
 	    spare = SCREEN_COLS - prev_n;
-	    for (word = skip; word < n && row->cells[word] != ' '; word++)
+	    for (word = lead; word < n && row->cells[word] != ' '; word++)
 		;
-	    word -= skip;
+	    word -= lead;
+	    if (lead >= prev_lead + 2)
+		word = 0;	/* a paragraph's first row, or one centred */
+	    for (i = 0; i < n && lead > skip; i++)
+		if (row->cells[i] >= 256)
+		    word = 0;	/* or one set in beside a graphic */
 	    if (prev->fed || word_would_fit(word, spare)
 		|| (spare >= 3 && ends_sentence(last)
 		    && !(last == '.' && abbreviation(prev, prev_n))))
@@ -284,7 +297,10 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 			| (skip + rl < n && row->cells[skip + rl] == '-') << 1));
 	    }
 	    else
+	    {
 		out_char(' ');
+		skip = lead;
+	    }
 	}
 	blank = 0;
 	held = row_hyphen(row, n);
@@ -302,6 +318,9 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    }
 	prev = row;
 	prev_n = n;
+	for (prev_lead = 0; prev_lead < n && row->cells[prev_lead] == ' ';
+	     prev_lead++)
+	    ;
     }
     if (held)
 	out_char('-');
@@ -364,6 +383,12 @@ static int screen_print_span(const screen_row *rows,
     case ROWS_DROPCAP:
 	screen_row_print(row, span->cap,
 			 (uchar)(row[1].cells[span->cap] - 256), plain);
+	return 1;
+    case ROWS_PROSE:
+	glk_set_style(style_Normal);
+	screen_print_prose(rows, span->from, span->to, 0, 0);
+	out_char('\n');
+	glk_set_style(style_Preformatted);
 	return 1;
     default:
 	screen_row_print(row, -1, 0, plain);
@@ -433,7 +458,7 @@ static void print_captured_screen(void)
     {
 	unsigned skip = 0;
 
-	screen_span(rows, nrows, plain, plan.page, r, 0, &span);
+	screen_span(rows, nrows, plain, plan.page, plan.prose, r, 0, &span);
 	if (span.kind == ROWS_BLANK)
 	{
 	    blanks = printed;
@@ -445,7 +470,8 @@ static void print_captured_screen(void)
 	while (!screen_print_span(rows, &span, plain))
 	{
 	    skip |= 1u << span.kind;
-	    screen_span(rows, nrows, plain, plan.page, r, skip, &span);
+	    screen_span(rows, nrows, plain, plan.page, plan.prose, r, skip,
+			&span);
 	}
 	if (span.kind == ROWS_BOX && plan.prose < span.to)
 	    plan.prose = span.to;	/* its paragraph ran into the text */

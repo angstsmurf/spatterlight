@@ -26,7 +26,7 @@ int cell_coloured(uchar attr, uchar plain);	/* a paper of its own */
 int row_coloured(const screen_row *row, uchar plain);	/* a picture */
 int row_blank(const screen_row *row);		/* only spaces */
 int row_has_coloured_graphic(const screen_row *row, uchar plain);
-int row_prose(const screen_row *row, uchar plain);	/* running text */
+int row_prose(const screen_row *rows, int nrows, int r, uchar plain);	/* running text */
 int row_text_len(const screen_row *row);	/* without trailing spaces */
 int row_picture_end(const screen_row *row, int n, uchar plain);
 int cell_in_picture(const screen_row *row, int i, int last, uchar plain);
@@ -48,6 +48,10 @@ int screen_prose_start(const screen_row *rows, int nrows, uchar plain);
  * all, are laid out as a page. */
 int rows_set_in(int text, int set, int chars);
 
+/* The most columns a paragraph is indented by: text set in further is
+ * centred, or laid out. */
+#define PARAGRAPH_INDENT 5
+
 /* Whether cap.raw is laid out with spaces as a screen of its own. */
 int screen_laid_out(int loose);
 
@@ -60,7 +64,11 @@ struct screen_plan
     int page;			/* coloured edge to edge (rows_page) */
 };
 
-enum rows_kind { ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN };
+enum rows_kind
+{
+    ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN,
+    ROWS_PROSE			/* rows of text that run on */
+};
 
 /* A span of rows [from, to) of one kind (screen_span). */
 struct rows_span
@@ -74,7 +82,7 @@ struct rows_span
 void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
 		 struct screen_plan *plan);
 void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
-		 int r, unsigned skip, struct rows_span *span);
+		 int limit, int r, unsigned skip, struct rows_span *span);
 const char *rows_kind_name(enum rows_kind kind);
 
 #endif /* UNQUILL_LAYOUT_H */

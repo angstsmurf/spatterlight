@@ -108,10 +108,11 @@ static void check_screen(const char *name)
 	print_row("prose", &rows[r]);
     for (r = plan.head; r < plan.prose; r = span.to)
     {
-	screen_span(rows, nrows, screen_plain, plan.page, r, 0, &span);
+	screen_span(rows, nrows, screen_plain, plan.page, plan.prose, r, 0,
+		    &span);
 	print_row(rows_kind_name(span.kind), &rows[r]);
 	while (++r < span.to && r < nrows)
-	    print_row("+", &rows[r]);
+	    print_row(span.kind == ROWS_PROSE ? "prose" : "+", &rows[r]);
 	if (span.kind == ROWS_BOX && plan.prose < span.to)
 	    plan.prose = span.to;
     }

@@ -308,6 +308,150 @@ int row_text_len(const screen_row *row)
     return n;
 }
 
+/* The spaces before a row's text; its length if it has none. */
+static int row_lead(const screen_row *row)
+{
+    int lead = 0, n = row_text_len(row);
+
+    while (lead < n && row->cells[lead] == ' ')
+	lead++;
+    return lead;
+}
+
+/* Whether row r has text, and the spaces before it if so, as *lead. */
+static int row_text_at(const screen_row *rows, int nrows, int r, int *lead)
+{
+    if (r < 0 || r >= nrows || row_text_len(&rows[r]) == 0)
+	return 0;
+    *lead = row_lead(&rows[r]);
+    return 1;
+}
+
+/* Whether a row is filled: the next row's first word, and a space, would
+ * not have fitted after its text, so the text was wrapped there. A list of
+ * short lines, or a sign's, leaves room for it. */
+static int row_filled(const screen_row *row, const screen_row *next)
+{
+    int n = row_text_len(next), lead = row_lead(next), word = lead;
+
+    while (word < n && next->cells[word] != ' ')
+	word++;
+    return !word_would_fit(word - lead, SCREEN_COLS - row_text_len(row));
+}
+
+/* Whether a row starts as an item of a menu does, with a number or a
+ * graphic for a bullet (Four Minutes to Midnight's "[2]STRIKES/MAIN
+ * SITINGS"), or is no text at all: one long word, a row of one character
+ * (Randy Warner's ground, rows of "o"). */
+static int row_item(const screen_row *row)
+{
+    int n = row_text_len(row), lead = row_lead(row), i;
+
+    if (lead >= n)
+	return 0;
+    if (row->cells[lead] >= 256
+	|| (row->cells[lead] >= '0' && row->cells[lead] <= '9'))
+	return 1;
+    for (i = lead; i < n; i++)
+	if (row->cells[i] == ' ')
+	    return 0;
+    return n - lead > SCREEN_COLS / 2;
+}
+
+/* Whether a sentence ends in a row: a word ends with a full stop, or with
+ * "!" or "?". */
+static int row_ends_sentence(const screen_row *row)
+{
+    int n = row_text_len(row), i;
+
+    for (i = 1; i < n; i++)
+	if ((row->cells[i] == '.' || row->cells[i] == '!'
+	     || row->cells[i] == '?')
+	    && row->cells[i - 1] != ' '
+	    && (i + 1 == n || row->cells[i + 1] == ' '))
+	    return 1;
+    return 0;
+}
+
+/* Whether rows from..to-1 run on as text: rows are filled, more of them
+ * than stop short in mid sentence (a narrow column, as Evil Realm's
+ * justified one, is laid out), no two in a row are items, and a sentence
+ * ends in them. A title page's long lines
+ * fill their rows too, with no sentence in them (Subsunk's "BY PETER
+ * TORRANCE & COLIN LIDDLE" over 'WRITTEN USING"THE QUILL"DATABASE'). */
+static int rows_run_on(const screen_row *rows, int from, int to)
+{
+    int k, n, filled = 0, sentence = 0, is_short = 0;
+
+    for (k = from; k < to; k++)
+    {
+	sentence |= row_ends_sentence(&rows[k]);
+	if (k + 1 == to)
+	    break;
+	if (row_item(&rows[k]) && row_item(&rows[k + 1]))
+	    return 0;
+	n = row_text_len(&rows[k]);
+	if (row_filled(&rows[k], &rows[k + 1]))
+	    filled++;
+	else if (n && rows[k].cells[n - 1] != '.' && rows[k].cells[n - 1] != '!'
+		 && rows[k].cells[n - 1] != '?' && rows[k].cells[n - 1] != ':'
+		 && rows[k].cells[n - 1] != '-')
+	    is_short++;
+    }
+    return filled && filled >= is_short && sentence;
+}
+
+/* Whether row r is set in as running text is, not as a page is laid out:
+ * by a few columns, and either
+ *
+ *   - alone among its neighbours, filled, with text nearer the left edge
+ *     after it: a paragraph's first row (Doomlords' "  You're in a swamp, tufts of").
+ *     One that ends the text, or a part of it, follows text at the left
+ *     edge ("  Exits lead:- N W"). A row under one set in further is a
+ *     sign's last line, not a paragraph (Matchmaker's "BOOTMAKER TO
+ *     ROYALTY", under "BY APPOINTMENT");
+ *   - one of several rows set in alike, one of which is filled: a text
+ *     with a margin (The Black Tower's rooms, two columns in).
+ *
+ * Rows set in under a graphic are an item's under its bullet (The Fourth
+ * Dimension's help) or the text beside a drawn initial (Ghoulies). */
+static int row_indented(const screen_row *rows, int nrows, int r)
+{
+    int lead, other, from = r, to = r + 1, n, above, below;
+
+    if (!row_text_at(rows, nrows, r, &lead) || lead < 1
+	|| lead > PARAGRAPH_INDENT)
+	return 0;
+    while (row_text_at(rows, nrows, from - 1, &other) && other == lead)
+	from--;
+    while (row_text_at(rows, nrows, to, &other) && other == lead)
+	to++;
+    /* set in under a graphic, a bullet or a drawn initial, not as text */
+    if (from > 0)
+	for (n = 0; n < lead && n < rows[from - 1].n; n++)
+	    if (rows[from - 1].cells[n] >= 256)
+		return 0;
+    /* or beside one (Paradise in Microdot's pictures at the right) */
+    for (other = from; other < to; other++)
+	for (n = 0; n < rows[other].n; n++)
+	    if (rows[other].cells[n] >= 256)
+		return 0;
+    if (to - from > 1)
+	return rows_run_on(rows, from, to);
+    above = row_text_at(rows, nrows, r - 1, &other) ? other : -1;
+    below = row_text_at(rows, nrows, r + 1, &other) ? other : -1;
+    if (above > PARAGRAPH_INDENT)
+	return 0;
+    /* a centred row that starts the text is its title */
+    n = row_text_len(&rows[r]);
+    if (above < 0 && lead > 1 && lead - (SCREEN_COLS - n) >= -1
+	&& lead - (SCREEN_COLS - n) <= 1)
+	return 0;
+    if (below >= 0)
+	return below < lead && row_filled(&rows[r], &rows[r + 1]);
+    return above == 0;
+}
+
 /* Whether the text captured is laid out with spaces as a screen of its own:
  * rows of text with columns blank on both sides of them, centred or set in.
  * Blizzard Pass on the C64 pads every line of its title page out to the 40
@@ -355,15 +499,18 @@ int rows_set_in(int text, int set, int chars)
     return set >= 2 && set * 2 >= text && chars * 3 <= text * SCREEN_COLS * 2;
 }
 
-/* Whether a row is text: not set in, its graphics, if any, uncoloured and
- * fewer than its letters (Custerd's Quest's quotes round "Great"). Letters
- * may be coloured, as they print as plain text: Subsunk's on the C64 are
- * reversed, a grey panel under the room's picture. */
-int row_prose(const screen_row *row, uchar plain)
+/* Whether row r is text: not set in, unless as running text is
+ * (row_indented), its graphics, if any, uncoloured and fewer than its
+ * letters (Custerd's Quest's quotes round "Great"). Letters may be
+ * coloured, as they print as plain text: Subsunk's on the C64 are reversed,
+ * a grey panel under the room's picture. */
+int row_prose(const screen_row *rows, int nrows, int r, uchar plain)
 {
+    const screen_row *row = &rows[r];
     int i, n = row_text_len(row), letters = 0, graphics = 0;
 
-    if (n >= 2 && row->cells[0] == ' ' && row->cells[1] == ' ')
+    if (n >= 2 && row->cells[0] == ' ' && row->cells[1] == ' '
+	&& !row_indented(rows, nrows, r))
 	return 0;
     for (i = 0; i < n; i++)
 	if (row->cells[i] >= 256)
@@ -391,7 +538,7 @@ int screen_prose_start(const screen_row *rows, int nrows, uchar plain)
 {
     int r = nrows, i;
 
-    while (r > 0 && (rows[r - 1].n == 0 || row_prose(&rows[r - 1], plain))
+    while (r > 0 && (rows[r - 1].n == 0 || row_prose(rows, nrows, r - 1, plain))
 	   && !rows_dropcap(rows, nrows, r - 2) && !rows_dropcap(rows, nrows, r - 1))
 	r--;
     for (i = r; i < nrows && rows[i].n == 0; i++)
@@ -487,6 +634,36 @@ static int screen_box_end(const screen_row *rows, int nrows, int r, int w,
     return end;
 }
 
+/* The row after the rows of text that run on from row r, among the rows
+ * printed as the screen shows them; r if there are none. Fantasy's rooms
+ * are text between two rows of graphics, and Diamond Trail's story stands
+ * between its centred title and its credits. Such rows are text
+ * (row_prose) with no graphics, two or more, and one of them is filled
+ * (row_filled): rows that leave room for the next one's first word are a
+ * list, or a sign. Rows beside a picture's rows stay as the screen shows
+ * them, so that they meet (Hampstead's frame). */
+static int screen_text_end(const screen_row *rows, int nrows, int r,
+			   int limit, uchar plain)
+{
+    int end, i;
+
+    if (r > 0 && (row_has_coloured_graphic(&rows[r - 1], plain)
+		  || rows_dropcap(rows, nrows, r - 1)))
+	return r;
+    for (end = r; end < limit && rows[end].n != 0
+		  && row_prose(rows, nrows, end, plain)
+		  && !rows_dropcap(rows, nrows, end); end++)
+    {
+	for (i = 0; i < rows[end].n; i++)
+	    if (rows[end].cells[i] >= 256)
+		return r;
+    }
+    if (end - r < 2 || !rows_run_on(rows, r, end)
+	|| (end < nrows && row_has_coloured_graphic(&rows[end], plain)))
+	return r;
+    return end;
+}
+
 /* How the screen's rows divide: rows of text at the start that run on as
  * text, before its first picture or row set in (Twelve Days' courtyard,
  * above a row of hearts drawn with its font), those at the end
@@ -500,7 +677,7 @@ void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
     plan->prose = screen_prose_start(rows, nrows, plain);
     plan->page = !glyphs && rows_page(rows, nrows, plain);
     for (head = 0; head < plan->prose
-		   && (rows[head].n == 0 || row_prose(&rows[head], plain))
+		   && (rows[head].n == 0 || row_prose(rows, nrows, head, plain))
 		   && !rows_dropcap(rows, nrows, head); head++)
 	text += rows[head].n != 0;
     while (head > 0 && rows[head - 1].n == 0)
@@ -517,10 +694,12 @@ void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
  * drawn as one picture, at the Spectrum's proportions, unless it goes on
  * into the rows of text next to it (Hampstead's frame round its title):
  * then each row is printed as those are, cell by cell, so that they meet.
+ * Rows of text that run on (screen_text_end), up to row `limit`, are
+ * printed as running text.
  * A drop cap is drawn as one picture hanging from its row, which takes the
  * place of the row of its lower half. Any other row is printed as it is. */
 void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
-		 int r, unsigned skip, struct rows_span *span)
+		 int limit, int r, unsigned skip, struct rows_span *span)
 {
     int end;
 
@@ -551,6 +730,13 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 	    return;
 	}
     }
+    end = screen_text_end(rows, nrows, r, limit, plain);
+    if (end > r)
+    {
+	span->kind = ROWS_PROSE;
+	span->to = end;
+	return;
+    }
     if (r + 1 < nrows)
 	span->cap = screen_dropcap(&rows[r], &rows[r + 1]);
     span->kind = span->cap >= 0 ? ROWS_DROPCAP : ROWS_PLAIN;
@@ -561,7 +747,7 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 const char *rows_kind_name(enum rows_kind kind)
 {
     static const char *const names[] = {
-	"blank", "box", "picture", "dropcap", "plain"
+	"blank", "box", "picture", "dropcap", "plain", "prose"
     };
 
     return (unsigned)kind < sizeof names / sizeof *names ? names[kind] : "?";
