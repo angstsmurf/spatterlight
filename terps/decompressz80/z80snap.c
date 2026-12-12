@@ -197,7 +197,9 @@ static const uint8_t v1_end_marker[4] = { 0x00, 0xed, 0xed, 0x00 };
    what comes before the first end marker, it has to make exactly 48K, and
    the marker has to be the end of the file. The interpreters rely on this,
    so it is not relaxed for a snapshot with its marker lost or with something
-   added to it. */
+   added to it, but for one: a single 0 between the 48K and the marker,
+   which the program that saved Eurorun_Hr.z80 wrote (the byte that would
+   be at 0x10000). */
 static int ReadV1Memory(Snapshot *snap, const uint8_t *body, size_t length, int compressed)
 {
     static const int page_at[3] = { 5, 2, 0 };
@@ -216,7 +218,9 @@ static int ReadV1Memory(Snapshot *snap, const uint8_t *body, size_t length, int 
         ram48 = malloc(3 * PAGE);
         if (ram48 == NULL)
             return 0;
-        if (packed == 0 || Unpack(ram48, 3 * PAGE, body, packed) != packed) {
+        size_t used = packed ? Unpack(ram48, 3 * PAGE, body, packed) : 0;
+        if (used == 0 || (used != packed
+                          && !(used + 1 == packed && body[used] == 0))) {
             ZX_LOG("version 1 snapshot does not uncompress to 48K");
             free(ram48);
             return 0;

@@ -255,6 +255,13 @@ static void TestV1(void)
     PutByte(&b, 0x55);
     PutLE(&b, 0x00eded00, 4);
     CHECK(Rejected(&b));
+    /* but one 0 too many is let through (Eurorun_Hr.z80) */
+    b.length = 0;
+    PutV1Header(&b, 1);
+    Pack(&b, all, 3 * PAGE);
+    PutByte(&b, 0);
+    PutLE(&b, 0x00eded00, 4);
+    CHECK(!Rejected(&b));
 
     /* a run that goes past the end of the RAM */
     b.length = 0;

@@ -10044,8 +10044,14 @@ b858bf704cc614ab6ad562f6d1e94fff73a088096c03c6c7027e2db89151932e zxdb/0006907 Ro
    memory aff325da screen 3586c7f3
   dump 1 7d85e67c5864c800a43d3599df91aac66cfab29fa33a2bdef1160589d6a1c460
 b893f6fa935fb8977308cc05463e187015730f37c3c3dad877a3f43db7c5b2be zxdb/0021828 Eurorun/Eurorun_Hr.z80
-  *** Fatal Error ***
-  'zxdb/0021828 Eurorun/Eurorun_Hr.z80' is not a usable Spectrum .z80 snapshot.
+  Quill signature found.
+  .z80 snapshot loaded.
+  part 1/1 tape arch zx base 5c00 size a400 dbver 0
+   header udg f73a sys 6aa3 vocab a219 dict 0000 loc 8f74 obj 8107 msg 9f15 conn a175 pos a651 map 0000 proc 7bef resp 75d1
+   counts obj 100 loc 82 msg 73 sys 0 carry 10 early 0 0 0 colours 04
+   runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 2 0 0 167 koi7 0 lower 0 wedge 0
+   memory 2cf4e70b screen 1759270b
+  dump 1 d0f339f035299c48ec1509c39ce0a4ee93af1721948e285e5c9f1840eb0bba74
 b8bf8756850e5c579415feed17c8d2d182afffd3f6987f19a7be547224ff0def cpcquill/tosec_dsk/Alien Planet _1990__The Guild__GB_/Alien Planet (1990)(The Guild)(GB).dsk
   .dsk disk image loaded.
   part 1/1 disk arch cpc base 1b00 size a500 dbver 10
