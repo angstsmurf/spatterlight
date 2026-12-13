@@ -67,7 +67,8 @@ struct screen_plan
 enum rows_kind
 {
     ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN,
-    ROWS_PROSE			/* rows of text that run on */
+    ROWS_PROSE,			/* rows of text that run on */
+    ROWS_MARGIN			/* a picture at the left, text beside it */
 };
 
 /* A span of rows [from, to) of one kind (screen_span). */
@@ -75,7 +76,9 @@ struct rows_span
 {
     enum rows_kind kind;
     int from, to;
-    int w, h;			/* a framed initial's columns and rows */
+    int w, h;			/* a framed initial's or margin picture's
+				 * columns and rows */
+    int col;			/* a margin picture's first column */
     int cap;			/* a drop cap's column, or -1 */
 };
 

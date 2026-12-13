@@ -660,6 +660,114 @@ int screen_box(const screen_row *rows, int nrows, int r, int *w, int *h)
     return 1;
 }
 
+/* Whether a row has a graphic. */
+static int row_has_graphic(const screen_row *row)
+{
+    int i;
+
+    for (i = 0; i < row->n; i++)
+	if (row->cells[i] >= 256)
+	    return 1;
+    return 0;
+}
+
+/* The graphics of a row in the columns before `limit`: their first and
+ * last column and how many there are, and the first column of anything
+ * else; 0 if it has a graphic at or past the limit, or one on a paper of
+ * its own, or a character before or right after one of them. */
+static int row_margin_art(const screen_row *row, int limit, uchar plain,
+			  int *first, int *last, int *count, int *text)
+{
+    int i;
+
+    *first = SCREEN_COLS;
+    *last = -1;
+    *count = 0;
+    *text = row->n;
+    for (i = 0; i < row->n; i++)
+    {
+	unsigned short cell = row->cells[i];
+
+	if (cell >= 256)
+	{
+	    if (i >= limit || *text < row->n
+		|| cell_coloured(row->attrs[i], plain))
+		return 0;
+	    if (*first > i)
+		*first = i;
+	    *last = i;
+	    (*count)++;
+	}
+	else if (cell != ' ' && *text == row->n)
+	{
+	    if (i == *last + 1 && *count)
+		return 0;	/* a word with a graphic in it */
+	    *text = i;
+	}
+    }
+    return 1;
+}
+
+/* A picture drawn in line graphics at the left of row `r` and the rows
+ * under it, with text only to the right of it: 24 Horas's "24", sixteen
+ * rows tall, its credits set beside it. Its rows each have graphics in the
+ * same columns, at most a third of the screen across from `*col`, `*w`
+ * wide, and the text after them; rows of spaces may come between. It is
+ * four rows or more, with twice as many graphics as rows and text beside
+ * two of them: a column of bullets in a list is not a picture. Like a
+ * framed initial, it may run on into the rows planned as prose. */
+static int screen_margin_art(const screen_row *rows, int nrows, int r,
+			     uchar plain, int *col, int *w, int *h)
+{
+    int limit = SCREEN_COLS / 3, end, k, lo, hi, beside, graphics, art;
+    int first, last, count, text;
+
+    for (;;)
+    {
+	lo = SCREEN_COLS;
+	hi = -1;
+	graphics = art = 0;
+	for (end = k = r; k < nrows; k++)
+	{
+	    if (rows[k].n == 0 || row_blank(&rows[k]))
+		continue;
+	    if (!row_margin_art(&rows[k], limit, plain, &first, &last, &count,
+				&text) || !count)
+		break;
+	    lo = first < lo ? first : lo;
+	    hi = last > hi ? last : hi;
+	    graphics += count;
+	    art++;
+	    end = k + 1;
+	}
+	if (end == r)
+	    return 0;
+	/* the text must clear every row's graphics: if not, end before it */
+	for (k = r, beside = 0; k < end; k++)
+	{
+	    if (!row_margin_art(&rows[k], limit, plain, &first, &last, &count,
+				&text))
+		break;
+	    if (text < rows[k].n && text <= hi + 1)
+		break;
+	    beside += text < rows[k].n;
+	}
+	if (k == end)
+	    break;
+	limit = hi;	/* the rows up to the one that is in the way */
+	if (limit <= 0)
+	    return 0;
+    }
+    if (art < 4 || graphics < 2 * art || beside < 2 || hi - lo < 1
+	|| (r > 0 && row_has_graphic(&rows[r - 1]))
+	|| (end < nrows && row_has_graphic(&rows[end])))
+	return 0;		/* part of a bigger picture (Gize's speaker) */
+    *col = lo;
+    *w = hi - lo + 1;
+    *h = end - r;
+    return 1;
+}
+
 /* The row after the paragraph round a framed initial `w` columns wide and
  * `h` rows tall at row r: the rows under it that are set in by its width
  * go on with the text beside it. */
@@ -752,6 +860,7 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
     span->to = r + 1;
     span->w = span->h = 0;
     span->cap = -1;
+    span->col = 0;
     if (rows[r].n == 0 || (page && row_blank(&rows[r])))
     {
 	span->kind = ROWS_BLANK;
@@ -761,6 +870,14 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
     {
 	span->kind = ROWS_BOX;
 	span->to = screen_box_end(rows, nrows, r, span->w, span->h);
+	return;
+    }
+    if (!(skip & 1u << ROWS_MARGIN)
+	&& screen_margin_art(rows, nrows, r, plain, &span->col, &span->w,
+			     &span->h))
+    {
+	span->kind = ROWS_MARGIN;
+	span->to = r + span->h;
 	return;
     }
     if (!(skip & 1u << ROWS_PICTURE) && row_coloured(&rows[r], plain))
@@ -792,7 +909,7 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 const char *rows_kind_name(enum rows_kind kind)
 {
     static const char *const names[] = {
-	"blank", "box", "picture", "dropcap", "plain", "prose"
+	"blank", "box", "picture", "dropcap", "plain", "prose", "margin"
     };
 
     return (unsigned)kind < sizeof names / sizeof *names ? names[kind] : "?";

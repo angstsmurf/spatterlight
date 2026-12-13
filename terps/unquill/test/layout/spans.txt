@@ -1,44 +1,44 @@
 == 24_horas: spectrum, graphics
-plain   |  ┌──┐|
-plain   |  └┌┐│|
-plain   |  ──┘│      Escrito por|
-plain   |  │──┘|
-plain   |  ││     Nuno Miguel Leitáo|
-plain   |  │└┘┐|
-plain   |  └──┘        Para o|
-blank   ||
-plain   |    #┐     CLUBE NACIONAL|
-picture |   # │|
-plain   |  #  │      DE AVENTURA|
-plain   |  │  │|
-plain   |  │   ┐|
-plain   |  ──┐ ┌|
-plain   |    │ │|
-plain   |     ─|
+margin  |  ┌──┐|
++       |  └┌┐│|
++       |  ──┘│      Escrito por|
++       |  │──┘|
++       |  ││     Nuno Miguel Leitáo|
++       |  │└┘┐|
++       |  └──┘        Para o|
++       ||
++       |    #┐     CLUBE NACIONAL|
++       |   # │|
++       |  #  │      DE AVENTURA|
++       |  │  │|
++       |  │   ┐|
++       |  ──┐ ┌|
++       |    │ │|
++       |     ─|
 plain   |              HORAS             |
 == 99y: spectrum, graphics
-plain   |e██████████████████████████████f|
-plain   |█e                            f |
-plain   |  xyz## PRESENTERAR -----------█|
+plain   |#██████████████████████████████#|
+plain   |█#                            # |
+plain   |  ##### PRESENTERAR -----------█|
 plain   |█                              █|
-plain   |█    ab ab ##                  █|
-plain   |█    c┘ c┘  │                  █|
+plain   |█    ## ## ##                  █|
+plain   |█    #┘ #┘  │                  █|
 plain   |█     │  │                     █|
-plain   |█    cd cd    KILOPRIS:99£     █|
+plain   |█    ## ##    KILOPRIS:99£     █|
 plain   |█ SKRIVET MED THE QUILL FRÅN   █|
-plain   |█ GILSOFT ©#984 AV xyz###986   █|
+plain   |█ GILSOFT ©#984 AV ######986   █|
 plain   |█ EFTER ETT MYCKET SÄMRE       █|
 plain   |█ ORIGINALPROGRAM.             █|
-plain   |█g                            h█|
-plain   |g               ███████████████h|
-prose   ||
-prose   |ef  ef  ef  ef  ef  ef  ef  ef|
-prose   |  gh  gh  gh  gh  gh  gh  gh  gh|
-prose   |DETTA PROGRAM ÄR FREEWARE,      |
+picture |█#                            #█|
++       |#               ███████████████#|
+blank   ||
+picture |##  ##  ##  ##  ##  ##  ##  ##|
++       |  ##  ##  ##  ##  ##  ##  ##  ##|
+plain   |DETTA PROGRAM ÄR FREEWARE,      |
 prose   |VILKET INNEBÄR ATT DU FÅR       |
 prose   |KOPIERA DET HUR DU VILL (INOM   |
 prose   |RIMLIGA GRÄNSER).               |
-prose   |ghghghghghghghghghghghghghghghgh|
+picture |################################|
 == 99y 2: spectrum, graphics
 prose   |efefefefefefefefefefefefefefefef|
 plain   |         INSTRUKTIONER.         |
@@ -18979,21 +18979,21 @@ prose   |A very deep hole|
 plain   |  ▞▞▞▞▞▖ WATER  |
 prose   |A hungry looking vulture!|
 == gize 10: spectrum, graphics
-picture |   ##|
-plain   |  #┌┐#          THE SPHINX|
-picture |  ####|
-plain   |  #││#          I stand between|
-prose   | ┌│┘└│┐         its paws.|
-prose   |───  ───        Paths N and W.|
+margin  |   ##|
++       |  #┌┐#          THE SPHINX|
++       |  ####|
++       |  #││#          I stand between|
++       | ┌│┘└│┐         its paws.|
++       |───  ───        Paths N and W.|
 prose   |I can also see:-|
 prose   |A granite obelix|
 == gize 11: spectrum, graphics
-picture |   ##|
-plain   |  #┌┐#          THE SPHINX|
-picture |  ####|
-plain   |  #││#          I stand between|
-prose   | ┌│┘└│┐         its paws.|
-prose   |───  ───        Paths N and W.|
+margin  |   ##|
++       |  #┌┐#          THE SPHINX|
++       |  ####|
++       |  #││#          I stand between|
++       | ┌│┘└│┐         its paws.|
++       |───  ───        Paths N and W.|
 prose   |I can also see:-|
 prose   |Some writing|
 prose   |An inscription|
@@ -19010,10 +19010,10 @@ plain   |That Darkness give way to Light |
 plain   |And Life give Illusion of Death.|
 picture |┌┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┐|
 == gize 13: spectrum, graphics
-plain   |   ##           I am on rocky|
-plain   |  #└┘#          ground behind|
-plain   |  #││#          what must be|
-prose   | ┌─││─┐         the Sphinx.|
+margin  |   ##           I am on rocky|
++       |  #└┘#          ground behind|
++       |  #││#          what must be|
++       | ┌─││─┐         the Sphinx.|
 prose   |""""""""        Paths go E and N|
 == gize 14: spectrum, graphics
 prose   |A roughly level area on the East|
@@ -19220,12 +19220,12 @@ picture |         #    ##    │  #|
 plain   |       ────|
 blank   ||
 == gize 32: spectrum, graphics
-picture |   ##|
-plain   |  #┌┐#          THE SPHINX|
-picture |  ####|
-plain   |  #││#          I stand between|
-prose   | ┌│┘└│┐         its paws.|
-prose   |───  ───        Paths N and W.|
+margin  |   ##|
++       |  #┌┐#          THE SPHINX|
++       |  ####|
++       |  #││#          I stand between|
++       | ┌│┘└│┐         its paws.|
++       |───  ───        Paths N and W.|
 prose   |I can also see:-|
 prose   |Some writing|
 prose   |A granite obelix|
@@ -21058,10 +21058,10 @@ prose   |Slime lizards ...!              |
 prose   |They are wide-awake and watching|
 prose   |your every move. Careful now    |
 == here_be_tygers 25: spectrum, graphics
-picture |  ##|
-plain   |  ##  Up pops an old friend !|
-picture |  ##|
-plain   |  ## "A brilliant performance.|
+margin  |  ##|
++       |  ##  Up pops an old friend !|
++       |  ##|
++       |  ## "A brilliant performance.|
 prose   |You have completed a task of|
 prose   |mind-boggling importance ...|
 prose   |Well, let's just say you were|

@@ -363,6 +363,33 @@ static int screen_print_box(const screen_row *rows, const struct rows_span *span
     return 1;
 }
 
+/* Print the picture `span` (a ROWS_MARGIN) in the left margin, and each
+ * row's text beside it on a line of its own, as the screen sets it: 24
+ * Horas's credits, one centred line to every other row. Returns 0 if the
+ * picture can't be drawn. */
+static int screen_print_margin(const screen_row *rows,
+			       const struct rows_span *span, uchar plain)
+{
+    int r, i, n, end = span->col + span->w;
+
+    if (!draw_colour_margin(rows + span->from, span->h, span->col, span->w,
+			    plain))
+	return 0;
+    glk_set_style(style_Normal);
+    for (r = span->from; r < span->to; r++)
+    {
+	n = row_text_len(&rows[r]);
+	for (i = end; i < n && rows[r].cells[i] == ' '; i++)
+	    ;
+	for (; i < n; i++)
+	    out_char((uchar)rows[r].cells[i]);
+	out_char('\n');
+    }
+    glk_window_flow_break(mainwin);
+    glk_set_style(style_Preformatted);
+    return 1;
+}
+
 /* Print a span of rows as screen_span() says; 0 if it is a picture that
  * can't be drawn. */
 static int screen_print_span(const screen_row *rows,
@@ -374,6 +401,8 @@ static int screen_print_span(const screen_row *rows,
     {
     case ROWS_BOX:
 	return screen_print_box(rows, span, plain);
+    case ROWS_MARGIN:
+	return screen_print_margin(rows, span, plain);
     case ROWS_PICTURE:
 	if (!draw_colour_cells(row, span->to - span->from, 0, SCREEN_COLS,
 			       plain, 1))
@@ -473,7 +502,8 @@ static void print_captured_screen(void)
 	    screen_span(rows, nrows, plain, plan.page, plan.prose, r, skip,
 			&span);
 	}
-	if (span.kind == ROWS_BOX && plan.prose < span.to)
+	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN)
+	    && plan.prose < span.to)
 	    plan.prose = span.to;	/* its paragraph ran into the text */
 	printed = 1;
     }

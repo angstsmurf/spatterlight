@@ -113,7 +113,8 @@ static void check_screen(const char *name)
 	print_row(rows_kind_name(span.kind), &rows[r]);
 	while (++r < span.to && r < nrows)
 	    print_row(span.kind == ROWS_PROSE ? "prose" : "+", &rows[r]);
-	if (span.kind == ROWS_BOX && plan.prose < span.to)
+	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN)
+	    && plan.prose < span.to)
 	    plan.prose = span.to;
     }
     for (r = plan.prose; r < nrows; r++)
