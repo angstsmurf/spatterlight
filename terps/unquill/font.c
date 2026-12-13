@@ -214,10 +214,13 @@ int font_starts_own(void)
 /* The symbols a font may make into graphics, and the graphics codes they
  * are printed as, from FONT_GLYPH on. The first FONT_EXTENDED are those the
  * Spectrum's keyboard has only in its extended mode, which text seldom wants
- * and fonts redefine. The rest are symbols text does use, so a font that
- * merely restyles them is common: see font_joined(). */
-const char font_symbols[FONT_SYMBOL_COUNT + 1] = "[\\]^_{|}~#$&*+<=>@";
+ * and fonts redefine. Then symbols text does use, so a font that merely
+ * restyles them is common: see font_joined(). Last the lowercase letters,
+ * which only a font of pictures makes graphics: see font_pictures(). */
+const char font_symbols[FONT_SYMBOL_COUNT + 1] =
+    "[\\]^_{|}~#$&*+<=>@abcdefghijklmnopqrstuvwxyz";
 #define FONT_EXTENDED 9
+#define FONT_LETTERS 18		/* the lowercase letters: see font_pictures() */
 
 /* The glyphs font_joined() gets wrong, by its rule, with what they are on
  * the game's screen: a picture (1) or the symbol restyled (0). They are
@@ -247,7 +250,7 @@ static int font_joined(uchar ch, const uchar rows[8])
     for (c = 0; c < (int)(sizeof font_known / sizeof font_known[0]); c++)
 	if (font_known[c].ch == ch && !memcmp(font_known[c].rows, rows, 8))
 	    return font_known[c].picture;
-    for (p = font_symbols + FONT_EXTENDED; *p; p++)
+    for (p = font_symbols + FONT_EXTENDED; p < font_symbols + FONT_LETTERS; p++)
     {
 	if ((uchar)*p == ch)
 	    continue;
@@ -266,9 +269,51 @@ static int font_joined(uchar ch, const uchar rows[8])
     return 0;
 }
 
+/* Whether a lowercase letter with no ascender is drawn as a piece of a
+ * picture: it reaches both sides of its cell, and its top row. A letter of
+ * that height leaves the top row blank, however wide it is: Mythos's
+ * italics reach both sides and the bottom. Small capitals reach the top,
+ * but leave a side for the space between letters. */
+static int font_piece(const uchar rows[8])
+{
+    uchar any = 0;
+    int r;
+
+    for (r = 0; r < 8; r++)
+	any |= rows[r];
+    return (any & 0x81) == 0x81 && rows[0];
+}
+
+/* Whether the game's font has drawn its lowercase letters as the pieces
+ * of pictures: most of those with no ascender or descender are (font_piece).
+ * 99Y's are the corners of its frames, the strokes of its big "99" and its
+ * logo, and its text is in capitals: 9 of the 13. Every other font in the
+ * corpus has at most one (Murder Hunt, Immortality Rules OK!). */
+static int font_pictures(void)
+{
+    static const char plain_letters[] = "acemnorsuvwxz";
+    static ushort chars;
+    static int pictures;
+    const char *p;
+    uchar rows[8];
+    int n = 0;
+
+    if (chars == zx_chars)
+	return pictures;
+    for (p = plain_letters; *p; p++)
+    {
+	font_rows((uchar)*p, rows);
+	n += font_redefines((uchar)*p) && font_piece(rows);
+    }
+    chars = zx_chars;
+    pictures = n * 2 > (int)sizeof plain_letters - 1;
+    return pictures;
+}
+
 /* Whether the game's font draws `ch` as a graphic: one of those symbols, in
  * a font of the game's own, unlike the ROM's. The Big Sleaze draws the
- * halves of its diamonds with { and }, and the DELTA 4 logo with [\]^|~.
+ * halves of its diamonds with { and }, and the DELTA 4 logo with [\]^|~;
+ * 99Y draws its pictures with lowercase letters (font_pictures).
  * Returns the graphics code, or 0. */
 int font_glyph(uchar ch)
 {
@@ -283,7 +328,8 @@ int font_glyph(uchar ch)
     if (!font_redefines(ch))
 	return 0;
     font_rows(ch, rows);
-    if (p - font_symbols >= FONT_EXTENDED && !font_joined(ch, rows))
+    if (p - font_symbols >= FONT_LETTERS ? !font_pictures()
+	: p - font_symbols >= FONT_EXTENDED && !font_joined(ch, rows))
 	return 0;
     return FONT_GLYPH + (int)(p - font_symbols);
 }
@@ -348,6 +394,8 @@ uchar glyph_letter(uchar ch)
 
     if (arch != ARCH_SPECTRUM)
 	return 0;
+    if (ch >= FONT_GLYPH + FONT_LETTERS && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
+	return 0;	/* a lowercase letter, drawn as a piece of a picture */
     if (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
 	font_rows((uchar)font_symbols[ch - FONT_GLYPH], glyph);
     else if (ch >= 144 && ch < 165 && udgbase >= 0x4000)

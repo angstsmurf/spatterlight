@@ -23,7 +23,7 @@ void font_set_chars(ushort chars);	/* back to a font it was in */
 /* The symbols a font may make into graphics, and the graphics codes they
  * are printed as, from FONT_GLYPH on. */
 #define FONT_GLYPH 165
-#define FONT_SYMBOL_COUNT 18
+#define FONT_SYMBOL_COUNT 44
 extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
 
 void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */

@@ -36,7 +36,7 @@
 #include "gi_blorb.h"
 
 #define GLYPH_FIRST   128
-#define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */
+#define GLYPH_COUNT   128	/* the Spectrum's to 208, the C64's to 191, the CPC's to 255 */
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
 
 static char   glyph_path[1024];

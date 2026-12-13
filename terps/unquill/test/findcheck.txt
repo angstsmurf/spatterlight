@@ -7165,7 +7165,7 @@
    counts obj 40 loc 60 msg 69 sys 32 carry 8 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0 prompts 4 30 60 90
    memory 4c2308a0 screen 6157fe74
-  dump 1 4a5b5cf76fab825de13fa0e699a53291dc1de328d47a485823f862a0b6873856
+  dump 1 5cbe66fb8068e37c7fe18defcdec698997a8fc61a2627dba19d86cce7b1f5c22
 7f7432cf8bf137a4bfd3b43d09cd47273f3679154e328e6700f6b849abf8b4fb zxdb/0006648 Malice in Wonderland/Malice In Wonderland - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.

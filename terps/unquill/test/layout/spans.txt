@@ -40,9 +40,32 @@ prose   |KOPIERA DET HUR DU VILL (INOM   |
 prose   |RIMLIGA GRÄNSER).               |
 picture |################################|
 == 99y 2: spectrum, graphics
-prose   |efefefefefefefefefefefefefefefef|
+plain   |     NU BLIR DET REKLAMTEXT|
+picture |################################|
+prose   |VI KALLAR OSS UK LEAD - HEAVY|
+prose   |METAL SOFTWARE, OCH VI GÖR FREE-|
+prose   |WARE TILL DE DATORER VI KOMMER|
+prose   |ÅT.VI HAR JUST BÖRJAT MED DET|
+prose   |HÄR.DÄRFÖR HAR VI BARA DET HÄR|
+prose   |SPELET OCH ETT ANNAT TILL|
+prose   |SPECTRUM.VI HÅLLER PÅ MED ETT|
+prose   |SPEL PÅ IBM PC I SAMMA STIL SOM|
+prose   |DET HÄR,MEN MED ARKADSCENER. DET|
+prose   |HETER BROTT OCH STRAFF OCH|
+prose   |BERÄKNAS BLI KLART UNDER|
+prose   |SOMMAREN -87.DET KOMMER NOG BLI|
+prose   |FLEST SPECTRUM-SPEL ÄNDÅ.DET|
+prose   |ANDRA SPELET HETER W8, OCH ÄR|
+prose   |ETT ARKADSPEL FÖR DIG MED SNABBA|
+prose   |REAKTIONER,LOGISKT TÄNKANDE OCH|
+prose   |EXAKTHET I VARJE RÖRELSE.|
+prose   |OM DU SJÄLV HAR GJORT ETT SPEL,|
+prose   |KAN DU RINGA OSS OCH DISKUTERA|
+prose   |VAD DU KAN FÅ FÖR DET.|
+== 99y 3: spectrum, graphics
+picture |################################|
 plain   |         INSTRUKTIONER.         |
-prose   |hghghghghghghghghghghghghghghghg|
+picture |################################|
 prose   |DU ÄR EN PERSON SOM JOBBAR MED|
 prose   |ATT RÄDDA PLANETER FRÅN|
 prose   |UNDERGÅNG.DU HAR ALDRIG GJORT|
@@ -62,7 +85,7 @@ prose   |FÖRSTA BOKSTÄVERNA I ALLA ORD,|
 prose   |JAG SKITER I RESTEN.DE SVENSKA|
 prose   |BOKSTÄVERNA FINNS PÅ:Å-#,Ä-#,Ö-#|
 prose   |SKRIV STYR FÖR ATT SE DIN STYRKA|
-== 99y 3: spectrum, graphics
+== 99y 4: spectrum, graphics
 prose   |DU STÅR NU VID EN VÄG.BILAR|
 prose   |RUSAR FÖRBI I EN HASTIGHET AV|
 prose   |##0 KNOP.SÖDERUT KAN DU SE ETT|
@@ -75,7 +98,7 @@ prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN BLODIG NAVKAPSEL|
 prose   |EN PARKERAD BIL|
-== 99y 4: spectrum, graphics
+== 99y 5: spectrum, graphics
 prose   |DU STÅR NU VID EN VÄG.BILAR|
 prose   |RUSAR FÖRBI I EN HASTIGHET AV|
 prose   |##0 KNOP.SÖDERUT KAN DU SE ETT|
@@ -87,7 +110,7 @@ prose   |SLUTLIGEN,VÄSTERUT ÄR EN KULLE.|
 prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN PARKERAD BIL|
-== 99y 5: spectrum, graphics
+== 99y 6: spectrum, graphics
 plain   |                 DU VERKAR HÄNGA|
 plain   |## ## ##         I EN TAGGIG|
 plain   |## ## ##         GRAN I EN SKOG.|
@@ -100,19 +123,19 @@ prose   |GRANEN STICKS.|
 prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN MYCKET ILSKEN HUND|
-== 99y 6: spectrum, graphics
+== 99y 7: spectrum, graphics
 prose   |DU ÄR I EN LITEN SKOG.|
 plain   | ──────────────────────|
 plain   |│                      │ÖSTERUT|
 plain   |│  ## ##   ##   ## ##  │ÄR EN|
-plain   |│  ###██#  ## m ###██# │BYGGNAD|
+plain   |│  ###██#  ## # ###██# │BYGGNAD|
 plain   |│  ## ##   ###█### ##  │OCH|
 plain   |│  ││#██#  ││#█####██# │VÄSTERUT|
 plain   |│    #██#    #█#││#██# │FORT-|
 plain   |│   #████#    │    ▐▌  │SÄTTER|
 plain   |│     ▐▌               │SKOGEN.|
 plain   | ──────────────────────|
-== 99y 7: spectrum, graphics
+== 99y 8: spectrum, graphics
 prose   |DU STÅR UTANFÖR ETT STORT VITT|
 prose   |HUS MED ETT STÄNGSEL RUNT.PÅ EN|
 prose   |SKYLT STÅR DET:|
@@ -131,7 +154,7 @@ prose   |SKOG VÄSTERUT (UTAN TROLL).|
 prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN ABAB-VAKT MED PISTOL|
-== 99y 8: spectrum, graphics
+== 99y 9: spectrum, graphics
 prose   |DU ÄR I EN STOR BYGGNAD.HÄR STÅR|
 prose   |ETT LÅNGT BORD.VID ENA VÄGGEN ÄR|
 prose   |EN KRAN ÖVER VILKEN DET STÅR EN|
@@ -143,7 +166,7 @@ prose   | BETALA PENGARNA TILL DR TÜSK.|
 plain   |────────────────────────────────|
 prose   |VÄSTERUT OCH ÄVEN ÖSTERUT ÄR|
 prose   |UTGÅNGAR.|
-== 99y 9: spectrum, graphics
+== 99y 10: spectrum, graphics
 plain   |                 DU VERKAR HÄNGA|
 plain   |## ## ##         I EN TAGGIG|
 plain   |## ## ##         GRAN I EN SKOG.|
@@ -153,7 +176,7 @@ plain   |▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ SKOGEN|
 plain   |                 FORTSÄTTER ÅT|
 plain   |                 ÖSTER.|
 prose   |GRANEN STICKS.|
-== 99y 10: spectrum, graphics
+== 99y 11: spectrum, graphics
 prose   |DU STÅR UTANFÖR EN STÄNGD|
 prose   |TUNNELBANESTATION.NORRUT ÄR ETT|
 prose   |HÅL IN I ETT LITET TORN.ÖSTERUT|
@@ -162,25 +185,25 @@ prose   |POSTKONTOR.|
 prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN GUL POSTLÅDA|
-plain   | e████f|
+picture | #████#|
 plain   |  POST█|
 picture | ──────|
 +       | ██████|
-+       | ██vv██|
++       | ██##██|
 +       | ██████|
 +       | ██████|
-== 99y 11: spectrum, graphics
+== 99y 12: spectrum, graphics
 plain   |┌──────────────┐ DU STÅR VID EN|
 plain   |│     ##       │ LITEN RAKET I|
 plain   |│    #██#      │ EN RYMDHAMN.|
 plain   |│    ████      │ DU KAN SE EN|
 plain   |│    ████      │ VÄG OCH EN|
-plain   |│   e████f     │ T-BANE STATION|
+plain   |│   #████#     │ T-BANE STATION|
 plain   |│   ██████     │ ÅT SÖDER.DU KAN|
 plain   |│   █▒▒███     │ SE EN LITEN|
 plain   |│   █▒▒███     │ GRÖN OCH GULLIG|
 plain   |│   █▒▒███     │ KULLE NORRUT.|
-plain   |│ e██▝▘████f   │|
+plain   |│ #██▝▘████#   │|
 plain   |│ ███▝▘█████   │|
 plain   |│ ███▝▘█████   │|
 plain   |│   █▟▙███     │|
@@ -188,7 +211,7 @@ plain   |│   ######     │|
 prose   ||
 prose   |DU KAN OCKSÅ SE:|
 prose   |EN RYMDDRÄKT|
-== 99y 12: spectrum, graphics
+== 99y 13: spectrum, graphics
 prose   |DU ÄR I EN RAKET,SOM FLYGER I|
 prose   |RYMDEN.PÅ EN SKÄRM STÅR ETT|
 prose   |MEDDELANDE:|
