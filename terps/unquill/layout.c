@@ -768,6 +768,84 @@ static int screen_margin_art(const screen_row *rows, int nrows, int r,
     return 1;
 }
 
+/* Whether cell i of a row is a graphic. */
+static int cell_graphic(const screen_row *row, int i)
+{
+    return i >= 0 && i < row->n && row->cells[i] >= 256;
+}
+
+/* How many of a row's cells are graphics. */
+static int row_graphics(const screen_row *row)
+{
+    int i, n = 0;
+
+    for (i = 0; i < row->n; i++)
+	n += cell_graphic(row, i);
+    return n;
+}
+
+/* Whether a row has a frame's sides: a graphic among its first three
+ * columns and its last three, round 99Y's rounded corners. */
+static int row_frame_sides(const screen_row *row)
+{
+    const int last = SCREEN_COLS - 1;
+
+    return (cell_graphic(row, 0) || cell_graphic(row, 1)
+	    || cell_graphic(row, 2))
+	   && (cell_graphic(row, last) || cell_graphic(row, last - 1)
+	       || cell_graphic(row, last - 2));
+}
+
+/* Whether a row's first and last cells are pieces of a picture with no
+ * character of their own, as 99Y's rounded corners are. */
+static int row_piece_corners(const screen_row *row)
+{
+    int i, ends[2] = { 0, SCREEN_COLS - 1 };
+
+    for (i = 0; i < 2; i++)
+	if (!cell_graphic(row, ends[i])
+	    || glyph_uni((uchar)(row->cells[ends[i]] - 256)))
+	    return 0;
+    return 1;
+}
+
+/* A frame round the screen's width at row `r`, drawn with pieces of a
+ * picture: 99Y's title, the big "99" and the logo inside it among the
+ * credits. Its top row is graphics across the screen, the rows under it
+ * have graphics at both sides (row_frame_sides), and the last of these,
+ * its bottom, is graphics at least half across; top and bottom have
+ * corners with no character of their own (row_piece_corners). Inside are
+ * words, and graphics with no character either: printed as text, those
+ * would be pictures of a cell each, and the frame would not meet itself.
+ * A frame with only text inside stays text, to be read (Anamagon's
+ * Temple's rooms, framed in pieces), and so does any under VoiceOver.
+ * Returns the row after its bottom, or r. */
+static int screen_frame_art(const screen_row *rows, int nrows, int r)
+{
+    int k, end, i, pieces = 0, letters = 0;
+
+    if (voiceover() || rows[r].n < SCREEN_COLS
+	|| row_graphics(&rows[r]) < SCREEN_COLS - 2
+	|| !row_piece_corners(&rows[r]))
+	return r;
+    for (k = r + 1; k < nrows && row_frame_sides(&rows[k]); k++)
+	;
+    if (k - r < 4 || row_graphics(&rows[k - 1]) < SCREEN_COLS / 2
+	|| !row_piece_corners(&rows[k - 1]))
+	return r;		/* no bottom */
+    for (end = r + 1; end < k - 1; end++)
+	for (i = 2; i < rows[end].n && i < SCREEN_COLS - 2; i++)
+	{
+	    unsigned short cell = rows[end].cells[i];
+
+	    if (cell >= 256)
+		pieces += !glyph_uni((uchar)(cell - 256));
+	    else
+		letters += isalpha(cell) != 0;
+	}
+    return pieces >= 2 && letters >= 2 ? k : r;
+}
+
 /* The row after the paragraph round a framed initial `w` columns wide and
  * `h` rows tall at row r: the rows under it that are set in by its width
  * go on with the text beside it. */
@@ -847,6 +925,8 @@ void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
  * drawn as one picture, at the Spectrum's proportions, unless it goes on
  * into the rows of text next to it (Hampstead's frame round its title):
  * then each row is printed as those are, cell by cell, so that they meet.
+ * A frame round the screen drawn with the pieces of a picture
+ * (screen_frame_art) is one picture as well, the text inside it with it.
  * Rows of text that run on (screen_text_end), up to row `limit`, are
  * printed as running text.
  * A drop cap is drawn as one picture hanging from its row, which takes the
@@ -892,6 +972,13 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 	    return;
 	}
     }
+    if (!(skip & 1u << ROWS_FRAME)
+	&& (end = screen_frame_art(rows, nrows, r)) > r)
+    {
+	span->kind = ROWS_FRAME;
+	span->to = end;
+	return;
+    }
     end = screen_text_end(rows, nrows, r, limit, plain);
     if (end > r)
     {
@@ -909,7 +996,8 @@ void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 const char *rows_kind_name(enum rows_kind kind)
 {
     static const char *const names[] = {
-	"blank", "box", "picture", "dropcap", "plain", "prose", "margin"
+	"blank", "box", "picture", "dropcap", "plain", "prose", "margin",
+	"frame"
     };
 
     return (unsigned)kind < sizeof names / sizeof *names ? names[kind] : "?";

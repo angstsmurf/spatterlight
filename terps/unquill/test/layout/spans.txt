@@ -17,19 +17,19 @@ margin  |  ┌──┐|
 +       |     ─|
 plain   |              HORAS             |
 == 99y: spectrum, graphics
-plain   |#██████████████████████████████#|
-plain   |█#                            # |
-plain   |  ##### PRESENTERAR -----------█|
-plain   |█                              █|
-plain   |█    ## ## ##                  █|
-plain   |█    #┘ #┘  │                  █|
-plain   |█     │  │                     █|
-plain   |█    ## ##    KILOPRIS:99£     █|
-plain   |█ SKRIVET MED THE QUILL FRÅN   █|
-plain   |█ GILSOFT ©#984 AV ######986   █|
-plain   |█ EFTER ETT MYCKET SÄMRE       █|
-plain   |█ ORIGINALPROGRAM.             █|
-picture |█#                            #█|
+frame   |#██████████████████████████████#|
++       |█#                            # |
++       |  ##### PRESENTERAR -----------█|
++       |█                              █|
++       |█    ## ## ##                  █|
++       |█    #┘ #┘  │                  █|
++       |█     │  │                     █|
++       |█    ## ##    KILOPRIS:99£     █|
++       |█ SKRIVET MED THE QUILL FRÅN   █|
++       |█ GILSOFT ©#984 AV ######986   █|
++       |█ EFTER ETT MYCKET SÄMRE       █|
++       |█ ORIGINALPROGRAM.             █|
++       |█#                            #█|
 +       |#               ███████████████#|
 blank   ||
 picture |##  ##  ##  ##  ##  ##  ##  ##|
@@ -34530,11 +34530,11 @@ plain   |             Ein Fenster fuehrt nach|
 plain   | NOTAUSGANG  Sueden, eine Tuer nach|
 plain   |             Osten.|
 == proteus 10: cpc, graphics
-plain   |########################################|
-plain   |#**************************************#|
-picture |#*##########K#L#A#U#F#H#O#F###########*#|
-plain   |#**************************************#|
-plain   |########################################|
+frame   |########################################|
++       |#**************************************#|
++       |#*##########K#L#A#U#F#H#O#F###########*#|
++       |#**************************************#|
++       |########################################|
 prose   |Ich bin in einem Kaufhaus.              |
 prose   |Eine Tuer fuehrt nach Osten, eine Treppe|
 prose   |nach unten.|
@@ -34563,11 +34563,11 @@ plain   |     leer ist.|
 plain   |     Traurig, aber wahr...|
 plain   |                  Capt. Hook|
 == proteus 13: cpc, graphics
-plain   |########################################|
-plain   |#**************************************#|
-picture |#*##########K#L#A#U#F#H#O#F###########*#|
-plain   |#**************************************#|
-plain   |########################################|
+frame   |########################################|
++       |#**************************************#|
++       |#*##########K#L#A#U#F#H#O#F###########*#|
++       |#**************************************#|
++       |########################################|
 prose   |Ich bin in einem grossen Kaufhaus.      |
 prose   |An den Waenden stehen viele Regale.     |
 prose   |Ein Gang fuehrt nach Sueden.|

@@ -68,7 +68,10 @@ enum rows_kind
 {
     ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN,
     ROWS_PROSE,			/* rows of text that run on */
-    ROWS_MARGIN			/* a picture at the left, text beside it */
+    ROWS_MARGIN,		/* a picture at the left, text beside it */
+    ROWS_FRAME			/* a frame round the screen drawn in pieces
+				 * of a picture, one picture with the text
+				 * inside it (99Y's title) */
 };
 
 /* A span of rows [from, to) of one kind (screen_span). */

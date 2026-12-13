@@ -490,7 +490,9 @@ static void colour_memo_add(unsigned long long hash, unsigned long long pixels,
 
 /* The eight rows of a letter, as PRINT draws it: from the character set
  * CHARS points 256 bytes before, the game's own if that is in RAM, else the
- * ROM's. The pound and copyright signs are back in their Spectrum codes. */
+ * ROM's. The pound and copyright signs are back in their Spectrum codes,
+ * and an accented letter in the symbol or UDG it was printed with (99Y's
+ * Å is its 1). */
 static void colour_letter_rows(unsigned short cell, uchar rows[8])
 {
     int ch = cell == 0xA3 ? 96 : cell == 0xA9 ? 127 : cell;
@@ -506,6 +508,23 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
 	return;
     }
     memset(rows, 0, 8);
+    if (arch == ARCH_SPECTRUM && cell >= 0xC0 && cell < 256)
+    {
+	/* an accented letter: the symbol or UDG that drew it */
+	for (ch = 33; ch < 127; ch++)
+	    if (font_letter((uchar)ch) == cell)
+	    {
+		font_rows((uchar)ch, rows);
+		return;
+	    }
+	for (ch = 144; ch < 165; ch++)
+	    if (glyph_letter((uchar)ch) == cell)
+	    {
+		glyph_rows((uchar)ch, rows);
+		return;
+	    }
+	return;
+    }
     if (ch < 32 || ch > 127)
 	return;
     if (arch == ARCH_CPC)

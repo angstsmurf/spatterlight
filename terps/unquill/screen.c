@@ -390,6 +390,33 @@ static int screen_print_margin(const screen_row *rows,
     return 1;
 }
 
+/* Print the frame `span` (a ROWS_FRAME) as one picture. On a Spectrum
+ * screen whose plain ink is its paper (99Y's 00), what the text drew
+ * without setting a colour, the frame, its inverse bars and the bright 99,
+ * shows in the ink the database starts the runner with, as on the screen.
+ * Returns 0 if it can't be drawn. */
+static int screen_print_frame(const screen_row *rows,
+			      const struct rows_span *span, uchar plain)
+{
+    int n = span->to - span->from, r, c, drawn;
+    screen_row *frame = malloc(sizeof *frame * (size_t)n);
+
+    if (!frame)
+	return 0;
+    memcpy(frame, rows + span->from, sizeof *frame * (size_t)n);
+    if (arch == ARCH_SPECTRUM && (plain & 7) == (plain >> 3 & 7))
+	for (r = 0; r < n; r++)
+	    for (c = 0; c < frame[r].n; c++)
+		if ((frame[r].attrs[c] & 0x3F) == (plain & 0x3F))
+		    frame[r].attrs[c] = (uchar)((frame[r].attrs[c] & ~7)
+						| (screen_colours & 7));
+    drawn = draw_colour_cells(frame, n, 0, SCREEN_COLS, plain, 1);
+    free(frame);
+    if (drawn)
+	out_char('\n');
+    return drawn;
+}
+
 /* Print a span of rows as screen_span() says; 0 if it is a picture that
  * can't be drawn. */
 static int screen_print_span(const screen_row *rows,
@@ -403,6 +430,8 @@ static int screen_print_span(const screen_row *rows,
 	return screen_print_box(rows, span, plain);
     case ROWS_MARGIN:
 	return screen_print_margin(rows, span, plain);
+    case ROWS_FRAME:
+	return screen_print_frame(rows, span, plain);
     case ROWS_PICTURE:
 	if (!draw_colour_cells(row, span->to - span->from, 0, SCREEN_COLS,
 			       plain, 1))
@@ -502,9 +531,10 @@ static void print_captured_screen(void)
 	    screen_span(rows, nrows, plain, plan.page, plan.prose, r, skip,
 			&span);
 	}
-	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN)
+	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN
+	     || span.kind == ROWS_PICTURE || span.kind == ROWS_FRAME)
 	    && plan.prose < span.to)
-	    plan.prose = span.to;	/* its paragraph ran into the text */
+	    plan.prose = span.to;	/* it ran into the text */
 	printed = 1;
     }
     glk_set_style(style_Normal);
