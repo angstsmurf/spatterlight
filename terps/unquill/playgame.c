@@ -140,7 +140,21 @@ static void tick_flags_each_turn(void)
     if (is_dark() && flags[10]) flags[10]--;
 }
 
-/* Print one of the four prompts at random, and read the player's line. */
+/* The system message of the prompt to print, picked at random as the
+ * runner does (runner.c), or else from all four alike. */
+static uchar pick_prompt(void)
+{
+    uchar n = 0, r;
+
+    if (!runner.prompts)
+	return (uchar)(SYS_PROMPT + (erkyrath_random() & 3));
+    r = (uchar)(1 + erkyrath_random() % 100);
+    while (n + 1 < runner.prompts && r >= runner.prompt_below[n])
+	n++;
+    return (uchar)(SYS_PROMPT + n);
+}
+
+/* Print one of the prompts at random, and read the player's line. */
 static void read_command(char *buf, int cap)
 {
     /* The CPC's prompts start with a row of spaces, to move the cursor down
@@ -148,7 +162,7 @@ static void read_command(char *buf, int cap)
      * that"); a message starts at column 0 here, so it is ended now. */
     if (arch == ARCH_CPC && xpos)
 	opch32('\n');
-    sysmess(SYS_PROMPT + (erkyrath_random() & 3));
+    sysmess(pick_prompt());
     opch32('\n');
     /* An early runner's cursor: an inverse space in Sub Sunk, "_" in
      * Bajke. The input line has its own. */

@@ -28,6 +28,8 @@ struct runner {
     ushort dict;		/* and the dictionary of its entries */
     const ushort *sys_sites;	/* where an early runner loads each system
 				 * message's address (EARLY_SYSMESS), or NULL */
+    uchar prompts;		/* how many prompts it picks from, or 0 */
+    uchar prompt_below[3];	/* below each, out of 1-100, that prompt */
     struct cpc_runner cpc;
 };
 extern struct runner runner;

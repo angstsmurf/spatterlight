@@ -15,18 +15,18 @@ You see:
       The body of Shaleth
       a Crystal Globe
 
-Now what?
+What now?
 
 > [pic 1fe4e9ddc4f22f3e]
 
 Eh!
 
-Now what?
+What now?
 
 > 
 Eh!
 
-Now what?
+What now?
 
 > look
 You can't do that!
@@ -61,7 +61,7 @@ What now?
 s
 Not that way!
 
-What now?
+Now what?
 
 > w
 OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
@@ -70,13 +70,13 @@ Crude tallow lamps cast a weird flickering light,makeing the shadows dance menac
 You see:
      a rusty saw
 
-Now what?
+What now?
 
 > [pic 8b651ffeefbe06d6]
 u
 Not that way!
 
-Now what?
+What now?
 
 > d
 Not that way!
@@ -86,7 +86,7 @@ Now what?
 > get all
 You can't do that!
 
-What now?
+Now what?
 
 > i
 You wear the form of
@@ -106,7 +106,7 @@ Crude tallow lamps cast a weird flickering light,makeing the shadows dance menac
 You see:
      a rusty saw
 
-Now what?
+What now?
 
 > save
 OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
@@ -115,7 +115,7 @@ Crude tallow lamps cast a weird flickering light,makeing the shadows dance menac
 You see:
      a rusty saw
 
-What now?
+Now what?
 
 > n
 Not that way!

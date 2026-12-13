@@ -18,17 +18,17 @@ You are standing at a junction on a long single lane road.The sun's shining brig
 You can also see:-
     A Purple Stone
 
-What now?
-
-> 
-Don't understand that - try something else...
-
-What now?
+What next?
 
 > 
 Don't understand that - try something else...
 
 What next?
+
+> 
+Don't understand that - try something else...
+
+What now?
 
 > look
 You are standing at a junction on a long single lane road.The sun's shining brightly above you.Exits:NORTH to a farm,WEST to a steep hill, and SOUTH to a small stream.
@@ -36,14 +36,14 @@ You are standing at a junction on a long single lane road.The sun's shining brig
 You can also see:-
     A Purple Stone
 
-What next?
+What now?
 
 > i
 You have with you:-
 
 Nothing at all.
 
-What now?
+What next?
 
 > n
 You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
@@ -61,7 +61,7 @@ What now?
 > s
 You can't go in that direction.
 
-What now?
+What next?
 
 > w
 You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
@@ -71,14 +71,14 @@ What now?
 > u
 You can't go in that direction.
 
-What now?
+What next?
 
 > d
 You can't go in that direction.
 
 The place has a strange feeling to it... 
 
-What next?
+What now?
 
 > get all
 You can't do that.
@@ -92,7 +92,7 @@ Nothing at all.
 
 Screams of pain echo in the distance... 
 
-What next?
+What now?
 
 > #undo
 
@@ -104,7 +104,7 @@ What next?
 > save
 You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
 
-What next?
+What now?
 
 > n
 You can't go in that direction.
@@ -119,14 +119,14 @@ What next?
 > look
 You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
 
-What next?
+What now?
 
 > score
 You have taken 14 turns.
 
 You have scored 0 points out of 120.
 
-What next?
+What now?
 
 > quit
 Are you sure you want to quit? [yn] y

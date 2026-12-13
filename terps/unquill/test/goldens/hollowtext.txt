@@ -34,12 +34,12 @@ It seems to be hours since a friendly local suggested you took this supposed qui
 
 A hot summer breeze rustles the tufts of grass surrounding the sunken hollow you have wandered into. There seems to be no exit from the hollow other than the one you entered by.
 
-What do you want to do now ?
+What next ?
 
 > i
 You have nothing at all. 
 
-What do you want to do now ?
+What next ?
 
 > n
 This doesn't seem to be the path you used when you first entered the hollow. You shiver in the sudden coolness.
@@ -49,12 +49,12 @@ Branches heavy with hawthorn flowers fall over the edge of the steps, and large 
 
 At your feet you see three FRAGMENTS of a gold medallion. You pick them up and join them, forming the name of MOYLAN. 
 
-What do you want to do now ?
+What will you do now ?
 
 > e
 You're unable to go that way.
 
-What will you do now ?
+What next ?
 
 > s
 The trees pick up every movement in the strong breeze. The shadowy floor of the wood is covered by large fallen branches that make it difficult to follow the path as it travels southwards.
@@ -71,7 +71,7 @@ YOU CAN ALSO SEE ...
 
     CLOTH of BLACK MAGIC
 
-What will you do now ?
+What next ?
 
 > u
 You're unable to go that way.
@@ -81,12 +81,12 @@ What next ?
 > d
 You're unable to go that way.
 
-What will you do now ?
+What do you want to do now ?
 
 > get all
 Doing that is of no use to you.
 
-What do you want to do now ?
+What next ?
 
 > i
 YOU HAVE 3 FRAGMENTS 
@@ -95,7 +95,7 @@ You also have ...
 
 No useful objects.
 
-What do you want to do next ?
+What next ?
 
 > #undo
 
@@ -117,12 +117,12 @@ YOU CAN ALSO SEE ...
 
     CLOTH of BLACK MAGIC
 
-What will you do now ?
+What do you want to do now ?
 
 > n
 You're unable to go that way.
 
-What do you want to do next ?
+What do you want to do now ?
 
 > load
 You are standing at the top of a tall cliff. The breeze from the sea lifts clouds of fine sand into the air. 
@@ -132,12 +132,12 @@ YOU CAN ALSO SEE ...
 
     CLOTH of BLACK MAGIC
 
-What do you want to do next ?
+What next ?
 
 > look
 There's nothing more to see. 
 
-What next ?
+What do you want to do next ?
 
 > score
 YOU HAVE 3 FRAGMENTS 

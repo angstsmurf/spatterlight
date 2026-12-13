@@ -5,7 +5,7 @@ The Woodland Realm awaits you
 
 Are you Male or Female ?
 
-[img 6555aa969de80cb4 269x8]
+[img 3300f737cdf0fee7 269x8]
 
 > [pic 3741dc91a785c358]
 m
@@ -15,7 +15,7 @@ THE ROAD
 You are at the end of the long road which you have followed from Thryll Town.
 To the North the Woodland Realm broods in ominous silence.
 
-[img 6555aa969de80cb4 269x8]
+[img 3300f737cdf0fee7 269x8]
 
 > 
 [img 97af3a6235ce6f81 14x14] HOCUS POCUS!
@@ -25,22 +25,26 @@ To the North the Woodland Realm broods in ominous silence.
 > look
 [img 97af3a6235ce6f81 14x14] HOCUS POCUS!
 
+[img 3300f737cdf0fee7 269x8]
+
 > i
 [img f49648e40800ca43 14x14] INVENTORY [img f9965e543a765450 14x14]
 
 Nothing at all.
 
-[img 3300f737cdf0fee7 269x8]
+[img c60259cc6f23ab61 269x8]
 
 > n
 THE COTTAGE
 Exits are North and Northeast.
 
+[img c60259cc6f23ab61 269x8]
+
 > [pic db62142fc620eb5a]
 e
 You can't go in that direction.
 
-[img 3300f737cdf0fee7 269x8]
+[img c60259cc6f23ab61 269x8]
 
 > s
 Do you really want to quit now? [yn] w
@@ -49,31 +53,35 @@ Do you really want to quit now? [yn] w
 [yn] #
 [yn] s
 [yn] n
+[img 3300f737cdf0fee7 269x8]
+
 > load
 THE COTTAGE
 Exits are North and Northeast.
 
-[img 6555aa969de80cb4 269x8]
+[img c60259cc6f23ab61 269x8]
 
 > look
 [img 97af3a6235ce6f81 14x14] HOCUS POCUS!
 
-[img c60259cc6f23ab61 269x8]
+[img 3300f737cdf0fee7 269x8]
 
 > u
 You can't go in that direction.
 
-[img 6555aa969de80cb4 269x8]
+[img 3300f737cdf0fee7 269x8]
 
 > d
 You can't go in that direction.
+
+[img 3300f737cdf0fee7 269x8]
 
 > examine tree
 You are amazed to see:
 
 Nothing very interesting.
 
-[img c60259cc6f23ab61 269x8]
+[img 3300f737cdf0fee7 269x8]
 
 > quit
 Do you really want to quit now? [yn] y

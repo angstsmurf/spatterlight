@@ -537,12 +537,14 @@ static void report_parts(void)
 		   nobj, nloc, nmsg, nsys, maxcar, early_counts[0],
 		   early_counts[1], early_counts[2], screen_colours);
 	glk_printf(" runner pause %d nouns %d inkpen %d inks %d rampause %d"
-		   " wraps %d clock %d %d %d %d koi7 %d lower %d wedge %d\n",
+		   " wraps %d clock %d %d %d %d koi7 %d lower %d wedge %d"
+		   " prompts %d %d %d %d\n",
 		   runner.pause_functions, runner.extra_nouns,
 		   runner.cpc.ink_pen, runner.cpc.inks, runner.cpc.ram_pause,
 		   runner.wraps, runner.clock, runner.clock_hour,
 		   runner.clock_day, runner.clock_frames, koi7, vocab_lower,
-		   wedge_loaded());
+		   wedge_loaded(), runner.prompts, runner.prompt_below[0],
+		   runner.prompt_below[1], runner.prompt_below[2]);
 	glk_printf(" memory %08lx screen %08lx\n",
 		   fnv1a(FNV1A_BASIS, zxmemory + mem_base, len),
 		   scr ? fnv1a(FNV1A_BASIS, scr, ZX_SCREEN_SIZE) : 0UL);

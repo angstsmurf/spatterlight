@@ -269,6 +269,47 @@ static char find_pause_functions(void)
     return (char)code_has(zxmemory, sizeof zxmemory, patch, PAT_LEN(patch));
 }
 
+/* How the runner picks its prompt, from system messages 2-5. A later
+ * Spectrum or CPC runner draws a number from 1 to 100 (the high byte of
+ * the seed's low byte plus one, times 101), then:
+ *
+ *	LD HL,2 ; CP 30 ; JR C,print ; LD HL,3 ; CP 60 ; JR C,print
+ *	LD HL,4 ; CP 90 ; JR C,print ; LD HL,5
+ *
+ * so 30%, 30%, 30% and 10%. Some later ones test only twice, at 45 and
+ * 90, and so never prompt with message 5: their games may use it for
+ * something else, as Robin of Sherlock uses it for "It was here that Robin
+ * noticed" (PAUSE function 10). Some of those have the third test and
+ * LD HL,5 overwritten with NOPs (0x6366 in Robin of Sherlock), others are
+ * without them. Sets runner.prompts to how many there are and prompt_below to the
+ * numbers tested, or leaves prompts 0 if the code is not there (the early
+ * runners, the C64's). */
+static void find_prompts(void)
+{
+    static const short pick[] = {
+	0x21, 0x02, 0x00, 0xFE, ANY, 0x38, ANY,		/* LD HL,2; CP; JR C */
+	0x21, 0x03, 0x00, 0xFE, ANY, 0x38, ANY,		/* LD HL,3; CP; JR C */
+	0x21, 0x04, 0x00 };				/* LD HL,4 */
+    static const short fourth[] = {
+	0xFE, ANY, 0x38, ANY, 0x21, 0x05, 0x00 };	/* CP; JR C; LD HL,5 */
+    long a;
+
+    if (arch != ARCH_SPECTRUM && arch != ARCH_CPC)
+	return;
+    a = code_find(zxmemory, sizeof zxmemory, 0, pick, PAT_LEN(pick));
+    if (a < 0)
+	return;
+    runner.prompt_below[0] = zxmemory[a + 4];
+    runner.prompt_below[1] = zxmemory[a + 11];
+    runner.prompts = 3;
+    if (code_at(zxmemory, sizeof zxmemory, (size_t)a + PAT_LEN(pick),
+		fourth, PAT_LEN(fourth)))
+    {
+	runner.prompt_below[2] = zxmemory[a + PAT_LEN(pick) + 1];
+	runner.prompts = 4;
+    }
+}
+
 /* Whether buf holds a parser that keeps the second and third words after
  * the verb in flags 25 and 26, as the runners of The Big Sleaze and Wolfman
  * do on all three machines. It starts by setting the noun and both flags to
@@ -356,4 +397,5 @@ void runner_detect(ushort db)
     }
     runner.pause_functions = find_pause_functions();
     runner.extra_nouns = (char)has_extra_nouns(zxmemory, sizeof zxmemory);
+    find_prompts();
 }
