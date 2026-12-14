@@ -93,7 +93,7 @@ bool readline(char buffer[])
         } else {
             char *converted = ensureInternalEncoding(buffer);
             glk_set_style(style_Input);
-            printf(converted);
+            printf("%s", converted);
             glk_set_style(style_Normal);
             free(converted);
         }
@@ -181,11 +181,13 @@ bool readline(char buffer[])
             buffer[event.val1] = 0;
             commandFileRef = glk_fileref_create_by_name(fileusage_InputRecord+fileusage_TextMode, &buffer[1], 0);
             commandFile = glk_stream_open_file(commandFileRef, filemode_Read, 0);
+            if (commandFileRef != NULL)
+                glk_fileref_destroy(commandFileRef);
             if (commandFile != NULL)
                 if (glk_get_line_stream(commandFile, buffer, 255) != 0) {
                     char *converted = ensureInternalEncoding(buffer);
                     glk_set_style(style_Input);
-                    printf(converted);
+                    printf("%s", converted);
                     glk_set_style(style_Normal);
                     free(converted);
                     readingCommands = true;
