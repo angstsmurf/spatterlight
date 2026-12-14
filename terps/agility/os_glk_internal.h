@@ -314,6 +314,17 @@ void gagt_unpack_attributes (unsigned char packed, gagt_attrset_t *attribute_set
 unsigned char gagt_pack_current_attributes (void);
 void gagt_init_user_styles (void);
 glui32 gagt_select_style (gagt_attrset_t *attribute_set);
+extern int gagt_colours_enabled;
+int gagt_pc_colour_named (const char *word, int length);
+glui32 gagt_pc_colour_rgb (int colour);
+void gagt_colour_forget (void);
+void gagt_colour_text (unsigned char packed);
+void gagt_colour_plain (void);
+void gagt_colour_input (void);
+void gagt_colour_status (void);
+void gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg);
+void gagt_colour_clear (winid_t window, int status);
+int gagt_colours_set (int on);
 
 /* os_glk_buffer.c */
 extern gagt_string_t gagt_current_buffer;

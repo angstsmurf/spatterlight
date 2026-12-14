@@ -103,11 +103,12 @@ gagt_display_text_element (const glui32 *string,
                            const unsigned char *attributes,
                            int length, glui32 current_style, int fixed_width)
 {
-  int marker, index;
+  int marker, index, set_packed;
   glui32 set_style;
   assert (glk_stream_get_current ());
 
   set_style = current_style;
+  set_packed = -1;
 
   /*
    * Iterate each character in the line range.  We actually delay output
@@ -134,12 +135,15 @@ gagt_display_text_element (const glui32 *string,
        * Glk's style setting.
        */
       style = gagt_select_style (&attribute_set);
-      if (style != set_style)
+      if (style != set_style
+          || (gagt_colours_enabled && attributes[index] != set_packed))
         {
           gagt_put_run (string, marker, index);
           marker = index;
           glk_set_style (style);
           set_style = style;
+          set_packed = attributes[index];
+          gagt_colour_text (attributes[index]);
         }
     }
 
@@ -307,6 +311,7 @@ gagt_display_auto (void)
 
   style = style_Normal;
   glk_set_style (style);
+  gagt_colour_plain ();
 
   /* Handle each paragraph. */
   for (paragraph = gagt_get_first_paragraph ();
@@ -381,6 +386,7 @@ gagt_display_manual (int fixed_width)
 
   style = style_Normal;
   glk_set_style (style);
+  gagt_colour_plain ();
 
   for (line = gagt_get_first_page_line ();
        line; line = gagt_get_next_page_line (line))
@@ -545,7 +551,8 @@ agt_clrscr (void)
 
       /* Flush any pending buffered output, and clear the main window. */
       gagt_output_flush ();
-      glk_window_clear (gagt_main_window);
+      gagt_colour_clear (gagt_main_window, FALSE);
+      glk_set_window (gagt_main_window);
 
       /* Add a series of newlines to any script file. */
       if (script_on)
@@ -579,8 +586,13 @@ gagt_styled_string (glui32 style, const char *message)
   glui32 *unibuffer = gagt_malloc((length + 1) * sizeof(glui32));
   gagt_cp_to_uni((const unsigned char *)message, unibuffer);
   glk_set_style (style);
+  if (style == style_Input)
+    gagt_colour_input ();
+  else
+    gagt_colour_plain ();
   glk_put_string_uni (unibuffer);
   glk_set_style (style_Normal);
+  gagt_colour_plain ();
   free(unibuffer);
 }
 

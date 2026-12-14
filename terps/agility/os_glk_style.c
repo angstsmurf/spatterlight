@@ -33,9 +33,10 @@
 
 /*
  * Attributes as currently set by AGiliTy.  The default values set up here
- * correspond to AGT_NORMAL.
+ * correspond to AGT_NORMAL.  The color is AGT_NORMAL for the scheme's
+ * normal text, which need not be white, and AGT_WHITE for white itself.
  */
-static gagt_attrset_t gagt_current_attribute_set = { AGT_WHITE, FALSE,
+static gagt_attrset_t gagt_current_attribute_set = { AGT_NORMAL, FALSE,
                                                      FALSE, FALSE };
 
 /*
@@ -99,7 +100,7 @@ agt_textcolor (int color)
       break;
 
     case AGT_NORMAL:
-      gagt_current_attribute_set.color = AGT_WHITE;
+      gagt_current_attribute_set.color = AGT_NORMAL;
       gagt_current_attribute_set.blink = FALSE;
       gagt_current_attribute_set.fixed = FALSE;
       gagt_current_attribute_set.emphasis = FALSE;
@@ -429,3 +430,340 @@ gagt_select_style (gagt_attrset_t * attribute_set)
 
   return style;
 }
+
+
+/*---------------------------------------------------------------------*/
+/*  Glk port game colours                                              */
+/*---------------------------------------------------------------------*/
+
+/*
+ * The game's own colours, as the DOS runners showed them (the Master's
+ * Edition manual, "Setting screen colors", and RUN.EXE 1.35 in DOSBox):
+ * normal text is cyan, the player's input yellow ("highlighted"), both on
+ * black, and the status line red on light grey.  A title file whose first
+ * line is "COLORS normal highlight background reverse-text reverse-back"
+ * names its own; COLORS MONO is white on black with a black on white
+ * status line, and COLORS DEFAULT the usual scheme.  The backgrounds can
+ * only be one of the first eight colours.
+ *
+ * In the text, the ALT 0 to 6 codes (agt_textcolor 0 to 6) pick one of
+ * the first colours, and 9 white; emphasis (room names, bold) brightens
+ * them, and turns normal text into the highlight colour, as AGiliTy's own
+ * DOS port did.  Blinking is left to the Glk style.
+ *
+ * Off, as it starts, the windows are the theme's; "glk colours on" turns
+ * the mode on.
+ */
+int gagt_colours_enabled = FALSE;
+
+static const struct {
+  const char *name;
+  glui32 rgb;
+} GAGT_PC_COLOURS[] = {
+  {"BLACK", 0x000000}, {"BLUE", 0x0000AA}, {"GREEN", 0x00AA00},
+  {"CYAN", 0x00AAAA}, {"RED", 0xAA0000}, {"MAGENTA", 0xAA00AA},
+  {"BROWN", 0xAA5500}, {"LIGHTGRAY", 0xAAAAAA}, {"DARKGRAY", 0x555555},
+  {"LIGHTBLUE", 0x5555FF}, {"LIGHTGREEN", 0x55FF55},
+  {"LIGHTCYAN", 0x55FFFF}, {"LIGHTRED", 0xFF5555},
+  {"LIGHTMAGENTA", 0xFF55FF}, {"YELLOW", 0xFFFF55}, {"WHITE", 0xFFFFFF}
+};
+enum { GAGT_PC_COLOUR_COUNT = sizeof (GAGT_PC_COLOURS)
+                              / sizeof (GAGT_PC_COLOURS[0]) };
+
+/* The scheme's parts, in the order of the COLORS line. */
+enum { GAGT_SCHEME_NORMAL, GAGT_SCHEME_HIGHLIGHT, GAGT_SCHEME_BACK,
+       GAGT_SCHEME_STATUS_FG, GAGT_SCHEME_STATUS_BG, GAGT_SCHEME_PARTS };
+
+static const int GAGT_SCHEME_DEFAULT[GAGT_SCHEME_PARTS] = { 3, 14, 0, 4, 7 };
+static const int GAGT_SCHEME_MONO[GAGT_SCHEME_PARTS] = { 7, 15, 0, 0, 7 };
+static int gagt_scheme[GAGT_SCHEME_PARTS] = { 3, 14, 0, 4, 7 };
+
+/*
+ * gagt_pc_colour_named()
+ * gagt_pc_colour_rgb()
+ *
+ * The PC colour a word of a COLORS line names, length characters long, or
+ * -1; and a PC colour's RGB.
+ */
+int
+gagt_pc_colour_named (const char *word, int length)
+{
+  int i;
+
+  for (i = 0; i < GAGT_PC_COLOUR_COUNT; i++)
+    if ((int) strlen (GAGT_PC_COLOURS[i].name) == length
+        && strncasecmp (word, GAGT_PC_COLOURS[i].name, length) == 0)
+      return i;
+  return -1;
+}
+
+glui32
+gagt_pc_colour_rgb (int colour)
+{
+  return GAGT_PC_COLOURS[colour & 0x0f].rgb;
+}
+
+/*
+ * agt_screen_colors()
+ *
+ * Take the scheme from the title file's COLORS line, or the default if
+ * there is none.  Like the runners, stop at the first word that isn't a
+ * colour, keeping the colours named so far.
+ */
+void
+agt_screen_colors (const char *colors)
+{
+  const char *word = colors;
+  int part;
+
+  memcpy (gagt_scheme, GAGT_SCHEME_DEFAULT, sizeof gagt_scheme);
+  for (part = -1; word && part < GAGT_SCHEME_PARTS; part++)
+    {
+      int length, colour;
+
+      while (*word == ' ' || *word == '\t')
+        word++;
+      for (length = 0; word[length] && word[length] != ' '
+           && word[length] != '\t' && word[length] != '\r'; length++)
+        ;
+      if (length == 0)
+        break;
+      if (part >= 0)          /* The first word is COLORS itself. */
+        {
+          if (part == 0 && length == 4 && strncasecmp (word, "MONO", 4) == 0)
+            {
+              memcpy (gagt_scheme, GAGT_SCHEME_MONO, sizeof gagt_scheme);
+              break;
+            }
+          colour = gagt_pc_colour_named (word, length);
+          if (colour < 0)     /* DEFAULT, or a misspelling */
+            break;
+          if (part == GAGT_SCHEME_BACK || part == GAGT_SCHEME_STATUS_BG)
+            colour %= 8;
+          gagt_scheme[part] = colour;
+        }
+      word += length;
+    }
+
+  gagt_debug ("agt_screen_colors", "colors=%s -> %d %d %d %d %d",
+              colors ? colors : "(none)", gagt_scheme[0], gagt_scheme[1],
+              gagt_scheme[2], gagt_scheme[3], gagt_scheme[4]);
+}
+
+#ifdef GARGLK
+
+/* The colours last named on a stream, so that naming them again sends
+ * nothing. */
+static strid_t gagt_named_stream = NULL;
+static glui32 gagt_named_fg, gagt_named_bg;
+
+/*
+ * gagt_colour_forget()
+ *
+ * Forget what was last named: a window's colours were changed some other
+ * way, or the window has gone.
+ */
+void
+gagt_colour_forget (void)
+{
+  gagt_named_stream = NULL;
+}
+
+/* Name fg on bg for the current stream's text, unless they are named. */
+static void
+gagt_colour_name (glui32 fg, glui32 bg)
+{
+  strid_t stream = glk_stream_get_current ();
+
+  if (!stream || (stream == gagt_named_stream
+                  && fg == gagt_named_fg && bg == gagt_named_bg))
+    return;
+  garglk_set_zcolors (fg, bg);
+  gagt_named_stream = stream;
+  gagt_named_fg = fg;
+  gagt_named_bg = bg;
+}
+
+/*
+ * gagt_colour_text()
+ *
+ * In colour mode, set the colours of a character with the given packed
+ * attributes, for the text that follows.
+ */
+void
+gagt_colour_text (unsigned char packed)
+{
+  gagt_attrset_t attributes;
+  int colour;
+
+  if (!gagt_colours_enabled)
+    return;
+  gagt_unpack_attributes (packed, &attributes);
+  if (attributes.color == AGT_NORMAL)
+    colour = gagt_scheme[attributes.emphasis ? GAGT_SCHEME_HIGHLIGHT
+                                             : GAGT_SCHEME_NORMAL];
+  else
+    {
+      colour = attributes.color == AGT_WHITE ? 7 : attributes.color;
+      if (attributes.emphasis)
+        colour ^= 8;
+    }
+  gagt_colour_name (gagt_pc_colour_rgb (colour),
+                    gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+}
+
+/*
+ * gagt_colour_plain()
+ * gagt_colour_input()
+ * gagt_colour_status()
+ *
+ * In colour mode, set the colours for the text that follows: normal text,
+ * the player's input, or the status line.
+ */
+void
+gagt_colour_plain (void)
+{
+  if (gagt_colours_enabled)
+    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_NORMAL]),
+                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+}
+
+void
+gagt_colour_input (void)
+{
+  if (gagt_colours_enabled)
+    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_HIGHLIGHT]),
+                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+}
+
+void
+gagt_colour_status (void)
+{
+  if (gagt_colours_enabled)
+    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_STATUS_FG]),
+                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_STATUS_BG]));
+}
+
+/*
+ * gagt_colour_title()
+ *
+ * The colours of a title's plain text and of its box's shadow (the
+ * shadow's colour on the screen's background).  zcolor_Default, outside
+ * colour mode.
+ */
+void
+gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg)
+{
+  if (!gagt_colours_enabled)
+    {
+      *fg = shadow ? shadow : zcolor_Default;
+      *bg = zcolor_Default;
+      return;
+    }
+  *fg = shadow ? shadow : gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_NORMAL]);
+  *bg = gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]);
+}
+
+/*
+ * gagt_colour_clear()
+ *
+ * Clear a window: in colour mode, to the scheme's background (the status
+ * line's if status), leaving its colours set for the text
+ * that follows.  Else to the theme.  Turning the mode off, the theme's
+ * background has to be named for the clear, a window keeping the
+ * background its last clear gave it: the colours go back to Default
+ * first, so that the measure is the theme's, then that background for the
+ * clear, then Default again.  The window is left the current one.
+ */
+static void
+gagt_colour_clear_as (winid_t window, int on, int status)
+{
+  glui32 background;
+
+  if (!window)
+    return;
+  glk_set_window (window);
+  gagt_colour_forget ();
+  if (on)
+    {
+      if (status)
+        gagt_colour_status ();
+      else
+        gagt_colour_plain ();
+      glk_window_clear (window);
+    }
+  else
+    {
+      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+      if (glk_style_measure (window, style_Normal, stylehint_BackColor,
+                             &background))
+        garglk_set_zcolors (zcolor_Default, background);
+      glk_window_clear (window);
+      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+    }
+}
+
+void
+gagt_colour_clear (winid_t window, int status)
+{
+  if (gagt_colours_enabled)
+    gagt_colour_clear_as (window, TRUE, status);
+  else if (window)
+    glk_window_clear (window);
+}
+
+/*
+ * gagt_colours_set()
+ *
+ * Turn colour mode on or off, repainting both windows: the main window
+ * is cleared, and the status line (or the title in it) drawn again.
+ */
+int
+gagt_colours_set (int on)
+{
+  on = on != 0;
+  if (on == gagt_colours_enabled)
+    return TRUE;
+  gagt_output_flush ();
+  gagt_colours_enabled = on;
+  gagt_colour_clear_as (gagt_status_window, on, !gagt_title_owns_grid ());
+  gagt_colour_clear_as (gagt_main_window, on, FALSE);
+  glk_set_window (gagt_main_window);
+  if (gagt_status_window)
+    gagt_status_redraw ();
+  glk_set_window (gagt_main_window);
+  gagt_colour_plain ();
+  return TRUE;
+}
+
+#else /* no z-machine colours: the windows are the theme's */
+
+void gagt_colour_forget (void) {}
+void gagt_colour_text (unsigned char packed) { (void) packed; }
+void gagt_colour_plain (void) {}
+void gagt_colour_input (void) {}
+void gagt_colour_status (void) {}
+
+void
+gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg)
+{
+  *fg = shadow ? shadow : zcolor_Default;
+  *bg = zcolor_Default;
+}
+
+void
+gagt_colour_clear (winid_t window, int status)
+{
+  (void) status;
+  if (window)
+    glk_window_clear (window);
+}
+
+int
+gagt_colours_set (int on)
+{
+  gagt_colours_enabled = FALSE;
+  return !on;
+}
+
+#endif

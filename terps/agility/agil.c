@@ -196,6 +196,7 @@ static int print_title_text(descr_line *buff)
   skip_line=(buff[0]!=NULL && strncasecmp(buff[0],"COLORS",6)==0);
   for(height=0;buff[height]!=NULL;height++);
 
+  agt_screen_colors(skip_line ? buff[0] : NULL);
   if (!bold_mode) agt_textcolor(AGT_EMPHASIS);
   agt_clrscr();
   /* The runners that box the title (RUNF and MRUN) draw the box growing

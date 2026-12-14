@@ -26,7 +26,22 @@
 void garglk_set_program_name(const char *name) { (void)name; }
 void garglk_set_program_info(const char *info) { (void)info; }
 void garglk_set_story_name(const char *name) { (void)name; }
-void garglk_set_zcolors(glui32 fg, glui32 bg) { (void)fg; (void)bg; }
+/* With AGIL_ZCOLORS_TRACE set, the game's colours start on (in the app
+   they start off, until "glk colours on") and go into the transcript as
+   {fg/bg}, for checking them by hand; else they go nowhere. */
+void garglk_set_zcolors(glui32 fg, glui32 bg)
+{
+    static int trace = -1;
+    if (trace < 0)
+        trace = getenv("AGIL_ZCOLORS_TRACE") && *getenv("AGIL_ZCOLORS_TRACE");
+    if (trace)
+    {
+        char tag[32];
+        snprintf(tag, sizeof tag, "{%06x/%06x}", (unsigned)fg & 0xffffff,
+                 (unsigned)bg & 0xffffff);
+        glk_put_string(tag);
+    }
+}
 
 /* Spatterlight's glkstart.h gives this; CheapGlk keeps the name in the
    fileref itself. */
@@ -74,6 +89,8 @@ __attribute__((constructor)) static void agil_headless_setup(void)
     gli_determinism = 1;
     gli_script_keys = 1;
     gagt_input_filter = classic_filter;
+    if (getenv("AGIL_ZCOLORS_TRACE") && *getenv("AGIL_ZCOLORS_TRACE"))
+        gagt_colours_enabled = 1;
 }
 
 #include <ctype.h>

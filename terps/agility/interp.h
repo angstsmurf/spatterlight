@@ -486,6 +486,9 @@ void agt_endbox(void);
    the title file (the first may be COLORS); tail says how the original
    ends the box (title_tail).  Returns 0 if the port leaves it to textbox. */
 rbool agt_titlebox(char *title[],int tail);
+/* The title file's first line, if it is a COLORS line, else NULL: the
+   colour scheme the runners take from it (before the title is shown). */
+void agt_screen_colors(const char *colors);
 genfile agt_globalfile(int fid); /* When fid=0, return global config file */
 /* A file of the port's own, by name, in its work folder (Klaustrophobia's
    part file): write all of data, or read all of it, rmalloc'd, NULL if

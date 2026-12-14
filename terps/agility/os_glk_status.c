@@ -103,7 +103,14 @@ gagt_status_blank_row (glui32 width, glui32 row)
 
   glk_window_move_cursor (gagt_status_window, 0, row);
   glk_set_window (gagt_status_window);
-  glk_set_style (style_User1);
+  if (gagt_colours_enabled)
+    {
+      /* The status line's own colours, not reversed. */
+      glk_set_style (style_Normal);
+      gagt_colour_status ();
+    }
+  else
+    glk_set_style (style_User1);
   for (index = 0; index < width; index++)
     glk_put_char (' ');
   glk_window_move_cursor (gagt_status_window, 0, row);
@@ -191,7 +198,7 @@ gagt_status_update (void)
   glk_window_get_size (gagt_status_window, &width, &height);
   if (height > 0)
     {
-      glk_window_clear (gagt_status_window);
+      gagt_colour_clear (gagt_status_window, TRUE);
       gagt_status_blank_row (width, 0);
 
       /* Call print_statline() to refresh status line buffer contents. */

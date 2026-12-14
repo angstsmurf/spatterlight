@@ -513,7 +513,7 @@ gagt_main (void)
       gagt_fatal ("GLK: Can't open main window");
       gagt_exit ();
     }
-  glk_window_clear (gagt_main_window);
+  gagt_colour_clear (gagt_main_window, FALSE);
   glk_set_window (gagt_main_window);
   glk_set_style (style_Normal);
 

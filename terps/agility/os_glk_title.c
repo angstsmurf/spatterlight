@@ -232,18 +232,23 @@ gagt_title_part (int row, int column)
 static void
 gagt_title_colour (int part)
 {
+  glui32 fg, bg;
+
   switch (part)
     {
     case GAGT_TITLE_BOX:
       gagt_host_title_colour (gagt_title.box_fg, gagt_title.box_bg);
       break;
     case GAGT_TITLE_SHADOW:
-      gagt_host_title_colour (GAGT_TITLE_SHADOW_COLOUR, zcolor_Default);
+      gagt_colour_title (GAGT_TITLE_SHADOW_COLOUR, &fg, &bg);
+      gagt_host_title_colour (fg, bg);
       break;
     default:
-      gagt_host_title_colour (zcolor_Default, zcolor_Default);
+      gagt_colour_title (0, &fg, &bg);
+      gagt_host_title_colour (fg, bg);
       break;
     }
+  gagt_colour_forget ();
 }
 
 /*
@@ -257,8 +262,8 @@ gagt_title_paint (void)
 {
   int row, i, part;
 
+  gagt_colour_clear (gagt_status_window, FALSE);
   glk_set_window (gagt_status_window);
-  glk_window_clear (gagt_status_window);
   glk_set_style (style_Normal);
 
   for (row = 0; row < gagt_title.line_count; row++)
@@ -520,7 +525,8 @@ gagt_title_collapse (void)
   gagt_title.in_grid = FALSE;
   gagt_title_free ();
 
-  glk_window_clear (gagt_status_window);
+  gagt_colour_clear (gagt_status_window, TRUE);
+  glk_set_window (gagt_main_window);
   gagt_status_set_height (gagt_status_normal_height ());
 
   gagt_status_redraw ();
@@ -732,8 +738,7 @@ gagt_title_explode (void)
   /* The first frame is two or three columns wide, the last the full box. */
   frames = (half + 1) / 2 + 1;
 
-  glk_set_window (gagt_status_window);
-  glk_window_clear (gagt_status_window);
+  gagt_colour_clear (gagt_status_window, FALSE);
   glk_set_window (gagt_main_window);
 
   for (frame = 0; frame < frames; frame++)

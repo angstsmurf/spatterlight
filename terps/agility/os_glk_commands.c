@@ -324,6 +324,21 @@ static const gagt_setting_t GAGT_FONTS_SETTING = {
 
 
 /*
+ * The colours setting: the game's own text colours, or the theme's.
+ */
+static int
+gagt_colours_get (void)
+{
+  return gagt_colours_enabled;
+}
+
+static const gagt_setting_t GAGT_COLOURS_SETTING = {
+  "Game colours", NULL, "are", FALSE, GAGT_ON_OFF, 2,
+  NULL, NULL, gagt_colours_get, gagt_colours_set
+};
+
+
+/*
  * gagt_command_delays()
  *
  * Set a value for gagt_delay_mode depending on the argument from
@@ -558,6 +573,12 @@ static gagt_command_t GAGT_COMMAND_TABLE[] = {
    "games, however, you may need to override it.  Use {glk fonts "
    "automatic}, {glk fonts proportional}, and {glk fonts fixed} to switch "
    "between Glk AGiliTy font modes.\n"},
+  {"colours", NULL, &GAGT_COLOURS_SETTING, TRUE,
+   "Shows the game in its own colours.\n\nAGT games have their own colours "
+   "for text, the player's input and the status line, as on a PC: "
+   "normally cyan text on black, but a game can choose others.  Use {glk "
+   "colours on} to show them, and {glk colours off} to go back to your "
+   "own colours.  {glk colors} works too.\n"},
   {"delays", gagt_command_delays, NULL, TRUE,
    "Shortens, or eliminates, AGT game delays.\n\nUse {glk delays full}, "
    "{glk delays short}, or {glk delays none}.  In Glk AGiliTy, you can "
@@ -607,13 +628,16 @@ gagt_command_run (gagt_commandref_t entry, const char *argument)
  *
  * The table entry word stands for, as the whole command or an abbreviation
  * of it; NULL if none does, or if more than one does (then *ambiguous is
- * set).
+ * set).  "color" and "colors" stand for "colours".
  */
 static gagt_commandref_t
 gagt_command_lookup (const char *word, int *ambiguous)
 {
   gagt_commandref_t entry, matched = NULL;
   int matches = 0;
+
+  if (strlen (word) >= 5 && strncasecmp (word, "colors", strlen (word)) == 0)
+    word = "colours";
 
   for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
     {

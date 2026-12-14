@@ -253,6 +253,7 @@ gagt_read_line (int in_type)
     }
 
   /* Set this up as a read buffer for the main window, and wait. */
+  gagt_colour_input ();
   glk_request_line_event (gagt_main_window, buffer, length - 1, 0);
   gagt_event_wait (evtype_LineInput, &event);
 
