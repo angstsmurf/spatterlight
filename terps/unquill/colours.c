@@ -143,16 +143,14 @@ void colour_game_start(ushort db)
     }	/* text the game hasn't coloured yet */
 }
 
-#ifdef UNQUILL_ZCOLORS
-
-/* `attr`, `named` of it by colour codes, as the screen shows it, in
- * colour mode. */
-static uchar shown_attr(uchar attr, uchar named)
+uchar shown_attr(uchar attr, uchar named)
 {
     if (arch != ARCH_SPECTRUM)
 	return attr;
     return (uchar)((attr & named) | (zx_page & ~named));
 }
+
+#ifdef UNQUILL_ZCOLORS
 
 /* What was last named, and on which stream: naming the same again sends
  * nothing to the window. */

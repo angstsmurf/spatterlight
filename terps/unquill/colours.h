@@ -23,6 +23,11 @@ void cpc_set_ink(uchar pen, uchar colour);
  * swapping them. */
 void cell_colours(uchar attr, glui32 *ink, glui32 *paper);
 
+/* `attr`, of which colour codes have named the fields in `named`, as the
+ * screen shows it: on the Spectrum, the fields not named are in the colours
+ * the runner starts with (colour_game_start), as each text starts in them. */
+uchar shown_attr(uchar attr, uchar named);
+
 /* Whether this Glk has garglk_set_zcolors, and with it colour mode. */
 #if defined(SPATTERLIGHT) || defined(GARGLK)
 #define UNQUILL_ZCOLORS 1

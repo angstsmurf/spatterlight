@@ -571,7 +571,12 @@ static void colour_cells_pixels(const screen_row *rows, int nrows, int col,
     glui32 plain_ink, plain_paper;
     int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
-    cell_colours((uchar)(plain & 0x7F), &plain_ink, &plain_paper);
+    /* Shown as the screen shows them: a field no colour code named is in
+     * the runner's starting colours, not ATTR_P's (Loony Bin's frame, on a
+     * tape's black on black). Which cells have colour is the layout's,
+     * from the attrs as they are. */
+    cell_colours(shown_attr((uchar)(plain & 0x7F), 0), &plain_ink,
+		 &plain_paper);
     if (solid && nrows == 1 && ncols == 1)
     {
 	first = col;	/* a single cell is all picture */
@@ -593,7 +598,9 @@ static void colour_cells_pixels(const screen_row *rows, int nrows, int col,
 	{
 	    /* past the row's end, the paper it was cleared to */
 	    unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
-	    uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
+	    uchar attr = c < rows[r].n
+		? shown_attr(rows[r].attrs[c], rows[r].named[c])
+		: shown_attr(plain, 0), glyph[8];
 	    glui32 ink, paper;
 	    int clear;
 
@@ -687,7 +694,10 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
     {
 	hash = memo_mix(hash, (unsigned)rows[r].n);
 	for (c = col; c < rows[r].n && c < col + ncols; c++)
+	{
 	    hash = memo_mix(memo_mix(hash, rows[r].cells[c]), rows[r].attrs[c]);
+	    hash = memo_mix(hash, rows[r].named[c]);	/* see shown_attr */
+	}
     }
     for (r = 0; r < ncolour_memo; r++)
 	if (colour_memo[r].hash == hash)
