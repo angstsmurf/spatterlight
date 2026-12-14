@@ -140,6 +140,7 @@ Interpreter commands (type with the '#'):
   #restart    start the game again from the beginning
   #quit       stop playing
   #transcript start/stop recording a transcript (#script)
+  #colours    on/off: text in the game's own colours (#colors)
   #help       show this list (#commands)
 What was Fordo to do ?
 

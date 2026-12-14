@@ -4,6 +4,7 @@
 
 #include "unquill.h"
 #include "charset.h"
+#include "colours.h"
 #include "input.h"
 #include "output.h"
 #include "picture.h"
@@ -131,6 +132,7 @@ char yesno(void)
 
     /* The question and the answer go round opch32(), so its column and
      * spacing are set here as if they had not. */
+    colour_plain();
     if (xpos)
 	out_char(' ');
     while (1)
@@ -158,6 +160,7 @@ void myreadline(char *buf, int cap)
 
     skip_pauses = 0;	/* a new turn re-enables scripted pauses */
 
+    colour_plain();	/* what is typed is in the plain colours */
     if (xpos == 0)
 	out_string("> ");
 

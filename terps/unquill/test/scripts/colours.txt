@@ -1,0 +1,19 @@
+
+
+
+
+#colours
+#colours on
+#colours
+look
+i
+n
+examine mattress
+#colours off
+look
+#colours on
+e
+s
+quit
+y
+n

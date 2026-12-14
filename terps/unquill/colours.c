@@ -9,6 +9,36 @@
 #include "runner.h"
 #include "screen.h"
 #include "zx_title.h"	/* ZXPalette */
+#include "zxfind.h"
+
+/* --- The Spectrum's starting colours ------------------------------------ *
+ * The runner starts by PRINTing the database's signature, INK, PAPER,
+ * FLASH, BRIGHT, INVERSE and OVER with their values, and then makes those
+ * colours permanent (it jumps into the ROM's INK statement at 0x1CAD, which
+ * copies ATTR_T to ATTR_P): Sub Sunk's 0x6897, Curse of Calutha's 0x69F7.
+ * Its CLS then clears the screen in them, and every text starts in them.
+ * A snapshot's own ATTR_P is often from before that (Curse of Calutha's is
+ * black on black), and a tape has none.
+ *
+ * INK 9 is the ROM's contrast: white on the dark papers 0-3, black on the
+ * light ones. PAPER 9 contrasts with the ink the same way. 8 keeps what
+ * was there before, here ATTR_P. Inverse goes in bit 7, as in cap.attr. */
+uchar zx_start_attr(ushort db)
+{
+    const uchar *sig = zxmemory + (ushort)(db - 13);
+    uchar before = zmem(ZX_ATTR_P), ink, paper, bright;
+
+    if (!zx_signature(sig))
+	return before & 0x7F;	/* Bajke's messages run over it */
+    ink = sig[1] == 8 ? (before & 7) : (sig[1] & 7);
+    paper = sig[3] == 8 ? (before >> 3 & 7) : (sig[3] & 7);
+    bright = sig[7] == 8 ? (before >> 6 & 1) : sig[7];
+    if (sig[3] == 9)
+	paper = ink >= 4 && sig[1] != 9 ? 0 : 7;
+    if (sig[1] == 9)
+	ink = paper >= 4 ? 0 : 7;
+    return (uchar)(ink | paper << 3 | bright << 6 | sig[9] << 7);
+}
 
 /* The C64's colours, as VICE shows them (its "pepto" palette). */
 static const glui32 C64Palette[16] = {
@@ -75,3 +105,156 @@ void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
 	*paper = ZXPalette[look.paper + 8 * look.bright];
     }
 }
+
+/* --- Colour mode --------------------------------------------------------- *
+ * With #colours on, text is drawn in the colours the game gives it, on the
+ * paper the screen starts in, as Scarier's "glk colour" and Question's
+ * COLOURS do it: each span's ink and paper as zcolors, and the window
+ * cleared with the paper as its background, since a clear is the only way
+ * Glk gives to paint one. Off, as it starts, text follows the theme.
+ *
+ * The colours text has are those the layout works from (cap.attr, a
+ * screen row's attrs): on the Spectrum, "plain" there is ATTR_P as the
+ * snapshot left it, which is often from before the runner set the
+ * database's colours (zx_start_attr), and on a tape is black on black. So
+ * what no colour code has named since the text began (cap.named), field by
+ * field, is shown in the colours the runner starts with, as each text
+ * starts in them (print_text_at). A code can name ATTR_P's own colour,
+ * which a tape's black on black makes likely, and that is the game's:
+ * The Key to Time's INK 0 on yellow, Oregon's PAPER 0. */
+int colour_mode = 0;	/* off until #colours on */
+static uchar zx_page = 0x38;	/* zx_start_attr's, for the database */
+static int game_known = 0;	/* colour_game_start has run: the colours
+				 * can be read from the game's memory */
+
+void colour_game_start(ushort db)
+{
+    if (arch == ARCH_SPECTRUM)
+	zx_page = zx_start_attr(db);
+    colour_forget();
+    cap.attr = plain_attr();
+    cap.named = 0;
+    if (!game_known)
+    {
+	/* The window was opened before there were colours to paint it in. */
+	game_known = 1;
+	if (colour_mode)
+	    colour_window_clear(mainwin);
+    }	/* text the game hasn't coloured yet */
+}
+
+#ifdef UNQUILL_ZCOLORS
+
+/* `attr`, `named` of it by colour codes, as the screen shows it, in
+ * colour mode. */
+static uchar shown_attr(uchar attr, uchar named)
+{
+    if (arch != ARCH_SPECTRUM)
+	return attr;
+    return (uchar)((attr & named) | (zx_page & ~named));
+}
+
+/* What was last named, and on which stream: naming the same again sends
+ * nothing to the window. */
+static strid_t named_stream = NULL;
+static int named_attr = -1;
+static glui32 named_ink;
+
+void colour_forget(void)
+{
+    named_stream = NULL;
+    named_attr = -1;
+}
+
+void colour_text(uchar attr, uchar named)
+{
+    strid_t str;
+    glui32 paper;
+
+    if (!colour_mode || !game_known)
+	return;
+    attr = shown_attr(attr, named);
+    str = glk_stream_get_current();
+    if (!str || (str == named_stream && attr == named_attr))
+	return;
+    cell_colours(attr, &named_ink, &paper);
+    garglk_set_zcolors(named_ink, paper);
+    named_stream = str;
+    named_attr = attr;
+}
+
+void colour_plain(void)
+{
+    colour_text(plain_attr(), 0);
+}
+
+int colour_ink(glui32 *ink)
+{
+    if (!colour_mode || named_attr < 0)
+	return 0;
+    *ink = named_ink;
+    return 1;
+}
+
+/* Clear `win`: in colour mode, to the screen's paper, the text after it in
+ * its ink; else to the theme. Turning the mode off, the theme's background
+ * has to be named for the clear, a window keeping the background its last
+ * clear gave it: zcolors dropped to Default first, so that the measure is
+ * the theme's, then that background for the clear, then Default again. */
+static void colour_clear(winid_t win, int on)
+{
+    strid_t str;
+    glui32 ink, paper;
+
+    if (!win)
+	return;
+    str = glk_window_get_stream(win);
+    if (on && !game_known)	/* nothing to colour yet */
+	on = 0;
+    if (on)
+    {
+	cell_colours(shown_attr(plain_attr(), 0), &ink, &paper);
+	garglk_set_zcolors_stream(str, ink, paper);
+    }
+    else
+    {
+	garglk_set_zcolors_stream(str, zcolor_Default, zcolor_Default);
+	if (glk_style_measure(win, style_Normal, stylehint_BackColor, &paper))
+	    garglk_set_zcolors_stream(str, zcolor_Default, paper);
+    }
+    glk_window_clear(win);
+    if (!on)
+	garglk_set_zcolors_stream(str, zcolor_Default, zcolor_Default);
+    colour_forget();
+}
+
+void colour_window_clear(winid_t win)
+{
+    if (colour_mode && game_known)
+	colour_clear(win, 1);
+    else if (win)
+	glk_window_clear(win);
+}
+
+void colour_set_mode(int on)
+{
+    on = on != 0;
+    if (on == colour_mode)
+	return;
+    colour_mode = on;
+    colour_clear(statuswin, on);
+    colour_clear(mainwin, on);
+    if (mainwin)
+	glk_set_window(mainwin);
+}
+
+#else /* no zcolors: the mode can't be turned on */
+
+void colour_forget(void) {}
+void colour_text(uchar attr, uchar named) { (void)attr; (void)named; }
+void colour_plain(void) {}
+int colour_ink(glui32 *ink) { (void)ink; return 0; }
+void colour_window_clear(winid_t win) { if (win) glk_window_clear(win); }
+void colour_set_mode(int on) { (void)on; }
+
+#endif /* UNQUILL_ZCOLORS */

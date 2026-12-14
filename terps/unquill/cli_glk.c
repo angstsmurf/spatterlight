@@ -55,6 +55,7 @@
 #include "input.h"
 #include "picture.h"
 #include "settings.h"
+#include "colours.h"
 
 glui32 gli_determinism = 1;   /* deterministic, for reproducible tests */
 int gli_enable_graphics = 1;
@@ -182,10 +183,44 @@ void glk_put_char_uni(glui32 ch)
     count_output((size_t)n);
 }
 void glk_set_style(glui32 styl) { (void)styl; }
+
+/* The window output goes to. Windows have no streams of their own here: a
+ * window's stream is the window, under another name. */
+static winid_t current_win = NULL;
+
+strid_t glk_window_get_stream(winid_t win) { return (strid_t)(void *)win; }
+strid_t glk_stream_get_current(void) { return (strid_t)(void *)current_win; }
+
+/* Colours named for text, shown inline as {ink/paper} in hex, "-" for
+ * the theme's (zcolor_Default), so that a golden shows each change. */
+static void show_zcolor(glui32 c)
+{
+    if (c == zcolor_Default)
+	fputs("-", stdout);
+    else
+	printf("%06x", (unsigned)c);
+}
+
+void garglk_set_zcolors_stream(strid_t str, glui32 fg, glui32 bg)
+{
+    (void)str;
+    putchar('{');
+    show_zcolor(fg);
+    putchar('/');
+    show_zcolor(bg);
+    putchar('}');
+}
+
+void garglk_set_zcolors(glui32 fg, glui32 bg)
+{
+    garglk_set_zcolors_stream(glk_stream_get_current(), fg, bg);
+}
+
 void glk_set_window(winid_t win)
 {
     int grid = win && win->type == wintype_TextGrid;
 
+    current_win = win;
     if (in_grid && !grid)
 	putchar('\n');
     else if (grid && !in_grid)
@@ -230,6 +265,8 @@ void glk_window_close(winid_t win, stream_result_t *result)
 	else if (windows[i] && windows[i]->parent == win)
 	    windows[i]->parent = NULL;
     }
+    if (current_win == win)
+	current_win = NULL;
     free(win);
 }
 
@@ -675,6 +712,11 @@ int main(int argc, char **argv)
 	return 1;
     if (getenv("UNQUILL_CLI_PICTURES"))
 	return dump_pictures(getenv("UNQUILL_CLI_PICTURES"));
+    /* The game's colours start off, as in the interpreter, and the colour
+     * marks show only where a test asks for them (UNQUILL_CLI_COLOURS, or
+     * #colours on). */
+    if (getenv("UNQUILL_CLI_COLOURS") && *getenv("UNQUILL_CLI_COLOURS"))
+	colour_mode = 1;
     glk_main();
     report_all_drawing();
     return 0;

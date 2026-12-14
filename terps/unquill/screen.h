@@ -23,13 +23,25 @@ typedef struct
 {
     int    on;		/* output goes here, not to the window */
     strbuf text;	/* it, as running text */
+    strbuf tattr;	/* the colours of text's characters, place for place
+			 * (text_putc); cut with it, its length can run past
+			 * text's */
+    strbuf tnamed;	/* what codes named of those colours (cap.named),
+			 * kept as tattr is */
     strbuf raw;		/* it as the characters reached opch32() and opgfx(),
 			 * before its spaces and line feeds were folded */
+    strbuf rnamed;	/* cap.named for each CAP_ATTR in raw, in turn */
     int    glyphs;	/* it has graphics characters */
     uchar  attr;	/* the colours PRINT is using */
+    uchar  named;	/* the fields of attr a colour code has named since
+			 * the text began, as attr's bits: on the Spectrum,
+			 * one that names ATTR_P's colour is the only way to
+			 * tell it from one left as it was (colour mode) */
 } Capture;
 
 extern Capture cap;
+void text_putc(char c);		/* to cap.text, in cap.attr */
+void text_insert(size_t at, char c);	/* into cap.text before `at` */
 
 /* A graphics character is kept in cap.text and cap.raw as CAP_GLYPH and its code: The
  * Boggit's opening screen, its location 0, has them. */
@@ -47,6 +59,7 @@ extern Capture cap;
  * keeps reverse in $C7 and the ink in $0286. */
 uchar c64_paper(void);
 void set_attr(uchar a);		/* PRINT goes on in colours `a` */
+void attr_reset(void);		/* in the plain colours, none named */
 uchar plain_attr(void);		/* the colours of text with no codes */
 void screen_flush(void);	/* a CPC screen waiting for its inks */
 void out_char(uchar c);		/* to the window, never captured (output.h) */
@@ -61,6 +74,8 @@ typedef struct
 {
     unsigned short cells[SCREEN_COLS_MAX];	/* < 256 a character, else 256 + a graphic */
     uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap.attr */
+    uchar named[SCREEN_COLS_MAX];		/* and what codes named of it, as
+						 * cap.named */
     int n;				/* its length, trailing spaces dropped */
     int fed;				/* whether a line feed ended it */
 } screen_row;

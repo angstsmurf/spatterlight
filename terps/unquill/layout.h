@@ -9,9 +9,9 @@
 #include "screen.h"
 
 /* Lay raw (as cap.raw holds it) out as the screen's rows, into *rowsp (to
- * be freed); returns how many. */
-int screen_layout(const char *raw, size_t len, uchar plain,
-		  screen_row **rowsp);
+ * be freed); returns how many. `named`, if not NULL, is cap.rnamed for it. */
+int screen_layout(const char *raw, size_t len, const char *named,
+		  uchar plain, screen_row **rowsp);
 
 /* A cell's colours as shown, inverse or reverse swapping them: the
  * machine's colour numbers (the Spectrum's 0 to 7, the CPC's pens, the

@@ -11,6 +11,7 @@
 #include "unquill.h"
 #include "chars.h"
 #include "charset.h"
+#include "colours.h"
 #include "glyphs.h"
 #include "layout.h"
 #include "output.h"
@@ -81,6 +82,27 @@ void sb_insert(strbuf *sb, size_t at, char c)
     sb->buf[at] = c;
 }
 
+/* Add c to cap.text, its colours to cap.tattr in the same place. */
+void text_putc(char c)
+{
+    sb_putc(&cap.text, c);
+    cap.tattr.len = cap.text.len - 1;	/* text may have been cut since */
+    sb_putc(&cap.tattr, (char)cap.attr);
+    cap.tnamed.len = cap.text.len - 1;
+    sb_putc(&cap.tnamed, (char)cap.named);
+}
+
+/* Put c into cap.text before the character at `at`, in the colours of the
+ * one before it. */
+void text_insert(size_t at, char c)
+{
+    cap.tattr.len = cap.text.len;
+    sb_insert(&cap.text, at, c);
+    sb_insert(&cap.tattr, at, at ? cap.tattr.buf[at - 1] : (char)cap.attr);
+    cap.tnamed.len = cap.text.len - 1;
+    sb_insert(&cap.tnamed, at, at ? cap.tnamed.buf[at - 1] : (char)cap.named);
+}
+
 /* cap.text as a C string, to print. Its NUL is not counted in its length,
  * so more can be added after it. */
 static const char *cap_text_cstr(void)
@@ -90,6 +112,32 @@ static const char *cap_text_cstr(void)
     return cap.text.buf;
 }
 
+/* Print cap.text, in colour mode each character in its colours. A newline
+ * goes in the plain colours: on the machines a new line moves the cursor and
+ * paints nothing, but in a window it would fill the line's end with the paper
+ * colour (King Otto's Quest's red PRESS ANY KEY, which ends without a reset). */
+static void print_cap_text(void)
+{
+    size_t i;
+
+    if (!colour_mode)
+    {
+	out_string(cap_text_cstr());
+	return;
+    }
+    for (i = 0; i < cap.text.len && cap.text.buf[i]; i++)
+    {
+	if (cap.text.buf[i] == '\n')
+	    colour_plain();
+	else if (i < cap.tattr.len)
+	    colour_text((uchar)cap.tattr.buf[i], (uchar)cap.tnamed.buf[i]);
+	else
+	    colour_text(cap.attr, cap.named);
+	out_char((uchar)cap.text.buf[i]);
+    }
+    colour_plain();
+}
+
 /* Routed output primitives: when capturing, divert to cap.text.buf; otherwise behave
  * exactly like the underlying Glk calls. opch32() and listat() use these so
  * that normal (non-description) output is unaffected. */
@@ -97,9 +145,15 @@ void put_ch(char c)
 {
     op_flush();
     if (cap.on)
-	sb_putc(&cap.text, c);
+	text_putc(c);
     else
+    {
+	if (c == '\n')
+	    colour_plain();	/* paints nothing, as in print_cap_text() */
+	else
+	    colour_text(cap.attr, cap.named);
 	out_char(c);
+    }
 }
 
 void put_str(const char *s)
@@ -107,9 +161,12 @@ void put_str(const char *s)
     op_flush();
     if (cap.on)
 	while (*s)
-	    sb_putc(&cap.text, *s++);
+	    text_putc(*s++);
     else
+    {
+	colour_text(cap.attr, cap.named);
 	out_string(s);
+    }
 }
 
 /* A line break of the interpreter's own, such as after each object listed:
@@ -143,32 +200,47 @@ uchar c64_paper(void)
     return zmem(0x802) & 0x0F;
 }
 
-/* PRINT goes on in colours `a`. */
-void set_attr(uchar a)
+/* PRINT goes on in colours `a`, codes having named `named` of them. */
+static void set_attr_named(uchar a, uchar named)
 {
-    if (a == cap.attr)
+    if (a == cap.attr && named == cap.named)
 	return;
     cap.attr = a;
+    cap.named = named;
     if (cap.on)
     {
 	sb_putc(&cap.raw, CAP_ATTR);
 	sb_putc(&cap.raw, (char)a);
+	sb_putc(&cap.rnamed, (char)named);
     }
+}
+
+void set_attr(uchar a)
+{
+    set_attr_named(a, cap.named);
+}
+
+void attr_reset(void)
+{
+    set_attr_named(plain_attr(), 0);
 }
 
 void opattr(uchar code, uchar value)
 {
-    uchar a = cap.attr;
+    uchar a = cap.attr, field;
 
     switch (code)
     {
-    case 0x10: if (value < 8) a = (uchar)((a & ~0x07) | value); break;
-    case 0x11: if (value < 8) a = (uchar)((a & ~0x38) | value << 3); break;
-    case 0x13: if (value < 2) a = (uchar)((a & ~0x40) | value << 6); break;
-    case 0x14: if (value < 2) a = (uchar)((a & ~0x80) | value << 7); break;
-    default: return;	/* flash, over, and 8 and 9 (transparent, contrast) */
+    case 0x10: field = 0x07; value = value < 8 ? value : 0xFF; break;
+    case 0x11: field = 0x38; value = value < 8 ? (uchar)(value << 3) : 0xFF; break;
+    case 0x13: field = 0x40; value = value < 2 ? (uchar)(value << 6) : 0xFF; break;
+    case 0x14: field = 0x80; value = value < 2 ? (uchar)(value << 7) : 0xFF; break;
+    default: return;	/* flash and over */
     }
-    set_attr(a);
+    if (value == 0xFF)
+	return;		/* 8 and 9 (transparent, contrast) */
+    a = (uchar)((a & ~field) | value);
+    set_attr_named(a, (uchar)(cap.named | field));
 }
 
 void describe_begin(void)
@@ -178,8 +250,10 @@ void describe_begin(void)
     pad_reset();
     cap.text.len = 0;
     cap.raw.len = 0;
+    cap.rnamed.len = 0;
     cap.glyphs = 0;
     cap.attr = plain_attr();
+    cap.named = 0;
     cap.on = 1;
     raw_log_mark("begin");
 }
@@ -199,6 +273,7 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
     {
 	unsigned short cell = row->cells[i];
 
+	colour_text(row->attrs[i], row->named[i]);
 	if (i != cap && cell_in_picture(row, i, last, plain)
 	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
 	    continue;
@@ -213,6 +288,7 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 	else if (!draw_glyph_cell((uchar)(cell - 256)))
 	    out_char('?');
     }
+    colour_plain();
     out_char('\n');
 }
 
@@ -240,6 +316,7 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 
 	n = row_text_len(row);
 	skip = 0;
+	colour_plain();		/* what goes between the rows */
 	while (trim && skip < n && row->cells[skip] == ' ')
 	    skip++;		/* set in beside a picture in the margin */
 	if (n == 0)
@@ -305,7 +382,8 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	blank = 0;
 	held = row_hyphen(row, n);
 	for (i = skip; i < n - held; i++)
-	    if (row->cells[i] < 256)
+	    if (colour_text(row->attrs[i], row->named[i]),
+		row->cells[i] < 256)
 		out_char((uchar)row->cells[i]);
 	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
 	    {
@@ -322,6 +400,7 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	     prev_lead++)
 	    ;
     }
+    colour_plain();
     if (held)
 	out_char('-');
 }
@@ -342,6 +421,7 @@ static int screen_print_box(const screen_row *rows, const struct rows_span *span
     for (k = 0; k < h; k++)
 	for (c = 0; c < w; c++)
 	    para[k].cells[c] = ' ';
+    colour_plain();
     if (!draw_colour_margin(rows + r, h, 0, w, plain))
     {
 	free(para);
@@ -372,6 +452,7 @@ static int screen_print_margin(const screen_row *rows,
 {
     int r, i, n, end = span->col + span->w;
 
+    colour_plain();
     if (!draw_colour_margin(rows + span->from, span->h, span->col, span->w,
 			    plain))
 	return 0;
@@ -382,7 +463,11 @@ static int screen_print_margin(const screen_row *rows,
 	for (i = end; i < n && rows[r].cells[i] == ' '; i++)
 	    ;
 	for (; i < n; i++)
+	{
+	    colour_text(rows[r].attrs[i], rows[r].named[i]);
 	    out_char((uchar)rows[r].cells[i]);
+	}
+	colour_plain();
 	out_char('\n');
     }
     glk_window_flow_break(mainwin);
@@ -410,6 +495,7 @@ static int screen_print_frame(const screen_row *rows,
 		if ((frame[r].attrs[c] & 0x3F) == (plain & 0x3F))
 		    frame[r].attrs[c] = (uchar)((frame[r].attrs[c] & ~7)
 						| (screen_colours & 7));
+    colour_plain();
     drawn = draw_colour_cells(frame, n, 0, SCREEN_COLS, plain, 1);
     free(frame);
     if (drawn)
@@ -433,6 +519,7 @@ static int screen_print_span(const screen_row *rows,
     case ROWS_FRAME:
 	return screen_print_frame(rows, span, plain);
     case ROWS_PICTURE:
+	colour_plain();
 	if (!draw_colour_cells(row, span->to - span->from, 0, SCREEN_COLS,
 			       plain, 1))
 	    return 0;
@@ -498,7 +585,8 @@ static void print_captured_screen(void)
 {
     screen_row *rows = NULL;
     uchar plain = plain_attr();
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, plain, &rows);
+    int nrows = screen_layout(cap.raw.buf, cap.raw.len, cap.rnamed.buf,
+			      plain, &rows);
     int r, blanks = 0, printed = 0;
     struct screen_plan plan;
     struct rows_span span;
@@ -543,6 +631,7 @@ static void print_captured_screen(void)
 	screen_print_prose(rows, plan.prose, nrows, printed, 0);
 	out_char('\n');
     }
+    colour_plain();
     out_char('\n');
     free(rows);
 }
@@ -571,7 +660,7 @@ void screen_flush(void)
 void clrscr(void)
 {
     screen_flush();	/* shown, if only until it is cleared */
-    glk_window_clear(mainwin);
+    colour_window_clear(mainwin);
 }
 
 /* Capture output in buffers of its own, keeping the capture under way, if
@@ -598,6 +687,9 @@ static void capture_pop(const Capture *saved)
 {
     free(cap.raw.buf);
     free(cap.text.buf);
+    free(cap.tattr.buf);
+    free(cap.tnamed.buf);
+    free(cap.rnamed.buf);
     cap = *saved;
 }
 
@@ -651,7 +743,7 @@ void describe_end(void)
 	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n'
 				|| cap.text.buf[cap.text.len - 1] == ' '))
 	    cap.text.len--;
-	out_string(cap_text_cstr());
+	print_cap_text();
 	out_string("\n\n");
     }
 }
@@ -676,9 +768,9 @@ void status_bar(void (*print)(void), int col)
     if (statuswin)
     {
 	glk_set_window(statuswin);
-	glk_window_clear(statuswin);
+	colour_window_clear(statuswin);
 	glk_window_move_cursor(statuswin, (glui32)col, 0);
-	out_string(cap_text_cstr());
+	print_cap_text();
 	glk_set_window(mainwin);
     }
     capture_pop(&saved);
@@ -730,7 +822,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     if (screen)
 	print_captured_screen();
     else if (cap.text.buf)
-	out_string(cap_text_cstr());
+	print_cap_text();
     capture_pop(&saved);
     if (screen)
 	op_at_line_start();	/* it ended with its line, and a blank one */

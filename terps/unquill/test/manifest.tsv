@@ -1,4 +1,4 @@
-# name	game file	sha256	script (scripts/)
+# name	game file	sha256	script (scripts/)	[options]
 # ZX Spectrum, early database (dbver 0)
 subsunk	Sub Sunk Adventure.sna	508aa5030b5303dae1b8b5a968592f45646b35007a8d8a2b7df63662fdc69d3f	subsunk.txt
 manor	Manor of Madness.z80	3497783d988a0c29844df24b303fb2139c17949cb7142c38eee8fd2bcccb1e1c	manor.txt
@@ -30,3 +30,9 @@ shaleth2	The Curse Of Shaleth - Alternate #2.tzx	1e6ac7526d20ca0d0c6b60b56349858
 timetrap	Timetrap.tzx	2e4a35228100c67039912e1bf34c8cb58ae25a43a38c8c767d98d53f50336719	generic.txt
 diamond	DIAMOND.TRD	6379bfaa0b18e76027921313eefe06255153f4b2417af18f40ddccb50292e1c3	diamond.txt
 cdineusu	CDINEUSU.TRD	d989e0229a1641b01eff1b62a3f3de2699207b524161ca9f461ee63d1efb51dc	cdineusu.txt
+# The game's own colours (on by default; "colours" in a fifth column starts
+# the run with them on, as outside the tests)
+subsunkcol	Sub Sunk Adventure.sna	508aa5030b5303dae1b8b5a968592f45646b35007a8d8a2b7df63662fdc69d3f	colours.txt	colours
+blizcol	BLIZPASS.T64	3459b4e966a53fea04d34a7c137809ace414413cb9f83665c81aef0a742106b3	colours.txt	colours
+sleazecol	The_Big_Sleaze__ENGLISH__Side_A.cdt	ce4b69b4d3fa5355784d3527c8932fdbd4170ca1b9f51a20c028a08393a272fb	colours.txt	colours
+hollowcol	The Hollow - Text Version.tzx	5c8bd5ca10d792af847bad46ccb09b9b7920a8c8e59d27e8da541a08164b8377	colours.txt	colours

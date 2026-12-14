@@ -63,7 +63,7 @@ while IFS= read -r line; do
 	case "$line" in
 	'#'*|'') continue ;;
 	esac
-	IFS=$tab read -r name file filesum script <<ROW
+	IFS=$tab read -r name file filesum script opts <<ROW
 $line
 ROW
 	found=$(find_game "$file" "$filesum")
@@ -75,7 +75,14 @@ ROW
 	# A fresh folder each time, for the save file. A game that runs
 	# away is stopped at 10 MB of output.
 	rm -rf "$work/run" && mkdir "$work/run"
-	(cd "$work/run" && ulimit -f 20480 && "$here/build/unquill_cli" "$found" \
+	# "colours" in the fifth column starts with the game's colours on;
+	# the interpreter starts with them off, until #colours on.
+	case "$opts" in
+	*colours*) colours=1 ;;
+	*) colours= ;;
+	esac
+	(cd "$work/run" && ulimit -f 20480 && \
+		UNQUILL_CLI_COLOURS=$colours "$here/build/unquill_cli" "$found" \
 		< "$here/scripts/$script" > "$here/build/out/$name.txt" 2>/dev/null)
 	golden=goldens/$name.txt
 	if [ "$update" = 1 ]; then

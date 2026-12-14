@@ -23,6 +23,7 @@
 #include <ctype.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "input.h"
 #include "partflow.h"
 #include "play.h"
@@ -47,9 +48,11 @@ static const char *match_word(const char *line, const char *word)
  * the game's own parser runs, so they never count as a turn or clash with a
  * game's vocabulary. */
 enum { META_NONE, META_UNDO, META_RESTORE, META_SAVE,
-       META_RESTART, META_QUIT, META_TRANSCRIPT, META_HELP, META_PART };
+       META_RESTART, META_QUIT, META_TRANSCRIPT, META_HELP, META_PART,
+       META_COLOURS };
 
 static int meta_number;	/* the number after #part, or 0 */
+static int meta_switch;	/* after #colours: 1 on, 0 off, -1 neither */
 
 /* Each meta-command word, the action it maps to and its line in the #help
  * listing. A word with no help line is another name for the one before it,
@@ -63,6 +66,10 @@ static const struct { const char *name; int id; const char *help; } meta_words[]
     { "part",       META_PART,       "start another part of the game" },
     { "transcript", META_TRANSCRIPT, "start/stop recording a transcript" },
     { "script",     META_TRANSCRIPT, NULL },
+#ifdef UNQUILL_ZCOLORS
+    { "colours",    META_COLOURS,    "on/off: text in the game's own colours" },
+    { "colors",     META_COLOURS,    NULL },
+#endif
     { "help",       META_HELP,       "show this list" },
     { "commands",   META_HELP,       NULL },
 };
@@ -93,6 +100,18 @@ static int meta_command(const char *line, int allow_bare)
 	    meta_number = 0;
 	    while (isdigit((uchar)*rest) && meta_number < 100)
 		meta_number = 10 * meta_number + *rest++ - '0';
+	    while (isspace((uchar)*rest)) rest++;
+	}
+	if (meta_words[k].id == META_COLOURS)
+	{
+	    const char *on = match_word(rest, "on");
+	    const char *off = match_word(rest, "off");
+
+	    meta_switch = -1;
+	    if (on && (*on == '\0' || isspace((uchar)*on)))
+		meta_switch = 1, rest = on;
+	    else if (off && (*off == '\0' || isspace((uchar)*off)))
+		meta_switch = 0, rest = off;
 	    while (isspace((uchar)*rest)) rest++;
 	}
 	if (*rest == '\0') return meta_words[k].id;
@@ -161,6 +180,17 @@ int handle_meta(const char *line, uchar *desc)
 	return LINE_AGAIN;
     case META_HELP:
 	print_meta_help();
+	return LINE_AGAIN;
+    case META_COLOURS:
+	if (meta_switch < 0 || meta_switch == colour_mode)
+	    glk_printf("\nThe game's own colours are %s. (#colours %s)\n",
+		       colour_mode ? "on" : "off", colour_mode ? "off" : "on");
+	else
+	{
+	    /* The window is cleared to its new paper: describe again. */
+	    colour_set_mode(meta_switch);
+	    *desc = 1;
+	}
 	return LINE_AGAIN;
     case META_RESTART:
 	glk_printf("\nRestart from the beginning? ");

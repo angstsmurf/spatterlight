@@ -40,12 +40,22 @@
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
 
 static char   glyph_path[1024];
-static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
-static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
+/* The glyphs made so far, in each of the last few text colours they were
+ * wanted in: in colour mode a game's graphics come in several inks, and a
+ * picture for each is kept, not made again at each change. A colour new
+ * to the set takes the place of the oldest. */
+#define GLYPH_INKS 8
+static glui32 glyph_images[GLYPH_INKS][GLYPH_COUNT];	/* 0: not written yet */
+static glui32 glyph_colours[GLYPH_INKS] = {
+    0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,
+    0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF
+};
+static int glyph_ink = 0, glyph_ink_next = 0;	/* in use; to go next */
+#define glyph_image glyph_images[glyph_ink]
 
 /* Drop caps: two glyphs, one above the other, as one picture. */
 #define DROPCAP_MAX 16
-static struct { uchar top, bottom; glui32 image; } dropcaps[DROPCAP_MAX];
+static struct { uchar top, bottom; glui32 colour, image; } dropcaps[DROPCAP_MAX];
 static int ndropcaps = 0;
 
 static void put16(uchar *p, unsigned v) { p[0] = v & 0xFF; p[1] = v >> 8; }
@@ -292,32 +302,42 @@ void glyph_font_changed(void)
 {
     int i;
 
-    for (i = FONT_GLYPH - GLYPH_FIRST; i < GLYPH_COUNT; i++)
-	glyph_image[i] = 0;
+    int k;
+
+    for (k = 0; k < GLYPH_INKS; k++)
+	for (i = FONT_GLYPH - GLYPH_FIRST; i < GLYPH_COUNT; i++)
+	    glyph_images[k][i] = 0;
     ndropcaps = 0;
 }
 
 /* A new game file: its font and UDGs may differ. */
 void glyphs_forget(void)
 {
-    memset(glyph_image, 0, sizeof(glyph_image));
+    memset(glyph_images, 0, sizeof(glyph_images));
     ndropcaps = 0;
 }
 
-/* The glyphs are made in `style`'s text colour, and made again when that
- * changes (a theme switch). Returns the colour. */
+/* The glyphs are made in `style`'s text colour, or in colour mode the ink
+ * the text is in, and made again in a colour they haven't been made in (a
+ * theme switch). Returns the colour. */
 static glui32 glyph_set_colour(glui32 style)
 {
     glui32 colour = 0;
+    int k;
 
-    if (!glk_style_measure(mainwin, style, stylehint_TextColor, &colour))
+    if (!colour_ink(&colour)
+	&& !glk_style_measure(mainwin, style, stylehint_TextColor, &colour))
 	colour = 0;
-    if (colour != glyph_colour)
-    {
-	memset(glyph_image, 0, sizeof(glyph_image));
-	ndropcaps = 0;
-	glyph_colour = colour;
-    }
+    for (k = 0; k < GLYPH_INKS; k++)
+	if (glyph_colours[k] == colour)
+	{
+	    glyph_ink = k;
+	    return colour;
+	}
+    glyph_ink = glyph_ink_next;
+    glyph_ink_next = (glyph_ink_next + 1) % GLYPH_INKS;
+    memset(glyph_image, 0, sizeof(glyph_image));
+    glyph_colours[glyph_ink] = colour;
     return colour;
 }
 
@@ -412,7 +432,8 @@ int draw_dropcap(uchar top, uchar bottom)
 	return 0;
     colour = glyph_set_colour(style_Preformatted);
     for (i = 0; i < ndropcaps; i++)
-	if (dropcaps[i].top == top && dropcaps[i].bottom == bottom)
+	if (dropcaps[i].top == top && dropcaps[i].bottom == bottom
+	    && dropcaps[i].colour == colour)
 	    image = dropcaps[i].image;
     if (!image)
     {
@@ -428,6 +449,7 @@ int draw_dropcap(uchar top, uchar bottom)
 	{
 	    dropcaps[ndropcaps].top = top;
 	    dropcaps[ndropcaps].bottom = bottom;
+	    dropcaps[ndropcaps].colour = colour;
 	    dropcaps[ndropcaps++].image = image;
 	}
     }

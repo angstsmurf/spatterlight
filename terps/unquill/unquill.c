@@ -110,6 +110,7 @@ at a fixed address.
 
 #include "unquill.h"
 #include "charset.h"
+#include "colours.h"
 #include "decompressz80.h"
 #include "dump.h"
 #include "font.h"
@@ -128,6 +129,19 @@ at a fixed address.
 #include "words.h"
 #include "zxfind.h"
 
+/* The file load_database has read and not yet told the player of, or NULL:
+ * it waits for the database's colours, and die() tells if none is found. */
+static const struct loaded *untold = NULL;
+
+static void tell_loaded(void)
+{
+    const struct loaded *game = untold;
+
+    untold = NULL;
+    if (game)
+	loaded_tell(game);
+}
+
 __attribute__((noreturn)) void die(const char *fmt, ...)
 {
     char buf[256];
@@ -135,6 +149,7 @@ __attribute__((noreturn)) void die(const char *fmt, ...)
     va_start(ap, fmt);
     vsnprintf(buf, sizeof buf, fmt, ap);
     va_end(ap);
+    tell_loaded();
     glk_put_string("\n\n*** Fatal Error ***\n\n");
     glk_put_string(buf);
     quit_game();
@@ -165,6 +180,7 @@ void glk_printf(const char *fmt, ...)
     va_start(ap, fmt);
     vsnprintf(buf, sizeof buf, fmt, ap);
     va_end(ap);
+    colour_plain();
     glk_put_string(buf);
 }
 
@@ -441,11 +457,13 @@ static void load_database(int part, int quiet)
     load_file(&game, infile, inname, part);
     loaded_install(&game);
     if (!quiet)
-	loaded_tell(&game);
-    loaded_free(&game);
+	untold = &game;
     db = find_database();
     if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
 	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
+    colour_game_start(db);	/* before anything is printed in them */
+    tell_loaded();
+    loaded_free(&game);
     fix_known_games(db);	/* repairs to broken databases */
     parse_header(db);
     runner_detect(db);	/* what the runner's code says */
@@ -491,6 +509,9 @@ void open_main_window(void)
 	quit_game();
     }
     glk_set_window(mainwin);
+    colour_forget();
+    if (colour_mode)
+	colour_window_clear(mainwin);	/* reopened after a loading screen */
 }
 
 /* Open the main window and load the game, ready to run. */

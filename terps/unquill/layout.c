@@ -240,15 +240,16 @@ int screen_dropcap(const screen_row *row, const screen_row *next)
 
 /* Lay `raw` (`len` bytes, as cap.raw holds them) out as the screen's rows,
  * the text in colours `plain` until a colour code, into *rowsp, and return
- * how many.
+ * how many. Each cell keeps what codes named of its colours: `named` has
+ * that for each CAP_ATTR in turn (cap.rnamed), or is NULL for none.
  * A row that fills the screen's columns ends there, and a line feed
  * straight after it ends nothing more (the cursor waits at the edge). */
-int screen_layout(const char *raw, size_t len, uchar plain,
-		  screen_row **rowsp)
+int screen_layout(const char *raw, size_t len, const char *named,
+		  uchar plain, screen_row **rowsp)
 {
     screen_row *rows = NULL;
     int nrows = 0, col = 0, open = 0;
-    uchar attr = plain;
+    uchar attr = plain, names = 0;
     size_t i;
 
     for (i = 0; i < len; i++)
@@ -259,6 +260,7 @@ int screen_layout(const char *raw, size_t len, uchar plain,
 	if (c == (uchar)CAP_ATTR && i + 1 < len)
 	{
 	    attr = (uchar)raw[++i];
+	    names = named ? (uchar)*named++ : 0;
 	    continue;
 	}
 	if (c == '\b')
@@ -290,6 +292,7 @@ int screen_layout(const char *raw, size_t len, uchar plain,
 	    open = 1;
 	}
 	rows[nrows - 1].attrs[col] = attr;
+	rows[nrows - 1].named[col] = names;
 	rows[nrows - 1].cells[col++] = cell;
     }
     if (open)
@@ -463,7 +466,8 @@ static int row_indented(const screen_row *rows, int nrows, int r)
 int screen_laid_out(int loose)
 {
     screen_row *rows = NULL;
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, plain_attr(), &rows), r;
+    int nrows = screen_layout(cap.raw.buf, cap.raw.len, cap.rnamed.buf,
+			      plain_attr(), &rows), r;
     int text = 0, set = 0, set_plain = 0, chars = 0;
 
     for (r = 0; r < nrows; r++)

@@ -13,7 +13,10 @@ files, CPCEMU .sna snapshots, CPC .cdt tape and .dsk disk images, VICE .s64 snap
 disk images. Lines
 starting with # are the interpreter's own commands (#undo, #save, #restore,
 #restart, #quit, #transcript, #help, and #part N on a tape or disk with several
-parts), and never reach the game.
+parts), and never reach the game. In Spatterlight the text is drawn in the
+game's own ink and paper, on the paper its screen starts in; #colours off
+gives it back to the theme, and #colours on brings the game's colours back.
+Both clear the window.
 
 A tape or disk with several parts starts at the first. On a .t64 tape or
 .d64 disk each program with a database is a part, and on a CPC .cdt tape

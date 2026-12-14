@@ -11,6 +11,7 @@
 #include "unquill.h"
 #include "chars.h"
 #include "charset.h"
+#include "colours.h"
 #include "font.h"
 #include "glyphs.h"
 #include "output.h"
@@ -144,7 +145,7 @@ static void pad_resolve(void)
     }
     cap.text.buf[at] = '\n';
     if (pad.blank)
-	sb_insert(&cap.text, at, '\n');	/* a blank line */
+	text_insert((size_t)at, '\n');	/* a blank line */
 }
 
 /* A character reached cap.text.buf's row at column `col`; `wrapped` if it filled
@@ -604,11 +605,14 @@ void opgfx(uchar ch)
     if (edge.holding)
 	edge.next = 1;	/* not the line's end: a hyphen held is a dash */
     if (!cap.on)
+    {
 	screen_flush();
+	colour_text(cap.attr, cap.named);
+    }
     if (cap.on && (glyph_drawable(ch) || glyph_uni(ch)))
     {
-	sb_putc(&cap.text, CAP_GLYPH);
-	sb_putc(&cap.text, (char)ch);
+	text_putc(CAP_GLYPH);
+	text_putc((char)ch);
 	sb_putc(&cap.raw, CAP_GLYPH);
 	sb_putc(&cap.raw, (char)ch);
 	cap.glyphs = 1;

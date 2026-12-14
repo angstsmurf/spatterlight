@@ -95,7 +95,8 @@ static void check_screen(const char *name)
 {
     static const char *const archs[] = { "spectrum", "cpc", "c64" };
     screen_row *rows = NULL;
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, screen_plain, &rows);
+    int nrows = screen_layout(cap.raw.buf, cap.raw.len, NULL, screen_plain,
+			      &rows);
     struct screen_plan plan;
     struct rows_span span;
     int r;

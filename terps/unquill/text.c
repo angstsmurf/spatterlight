@@ -75,8 +75,13 @@ static void print_text_at(ushort addr)
     uchar cch, last = 0;
 
     expch_reset();
-    if (arch == ARCH_CPC)
-	set_attr(plain_attr());	/* each text starts in the plain colours */
+    /* Each text starts in the plain colours: the CPC runner sets its pens,
+     * and the Spectrum's calls the ROM's TEMPS (0x0D4D) at every way into
+     * its text printer (Sub Sunk's 0x679A, 0x67A2 and 0x67A6, Eddie Smith's
+     * 0x68EA, 0x68EF and 0x68F4), so a colour code lasts to its text's end:
+     * Eddie Smith's exits are inverse, the "I can also see" after them not. */
+    if (arch == ARCH_CPC || arch == ARCH_SPECTRUM)
+	attr_reset();
     lance_start();
     while (addr < MEM_END)
     {

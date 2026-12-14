@@ -1,0 +1,134 @@
+
+{d7d7d7/0000d7}
+.tzx tape image loaded.
+
+{ffffff/ff0000}I N S T R U C T I O N S.{d7d7d7/0000d7}
+
+{ffffff/0000ff}DURING YOUR JOURNEY INTO TIME AND HISTORY YOU CAN {000000/00ffff}EXAMine {ffffff/0000ff}THINGS TO FIND OUT MORE ABOUT THEM, {000000/ffff00}GET {ffffff/0000ff}AND {000000/00ff00}DROP {ffffff/0000ff}OBJECTS, {000000/00ffff}WEAR {ffffff/0000ff}AND {000000/00ffff}REMOVE {ffffff/0000ff}SOME KINDS OF OBJECT, AND ALSO CAST A {ffffff/ff00ff}SPELL{ffffff/0000ff} IF YOU HAVE MAGIC POWERS.{d7d7d7/0000d7}
+
+{ffffff/0000ff}IN YOUR JOURNEY YOU WILL NEED TO FIND A {ffffff/000000}STONE OF DARKNESS {ffffff/0000ff}AND A {000000/ffffff}STONE OF LIGHT {ffffff/0000ff}. YOU HAVE THREE {0000ff/ffff00}FRAGMENTS {ffffff/0000ff}OF A MAGICAL MEDALLION TO START YOUR JOURNEY AND MUST FIND THE OTHER SEVEN HIDDEN IN THE MYSTERIOUS LAND OF {ffffff/ff0000}MOYLAN{ffffff/0000ff}. {000000/00ffff}HELP {ffffff/0000ff}WILL PROVIDE YOU WITH CLUES.{d7d7d7/0000d7}
+
+Press any key to continue
+
+{ffffff/ff0000}I N S T R U C T I O N S.{d7d7d7/0000d7}
+
+{ffffff/0000ff}WHEN YOU'VE GATHERED THE {000000/ffff00}TEN{000000/0000ff} {000000/ffff00}FRAGMENTS{ffffff/0000ff} AND {000000/ffffff}STONE OF LIGHT{ffffff/0000ff} YOU CAN GAIN ENTRY TO THE WIZARD'S TOWER, AND FREE THE {ffffff/ff0000}LAND OF MOYLAN{ffffff/0000ff} FROM THE WIZARD'S SPELL AND SO RETURN TO YOUR OWN TIME.{d7d7d7/0000d7}
+
+Press any key to continue
+
+{ffff00/000000}THE LEGEND {ffff00/ff0000}is set long ago in the time of Wizards and Magicians. An unwise Lord had ignored the demands of his followers who wanted greater power over the land they lived in. A war broke out between them, and the people sought the help of an unscrupulous Magician who saw his opportunity for power.{d7d7d7/0000d7}
+{ffff00/ff0000}When the people found that the Magician was as avaricious as the Lord they served, they tried to dismiss him. The Magician retaliated by casting a Spell over the land. He found the most perfectly rounded stone and imprisoned all light and darkness within it...{d7d7d7/0000d7}
+
+Press any key to continue
+
+{ffff00/ff0000}...the Magician then split the stone in two unequal parts.{d7d7d7/0000d7}
+{ffff00/ff0000}In the greater part he put the Darkness so that the Darkness would rule over the Light. In the lesser part he imprisoned the Light and hid it in a far area of the land.{d7d7d7/0000d7}
+{ffff00/ff0000}Now the Darkness could rule forever and Time could never change or alter the land.{d7d7d7/0000d7}
+{ffff00/ff0000}No one knew where the two parts of stone were hidden. Finding each part and joining them would break the Spell.{d7d7d7/0000d7}
+
+Your journey now begins ...
+
+Press any key to continue
+
+{000000/00ff00}You reassure yourself, as you walk along the increasingly wild cliff top path, that this shortcut back to your holiday hotel must get you there soon.{d7d7d7/0000d7}
+
+{000000/00ff00}It seems to be hours since a friendly local suggested you took this supposed quick route back from the beach.{d7d7d7/0000d7}
+
+{000000/00ff00}A hot summer breeze rustles the tufts of grass surrounding the sunken hollow you have wandered into. There seems to be no exit from the hollow other than the one you entered by.{d7d7d7/0000d7}
+
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> #colours
+
+The game's own colours are on. (#colours off)
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> #colours on
+
+The game's own colours are on. (#colours off)
+{ffff00/0000ff}What will you do now ?{d7d7d7/0000d7}
+
+> #colours
+
+The game's own colours are on. (#colours off)
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> look
+{000000/00ff00}There's nothing more to see. {d7d7d7/0000d7}
+
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> i
+{000000/00ffff}You have nothing at all. {d7d7d7/0000d7}
+
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> n
+{000000/00ff00}This doesn't seem to be the path you used when you first entered the hollow. You shiver in the sudden coolness.{d7d7d7/0000d7}
+
+{000000/00ff00}Crumbling steps lead up a hill to the north.{d7d7d7/0000d7}
+{000000/00ff00}Branches heavy with hawthorn flowers fall over the edge of the steps, and large bees from the cool woodland to the south hum amongst the scented flowers.{d7d7d7/0000d7}
+
+{000000/00ff00}At your feet you see three{000000/ffff00} FRAGMENTS{000000/00ff00} of a gold medallion. You pick them up and join them, forming the name of MOYLAN. {d7d7d7/0000d7}
+
+{ffff00/0000ff}What next ?{d7d7d7/0000d7}
+
+> examine mattress
+{000000/00ff00}There's nothing more to see. {d7d7d7/0000d7}
+
+{ffff00/0000ff}What do you want to do now ?{d7d7d7/0000d7}
+
+> #colours off
+{-/-}{-/-}{-/-}
+{-/-}This doesn't seem to be the path you used when you first entered the hollow. You shiver in the sudden coolness.
+
+Crumbling steps lead up a hill to the north.
+Branches heavy with hawthorn flowers fall over the edge of the steps, and large bees from the cool woodland to the south hum amongst the scented flowers.
+
+What next ?
+
+> look
+There's nothing more to see. 
+
+What next ?
+
+> #colours on
+{d7d7d7/0000d7}{d7d7d7/0000d7}
+{000000/00ff00}This doesn't seem to be the path you used when you first entered the hollow. You shiver in the sudden coolness.{d7d7d7/0000d7}
+
+{000000/00ff00}Crumbling steps lead up a hill to the north.{d7d7d7/0000d7}
+{000000/00ff00}Branches heavy with hawthorn flowers fall over the edge of the steps, and large bees from the cool woodland to the south hum amongst the scented flowers.{d7d7d7/0000d7}
+
+{ffff00/0000ff}What do you want to do now ?{d7d7d7/0000d7}
+
+> e
+You're unable to go that way.
+
+{ffff00/0000ff}What do you want to do now ?{d7d7d7/0000d7}
+
+> s
+{000000/00ff00}The trees pick up every movement in the strong breeze. The shadowy floor of the wood is covered by large fallen branches that make it difficult to follow the path as it travels southwards.{d7d7d7/0000d7}
+
+{000000/00ff00}Squirrels scuttle across an old well in the east of the wood and a small path goes west.{d7d7d7/0000d7}
+
+{ffff00/0000ff}What do you want to do now ?{d7d7d7/0000d7}
+
+> quit
+Are you sure you want to quit ? [yn] y
+{d7d7d7/0000d7}
+{d7d7d7/0000d7}
+
+{000000/ffff00}YOU HAVE 3 FRAGMENTS {d7d7d7/0000d7}
+
+{000000/ffff00}AFTER 8 TURNS. {d7d7d7/0000d7}
+
+{ffff00/ff0000}THE HOLLOW{ffffff/ff0000} was presented to you by{ffff00/ff0000} THE QUILL.{d7d700/0000d7} {d7d7d7/0000d7}
+
+            {d7d7d7/d70000}GAME ENDS{d7d7d7/0000d7}
+[img afd1d8534cf70a1e 269x8]
+ {000000/d7d700} THE HOLLOW © Tom Davies 1985{d7d7d7/0000d7}
+[img afd1d8534cf70a1e 269x8]
+Another game ?
+
+> n
+{d7d7d7/d70000}GOODBYE

@@ -1,0 +1,135 @@
+
+{000000/d7d7d7}
+
+{000000/d7d7d7}[img 50fc63a30642f961 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+{0000ff/ffffff}[img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14]{000000/ffffff}SUBSUNK ADVENTURE{0000ff/ffffff}[img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14][img 07f26c186b59ece8 8x14][img 037ba5109e2ad41d 8x14]{000000/d7d7d7}
+[img b9e64e61d147b7e8 269x8]
+{000000/ffffff}BY PETER TORRANCE & COLIN LIDDLE{000000/d7d7d7}
+{000000/ffffff}WRITTEN USING"THE QUILL"DATABASE{000000/d7d7d7}
+{000000/ffffff}────────────────────────────────{000000/d7d7d7}
+{000000/ffffff}H.M.Submarine "Sea Lion", sweeps{000000/d7d7d7} {000000/ffffff}majestically over the surface of{000000/d7d7d7} {000000/ffffff}the ocean. The crew have been at{000000/d7d7d7} {000000/ffffff}sea for too long and their only{000000/d7d7d7} {000000/ffffff}thought is of home. you are "ED{000000/d7d7d7} {000000/ffffff}LINES", the famous reporter for{000000/d7d7d7} {000000/ffffff}the "Seafarers Gazette".You have{000000/d7d7d7} {000000/ffffff}been assigned to study and write{000000/d7d7d7} {000000/ffffff}on the subject of life aboard a{000000/d7d7d7} {000000/ffffff}modern submarine. It's been int{000000/d7d7d7}{000000/ffffff}eresting and exciting-but you're{000000/d7d7d7} {000000/ffffff}about to get a bit more excite{000000/d7d7d7}{000000/ffffff}ment than you bargained for!!{000000/d7d7d7}
+{000000/ffffff}Something's wrong! An alarm bell{000000/d7d7d7} {000000/ffffff}rings!- Someone shouts out that{000000/d7d7d7} {000000/ffffff}the sub' is being attacked by an{000000/d7d7d7} {000000/ffffff}enemy power.......{000000/d7d7d7}
+
+{000000/d70000}Press any key to continue{000000/d7d7d7}
+
+[beep 220 20]
+{000000/ffffff}Before the sub can submerge, the enemy are aboard and one by one the crew are captured.- You must find somewhere to hide!!{000000/d7d7d7}
+{000000/ffffff}You crawl under a bunk and miraculously you aren't spotted. You have been lying there for hours. You feel a bump. They must have sunk her! What now? - Let me see now. What have I learned about the procedures whilst I've been aboard? I think I've got to get to the TELEX ROOM and send the SUB-SUNK message!{000000/d7d7d7}
+{000000/ffffff}Now which way was it............{000000/d7d7d7}
+
+{000000/d70000}Press any key to continue{000000/d7d7d7}
+
+[beep 220 20]
+{000000/ffffff}Guide me through the Adventure by typing in your commands. e.g. {0000ff/ffffff}"N" or "NORTH" {000000/ffffff}to move North.{000000/d7d7d7}
+{0000ff/ffffff}"E" or "EAST" {000000/ffffff}to move East etc. {0000ff/ffffff}"GO ENTRANCE"{000000/ffffff}:{0000ff/ffffff}"CLIMB LADDER" "GET KNIFE":"EXAMINE LOCKER"{000000/ffffff}etc. {ffffff/0000ff}OBVIOUS{0000ff/ffffff} {000000/ffffff}EXITS are shown inside brackets-e.g.({0000ff/ffffff}N,S,E,W,U,D){000000/ffffff}. "{0000ff/ffffff}I{000000/ffffff}" or"{0000ff/ffffff}INVENTORY"{000000/ffffff} will tell you what you are carrying.Always"{0000ff/ffffff}EXAMINE" {000000/ffffff}things. A command you will want to use often is:- "{0000ff/ffffff}L{000000/ffffff}" or "{0000ff/ffffff}LOOK{000000/ffffff}". Use this command when you have forgotten where you are & what you can see. In fact I know over 150 words!{000000/d7d7d7}
+{000000/ffffff}Above all have fun and try to imagine you are really there.{000000/d7d7d7}
+{000000/ffffff}BUT THEN YOU ARE!.......{000000/d7d7d7}
+
+{000000/d70000}Press any key to continue{000000/d7d7d7}
+
+[beep 220 20]
+[img 50fc63a30642f961 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Tell me what to do.
+
+> 
+Sorry I don't understand that.
+
+Try some different words.
+
+Tell me what to do.
+
+> #colours
+
+The game's own colours are on. (#colours off)
+Tell me what to do.
+
+> #colours on
+
+The game's own colours are on. (#colours off)
+Give me your command.
+
+> #colours
+
+The game's own colours are on. (#colours off)
+I'm ready for your instructions. 
+
+> look
+[img 50fc63a30642f961 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Give me your command.
+
+> i
+I have with me:-
+
+Nothing at all.
+
+I'm ready for your instructions. 
+
+> n
+{000000/ffffff}I'm standing {ffffff/000000}ON A MATTRESS.{000000/d7d7d7}
+
+Give me your command.
+
+> examine mattress
+[beep 140 8]
+There's a label, it reads{000000/00d700}- "HAPPY LANDINGS BED Co"{000000/d7d7d7}
+
+Tell me what to do.
+
+> #colours off
+{-/-}{-/-}{-/-}
+{-/-}I'm standing ON A MATTRESS.
+
+I await your command.
+
+> look
+I'm standing ON A MATTRESS.
+
+Tell me what to do.
+
+> #colours on
+{000000/d7d7d7}{000000/d7d7d7}
+{000000/ffffff}I'm standing {ffffff/000000}ON A MATTRESS.{000000/d7d7d7}
+
+Give me your command.
+
+> e
+I can't go in that direction.
+
+I await your command.
+
+> s
+[img 50fc63a30642f961 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+I await your command.
+
+> quit
+Do you really want to quit now? [yn] y
+You have taken 9 turns.
+
+END OF GAME
+
+Do you want to try again?
+
+> n
+Bye. Have a nice day.

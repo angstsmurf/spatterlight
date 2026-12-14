@@ -1,0 +1,145 @@
+
+{ffffff/6c6c6c}
+.t64 C64 Quill game loaded.
+
+{ffffff/6c6c6c}         WELCOME TO BLIZZARD PASS
+
+               BY ALAN COX
+
+       FOR ADVENTURESOFT LTD 1986
+
+         DEDICATED TO HAWKWIND
+
+ANY RESEMBLANCE BETWEEN THE CHARACTERS
+AND YOUR MOTHER IN LAW IS COINCIDENTAL
+
+   TRANSFERRED FROM SPECTRUM 128
+
+   WITH A FEW SLIGHT ALTERATIONS
+
+{6c6c6c/ffffff}Press any key to continue{ffffff/6c6c6c}
+
+Oakleaf was an isolated town hidden away deep in the mountains in the valley.
+Access was only possible by a series of caves through the mountains.
+One day the village was visited by a band of sorcerors who helped the village by controlling the weather and curing plagues. One of the wizards though had become evil obtaining terrible and mighty powers. He had slain the other sorcerors and was now about to destroy the village.
+Cedric, the merchant, was unaware of all this as he trudged home after a long journey. He suddenly found himself in a fierce snowstorm, never before known in these parts and he decided to find some shelter in the caves but the gate was barred.
+Yes you have guessed this is where you take over. GOOD LUCK!!
+
+{6c6c6c/ffffff}Press any key to continue{ffffff/6c6c6c}
+
+To complete the game, you must solve all the problems that you will encounter and kill the evil wizard. There are also some treasures stolen by the evil one that must be recovered. When all these tasks have been completed then you must return to your home but you will not be allowed in until this has been achieved.
+
+So go forth Cedric and save your village
+
+{6c6c6c/ffffff}Press any key to continue{ffffff/6c6c6c}
+
+You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+Tell me what to do.
+
+> 
+Sorry, I don't understand that.
+
+Try some different words.
+
+Tell me what to do.
+
+> #colours
+
+The game's own colours are on. (#colours off)
+Tell me what to do.
+
+> #colours on
+
+The game's own colours are on. (#colours off)
+Give me your command.
+
+> #colours
+
+The game's own colours are on. (#colours off)
+I'm ready for your instructions.
+
+> look
+You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+Give me your command.
+
+> i
+You have with you:-
+
+A HUNTING KNIFE
+
+A SPADE
+
+I'm ready for your instructions.
+
+> n
+You can't go in that direction.
+
+You are freezing.
+
+Give me your command.
+
+> examine mattress
+You can't.
+
+You are freezing.
+
+Tell me what to do.
+
+> #colours off
+{-/-}{-/-}{-/-}
+{-/-}You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+You are freezing.
+
+I await your command.
+
+> look
+You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+You are freezing.
+
+Tell me what to do.
+
+> #colours on
+{ffffff/6c6c6c}{ffffff/6c6c6c}
+{ffffff/6c6c6c}You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+You are freezing.
+
+Give me your command.
+
+> e
+You are lost in a freezing blizzard, blasted by snow and wind.
+YOU CAN GO:- N S E W
+
+You are freezing.
+
+I await your command.
+
+> s
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+I await your command.
+
+> quit
+Do you really want to quit now Cedric? [yn] y
+You have scored 0 %
+
+You have taken 9 turns.
+
+{6c6c6c/ffffff}END OF GAME{ffffff/6c6c6c}
+
+Do you want to try again Cedric?
+
+> n
+Bye. Have a nice day.
