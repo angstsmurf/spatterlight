@@ -39,7 +39,8 @@ gms_show_title_picture (type32 picture)
  *
  * Paint the title in gms_title_surface into the graphics window, sized as
  * a picture half as many rows high would be, its pairs of rows averaged
- * when the pixels are too small to show each.
+ * when the pixels are too small to show each.  A title too large for the
+ * window even so, as the CPC's in a short one, is shown at half the size.
  */
 static void
 gms_title_rect (void *context, unsigned int color, int x, int y,
@@ -51,19 +52,56 @@ gms_title_rect (void *context, unsigned int color, int x, int y,
                         offset[1] + y, width, height);
 }
 
+/* Half the title in both directions, each pixel the average of four.  Its
+   px is NULL if there is no memory for it. */
+static rgbsurf_t
+gms_title_halved (const rgbsurf_t *title)
+{
+  rgbsurf_t half;
+  int x, y, shift;
+
+  half.w = title->w / 2;
+  half.h = title->h / 2;
+  half.px = malloc ((size_t) half.w * half.h * sizeof (*half.px));
+  for (y = 0; half.px && y < half.h; y++)
+    for (x = 0; x < half.w; x++)
+      {
+        const unsigned int *from =
+            title->px + (size_t) 2 * y * title->w + 2 * x;
+        unsigned int color = 0;
+
+        for (shift = 0; shift < 24; shift += 8)
+          color |= ((from[0] >> shift & 0xff) + (from[1] >> shift & 0xff)
+                    + (from[title->w] >> shift & 0xff)
+                    + (from[title->w + 1] >> shift & 0xff)) / 4 << shift;
+        half.px[(size_t) y * half.w + x] = color;
+      }
+  return half;
+}
+
 void
 gms_title_paint (void)
 {
   const rgbsurf_t *title = &gms_title_surface;
   type16 height = (type16) ((title->h + 1) / 2);
   int offset[2], pixel, x, y;
-  rgbsurf_t scaled;
+  rgbsurf_t scaled, half = { 0, 0, NULL };
 
   if (!gms_window.graphics || !title->px)
     return;
   gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
                                  (type16) title->w, height,
                                  &offset[0], &offset[1]);
+  if ((offset[0] < 0 || offset[1] < 0) && title->w > 1 && title->h > 1)
+    half = gms_title_halved (title);
+  if (half.px)
+    {
+      title = &half;
+      height = (type16) ((title->h + 1) / 2);
+      gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
+                                     (type16) title->w, height,
+                                     &offset[0], &offset[1]);
+    }
   pixel = gms_graphics.pixel;
   gms_graphics_clear_and_border (gms_window.graphics, offset[0], offset[1],
                                  pixel, (type16) title->w, height);
@@ -72,7 +110,10 @@ gms_title_paint (void)
   scaled.h = height * pixel;
   scaled.px = malloc ((size_t) scaled.w * scaled.h * sizeof (*scaled.px));
   if (!scaled.px)
-    return;
+    {
+      free (half.px);
+      return;
+    }
   for (y = 0; y < scaled.h; y++)
     {
       /* The rows of the title that this row of the window covers. */
@@ -105,14 +146,15 @@ gms_title_paint (void)
     }
   rgbsurf_send_rects (&scaled, NULL, gms_title_rect, offset);
   free (scaled.px);
+  free (half.px);
 }
 
 
 /*
  * gms_show_title_image()
  *
- * Show a title that is no picture of the graphics file, as the Amiga's or
- * MS-DOS Wonderland's, and wait for a key before the game starts.  The
+ * Show a title that is no picture of the graphics file, as the Amiga's, the
+ * CPC's or MS-DOS Wonderland's, and wait for a key before the game starts.  The
  * title music, if there is any, plays the while.
  */
 static void

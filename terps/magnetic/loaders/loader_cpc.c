@@ -16,6 +16,10 @@
  *                                 7  more pictures
  *                                 8  dictionary, scrambled (not in Guild)
  *
+ * File P on the first side is the title, a whole screen in two colours,
+ * packed as The Pawn's code is. The disk's own loader shows it while the
+ * game loads.
+ *
  * File 0 is the interpreter. The Pawn, The Guild of Thieves and Jinxter
  * have been tried; for the others there were no disks to test with.
  *
@@ -351,24 +355,15 @@ static int find_disks(const char *path, struct cpc_set *s)
 
 /* Files */
 
-/* Appends numbered file of the game from a disk. A file is one or more
-   directory entries ("extents"), each with a count of 128 byte records
-   and up to 16 block numbers. Returns 0 if the file isn't on the disk or
-   is damaged. */
-static int read_file_from(const struct cpc_disk *d, const struct cpc_game *g, int number,
-	struct ldr_buf *out)
+/* Appends the file that directory entry n belongs to. A file is one or
+   more directory entries ("extents"), each with a count of 128 byte
+   records and up to 16 block numbers. Returns 0 if the file is damaged. */
+static int read_entry(const struct cpc_disk *d, type32 n, struct ldr_buf *out)
 {
 	const type8 *extents[CPM_DIR_ENTRIES];
-	type32 n, start = out->len;
-	int count = 0, x;
+	type32 start = out->len;
+	int count = cpm_extents(&d->files, (int)n, extents), x;
 
-	for (n = 0; n < CPM_DIR_ENTRIES && !count; n++)
-	{
-		const type8 *e = dir_entry(d, n);
-
-		if (e && file_number(e, g) == number)
-			count = cpm_extents(&d->files, (int)n, extents);
-	}
 	for (x = 0; x < count && cpm_extent_number(extents[x]) == x; x++)
 	{
 		const type8 *e = extents[x];
@@ -391,6 +386,23 @@ static int read_file_from(const struct cpc_disk *d, const struct cpc_game *g, in
 			break;
 	}
 	return out->len > start && !out->failed;
+}
+
+/* Appends numbered file of the game from a disk. Returns 0 if the file
+   isn't on the disk or is damaged. */
+static int read_file_from(const struct cpc_disk *d, const struct cpc_game *g, int number,
+	struct ldr_buf *out)
+{
+	type32 n;
+
+	for (n = 0; n < CPM_DIR_ENTRIES; n++)
+	{
+		const type8 *e = dir_entry(d, n);
+
+		if (e && file_number(e, g) == number)
+			return read_entry(d, n, out);
+	}
+	return 0;
 }
 
 static int read_file(const struct cpc_set *s, int number, struct ldr_buf *out)
@@ -679,6 +691,70 @@ static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 	return ok;
 }
 
+/* The title */
+
+#define SCREEN_WIDTH 640
+#define SCREEN_HEIGHT 200
+#define SCREEN_SIZE 0x4000
+
+/* Whether a pixel of a mode 2 screen is lit. The screen is laid out as
+   the CPC's memory is: every eighth row follows the last in a block of
+   2048 bytes. */
+static int screen_pixel(const type8 *screen, type32 x, type32 y)
+{
+	return screen[(y & 7) * 0x800 + (y >> 3) * (SCREEN_WIDTH / 8) + (x >> 3)] >> (7 - (x & 7)) & 1;
+}
+
+/* Reads the title in file P, if a disk has one, without the black around
+   it. A pixel is half as wide as it is high, and the struct's are as wide
+   as two rows are high, so each row is there four times. */
+static void read_title(const struct cpc_set *s, struct ms_title_screen *title)
+{
+	struct ldr_buf packed = LDR_BUF_INIT, screen = LDR_BUF_INIT;
+	type32 left = SCREEN_WIDTH, right = 0, top = SCREEN_HEIGHT, bottom = 0;
+	type32 n, x, y, width, height;
+	int k;
+
+	for (k = 0; k < s->disks && !packed.len; k++)
+		for (n = 0; n < CPM_DIR_ENTRIES && !packed.len; n++)
+		{
+			const type8 *e = dir_entry(&s->disk[k], n);
+
+			if (e && (e[1] & 0x7F) == 'P' && (e[2] & 0x7F) == ' ' &&
+				(e[9] & 0x7F) == ' ')
+				read_entry(&s->disk[k], n, &packed);
+		}
+	if (packed.len && ldr_unpack(packed.p, packed.len, &screen) && screen.len >= SCREEN_SIZE)
+	{
+		for (y = 0; y < SCREEN_HEIGHT; y++)
+			for (x = 0; x < SCREEN_WIDTH; x++)
+				if (screen_pixel(screen.p, x, y))
+				{
+					left = x < left ? x : left;
+					right = x + 1 > right ? x + 1 : right;
+					top = y < top ? y : top;
+					bottom = y + 1;
+				}
+		if (right > left)
+		{
+			width = right - left;
+			height = 4 * (bottom - top);
+			title->rgb = malloc(sizeof(*title->rgb) * width * height);
+			if (title->rgb)
+			{
+				title->width = (type16)width;
+				title->height = (type16)height;
+				for (y = 0; y < height; y++)
+					for (x = 0; x < width; x++)
+						title->rgb[y * width + x] =
+							screen_pixel(screen.p, left + x, top + y / 4) ? 0xFFFFFF : 0;
+			}
+		}
+	}
+	ldr_buf_free(&packed);
+	ldr_buf_free(&screen);
+}
+
 /* Entry points */
 
 static int cpc_name_matches(const char *path)
@@ -696,7 +772,11 @@ static int cpc_load(const char *path, struct ms_loaded_game *game,
 	if (!find_disks(path, &s))
 		return -1;
 	if ((ok = build_mag(&s, &mag, err, err_size)))
+	{
 		ldr_set_game(game, &mag, &gfx, !s.disk[0].spectrum && build_gfx(&s, &gfx), s.game->title, s.game->ifid);
+		if (!s.disk[0].spectrum)
+			read_title(&s, &game->title_screen);
+	}
 	else
 		ldr_buf_free(&mag);
 	free_set(&s);

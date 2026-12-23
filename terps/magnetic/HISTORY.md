@@ -790,6 +790,11 @@ marked *(unverified)* are guesses to be checked first.
     question about the documentation.
   - A file's length comes from the record counts of its directory entries;
     dMagnetic reads whole blocks, which picks up stale ones on the Pawn disk.
+  - Title pictures, done 2026-12-23: file `P` of Guild and Jinxter is a
+    whole mode 2 screen (640x200, black and white), packed as The Pawn's
+    code is; `LOADER` shows it while the game loads. `read_title()` cuts
+    the black around it off and hands it on as an RGB title. Guild's looks
+    the same in MAME (cpc6128). The Pawn's disk was not at hand.
 - [x] **Atari 8-bit `.atr`** (`loader_atari8.c`, from dMagnetic
       `loader_atarixl.c` and gfx7). Done 2026-11-28.
   - The Pawn is tested (walkthrough, manifest; the fixture is only found if

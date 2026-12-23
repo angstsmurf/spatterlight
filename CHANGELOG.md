@@ -46,7 +46,7 @@
   - Amiga (.adf) and Atari ST (.st, .msa, .stx, .ipf) disks of every game, both the early releases and the Magnetic Windows ones. These run the games' own 68000 programs. Disk One of the *Collection* opens its first game whose disk is in the same folder, and any of *Wonderland*'s four disks opens it.
   - *Jinxter*, *Corruption* and *The Pawn* for the Macintosh, from a disk image or from their own files.
   - Commodore 64 (.d64), Amstrad CPC and Spectrum +3 (.dsk, the Spectrum without pictures), Atari 8-bit (.atr), Apple II (.woz, .nib) and Acorn Archimedes (.adf) disks. *Corruption*'s Apple II pictures are in double high resolution.
-- The Atari ST and Amiga releases show their title pictures before the game starts, as the originals did, until you press a key.
+- The Atari ST and Amiga releases show their title pictures before the game starts, as the originals did, until you press a key. So do the Amstrad CPC releases of *The Guild of Thieves* and *Jinxter*.
 - *Wonderland* plays its music when opened from its original files or disks: the piano in the music room, the palace, the caterpillar, the tea party, the croquet ground and the courtroom each have a tune.
 - *The Pawn*, *Jinxter*, *Corruption* and *Fish!* play their title music under the title picture when opened from an Amiga disk image. The MS-DOS *Wonderland* plays the tea party tune under its title picture, as the original does.
 - A map window for *Wonderland* and the three games of the *Collection*, showing the rooms you have seen, with zoom and pan buttons. Clicking a room goes there, and clicking just outside your room goes that way. The map takes the colours of the text, so it is light on dark in a dark theme.

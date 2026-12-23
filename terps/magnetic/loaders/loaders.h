@@ -24,7 +24,7 @@ struct ms_title_screen
 	int has_picture;
 	type32 picture;
 	/* Or a title that is no picture of the graphics file, as the Amiga's,
-	   which are HAM: 0x00RRGGBB per pixel, row by row, or 0. Each pixel is
+	   which are HAM, or the CPC's, which are in two colours: 0x00RRGGBB per pixel, row by row, or 0. Each pixel is
 	   as wide as two rows are high. */
 	unsigned int *rgb;
 	type16 width, height;
