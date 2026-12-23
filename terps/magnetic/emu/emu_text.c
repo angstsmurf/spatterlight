@@ -12,6 +12,9 @@ struct text_state
 	type8 lastchar;	/* the last character written */
 	type8 big;	/* the next letter is a capital */
 	type8 period;	/* after punctuation, a letter gets a space first */
+	type8 space;	/* the last thing written was a space inside a line */
+	type8 joined;	/* the last thing written was a full stop, moved left
+			   over such a space */
 	type8 pipe;	/* before version 3, '|' drops the next character */
 	type32 offset;	/* where an unfinished string goes on */
 	type8 mask;
@@ -43,10 +46,39 @@ static void status_char_out(type8 c)
 		ms_statuschar(c);
 }
 
+/* Writes a character of the story. The games leave a space before some
+   punctuation ("Here comes Bertie Bream , clearly ready"), which is taken
+   back here. An ellipsis or a number like .5 keeps its space, which shows
+   only at the character after the full stop: then the space is put back.
+   The space is in the games' strings (" ,clearly ready"). The Atari ST
+   releases of Fish! and Jinxter print the same lines without it. */
+static void story_char_out(type8 c, type8 before)
+{
+	type8 joined = 0;
+
+	if (text_state.space && (c == ',' || c == ';' || c == '.' || c == '!'))
+	{
+		ms_putchar('\b');
+		joined = c == '.';
+	}
+	else if (text_state.joined && (c == '.' || (c >= '0' && c <= '9')))
+	{
+		ms_putchar('\b');
+		ms_putchar(' ');
+		ms_putchar('.');
+	}
+	text_state.joined = joined;
+	/* The dots of ". . ." stay apart. */
+	text_state.space = c == ' ' && before != '\n' && before != '.';
+	ms_putchar(c);
+}
+
 /* [35c4] */
 
 void char_out(type8 c, int channel, int no_plural)
 {
+	type8 before;
+
 	if (c == 0xff)
 	{
 		text_state.big = 1;
@@ -114,12 +146,13 @@ void char_out(type8 c, int channel, int no_plural)
 				char_out('\n', channel, no_plural);
 		}
 	}
+	before = text_state.lastchar;
 	text_state.lastchar = c;
 	if (c == '_')
 		c = ' ';
 	if ((c == '.') || (c == ',') || (c == ';') || (c == ':') || (c == '!') || (c == '?'))
 		text_state.period = 1;
-	ms_putchar(c);
+	story_char_out(c, before);
 }
 
 
@@ -202,6 +235,7 @@ void output_number(type16 number)
 {
 	type16 tens = number / 10;
 
+	text_state.space = text_state.joined = 0;
 	if (tens > 0)
 		ms_putchar('0'+tens);
 	number -= (tens*10);
@@ -212,6 +246,7 @@ type16 output_text(const char *text)
 {
 	type16 i;
 
+	text_state.space = text_state.joined = 0;
 	for (i = 0; text[i] != 0; i++)
 		ms_putchar((type8)text[i]);
 	return i;

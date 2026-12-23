@@ -52,6 +52,7 @@
 - A map window for *Wonderland* and the three games of the *Collection*, showing the rooms you have seen, with zoom and pan buttons. Clicking a room goes there, and clicking just outside your room goes that way. The map takes the colours of the text, so it is light on dark in a dark theme.
 - An items window lists what you carry, wear and see, with the game's own names and, in the Magnetic Windows games, their icons. Click a thing to examine it. GLK ITEMS TALL puts it at the right of the pictures too, from the status line down. Things in *Wonderland*'s pictures can be clicked too, and there is a compass.
 - Undo goes back any number of turns, up to 100. A room you have visited before shows its picture again, and so does the room undo takes you back to.
+- There is no longer a stray space before a comma, semicolon, full stop or exclamation mark, as in "Here comes Bertie Bream , clearly ready to shake his booty" in *Fish!*
 - The pictures of a Magnetic Windows game share one pixel size, so small pictures no longer get coarse pixels and a very tall window.
 - Babel recognises a disk image that holds a whole game by itself: the Amiga, Atari ST, Macintosh, Archimedes and Spectrum +3 disks, the Commodore 64 disk of *Myth*, and the Apple II disks of *The Pawn* and *The Guild of Thieves*. Quick Look previews of these disks show the game's IFID, and its title when the game is in the library.
 
