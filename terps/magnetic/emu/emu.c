@@ -41,7 +41,6 @@ static type8 *arg1, *arg2, is_reversible, tmparg[4] = {0, 0, 0, 0};
 static type32 arg1i;
 
 static type32 rseed = 0;
-static type8 quick_flag = 0;
 
 
 #ifdef EMU_LOGGING
@@ -538,8 +537,9 @@ static void branch(type8 b)
 }
 
 /*
- * [2869] ADD and [2923] SUB. ADDA and SUBA (address set) work on the
- * whole register with the source's sign extended and leave the flags.
+ * [2869] ADD and [2923] SUB. To an address register (address set: ADDA,
+ * SUBA, ADDQ and SUBQ) they work on the whole register with the source's
+ * sign extended and leave the flags.
  * The carry is tested after an add's write and before a sub's, on the
  * operands as they are then (they can be the same register).
  */
@@ -566,12 +566,8 @@ static void do_add_sub(type8 sub, type8 address)
 		if (arg_read(arg2, opsize) > arg_read(arg1, opsize))
 			emu_cpu.cflag = 0xff;
 	}
-	if (emu_game.version < 3 || !quick_flag)
-	{
-		/* Corruption onwards */
-		emu_cpu.vflag = 0;
-		set_flags();
-	}
+	emu_cpu.vflag = 0;
+	set_flags();
 }
 
 static void do_add(type8 adda)
@@ -611,7 +607,6 @@ static void do_cmp(void)
 	tmp = arg1;
 	memcpy(tmparg, arg1, opsize == 2 ? 4 : opsize ? 2 : 1);
 	arg1 = tmparg;
-	quick_flag = 0;
 	do_sub(0);
 	arg1 = tmp;
 }
@@ -620,14 +615,17 @@ static void do_cmp(void)
 
 static void do_move(void)
 {
-
-	arg_write(arg1, opsize, arg_read(arg2, opsize));
-	if (emu_game.version < 2 || admode != 1)
+	if (admode == 1)
 	{
-		/* Jinxter: no flags if destination Ax */
-		emu_cpu.cflag = emu_cpu.vflag = 0;
-		set_flags();
+		/* To Ax: a word fills the whole register, sign extended, and the
+		   flags are left alone, in every game. The interpreters of the DOS
+		   Pawn and Jinxter and the CPC Guild do the same. */
+		write_reg(REG_A0 + regnr, SIZE_LONG, arg_read_signed(arg2, opsize));
+		return;
 	}
+	arg_write(arg1, opsize, arg_read(arg2, opsize));
+	emu_cpu.cflag = emu_cpu.vflag = 0;
+	set_flags();
 }
 
 static type8 do_btst(type8 a)
@@ -1064,7 +1062,7 @@ static void ops_40_4f(void)
 /* 50-5F [2ed5] ADDQ/SUBQ/Scc/DBcc */
 static void ops_50_5f(void)
 {
-	type8 l1c;
+	type8 l1c, address;
 
 	switch (byte1 >> 1)
 	{
@@ -1103,7 +1101,9 @@ static void ops_50_5f(void)
 		{
 			set_info(byte2);
 			set_arg1();
-			quick_flag = (admode == 1) ? 0xff : 0;
+			address = (admode == 1);
+			if (address)
+				arg1 = (type8 *) &emu_cpu.areg[regnr];	/* all of An */
 			l1c = byte1 >> 1 & 0x07;
 			tmparg[0] = tmparg[1] = tmparg[2] = 0;
 			tmparg[3] = l1c ? l1c : 8;
@@ -1111,12 +1111,12 @@ static void ops_50_5f(void)
 			if ((byte1 & 0x01) == 1)
 			{
 				LOG(("subq #%.8X", arg_read_signed(arg2, opsize)));
-				do_sub(0);	/* SUBQ */
+				do_sub(address);	/* SUBQ */
 			}
 			else
 			{
 				LOG(("addq #%.8X", arg_read_signed(arg2, opsize)));
-				do_add(0);	/* ADDQ */
+				do_add(address);	/* ADDQ */
 			}
 		}
 		break;
@@ -1233,7 +1233,6 @@ static void ops_90_9f(void)
 	case 0x4c: case 0x4d: case 0x4e: case 0x4f:
 
 		LOG(("sub"));
-		quick_flag = 0;
 		if ((byte2 & 0xc0) == 0xc0)
 		{
 			if ((byte1 & 0x01) == 1)
@@ -1450,7 +1449,6 @@ static void ops_d0_df(void)
 	case 0x6c: case 0x6d: case 0x6e: case 0x6f:
 
 		LOG(("add"));
-		quick_flag = 0;
 		if ((byte2 & 0xc0) == 0xc0)
 		{
 			if ((byte1 & 0x01) == 1)
