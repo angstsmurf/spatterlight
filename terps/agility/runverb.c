@@ -288,8 +288,11 @@ static void v_eat(int vc,parse_rec *nounrec)
   int dob;
   dob=p_obj(nounrec);
 
+  /* The original has one message per verb, for creatures and the like as
+     well as for nouns that are not edible or drinkable */
   if (!tnoun(dob))
-    {sysmsgd(SM_EAT_CANT,"That can't be consumed.",nounrec);return;}
+    {sysmsgd(vc==EAT_DRINK ? SM_DRINK_CANT : SM_EAT_CANT,
+	     "That can't be consumed.",nounrec);return;}
   if (vc==EAT_EAT && !noun[dob-first_noun].edible)
     {sysmsgd(SM_EAT_CANT,"$You$ can't eat that.",nounrec);return;}
   if (vc==EAT_DRINK && !noun[dob-first_noun].drinkable)

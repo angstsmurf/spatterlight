@@ -244,6 +244,7 @@ typedef enum {
   SM_CLOSE_PAREN=223,
   SM_NO_EXITS=224,
   SM_EXITS=225,
+  SM_WHICH_CONTAINS=226,
   SM_SCORE_UP=227,
   SM_SCORE_DOWN=228,
   SM_UNKNOWN_ACTOR=229,
@@ -257,9 +258,6 @@ typedef enum {
   SM_EXTRA_INPUT=238,
   SM_NOUN_UNCLEAR=239,
   SM_ANSWER_UNCLEAR=240,
-
-  /* A second use of 228, wrong in one of the two places */
-  SM_WHICH_CONTAINS=SM_SCORE_DOWN,
 
   SM_LAST_OLD=SM_CANT_DO_THAT,  /* Highest before the additions */
   SM_LAST=SM_ANSWER_UNCLEAR     /* Highest numbered STANDARD message */
