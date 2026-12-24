@@ -4009,6 +4009,12 @@ void exit1(L9BYTE *d4,L9BYTE *d5,L9BYTE d6,L9BYTE d7)
 		while ((d0&0x80)==0 || --d1);
 	}
 
+	/* The room may be the first one past the end of the table. INT.S reads on
+	   into the data that follows; Level 9's later C version stops here.
+	   Lancelot part 2 asks for room 180 of 179 when finding a route. */
+	if (*a0==0 && *(a0+1)==0)
+		goto notfn4;
+
 	do
 	{
 		*d4=*a0++;

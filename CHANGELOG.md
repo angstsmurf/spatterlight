@@ -39,6 +39,9 @@
 ### Comprehend
 - The room description window no longer grows so tall that the command line disappears in a small window. As in the Scott Adams, Plus and TaylorMade games, it keeps three rows for the command line, and the description loses its last lines instead.
 
+### Level 9
+- `GO TO TURQUIN` in the second part of *Lancelot* no longer takes a wrong turn at the shore. The game asks for the exits of a room just past the end of its exit table, and the interpreter read on into the data after it.
+
 ### Magnetic Scrolls
 - Updated to Magnetic 2.4.0.
 - The games can be played from the files and disk images they were sold on, with no conversion to .mag and .gfx first. Open any file or disk of a game:
