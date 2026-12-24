@@ -19,7 +19,7 @@
  */
 
 /*
- * os_glk_commands.c -- "glk ..." command escapes, and expansion of single-letter abbreviations.
+ * os_glk_commands.c -- "glk ..." command escapes.
  */
 
 #include "os_glk_internal.h"
@@ -183,10 +183,7 @@ gagt_command_setting (const gagt_setting_t *setting, const char *argument)
             break;
         }
       if (!choice->name)
-        {
-          gagt_fatal ("GLK: Invalid setting value encountered");
-          gagt_exit ();
-        }
+        gagt_fatal ("GLK: Invalid setting value encountered");
       gagt_setting_report (setting,
                            setting->is_mode ? " set to " : " ", choice->name);
       return;
@@ -224,7 +221,7 @@ gagt_command_setting (const gagt_setting_t *setting, const char *argument)
  * The engine has its own transcript and input logs, and both pairs work
  * at once:
  *
- *   SCRIPT/UNSCRIPT  (interface.c script()) writes the game's text and the
+ *   SCRIPT/UNSCRIPT  (agil.c script()) writes the game's text and the
  *                    player's input to scriptfile, in the game's IBM cp 437,
  *                    through textputs().  "glk script" instead echoes the
  *                    main window to a Glk stream, so it sees exactly what

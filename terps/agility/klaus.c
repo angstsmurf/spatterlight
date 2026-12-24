@@ -42,21 +42,6 @@
    part repeats on line 2.  INTER does not check it; the runtime does. */
 static const long part_dsize[4] = {0, 2998, 3609, 4519};
 
-/* A classic save of Klaustrophobia (RUNB, nouns 300..499) has this many
-   lines, in the order classic_save_text writes them.  Lines are numbered
-   from 1: lines 3..13 are the turn count .. the player's room, flag f is
-   line FLAG_LINE0+f, variable v line VAR_LINE0+v, and noun n (from 0) has
-   the NOUN_LINES lines from NOUN_LINE0+NOUN_LINES*n, its location
-   NOUN_LOC lines into them. */
-#define NLINES 6643
-#define FLAG_LINE0 14    /* After 13 lines of name, size, turns .. room */
-#define VAR_LINE0 321    /* After 256 flags and 51 counters */
-#define NOUN_LINE0 4544  /* After 51 variables and 298 rooms of 14 lines */
-#define NOUN_LINES 8     /* open, on, locked, shootable, shots, location,
-			    contents, position */
-#define NOUN_LOC 5
-#define NOUN_COUNT 200   /* Nouns 300..499 */
-
 #define NO_ROOM (-1)
 
 /* What the game has said about restoring, in parts 2 and 3 */
@@ -66,56 +51,40 @@ typedef enum {
   RESTORE_DONE     /* The first RESTORE there has been made */
 } restore_state;
 
-static struct {
+typedef struct {
   int part;              /* 1..3 while playing Klaustrophobia, else 0 */
   int save_loc;          /* Where the game said to save, or NO_ROOM */
   restore_state restore;
   int restore_loc;       /* Where it said to restore */
   int kept_loc;          /* Where the position was kept, or NO_ROOM */
-  long kept_dsize, kept_adj;  /* Lines 2 and 6 of the kept save */
-} ks = {0, NO_ROOM, RESTORE_UNSAID, NO_ROOM, NO_ROOM, 0, 0};
+  long kept_dsize, kept_adj;  /* Its .D$$ size and score adjustment */
+  char say_save[40];     /* The words that tell the player to save, */
+  char say_restore[40];  /* and to restore */
+} klaus_state;
+
+static const klaus_state klaus_none =
+  {0, NO_ROOM, RESTORE_UNSAID, NO_ROOM, NO_ROOM, 0, 0, "", ""};
+static klaus_state ks;   /* Set by klaus_setup() */
 
 
 /*-------------------------------------------------------------------*/
-/*  Recognising the parts                                            */
+/*  Watching the text                                                */
 /*-------------------------------------------------------------------*/
-
-void klaus_setup(void)
-{
-  const char *name = game_base(hold_fc);
-  long dsize;
-  int n;
-
-  ks.part = 0;
-  ks.save_loc = ks.restore_loc = ks.kept_loc = NO_ROOM;
-  ks.restore = RESTORE_UNSAID;
-  if (agt_is_me() || first_noun != 300
-      || strlen(name) != 6 || strncasecmp(name, "KLAUS", 5) != 0)
-    return;
-  n = name[5] - '0';
-  if (n < 1 || n > 3) return;
-  dsize = classic_dsize();
-  if (dsize != part_dsize[n]) return;
-  ks.part = n;
-}
 
 /* The game says where to save and restore in the text of a room:
      part 1 "Use the name DONE1 to save the file"
      part 2 "Use the name START2 to restore the file" ... "DONE2 to save"
      part 3 "Use the name START3 to restore the file", and in the
 	    Winner's Circle "Try naming the file after Aunt Edna's cat." */
-void klaus_watch(const char *s)
+static void klaus_watch(const char *s)
 {
-  char want[40];
-
-  if (!ks.part || s == NULL) return;
-  snprintf(want, sizeof want, "Use the name DONE%d to save", ks.part);
-  if (strstr(s, want) != NULL
+  if (s == NULL) return;
+  if (strstr(s, ks.say_save) != NULL
       || (ks.part == 3 && strstr(s, "after Aunt Edna's cat") != NULL))
     ks.save_loc = loc;
-  snprintf(want, sizeof want, "Use the name START%d to restore", ks.part);
   /* Once the first RESTORE is made the room may be described again */
-  if (ks.part > 1 && ks.restore != RESTORE_DONE && strstr(s, want) != NULL) {
+  if (ks.part > 1 && ks.restore != RESTORE_DONE
+      && strstr(s, ks.say_restore) != NULL) {
     ks.restore = RESTORE_SAID;
     ks.restore_loc = loc;
   }
@@ -156,30 +125,34 @@ static char *part_read(long *len)
 /*  INTER1 and INTER2                                                */
 /*-------------------------------------------------------------------*/
 
+/* Frees the first n lines, and returns 0. */
+static int free_lines(char **line, int n)
+{
+  while (n > 0) rfree(line[--n]);
+  return 0;
+}
+
 /* A save's lines as QuickBASIC's INPUT # reads them: spaces at either end
    left out.  Returns the number of lines, or 0 if the text has one INPUT #
-   would read differently (a comma, a quote, an empty line), which AGT saves
-   never have. */
+   would read differently (a comma, a quote, a bare CR, an empty line),
+   which AGT saves never have. */
 static int qb_lines(const char *text, long len, char **line, int max)
 {
-  const char *p = text, *end = text + len, *q, *a, *b;
+  const char *p = text, *end = text + len, *a;
+  long l;
   int n = 0;
 
-  while (p < end) {
-    for (q = p; q < end && *q != '\r' && *q != '\n'; q++);
-    a = p;
-    b = q;
-    p = q;
-    if (p < end && *p == '\r') p++;
-    if (p < end && *p == '\n') p++;
-    if (b - a == 1 && *a == 0x1A && p >= end) break;  /* DOS EOF mark */
-    while (a < b && *a == ' ') a++;
-    while (b > a && b[-1] == ' ') b--;
-    if (a == b || memchr(a, ',', b - a) || memchr(a, '"', b - a)) return 0;
-    if (n == max) return 0;
-    line[n] = rmalloc(b - a + 1);
-    memcpy(line[n], a, b - a);
-    line[n][b - a] = 0;
+  while ((a = classic_next_line(&p, end, &l)) != NULL) {
+    if (l == 1 && *a == 0x1A && p >= end) break;  /* DOS EOF mark */
+    while (l > 0 && *a == ' ') a++, l--;
+    while (l > 0 && a[l - 1] == ' ') l--;
+    if (l == 0 || memchr(a, ',', l) || memchr(a, '"', l)
+	|| memchr(a, '\r', l))
+      return free_lines(line, n);
+    if (n == max) return free_lines(line, n);
+    line[n] = rmalloc(l + 1);
+    memcpy(line[n], a, l);
+    line[n][l] = 0;
     n++;
   }
   return n;
@@ -196,6 +169,13 @@ static double qb_val(const char *s)
   return strtod(buf, NULL);
 }
 
+/* Lines are numbered from 1, as in classicsave.h. */
+static void take_line(char **to, char **from, int line)
+{
+  rfree(to[line - 1]);
+  to[line - 1] = rstrdup(from[line - 1]);
+}
+
 /* What INTER1 (part 1) or INTER2 (part 2) writes: the template save from
    the game's folder (KEEPME or KEEPME2, a save of the next part) with these
    lines from the DONE save, the save of the part that ended:
@@ -206,7 +186,8 @@ static double qb_val(const char *s)
      noun locations   of each noun whose DONE location is 1 (carried) or
 		      1000 (worn); its other lines stay the template's
 
-   (Line numbers as at NLINES.)  Found by running the real
+   Both saves have as many lines as a save of the part being played, since
+   the three parts are the same size.  Found by running the real
    EXEs in DOSBox on crafted saves; the output was the same byte for byte
    on the game's own DONE1 and DONE2.  The text is rmalloc'd, NULL if
    either save is not a Klaustrophobia save of the expected shape. */
@@ -220,31 +201,30 @@ static char *inter_convert(int part, const char *done, long done_len,
   long keep_len, n;
   const int *f;
   int i, nd, nk;
+  const int nlines = classic_num_lines();
 
   keep = game_folder_read(hold_fc, part == 1 ? "KEEPME.$AV" : "KEEPME2.$AV",
 			  &keep_len);
   if (keep == NULL) return NULL;
-  d = rmalloc(sizeof(char*) * NLINES);
-  k = rmalloc(sizeof(char*) * NLINES);
-  nd = qb_lines(done, done_len, d, NLINES);
-  nk = qb_lines(keep, keep_len, k, NLINES);
+  d = rmalloc(sizeof(char*) * nlines);
+  k = rmalloc(sizeof(char*) * nlines);
+  nd = qb_lines(done, done_len, d, nlines);
+  nk = qb_lines(keep, keep_len, k, nlines);
   rfree(keep);
   res = NULL;
-  if (nd == NLINES && nk == NLINES) {
-#define TAKE(line) (rfree(k[(line)-1]), k[(line)-1]=rstrdup(d[(line)-1]))
-    for (i = 3; i <= 13; i++) TAKE(i);
+  if (nd == nlines && nk == nlines) {
+    for (i = CSAVE_TURNS; i <= CSAVE_ROOM; i++) take_line(k, d, i);
     for (f = (part == 1 ? flags1 : flags2); *f >= 0; f++)
-      TAKE(FLAG_LINE0 + *f);
-    for (f = vars; *f >= 0; f++) TAKE(VAR_LINE0 + *f);
-    for (i = 0; i < NOUN_COUNT; i++) {
-      int line = NOUN_LINE0 + NOUN_LINES*i + NOUN_LOC;
+      take_line(k, d, classic_flag_line(*f));
+    for (f = vars; *f >= 0; f++) take_line(k, d, classic_var_line(*f));
+    for (i = 0; i < noun_count(); i++) {
+      int line = classic_noun_loc_line(i);
       double v = qb_val(d[line - 1]);
-      if (v == LOC_PLAYER || v == LOC_WORN) TAKE(line);  /* carried or worn */
+      if (v == LOC_PLAYER || v == LOC_WORN) take_line(k, d, line);  /* carried or worn */
     }
-#undef TAKE
-    for (n = 0, i = 0; i < NLINES; i++) n += strlen(k[i]) + 2;
+    for (n = 0, i = 0; i < nlines; i++) n += strlen(k[i]) + 2;
     res = rmalloc(n + 1);
-    for (n = 0, i = 0; i < NLINES; i++) {
+    for (n = 0, i = 0; i < nlines; i++) {
       size_t l = strlen(k[i]);
       memcpy(res + n, k[i], l);
       n += l;
@@ -263,19 +243,16 @@ static char *inter_convert(int part, const char *done, long done_len,
 /* Which part a classic save is of (from its name and size), or 0. */
 static int save_part(const char *text, long len)
 {
-  char line[100], want[20];
+  char name[100], want[20];
+  long dsize;
   int n;
 
-  if (!classic_text_line(text, len, 1, line, sizeof line)) return 0;
+  classic_save_id(text, len, name, sizeof name, &dsize);
   for (n = 1; n <= 3; n++) {
     snprintf(want, sizeof want, "KLAUS%d.DAT", n);
-    if (classic_same_trimmed(line, want)) break;
+    if (strcmp(name, want) == 0 && dsize == part_dsize[n]) return n;
   }
-  if (n > 3) return 0;
-  if (!classic_text_line(text, len, 2, line, sizeof line)
-      || strtol(line, NULL, 10) != part_dsize[n])
-    return 0;
-  return n;
+  return 0;
 }
 
 /* Restores a classic save of this part, or of the part before, converted.
@@ -307,22 +284,21 @@ static rbool restore_classic(const char *text, long len)
 /*  SAVE, RESTORE and QUIT                                           */
 /*-------------------------------------------------------------------*/
 
-rbool klaus_save(void)
+/* SAVE; returns 1 if it kept the position for the next part */
+static rbool klaus_save(void)
 {
-  char *text, line[40];
+  char *text;
   long len;
 
-  if (!ks.part || ks.save_loc != loc) return 0;
+  if (ks.save_loc != loc) return 0;
   text = classic_save_text(&len);
   if (text == NULL) return 0;
   if (!part_write(text, len)) {
     rfree(text);
     return 0;  /* Let the player save the usual way */
   }
-  classic_text_line(text, len, 2, line, sizeof line);
-  ks.kept_dsize = strtol(line, NULL, 10);
-  classic_text_line(text, len, 6, line, sizeof line);
-  ks.kept_adj = strtol(line, NULL, 10);
+  ks.kept_dsize = classic_dsize();
+  ks.kept_adj = classic_score_adjustment();
   rfree(text);
   ks.kept_loc = loc;
   writeln(ks.part == 3 ? "[The position is kept for the ending.]"
@@ -330,7 +306,9 @@ rbool klaus_save(void)
   return 1;
 }
 
-rbool klaus_restore(void)
+/* RESTORE; returns 1 if it restored the position kept at the end of the
+   part before, 0 if the player should be asked for a file */
+static rbool klaus_restore(void)
 {
   char *text;
   long len;
@@ -358,9 +336,9 @@ rbool klaus_restore(void)
 
 /* A file the player chose: a DOS save of this part or of the one before
    (a START or DONE file) is restored.  0 if it is not one. */
-rbool klaus_restore_bytes(const uchar *buf, long size)
+static rbool klaus_restore_bytes(const uchar *buf, long size)
 {
-  if (!ks.part || size < 6 || strncasecmp((const char*)buf, "KLAUS", 5) != 0)
+  if (size < 6 || strncasecmp((const char*)buf, "KLAUS", 5) != 0)
     return 0;
   if (!restore_classic((const char*)buf, size)) return 0;
   classic_restore_finish();
@@ -370,7 +348,7 @@ rbool klaus_restore_bytes(const uchar *buf, long size)
 /* Called when the game has ended.  If the player saved where the game said
    to and then quit, this is the end of the part: returns the next part's
    file context, or in part 3 shows the epilogue and returns NULL. */
-fc_type klaus_next_part(void)
+static fc_type klaus_next_part(void)
 {
   char path[1100];
   fc_type nfc;
@@ -380,8 +358,7 @@ fc_type klaus_next_part(void)
   const char *folder = game_folder(hold_fc);
   int part = ks.part;
 
-  ks.part = 0;
-  if (!part || !quitflag || ks.kept_loc != loc) return NULL;
+  if (!quitflag || ks.kept_loc != loc) return NULL;
   if (part == 3) {
     klaus_endgame(ks.kept_dsize, ks.kept_adj);
     return NULL;
@@ -408,4 +385,37 @@ fc_type klaus_next_part(void)
   writeln(msg);
   writeln("");
   return nfc;
+}
+
+
+/*-------------------------------------------------------------------*/
+/*  Recognising the parts                                            */
+/*-------------------------------------------------------------------*/
+
+static const game_hooks klaus_hooks = {
+  .text = klaus_watch,
+  .save = klaus_save,
+  .restore = klaus_restore,
+  .restore_bytes = klaus_restore_bytes,
+  .next_part = klaus_next_part
+};
+
+void klaus_setup(void)
+{
+  const char *name = game_base(hold_fc);
+  int n;
+
+  ks = klaus_none;
+  hooks = NULL;
+  if (agt_is_me() || first_noun != 300
+      || strlen(name) != 6 || strncasecmp(name, "KLAUS", 5) != 0)
+    return;
+  n = name[5] - '0';
+  if (n < 1 || n > 3) return;
+  if (classic_dsize() != part_dsize[n]) return;
+  ks.part = n;
+  snprintf(ks.say_save, sizeof ks.say_save, "Use the name DONE%d to save", n);
+  snprintf(ks.say_restore, sizeof ks.say_restore,
+	   "Use the name START%d to restore", n);
+  hooks = &klaus_hooks;
 }

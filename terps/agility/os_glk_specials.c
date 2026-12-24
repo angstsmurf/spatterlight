@@ -352,7 +352,6 @@ gagt_display_special (const gagt_specialref_t special, glui32 current_style)
 
             default:
               gagt_fatal ("GLK: Invalid replacement style escape");
-              gagt_exit ();
             }
 
           /* If style changed, update Glk's style setting. */

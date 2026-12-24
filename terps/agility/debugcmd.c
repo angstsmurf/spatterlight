@@ -103,7 +103,7 @@ static void d_listnoun(void)
   len=SEPLENG-print_objid(1);
   padout(len);
   writestr("[");
-  print_objid(loc);
+  print_objid(loc+first_room);
   writeln("]");  
 
   nounloop(i)
@@ -265,9 +265,9 @@ static void writegender(const char *gendername, uchar genderval)
   padout(15-strlen(gendername)-3);
   switch(genderval) 
     {
-    case 2: writestr("Male  ");break;
-    case 1: writestr("Female");break;
-    case 0: writestr("Thing");break;
+    case GENDER_MAN: writestr("Male  ");break;
+    case GENDER_WOMAN: writestr("Female");break;
+    case GENDER_THING: writestr("Thing");break;
     }
   next_col();
 }
@@ -353,11 +353,11 @@ static uchar readgender(void)
     c=tolower(agt_getchar());
     switch(c) 
       {
-      case 'm': return 2;
+      case 'm': return GENDER_MAN;
       case 'w':  
-      case 'f': return 1;
+      case 'f': return GENDER_WOMAN;
       case 'n': 
-      case 't': return 0;
+      case 't': return GENDER_THING;
       default: ;/* Do nothing */
       }
   } 
@@ -377,7 +377,7 @@ static void edit_objattr(int obj)
     if (oflag_cnt>0) {
       writeln("ObjFlags:");
       for(i=0;i<oflag_cnt;i++)
-	if (have_objattr(0,obj,i)) {
+	if (have_objattr(OBJATTR_FLAG,obj,i)) {
 	  v=op_objflag(OBJFLAG_GET,obj,i);
 	  rprintf("%2d. ObjFlag%2d:%c %-40s\n", k++, i, (v ? '+' : '-'),
 		  get_objattr_str(AGT_OBJFLAG,i,v));      
@@ -388,7 +388,7 @@ static void edit_objattr(int obj)
     if (oprop_cnt>0) {
       writeln("ObjProps:");
       for(i=0;i<oprop_cnt;i++)
-	if (have_objattr(1,obj,i)) {
+	if (have_objattr(OBJATTR_PROP,obj,i)) {
 	  v=op_objprop(OBJPROP_GET,obj,i,0);
 	  rprintf("%2d. ObjProp%2d: [%3ld] %-40s\n", k++, i, v,
 		  get_objattr_str(AGT_OBJPROP,i,v));      
@@ -402,15 +402,15 @@ static void edit_objattr(int obj)
     k=0;
     if (n<kprop) { /* Attribute */
       for(i=0;i<oflag_cnt;i++)
-	if (have_objattr(0,obj,i)) 
+	if (have_objattr(OBJATTR_FLAG,obj,i)) 
 	  if (n==++k) break;
-      if (n==k && have_objattr(0,obj,i))
+      if (n==k && have_objattr(OBJATTR_FLAG,obj,i))
 	op_objflag(OBJFLAG_TOGGLE,obj,i);
     } else { /* Property */
       for(i=0;i<oprop_cnt;i++)
-	if (have_objattr(1,obj,i)) 
+	if (have_objattr(OBJATTR_PROP,obj,i)) 
 	  if (n==++k) break;
-      if (n==k && have_objattr(1,obj,i))
+      if (n==k && have_objattr(OBJATTR_PROP,obj,i))
 	op_objprop(OBJPROP_SET,obj,i,readval("New value:",AGT_NUM));
     }
   }

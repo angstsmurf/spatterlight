@@ -53,16 +53,17 @@ static char *getname(int inum)
 
 
 
-static void print_special_obj(int i)
-     /* i=0 NOUN, 1 OBJECT, 2 NAME */
+typedef enum { SPEC_NOUN, SPEC_OBJECT, SPEC_NAME } spec_obj;
+
+static void print_special_obj(spec_obj i)
 {
   int dval;
   char *s;
   switch(i)
     {
-    case 0: dval=dobj; dbgprintf("NOUN"); break;
-    case 1: dval=iobj; dbgprintf("OBJECT"); break;
-    case 2: dval=actor; dbgprintf("NAME"); break;
+    case SPEC_NOUN: dval=dobj; dbgprintf("NOUN"); break;
+    case SPEC_OBJECT: dval=iobj; dbgprintf("OBJECT"); break;
+    case SPEC_NAME: dval=actor; dbgprintf("NAME"); break;
     default: 
       dval=0; /* Silence compiler warnings. */
       fatal("INTERNAL ERROR: Invalid *dval* in print_special_obj.");
@@ -75,34 +76,39 @@ static void print_special_obj(int i)
   rfree(s);
 }
 
-#define printval(str,index,ptr) {dbgprintf("[%s%d",str,index);\
-				 if (ptr==NULL) dbgprintf("]");\
-				 else dbgprintf("=%ld]",(long)ptr[index]);}
+/* [Var12=34], or [Var12] in agtout, which has no values (ptr is NULL).
+   A game can name one it doesn't have; that shows as [Var220=?]. */
+#define printval(str,index,ptr,max) do { \
+    dbgprintf("[%s%d",str,index); \
+    if (ptr==NULL) dbgprintf("]"); \
+    else if (index<0 || index>max) dbgprintf("=?]"); \
+    else dbgprintf("=%ld]",(long)ptr[index]); \
+  } while(0)
 
-int argout(int dtype, int dval, int optype)
+int argout(int dtype, int dval, int argkind)
 {
   char *s;
 
   if (dtype&AGT_VAR) dtype=AGT_VAR;
 
-  if ((optype&3)==1) /* variable */
+  if (argkind==ARG_VARIABLE)
     dtype=AGT_VAR;
-  if (optype&2) {/* NOUN or OBJECT */
-    if (dtype>=64 && dtype!=AGT_NUM) 
+  if (argkind&ARG_IMPLIED) {
+    if (dtype>=AGT_VAR && dtype!=AGT_NUM) 
       dbgprintf("ILL:");
-    if (optype==2)
-      print_special_obj(0); /* NOUN */
+    if (argkind==ARG_NOUN)
+      print_special_obj(SPEC_NOUN);
     else 
-      print_special_obj(1);  /* OBJECT */
+      print_special_obj(SPEC_OBJECT);
     return 0;
   }
 
   if (!interp_arg) 
     dbgprintf("%d",dval);
   else {
-    if (dtype<64) {
+    if (dtype<AGT_VAR) {
       if (dval==-1) 
-	print_special_obj(2); /* NAME */
+	print_special_obj(SPEC_NAME);
       else {
 	s=getname(dval);
 	if (dtype&(AGT_ITEM|AGT_CREAT|AGT_SELF|AGT_WORN)) 
@@ -115,7 +121,7 @@ int argout(int dtype, int dval, int optype)
       if (dval==-1) 
 	print_tos();
       else
-	printval("Var",dval,dbgvarptr);
+	printval("Var",dval,dbgvarptr,VAR_NUM);
     } else switch(dtype) 
       {
       case AGT_TIME:
@@ -123,7 +129,7 @@ int argout(int dtype, int dval, int optype)
       case AGT_NUM:  /* Numeric */
         dbgprintf("%d",dval);break;
       case AGT_FLAG:  /* Flag */
-	printval("Flg",dval,dbgflagptr);break;
+	printval("Flg",dval,dbgflagptr,FLAG_NUM);break;
       case AGT_ROOMFLAG: /* Roomflag */
         dbgprintf("RoomFlag%d",dval);break;
       case AGT_QUEST:  /* Question */
@@ -162,7 +168,7 @@ int argout(int dtype, int dval, int optype)
 	  dbgprintf("\nStr%d:%s",dval,userstr[dval]);
 	break;
       case AGT_CNT: /* Counter */
-	printval("Cnt",dval,dbgcntptr);break;
+	printval("Cnt",dval,dbgcntptr,CNT_NUM);break;
       case AGT_DIR: /* Direction */
 	if (dval>=1 && dval<=13) 
 	  dbgprintf("%s",exitname[dval-1]);
@@ -258,8 +264,7 @@ void debug_cmd_out(int ipc,integer opc,int arg1,int arg2, int optype)
     for(j=0;j<opdata->argnum;j++) {
       dbgprintf("\t");
       argout(j==0 ? opdata->arg1 : opdata->arg2 , j==0 ? arg1 : arg2,
-	     optype>>2);
-      optype<<=2;
+	     j==0 ? OPTYPE_ARG1(optype) : OPTYPE_ARG2(optype));
     }
     if (opc==ACT_RandomMessage) 
       dbg_nomsg=save_dbg_nomsg;

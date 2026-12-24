@@ -12,6 +12,7 @@
 /* Overview of the source for AGiliTy:
  agil.c
   --initialization
+  --session control: SCRIPT, LOG, REPLAY
 
  parser.c:
   --tokeniser
@@ -20,8 +21,12 @@
   --menuing system
 
  exec.c 
-  --verb execution wrapper
+  --verb execution wrapper and AGAIN
+  --questions, score, time, moving to a room
   --standard utilities for running actions
+
+ message.c
+  --the game's and the runtime's messages, and $ substitution in them
 
  runverb.c:
   --standard verbs and the main routine for executing the player's action.
@@ -68,12 +73,16 @@
  klaus.c, klausend.c
   --Klaustrophobia's three parts played as one game, and its epilogue
 
- dutch.c
-  --the Dutch runtime's verbs, grammar words and messages (Querido)
+ language.c, dutch.c
+  --the words that come from the runtime: the verbs, the grammar words
+    and some messages.  language.c has the English ones and picks the
+    language; dutch.c has the Dutch runtime's verbs, grammar words and messages (Querido)
 
- agtread.c, agxfile.c, gamedata.c, auxfile.c, filename.c
-  --reading the game files (AGT and AGX), the dictionary and the
-    secondary files; shared with the tools in Makefile.tools
+ agtread.c, agxfile.c, gamedata.c, dict.c, verbs.c, objattr.c, auxfile.c,
+ filename.c
+  --reading the game files (AGT and AGX), the opcode and property tables,
+    the dictionary, the verbs' synonyms, object flags and
+    the secondary files; shared with the tools in Makefile.tools
 
  os_glk*.c
   --the Glk port: low level input/output, text layout, status line,
@@ -86,48 +95,9 @@
 #include "interp.h"
 #include "exec.h"
 #include "klaus.h"
-#include "dutch.h"
-
-/*   The following are AGT 'purity' flags; they turn off features of */
-/* my interpreter that are not fully consistent with the original AGT */
-/* and so could break some games. Some of these are trivial improvements; */
-/* some are more radical and should be used with caution. Several are */
-/* only useful if a game was designed with them in mind. */
-/*   In all cases, setting the flag to 1 more closely follows the */
-/* behavior of the original interpreters */
-/* WARNING: Most of these haven't been tested in the non-default state. */
-/* Most of these will eventually become variables settable by the user */
-/*   or from a (possibly game-specific) configuration file */
-
-rbool PURE_INPUT=1;  /* Is the input line bold? */
-
-rbool PURE_TONE=0;  /* Is low level sound enabled? */
+#include "language.h"
 
 
-/*-------------------------------------------------------------------*/
-/*  Misc. things to support the tokenizer and the dictionry.         */
-/*-------------------------------------------------------------------*/
-
-/* The following should not be changed without also changing the
-   wtype enum statement in interp.h to match */
-static const char* ext_voc[]=     
-{"the","my","a","an",  /* These 4 are ignored in canonical AGT */
-    "then",".",";","and", "," , "its", "all","undo", "look","g",
-    "pick","go","exits","talk","take","door","again","but","except",
-   "scene","everything","listexit","listexits","close",
-   "verb","noun","adjective","prep","object","name","step",
-   " any","either","both","everyone","everybody",
-   "he","she","it","they","him","her","them","is","are","oops",
-   "was","were","scream",
- /* Everything between 'in' and 'about' should be a preposition */
-   "in","out", "into","at","to","across","inside","with","near","for",
-   "of","behind", "beside", "on", "off", "under", "from","through",
-   "toward", "towards", "between", "around", "upon", "thru", 
-   "by", "over", "up", "down", 
-   "about"};
-typedef char ext_voc_size_check[(sizeof ext_voc/sizeof ext_voc[0])
-				==wabout+1 ? 1 : -1];
- /* 'about' must be the last element of this list */
 
 
 /*-------------------------------------------------------------------*/
@@ -348,8 +318,10 @@ void agil_option(int optnum,char *optstr[], rbool setflag, rbool lastpass)
    naming only the choices there is memory for */
 static void ask_after_end(void)
 {
-  if (dutch_agt) {
-    writestr(runtime_str(RS_END_ASK));
+  const char *ask=runtime_str(RS_END_ASK);
+
+  if (ask!=NULL) {
+    writestr(ask);
     return;
   }
   writestr("Would you like to ");
@@ -376,13 +348,13 @@ static rbool offer_resurrection(void)
 
   if (curr_lives<=last_life) {
     if (max_lives>last_life) 
-      gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
+      gen_sysmsg(SM_NO_LIVES_LEFT,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
     return 0;
   }
   if (curr_lives==max_lives)
-    gen_sysmsg(151,"Hmmm.... so $you$'ve gotten $your$self killed. "
+    gen_sysmsg(SM_RESURRECT_ASK,"Hmmm.... so $you$'ve gotten $your$self killed. "
 	       "Would you like me to try a resurrection?",MSG_MAIN,NULL);
-  else gen_sysmsg(152,"<Sigh>  $You$'ve died *again*. "
+  else gen_sysmsg(SM_RESURRECT_ASK_AGAIN,"<Sigh>  $You$'ve died *again*. "
 		  "Would you like me to try another resurrection?",
 		  MSG_MAIN,NULL);
   if (!yesno("? ")) {
@@ -391,7 +363,7 @@ static rbool offer_resurrection(void)
   }
   curr_lives--;
   quitflag=deadflag=0;
-  gen_sysmsg(154,
+  gen_sysmsg(SM_RESURRECTED,
 	     "$You$ emerge coughing from a cloud of dark green smoke.",
 	     MSG_MAIN,NULL);
   writeln("");
@@ -428,7 +400,7 @@ static rbool end_answer(const char *s)
     putstate(undo_state);
     return 1;
   }
-  if (toupper(s[0])=='Q' || (dutch_agt && toupper(s[0])=='E')) {
+  if (tolower(s[0])=='q' || tolower(s[0])==lang->quit_key) {
     quitflag=1;
     return 1;
   }
@@ -443,9 +415,9 @@ static void game_end(void)
   if (winflag || deadflag) {
     writeln("");writeln("");agt_center(1);
     if (winflag) 
-      gen_sysmsg(148,"***** $You$ have won! *****",MSG_MAIN,NULL);
+      gen_sysmsg(SM_YOU_WON,"***** $You$ have won! *****",MSG_MAIN,NULL);
     if (deadflag)
-      gen_sysmsg(147,"***** $You$ have died! *****",MSG_MAIN,NULL);
+      gen_sysmsg(SM_YOU_DIED,"***** $You$ have died! *****",MSG_MAIN,NULL);
     writeln("");writeln("");agt_center(0);
   }
   if (deadflag && !endflag && offer_resurrection())
@@ -568,7 +540,7 @@ static void mainloop(void)
       else
 	s=agt_readline(INPUT_COMMAND);
       if (s!=NULL) {
-	if (dutch_agt && !pending) dutch_split_verbs(s);
+	if (lang->fix_command!=NULL && !pending) lang->fix_command(s);
 	if (!pending && print_order_form(s)) {
 	  rfree(s);
 	  continue;
@@ -617,6 +589,16 @@ static void scan_command_headers(void)
   }
 }
 
+#define FORCE_PURE_DOT 0  /* This forces the period to be treated as a letter
+			     even if there are no words in the dictionary
+			     containing periods. The only reason to set
+			     this was if you were concerned that knowledge
+			     about the presence or absence of periods in the 
+			     dictionary would give puzzles away. */
+
+#define MEM_MARGIN (16*1024) /* 16K should be enough (SOGGY, the largest AGT
+				game, uses around 12K) */
+
 /* Sets up undo_state and restart_state if memory allows, keeping
    MEM_MARGIN in hand; returns whether there is room to save at all. */
 static int alloc_states(void)
@@ -651,10 +633,9 @@ static int init(void)
   first_visit_flag=newlife_flag=room_firstdesc=1;
   curr_lives=max_lives;
 
-  /* Note: flag[0] is the debugging flag and is set elsewhere */
   if (FLAG_NUM<0) FLAG_NUM=0;
-  dbgflagptr=flag=rrealloc(flag,sizeof(rbool)*(FLAG_NUM+1)); 
-  for(i=1;i<=FLAG_NUM;i++) 
+  dbgflagptr=flag=rmalloc(sizeof(rbool)*(FLAG_NUM+1)); 
+  for(i=0;i<=FLAG_NUM;i++) 
     flag[i]=0;
   dbgcntptr=agt_counter=rmalloc(sizeof(short)*(CNT_NUM+1));
   for(i=0;i<=CNT_NUM;i++)
@@ -687,7 +668,7 @@ static void ext_dict(void)
 {
   wtype i;
   for(i=wthe;i<=wabout;i++)
-    ext_code[i]=add_dict(dutch_agt ? dutch_voc[i] : ext_voc[i]);
+    ext_code[i]=add_dict(lang->voc[i]);
 }
 
 
@@ -857,8 +838,6 @@ static void close_game(void); /* Called by setup_game, and so needs
 static void reset_options(fc_type fc)
 {
   bold_mode=0;
-  rm_acct=1;rm_trap=1;  
-  ralloc_cnt=rfree_cnt=0;
   mars_fix=0; no_auxsyn=0;
   debug_disambig=0;debug_any=1;
   dbg_nomsg=1; /* Supress output of MSG arguments to metacommands */
@@ -960,7 +939,6 @@ static fc_type setup_game(fc_type fc)
     writeln("[Insufficient memory to support UNDO]");
   do_look=do_autoverb=1;
   newroom();  
-  rm_acct=1; /* Turn on memory allocation accounting */
   return fc;
 }
 
@@ -980,9 +958,8 @@ static void close_game(void)
   rfree(restart_state);rfree(undo_state);
   rfree(pictable);again_free();
   rfree(verbptr);rfree(verbend);
-  rfree(agt_counter);rfree(agt_var);
+  rfree(flag);rfree(agt_counter);rfree(agt_var);
   free_creat_fix();
-  flag=rrealloc(flag,sizeof(rbool)); /* Preserve the debugging flag */
 }
 
 
@@ -995,13 +972,13 @@ void run_game(fc_type fc)
     if (pending==PENDING_NEWGAME) {
       release_file_context(&fc);
       if (next!=NULL)
-	reset_random();  /* Klaustrophobia: as if the next part were a new run */
+	reset_random();  /* As if the next part were a new run */
       fc=setup_game(new_game());
     }
     else setup_game(fc);
     pending=PENDING_NONE;
     mainloop();
-    next=klaus_next_part();  /* Klaustrophobia goes on to its next part */
+    next=(hooks!=NULL) ? hooks->next_part() : NULL;
     close_game();
     if (next!=NULL) agt_newgame(next);
   } while (pending==PENDING_NEWGAME);
@@ -1009,3 +986,96 @@ void run_game(fc_type fc)
 }
 
 
+/* ------------------------------------------------------------------- */
+/* Session control: test mode, SCRIPT, LOG and REPLAY, the next game to */
+/* run, and the settings a session starts with                          */
+/* ------------------------------------------------------------------- */
+
+void set_test_mode(fc_type fc)
+{
+  char *errstr;
+
+  log_in=readopen(fc,fLOG,&errstr);
+
+  if (make_test) {
+    if (errstr==NULL)
+      fatal("Log file already exists.");    
+    log_out=writeopen(fc,fLOG,&errstr);
+    if (errstr!=NULL)
+      fatal("Couldn't create log file.");    
+    logflag=LOG_WRITING;
+    return;
+  }
+
+  logdelay=0;
+  if (errstr!=NULL)
+    fatal("Couldn't open log file.");
+  logflag=LOG_REPLAYING;
+
+  script_on=1;
+  scriptfile=writeopen(fc,fSCR,&errstr);
+  if (errstr!=NULL)
+    fatal("Couldn't open script file.");
+}
+
+
+void script(uchar onp)
+{
+  if (onp==script_on)
+    if (onp==0) writeln("Scripting wasn't on.");
+    else writeln("Scripting is already on.");
+  else if (onp==1) {
+    scriptfile=get_user_file(AGT_SCRIPT);
+    if (scriptfile!=NULL) script_on=1;
+  } else if (scriptfile!=NULL) {    
+    close_pfile(scriptfile,AGT_SCRIPT);
+    scriptfile=NULL;
+    script_on=0;
+  }
+}
+
+
+void logon(void)
+{
+  if (logflag&LOG_WRITING) {
+    writeln("Already logging");
+    return;}
+  log_out=get_user_file(AGT_LOG_WRITE);
+  if (log_out!=NULL)
+    logflag|=LOG_WRITING;
+}
+
+void replay(int delay)
+{
+  if (logflag&LOG_REPLAYING) return; /* Nested replays are meaningless */
+  log_in=get_user_file(AGT_LOG_READ);
+  if (log_in!=NULL) {
+    logflag|=LOG_REPLAYING;
+    logdelay=delay;
+  }
+}
+
+
+/* This should be rmalloc'd */
+static fc_type newgame_fc;
+
+fc_type new_game(void)
+{
+  return newgame_fc;
+}
+
+void agt_newgame(fc_type fc)
+{
+  newgame_fc=fc;
+  pending=PENDING_NEWGAME;
+}
+
+void set_default_options(void)
+{
+  init_flags();
+  debug_parse=0;
+  DEBUG_AGT_CMD=0;
+  DEBUG_EXEC_VERB=0;
+  DEBUG_DISAMBIG=0;
+  DEBUG_SMSG=0;
+}

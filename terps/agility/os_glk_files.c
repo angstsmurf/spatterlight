@@ -30,9 +30,6 @@
 /*  Replacement interface.c functions                                  */
 /*---------------------------------------------------------------------*/
 
-
-
-
 /*
  * gagt_get_user_file()
  *
@@ -53,7 +50,7 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype,
   /* Try to get a Glk file reference with these attributes. */
   fileref = glk_fileref_create_by_prompt (usage, fmode, 0);
   if (!fileref)
-    return badfile (ft);
+    return NULL;
 
   /*
    * Reject the file reference if we're expecting to read from it,
@@ -62,7 +59,7 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype,
   if (fmode == filemode_Read && !glk_fileref_does_file_exist (fileref))
     {
       glk_fileref_destroy (fileref);
-      return badfile (ft);
+      return NULL;
     }
 
   retfile = fopen (glkunix_fileref_get_filename (fileref), fdtype);
@@ -74,8 +71,7 @@ gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype,
 /*
  * get_user_file()
  *
- * Get a file name from the user, and return the file stream structure.
- * This is a front-end to ANSI and non-ANSI variants of the function.
+ * Get a file name from the user for the given AGT file type, and open it.
  */
 genfile
 get_user_file (int type)
@@ -122,16 +118,14 @@ get_user_file (int type)
 
     default:
       gagt_fatal ("GLK: Unknown file type encountered");
-      gagt_exit ();
     }
 
-  /* From these, determine a mode type for the f[d]open() call. */
+  /* From these, determine a mode for the fopen() call. */
   if (fmode == filemode_Write)
     fdtype = usage == fileusage_SavedGame ? "wb" : "w";
   else
     fdtype = usage == fileusage_SavedGame ? "rb" : "r";
 
-  /* Get a file stream from these using the appropriate function. */
   retfile = gagt_get_user_file (usage, fmode, fdtype, ft);
 
   gagt_debug ("get_user_file", "type=%d -> %p", type, retfile);

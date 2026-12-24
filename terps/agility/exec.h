@@ -7,6 +7,12 @@
 /*       AGT Interpreter                                           */
 
 
+#ifndef EXEC_H
+#define EXEC_H
+
+/* What the files that parse and run commands share.  What the other
+   interpreter files or the Glk port use as well is in interp.h. */
+
 /* The variables below are defined in globals_interp.c */
 
 
@@ -33,16 +39,15 @@ void again_free(void);
 
 /* The following determines if we are doing disambiguation
    or actually executing a verb */
-extern uchar do_disambig;  /* 0= execution
-		       	      1= disambiguating noun
-		              2= disambiguating object */
+extern uchar do_disambig;
+enum { DISAMBIG_OFF=0,     /* Executing */
+       DISAMBIG_NOUN=1,    /* Disambiguating the noun */
+       DISAMBIG_OBJECT=2   /* Disambiguating the object */
+};
 
 
 /* Flags used during turn execution */
 extern rbool beforecmd;     /* Only used by 1.8x games */
-extern rbool supress_debug; /* Causes debugging info to _not_ be printed
-			      even if debugging is on; used by disambiguator
-			      and to supress ANY commands */
 extern rbool was_metaverb; /* Was the verb that just executed a metaverb? */
           /* Metaverbs are commands that should not take game time 
 	     to execute: SAVE, RESTORE, RESTART, QUIT, SCRIPT, UNSCRIPT,
@@ -56,12 +61,27 @@ extern integer *creat_fix;
 
 
 /* --------------------------------------------------------------------	*/
-/* Defined in EXEC.C 							*/
-/* -------------------------------------------------------------------- */
+/* Defined in PARSER.C 							*/
+/* --------------------------------------------------------------------	*/
+parse_rec *copy_parserec(parse_rec *rec);
+void free_all_parserec(void); /* Freeds doj_rec, iobj_rec, and actor_rec */
+void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec);
+
+/* --------------------------------------------------------------------	*/
+/* Defined in MESSAGE.C 						*/
+/* --------------------------------------------------------------------	*/
 void raw_lineout(const char *s, rbool do_repl, 
 		 int context, const char *pword);
 void msgout(int msgnum,rbool add_nl);
 void sysmsg(int msgid,char *s);
+void time_out(char *s, size_t size);  /* The game clock, as text */
+void reset_pronoun_mode(void);  /* A command starts */
+void set_message_verb(word w);  /* The word $verb$ prints */
+
+/* --------------------------------------------------------------------	*/
+/* Defined in EXEC.C 							*/
+/* -------------------------------------------------------------------- */
+void goto_room(int newroom);  /* Move the player */
 void alt_sysmsg(int msgid,char *s,
 		parse_rec *new_dobjrec,parse_rec *new_iobjrec);
 void sysmsgd(int msgid,char *s,parse_rec *new_dobj_rec);
@@ -90,9 +110,6 @@ void add_time(int dt);
 /* --------------------------------------------------------------------	*/
 /* Defined in OBJECT.C 							*/
 /* --------------------------------------------------------------------	*/
-parse_rec *copy_parserec(parse_rec *rec);
-void free_all_parserec(void); /* Freeds doj_rec, iobj_rec, and actor_rec */
-void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec);
      /* actor, dobj, iobj and fresh copies of their records; iorec may
 	be NULL for no indirect object */
 
@@ -117,7 +134,6 @@ integer it_room(int item); /* Returns the room that the item is in */
 #define drop_obj(dobj) it_move(dobj,loc+first_room)
 
 void it_reposition(int item,int newloc,rbool save_pos);
-void goto_room(int newroom);
 
 void it_describe(int dobj);
 int print_contents(int obj,int ind_lev);
@@ -129,11 +145,13 @@ int check_fit(int obj1, int obj2);
 
 /* And its possible return values: */
 
-#define FIT_OK 0     /* Fits */
-#define FIT_WEIGHT 1   /* Too heavy [*]  */
-#define FIT_NETWEIGHT 2  /* With other stuff is too heavy [*] */
-#define FIT_SIZE 3    /* Too big */
-#define FIT_NETSIZE 4   /* With other stuff is too big */
+enum {
+  FIT_OK=0,  /* Fits */
+  FIT_WEIGHT=1,  /* Too heavy [*]  */
+  FIT_NETWEIGHT=2,  /* With other stuff is too heavy [*] */
+  FIT_SIZE=3,  /* Too big */
+  FIT_NETSIZE=4  /* With other stuff is too big */
+};
 /* [*]-- These can only occur if obj2==1 or for ME/1.5-1.7 */
 
 
@@ -175,11 +193,26 @@ typedef enum {
   META_RETURN=5         /* a Return just ran: resume the caller */
 } meta_result;
 
+/* Whether RedirectTo tokens changed a command's grammar */
+typedef enum { REDIR_NONE,
+	       REDIR_ANY,       /* Redirected */
+	       REDIR_NARROWED   /* ... from a broader grammar to a narrower one */
+} redir_kind;
+
 /* The main routine to search the metacommand list and run the appropriate
    meta-commands */
 meta_result scan_metacommand(integer m_actor,int vcode,
 		     integer m_dobj, word m_prep, integer m_iobj,
-		     int *redir_flag);
+		     redir_kind *redirected, rbool trace);
+
+/* Run the ANYBODY metacommands an addressed actor sets off, or only look
+   for a match when disambiguating */
+meta_result scan_anybody_first(int verbid,int dob,word prp,int iob,
+			       rbool trace);
+
+/* The verbs that name a way out of a room, whose exit is path[v-1].
+   SPECIAL is one to the conditions, but typing it goes nowhere. */
+#define is_direction_verb(v) ((v)>0 && (v)<=VERB_SPECIAL)
 
 /* The type checking routine */
 rbool argvalid(int argtype,int arg);
@@ -187,11 +220,12 @@ rbool argvalid(int argtype,int arg);
 /* ---------------------------------------------------------------------- */
 /* In TOKEN.C 								  */
 /* ---------------------------------------------------------------------- */
-/* exec_instr() returns INSTR_OK, INSTR_FAIL, or INSTR_END plus the
-   meta_result (META_NEXT .. META_REDIRECT) of a token that stops the
-   command. */
-enum { INSTR_OK=0, INSTR_FAIL=1, INSTR_END=100 };
-int exec_instr(op_rec *oprec); /* Execute instruction */
+typedef enum {
+  INSTR_OK,    /* Go on with the command */
+  INSTR_FAIL,  /* A conditional token that failed */
+  INSTR_STOP   /* A token that stops the command, *result saying how */
+} instr_result;
+instr_result exec_instr(op_rec *oprec, meta_result *result); /* Execute instruction */
 long pop_expr_stack(void);  /* Wrapper around routine to access TOS */
 
 /* ---------------------------------------------------------------------- */ 
@@ -261,5 +295,4 @@ int it_contents(integer obj);
 rbool it_lockable(integer obj,word noun);
 rbool it_locked(integer obj, word noun);
 
-
-
+#endif /* EXEC_H */

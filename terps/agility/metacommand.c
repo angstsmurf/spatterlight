@@ -59,7 +59,7 @@ rbool argvalid(int argtype,int arg)
     argtype&=~AGT_VAR;  /* Mask off AGT_VAR */
   } 
 
-  if (argtype<128) {
+  if (argtype<AGT_NUM) {  /* The types that mix */
     if (tnoun(arg)) return (argtype&AGT_ITEM)!=0;
     if (troom(arg)) return (argtype&AGT_ROOM)!=0;
     if (arg==0) return (argtype&AGT_NONE)!=0;
@@ -105,8 +105,8 @@ static rbool argfix(int argtype, int *arg, int optype, rbool *special)
   *special=0;
   switch(optype) 
     {
-    case 0:break;  /* Direct: The easy case */
-    case 1:  /* Variable */
+    case ARG_DIRECT:break;
+    case ARG_VARIABLE:
       if (*arg==-1) { /* Top-of-stack */
 	*arg=pop_expr_stack();
 	break;
@@ -114,16 +114,16 @@ static rbool argfix(int argtype, int *arg, int optype, rbool *special)
       if (!argvalid(AGT_VAR,*arg)) return 0;
       *arg=(int)agt_var[*arg];
       break;
-    case 2: *arg=dobj; *special=(dobj==0); break; /* NOUN */
-    case 3: *arg=iobj; *special=(iobj==0); break; /* OBJECT */
+    case ARG_NOUN: *arg=dobj; *special=(dobj==0); break;
+    case ARG_OBJECT: *arg=iobj; *special=(iobj==0); break;
     default: rprintf("Internal error: Invalid optype.");
       return 0;
   }
-  if (!(optype&2)) { 
+  if (!(optype&ARG_IMPLIED)) { 
     /* i.e. we have direct or variable type */
     /* The noun and object types below are useless for direct use,
        but may be useful when used as values of variables. */
-    if (argtype<64) {
+    if (argtype<AGT_VAR) {
       if (*arg==-1) /* NAME */
 	{*arg=actor; *special=(actor==0);}
       else if (*arg==-2) /* NOUN */
@@ -141,12 +141,12 @@ static rbool argfix(int argtype, int *arg, int optype, rbool *special)
    (so that the push-order will corrospond to the argument order) */   
 /* <grammer_arg> is true if "bad" argument is NOUN/OBJECT/etc. and
    is 0. */
-static int argok(const opdef *opdata,int *arg1,int *arg2, int optype,
+static rbool argok(const opdef *opdata,int *arg1,int *arg2, int optype,
 		 rbool *grammer_arg)
 {
-  if ( (opdata->argnum)>1 && !argfix(opdata->arg2,arg2,optype%4,grammer_arg) )
+  if ( (opdata->argnum)>1 && !argfix(opdata->arg2,arg2,OPTYPE_ARG2(optype),grammer_arg) )
     return 0;
-  if ( (opdata->argnum)>0 && !argfix(opdata->arg1,arg1,optype/4,grammer_arg) )
+  if ( (opdata->argnum)>0 && !argfix(opdata->arg1,arg1,OPTYPE_ARG1(optype),grammer_arg) )
     return 0;
   return 1;
 }
@@ -233,8 +233,8 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 
   leng=oprec->opdata->argnum+1;
   if (optype!=0) { /* Correct leng for NOUN and OBJECT args */
-    special_arg1= ((optype&8)==8);
-    leng-= special_arg1 + ((optype&2)==2);
+    special_arg1= (OPTYPE_ARG1(optype)&ARG_IMPLIED)!=0;
+    leng-= special_arg1 + ((OPTYPE_ARG2(optype)&ARG_IMPLIED)!=0);
     if (leng<1) {
       oprec->errmsg="GAME ERROR: Token list corrupted.";
       return 1;
@@ -265,10 +265,13 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 }
 
 
+/* The trace argument of the scan_metacommand that is running */
+static rbool scan_trace=1;
+
 /* Is metacommand execution being traced? */
 static rbool tracing(void)
 {
-  return DEBUG_AGT_CMD && !supress_debug;
+  return DEBUG_AGT_CMD && scan_trace;
 }
 
 /* decode_args checks and decodes the arguments to metacommand tokens */
@@ -328,13 +331,12 @@ static rbool decode_args(int ipc,op_rec *oprec)
 
     Many tokens are executed.
 
-    run_metacommand hits Return.  It sets return_pending and returns
-      META_RETURN.
+    run_metacommand hits Return.  It returns META_RETURN.
     scan_metacommand runs pop_subcall_grammar, which restores the
       caller's grammar and command number, and backs up one command so
       that the caller's command runs again.
-    run_metacommand sees return_pending and pops the rest (ip and
-      fail_addr) with pop_subcall.
+    run_metacommand is told that it is resuming, and pops the rest (ip
+      and fail_addr) with pop_subcall.
     Things continue as usual.
     */
 
@@ -357,16 +359,12 @@ typedef struct {
 static subcall_rec *substack=NULL;
 static short subcnt=0;
 static short subsize=0;
-static rbool return_pending=0; /* A Return has popped the grammar; the next
-				  run_metacommand pops the rest */
 
 
-/* Empty the stack, as each scan starts.  A Return that found no call
-   leaves return_pending set; it goes too. */
+/* Empty the stack, as each scan starts. */
 static void clear_subcalls(void)
 {
   rfree(substack); subcnt=0; subsize=0;
-  return_pending=0;
 }
 
 
@@ -421,7 +419,7 @@ typedef struct {
 			   system from getting into a redirection loop. The
 			   number should be set high enough not to prevent
 			   deliberate loops, however. */
-  int *redir_flag;    /* See scan_metacommand */
+  redir_kind *redirected;    /* See scan_metacommand */
 } scan_state;
 
 
@@ -535,7 +533,6 @@ static special_result special_token(const op_rec *tok, int cnum, int *ipc,
     *result=META_SUBCALL;
     return SPECIAL_EXIT;
   case ACT_Return:
-    return_pending=1;
     if (tracing()) debugout("--> Return\n");
     *result=META_RETURN;
     return SPECIAL_EXIT;
@@ -552,17 +549,17 @@ static special_result special_token(const op_rec *tok, int cnum, int *ipc,
   }
 }
 
-static meta_result run_metacommand(int cnum, int *redir_offset)
+static meta_result run_metacommand(int cnum, rbool resuming,
+				   int *redir_offset)
 /* cnum=command number to run. */
+/* resuming=take it up again after the subroutine it called. */
 /* *redir_offset=offset of redirect header, if we exit with redirection. */
 /* Returns a meta_result (exec.h). */
 {
   int ipc, oip;  /* ipc=Instruction pointer, oip=Old instruction pointer */
-  int r;        /* Used to hold return value from token execution */
   int fail_addr;  /* What address to jump to on failure */
   rbool fail;    /* Last token was a conditional token that failed */
   or_state ors;
-  rbool resuming; /* Restarting after subroutine?  */
   op_rec currop;          /* Information on the current token and its args */
   meta_result result;
   
@@ -573,7 +570,6 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
   *redir_offset=1;  /* Default: This is what RedirectTo does.
 		       Only XRedirect can send a different value */
 
-  resuming=return_pending;
   if (resuming)  /* finish up Return from subroutine */
     pop_subcall(&cnum,&ipc,&fail_addr);
 
@@ -582,9 +578,6 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     if (resuming) debugout("   (Resuming after subroutine)\n");
   }
 
-  return_pending=0;
-
-  
   /* ==========  Main Loop ================= */
   while(ipc<command[cnum].cmdsize) {
 
@@ -634,7 +627,7 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
     }
 
     /* ---------- Run normal metacommands -------------- */
-    switch(r=exec_instr(&currop)) 
+    switch(exec_instr(&currop,&result)) 
       {
       case INSTR_OK:  /* Normal action token or successful conditional token */
 	if (tracing()) debug_newline(currop.op,0);
@@ -646,12 +639,12 @@ static meta_result run_metacommand(int cnum, int *redir_offset)
 	}
 	fail=1;
 	continue;
-      default: /* Return explicit value */
+      case INSTR_STOP: /* Return explicit value */
 	if (tracing()) {
-	  if (r==INSTR_END+META_REDIRECT) debugout("-->Redirect\n");
+	  if (result==META_REDIRECT) debugout("-->Redirect\n");
 	  else debugout("==> END\n");
 	}
-	return (meta_result)(r-INSTR_END);
+	return result;
       }
   }
   return META_NEXT;
@@ -799,7 +792,7 @@ static int classic_redirect_obj(word w, int oldobj, rbool any_scan)
   return first;
 }
 
-static void objcode_fix(cmd_rec *cmd, rbool any_scan)
+static void objcode_fix(const cmd_rec *cmd, rbool any_scan)
 /* For $ strings. Fixes object redirection if neccessary */
 {
   int actorword;
@@ -844,22 +837,23 @@ static void objcode_fix(cmd_rec *cmd, rbool any_scan)
 /* The one exception is when we use the special redirection tokens */
 /* NOUN or OBJECT */
 
-static void redirect_exec(cmd_rec *cmd,word *m_actor,int *vcode,
-			  word *m_dobj,word *m_prep,word *m_iobj,
-			  rbool any_scan)
+/* Sets sc's grammar from the header cmd.  The verb is the exception: the
+   command's own, vb, changes along with it, and so may dobj and iobj. */
+static void redirect_exec(const cmd_rec *cmd, scan_state *sc)
 {
-  *m_actor=extract_actor(cmd->actor);
-  vb=*vcode=verb_code(it_name(expand_redirect(cmd->verbcmd)));
-  *m_dobj=extract_obj(cmd->nouncmd,cmd->noun_adj);  
+  sc->actor=extract_actor(cmd->actor);
+  sc->vcode=verb_code(it_name(expand_redirect(cmd->verbcmd)));
+  vb=sc->vcode;
+  sc->dobj=extract_obj(cmd->nouncmd,cmd->noun_adj);  
   if (cmd->prep==-1)
-    *m_prep=0;
+    sc->prep=0;
   else 
-    *m_prep=it_name(expand_redirect(cmd->prep)); 
-  *m_iobj=extract_obj(cmd->objcmd,cmd->obj_adj);
+    sc->prep=it_name(expand_redirect(cmd->prep)); 
+  sc->iobj=extract_obj(cmd->objcmd,cmd->obj_adj);
   
   /* This shuffles the _real_ objects if $noun$ forms are being
      used */
-  objcode_fix(cmd,any_scan);
+  objcode_fix(cmd,sc->any_scan);
 }
 
 
@@ -881,7 +875,7 @@ static integer actor_class(integer who)
   return tcreat(who) ? creat_fix[who-first_creat] : who;
 }
 
-static int cm_actor(int actnum,int who)
+static rbool cm_actor(int actnum,int who)
      /* cmd: actnum,  player entry: actor */
 {
   if (!agt_is_magx()) return 1; /* Bit of AGT brain-deadness. */
@@ -1086,20 +1080,18 @@ static rbool scan_redirect(scan_state *sc, int redir_offset,
   /* REDIRECT :If we do a redirect from a broader grammar to a
      narrower grammer, it will be noted so that certain types
      of grammer checking can be disabled. */
-  if (sc->redir_flag!=NULL) {
-    if (*sc->redir_flag<2
+  if (sc->redirected!=NULL) {
+    if (*sc->redirected!=REDIR_NARROWED
 	&& redir_narrows_grammar(&command[oldi],&command[sc->i]))
-      *sc->redir_flag=2;
+      *sc->redirected=REDIR_NARROWED;
 
-    /* Set *redir_flag to at least 1 if we do *any* redirection. */
-    if (!*sc->redir_flag) *sc->redir_flag=1;
+    if (*sc->redirected==REDIR_NONE) *sc->redirected=REDIR_ANY;
   }
 
   /* REDIRECT: Do the actual redirection, building the new command
      header and shuffling around nouns and verbs as 
      neccessary */
-  redirect_exec(&command[sc->i],&sc->actor,&sc->vcode,
-		&sc->dobj,&sc->prep,&sc->iobj,sc->any_scan);
+  redirect_exec(&command[sc->i],sc);
 
   /* REDIRECT: Start scanning again from the beginning.  So when i is
      incremented, we start back at the correct start: i.e.  we start
@@ -1155,6 +1147,9 @@ static meta_result scan_commands(scan_state *sc)
 			 metacommand (which can occur in AGATE-style
 			 commands)-- this is used to hold the offset
 			 of the given redirect. */
+  rbool resuming=0;   /* A Return has popped the grammar; the next
+			 run_metacommand pops the rest */
+  rbool resume_now;
   meta_result result;
 
   for(;sc->i<sc->end;sc->i++) {
@@ -1162,7 +1157,9 @@ static meta_result scan_commands(scan_state *sc)
     if (!cm_command(&command[sc->i],sc->actor,sc->verb,sc->dobj,sc->prep,
 		    sc->iobj))
       continue;
-    switch (result=run_metacommand(sc->i,&redir_offset))
+    resume_now=resuming;
+    resuming=0;
+    switch (result=run_metacommand(sc->i,resume_now,&redir_offset))
       {
       case META_DISAMBIG_HIT: /* We are doing disambiguation and reached
 				 an action token */
@@ -1178,6 +1175,7 @@ static meta_result scan_commands(scan_state *sc)
 	break;       
       case META_RETURN:
 	if (!scan_return(sc)) return META_END_TURN;
+	resuming=1;
 	break;
       }
   }
@@ -1187,18 +1185,18 @@ static meta_result scan_commands(scan_state *sc)
 
 meta_result scan_metacommand(integer m_actor,int vcode,
 		     integer m_dobj, word m_prep, integer m_iobj,
-		     int *redir_flag)
+		     redir_kind *redirected, rbool trace)
 /* Returns META_NEXT (end of this cycle), META_END_CMDS (end of all
    commands), META_END_TURN, or in disambiguation META_DISAMBIG_HIT; see
    meta_result in exec.h. */
-/* If redir_flag is non-NULL, it is set when redirection occurs:
-   1+=Redirection occured
-   2=Grammar-changing redirection occured. */
+/* If redirected is non-NULL, it is raised when redirection occurs. */
+/* trace is false to keep this scan out of the DEBUG_AGT_CMD trace. */
 {
   scan_state sc;
   meta_result result;
 
   clear_subcalls();
+  scan_trace=trace;
 
   if (mars_fix)
     if (vcode==0 || m_actor==CMD_ACTOR_ANYBODY) return META_NEXT; 
@@ -1215,7 +1213,7 @@ meta_result scan_metacommand(integer m_actor,int vcode,
   sc.iobj=m_iobj;
   sc.any_scan=(vcode==0);
   sc.redirect_count=0;
-  sc.redir_flag=redir_flag;
+  sc.redirected=redirected;
   set_scan_range(&sc,1);
 
   result=scan_commands(&sc);
@@ -1225,3 +1223,16 @@ meta_result scan_metacommand(integer m_actor,int vcode,
 
 /* ====================================================================*/
 
+
+/* Except in AGX (Master's Edition) games, a command addressed to an
+   actor runs the ANYBODY metacommands first. Clears the stack; returns
+   META_NEXT if there is nothing to scan. */
+meta_result scan_anybody_first(int verbid,int dob,word prp,int iob,
+				      rbool trace)
+{
+  clear_stack();
+  if (actor==0 || agt_is_magx()) return META_NEXT;
+  if (trace && DEBUG_AGT_CMD)
+    debugout("*** Scanning: ANYBODY metacommands ****\n");
+  return scan_metacommand(CMD_ACTOR_ANYBODY,verbid,dob,prp,iob,NULL,trace);
+}

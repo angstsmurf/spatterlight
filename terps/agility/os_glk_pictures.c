@@ -118,15 +118,10 @@ gagt_picture_exact (const char *rest)
 static void
 gagt_picture_screen (const char *ext, int *screen_w, int *screen_h)
 {
-  int i;
+  int rank = ext ? gagt_picture_rank (ext) : -1;
 
-  *screen_w = *screen_h = 0;
-  for (i = 0; ext && GAGT_PICTURE_TYPES[i].ext; i++)
-    if (strcasecmp (ext, GAGT_PICTURE_TYPES[i].ext) == 0)
-      {
-        *screen_w = GAGT_PICTURE_TYPES[i].width;
-        *screen_h = GAGT_PICTURE_TYPES[i].height;
-      }
+  *screen_w = rank < 0 ? 0 : GAGT_PICTURE_TYPES[rank].width;
+  *screen_h = rank < 0 ? 0 : GAGT_PICTURE_TYPES[rank].height;
 }
 
 /*
@@ -571,8 +566,8 @@ static gagt_picture_t *gagt_window_picture = NULL;
  * Draw the picture as MRUN did: centred on black, the size it would be on
  * a 4:3 screen as big as the window allows.
  */
-static void
-gagt_picture_window_draw (void)
+void
+gagt_pictures_redraw (void)
 {
   glui32 ww, wh, dw, dh;
   double scale;
@@ -607,11 +602,16 @@ gagt_picture_window_draw (void)
                          dw, dh);
 }
 
-/* Called by the event loop on a re-arrange or redraw. */
+/* Forget the pictures: the next game may have others by the same names. */
 void
-gagt_pictures_redraw (void)
+gagt_pictures_reset (void)
 {
-  gagt_picture_window_draw ();
+  int index;
+
+  for (index = 0; index < gagt_picture_count; index++)
+    free (gagt_pictures[index].name);
+  gagt_picture_count = 0;
+  gagt_window_picture = NULL;
 }
 
 /*
@@ -635,7 +635,7 @@ gagt_picture_show_fullscreen (gagt_picture_t *picture)
     return FALSE;
   glk_window_set_background_color (gagt_picture_window, 0x000000);
   gagt_window_picture = picture;
-  gagt_picture_window_draw ();
+  gagt_pictures_redraw ();
 
   /* Keys go to the graphics window where the host allows it, otherwise to
      the squeezed main window, which still has the focus. */
@@ -718,6 +718,11 @@ pictcmd (int cmd, int pict)
 {
   (void) cmd;
   (void) pict;
+}
+
+void
+gagt_pictures_reset (void)
+{
 }
 
 void

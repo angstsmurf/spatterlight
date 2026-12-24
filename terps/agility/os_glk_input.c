@@ -24,6 +24,7 @@
  */
 
 #include "os_glk_internal.h"
+#include "language.h"
 
 static void gagt_event_wait (glui32 wait_type, event_t *event);
 
@@ -186,7 +187,7 @@ gagt_input_preprocess (char *buffer, int length)
       return FALSE;
     }
 
-  if (gagt_abbreviations_enabled && !dutch_agt)
+  if (gagt_abbreviations_enabled && lang->abbreviations)
     gagt_expand_abbreviations (buffer, length);
 
   if (gagt_commands_enabled)

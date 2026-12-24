@@ -8,14 +8,15 @@
 /*       AGT Interpreter                                           */
 
 
+#include <assert.h>
 #include <ctype.h>
 #include "agility.h"
-#include "dutch.h"
+#include "language.h"
+
+#define MAX_BADTOK 10  /* How many bad tokens to report before giving
+			  up */
 
 
-rbool dutch_agt=0; /* Set by read_da1() for the Dutch runtime */
-
-static void read_da6(fc_type fc);
 static void check_cmd_version(void);
 static void build_cmd_table(void);
 static void fixcmd(integer*,int);
@@ -55,6 +56,217 @@ static const struct {
 };
 
 static enum agt_layout layout=LAYOUT_DOS;
+
+
+/* ------------------------------------------------------------- */
+/*  Opcode Translation Tables                                    */
+/*    These convert opcode numbers from the various AGT versions */
+/*    to a uniform coding.                                       */
+/* ------------------------------------------------------------- */
+
+/*NOTE this is being changed so that rather than the second term
+  is an absolute offset of the first term. Still applies to ranges
+  up until next one. Also incorporates the +1000 correction
+  into the correction set itself. (to avoid further problems
+  when including more opcodes, e.g. AGT 1.83).
+   The last table entry is now marked by a new value of -1.*/
+
+/* Versions of the command set:
+    v1.21 apparantly has a compatible command set w/ 1.7 (!)
+      [except that their maxcmd is apparantly 22, not 30]
+    1.0 doesn't; it seems to have an EOC code of 154, as opposed to
+    165 or so.
+    1.18 seems to be slightly different from 1.7, but seemingly only
+       by one opcode.
+    [And of course both ME and 1.8 have their own extended command sets]
+*/
+
+/* This is the data type for opcode correction entries */
+/*   These are used to translate the opcodes from the various versions */
+/*   to a uniform internal format. */
+typedef struct {
+  integer told,tnew;  /* Old and new values. */
+} cmd_fix_rec;
+
+typedef const cmd_fix_rec *fix_array;
+
+static const cmd_fix_rec FIX_ME[]=   /* No longer using this as baseline */
+{ {0,0},
+    {110,1000},  /* i.e. commands moved to start at opcode 1000 */
+    {215,WIN_ACT},
+    {220,-1}}; 
+
+static const cmd_fix_rec FIX_ME0[]= 
+/* 169 */
+{ {0,0},
+    {110,1000},
+    {136,1028},  /* Skip ToggleMoveable and ChangeDescr */
+    {156,1049},  /* Skip RePosition */
+    {212,WIN_ACT},
+    {217,-1}};
+
+static const cmd_fix_rec FIX_ME0A[]= /* Pre-ME/1.0: */
+/* 169 */
+{ {0,0},
+  {110,1000},
+  {130,1021},  /* Skip PlayRandom */
+  {135,1028},  /* Skip ToggleMoveable and ChangeDescr */
+  {155,1049},  /* Skip RePosition */
+  {211,WIN_ACT},
+  {216,-1}};
+
+static const cmd_fix_rec FIX_ME15[]= 
+{ {0,0},
+    {110,1000},  /* i.e. commands moved to start at opcode 1000 */
+    {158,1049},   /* Skip the one opcode added in 1.56: RePosition */  
+    {214,WIN_ACT},
+    {219,-1}}; 
+
+static const cmd_fix_rec FIX_135[]=    
+{ {0,0},
+    {3,12},
+    {59,71},
+    {88,106},
+    {92,1000},
+    {105,1039}, /* 149 */
+    {114,1049}, /* 159 */
+    {157,1095}, /* 205 */
+    {167,WIN_ACT},
+    {172,-1}};
+
+static const cmd_fix_rec FIX_118[]=    
+{ {0,0},
+    {3,12},
+    {59,71},
+    {88,106},
+    {92,1000},
+    {105,1039}, /* 149 */
+    {114,1049}, /* 159 */
+    {118,1054}, /* Skip SendTreasuresToRoom */
+    {156,1095}, /* 205 */
+    {166,WIN_ACT},
+    {171,-1}};
+
+
+static const cmd_fix_rec FIX_182[]=
+{ {0,0},
+    {3,12},
+    {53,110},  /* Shift BeforeCmd and AfterCmd */
+    {55,62},
+    {61,71},
+    {90,106},
+    {94,1000},
+    {107,1039}, /* 149 */
+    {116,1049}, /* 159 */
+    {143,1105},   /* QUOTE-- need to move somewhere else */
+    {144,1076},
+    {160,1095}, /* 205 */
+    {170,WIN_ACT},
+    {175,-1}};
+
+
+static const cmd_fix_rec FIX_183[]=
+{ {0,0},
+    {3,12},
+    {55,110},  /* Shift BeforeCmd and AfterCmd */
+    {57,64},
+    {61,71},
+    {90,106},
+    {94,112},   /* Time condition tokens */
+    {101,1000},          
+    {114,1039}, 
+    {123,1049}, 
+    {158,1105},   /* QUOTE-- need to move somewhere else */
+    {159,1084}, 
+    {167,1095},  
+    {169,1106},     /* Time Action Tokens */  
+    {177,1097},
+    {185,WIN_ACT},
+    {190,-1}};
+
+static const cmd_fix_rec FIX_10[]=  /* This *seems* to work */
+{ {0,0},
+    {3,12},
+    {59,71},
+    {80,95},
+    {84,108},
+    {86,1000},
+    {88,1009},
+    {92,1039},
+    {101,1049},
+    {105,1054},
+    {115,1065},
+    {142,1095},
+    {152,WIN_ACT},
+    {157,-1}};
+
+static const cmd_fix_rec FIX_15[]=    /* This works */
+{ {0,0},
+    {3,12},     /* Skip 3-11 */
+    {60,70},    /* Skip 69 */
+    /* {61,72}, */   /* Skip 71 -- WRONG! */
+    {90,106},   /* Skip 101-105 */
+    {94,1000},   
+    {107,1039},  /* skip 1013-1038 */
+    {116,1049},  /* Skip 1048  */
+    {172,WIN_ACT},
+    {177,-1}};
+
+static const fix_array FIX_LIST[]= /* An array of arrays, indexed by aver */
+{FIX_135, /* Aver=0: unknown format, might as well assume Classic */
+   FIX_10, FIX_118, FIX_135, FIX_135, FIX_135, FIX_182, FIX_183, 
+   FIX_15, FIX_15, FIX_15, FIX_ME0, FIX_ME0A, FIX_ME15, FIX_ME15, FIX_ME};
+/* One for each aver below AGX00: AGX files are not translated */
+_Static_assert(sizeof(FIX_LIST)/sizeof(FIX_LIST[0])==AGX00,
+	       "FIX_LIST needs an entry for each aver up to AGX00");
+
+
+#define SS_GRAIN 1024  /* Granularity of size request for static string
+			  array (to avoid calling rrealloc too often) */
+
+static const char nonestr[5]={4,'n','o','n','e'};
+static const char NONEstr[5]={4,'N','O','N','E'};
+
+static long new_str(char *buff,int max_leng,rbool pasc)
+/* Stores the (up to leng) characters of a string
+  into our master string space (enlarging it if neccessary)
+  and returns the offset into the array.
+  pasc=1 ==> pascal-style string
+  pasc=0 ==> C-style string; ignore max_leng and NONE strings 
+  */
+{
+  int leng, i;
+  long p;
+
+  if (pasc) {
+    leng=buff[0];
+    if (leng>max_leng) leng=max_leng;
+  } else 
+    leng=strlen(buff);
+
+  if (ss_size<ss_end+leng+1) {
+    while (ss_size<ss_end+leng+1) ss_size+=SS_GRAIN;
+    static_str=rrealloc(static_str,sizeof(char)*ss_size);
+  }
+
+  if (pasc)
+    if (memcmp(buff,nonestr,5)==0 || memcmp(buff,NONEstr,5)==0) {
+      /* "none" --> empty string */
+      if (ss_end!=0) return (ss_end-1); /* Points to last \0 */
+      else { /* Very first string */
+	static_str[0]=0;ss_end=1;
+	return 0;
+      }
+    }
+  
+  p=ss_end; /* Remember begining of string */
+  for(i=0;i<leng;)
+    static_str[ss_end++]=fixchar[(uchar)buff[pasc+(i++)]];
+  static_str[ss_end++]=0;
+
+  return p;
+}
+
 
 /* Atari ST AGT (The Artisan's Tomb, AGT 1.3) writes the same records as
    DOS AGT, but its 68000 Pascal pads every string field to an even
@@ -222,9 +434,6 @@ static slist add_slist(uchar *buff)
 /*   description file and read in individual descriptions.                 */
 /*-------------------------------------------------------------------------*/
 
-/* The memory-based stuff is not done yet */
-
-
 /* Count a few common English words in the first lines of the description
    file, read as plain text (*wp) and as encrypted (*we). */
 static void count_descr_words(int *wp, int *we)
@@ -239,7 +448,7 @@ static void count_descr_words(int *wp, int *we)
   *wp=*we=0;
   binseek(fd_desc,DESC_REC);
   for(line=0;line<400;line++) {
-    if (!binread(fd_desc,b,DESC_REC,1,&errstr)) break;
+    if (!binread(fd_desc,b,DESC_REC,1,&errstr)) {rfree(errstr);break;}
     n=b[0];
     if (n>80) continue;
     for(j=0;j<n;j++) {
@@ -293,18 +502,19 @@ static void convert_agt_descr(uchar *s)
 static rbool descr_looks_plain(int *alpha_out, int *cnt_out)
 {
   char *errstr;
-  long i;
+  int i;
   int alpha=0, cnt=0;
   char buff[82];  /* signed, as the tline it replaces: the test below
 		     skips lines with high-bit bytes */
   int wp, we;
 
   /* Throw away the first line; if it is missing, so is the next one */
-  binread(fd_desc,buff,DESC_REC,1,&errstr);
+  if (!binread(fd_desc,buff,DESC_REC,1,&errstr)) rfree(errstr);
   while(cnt<300)
     {
       if (!binread(fd_desc,buff,DESC_REC,1,&errstr)) /* EOF */
 	{
+	  rfree(errstr);
 	  writeln("");
 	  agtwarn("EOF while analyzing descriptions",0);
 	  rprintf("......assuming type ");
@@ -313,7 +523,7 @@ static rbool descr_looks_plain(int *alpha_out, int *cnt_out)
       if (buff[0]>0 && buff[1]!=' ' && buff[1]>0) /* To avoid "banner" 
 						     lines */
 	{
-	  for(i=1;i<=buff[0];i++)
+	  for(i=1;i<=buff[0] && i<DESC_REC;i++)
 	    {
 	      if (buff[i]>='A' && buff[i]<='z') alpha++;
 	      if (buff[i]!=' ') cnt++;
@@ -352,31 +562,6 @@ static void detect_descr_encryption(void)
     else rprintf("  [plaintext: %d/%d]\n",alpha,cnt);}
 }
 
-/* Read the whole description file into mem_descr, repack the ST and Amiga
-   layouts to tlines and decode every line to a C string */
-static void load_descr_into_memory(void)
-{
-  char *errstr;
-  long i;
-
-  binseek(fd_desc,0);
-  mem_descr=rmalloc(am_agt ? desc_size/80*81 : desc_size);
-  binread(fd_desc,mem_descr,desc_size,1,&errstr);
-  if (errstr!=NULL) fatal(errstr);
-  if (am_agt) {
-    desc_size=desc_size/80;
-    am_repack((uchar*)mem_descr,desc_size);
-    desc_size*=sizeof(tline);
-  }
-  if (st_agt) {
-    desc_size=desc_size/82;
-    st_repack((uchar*)mem_descr,desc_size);
-    desc_size*=sizeof(tline);
-  }
-  for(i=0;i<desc_size;i+=sizeof(tline)) 
-    convert_agt_descr((uchar*)(mem_descr+i)); 
-}
-
 void open_descr(fc_type fc)
 {
   char *errstr;
@@ -391,20 +576,13 @@ void open_descr(fc_type fc)
     rfree(s);
   }
   detect_descr_encryption();
-  mem_descr=NULL;
-  if (desc_size<=descr_maxmem)
-    load_descr_into_memory();
 }
 
 
 void close_descr(void)
 {
-  if (mem_descr!=NULL) 
-    rfree(mem_descr);
-  else {
-    readclose(fd_desc);
-    fd_desc=NULL;
-  }
+  readclose(fd_desc);
+  fd_desc=NULL;
 }
 
 
@@ -418,22 +596,16 @@ descr_line *agt_read_descr(long start,long len)
   if (len==-1 || start==-1) return NULL;
   lines=rmalloc(sizeof(descr_line)*(len+1));
 
-  if (mem_descr!=NULL) {
-    d=((tline*)mem_descr)+start;
-    for(i=0;i<len;i++)
-      lines[i]=(char*)(d+i);
-  } else {
-    d=rmalloc(82*len);  /* Room for the widest (ST) line, and for
-			    Amiga lines once am_repack has grown them */
-    binseek(fd_desc,start*DESC_REC);
-    binread(fd_desc,d,DESC_REC,len,&errstr);
-    if (errstr!=NULL) fatal(errstr);
-    if (st_agt) st_repack((uchar*)d,len);
-    if (am_agt) am_repack((uchar*)d,len);
-    for(i=0;i<len;i++) {
-      lines[i]=(char*)(d+i);
-      convert_agt_descr((uchar*)(d+i));
-    }
+  d=rmalloc(82*len);  /* Room for the widest (ST) line, and for
+			  Amiga lines once am_repack has grown them */
+  binseek(fd_desc,start*DESC_REC);
+  binread(fd_desc,d,DESC_REC,len,&errstr);
+  if (errstr!=NULL) fatal(errstr);
+  if (st_agt) st_repack((uchar*)d,len);
+  if (am_agt) am_repack((uchar*)d,len);
+  for(i=0;i<len;i++) {
+    lines[i]=(char*)(d+i);
+    convert_agt_descr((uchar*)(d+i));
   }
   lines[len]=NULL; /* Mark end of array */
   return lines;
@@ -484,7 +656,7 @@ static agt_ulong cur_u32(rec_cursor *c)
 {
   const uchar *p=c->buff+c->bp;
   c->bp+=4;
-  return p[0] | (p[1]<<8) | (p[2]<<16) | (p[3]<<24);
+  return p[0] | (p[1]<<8) | (p[2]<<16) | ((agt_ulong)p[3]<<24);
 }
 
 static uchar cur_bool(rec_cursor *c)
@@ -541,23 +713,43 @@ static word cur_name(rec_cursor *c, rbool *unused)
   ((r).oclass=0, (r).isglobal=0, (r).flagnum=0, (r).seen=0, (r).proper=0)
 
 
+/* The game signature, which goes into the IFID and into saved games: the
+   sum, modulo 65536, of the bytes of every record in the DA2 (rooms), DA3
+   (nouns), DA4 (creatures) and DA5 (commands) files that we read.  Only
+   the first FRS_* bytes of a record count, or all of it if it is shorter
+   (Amiga commands: see read_da5).  Published IFIDs depend on this, so it
+   must not change, whatever else the readers do. */
+static void sign_records(const rec_block *b, long recnum)
+{
+  long i, j;
+
+  for(i=0;i<recnum;i++) {
+    const uchar *rec=block_record(b,i);
+    for(j=0;j<b->used;j++)
+      game_sig=(game_sig+rec[j]) & 0xFFFF;
+  }
+}
+
+
 static void read_da2(fc_type fc)
 {
   int i, j, numroom;
   rec_cursor c;
+  rec_block recs;
   room_rec *r;
 
   numroom=room_count();
   if (numroom<0) return;
   room_name=rmalloc(numroom*sizeof(long));
 
-  buffopen(fc,fDA2,FRS_ROOM,"room",numroom,NULL);
+  load_records(&recs,fc,fDA2,FRS_ROOM,"room",numroom);
+  sign_records(&recs,numroom);
 
   c.bp=0;
   for(i=0;i<numroom;i++)
     {
       r=&room[i];
-      c.buff=buffread(i);
+      c.buff=block_record(&recs,i);
       c.bp=0;
       r->unused=cur_none(&c,SL_ROOM);
       room_name[i]=cur_str(&c,SL_ROOM);
@@ -613,7 +805,7 @@ static void read_da2(fc_type fc)
     }
   if (DIAG)
     rprintf("   Internal:%ld\n",c.bp);
-  buffclose();
+  free_records(&recs);
 }
 
 
@@ -625,8 +817,8 @@ static void read_da2(fc_type fc)
 static void read_da3(fc_type fc)
 {
   int i, numnoun;
-  long recsize;
   rec_cursor c;
+  rec_block recs;
   noun_rec *n;
 
   numnoun=noun_count();
@@ -634,15 +826,16 @@ static void read_da3(fc_type fc)
   noun_sdesc=rmalloc(numnoun*sizeof(long));
   noun_pos=rmalloc(numnoun*sizeof(long));
   
-  recsize=buffopen(fc,fDA3,FRS_NOUN,"noun",numnoun,NULL);
-  if (aver==AGT15 && recsize>263) aver=AGT15F;
+  load_records(&recs,fc,fDA3,FRS_NOUN,"noun",numnoun);
+  sign_records(&recs,numnoun);
+  if (aver==AGT15 && recs.recsize>263) aver=AGT15F;
 
   c.bp=0;
   for(i=0;i<numnoun;i++)
     {
       integer inside;
       n=&noun[i];
-      c.buff=buffread(i);
+      c.buff=block_record(&recs,i);
       c.bp=0;
       n->name=cur_name(&c,&n->unused);
       noun_sdesc[i]=cur_str(&c,SL_TEXT);
@@ -692,7 +885,7 @@ static void read_da3(fc_type fc)
     }
   if (DIAG)
     rprintf("   Internal:%ld\n",c.bp);
-  buffclose();
+  free_records(&recs);
 }
 
 
@@ -705,20 +898,22 @@ static void read_da4(fc_type fc)
 {
   int i, numcreat;
   rec_cursor c;
+  rec_block recs;
   creat_rec *cr;
 
   numcreat=creat_count();
   if (numcreat<=0) return;
   creat_sdesc=rmalloc(numcreat*sizeof(long));
 
-  buffopen(fc,fDA4,FRS_CREAT,"creature",numcreat,NULL);
+  load_records(&recs,fc,fDA4,FRS_CREAT,"creature",numcreat);
+  sign_records(&recs,numcreat);
 
   c.bp=0;
   for(i=0;i<numcreat;i++)
     {
       integer inside;
       cr=&creature[i];
-      c.buff=buffread(i);
+      c.buff=block_record(&recs,i);
       c.bp=0;
       cr->name=cur_name(&c,&cr->unused);
       creat_sdesc[i]=cur_str(&c,SL_TEXT);
@@ -743,7 +938,7 @@ static void read_da4(fc_type fc)
     }
   if (DIAG)
     rprintf("   Internal:%ld\n",c.bp);
-  buffclose();
+  free_records(&recs);
 }
 
 
@@ -793,7 +988,7 @@ static int translate_vnum(int vnum)
   } else redir=0;
 
   anycode=(aver<=AGT18MAX) ? 106 : 123;
-  if (dutch_agt) anycode+=DUTCH_EXTRA_VERBS;
+  anycode+=lang->num_extra_verbs;
 
   /* Now to correct ANYBODY to something consistent and set verb
      references to 1 since we don't need them and they just confuse things */ 
@@ -823,6 +1018,7 @@ static void read_da5(fc_type fc)
 {
   long i, j;
   rec_cursor c;
+  rec_block recs;
 
   if (!have_meta) return;
   if (last_cmd<=0)
@@ -832,12 +1028,13 @@ static void read_da5(fc_type fc)
     /* Amiga commands come in two sizes: 30 tokens (128-byte records,
        as Crusade's Compile writes) or 100 (268 bytes, as Oklib's
        Revenge and Humongous Cave have).  The record size tells. */
-    long recsize=buffopen(fc,fDA5,2+3*FLD(SL_WORD)+2*AM_MAX_CMD_TOKENS,
-			  "command",last_cmd,NULL);
-    MAX_CMD_SIZE=(recsize-2-3*FLD(SL_WORD))/2;
+    load_records(&recs,fc,fDA5,2+3*FLD(SL_WORD)+2*AM_MAX_CMD_TOKENS,
+		 "command",last_cmd);
+    MAX_CMD_SIZE=(recs.recsize-2-3*FLD(SL_WORD))/2;
     if (MAX_CMD_SIZE>AM_MAX_CMD_TOKENS) MAX_CMD_SIZE=AM_MAX_CMD_TOKENS;
   } else
-  buffopen(fc,fDA5,FRS_CMD,"command",last_cmd,NULL);
+    load_records(&recs,fc,fDA5,FRS_CMD,"command",last_cmd);
+  sign_records(&recs,last_cmd);
 
   if (aver>=AGT15F) cmd_ptr=rmalloc(sizeof(long)*last_cmd);
     else cmd_ptr=NULL;
@@ -845,7 +1042,7 @@ static void read_da5(fc_type fc)
   c.bp=0;
   for(i=0;i<last_cmd;i++)
     {
-      c.buff=buffread(i);
+      c.buff=block_record(&recs,i);
       c.bp=0;
       command[i].actor=translate_vnum(cur_i16(&c));
       command[i].verbcmd=cur_dict(&c,SL_WORD);
@@ -865,7 +1062,7 @@ static void read_da5(fc_type fc)
     }
   if (DIAG)
     rprintf("     Internal:%ld\n",c.bp);
-  buffclose();
+  free_records(&recs);
 }
 
 /* Translate every command's opcodes into AGiliTy's own numbering */
@@ -896,17 +1093,11 @@ static void read_da6(fc_type fc)
   genfile fda6;
   char *fullname, *errstr;
   long fsize; /* Size of the file */
-  long frame; /* The first element of the file that is in the buffer. */
-  uchar *cbuf;  /* Buffer */
-  long cfile_size, cbuf_size; /* Number of tokens in file and in buffer */ 
+  long cfile_size;  /* The size it should be, in tokens */
+  uchar *code;      /* All of it */
   long i, j;
   long cmdstart, cmdend;   /* Marks the start and end of the current command */
   long ip;  /* Points to instruction in cmd.data[] that we are writing to */
-  long bp;  /* Pointer into buffer */
-  long endp;  /* Used to indicate end of current read loop
-	       (with an infinite buffer, this would always be an adjusted
-	       cmdend) */ 
-  long adj_cbuf_size;  /* Stores number of bytes actually read in to cbuf */
  
   fda6=openfile(fc,fDA6,"Could not open code file '%s'.",1);
   fsize=binsize(fda6);
@@ -922,9 +1113,9 @@ static void read_da6(fc_type fc)
   if (fsize!=2*cfile_size)
     bad_code_file(0,fullname);
 
-  cbuf_size= (cfile_size<CBUF_SIZE) ? cfile_size: CBUF_SIZE;
-  cbuf=rmalloc(2*cbuf_size);
-  frame=cfile_size+1; /* Guarentee frame will be wrong */
+  code=rmalloc(2*cfile_size);
+  if (!binread(fda6,code,2,cfile_size,&errstr)) fatal(errstr);
+  readclose(fda6);
 
   for(i=0;i<last_cmd;i++)
     if (cmd_ptr[i]>=2) {
@@ -937,35 +1128,14 @@ static void read_da6(fc_type fc)
       command[i].cmdsize=cmdend-cmdstart;
       command[i].data=rmalloc(command[i].cmdsize*sizeof(integer));
       
-      ip=0;
-      bp=cmdstart-frame;
-      adj_cbuf_size=cbuf_size;
-
-      while(ip<command[i].cmdsize) {
-	if (bp<0 || bp>=adj_cbuf_size) { /* Read in new block */
-	  frame=frame+bp;
-	  binseek(fda6,frame*2);
-	  if (frame+cbuf_size<=cfile_size)
-	    adj_cbuf_size=cbuf_size;
-	  else 
-	    adj_cbuf_size=cfile_size-frame;
-	  if (adj_cbuf_size<=0) fatal("Unexpected end of file.");
-	  if (!binread(fda6,cbuf,2,adj_cbuf_size,&errstr)) 
-	    fatal(errstr);	    
-	  bp=0;
-	}
-	endp=cmdend-frame;    
-	if (endp>cbuf_size) endp=cbuf_size;
-	for(;bp<endp;ip++,bp++)
-	  command[i].data[ip]=sget16(cbuf+bp*2L);
-      }
+      for(ip=0;ip<command[i].cmdsize;ip++)
+	command[i].data[ip]=sget16(code+2*(cmdstart+ip));
     }
     else { 
       command[i].data=NULL;
       command[i].cmdsize=0;
     }
-  rfree(cbuf);
-  readclose(fda6);
+  rfree(code);
   rfree(fullname);
 }
 
@@ -1265,7 +1435,7 @@ static int soggy_test(fc_type fc)
     rprintf("Testing %s for abnormal noun organization....",s);
     rfree(s);
   }
-  fda3=openfile(fc,fDA3,"Could not find room file '%s'.",1);
+  fda3=openfile(fc,fDA3,"Could not find noun file '%s'.",1);
   fsize=binsize(fda3);
   readclose(fda3);
 
@@ -1373,7 +1543,7 @@ static void set_version_limits(void)
     NUM_ERR=0;
 
   DVERB=AGT_DUMMY_VERBS;
-  if (dutch_agt) DVERB+=DUTCH_EXTRA_VERBS;
+  DVERB+=lang->num_extra_verbs;
   FLAG_NUM=255;
   CNT_NUM=VAR_NUM=50;
   exitmsg_base=1000;
@@ -1449,7 +1619,7 @@ static void alloc_game_arrays(rbool diag)
     err_ptr=rmalloc(NUM_ERR*sizeof(descr_ptr));
 
 
-  reinit_dict(); /* The dictionary grows dynamically so we want to 
+  reinit_dict(0); /* The dictionary grows dynamically so we want to 
 		    allocate it AFTER we have allocated all the permenent
 		    things */
 }
@@ -1681,14 +1851,14 @@ static int da1_read_synonyms(void)
   /* The Dutch runtime has extra verbs here, where the description pointers
      (all numbers) would otherwise start.  Start over if we find them. */
   if (dutch_agt)
-    for(i=0;i<DUTCH_EXTRA_VERBS;i++)
+    for(i=0;i<lang->num_extra_verbs;i++)
       synlist[i+BASE_VERB+AGT_DUMMY_VERBS]=readslist();
   else if (aver<AGT15) {
     read_line(NULL);
     da1.hold=1;
     if (!da1.unexpected_eof && da1.line[0]!='-' 
 	&& !(da1.line[0]>='0' && da1.line[0]<='9')) {
-      dutch_agt=1;
+      set_language(1);
       return DA1_IS_DUTCH;
     }
   }
@@ -1902,7 +2072,7 @@ static rbool read_da1(fc_type fc, rbool diag)
   ver=0;aver=0;
   top_quest=0; /* Highest question actually referenced; set by fixcmd */
   fda1=openfile(fc,fDA1,NULL,0);
-  if (!filevalid(fda1,fDA1)) return 0;
+  if (fda1==NULL) return 0;
 
   if (DIAG) {
     char *s;
@@ -1911,7 +2081,7 @@ static rbool read_da1(fc_type fc, rbool diag)
     rfree(s);
   }
   set_da1_null();
-  dutch_agt=0;
+  set_language(0);
   while( (i=try_read_da1(fc,fda1,diag))!=DA1_READ_OK)
     {
       if (i==DA1_IS_DUTCH) i=aver; /* Same version, but now Dutch */
@@ -2075,6 +2245,8 @@ void free_all_agtread(void)
   if (!agx_file)
     for(i=0;i<last_cmd;i++)
       rfree(command[i].data);
+  rfree(cmd_ptr);
+  rfree(pictlist);rfree(pixlist);rfree(songlist);rfree(fontlist);
   free_da1_stuff();
   /* userstr, globalnoun, quest_ptr, ans_ptr, question, answer, msg_ptr,
      room_ptr, help_ptr, special_ptr, noun_ptr, push_ptr, pull_ptr,
@@ -2127,7 +2299,6 @@ rbool readagt(fc_type fc, rbool diag)
 /* If diag==1, then extra diagnostic information is preserved */
 {
   agx_file=0;
-  mem_descr=NULL;
   build_fixchar();
   init_dict(); 
   layout=detect_layout(fc);

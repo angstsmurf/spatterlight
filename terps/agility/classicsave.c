@@ -16,6 +16,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+#include <assert.h>
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
@@ -30,6 +31,57 @@
 static int classic_max_var(void)
 {
   return (first_noun < 300) ? 25 : 50;
+}
+
+
+/*-------------------------------------------------------------------*/
+/*  Where the lines are                                               */
+/*-------------------------------------------------------------------*/
+
+#define ROOM_LINES (2 + NUM_DIRS)  /* seen, contents, exits */
+#define NOUN_LINES 8    /* open, on, locked, shootable, shots, location,
+			   contents, position */
+#define NOUN_LOC 5      /* The location among them, from 0 */
+#define CREAT_LINES 5   /* location, contents, counter, time, in group */
+
+int classic_flag_line(int f)
+{
+  return CSAVE_FLAG0 + f;
+}
+
+static int counter_line(int i)
+{
+  return classic_flag_line(CLASSIC_MAX_FLAG + 1) + i;
+}
+
+int classic_var_line(int v)
+{
+  return counter_line(classic_max_var() + 1) + v;
+}
+
+static int room_line(int i)
+{
+  return classic_var_line(classic_max_var() + 1) + ROOM_LINES * i;
+}
+
+static int noun_line(int n)
+{
+  return room_line(room_count()) + NOUN_LINES * n;
+}
+
+int classic_noun_loc_line(int n)
+{
+  return noun_line(n) + NOUN_LOC;
+}
+
+static int creat_line(int i)
+{
+  return noun_line(noun_count()) + CREAT_LINES * i;
+}
+
+int classic_num_lines(void)
+{
+  return creat_line(creat_count()) - 1;
 }
 
 
@@ -75,6 +127,7 @@ void classic_game_name(char *buf, size_t cap)
 typedef struct {
   char *buf;
   long len, cap;
+  int lines;  /* Written so far */
 } writer;
 
 static void out(writer *w, const char *fmt, ...) AGT_PRINTF(2, 3);
@@ -98,6 +151,13 @@ static void out(writer *w, const char *fmt, ...)
   }
   memcpy(w->buf + w->len, line, n);
   w->len += n;
+  w->lines++;
+}
+
+/* The next line to be written has to be this one. */
+static void at_line(const writer *w, int line)
+{
+  assert(w->lines + 1 == line);
 }
 
 static void out_bool(writer *w, int b, const char *yes, const char *no)
@@ -117,7 +177,7 @@ static int count_at(int where)
    adjustment plus the points of the rooms seen and of the visible nouns and
    creatures (execsubs.pa4 ScoreValue); AGiliTy's tscore holds all three,
    and objscore is the object part. */
-static long classic_score_adjustment(void)
+long classic_score_adjustment(void)
 {
   long adj;
   int i;
@@ -132,14 +192,16 @@ static long classic_score_adjustment(void)
    goes in *len.  NULL for a Master's Edition game. */
 char *classic_save_text(long *len)
 {
-  writer wr = {NULL, 0, 0}, *w = &wr;
+  writer wr = {NULL, 0, 0, 0}, *w = &wr;
   char name[256];
   int i, d, nvars;
 
   if (agt_is_me()) return NULL;
 
   classic_game_name(name, sizeof name);
+  at_line(w, CSAVE_NAME);
   out(w, "%s", name);
+  at_line(w, CSAVE_DSIZE);
   out(w, "%ld", classic_dsize());
   /* In AGT 1.7 SAVE is an ordinary command: run.pas counts its turn before
      running it and saverest.pa4 writes that count, while the counters are
@@ -148,6 +210,7 @@ char *classic_save_text(long *len)
   out(w, "%d", turncnt + 1);
   out(w, "1");                                 /* saves */
   out(w, "0");                                 /* restores */
+  at_line(w, CSAVE_ADJ);
   out(w, "%ld", classic_score_adjustment());
   out(w, "%d", treas_room);
   out(w, "%ld", max_score);
@@ -155,32 +218,40 @@ char *classic_save_text(long *len)
   out(w, "%d", count_at(LOC_PLAYER));
   out(w, "%d", count_at(LOC_WORN));
   out_bool(w, verboseflag, "verbose", "brief");
+  at_line(w, CSAVE_ROOM);
   out(w, "%d", loc + first_room);
+  at_line(w, CSAVE_FLAG0);
   for (i = 0; i <= CLASSIC_MAX_FLAG; i++)
     out_bool(w, i <= FLAG_NUM && flag[i], "TRUE", "FALSE");
   /* A counter that is off is -1 in AGiliTy and 0 in the original. */
   nvars = classic_max_var();
+  at_line(w, counter_line(0));
   for (i = 0; i <= nvars; i++)
     out(w, "%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
+  at_line(w, classic_var_line(0));
   for (i = 0; i <= nvars; i++)
     out(w, "%ld", i <= VAR_NUM ? (long)agt_var[i] : 0L);
+  at_line(w, room_line(0));
   for (i = 0; i < room_count(); i++) {
     out_bool(w, room[i].seen, "has", "has not");
     out(w, "%d", count_at(i + first_room));
     for (d = 0; d < NUM_DIRS; d++)
       out(w, "%d", room[i].path[d]);
   }
+  at_line(w, noun_line(0));
   nounloop(i) {
     out_bool(w, noun[i].open, "open", "closed");
     out_bool(w, noun[i].on, "on", "off");
     out_bool(w, noun[i].locked, "locked", "unlocked");
     out_bool(w, noun[i].shootable, "can_shoot", "cant_shoot");
     out(w, "%d", noun[i].num_shots);
+    at_line(w, classic_noun_loc_line(i));
     out(w, "%d", noun[i].location);
     out(w, "%d", count_at(i + first_noun));
     out(w, "%s", noun[i].position && noun[i].position[0]
         ? noun[i].position : "none");
   }
+  at_line(w, creat_line(0));
   creatloop(i) {
     out(w, "%d", creature[i].location);
     out(w, "%d", count_at(i + first_creat));
@@ -188,6 +259,7 @@ char *classic_save_text(long *len)
     out(w, "%d", creature[i].timecounter);
     out_bool(w, creature[i].groupmemb, "TRUE", "FALSE");
   }
+  at_line(w, classic_num_lines() + 1);
   *len = w->len;
   return w->buf;
 }
@@ -204,23 +276,28 @@ typedef struct {
   char line[300];    /* The last line read */
 } reader;
 
-/* The next line, without its line end, in r->line; "" (and short_text
-   set) past the end. */
+const char *classic_next_line(const char **p, const char *end, long *len)
+{
+  const char *start = *p, *q;
+
+  if (start >= end) return NULL;
+  q = memchr(start, '\n', end - start);
+  *p = q ? q + 1 : end;
+  if (q == NULL) q = end;
+  while (q > start && q[-1] == '\r') q--;
+  *len = q - start;
+  return start;
+}
+
+/* The next line in r->line; "" (and short_text set) past the end. */
 static char *in_line(reader *r)
 {
-  size_t n = 0;
+  long n = 0;
+  const char *s = classic_next_line(&r->p, r->end, &n);
 
-  if (r->p >= r->end) {
-    r->short_text = 1;
-    r->line[0] = 0;
-    return r->line;
-  }
-  while (r->p < r->end && *r->p != '\n') {
-    if (n < sizeof r->line - 1) r->line[n++] = *r->p;
-    r->p++;
-  }
-  if (r->p < r->end) r->p++;
-  while (n > 0 && r->line[n - 1] == '\r') n--;
+  if (s == NULL) r->short_text = 1;
+  if (n > (long)sizeof r->line - 1) n = sizeof r->line - 1;
+  if (n > 0) memcpy(r->line, s, n);
   r->line[n] = 0;
   return r->line;
 }
@@ -232,7 +309,7 @@ static long in_num(reader *r)
 }
 
 /* Whether a and b are the same once spaces at either end are left out. */
-rbool classic_same_trimmed(const char *a, const char *b)
+static rbool same_trimmed(const char *a, const char *b)
 {
   size_t la, lb;
   while (*a == ' ') a++;
@@ -248,28 +325,26 @@ rbool classic_same_trimmed(const char *a, const char *b)
    around words, and the runtime's own saves none either. */
 static int in_bool(reader *r, const char *yes)
 {
-  return classic_same_trimmed(in_line(r), yes);
+  return same_trimmed(in_line(r), yes);
 }
 
-/* Line n (from 1) of a classic save's text, into buf; 0 if it is short. */
-rbool classic_text_line(const char *text, long len, int n,
-			char *buf, size_t cap)
+void classic_save_id(const char *text, long len, char *name, size_t cap,
+		     long *dsize)
 {
-  const char *p = text, *end = text + len, *q;
-  size_t k;
+  reader rd;
+  char *s;
+  size_t n;
 
-  for (; n > 1; n--) {
-    while (p < end && *p != '\n') p++;
-    if (p >= end) return 0;
-    p++;
-  }
-  if (p >= end) return 0;
-  for (q = p; q < end && *q != '\n' && *q != '\r'; q++);
-  k = q - p;
-  if (k >= cap) k = cap - 1;
-  memcpy(buf, p, k);
-  buf[k] = 0;
-  return 1;
+  rd.p = text;
+  rd.end = text + len;
+  rd.short_text = 0;
+  s = in_line(&rd);
+  while (*s == ' ') s++;
+  n = strlen(s);
+  while (n > 0 && s[n - 1] == ' ') n--;
+  snprintf(name, cap, "%.*s", (int)n, s);
+  *dsize = in_num(&rd);
+  if (rd.short_text) *dsize = -1;
 }
 
 /* Reads a classic save's text into AGiliTy's state, as the runtime's own
@@ -337,7 +412,7 @@ rbool classic_restore_text(const char *text, long len)
        INTER trimmed stays trimmed (" in your wallet " in KEEPME, "in
        your wallet" in START2 and in RUNB's later saves). */
     s = in_line(r);
-    if (classic_same_trimmed(s, "none") || classic_same_trimmed(s, "")) {
+    if (same_trimmed(s, "none") || same_trimmed(s, "")) {
       noun[i].position = NULL;
       noun[i].pos_prep = 0;
     } else if (noun[i].initpos != NULL && strcmp(s, noun[i].initpos) == 0) {

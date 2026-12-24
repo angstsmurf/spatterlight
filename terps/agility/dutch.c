@@ -17,8 +17,8 @@
 /* Vocabulary                                                        */
 /*-------------------------------------------------------------------*/
 
-/* Same verbs in the same order as verbdef[] in gamedata.c */
-const char dutch_verbdef[]=
+/* Same verbs in the same order as verbdef[] in language.c */
+static const char dutch_verbdef[]=
 "noord n. zuid z. oost o. west w." 
 "noordoost no. noordwest nw. zuidoost zo. zuidwest zw."
 "omhoog h. omlaag l."
@@ -53,18 +53,18 @@ const char dutch_verbdef[]=
 
 /* The extra verbs, which follow the dummy verbs.  The sixth and seventh
    ("einde" and "gan") are not used by Querido. */
-const char *const dutch_extra_verb[DUTCH_EXTRA_VERBS]={
+static const char *const dutch_extra_verb[DUTCH_EXTRA_VERBS]={
   "ga","spring_","klim_","beklim_","stap_","extra_verb6","extra_verb7"};
 
-/* Non-canonical built-in forms; compare old_agt_verb_str[] */
-const char *const dutch_old_verb_str[]={
+/* Non-canonical built-in forms; compare old_verb_str[] there */
+static const char *const dutch_old_verb_str[]={
   "n","z","o","w","no","nw","zo","zw","h","l","binnen","gooi","smijt","k",
   "b","check","wurg","sla","gil","stop","plaats","e","praat","i","neem",
   "druk","x","blus","ww","hh",NULL};
 
-/* Same words in the same order as ext_voc[] in agil.c.  The words used
+/* Same words in the same order as ext_voc[] in language.c.  The words used
    only inside game files (verb, noun, scene...) stay as they are. */
-const char *const dutch_voc[]=
+static const char *const dutch_voc[]=
 {"de","mijn","het","een",
     "dan",".",";","en", "," , "zijn_", "alles","undo", "kijk","hh",
     "pick","ga","exits","praat","neem","deur","herhaal","maar","behalve",
@@ -82,7 +82,7 @@ const char *const dutch_voc[]=
 typedef char dutch_voc_size_check[(sizeof dutch_voc/sizeof dutch_voc[0])
 				  ==wabout+1 ? 1 : -1];
 
-const char *const dutch_directions[NUM_DIRS]={"noord","zuid","oost","west",
+static const char *const dutch_directions[NUM_DIRS]={"noord","zuid","oost","west",
   "noordoost","noordwest","zuidoost","zuidwest","omhoog","omlaag",
   "binnen","buiten"};
 
@@ -91,255 +91,254 @@ const char *const dutch_directions[NUM_DIRS]={"noord","zuid","oost","west",
 /* Messages                                                          */
 /*-------------------------------------------------------------------*/
 
-/* Indexed by standard message number; the order does not matter. */
-static const struct { int id; const char *s; } dutch_msg_table[]={
-  {1,"Wat ga je nu doen? > "},
-  {6,"Het is donker. Je ziet helemaal niets."},
-  {7,"Het is donker. Je ziet helemaal niets."},
-  {8,"Je voegt een $adjective$ $noun$ toe aan je bezit."},
-  {9,"OK."},
-  {10,"Dat is niet mogelijk."},
-  {11,"Dat is niet mogelijk."},
-  {12,"Dat is niet mogelijk."},
-  {13,"Je kunt van hier uit niet die kant op."},
-  {14,"Je weg wordt geblokkeerd!"},
-  {15,"$c_name$ wordt bozer en bozer!"},
-  {16,"$c_name$ valt plotseling aan!"},
-  {19,"Het is veel te donker om iets te zien."},
-  {20,"Het is veel te donker om iets te zien."},
-  {21,"Je ziet een gesloten deur."},
-  {22,"Je ziet een doodnormale deuropening."},
-  {23,"Het is veel te donker om iets te zien."},
-  {24,"Er valt hier niets te pakken!"},
-  {25,"Je kunt de deur niet meenemen."},
-  {26,"Je kunt de deuropening niet meenemen."},
-  {27,"Je bezit er trouwens al een!"},
-  {29,"Sorry, maar dat is niet mogelijk."},
-  {36,"Hier valt niets aan te trekken!"},
-  {37,"Je hebt dat al aan."},
-  {42,"Je draagt nu een $noun$."},
-  {45,"Je draagt helemaal niets!"},
-  {46,"Je hebt niets aan om uit te trekken!"},
-  {47,"Je bezit helemaal geen $noun$."},
-  {61,"Sorry, maar er is geen beweging in te krijgen."},
-  {62,"Dat is helaas niet mogelijk."},
-  {64,"Dat is helaas niet mogelijk."},
-  {65,"Dat is helaas niet mogelijk ($object$ is niet open!)"},
-  {66,"Dat lukt niet ($noun$ past niet in $object$)."},
-  {67,"OK ($noun$ nu $prep$ $object$)."},
-  {72,"??? ($noun$ al open!)"},
-  {77,"Dat is niet mogelijk ($noun$ niet te openen)."},
-  {78,"??? ($noun$ al open!)"},
-  {79,"Je dient dat eerst te ontsluiten!"},
-  {81,"OK ($noun$ nu open)."},
-  {82,"OK ($noun$ nu open)."},
-  {84,"De deur is al afgesloten!"},
-  {85,"Dat lukt niet."},
-  {87,"Dat lukt niet ($noun$ niet te sluiten)."},
-  {88,"??? ($noun$ al gesloten!)"},
-  {89,"OK ($noun$ nu gesloten)."},
-  {90,"Vijandigheid heeft een of ander doel nodig."},
-  {93,"Vijandigheid heeft een of ander doel nodig."},
-  {94,"Je dient aan te geven waarmee."},
-  {98,"(Je pakt eerst $object$)"},
-  {105,"Alle deuren zijn al ontsloten!"},
-  {110,"??? ($noun$ al open!)"},
-  {114,"De deur is al afgesloten!"},
-  {120,"De $noun$ moet dicht zijn om te kunnen sluiten!"},
-  {124,"Dat is hier niet om op te eten!"},
-  {127,"Dat is hier niet om op te drinken."},
-  {128,"OK."},
-  {130,"Je bezit het volgende:"},
-  {131,"Je bezit helemaal niets."},
-  {132,"Je draagt het volgende:"},
-  {136,"??? ($noun$ al aan!)"},
-  {138,"OK ($noun$ nu aan)."},
-  {141,"??? ($noun$ niet eens aan!)"},
-  {143,"OK ($noun$ nu uit)."},
-  {145,"Wil je werkelijk eindigen? (j/n)"},
-  {146,"OK - einde spel."},
-  {147,"Je bent het hoekje omgegaan."},
-  {148,"*** Gefeliciteerd. Je hebt het spel gewonnen. ***"},
-  {149,"De tijd verstrijkt..."},
-  {150,"YYYYAAAAAAAUUUUUUGGGGGGGHHHHHHH YAI YAI YOW! AAAAUUUUGGGHHHH!!"},
-  {151,"Wil je weer tot leven worden gebracht"},
-  {152,"Wil je weer tot leven worden gebracht"},
-  {154,"Het is je weer gelukt!"},
-  {182,"Er gebeurt helemaal niets."},
-  {183,"Dat is niet mogelijk."},
-  {184,"Je moet een voorwerp aangeven!"},
-  {185,"Dat blijkt niet mogelijk."},
-  {186,"Er valt nog niets te herhalen."},
-  {187,"Daarin zie je het volgende:"},
-  {190,"Bij $verb$ hoort geen voorwerp."},
-  {192,"$name$ lijkt niet erg te willen meewerken."},
-  {194,"Je ziet niets bijzonders."},
-  {196,"Noem een of ander levend wezen."},
-  {197,"Je kunt hier niets betreden."},
-  {198,"Je bent nergens in waar je uit kunt."},
-  {199,"Dat lukt niet met alles tegelijk."},
-  {216,"(Je trekt het eerst uit)"},
-  {218,"Geef een getal. "},
-  {220," (geeft licht)"},
-  {221,"(Gedragen door"},
-  {222," (In"},
-  {224,"Klaarblijkelijke richtingen: GEEN"},
-  {225,"Klaarblijkelijke richtingen:"},
-  {229,"Ik ken '$word$' niet."},
-  {230,"Mij is '$word$' als werkwoordsvorm helaas onbekend."},
-  {231,"Niet alles tegelijk graag!"},
-  {232,"Niet alles tegelijk graag!"},
-  {233,"Ik ken '$word$' als zelfstandig naamwoord helaas niet."},
-  {234,"Ik weet niet waar '$word$' naar verwijst."},
-  {235,"Ik ken '$word$' als zelfstandig naamwoord helaas niet."},
-  {236,"Ik weet niet waar '$word$' naar verwijst."},
-  {238,"De zin bevat teveel woorden: \"$word$...\""},
-  {240,"Ik begrijp niet wat je bedoelt."},
-  {3,"Ik zie hier geen $noun$."},
-  {4,"Bij $verb$ hoort dat voorzetsel niet."},
-  {5,"Niet alles tegelijk graag!"},
-  {17,"Je probeert je te verdedigen, maar $c_name$ maakt je toch af."},
-  {18,"Je probeert je te verdedigen, maar $c_name$ maakt je toch af."},
-  {28,"Ik zie hier geen $noun$."},
-  {34,"$noun$ lijkt niet erg te willen meewerken."},
-  {35,"$noun$ lijkt niet erg te willen meewerken."},
-  {43,"$noun$ lijkt niet erg te willen meewerken."},
-  {44,"$noun$ lijkt niet erg te willen meewerken."},
-  {48,"Niet alles tegelijk graag!"},
-  {49,"Het is een voltreffer! $object$ lost op in een wolk rode rook."},
-  {50,"Dat heeft niet veel effect."},
-  {51,"Dat heeft niet veel effect."},
-  {53,"Het is een voltreffer! $object$ lost op in een wolk rode rook."},
-  {54,"Dat heeft niet veel effect."},
-  {56,"Dat is niet mogelijk."},
-  {57,"De vloeistof doordrenkt $object$, maar verdampt snel."},
-  {58,"De vloeistof verdampt snel."},
-  {59,"$noun$ landt er met een klap naast."},
-  {60,"OK ($noun$ nu in $object$)."},
-  {63,"Ik zie hier geen $noun$."},
-  {70,"Bij $verb$ hoort dat voorzetsel niet."},
-  {71,"Je dient $noun$ eerst te ontsluiten!"},
-  {73,"Hier valt niets te openen!"},
-  {74,"Niet alles tegelijk graag!"},
-  {75,"Ik zie hier geen $noun$."},
-  {76,"Bij $verb$ hoort dat voorzetsel niet."},
-  {83,"Er valt hier niets te sluiten!"},
-  {86,"Ik zie hier geen $noun$."},
-  {91,"$noun$ glijdt onder je handen vandaan."},
-  {92,"$noun$ glijdt onder je handen vandaan."},
-  {95,"Schieten met een $object$ is niet erg zinvol!"},
-  {96,"Schieten met een $object$ is niet erg zinvol!"},
-  {97,"Het lukt niet ($object$ is leeg!)"},
-  {99,"Het is een voltreffer! $noun$ lost op in een wolk rode rook."},
-  {100,"Je richt en haalt de trekker over. Dat heeft niet veel effect."},
-  {101,"Het is een voltreffer! $noun$ lost op in een wolk rode rook."},
-  {102,"Je richt en haalt de trekker over. Dat heeft niet veel effect."},
-  {103,"Hier valt niets te ontsluiten!"},
-  {104,"Dat blijkt niet mogelijk."},
-  {106,"Je moet aangeven waarmee."},
-  {107,"Je bezit helemaal geen $object$."},
-  {108,"Dat blijkt niet mogelijk."},
-  {109,"??? (dat is al gebeurd!)"},
-  {112,"OK ($noun$ nu met $object$ ontsloten)."},
-  {113,"Er valt hier niets te sluiten!"},
-  {115,"Dat blijkt niet mogelijk."},
-  {116,"Niet alles tegelijk graag!"},
-  {117,"Je bezit helemaal geen $object$."},
-  {118,"Dat blijkt niet mogelijk."},
-  {119,"??? (dat is al gebeurd!)"},
-  {122,"OK ($noun$ nu gesloten met $object$)."},
-  {123,"Er valt hier niets te eten!"},
-  {125,"Er valt hier niets te drinken!"},
-  {126,"Ik zie hier geen $noun$."},
-  {129,"Helaas, $noun$ blijkt giftig te zijn."},
-  {133,"Ik zie hier geen $noun$."},
-  {134,"Dat is moeilijk te lezen...laat me $noun$ beschrijven."},
-  {135,"Sorry, geen idee hoe $noun$ aan te steken."},
-  {137,"??? ($noun$ al aan!)"},
-  {139,"OK ($noun$ nu aan)."},
-  {140,"Sorry, geen idee hoe $noun$ te doven."},
-  {142,"??? ($noun$ niet eens aan!)"},
-  {144,"OK ($noun$ nu uit)."},
-  {153,"Je kunt niet nog een keer tot leven worden gebracht."},
-  {155,"Je kunt maar met een persoon tegelijk praten!"},
-  {156,"Dat is tamelijk zinloos ($noun$ zegt niets terug!)"},
-  {160,"Je kunt maar met een persoon tegelijk praten!"},
-  {161,"Dat blijkt zinloos ($noun$ kan niet antwoorden!)"},
-  {164,"Dat blijkt niet mogelijk."},
-  {166,"Dat blijkt niet mogelijk."},
-  {167,"Hij gromt en doet een uitval naar je handen."},
-  {168,"Er verschijnt een vriendelijke glimlach wanneer je $noun$ aanraakt."},
-  {169,"Een gegrom klinkt."},
-  {170,"Hij lijkt het niet erg te vinden dat je zachtjes tegen hem aanduwt."},
-  {172,"Je aanraking heeft geen effect."},
-  {173,"Dat heeft geen enkel effect."},
-  {175,"Dat heeft geen enkel effect."},
-  {176,"Daarmee spelen heeft niet veel zin!"},
-  {178,"Je speelt er een tijdje mee. Er gebeurt niets bijzonders."},
-  {179,"Ik zie hier geen $noun$."},
-  {180,"Er gebeurt niets bijzonders."},
-  {181,"Er gebeurt niets bijzonders."},
-  {188,"Je vuurt een schot in de lucht."},
-  {189,"$object$ lijkt niet erg te willen meewerken."},
-  {191,"Niet alles tegelijk graag!"},
-  {200,"Dat blijkt niet mogelijk."},
-  {201,"Dat blijkt niet mogelijk."},
-  {202,"Sorry, maar er is geen beweging in te krijgen."},
-  {203,"Sorry, maar dat is niet mogelijk."},
-  {204,"$noun$ valt je aan en je kunt je niet verdedigen."},
-  {205,"Er is niet genoeg ruimte; het valt er weer uit."},
-  {206,"Je moet aangeven wat je wilt aanvallen."},
-  {207,"Bij $verb$ hoort dat voorzetsel niet."},
-  {208,"Je moet aangeven waarmee."},
-  {209,"Dat blijkt niet mogelijk."},
-  {210,"Dat blijkt niet mogelijk."},
-  {211,"Noem een of ander levend wezen."},
-  {212,"Noem een of ander levend wezen."},
-  {213,"Je hebt dat niet aan."},
-  {214,"Je moet ook een voorzetsel en een object aangeven!"},
-  {215,"Sorry, maar er is geen beweging in te krijgen."},
-  {217,"Dat blijkt niet mogelijk."},
-  {227,"  [Je score is zojuist gestegen]"},
-  {239,"Ik zie dat hier helemaal niet."},
-  {0,NULL}};
-
-/* The Dutch runtime's own text for standard message msgid, or NULL */
-const char *dutch_sysmsg(int msgid)
-{
-  int i;
-
-  if (msgid==0) return NULL;
-  for(i=0;dutch_msg_table[i].s!=NULL;i++)
-    if (dutch_msg_table[i].id==msgid) return dutch_msg_table[i].s;
-  return NULL;
-}
-
-/* Text the runtimes print themselves, outside the standard messages:
-   English, and the Dutch runtime's where it has one. */
-static const char *const runtime_strs[RS_COUNT][2]={
-  /* RS_AS_YOU_WISH */ {"As you wish...","Zoals je wilt..."},
-  /* RS_DO_YOU_MEAN */ {"Do you mean","Bedoel je"},
-  /* RS_COMMA_OR */    {", or",", of"},
-  /* RS_OR */          {" or"," of"},
-  /* RS_THE */         {" the "," de "},
-  /* RS_YES_OR_NO */   {"Please answer <y>es or <n>o. ",
-		        "Antwoord met ja of nee: "},
-  /* RS_END_ASK */     {NULL,"Wil je opnieuw beginnen (restart), een situatie "
-		        "terughalen (restore) of stoppen (einde)? "}
+/* By standard message number; those the runtime lacks are NULL */
+static const char *const dutch_msgs[SM_LAST+1]={
+  [SM_PROMPT]="Wat ga je nu doen? > ",
+  [SM_NOUN_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_OBJECT_NOT_HERE]="Bij $verb$ hoort dat voorzetsel niet.",
+  [SM_NO_ALL]="Niet alles tegelijk graag!",
+  [SM_ROOM_DARK]="Het is donker. Je ziet helemaal niets.",
+  [SM_ROOM_DARK_SPECIAL]="Het is donker. Je ziet helemaal niets.",
+  [SM_TAKEN]="Je voegt een $adjective$ $noun$ toe aan je bezit.",
+  [SM_DROPPED]="OK.",
+  [SM_PUT_NOT_A_NOUN]="Dat is niet mogelijk.",
+  [SM_PUT_A_CREATURE]="Dat is niet mogelijk.",
+  [SM_PUT_ON_CREATURE]="Dat is niet mogelijk.",
+  [SM_CANT_GO]="Je kunt van hier uit niet die kant op.",
+  [SM_WAY_BLOCKED]="Je weg wordt geblokkeerd!",
+  [SM_CREATURE_ANGRIER]="$c_name$ wordt bozer en bozer!",
+  [SM_CREATURE_ATTACKS]="$c_name$ valt plotseling aan!",
+  [SM_KILLED_BY_THING]=
+    "Je probeert je te verdedigen, maar $c_name$ maakt je toch af.",
+  [SM_KILLED_BY_PERSON]=
+    "Je probeert je te verdedigen, maar $c_name$ maakt je toch af.",
+  [SM_EXAMINE_DARK]="Het is veel te donker om iets te zien.",
+  [SM_EXAMINE_DARK_SPECIAL]="Het is veel te donker om iets te zien.",
+  [SM_DOOR_LOCKED]="Je ziet een gesloten deur.",
+  [SM_DOOR_UNLOCKED]="Je ziet een doodnormale deuropening.",
+  [SM_LISTEXIT_DARK]="Het is veel te donker om iets te zien.",
+  [SM_GET_ALL_NONE]="Er valt hier niets te pakken!",
+  [SM_GET_DOOR]="Je kunt de deur niet meenemen.",
+  [SM_GET_DOORWAY]="Je kunt de deuropening niet meenemen.",
+  [SM_GET_ALREADY]="Je bezit er trouwens al een!",
+  [SM_GET_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_GET_CANT]="Sorry, maar dat is niet mogelijk.",
+  [SM_GET_HOSTILE]="$noun$ lijkt niet erg te willen meewerken.",
+  [SM_GET_CREATURE]="$noun$ lijkt niet erg te willen meewerken.",
+  [SM_WEAR_ALL_NONE]="Hier valt niets aan te trekken!",
+  [SM_WEAR_ALREADY]="Je hebt dat al aan.",
+  [SM_WEAR_DONE]="Je draagt nu een $noun$.",
+  [SM_WEAR_HOSTILE]="$noun$ lijkt niet erg te willen meewerken.",
+  [SM_WEAR_CREATURE]="$noun$ lijkt niet erg te willen meewerken.",
+  [SM_DROP_ALL_NONE]="Je draagt helemaal niets!",
+  [SM_REMOVE_ALL_NONE]="Je hebt niets aan om uit te trekken!",
+  [SM_DONT_HAVE]="Je bezit helemaal geen $noun$.",
+  [SM_THROW_BAD_PREP]="Niet alles tegelijk graag!",
+  [SM_ATTACK_KILLS_HOSTILE]=
+    "Het is een voltreffer! $object$ lost op in een wolk rode rook.",
+  [SM_ATTACK_HOSTILE]="Dat heeft niet veel effect.",
+  [SM_ATTACK_FAILS_HOSTILE]="Dat heeft niet veel effect.",
+  [SM_ATTACK_KILLS]=
+    "Het is een voltreffer! $object$ lost op in een wolk rode rook.",
+  [SM_ATTACK_FAILS]="Dat heeft niet veel effect.",
+  [SM_THROW_AT_ITSELF]="Dat is niet mogelijk.",
+  [SM_THROW_LIQUID_ON]=
+    "De vloeistof doordrenkt $object$, maar verdampt snel.",
+  [SM_THROW_LIQUID_INTO]="De vloeistof verdampt snel.",
+  [SM_THROW_BOUNCES]="$noun$ landt er met een klap naast.",
+  [SM_THROW_LANDS_INSIDE]="OK ($noun$ nu in $object$).",
+  [SM_PUT_CANT_MOVE]="Sorry, maar er is geen beweging in te krijgen.",
+  [SM_PUT_ON_ITSELF]="Dat is helaas niet mogelijk.",
+  [SM_PUT_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_PUT_BAD_OBJECT]="Dat is helaas niet mogelijk.",
+  [SM_PUT_NOT_OPEN]="Dat is helaas niet mogelijk ($object$ is niet open!)",
+  [SM_PUT_NO_ROOM]="Dat lukt niet ($noun$ past niet in $object$).",
+  [SM_PUT_DONE]="OK ($noun$ nu $prep$ $object$).",
+  [SM_PUT_NO_OBJECT]="Bij $verb$ hoort dat voorzetsel niet.",
+  [SM_OPEN_DOOR_LOCKED]="Je dient $noun$ eerst te ontsluiten!",
+  [SM_OPEN_DOOR_ALREADY]="??? ($noun$ al open!)",
+  [SM_OPEN_ALL_NONE]="Hier valt niets te openen!",
+  [SM_OPEN_BAD_PREP]="Niet alles tegelijk graag!",
+  [SM_OPEN_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_OPEN_KEY_NOT_HERE]="Bij $verb$ hoort dat voorzetsel niet.",
+  [SM_OPEN_CANT]="Dat is niet mogelijk ($noun$ niet te openen).",
+  [SM_OPEN_ALREADY]="??? ($noun$ al open!)",
+  [SM_OPEN_LOCKED]="Je dient dat eerst te ontsluiten!",
+  [SM_OPEN_WITH_DONE]="OK ($noun$ nu open).",
+  [SM_OPEN_DONE]="OK ($noun$ nu open).",
+  [SM_CLOSE_ALL_NONE]="Er valt hier niets te sluiten!",
+  [SM_CLOSE_DOOR_ALREADY]="De deur is al afgesloten!",
+  [SM_CLOSE_DOOR_CANT]="Dat lukt niet.",
+  [SM_CLOSE_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_CLOSE_CANT]="Dat lukt niet ($noun$ niet te sluiten).",
+  [SM_CLOSE_ALREADY]="??? ($noun$ al gesloten!)",
+  [SM_CLOSE_DONE]="OK ($noun$ nu gesloten).",
+  [SM_SHOOT_NOT_CREATURE]="Vijandigheid heeft een of ander doel nodig.",
+  [SM_BARE_HANDS_HOSTILE]="$noun$ glijdt onder je handen vandaan.",
+  [SM_BARE_HANDS]="$noun$ glijdt onder je handen vandaan.",
+  [SM_ATTACK_NOT_CREATURE]="Vijandigheid heeft een of ander doel nodig.",
+  [SM_SHOOT_NO_WEAPON]="Je dient aan te geven waarmee.",
+  [SM_SHOOT_NOT_WEAPON]="Schieten met een $object$ is niet erg zinvol!",
+  [SM_SHOOT_NOT_SHOOTABLE]="Schieten met een $object$ is niet erg zinvol!",
+  [SM_SHOOT_NO_AMMO]="Het lukt niet ($object$ is leeg!)",
+  [SM_GETTING_WEAPON_FIRST]="(Je pakt eerst $object$)",
+  [SM_SHOOT_KILLS_HOSTILE]=
+    "Het is een voltreffer! $noun$ lost op in een wolk rode rook.",
+  [SM_SHOOT_FAILS_HOSTILE]=
+    "Je richt en haalt de trekker over. Dat heeft niet veel effect.",
+  [SM_SHOOT_KILLS]=
+    "Het is een voltreffer! $noun$ lost op in een wolk rode rook.",
+  [SM_SHOOT_FAILS]=
+    "Je richt en haalt de trekker over. Dat heeft niet veel effect.",
+  [SM_UNLOCK_ALL_NONE]="Hier valt niets te ontsluiten!",
+  [SM_UNLOCK_DOOR_CANT]="Dat blijkt niet mogelijk.",
+  [SM_UNLOCK_DOOR_ALREADY]="Alle deuren zijn al ontsloten!",
+  [SM_UNLOCK_NO_KEY]="Je moet aangeven waarmee.",
+  [SM_UNLOCK_DONT_HAVE_KEY]="Je bezit helemaal geen $object$.",
+  [SM_UNLOCK_CANT]="Dat blijkt niet mogelijk.",
+  [SM_UNLOCK_ALREADY]="??? (dat is al gebeurd!)",
+  [SM_UNLOCK_IS_OPEN]="??? ($noun$ al open!)",
+  [SM_UNLOCK_DONE]="OK ($noun$ nu met $object$ ontsloten).",
+  [SM_LOCK_ALL_NONE]="Er valt hier niets te sluiten!",
+  [SM_LOCK_DOOR_ALREADY]="De deur is al afgesloten!",
+  [SM_LOCK_DOOR_CANT]="Dat blijkt niet mogelijk.",
+  [SM_LOCK_BAD_PREP]="Niet alles tegelijk graag!",
+  [SM_LOCK_DONT_HAVE_KEY]="Je bezit helemaal geen $object$.",
+  [SM_LOCK_CANT]="Dat blijkt niet mogelijk.",
+  [SM_LOCK_ALREADY]="??? (dat is al gebeurd!)",
+  [SM_LOCK_IS_OPEN]="De $noun$ moet dicht zijn om te kunnen sluiten!",
+  [SM_LOCK_DONE]="OK ($noun$ nu gesloten met $object$).",
+  [SM_EAT_ALL_NONE]="Er valt hier niets te eten!",
+  [SM_EAT_CANT]="Dat is hier niet om op te eten!",
+  [SM_DRINK_ALL_NONE]="Er valt hier niets te drinken!",
+  [SM_DRINK_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_DRINK_CANT]="Dat is hier niet om op te drinken.",
+  [SM_CONSUMED]="OK.",
+  [SM_POISONOUS]="Helaas, $noun$ blijkt giftig te zijn.",
+  [SM_CARRYING]="Je bezit het volgende:",
+  [SM_EMPTY_HANDED]="Je bezit helemaal niets.",
+  [SM_WEARING]="Je draagt het volgende:",
+  [SM_READ_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_READ_CANT]="Dat is moeilijk te lezen...laat me $noun$ beschrijven.",
+  [SM_LIGHT_CANT]="Sorry, geen idee hoe $noun$ aan te steken.",
+  [SM_LIGHT_ALREADY]="??? ($noun$ al aan!)",
+  [SM_TURN_ON_ALREADY]="??? ($noun$ al aan!)",
+  [SM_LIGHT_DONE]="OK ($noun$ nu aan).",
+  [SM_TURN_ON_DONE]="OK ($noun$ nu aan).",
+  [SM_EXTINGUISH_CANT]="Sorry, geen idee hoe $noun$ te doven.",
+  [SM_EXTINGUISH_ALREADY]="??? ($noun$ niet eens aan!)",
+  [SM_TURN_OFF_ALREADY]="??? ($noun$ niet eens aan!)",
+  [SM_EXTINGUISH_DONE]="OK ($noun$ nu uit).",
+  [SM_TURN_OFF_DONE]="OK ($noun$ nu uit).",
+  [SM_QUIT_ASK]="Wil je werkelijk eindigen? (j/n)",
+  [SM_QUIT_DONE]="OK - einde spel.",
+  [SM_YOU_DIED]="Je bent het hoekje omgegaan.",
+  [SM_YOU_WON]="*** Gefeliciteerd. Je hebt het spel gewonnen. ***",
+  [SM_TIME_PASSES]="De tijd verstrijkt...",
+  [SM_YELL]="YYYYAAAAAAAUUUUUUGGGGGGGHHHHHHH YAI YAI YOW! AAAAUUUUGGGHHHH!!",
+  [SM_RESURRECT_ASK]="Wil je weer tot leven worden gebracht",
+  [SM_RESURRECT_ASK_AGAIN]="Wil je weer tot leven worden gebracht",
+  [SM_NO_LIVES_LEFT]="Je kunt niet nog een keer tot leven worden gebracht.",
+  [SM_RESURRECTED]="Het is je weer gelukt!",
+  [SM_TELL_NO_ALL]="Je kunt maar met een persoon tegelijk praten!",
+  [SM_TELL_NOT_CREATURE]=
+    "Dat is tamelijk zinloos ($noun$ zegt niets terug!)",
+  [SM_ASK_NO_ALL]="Je kunt maar met een persoon tegelijk praten!",
+  [SM_ASK_NOT_CREATURE]="Dat blijkt zinloos ($noun$ kan niet antwoorden!)",
+  [SM_TURN_CREATURE]="Dat blijkt niet mogelijk.",
+  [SM_TURN_CANT]="Dat blijkt niet mogelijk.",
+  [SM_PUSH_THING_HOSTILE]="Hij gromt en doet een uitval naar je handen.",
+  [SM_PUSH_THING]=
+    "Er verschijnt een vriendelijke glimlach wanneer je $noun$ aanraakt.",
+  [SM_PUSH_PERSON_HOSTILE]="Een gegrom klinkt.",
+  [SM_PUSH_PERSON]=
+    "Hij lijkt het niet erg te vinden dat je zachtjes tegen hem aanduwt.",
+  [SM_PUSH_CANT]="Je aanraking heeft geen effect.",
+  [SM_PULL_CREATURE]="Dat heeft geen enkel effect.",
+  [SM_PULL_CANT]="Dat heeft geen enkel effect.",
+  [SM_PLAY_CREATURE]="Daarmee spelen heeft niet veel zin!",
+  [SM_PLAY_CANT]="Je speelt er een tijdje mee. Er gebeurt niets bijzonders.",
+  [SM_CHANGE_NOT_HERE]="Ik zie hier geen $noun$.",
+  [SM_CHANGE_CREATURE]="Er gebeurt niets bijzonders.",
+  [SM_CHANGE_NO_EFFECT]="Er gebeurt niets bijzonders.",
+  [SM_SPECIAL_NO_EFFECT]="Er gebeurt helemaal niets.",
+  [SM_DOOR_AS_OBJECT]="Dat is niet mogelijk.",
+  [SM_NO_NOUN]="Je moet een voorwerp aangeven!",
+  [SM_CANT_DO_THAT]="Dat blijkt niet mogelijk.",
+  [SM_AGAIN_NOTHING]="Er valt nog niets te herhalen.",
+  [SM_OPEN_CONTENTS]="Daarin zie je het volgende:",
+  [SM_SHOOT_AIR]="Je vuurt een schot in de lucht.",
+  [SM_PUT_REFUSED]="$object$ lijkt niet erg te willen meewerken.",
+  [SM_TAKES_NO_NOUN]="Bij $verb$ hoort geen voorwerp.",
+  [SM_BAD_PREP]="Niet alles tegelijk graag!",
+  [SM_ACTOR_REFUSES]="$name$ lijkt niet erg te willen meewerken.",
+  [SM_EXAMINE_NOTHING]="Je ziet niets bijzonders.",
+  [SM_ACTOR_NOT_HERE]="Noem een of ander levend wezen.",
+  [SM_CANT_ENTER]="Je kunt hier niets betreden.",
+  [SM_CANT_EXIT]="Je bent nergens in waar je uit kunt.",
+  [SM_NO_ALL_AS_OBJECT]="Dat lukt niet met alles tegelijk.",
+  [SM_DROP_CANT]="Dat blijkt niet mogelijk.",
+  [SM_REMOVE_CANT]="Dat blijkt niet mogelijk.",
+  [SM_WEAR_CANT_MOVE]="Sorry, maar er is geen beweging in te krijgen.",
+  [SM_WEAR_CANT]="Sorry, maar dat is niet mogelijk.",
+  [SM_COUNTERATTACK]="$noun$ valt je aan en je kunt je niet verdedigen.",
+  [SM_THROW_NO_ROOM]="Er is niet genoeg ruimte; het valt er weer uit.",
+  [SM_ATTACK_WHAT]="Je moet aangeven wat je wilt aanvallen.",
+  [SM_UNLOCK_KEY_NOT_HERE]="Bij $verb$ hoort dat voorzetsel niet.",
+  [SM_LOCK_NO_KEY]="Je moet aangeven waarmee.",
+  [SM_TURN_ON_CANT]="Dat blijkt niet mogelijk.",
+  [SM_TURN_OFF_CANT]="Dat blijkt niet mogelijk.",
+  [SM_TALK_TO_WHOM]="Noem een of ander levend wezen.",
+  [SM_TALK_TO_ABSENT]="Noem een of ander levend wezen.",
+  [SM_REMOVE_NOT_WORN]="Je hebt dat niet aan.",
+  [SM_NO_OBJECT]="Je moet ook een voorzetsel en een object aangeven!",
+  [SM_THROW_CANT_MOVE]="Sorry, maar er is geen beweging in te krijgen.",
+  [SM_TAKING_OFF_FIRST]="(Je trekt het eerst uit)",
+  [SM_VIEW_CANT]="Dat blijkt niet mogelijk.",
+  [SM_NUMBER_PROMPT]="Geef een getal. ",
+  [SM_GIVES_LIGHT]=" (geeft licht)",
+  [SM_CARRIED_BY]="(Gedragen door",
+  [SM_INSIDE]=" (In",
+  [SM_NO_EXITS]="Klaarblijkelijke richtingen: GEEN",
+  [SM_EXITS]="Klaarblijkelijke richtingen:",
+  [SM_SCORE_UP]="  [Je score is zojuist gestegen]",
+  [SM_UNKNOWN_ACTOR]="Ik ken '$word$' niet.",
+  [SM_UNKNOWN_VERB]="Mij is '$word$' als werkwoordsvorm helaas onbekend.",
+  [SM_NO_MULTIPLE_NOUNS]="Niet alles tegelijk graag!",
+  [SM_NO_MULTIPLE_OBJECTS]="Niet alles tegelijk graag!",
+  [SM_UNKNOWN_NOUN]="Ik ken '$word$' als zelfstandig naamwoord helaas niet.",
+  [SM_UNKNOWN_NOUN_PRONOUN]="Ik weet niet waar '$word$' naar verwijst.",
+  [SM_UNKNOWN_OBJECT]=
+    "Ik ken '$word$' als zelfstandig naamwoord helaas niet.",
+  [SM_UNKNOWN_OBJECT_PRONOUN]="Ik weet niet waar '$word$' naar verwijst.",
+  [SM_EXTRA_INPUT]="De zin bevat teveel woorden: \"$word$...\"",
+  [SM_NOUN_UNCLEAR]="Ik zie dat hier helemaal niet.",
+  [SM_ANSWER_UNCLEAR]="Ik begrijp niet wat je bedoelt.",
 };
 
-/* The string for id in the game's runtime language.  NULL only for an id
-   with no English text (RS_END_ASK: the English question is put together
-   from the choices available, agil.c game_end). */
-const char *runtime_str(runtime_str_id id)
+/* The Dutch runtime's own text for standard message msgid, or NULL */
+static const char *dutch_sysmsg(int msgid)
 {
-  const char *s=runtime_strs[id][dutch_agt ? 1 : 0];
-  return (s!=NULL) ? s : runtime_strs[id][0];
+  /* Games choose numbers too, with the ErrMessage tokens */
+  if (msgid<=SM_NONE || msgid>SM_LAST) return NULL;
+  return dutch_msgs[msgid];
 }
+
+/* By runtime_str_id */
+static const char *const dutch_strs[RS_COUNT]={
+  [RS_AS_YOU_WISH]="Zoals je wilt...",
+  [RS_DO_YOU_MEAN]="Bedoel je",
+  [RS_COMMA_OR]=", of",
+  [RS_OR]=" of",
+  [RS_THE]=" de ",
+  [RS_YES_OR_NO]="Antwoord met ja of nee: ",
+  [RS_END_ASK]=("Wil je opnieuw beginnen (restart), een situatie "
+		"terughalen (restore) of stoppen (einde)? ")
+};
 
 /* The Dutch runtime's SCORE.  score and turns come from the caller so
    that the tools, which link this file, need no interpreter state. */
-void dutch_print_score(long score, long turns)
+static void dutch_print_score(long score, long turns)
 {
   char s[160];
   int i,rmcnt,totroom;
@@ -409,7 +408,7 @@ static void dutch_clause(char *s, int len)
   rfree(t);
 }
 
-void dutch_split_verbs(char *s)
+static void dutch_split_verbs(char *s)
 {
   int len;
 
@@ -418,3 +417,20 @@ void dutch_split_verbs(char *s)
     dutch_clause(s,len);
   }
 }
+
+
+const runtime_lang dutch_lang={
+  .verbdef=dutch_verbdef,
+  .num_extra_verbs=DUTCH_EXTRA_VERBS,
+  .extra_verb=dutch_extra_verb,
+  .old_verb_str=dutch_old_verb_str,
+  .voc=dutch_voc,
+  .directions=dutch_directions,
+  .strs=dutch_strs,
+  .yes_key='j',
+  .quit_key='e',   /* EINDE */
+  .abbreviations=0,
+  .sysmsg=dutch_sysmsg,
+  .print_score=dutch_print_score,
+  .fix_command=dutch_split_verbs
+};

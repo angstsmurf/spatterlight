@@ -31,9 +31,10 @@ INCS     = -I$(AGT) -I$(CHEAP) -I$(COMMON)
 CFLAGS  ?= -O2
 WARN     = -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wformat-nonliteral -Wno-unused-parameter
 
-ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
+ENGINE   = agtread gamedata dict verbs objattr util agxfile auxfile filename \
+           parser exec message runverb \
            metacommand savegame debugcmd agil token disassemble object interface \
-           classicsave klaus klausend dutch random globals globals_interp
+           classicsave klaus klausend language dutch random globals globals_interp
 GLKPORT  = os_glk os_glk_util os_glk_charset os_glk_status os_glk_style \
            os_glk_buffer os_glk_paragraph os_glk_hints os_glk_hyphen \
            os_glk_specials os_glk_display os_glk_delay os_glk_title os_glk_box \

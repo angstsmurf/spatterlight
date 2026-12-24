@@ -16,6 +16,7 @@
 uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
 int ERR_LEVEL;
 rbool agx_file;
+rbool dutch_agt;
 rbool have_opt;
 rbool skip_descr;
 rbool no_auxsyn;
@@ -31,6 +32,9 @@ rbool dbg_nomsg;
 rbool irun_mode;
 rbool verboseflag;
 int font_status;
+#define X(name, value, undecided) rbool name=value;
+PURE_FLAGS(X)
+#undef X
 integer FLAG_NUM, CNT_NUM, VAR_NUM;
 integer MAX_USTR;
 integer MAX_SUB;
@@ -53,6 +57,10 @@ integer start_room, treas_room, resurrect_room, max_lives;
 long max_score;
 integer start_time, delta_time;
 int ver,aver;
+title_anim_t title_anim;
+int title_tail;
+title_credit_t title_credit[MAX_TITLE_CREDITS];
+int title_credits;
 long game_sig;
 int vm_size;
 int min_ver;
@@ -103,8 +111,6 @@ long ss_size;
 word *syntbl;
 slist synptr;
 long syntbl_size;
-long descr_maxmem;
-char *mem_descr;
 long *cmd_ptr;
 long *room_name,*noun_sdesc,*noun_pos,*creat_sdesc;
 long *t_pictlist, *t_pixlist, *t_songlist, *t_fontlist;
@@ -115,8 +121,7 @@ rbool *dbgflagptr;
 long *dbgvarptr;
 short *dbgcntptr;
 uchar trans_ascii[256];
-rbool rm_acct;
-long rfree_cnt, ralloc_cnt;
+jmp_buf *agt_fatal_jmp;
 
 
 /* ------------------------------------------------------------------- */
@@ -125,13 +130,11 @@ long rfree_cnt, ralloc_cnt;
 
 void init_flags(void)
 {
-  rm_trap=1;
   DIAG=def_DIAG; interp_arg=def_interp_arg;
   debug_da1=def_debug_da1; RAW_CMD_OUT=def_RAW_CMD_OUT;
   ERR_LEVEL=def_ERR_LEVEL;
   irun_mode=0;
   fix_ascii_flag=fix_ascii;
-  descr_maxmem=DESCR_BUFFSIZE;
   bold_mode=0;
   dbg_nomsg=0; /* Print out MSG arguments to metacommands */
   debug_mode=0;
@@ -154,11 +157,9 @@ void init_converter_flags(void)
   fix_ascii_flag=0;  /* We don't want to translate the character
 			set when we're converting files */
 
-  /* Mark all of the purity settings as "undecided" */
-  PURE_ANSWER=PURE_TIME=PURE_ROOMTITLE=2;
-  PURE_AND=PURE_METAVERB=PURE_SYN=PURE_NOUN=PURE_ADJ=2;
-  PURE_DUMMY=PURE_SUBNAME=PURE_PROSUB=PURE_HOSTILE=2;
-  PURE_GETHOSTILE=PURE_DISAMBIG=PURE_ALL=2;
+#define X(name, value, undecided) if (undecided) name=2;
+  PURE_FLAGS(X)
+#undef X
   irun_mode=verboseflag=2;
 
   build_trans_ascii();

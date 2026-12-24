@@ -29,7 +29,10 @@
 /*
  * gagt_mark_kept_hyphens()
  *
- * Phase 10 -- keep the hyphens that belong to the words.
+ * Keep the hyphens that belong to the words.  gagt_measure_line() finds the
+ * lines that end in a hyphen, this decides which keep it, once the hints
+ * say which lines are joined to the next, and the display functions leave
+ * out the others.
  *
  * A line ending in a hyphen that is joined to the next line loses the
  * hyphen, so that "Impul-" and "sively" display as "Impulsively".  Games
@@ -121,6 +124,11 @@ static const char *const GAGT_HYPHEN_ADVERB_ENDS[] = {
  * case vowel before the hyphen is a first syllable, "a-" and "round".
  */
 enum { GAGT_HYPHEN_MIN_WORD = 3, GAGT_HYPHEN_MIN_ADVERB = 5 };
+
+/* Room for half a word; a longer one is joined. */
+enum { GAGT_HYPHEN_HALF_SIZE = 32 };
+
+
 static const char *const GAGT_HYPHEN_VOWELS = "aeiou";
 
 /* Does left|right match a table entry, with "*" matching any half? */
@@ -330,7 +338,7 @@ static int
 gagt_line_keeps_hyphen (const gagt_lineref_t line,
                         const gagt_lineref_t next_line)
 {
-  char left[32], right[32];
+  char left[GAGT_HYPHEN_HALF_SIZE], right[GAGT_HYPHEN_HALF_SIZE];
   gagt_hyphen_shape_t shape;
 
   shape = gagt_hyphen_shape (line, next_line, left, right, sizeof (left));

@@ -33,15 +33,15 @@
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
-#include "dutch.h"
+#include "language.h"
 
 
 /* These store the previous turn's values for use in disambiguation and
    implementing OOPS */
 /* parse_ip saves the ip after parsing, ip_back saves it before. */
-word input_back[MAXINPUT];
-words in_text_back[MAXINPUT];
-int ip_back, parse_ip;
+static word input_back[MAXINPUT];
+static words in_text_back[MAXINPUT];
+static int ip_back, parse_ip;
 
 /* The following are global only for rfree() purposes and
    in order to maintain state for disambiguation */
@@ -59,11 +59,67 @@ enum { AMBIG_FAILED=-1,  /* ambig_flag only: every choice was eliminated */
 static int ambig_flag=AMBIG_NONE;
 
 
+/* ------------------------------------------------------------------- */
+/*  Functions for manipulating parse_recs */
+/* ------------------------------------------------------------------- */
+
+/* Make artificial parse record for an object */
+parse_rec *make_parserec(int obj,parse_rec *rec)
+{
+  if (rec==NULL) rec=rmalloc(sizeof(parse_rec));
+  rec->obj=obj;
+  rec->info=D_NOUN; 
+  rec->noun=it_name(obj);
+  rec->adj=it_adj(obj);
+  rec->num=0;
+  return rec;
+}
+
+/* This is used by the parser to initialize a blank parse_rec */
+void tmpobj(parse_rec *objrec)
+{
+  objrec->info=D_NOUN;
+  objrec->num=0;
+  objrec->noun=objrec->adj=0;
+  objrec->obj=0;
+}
+
+parse_rec *copy_parserec(parse_rec *rec)
+{
+  parse_rec *newrec;
+  if (rec==NULL) return NULL;
+  newrec=rmalloc(sizeof(parse_rec));
+  memcpy(newrec,rec,sizeof(parse_rec));
+  return newrec;
+}
+
+void free_all_parserec(void)
+{
+  rfree(actor_rec);rfree(dobj_rec);rfree(iobj_rec);
+}
+
+/* Make act, dorec and iorec the command's actor and objects, each
+   global record a fresh copy that free_all_parserec() will free.  The
+   records already there are not freed. */
+void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec)
+{
+  actor=act->obj; actor_rec=copy_parserec(act);
+  dobj=dorec->obj; dobj_rec=copy_parserec(dorec);
+  if (iorec==NULL) {
+    iobj=0; iobj_rec=make_parserec(0,NULL);
+  } else {
+    iobj=iorec->obj; iobj_rec=copy_parserec(iorec);
+  }
+}
+
+
 /* Empty ALL error messages, for those verbs that have their own */
 /* The message for each verb VERB_OPEN..VERB_DRINK when ALL is empty */
-static const int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock */
-		   239,239,239,239, /* look, examine, change_locations, read */
-		   123,125}; /* eat, drink */
+static const int all_err_msg[]={
+  SM_OPEN_ALL_NONE, SM_CLOSE_ALL_NONE, SM_LOCK_ALL_NONE, SM_UNLOCK_ALL_NONE,
+  SM_NOUN_UNCLEAR, SM_NOUN_UNCLEAR,  /* look, examine */
+  SM_NOUN_UNCLEAR, SM_NOUN_UNCLEAR,  /* change_locations, read */
+  SM_EAT_ALL_NONE, SM_DRINK_ALL_NONE};
 
 
 /*-------------------------------------------------------------------*/
@@ -195,8 +251,9 @@ static void freeall(void)
 }
 
 
-/* Print out parse error message and abort the parse */
-static int parseerr(int msgid,char *s,int n)
+/* Print out parse error message and abort the parse.  Returns 0, for the
+   parse steps to return. */
+static rbool parseerr(int msgid,char *s,int n)
 {
   if (n>=0)
     gen_sysmsg(msgid,s,MSG_PARSE,in_text[n]);
@@ -205,7 +262,7 @@ static int parseerr(int msgid,char *s,int n)
   freeall();
   ep=n;
   ip=-1;
-  return -1;
+  return 0;
 }
 
 
@@ -765,10 +822,146 @@ static parse_rec *add_disambig_info(parse_rec *ilist, int ofs,
   return ilist;
 }
 
+/* We need to be able to handle both NOUN and OBJECT searches */
+/* If obj==0, then we are doing a noun search, otherwise we are doing
+  an object search */
+/* Return the disambiguation score;
+     0 if the object doesn't trigger anything
+     1000 if it runs an action token or built in verb.
+     Other values may be returned if an ErrMessage token is encountered.
+     DISAMBIG_PLAUSIBLE is the cutoff for ALL expansion.
+  */
+
+
+static int objcheck_cycle(rbool *success, parse_rec *act, int verbid, 
+		   parse_rec *dorec, word prp, parse_rec *iorec)
+{
+  meta_result result;
+
+  /* The xobj_rec don't really matter */
+  set_cmd_objects(act,dorec,iorec);
+
+  *success=1;
+  result=scan_anybody_first(verbid,dobj,prp,iobj,debug_disambig);
+  if (result==META_END_TURN || result==META_DISAMBIG_HIT) {
+    free_all_parserec();
+    return (result==META_END_TURN) ? disambig_score : DISAMBIG_SUCC;
+  }
+  clear_stack();
+  result=scan_metacommand(actor,verbid,dobj,prp,iobj,NULL,debug_disambig);
+  switch (result)
+    {
+    case META_DISAMBIG_HIT:
+      free_all_parserec();
+      return DISAMBIG_SUCC; /* We matched with something */
+    case META_NEXT:
+    case META_END_CMDS:break;  /* Nothing matched, but we still need to check
+		      built-in verbs */
+    case META_END_TURN:
+      free_all_parserec();
+      return disambig_score; /* End of turn, no match */
+    default:
+      writeln("INTERNAL ERROR: Invalid scan_metacommand return value.");      
+    }
+  *success=0;
+  free_all_parserec();
+  return 0;
+}
+
+
+
+static int check_obj(parse_rec *act, int verbid, 
+	       parse_rec *dorec, word prp, parse_rec *iorec)
+{
+  int result;
+  rbool success;
+ 
+  if (iorec==NULL) 
+    do_disambig=DISAMBIG_NOUN;
+  else  
+    do_disambig=DISAMBIG_OBJECT;
+
+  disambig_score=0;
+  if (have_meta) {
+    beforecmd=1;
+    result=objcheck_cycle(&success,act,verbid,dorec,prp,iorec);
+    if (success) return result;
+  }
+
+  /* Check built-in verbs here */
+  if (verbid<BASE_VERB)
+    switch(verbid) {
+      case VERB_THROW: /* dobj prep iobj */
+      case VERB_PUT: /* dobj prep iobj */
+	if (do_disambig==DISAMBIG_OBJECT && genvisible(iorec)) return DISAMBIG_SUCC;
+	/* ... fall through to next case ... */ 
+      case VERB_DROP:
+	if (do_disambig==DISAMBIG_NOUN && it_possess(dobj)) return DISAMBIG_SUCC;
+	break;
+	
+      case VERB_FIRE: /* SHOOT ... AT or WITH ... */
+	if (prp==ext_code[wwith]) {
+	  if (do_disambig==DISAMBIG_NOUN && tcreat(dobj) ) return DISAMBIG_SUCC;
+	  else if (do_disambig==DISAMBIG_OBJECT && it_possess(iobj) && tnoun(iobj) 
+		   && noun[iobj-first_noun].shootable )
+	    return DISAMBIG_SUCC;
+	} else {         /* prep!=wwith */
+	  if (do_disambig==DISAMBIG_OBJECT && tcreat(iobj)) return DISAMBIG_SUCC;
+	  else if (do_disambig==DISAMBIG_NOUN && it_possess(dobj) && tnoun(dobj) 
+		   && noun[dobj-first_noun].shootable) 
+	    return DISAMBIG_SUCC;
+	}
+	break;
+	
+      case VERB_ATTACK: /* ... WITH ... */
+	if (do_disambig==DISAMBIG_OBJECT && it_possess(iobj)) return DISAMBIG_SUCC;
+	if (do_disambig==DISAMBIG_NOUN && tcreat(dobj) && visible(dobj)) 
+	  return DISAMBIG_SUCC;
+	break;
+	
+      case VERB_WEAR:
+	if (do_disambig==DISAMBIG_NOUN)
+	  if (tnoun(dobj) && visible(dobj) && noun[dobj-first_noun].wearable
+	      && it_loc(dobj)!=LOC_WORN)
+	    return DISAMBIG_SUCC;
+	break;
+      case VERB_GET:
+	if (do_disambig==DISAMBIG_NOUN && tnoun(dobj) 
+	    && visible(dobj) 
+	    && noun[dobj-first_noun].location!=LOC_PLAYER
+	    && noun[dobj-first_noun].movable) 
+	  return (player_has(dobj)) ? DISAMBIG_HELD : DISAMBIG_SUCC;
+	break;
+      case VERB_REMOVE:
+	if (do_disambig==DISAMBIG_NOUN && it_loc(dobj)==LOC_WORN) return DISAMBIG_SUCC;
+	break;
+	
+      /* The following could be better, but I don't want to give
+	 away puzzles by accident */
+      case VERB_OPEN:
+      case VERB_LOCK:
+      case VERB_UNLOCK:
+	if (do_disambig==DISAMBIG_OBJECT && it_possess(iobj)) return DISAMBIG_SUCC;
+	/* ... fall through ... */
+      default: /* All other verbs just use visibility check */
+	if (do_disambig==DISAMBIG_NOUN && genvisible(dorec)) return DISAMBIG_SUCC;
+	if (do_disambig==DISAMBIG_OBJECT && genvisible(iorec)) return DISAMBIG_SUCC;
+      }
+  
+  if (have_meta && TWO_CYCLE) {
+    beforecmd=0;
+    result=objcheck_cycle(&success,act,verbid,dorec,prp,iorec);
+    if (success) return result;
+  }
+
+  return disambig_score; /* Failed to find a match */
+}
+
+
 static int max_disambig_score;
 
 static int score_disambig(parse_rec *rec, int ambig_type)
-/* This is just a wrapper for check_obj (defined in runverb.c) */
+/* This is just a wrapper for check_obj */
 /* We can assume that the earlier bits have already been disambiguated */
 /*  Parse of current command in lactor, vnum, lnoun, prep, and lobj */
 {
@@ -1010,7 +1203,7 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
       else {
 	*ilist=list=add_disambig_info(list,ofs,truenoun);
 	if ( list[ofs].info==D_END) {  /* We have eliminated all matches */
-	  gen_sysmsg(240,"In that case, I don't know what you mean.",
+	  gen_sysmsg(SM_ANSWER_UNCLEAR,"In that case, I don't know what you mean.",
 		     MSG_PARSE,"");
 	  return -2;
 	}
@@ -1356,8 +1549,8 @@ static parse_rec *parse_disambig_answer(void)
  
 
 /* parse_cmd's first step: an actor, if the command starts with one, and
-   the verb.  Returns -1 after an error message, 0 otherwise. */
-static int parse_actor_and_verb(void)
+   the verb.  Returns 0 after an error message. */
+static rbool parse_actor_and_verb(void)
 {
   rbool new_actor; /* Set if this command names its own actor, rather
 		     than inheriting one from a previous command in a
@@ -1375,7 +1568,7 @@ static int parse_actor_and_verb(void)
       if (lactor[0].info==D_END) {   /* Not a creature. */
 	/* print intelligent error message */
 	if (input[ip]==ext_code[wc]) /* ie there is a comma */
-	  return parseerr(229,"Who is this '$word$' you are addressing?",ap);
+	  return parseerr(SM_UNKNOWN_ACTOR,"Who is this '$word$' you are addressing?",ap);
 	else ip=ap; /* Otherwise, assume we shouldn't have parsed it as
 		       an actor-- it may be a verb. */
       }}
@@ -1396,7 +1589,7 @@ static int parse_actor_and_verb(void)
 	vp=ap; 
       }
     }
-  return 0;
+  return 1;
 }
 
 
@@ -1516,46 +1709,46 @@ static void rule_show_and_look(void)
 
 
 /* parse_cmd's last step: what is left that the verb cannot take.
-   Returns -1 after an error message, 0 if the command is good. */
-static int check_parsed_cmd(void)
+   Returns 0 after an error message, 1 if the command is good. */
+static rbool check_parsed_cmd(void)
 {
   /* need better error msgs */
   if ( (verbflag[vnum]&VERB_MULTI)==0 && multinoun(lnoun) ) {
     /* Multiple objects when they are not allowed */
     int msgnum;
-    if (vnum==VERB_TELL) msgnum=155; /* TALK */
-    else if (vnum==VERB_ASK) msgnum=160; /* ASK */
-    else msgnum=231;
+    if (vnum==VERB_TELL) msgnum=SM_TELL_NO_ALL; /* TALK */
+    else if (vnum==VERB_ASK) msgnum=SM_ASK_NO_ALL; /* ASK */
+    else msgnum=SM_NO_MULTIPLE_NOUNS;
     return parseerr(msgnum,
 		    "The verb '$word$' doesn't take multiple objects.",vp);
   } else if ( multinoun(lobj) )
-    return parseerr(232,"You can't use multiple indirect objects.",op);
+    return parseerr(SM_NO_MULTIPLE_OBJECTS,"You can't use multiple indirect objects.",op);
   else if (lnoun[0].info==D_END && !w_isterm(input[np]) && np!=pp)  
     /* i.e. invalid noun */
-    return parseerr(233,"I don't understand the word '$word$' as a noun.",np);
+    return parseerr(SM_UNKNOWN_NOUN,"I don't understand the word '$word$' as a noun.",np);
   else if (lnoun[0].obj==0 && lnoun[0].info==D_PRO)
-    return parseerr(234,"I don't know to what '$word$' refers.",np);
+    return parseerr(SM_UNKNOWN_NOUN_PRONOUN,"I don't know to what '$word$' refers.",np);
   else if (lobj[0].info==D_END && !w_isterm(input[op]))  
     /* i.e. invalid object */
-    return parseerr(235,"I don't understand the word '$word$' as a noun.",op);
+    return parseerr(SM_UNKNOWN_OBJECT,"I don't understand the word '$word$' as a noun.",op);
   else if (lobj[0].obj==0 && lobj[0].info==D_PRO)
-    return parseerr(236,"I don't know to what '$word$' refers.",op);
+    return parseerr(SM_UNKNOWN_OBJECT_PRONOUN,"I don't know to what '$word$' refers.",op);
   else if (!w_isterm(input[ip]))
-    return parseerr(238,"Extra input found: \"$word$...\"",ip);
+    return parseerr(SM_EXTRA_INPUT,"Extra input found: \"$word$...\"",ip);
   
-  return 0;
+  return 1;
 }
 
 
-static int parse_cmd(void)
+static rbool parse_cmd(void)
 /* Parse entered text and execute it, one statement at a time */
 /* Needs to leave ip pointing at beginning of next statement */
-/* Returns -1 after an error message, 0 otherwise. */
+/* Returns 0 after an error message. */
 {
-  if (parse_actor_and_verb()==-1) return -1;
+  if (!parse_actor_and_verb()) return 0;
   do {
     if (vnum==0)
-      return parseerr(230,"I don't understand '$word$' as a verb.",ip);
+      return parseerr(SM_UNKNOWN_VERB,"I don't understand '$word$' as a verb.",ip);
     parse_verb_args();
   } while (rule_tell_to());  /* Rescan from the verb after TELL x TO */
   rule_turn_noun_on();
@@ -1621,7 +1814,7 @@ static rbool expand_all_nouns(void)
   if (vnum>=VERB_OPEN && vnum<=VERB_DRINK)
     msgnum=all_err_msg[vnum-VERB_OPEN];
   else 
-    msgnum=239;
+    msgnum=SM_NOUN_UNCLEAR;
   parseerr(msgnum,"I don't know what you are referring to.",np);
   return 0;
 }
@@ -1634,6 +1827,13 @@ static void snapshot_undo(void)
     can_undo=1;
   }
 }
+
+/* UNDO, and leave ip where parse_loop goes on from (1) or stops (-1) */
+static void undo_line(void)
+{
+  ip=v_undo() ? 1 : -1;
+}
+
 
 rbool parse(void)
 /* Wrapper around parse_cmd to handle disambiguation, etc */
@@ -1657,7 +1857,7 @@ rbool parse(void)
   thing on an empty line. */
   if (ip==0 && input[0]==ext_code[wundo] && input[1]==-1)
     {
-      v_undo();
+      undo_line();
       return 1;
     }
 
@@ -1670,7 +1870,7 @@ rbool parse(void)
   }
 
   if (!ambig_flag) 
-    if (parse_cmd()==-1)
+    if (!parse_cmd())
       return 1;  /* error condition */
 
   parse_ip=ip; 
@@ -1686,10 +1886,10 @@ rbool parse(void)
   lactor=disambig(AMBIG_ACTOR,lactor,currnoun);
   lnoun=disambig(AMBIG_NOUN,lnoun,currnoun);
   lobj=disambig(AMBIG_OBJECT,lobj,currnoun);  
+  rfree(currnoun);
   if (ambig_flag>AMBIG_NONE) return 0;  /* We need to get disambig info */
   if (ambig_flag==AMBIG_FAILED) {ambig_flag=AMBIG_NONE;return 1;}
      /* We got rid of too much */
-  rfree(currnoun);
 
 /* Next, expand ALL if neccessary */
   if (!expand_all_nouns()) return 1;
@@ -1808,7 +2008,7 @@ char *menu_cmd(void)
     nounval=get_nouns();
     for(nm_size=0;nounval[nm_size]!=0;nm_size++);
     if (nm_size==0) {  /* agt_menu() would return entry 0 of nothing */
-      gen_sysmsg(239,"I don't know what you are referring to.",
+      gen_sysmsg(SM_NOUN_UNCLEAR,"I don't know what you are referring to.",
 		 MSG_PARSE,"");
       return menu_abandon(nounmenu,nounval,NULL);
     }
@@ -1864,7 +2064,7 @@ char *menu_cmd(void)
   writeln(echo);
 
   if (vn==VERB_UNDO) {
-    v_undo();
+    undo_line();
     return NULL;
   }
   

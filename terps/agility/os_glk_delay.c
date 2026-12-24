@@ -105,7 +105,7 @@ agt_delay (int seconds)
    * option to cancel the delay with a keypress.
    */
   delay_completed = TRUE;
-  for (delayed = 0; delayed < milliseconds; delayed += GAGT_DELAY_TIMEOUT)
+  for (delayed = 0; delayed < milliseconds; )
     {
       event_t event;
 
@@ -127,6 +127,8 @@ agt_delay (int seconds)
           else
             glk_request_char_event (gagt_main_window);
         }
+      else
+        delayed += GAGT_DELAY_TIMEOUT;
     }
 
   /* Cancel any pending character input, and timer events. */

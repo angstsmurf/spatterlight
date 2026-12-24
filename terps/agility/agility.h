@@ -19,6 +19,9 @@
 /* This is part of the source for both AGiliTy: the (Mostly) Universal */
 /*       AGT Interpreter and for the Magx adventure game compiler.    */
 
+#ifndef AGILITY_H
+#define AGILITY_H
+
 /* This indicates the AGiliTy version code for the current version. */
 /*  0=0.8.7 and the numbers are assigned sequentially from there.
     1=0.8.8
@@ -46,7 +49,7 @@
 /* Platform-specific configuration info */
 #include "config.h"
 
-/* The variables below are defined in globals.c */
+/* The variables below are defined in globals.c, unless they say otherwise */
 
 
 /* ------------------------------------------------------------------- */
@@ -85,25 +88,15 @@ typedef char *filename;  /* Datatype used for picture, sound, etc. names*/
 
 typedef enum {fNONE,
               fDA1,fDA2,fDA3,fDA4,fDA5,fDA6,fDSS,
-	      fHNT,fOPT,fTTL,
+	      fOPT,fTTL,
 	      fSAV,fSCR,fLOG,
-	      fAGX,fINS,fVOC,fCFG,
-	      fAGT,fDAT,fMSG,fCMD,fSTD,fAGT_STD} filetype;
+	      fAGX,fINS,fVOC,fCFG} filetype;
 
 
 /* ------------------------------------------------------------------- */
 /* GLOBAL FLAGS                                                        */
 /* Many of the following should be made into command line options      */
 /* ------------------------------------------------------------------- */
-
-
-
-#define SS_GRAIN 1024  /* Granularity of size request for static string
-			  array (to avoid calling rrealloc too often) */
-#define SYN_GRAIN 32 /* Granularity of requests for synonym array; this
-			   is in units of sizeof(word) */
-#define MAX_BADTOK 10  /* How many bad tokens to report before giving
-			  up */
 
 
 /* The following are defaults that can be overridden from the command line */
@@ -155,7 +148,7 @@ typedef enum {fNONE,
 #define DUMB_VERB (DVERB+MAX_SUB)  /* Number of dummy verbs and subroutines */
 #define TOTAL_VERB (BASE_VERB+DUMB_VERB)  /* Total count of verbs */
 
-/* The built-in verbs, numbered as verbdef[] (gamedata.c) lists them;
+/* The built-in verbs, numbered as verbdef[] (language.c) lists them;
    0 is ANY.  The first OLD_VERB-1 are the original interpreters' own. */
 typedef enum {
   VERB_ANY, VERB_NORTH, VERB_SOUTH, VERB_EAST, VERB_WEST, VERB_NORTHEAST,
@@ -173,6 +166,8 @@ typedef enum {
   VERB_LOGOFF, VERB_REPLAY, VERB_REPLAY_STEP, VERB_MENU, VERB_REPLAY_FAST,
   VERB_SOUND_ON, VERB_SOUND_OFF, VERB_INTRODUCTION, VERB_DIR_ADDR
 } verb_id;
+
+enum { GENDER_THING=0, GENDER_WOMAN=1, GENDER_MAN=2 };
 
 /* A room's exits: path[d] leads the way of the direction verb
    VERB_NORTH+d, north through exit, and path[DIR_SPECIAL] is SPECIAL */
@@ -214,19 +209,6 @@ typedef enum {
 #define ATTR_SEEN 24
 
 
-/* 
-   None of these are used any more, but I leave them here for reference
-   #define MAX_ROOM 300
-   #define MAX_NOUN 300
-   #define MAX_CREAT 200
-   #define MAX_CMD 1500
-   #define MAX_QUEST 100
-   #define MAX_MSG 1000
-   #define MAX_PICT 250
-   #define ABS_MAX_REC_CMD 34
-   #define MAX_OBJ (MAX_ROOM+MAX_NOUN+MAX_CREAT)
-   #define SYNCNT 15    
-*/
 
 
 /* --------------------------------------------------------------------- */
@@ -252,17 +234,6 @@ typedef struct {
   integer argnum;
   integer arg1,arg2;
 } opdef;  /* Opcode table entry */
-
-
-/* This is the data type for opcode correction entries */
-/*   These are used to translate the opcodes from the various versions */
-/*   to a uniform internal format. */
-/*   The actual translation tables built with this are in gamedata.c */
-typedef struct {
-  integer told,tnew;  /* Old and new values. */
-} cmd_fix_rec;
-
-typedef const cmd_fix_rec *fix_array;
 
 
 /* ROOMS */
@@ -348,7 +319,7 @@ typedef struct {
   rbool has_syns;
   rbool groupmemb;
   rbool hostile;
-  uchar gender;
+  uchar gender;  /* GENDER_ */
   rbool unused; /* True if this creature entry is unused */
   rbool seen;  /* True if this creature has been seen by the player */
   rbool proper; /* True if this creature's name is to be treated as a proper
@@ -430,13 +401,6 @@ typedef struct {  /*verb menu entry */
 } verbentry_rec;
 
 
-/* This is the datatype that will be used (tenatively) for hint info */
-/* This isn't implemented yet. */
-typedef struct {
-  integer dtype;  /* The hint element type */
-  integer child;  /* The hint element value */
-  char *name;     /* The hint element name */
-} hint_rec;
 
 
 /* This is the data type used to hold information about
@@ -487,8 +451,8 @@ extern uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
 extern int ERR_LEVEL;
 
 extern rbool agx_file;  /* Are we reading an AGX file? */
-extern rbool dutch_agt; /* Dutch-translated runtime (see dutch.h);
-			   defined in agtread.c, which detects it */
+extern rbool dutch_agt; /* Dutch-translated runtime (see
+			   language.h); set by set_language() */
 extern rbool have_opt;      /* Do we have an OPT file? */
 extern rbool skip_descr; /* Causes read_filerec() to skip over description
 			   pointers without actually reading them in.
@@ -524,7 +488,7 @@ extern rbool intro_first;
 extern rbool box_title;
 extern rbool mars_fix;
 extern rbool fix_ascii_flag;  /* Translate IBM characters? 
-			       Defaults to fix_ascii #define'd above */
+			       Defaults to fix_ascii in config.h */
 extern rbool dbg_nomsg;  /* Causes printing of <msg> arguments by
 			   debug disassembler to be supressed */
 
@@ -535,23 +499,110 @@ extern int font_status; /* 0=unknown; 1=force fixed font,
 			   2=allow proportional font. */
 
 
-/*   The following are AGT 'purity' flags; they turn off features of */
-/* my interpreter that are not fully consistent with the original AGT. */
-/* They are defined in auxfile.c (see also interp.h and agil.c for */
-/* interpreter-specific flags)  */
-/* Anything added here should also be correctly initialized in agt2agx */
+/*   The following are AGT 'purity' flags; they turn off features of
+   my interpreter that are not fully consistent with the original AGT
+   and so could break some games. Some of these are trivial improvements;
+   some are more radical and should be used with caution. Several are
+   only useful if a game was designed with them in mind.
+     In all cases, setting the flag to 1 more closely follows the
+   behavior of the original interpreters.
+     WARNING: Many of these haven't been tested extensively in the
+   non-default state.
+     X(name, default, undecided) for each, in no particular order.
+   undecided is 1 if init_converter_flags() leaves the flag at 2, for the
+   game's config file to settle or to go into the AGX file as it is.
+   The words that set the flags in a CFG file are in cfg_flags
+   (auxfile.c); PURE_INPUT, PURE_TONE and PURE_DOT, which only the
+   interpreter has, are in interp.h. */
+#define PURE_FLAGS(X)                                                        \
+  /* For ME questions, requires that AND-separated answers be in the same    \
+     order in the player's answer as they are in the game file. According    \
+     to the AGT documentation, AND should ignore the order, but the          \
+     original AGT interpreters (at least the one I've tested) don't          \
+     conform to this. */                                                     \
+  X(PURE_ANSWER, 0, 1)                                                       \
+  /* Set to 0 causes time to always be increased by delta_time rather        \
+     than by a random amount between 0 and delta_time. Only really of any    \
+     use to a game author who wanted to write a game explicitly for          \
+     AGiliTy. */                                                             \
+  X(PURE_TIME, 1, 1)                                                         \
+  /* Increment the turn counter for each noun in a chain of <noun> AND       \
+     <noun> AND ... If 0, the turn counter will only be incremented by       \
+     one in such a case. (need to do something about metacommands, as        \
+     well...) */                                                             \
+  X(PURE_AND, 1, 1)                                                          \
+  /* If set, ANY and AFTER commands are run even if you type in a            \
+     metaverb (SAVE, RESTORE,... that is, any verb that doesn't cause        \
+     time to pass). Verb specific metacommands are _always_ run. */          \
+  X(PURE_METAVERB, 1, 1)                                                     \
+  /* If 0, the interpreter will print out room names before room             \
+     descriptions even for pre-ME games */                                   \
+  X(PURE_ROOMTITLE, 1, 1)                                                    \
+  /* Treats synonyms as nouns when parsing: that is, they must show up       \
+     only as the last word and they have the same priority as noun           \
+     matches during disambiguation. If this is 0, then synonyms can          \
+     appear anywhere in the name the player types in but are still           \
+     disambiguated as nouns. */                                              \
+  X(PURE_SYN, 0, 1)                                                          \
+  /* _Requires_ a noun to end a word. This is only imperfectly supported:    \
+     if there are no other possible matches the parser will take the         \
+     adjective-only one anyhow.  Frankly, I can't think of any reason to     \
+     set this to 1, but it's included for completeness sake (and for any     \
+     AGT Purists out there :-) ) */                                          \
+  X(PURE_NOUN, 0, 1)                                                         \
+  /* Picks noun/syn-matches over pure adj matches when disambiguating.       \
+     This is redundant if PURE_NOUN=1 since in that case pure adjective      \
+     matches will be rejected anyhow. */                                     \
+  X(PURE_ADJ, 1, 1)                                                          \
+  /* If set, the player can run dummy verbs     in the game by typing        \
+     'dummy_verb3'; otherwise, this will produce an error message */         \
+  X(PURE_DUMMY, 0, 1)                                                        \
+  /* If set, the player can run subroutines from the parse line by typing    \
+     (e.g.) 'subroutine4' (yes, the original AGT interpreters actually       \
+     allow this). If cleared, this cheat isn't available */                  \
+  X(PURE_SUBNAME, 0, 1)                                                      \
+  /* If clear, then $you$ substitutions are done everywhere $$               \
+     substitutions are, even in messages written by the game author. If      \
+     set, these substitutions are only made in internal game messages */     \
+  X(PURE_PROSUB, 0, 1)                                                       \
+  /* =0 Will allow you to leave a room with a hostile creature if you go     \
+     back the way you came */                                                \
+  X(PURE_HOSTILE, 1, 1)                                                      \
+  /* =0 will cause the parser to expand ALL */                               \
+  X(PURE_ALL, 1, 1)                                                          \
+  /* =0 will cause intelligent disambiguation */                             \
+  X(PURE_DISAMBIG, 1, 1)                                                     \
+  /* =0 will prevent the player from picking things up in a room with a      \
+     hostile creature */                                                     \
+  X(PURE_GETHOSTILE, 1, 1)                                                   \
+  /* =0 prevents [providing light] messages from being shown */              \
+  X(PURE_OBJ_DESC, 1, 0)                                                     \
+  /* =1 means no GAME ERROR messages will be printed out */                  \
+  X(PURE_ERROR, 1, 0)                                                        \
+  /* =0 eliminates size/weight limits on how many things the player can      \
+     wear or carry. (But it's still impossible to pick things up that are    \
+     in themselves larger than the player's capacity) */                     \
+  X(PURE_SIZE, 1, 0)                                                         \
+  /* =0 prints error messages if the player uses a built in verb with an     \
+     extra object. (e.g. YELL CHAIR). Otherwise, the extra object will       \
+     just be ignored. */                                                     \
+  X(PURE_GRAMMAR, 1, 0)                                                      \
+  /* =0 causes AGiliTy to always use the default messages even if the        \
+     game file has its own standard error messages. */                       \
+  X(PURE_SYSMSG, 1, 0)                                                       \
+  /* =0 causes LOOK and other end-of-turn events to happen *before* AFTER    \
+     commands run. */                                                        \
+  X(PURE_AFTER, 1, 0)                                                        \
+  /* Don't automatically treat creatures as proper nouns */                  \
+  X(PURE_PROPER, 1, 0)                                                       \
+  /* AGT 1.83-style two-cycle metacommand execution. */                      \
+  X(TWO_CYCLE, 0, 0)                                                         \
+  /* Load even if the version is wrong. */                                   \
+  X(FORCE_VERSION, 0, 0)
 
-extern rbool PURE_ANSWER, PURE_TIME, PURE_ROOMTITLE;
-extern rbool PURE_AND, PURE_METAVERB, PURE_ERROR;
-extern rbool PURE_SYN, PURE_NOUN, PURE_ADJ, PURE_SIZE;
-extern rbool PURE_DUMMY, PURE_SUBNAME, PURE_PROSUB;
-extern rbool PURE_HOSTILE, PURE_GETHOSTILE;
-extern rbool PURE_DISAMBIG, PURE_ALL, PURE_OBJ_DESC;
-extern rbool PURE_GRAMMAR, PURE_SYSMSG, PURE_AFTER;
-extern rbool PURE_PROPER;
-
-extern rbool TWO_CYCLE, FORCE_VERSION;
-extern rbool MASTERS_OR;
+#define X(name, value, undecided) extern rbool name;
+PURE_FLAGS(X)
+#undef X
 
 /* ------------------------------------------------------------------- */
 /*  Variables containing limits and counts of objects  */
@@ -616,10 +667,11 @@ typedef struct {
 } title_credit_t;
 #define MAX_TITLE_CREDITS 8
 extern int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
-extern title_anim_t title_anim;  /* Set by read_ttl(); defined in auxfile.c */
-extern int title_tail;  /* Set by read_ttl(); defined in auxfile.c */
-extern title_credit_t title_credit[MAX_TITLE_CREDITS];  /* The same */
-extern int title_credits;
+extern title_anim_t title_anim;  /* How to show the title */
+extern int title_tail;  /* How the original runner ends the title */
+extern title_credit_t title_credit[MAX_TITLE_CREDITS];
+extern int title_credits;  /* Entries used in title_credit */
+/* read_ttl() sets these four. */
 extern long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */
@@ -708,9 +760,6 @@ extern tline *question, *answer; /* [MAX_QUEST] */
 extern char **dict;  /* dict[n] points to the nth dictionary word */
 extern long dp;  /* Dictionary pointer: number of words in dict */
 
-#define DICT_INIT 12*1024 /* Starting size of dictstr */
-#define DICT_GRAN 1024  /* Granularity of dictstr size requests 
-			   must be at least 4. */
 extern char *dictstr;  /* Pointer to memory block containing dict words */
 extern long dictstrptr, dictstrsize;
    /* dictstrptr points to the first unused byte in dictstr.
@@ -726,8 +775,6 @@ extern word *syntbl;  /* Synonym list space */
 extern slist synptr; /* Points to end of used space */
 extern long syntbl_size; /* Long so we can catch overflows */
 
-extern long descr_maxmem;
-extern char *mem_descr; /* Copy of descriptor in memory */
 
 
 /* ------------------------------------------------------------------------ */
@@ -752,23 +799,25 @@ extern uchar fixchar[256];
 /*   These are the values stored in the variable 'aver'.              */
 /* ------------------------------------------------------------------ */
 
-#define AGT10 1     /* SPA */
-#define AGT118 2    /* TAMORET, PORK II  */
-#define AGT12  3   /* SOS,... */ 
-#define AGTCOS 4   /* COSMOS and SOGGY: enhanced versions of 1.3x */
-#define AGT135 5   /* By far the most common version; includes practically
+enum {
+  AGT10=1,  /* SPA */
+  AGT118=2,  /* TAMORET, PORK II  */
+  AGT12=3,  /* SOS,... */
+  AGTCOS=4,  /* COSMOS and SOGGY: enhanced versions of 1.3x */
+  AGT135=5,  /* By far the most common version; includes practically
 		      every version of Classic AGT from 1.19 to 1.7 */
-#define AGT182 6 
-#define AGT183 7
-#define AGT15 8   /* HOTEL */
-#define AGT15F 9  /* MDTHIEF */
-#define AGT16 10  /* PORK  */
-#define AGTME10 11  /* CLIFF2, ELF20  */
-#define AGTME10A 12  /* HURRY */
-#define AGTME15 13    /* WOK */
-#define AGTME155 14 /* TJA */
-#define AGTME16 15 /* also includes v1.56 and 1.7 */
-#define AGX00 16   /* Tenative */
+  AGT182=6,
+  AGT183=7,
+  AGT15=8,  /* HOTEL */
+  AGT15F=9,  /* MDTHIEF */
+  AGT16=10,  /* PORK  */
+  AGTME10=11,  /* CLIFF2, ELF20  */
+  AGTME10A=12,  /* HURRY */
+  AGTME15=13,  /* WOK */
+  AGTME155=14,  /* TJA */
+  AGTME16=15,  /* also includes v1.56 and 1.7 */
+  AGX00=16  /* Tenative */
+};
 
 #define AGTMAST AGTME16
 #define AGTCLASS AGT16  /* Dividing line between master's ed and classic */
@@ -809,59 +858,48 @@ extern uchar fixchar[256];
 /*   opcode tables.                                                   */
 /* ------------------------------------------------------------------ */
 
-#define AGT_UNK 0     /* Unknown argument type */
+enum {
+  AGT_UNK=0,  /* Unknown argument type */
 
-/* The following can all mix and match in various ways and so are
+  /* The following can all mix and match in various ways and so are
    put together as powers of two. */
-#define AGT_NONE 1  /* 0 is allowed */
-#define AGT_SELF 2  /* 1 is allowed */
-#define AGT_WORN 4  /* 1000 is allowed */
-#define AGT_ROOM 8  /* A room # is allowed */
-#define AGT_ITEM 16 /* An item # is allowed */
-#define AGT_CREAT 32  /* A creature # is allowed */
+  AGT_NONE=1,  /* 0 is allowed */
+  AGT_SELF=2,  /* 1 is allowed */
+  AGT_WORN=4,  /* 1000 is allowed */
+  AGT_ROOM=8,  /* A room # is allowed */
+  AGT_ITEM=16,  /* An item # is allowed */
+  AGT_CREAT=32,  /* A creature # is allowed */
 
-/* AGT_VAR is special, since it is always combined with another type--
+  /* AGT_VAR is special, since it is always combined with another type--
    the type that the variable is expected to be */
-#define AGT_VAR 64
+  AGT_VAR=64,
 
-/* The rest of the values are always distinct; they never mix and so
+  /* The rest of the values are always distinct; they never mix and so
    they can be given simple consecutive indices */
-#define AGT_NUM 128
-#define AGT_FLAG 129
-#define AGT_QUEST 130   /* Question */
-#define AGT_MSG 131     /* Message */
-#define AGT_STR 132    /* String */
-#define AGT_CNT 133  /* Counter */
-#define AGT_DIR 134   /* Direction */
-#define AGT_SUB 135   /* Subroutine */
-#define AGT_PIC 136    /* Picture */
-#define AGT_PIX 137   /* Room picture */
-#define AGT_FONT 138
-#define AGT_SONG 139
-#define AGT_ROOMFLAG 140
-#define AGT_TIME 141
-#define AGT_ERR 142
-#define AGT_OBJFLAG 143  /* User defined object flags */
-#define AGT_OBJPROP 144  /* User defined object properties */
-#define AGT_ATTR    145  /* Built-in attribute */
-#define AGT_PROP    146  /* Built-in property */
+  AGT_NUM=128,
+  AGT_FLAG=129,
+  AGT_QUEST=130,  /* Question */
+  AGT_MSG=131,  /* Message */
+  AGT_STR=132,  /* String */
+  AGT_CNT=133,  /* Counter */
+  AGT_DIR=134,  /* Direction */
+  AGT_SUB=135,  /* Subroutine */
+  AGT_PIC=136,  /* Picture */
+  AGT_PIX=137,  /* Room picture */
+  AGT_FONT=138,
+  AGT_SONG=139,
+  AGT_ROOMFLAG=140,
+  AGT_TIME=141,
+  AGT_ERR=142,
+  AGT_OBJFLAG=143,  /* User defined object flags */
+  AGT_OBJPROP=144,  /* User defined object properties */
+  AGT_ATTR=145,  /* Built-in attribute */
+  AGT_PROP=146,  /* Built-in property */
 
 
-/* These next three may not occur as operand types */
-#define AGT_EXIT 147  /* Valid values for an exit: room, msg+msgbase, 0 */
-#define AGT_GENFLAG 148 /* PIX or Room Flag; used internally by compiler */
-#define AGT_GENPROP 149  /* ObjProp/Property */
-
-/* certain restrictions.  Used internally 
-			    by the compiler in the parsing
-			    of "[obj].[prop].[prop].[flag]" 
-			    constructions. */
-
-#define AGT_LVAL   150  /* Used by the compiler in certain psuedo-ops */
-
-
-#define AGT_DEFINE 256
-
+  /* These next three may not occur as operand types */
+  AGT_EXIT=147  /* Valid values for an exit: room, msg+msgbase, 0 */
+};
 
 /* ------------------------------------------------------------------ */
 /* Verb flags for verbflag[]; these should be powers of 2 */
@@ -878,32 +916,35 @@ extern uchar fixchar[256];
 /*   The DT_* constants specify internal data types                   */
 /* ------------------------------------------------------------------ */
 
-#define FT_COUNT 17 /* Number of file data types */
-
-#define FT_END 0  /* End of list of fields/variables in file */
-#define FT_INT16 1   /* DT_SHORT */
-#define FT_UINT16 2  /* DT_LONG */
-#define FT_INT32 3   /* DT_LONG */
-#define FT_UINT32 4   
-#define FT_BYTE 5   /* aka uchar; DT_UCHAR */
-#define FT_VERSION 6 /* Game version */
-#define FT_BOOL 7   /* DT_BOOL. Adjacent rbooleans are packed */
-#define FT_DESCPTR 8  /* DT_DESCPTR */
-#define FT_STR 9  /* Integer pointer into static string array */
-#define FT_SLIST 10 /* Synonym list index */
-#define FT_WORD FT_INT16 /* Index into dictionary */
-#define FT_PATHARRAY 11 /* 13 integers in an array of directions */
-#define FT_CMDPTR 12   /* Pointer into command block */
-#define FT_DICTPTR 13  /* Pointer into dictionary text */
-#define FT_TLINE 14    /* TextLine */
-#define FT_CHAR 15     /* Characters. */
-#define FT_CFG 16      /* Configuration byte; 0=false, 1=true, 
+enum {
+  FT_END=0,  /* End of list of fields/variables in file */
+  FT_INT16=1,  /* DT_SHORT */
+  FT_UINT16=2,  /* DT_LONG */
+  FT_INT32=3,  /* DT_LONG */
+  FT_UINT32=4,
+  FT_BYTE=5,  /* aka uchar; DT_UCHAR */
+  FT_VERSION=6,  /* Game version */
+  FT_BOOL=7,  /* DT_BOOL. Adjacent rbooleans are packed */
+  FT_DESCPTR=8,  /* DT_DESCPTR */
+  FT_STR=9,  /* Integer pointer into static string array */
+  FT_SLIST=10,  /* Synonym list index */
+  FT_WORD=FT_INT16,  /* Index into dictionary */
+  FT_PATHARRAY=11,  /* 13 integers in an array of directions */
+  FT_CMDPTR=12,  /* Pointer into command block */
+  FT_DICTPTR=13,  /* Pointer into dictionary text */
+  FT_TLINE=14,  /* TextLine */
+  FT_CHAR=15,  /* Characters. */
+  FT_CFG=16, /* Configuration byte; 0=false, 1=true,
 			  2=none (don't change) */
+  FT_COUNT  /* Number of file data types */
+};
 
-#define DT_DEFAULT 0  /* Default internal type for <ftype> */
-#define DT_LONG 1
-#define DT_DESCPTR 2 /* Description pointer, which are treated specially */
-#define DT_CMDPTR 3  /* Command block pointer, also treated specially */
+enum {
+  DT_DEFAULT=0,  /* Default internal type for <ftype> */
+  DT_LONG=1,
+  DT_DESCPTR=2,  /* Description pointer, which are treated specially */
+  DT_CMDPTR=3  /* Command block pointer, also treated specially */
+};
 
 /* This is the end marker for the file definitions used by the file I/O
    routines */
@@ -932,9 +973,9 @@ extern uchar fixchar[256];
 /*  game's dictionary 						       */
 /* ------------------------------------------------------------------- */
 
-void init_dict(void); /* 1=set of verblist, 0=don't */
+void init_dict(void);
 void build_verblist(void);  /* Creates verblist */
-void reinit_dict(void);
+void reinit_dict(rbool have_dict);
 void free_dict(void);
 word search_dict(const char*);
 rbool classic_get_comb(int combptr);
@@ -951,7 +992,8 @@ void addsyn(word);
 /* Commands to manipulate object flags */
 /* The kind of object, as the ObjFlag and ObjProp tables index it */
 enum { OBJ_KIND_ROOM=0, OBJ_KIND_NOUN=1, OBJ_KIND_CREATURE=2 };
-long objextsize(char op);
+enum { OBJATTR_FLAG=0, OBJATTR_PROP=1 };  /* objflag[] or objprop[] */
+long objextsize(rbool prop);
 enum { OBJPROP_SET=1, OBJPROP_GET=2 };  /* op_objprop's op */
 long op_objprop(int op, int obj, int propid, long val);
 /* op_objflag's op: two bits <ab>, giving <flagbit>=(<flagbit>&<a>)^<b> */
@@ -986,17 +1028,17 @@ void fatal(const char*);
 void fatalf(const char *fmt, ...) AGT_PRINTF(1, 2);
 
 #include <setjmp.h>
-/* When non-NULL, fatal() longjmps here instead of calling exit(); see
-   util.c and agtifid.c.  Lets the reader run safely in-process. */
+/* If non-NULL, fatal() recovers via longjmp() instead of exit().  This lets
+   the AGT reader be used in-process (e.g. by Spatterlight's importer, to
+   compute a game's IFID directly from its .D$$/.DA1 files) without a malformed
+   game taking down the host process.  The interactive interpreter never sets
+   this, so its behaviour is unchanged.  See agtifid.c. */
 extern jmp_buf *agt_fatal_jmp;
-
-long new_str(char *buff,int max_leng,rbool pasc);
 
 descr_line *read_descr(long start,long size);
 void free_descr(descr_line *p);
 
 extern const char trans_ibm[];
-extern const char nonestr[];
 
 /* Tables of opcodes */  
 extern const opdef cond_def[], act_def[], end_def[], illegal_def;
@@ -1006,7 +1048,6 @@ extern const prop_struct proplist[NUM_PROP];
 extern const prop_struct attrlist[NUM_ATTR];
 
 extern words *verblist; /* List of prexisting words, intialized by init_dict */
-extern const fix_array FIX_LIST[];
 extern const char *exitname[NUM_DIRS+1];
 extern const char *verstr[], *averstr[];
 extern const char *version_str,*portstr;
@@ -1088,7 +1129,17 @@ extern short  *dbgcntptr;
 
 void dbgprintf(const char *fmt,...) AGT_PRINTF(1, 2);
 void debugout(const char *s);
-int argout(int dtype, int dval, int optype);
+int argout(int dtype, int dval, int argkind);  /* argkind: ARG_ */
+
+/* How an instruction gives one of its arguments.  OP_TYPE() holds this for
+   both, the first argument's in bits 2 and 3 and the second's in 0 and 1. */
+enum { ARG_DIRECT=0,    /* The operand is the value */
+       ARG_VARIABLE=1,  /* The operand is a variable; -1 pops the stack */
+       ARG_NOUN=2,      /* The player's noun; no operand */
+       ARG_OBJECT=3 };  /* The player's object; no operand */
+#define ARG_IMPLIED 2   /* The bit that says there is no operand */
+#define OPTYPE_ARG1(optype) ((optype)/4)
+#define OPTYPE_ARG2(optype) ((optype)%4)
 const opdef *disasm_op_start(int ipc, integer opc);
 void cmd_head_out(int i, rbool annotate);
 
@@ -1132,14 +1183,12 @@ void rprintf(const char *fmt, ...) AGT_PRINTF(1, 2); /* General output routine, 
 				       one in the middle of the string */
 
 
-/* Memory management variables and routines */
+/* Memory management routines.  rfree() clears the pointer it is given,
+   which must be a variable. */
 
-extern rbool rm_trap; /* Trap memory allocation failures? */
-extern rbool rm_acct; /* Turn on rmem accounting, to locate memory leaks */
-extern long rfree_cnt, ralloc_cnt; /* # of allocs/frees since acct turned on */
 void *rmalloc(long size);
 void r_free(void *p);
-#define rfree(p) (r_free(p),p=NULL) /* Traps errors & catch memory leaks */
+#define rfree(p) (r_free(p),p=NULL)
 void *rrealloc(void *p,long size);
 void *rmalloc_try(long size);  /* NULL when out of memory */
 void *rrealloc_try(void *p,long size);
@@ -1150,8 +1199,8 @@ char *rstrdup(const char *s);
 
 char *concdup(const char *s1,const char *s2); /* Concacate and duplicate */
 char *rstrncpy(char *dest,const char *src,int max);
-unsigned long fnv1a(const void *data, size_t len); /* 32-bit FNV-1a hash */ 
   /* Copy at most max-1 characters */
+unsigned long fnv1a(const void *data, size_t len); /* 32-bit FNV-1a hash */
 rbool match_str(const char **pstr,const char *match);
 
 
@@ -1169,31 +1218,39 @@ genfile openfile(fc_type fc,filetype ext,const char *err,rbool ferr);
 char *readln(genfile f, char *buff, int n); 
   /* Read a line from a 'text' file */
 
-/* (None of the following routines are at all reentrant) */
-long buffopen(fc_type fc, filetype ext,
-	      long minbuffsize,char *rectype,long recnum,long *filesize);
-       /* Open file for our buffered routines and make it our current file;
-	  returns the record size, and the file size in *filesize unless
-	  filesize is NULL. Prints out error message on failure 
-	  rectype="noun","room",etc.; recnum=expected # of objects in file */
-uchar *buffread(long index);
-    /* seek to index*recsize, read buff_rsize bytes, return pointer to a 
-       buffer with them. */
-void buffclose(void); /* Close the current file */
+/* A block of records in memory */
+typedef struct {
+  uchar *data;
+  long recsize;   /* The size of a record in the file */
+  long used;      /* How much of that the reader knows: the rest of a
+		     longer record is never looked at */
+  long stride;    /* From one record to the next in data */
+} rec_block;
 
-void bw_open(fc_type fc,filetype ext); /* Open buffered file for writing */
-void bw_close(void); /* Close buffered file */
+/* Read a whole file of recnum records, of which the reader wants the first
+   want bytes; stops the program if it can't.  rectype="noun","room",etc. */
+void load_records(rec_block *b, fc_type fc, filetype ext, long want,
+		  const char *rectype, long recnum);
+uchar *block_record(const rec_block *b, long index);
+void free_records(rec_block *b);
+
+/* The AGX file; only one can be open. */
+long recfile_open(fc_type fc, filetype ext); /* For reading; returns its
+						size, or 0 if it can't be */
+void recfile_close(void);
+void recfile_create(fc_type fc, filetype ext); /* For writing */
+void recfile_finish(void);
 
 /* "Universal" file routines */
 extern const size_t ft_leng[FT_COUNT];  /* File lengths of the data types */
-long compute_recsize(file_info *recinfo);
+long compute_recsize(const file_info *recinfo);
 void *read_recblock(void *base,int ftype,long numrec, long offset,
 		    long blocksize);
-     /* Only works for FT_BYTE, FT_SLIST, FT_WORD, FT_DICTTEXT, FT_INT16 */
+     /* Only works for FT_BYTE, FT_SLIST, FT_WORD, FT_DICTPTR, FT_INT16 */
 void *read_recarray(void *base, long eltsize, long numelts,
-		   file_info *field_info, char *rectype,
+		   file_info *field_info, const char *rectype,
 		   long file_offset,long file_blocksize);
-void read_globalrec(file_info *global_info, char *rectype,
+void read_globalrec(file_info *global_info, const char *rectype,
 		    long file_offset, long file_blocksize);
 
 long write_recarray(void *base, long eltsize, long numelts, 
@@ -1205,7 +1262,6 @@ void set_internal_buffer(void *p);
 /* Causes all of the above routines to write to the block of memory pointed 
    at by p instead of to a file */
 
-#define runwatch(cmd) cmd
 
 
 /* ------------------------------------------------------------------- */
@@ -1222,20 +1278,16 @@ fc_type init_file_context(const char *game_name, filetype ft);
 /* ft indicates the file type class. At the moment, it can be
    fAGX, fSAV, fSCR, fLOG
       */
-fc_type convert_file_context(fc_type fc,filetype ft, const char *name);
 void release_file_context(fc_type *pfc);
 
 
 char *formal_name(fc_type fc, filetype ft); /* Used for messages */
-genfile badfile(filetype ft);   /* Bad file of type ft */
 rbool fileexist(fc_type fc, filetype ft);
 
 genfile readopen(fc_type fc, filetype ft, char **errstr);
-genfile writeopen(fc_type fc, filetype ft, 
-		  file_id_type *pfileid, char **errstr);
-rbool filevalid(genfile f, filetype ft);
+genfile writeopen(fc_type fc, filetype ft, char **errstr);
 void readclose(genfile f);
-void writeclose(genfile f, file_id_type fileid);
+void writeclose(genfile f);
 
 void binseek(genfile f, long offset);
 rbool binread(genfile f, void *buff, long recsize, long recnum, char **errstr);
@@ -1250,6 +1302,4 @@ const char *game_folder(fc_type fc); /* Folder with separator; kept until the ne
 char *read_whole_file(FILE *f, long max, long *len); /* rmalloc'd or NULL */
 char *game_folder_read(fc_type fc, const char *file, long *len);
 
-
-
-
+#endif /* AGILITY_H */

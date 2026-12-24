@@ -165,15 +165,6 @@ gagt_status_update_extended (void)
     }
 }
 
-static glsi32 strcmp_uni(const glui32 *s1, const glui32 *s2)
-{
-  /* Compares the terminators too, so "ABC" and "ABCD" differ. */
-  for (; *s1 == *s2; s1++, s2++)
-    if (*s1 == 0)
-      return 0;
-  return *s1 > *s2 ? 1 : -1;
-}
-
 
 /*
  * gagt_status_update()
@@ -227,7 +218,7 @@ gagt_status_update (void)
            * We don't (yet) have a status line.  Perhaps we're at the
            * very start of a game.  Print a standard message.
            */
-          glk_put_string ("Glk AGiliTy version 1.1.2");
+          glk_put_string ("Glk AGiliTy version " GAGT_AGILITY_VERSION);
         }
 
       glk_set_window (gagt_main_window);
@@ -258,7 +249,7 @@ gagt_status_print (void)
    */
   if (!gagt_status_buffer
       || (gagt_status_buffer_printed
-          && strcmp_uni (gagt_status_buffer, gagt_status_buffer_printed) == 0))
+          && gagt_strcmp_uni (gagt_status_buffer, gagt_status_buffer_printed) == 0))
     return;
 
   /* Set fixed width font to try to preserve status line formatting. */

@@ -297,6 +297,74 @@ gagt_line_is_wait_prompt (const gagt_lineref_t line)
 
 
 /*
+ * gagt_new_paragraph()
+ *
+ * Make an empty paragraph that starts at first_line, and add it to the list
+ * after prior, or as its first if that is NULL.
+ */
+static gagt_paragraphref_t
+gagt_new_paragraph (gagt_lineref_t first_line, gagt_paragraphref_t prior)
+{
+  gagt_paragraphref_t paragraph;
+
+  paragraph = gagt_malloc (sizeof (*paragraph));
+  paragraph->magic = GAGT_PARAGRAPH_MAGIC;
+  paragraph->first_line = first_line;
+  paragraph->special = NULL;
+  paragraph->line_count = 0;
+  paragraph->runs_on = FALSE;
+  paragraph->id = 0;
+
+  paragraph->prior = prior;
+  paragraph->next = prior ? prior->next : gagt_paragraphs_head;
+  if (paragraph->next)
+    paragraph->next->prior = paragraph;
+  else
+    gagt_paragraphs_tail = paragraph;
+  if (prior)
+    prior->next = paragraph;
+  else
+    gagt_paragraphs_head = paragraph;
+
+  return paragraph;
+}
+
+
+/*
+ * gagt_cut_paragraph()
+ *
+ * Return where the paragraph from start to end really ends.  A prompt from
+ * wait_return() is a paragraph of its own, and so is an object list, apart
+ * from the text above and below it.  Sets runs_on if the paragraph ends at
+ * the edge of a list, with no blank line after it.
+ */
+static gagt_lineref_t
+gagt_cut_paragraph (gagt_lineref_t start, gagt_lineref_t end, int *runs_on)
+{
+  gagt_lineref_t line, next_line;
+
+  *runs_on = FALSE;
+  if (gagt_line_is_wait_prompt (start))
+    return start;
+
+  for (line = start; line != end; line = next_line)
+    {
+      next_line = gagt_get_next_page_line (line);
+      if (gagt_line_is_wait_prompt (next_line))
+        return line;
+
+      if (next_line->in_list != line->in_list)
+        {
+          *runs_on = TRUE;
+          return line;
+        }
+    }
+
+  return end;
+}
+
+
+/*
  * gagt_paragraph_page()
  *
  * This function breaks the page buffer into what appear to be paragraphs,
@@ -316,68 +384,21 @@ gagt_paragraph_page (void)
       gagt_paragraphref_t paragraph;
       gagt_lineref_t end, line;
 
-      /* Create a new paragraph entry. */
-      paragraph = gagt_malloc (sizeof (*paragraph));
-      paragraph->magic = GAGT_PARAGRAPH_MAGIC;
-      paragraph->first_line = start;
-      paragraph->special = NULL;
-      paragraph->line_count = 1;
-      paragraph->runs_on = FALSE;
-      paragraph->id = gagt_paragraphs_tail ? gagt_paragraphs_tail->id + 1 : 0;
+      paragraph = gagt_new_paragraph (start, gagt_paragraphs_tail);
+      if (paragraph->prior)
+        paragraph->id = paragraph->prior->id + 1;
 
-      /* Add to the list, creating a new list if necessary. */
-      paragraph->next = NULL;
-      paragraph->prior = gagt_paragraphs_tail;
-      if (gagt_paragraphs_head && gagt_paragraphs_tail)
-        gagt_paragraphs_tail->next = paragraph;
-      else
-        gagt_paragraphs_head = paragraph;
-      gagt_paragraphs_tail = paragraph;
+      end = gagt_cut_paragraph (start, gagt_find_paragraph_end (start),
+                                &paragraph->runs_on);
 
-      /* From the start, identify the paragraph end. */
-      end = gagt_find_paragraph_end (start);
-
-      /* wait_return()'s prompt is a paragraph of its own. */
-      if (gagt_line_is_wait_prompt (start))
-        end = start;
-      else
-        {
-          for (line = start; line != end; line = gagt_get_next_page_line (line))
-            {
-              gagt_lineref_t next_line;
-
-              next_line = gagt_get_next_page_line (line);
-              if (gagt_line_is_wait_prompt (next_line))
-                {
-                  end = line;
-                  break;
-                }
-
-              /*
-               * An object list is a paragraph of its own, apart from the
-               * text above and below it.
-               */
-              if (next_line->in_list != line->in_list)
-                {
-                  end = line;
-                  paragraph->runs_on = TRUE;
-                  break;
-                }
-            }
-        }
-
-      /*
-       * Set paragraph in each line identified as part of this paragraph,
-       * and increment the paragraph's line count.
-       */
-      for (line = start;
-           line != end; line = gagt_get_next_page_line (line))
+      /* Set the paragraph in each of its lines, and count them. */
+      for (line = start; ; line = gagt_get_next_page_line (line))
         {
           line->paragraph = paragraph;
           paragraph->line_count++;
+          if (line == end)
+            break;
         }
-      if (end)
-        end->paragraph = paragraph;
 
       /*
        * If there's another line, look for the next paragraph there,
@@ -409,23 +430,11 @@ gagt_split_paragraph (gagt_lineref_t first_line)
   assert (paragraph && paragraph->magic == GAGT_PARAGRAPH_MAGIC);
   assert (paragraph->first_line != first_line);
 
-  split = gagt_malloc (sizeof (*split));
-  split->magic = GAGT_PARAGRAPH_MAGIC;
-  split->first_line = first_line;
-  split->special = NULL;
-  split->line_count = 0;
-  split->runs_on = paragraph->runs_on;
+  /* The debug display shows the two halves under one number. */
+  split = gagt_new_paragraph (first_line, paragraph);
   split->id = paragraph->id;
+  split->runs_on = paragraph->runs_on;
   paragraph->runs_on = TRUE;
-
-  /* Add to the list after the paragraph it is split from. */
-  split->next = paragraph->next;
-  split->prior = paragraph;
-  if (paragraph->next)
-    paragraph->next->prior = split;
-  else
-    gagt_paragraphs_tail = split;
-  paragraph->next = split;
 
   for (line = first_line;
        line && line->paragraph == paragraph;

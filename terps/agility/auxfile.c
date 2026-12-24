@@ -11,125 +11,6 @@
 #include <ctype.h>
 #include "agility.h"
 
-title_anim_t title_anim;  /* How to show the title; set by read_ttl() */
-int title_tail;
-title_credit_t title_credit[MAX_TITLE_CREDITS];
-int title_credits;  /* How the original runner ends the title; see read_ttl() */
-
-
-/* ------------------------------------------------------------------- */
-/* Purity flag initialization                                          */
-/*    Logically, these belong in gamedata.c, but I wanted to keep them */
-/*    near the CFG reading routines.                                   */
-/* ------------------------------------------------------------------- */
-/*   The following are AGT 'purity' flags; they turn off features of */
-/* my interpreter that are not fully consistent with the original AGT */
-/* and so could break some games. Some of these are trivial improvements; */
-/* some are more radical and should be used with caution. Several are */
-/* only useful if a game was designed with them in mind. */
-/*   In all cases, setting the flag to 1 more closely follows the */
-/* behavior of the original interpreters */
-/* WARNING: Many of these haven't been tested extenstivly in the non-default 
-   state. */ 
-
-
-rbool PURE_ANSWER=0; /* For ME questions, requires that AND-separated
-			  answers be in the same order in the player's
-			 answer as they are in the game file. According
-			 to the AGT documentation, AND should ignore 
-			 the order, but the original AGT interpreters
-			 (at least the one I've tested) don't conform 
-			 to this. */
-
-rbool PURE_TIME=1; /* Set to 0 causes time to always be increased 
-			    by delta_time rather than by a random amount
-			between 0 and delta_time. Only really of any use
-			to a game author who wanted to write a game
-			explicitly for AGiliTy. */
-
-rbool PURE_AND=1; /* increment the turn counter for each noun in a
- 	            chain of <noun> AND <noun> AND ... If 0, the turn
-		     counter will only be incremented by one in such a case. 
-		     (need to do something about metacommands, as well...) */
-
-rbool PURE_METAVERB=1; /* If set, ANY and AFTER commands are run even
-			   if you type in a metaverb (SAVE, RESTORE,...
-			   that is, any verb that doesn't cause time to
-			   pass). Verb specific metacommands are _always_ 
-			   run. */
-
-rbool PURE_ROOMTITLE=1;  /* If 0, the interpreter will print out room
-			   names before room descriptions even for 
-			   pre-ME games */			 
-
-rbool PURE_SYN=0; /* Treats synonyms as nouns when parsing: that is, they
-		       must show up only as the last word and they have the
-		       same priority as noun matches during disambiguation.
-		      If this is 0, then synonyms can appear anywhere in 
-		       the name the player types in but are still
-		       disambiguated as nouns. */
-
-rbool PURE_NOUN=0; /* _Requires_ a noun to end a word. This is only
-			 imperfectly supported: if there are no other 
-			 possible matches the parser will take the adjective-
-			 only one anyhow. Frankly, I can't think of any reason
-			 to set this to 1, but it's included for completeness
-			 sake (and for any AGT Purists out there :-) ) */
-
-rbool PURE_ADJ=1; /* Picks noun/syn-matches over pure adj matches
-		       when disambiguating. This is redundant if PURE_NOUN=1
-		       since in that case pure adjective matches will
-		       be rejected anyhow. */
-
-rbool PURE_DUMMY=0;  /* If set, the player can running dummy verbs
-			 in the game by typing 'dummy_verb3'; otherwise,
-			 this will produce an error message */
-
-rbool PURE_SUBNAME=0; /* If set, the player can run subroutines from
-			  the parse line by typing (e.g.) 'subroutine4' 
-			  (yes, the original AGT interpreters actually
-			  allow this). If cleared, this cheat isn't
-			  available */
-rbool PURE_PROSUB=0;  /* If clear, then $you$ substitutions are done
-			everywhere $$ substitutions are, even in 
-			messages written by the game author.
-			If set, these substitutions are only made
-			in internal game messages */
-
-rbool PURE_HOSTILE=1;  /* =0 Will allow you to leave a room with a hostile
-			   creature if you go back the way you came */
-rbool PURE_ALL=1;        /* =0 will cause the parser to expand ALL */
-rbool PURE_DISAMBIG=1;   /* =0 will cause intelligent disambiguation */
-rbool PURE_GETHOSTILE=1;  /* =0 will prevent the player from picking things
-			    up in a room with a hostile creature */
-
-rbool PURE_OBJ_DESC=1;    /* =0 prevents [providing light] messages
-			  from being shown */
-
-rbool PURE_ERROR=1;    /* =1 means no GAME ERROR messages will be printed
-			 out */
-
-rbool PURE_SIZE=1;  /* =0 eliminates size/weight limits on how many
-		      things the player can wear or carry. (But it's
-		      still impossible to pick things up that are 
-		      in themselves larger than the player's capacity) */
-
-rbool PURE_GRAMMAR=1; /* =0 prints error messages if the player uses a 
-			built in verb with an extra object.
-			(e.g. YELL CHAIR). Otherwise, the extra object
-			will just be ignored. */
-
-rbool PURE_SYSMSG=1; /* =0 causes AGiliTy to always use the default
-		       messages even if the game file has its own
-		       standard error messages. */
-
-rbool PURE_AFTER=1; /* =0 causes LOOK and other end-of-turn events
-		       to happen *before* AFTER commands run.  */
-
-rbool PURE_PROPER=1; /* Don't automatically treat creatures as proper nouns */
-
-rbool TWO_CYCLE=0;  /* AGT 1.83-style two-cycle metacommand execution. */
-rbool FORCE_VERSION=0;  /* Load even if the version is wrong. */
 
 
 /*-------------------------------------------------------------------------*/
@@ -264,7 +145,7 @@ void read_config(genfile cfgfile, rbool lastpass)
     if (aver>=AGT15) PURE_DISAMBIG=0;
   }
 
-  if (!filevalid(cfgfile,fCFG)) return;
+  if (cfgfile==NULL) return;
 
   while(readln(cfgfile,buff,99)) {
     if (buff[0]=='#') continue; /* Comments */
@@ -317,9 +198,11 @@ void read_opt(fc_type fc)
 
   have_opt=0;
   optfile=openfile(fc,fOPT,NULL,0); 
-  if (filevalid(optfile,fOPT)) {
-    if (!binread(optfile,opt_data,OPT_SIZE,1,&errstr)) 
+  if (optfile!=NULL) {
+    if (!binread(optfile,opt_data,OPT_SIZE,1,&errstr)) {
+      rfree(errstr);
       fatal("Invalid OPT file.");
+    }
     have_opt=1;
     readclose(optfile);
   }
@@ -468,7 +351,7 @@ descr_line *read_ttl(fc_type fc)
   title_anim=TITLE_STILL;
   title_tail=0;
   title_credits=0;
-  if (!filevalid(ttlfile,fTTL)) return NULL;
+  if (ttlfile==NULL) return NULL;
   build_fixchar();
 
   buff=rmalloc(sizeof(descr_line));
@@ -604,7 +487,7 @@ void read_voc(fc_type fc)
 
   init_verbrec();
   vocfile=openfile(fc,fVOC,NULL,0); 
-  if (filevalid(vocfile,fVOC)) {  /* Vocabulary file exists */  
+  if (vocfile!=NULL) {  /* Vocabulary file exists */  
     while(readln(vocfile,linbuf,79))
       add_verbrec(linbuf,0);
     readclose(vocfile);
@@ -621,7 +504,7 @@ void read_voc(fc_type fc)
 /*-------------------------------------------------------------------------*/
 
 
-static genfile insfile=BAD_TEXTFILE;
+static genfile insfile=NULL;
 static char *ins_buff;
 
 static descr_line *ins_descr=NULL;
@@ -636,7 +519,7 @@ rbool open_ins_file(fc_type fc, rbool report_error)
 
   if (ins_descr!=NULL) return 1;
 
-  if (filevalid(insfile,fINS)) {
+  if (insfile!=NULL) {
     textrewind(insfile);
     return 1;
   }
@@ -654,7 +537,7 @@ rbool open_ins_file(fc_type fc, rbool report_error)
    		     ? "Sorry, Instructions aren't available for this game" 
 		     : NULL,
 		   0);
-  return(filevalid(insfile,fINS));
+  return(insfile!=NULL);
 }
 
 char *read_ins_line(void)
@@ -675,10 +558,10 @@ void close_ins_file(void)
   if (ins_descr) {
     free_descr(ins_descr);
     ins_descr=NULL;
-  } else if (filevalid(insfile,fINS)) {
+  } else if (insfile!=NULL) {
     rfree(ins_buff);
     readclose(insfile);
-    insfile=BAD_TEXTFILE;
+    insfile=NULL;
   }
 }
 
@@ -695,7 +578,7 @@ descr_line *read_ins(fc_type fc)
   if (open_ins_file(fc,0)) {   /* Instruction file exists */   
     while ( NULL!=(buff=read_ins_line()) ) {
       /* Enlarge txt; we use (i+2) here to leave space for the trailing \0 */
-      txt=rrealloc(txt,sizeof(descr_ptr)*(i+2)); 
+      txt=rrealloc(txt,sizeof(descr_line)*(i+2)); 
       txt[i++]=rstrdup(buff);
     }
     if (txt!=NULL)

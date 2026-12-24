@@ -166,7 +166,7 @@ static void descr_out(fc_type fc)
 
 
 
-rbool end_cmd_options;
+static rbool end_cmd_options;
 
 static void helpmsg(void)
 {
@@ -177,7 +177,7 @@ static void helpmsg(void)
   printf("-o <filename>  Specify output file root.\n");
 }
 
-char *outname; /* Name of output file */
+static char *outname; /* Name of output file */
 
 static int parse_options(char *opt,char *next)
 {

@@ -1,7 +1,7 @@
 /* random.c -- the game's random numbers.
 
    This file is not part of AGiliTy as Robert Masenten released it: there,
-   get_random() asked the port (agt_rand).  Here every random number the
+   get_random() asked the port.  Here every random number the
    game draws comes from the shared erkyrath_random()
    (terps/common_utils/randomness.c), the generator the Scott, TaylorMade,
    Plus and Comprehend ports use. */

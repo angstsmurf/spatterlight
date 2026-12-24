@@ -128,7 +128,6 @@ agt_textcolor (int color)
 
     default:
       gagt_fatal ("GLK: Unknown color encountered");
-      gagt_exit ();
     }
 
   gagt_debug ("agt_textcolor", "color=% d -> %d%s%s%s",
@@ -359,11 +358,8 @@ gagt_fixed_width_style (glui32 user, int (*has_look) (glui32), glui32 standard)
  * is suitable (or more accurately, the best we can come up with) for render-
  * ing this set of attributes.
  *
- * For now, we ignore color totally, and just concentrate on the other attr-
- * ibutes.  This is because few, if any, games use color (no Photopia here),
- * few Glk libraries, at least on Linux, allow fine grained control over text
- * color, and even if you can get it, the scarcity of user-defined styles in
- * Glk makes it too painful to contemplate.
+ * Colours have no part in it: they are named apart from the style, by
+ * gagt_colour_text() below, and only in colour mode.
  */
 glui32
 gagt_select_style (gagt_attrset_t * attribute_set)
@@ -459,7 +455,7 @@ int gagt_colours_enabled = FALSE;
 static const struct {
   const char *name;
   glui32 rgb;
-} GAGT_PC_COLOURS[] = {
+} GAGT_PC_COLOURS[GAGT_PC_COLOUR_COUNT] = {
   {"BLACK", 0x000000}, {"BLUE", 0x0000AA}, {"GREEN", 0x00AA00},
   {"CYAN", 0x00AAAA}, {"RED", 0xAA0000}, {"MAGENTA", 0xAA00AA},
   {"BROWN", 0xAA5500}, {"LIGHTGRAY", 0xAAAAAA}, {"DARKGRAY", 0x555555},
@@ -467,25 +463,25 @@ static const struct {
   {"LIGHTCYAN", 0x55FFFF}, {"LIGHTRED", 0xFF5555},
   {"LIGHTMAGENTA", 0xFF55FF}, {"YELLOW", 0xFFFF55}, {"WHITE", 0xFFFFFF}
 };
-enum { GAGT_PC_COLOUR_COUNT = sizeof (GAGT_PC_COLOURS)
-                              / sizeof (GAGT_PC_COLOURS[0]) };
 
-/* The scheme's parts, in the order of the COLORS line. */
-enum { GAGT_SCHEME_NORMAL, GAGT_SCHEME_HIGHLIGHT, GAGT_SCHEME_BACK,
-       GAGT_SCHEME_STATUS_FG, GAGT_SCHEME_STATUS_BG, GAGT_SCHEME_PARTS };
+#define GAGT_SCHEME_DEFAULT { GAGT_PC_CYAN, GAGT_PC_YELLOW, GAGT_PC_BLACK, \
+                              GAGT_PC_RED, GAGT_PC_LIGHTGRAY }
+static const int GAGT_SCHEME_MONO[GAGT_SCHEME_PARTS] = {
+  GAGT_PC_LIGHTGRAY, GAGT_PC_WHITE, GAGT_PC_BLACK,
+  GAGT_PC_BLACK, GAGT_PC_LIGHTGRAY
+};
 
-static const int GAGT_SCHEME_DEFAULT[GAGT_SCHEME_PARTS] = { 3, 14, 0, 4, 7 };
-static const int GAGT_SCHEME_MONO[GAGT_SCHEME_PARTS] = { 7, 15, 0, 0, 7 };
-static int gagt_scheme[GAGT_SCHEME_PARTS] = { 3, 14, 0, 4, 7 };
+/* The game's scheme.  The windows are cleared to it before the title file
+ * is read, so it starts as the default. */
+static int gagt_scheme[GAGT_SCHEME_PARTS] = GAGT_SCHEME_DEFAULT;
 
 /*
  * gagt_pc_colour_named()
- * gagt_pc_colour_rgb()
  *
  * The PC colour a word of a COLORS line names, length characters long, or
- * -1; and a PC colour's RGB.
+ * -1.
  */
-int
+static int
 gagt_pc_colour_named (const char *word, int length)
 {
   int i;
@@ -497,26 +493,20 @@ gagt_pc_colour_named (const char *word, int length)
   return -1;
 }
 
-glui32
-gagt_pc_colour_rgb (int colour)
-{
-  return GAGT_PC_COLOURS[colour & 0x0f].rgb;
-}
-
 /*
- * agt_screen_colors()
+ * gagt_scheme_parse()
  *
- * Take the scheme from the title file's COLORS line, or the default if
- * there is none.  Like the runners, stop at the first word that isn't a
- * colour, keeping the colours named so far.
+ * Read the title file's COLORS line, which may be NULL, into scheme[], a
+ * PC colour for each part.  Like the runners, stop at the first word that
+ * isn't a colour, leaving the rest of scheme[] alone.  Returns TRUE, with
+ * scheme[] untouched, if the line asks for MONO.
  */
-void
-agt_screen_colors (const char *colors)
+int
+gagt_scheme_parse (const char *colors, int scheme[GAGT_SCHEME_PARTS])
 {
   const char *word = colors;
   int part;
 
-  memcpy (gagt_scheme, GAGT_SCHEME_DEFAULT, sizeof gagt_scheme);
   for (part = -1; word && part < GAGT_SCHEME_PARTS; part++)
     {
       int length, colour;
@@ -531,19 +521,33 @@ agt_screen_colors (const char *colors)
       if (part >= 0)          /* The first word is COLORS itself. */
         {
           if (part == 0 && length == 4 && strncasecmp (word, "MONO", 4) == 0)
-            {
-              memcpy (gagt_scheme, GAGT_SCHEME_MONO, sizeof gagt_scheme);
-              break;
-            }
+            return TRUE;
           colour = gagt_pc_colour_named (word, length);
           if (colour < 0)     /* DEFAULT, or a misspelling */
             break;
           if (part == GAGT_SCHEME_BACK || part == GAGT_SCHEME_STATUS_BG)
-            colour %= 8;
-          gagt_scheme[part] = colour;
+            colour &= ~GAGT_PC_BRIGHT;
+          scheme[part] = colour;
         }
       word += length;
     }
+  return FALSE;
+}
+
+/*
+ * agt_screen_colors()
+ *
+ * Take the scheme from the title file's COLORS line, or the default if
+ * there is none.
+ */
+void
+agt_screen_colors (const char *colors)
+{
+  static const int default_scheme[GAGT_SCHEME_PARTS] = GAGT_SCHEME_DEFAULT;
+
+  memcpy (gagt_scheme, default_scheme, sizeof gagt_scheme);
+  if (gagt_scheme_parse (colors, gagt_scheme))
+    memcpy (gagt_scheme, GAGT_SCHEME_MONO, sizeof gagt_scheme);
 
   gagt_debug ("agt_screen_colors", "colors=%s -> %d %d %d %d %d",
               colors ? colors : "(none)", gagt_scheme[0], gagt_scheme[1],
@@ -552,24 +556,23 @@ agt_screen_colors (const char *colors)
 
 #ifdef GARGLK
 
+#ifndef zcolor_Default          /* CheapGlk's glk.h, for the tests */
+# define zcolor_Default ((glui32) 0xffffffff)
+#endif
+
 /* The colours last named on a stream, so that naming them again sends
  * nothing. */
 static strid_t gagt_named_stream = NULL;
 static glui32 gagt_named_fg, gagt_named_bg;
 
 /*
- * gagt_colour_forget()
+ * gagt_colour_name()
+ * gagt_colour_name_pc()
  *
- * Forget what was last named: a window's colours were changed some other
- * way, or the window has gone.
+ * Name fg on bg for the current stream's text, unless they are named, as
+ * RGB or zcolor_Default, or as PC colours.  Every colour the port sets goes
+ * through here, so that what was last named is known.
  */
-void
-gagt_colour_forget (void)
-{
-  gagt_named_stream = NULL;
-}
-
-/* Name fg on bg for the current stream's text, unless they are named. */
 static void
 gagt_colour_name (glui32 fg, glui32 bg)
 {
@@ -582,6 +585,12 @@ gagt_colour_name (glui32 fg, glui32 bg)
   gagt_named_stream = stream;
   gagt_named_fg = fg;
   gagt_named_bg = bg;
+}
+
+static void
+gagt_colour_name_pc (int fg, int bg)
+{
+  gagt_colour_name (GAGT_PC_COLOURS[fg].rgb, GAGT_PC_COLOURS[bg].rgb);
 }
 
 /*
@@ -604,12 +613,12 @@ gagt_colour_text (unsigned char packed)
                                              : GAGT_SCHEME_NORMAL];
   else
     {
-      colour = attributes.color == AGT_WHITE ? 7 : attributes.color;
+      colour = attributes.color == AGT_WHITE ? GAGT_PC_LIGHTGRAY
+                                             : attributes.color;
       if (attributes.emphasis)
-        colour ^= 8;
+        colour ^= GAGT_PC_BRIGHT;
     }
-  gagt_colour_name (gagt_pc_colour_rgb (colour),
-                    gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+  gagt_colour_name_pc (colour, gagt_scheme[GAGT_SCHEME_BACK]);
 }
 
 /*
@@ -624,52 +633,67 @@ void
 gagt_colour_plain (void)
 {
   if (gagt_colours_enabled)
-    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_NORMAL]),
-                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+    gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_NORMAL],
+                         gagt_scheme[GAGT_SCHEME_BACK]);
 }
 
 void
 gagt_colour_input (void)
 {
   if (gagt_colours_enabled)
-    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_HIGHLIGHT]),
-                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]));
+    gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_HIGHLIGHT],
+                         gagt_scheme[GAGT_SCHEME_BACK]);
 }
 
 void
 gagt_colour_status (void)
 {
   if (gagt_colours_enabled)
-    gagt_colour_name (gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_STATUS_FG]),
-                      gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_STATUS_BG]));
+    gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_STATUS_FG],
+                         gagt_scheme[GAGT_SCHEME_STATUS_BG]);
 }
 
 /*
- * gagt_colour_title()
+ * gagt_colour_title_plain()
+ * gagt_colour_title_shadow()
+ * gagt_colour_title_box()
  *
- * The colours of a title's plain text and of its box's shadow (the
- * shadow's colour on the screen's background).  zcolor_Default, outside
- * colour mode.
+ * Set the colours for a part of a title shown in the grid: its plain text,
+ * its box's shadow, or the box, in the PC colours fg on bg.  The box has
+ * its colours outside colour mode too, and the shadow its own on the
+ * theme's background.  (On the runners' screen, it is black outside the
+ * box.)
  */
 void
-gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg)
+gagt_colour_title_plain (void)
 {
-  if (!gagt_colours_enabled)
-    {
-      *fg = shadow ? shadow : zcolor_Default;
-      *bg = zcolor_Default;
-      return;
-    }
-  *fg = shadow ? shadow : gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_NORMAL]);
-  *bg = gagt_pc_colour_rgb (gagt_scheme[GAGT_SCHEME_BACK]);
+  if (gagt_colours_enabled)
+    gagt_colour_plain ();
+  else
+    gagt_colour_name (zcolor_Default, zcolor_Default);
+}
+
+void
+gagt_colour_title_shadow (void)
+{
+  if (gagt_colours_enabled)
+    gagt_colour_name_pc (GAGT_PC_LIGHTGRAY, gagt_scheme[GAGT_SCHEME_BACK]);
+  else
+    gagt_colour_name (GAGT_PC_COLOURS[GAGT_PC_LIGHTGRAY].rgb, zcolor_Default);
+}
+
+void
+gagt_colour_title_box (int fg, int bg)
+{
+  gagt_colour_name_pc (fg, bg);
 }
 
 /*
  * gagt_colour_clear()
  *
  * Clear a window: in colour mode, to the scheme's background (the status
- * line's if status), leaving its colours set for the text
- * that follows.  Else to the theme.  Turning the mode off, the theme's
+ * line's if status), leaving its colours set for the text that follows.
+ * Else to the theme.  Turning the mode off, the theme's
  * background has to be named for the clear, a window keeping the
  * background its last clear gave it: the colours go back to Default
  * first, so that the measure is the theme's, then that background for the
@@ -683,7 +707,7 @@ gagt_colour_clear_as (winid_t window, int on, int status)
   if (!window)
     return;
   glk_set_window (window);
-  gagt_colour_forget ();
+  gagt_named_stream = NULL;     /* Name them whatever was named before. */
   if (on)
     {
       if (status)
@@ -694,12 +718,12 @@ gagt_colour_clear_as (winid_t window, int on, int status)
     }
   else
     {
-      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+      gagt_colour_name (zcolor_Default, zcolor_Default);
       if (glk_style_measure (window, style_Normal, stylehint_BackColor,
                              &background))
-        garglk_set_zcolors (zcolor_Default, background);
+        gagt_colour_name (zcolor_Default, background);
       glk_window_clear (window);
-      garglk_set_zcolors (zcolor_Default, zcolor_Default);
+      gagt_colour_name (zcolor_Default, zcolor_Default);
     }
 }
 
@@ -738,18 +762,13 @@ gagt_colours_set (int on)
 
 #else /* no z-machine colours: the windows are the theme's */
 
-void gagt_colour_forget (void) {}
 void gagt_colour_text (unsigned char packed) { (void) packed; }
 void gagt_colour_plain (void) {}
 void gagt_colour_input (void) {}
 void gagt_colour_status (void) {}
-
-void
-gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg)
-{
-  *fg = shadow ? shadow : zcolor_Default;
-  *bg = zcolor_Default;
-}
+void gagt_colour_title_plain (void) {}
+void gagt_colour_title_shadow (void) {}
+void gagt_colour_title_box (int fg, int bg) { (void) fg; (void) bg; }
 
 void
 gagt_colour_clear (winid_t window, int status)

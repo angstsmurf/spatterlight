@@ -725,10 +725,19 @@
 		AC710000000000000000B007 /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E509F29EE10083E64E /* util.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B008 /* agilstub.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031BE09F29EE10083E64E /* agilstub.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B009 /* dutch.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A006 /* dutch.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
+		AC710000000000000000B128 /* language.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A028 /* language.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
+		AC710000000000000000B12E /* objattr.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02C /* objattr.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
+		AC710000000000000000B12C /* verbs.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02B /* verbs.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
+		AC710000000000000000B12A /* dict.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02A /* dict.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B103 /* classicsave.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A003 /* classicsave.c */; };
 		AC710000000000000000B104 /* klaus.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A004 /* klaus.c */; };
 		AC710000000000000000B105 /* klausend.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A005 /* klausend.c */; };
 		AC710000000000000000B106 /* dutch.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A006 /* dutch.c */; };
+		AC710000000000000000B127 /* language.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A028 /* language.c */; };
+		AC710000000000000000B12F /* message.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02D /* message.c */; };
+		AC710000000000000000B12D /* objattr.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02C /* objattr.c */; };
+		AC710000000000000000B12B /* verbs.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02B /* verbs.c */; };
+		AC710000000000000000B129 /* dict.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02A /* dict.c */; };
 		AC710000000000000000B110 /* os_glk_util.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A010 /* os_glk_util.c */; };
 		AC710000000000000000B111 /* os_glk_charset.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A011 /* os_glk_charset.c */; };
 		AC710000000000000000B112 /* os_glk_status.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A012 /* os_glk_status.c */; };
@@ -3483,6 +3492,11 @@
 		AC710000000000000000A004 /* klaus.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klaus.c; sourceTree = "<group>"; };
 		AC710000000000000000A005 /* klausend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klausend.c; sourceTree = "<group>"; };
 		AC710000000000000000A006 /* dutch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dutch.c; sourceTree = "<group>"; };
+		AC710000000000000000A028 /* language.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = language.c; sourceTree = "<group>"; };
+		AC710000000000000000A02D /* message.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = message.c; sourceTree = "<group>"; };
+		AC710000000000000000A02C /* objattr.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = objattr.c; sourceTree = "<group>"; };
+		AC710000000000000000A02B /* verbs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = verbs.c; sourceTree = "<group>"; };
+		AC710000000000000000A02A /* dict.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dict.c; sourceTree = "<group>"; };
 		AC710000000000000000A010 /* os_glk_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_util.c; sourceTree = "<group>"; };
 		AC710000000000000000A011 /* os_glk_charset.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_charset.c; sourceTree = "<group>"; };
 		AC710000000000000000A012 /* os_glk_status.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_status.c; sourceTree = "<group>"; };
@@ -3505,6 +3519,8 @@
 		AC710000000000000000A023 /* os_glk_resources.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_resources.c; sourceTree = "<group>"; };
 		AC710000000000000000A024 /* random.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = random.c; sourceTree = "<group>"; };
 		AC710000000000000000A025 /* globals.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = globals.c; sourceTree = "<group>"; };
+		AC710000000000000000A027 /* stdmsg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stdmsg.h; sourceTree = "<group>"; };
+		AC710000000000000000A029 /* language.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = language.h; sourceTree = "<group>"; };
 		AC710000000000000000A026 /* globals_interp.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = globals_interp.c; sourceTree = "<group>"; };
 		AC8E0000000000000000F11E /* archetype.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = archetype.c; sourceTree = "<group>"; };
 		ACDF3BA060F458E86BA44B89 /* aslxglk-autosave.cc */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 4; lastKnownFileType = sourcecode.cpp.cpp; path = "aslxglk-autosave.cc"; sourceTree = "<group>"; };
@@ -5345,6 +5361,8 @@
 				965031C909F29EE10083E64E /* exec.h */,
 				965031CE09F29EE10083E64E /* interp.h */,
 				AC710000000000000000A01B /* opcodes.h */,
+				AC710000000000000000A027 /* stdmsg.h */,
+				AC710000000000000000A029 /* language.h */,
 				965031BB09F29EE10083E64E /* agil.c */,
 				965031C109F29EE10083E64E /* agtread.c */,
 				AC710000000000000000A001 /* agtifid.c */,
@@ -5354,8 +5372,12 @@
 				965031C609F29EE10083E64E /* debugcmd.c */,
 				965031C709F29EE10083E64E /* disassemble.c */,
 				965031C809F29EE10083E64E /* exec.c */,
+				AC710000000000000000A02D /* message.c */,
 				965031CA09F29EE10083E64E /* filename.c */,
 				965031CB09F29EE10083E64E /* gamedata.c */,
+				AC710000000000000000A02A /* dict.c */,
+				AC710000000000000000A02B /* verbs.c */,
+				AC710000000000000000A02C /* objattr.c */,
 				965031D409F29EE10083E64E /* metacommand.c */,
 				965031D509F29EE10083E64E /* object.c */,
 				965031DC09F29EE10083E64E /* parser.c */,
@@ -5365,6 +5387,7 @@
 				AC710000000000000000A004 /* klaus.c */,
 				AC710000000000000000A005 /* klausend.c */,
 				AC710000000000000000A006 /* dutch.c */,
+				AC710000000000000000A028 /* language.c */,
 				AC710000000000000000A024 /* random.c */,
 				965031E409F29EE10083E64E /* token.c */,
 				965031E509F29EE10083E64E /* util.c */,
@@ -9184,6 +9207,10 @@
 				AC710000000000000000B007 /* util.c in Sources */,
 				AC710000000000000000B008 /* agilstub.c in Sources */,
 				AC710000000000000000B009 /* dutch.c in Sources */,
+				AC710000000000000000B128 /* language.c in Sources */,
+				AC710000000000000000B12E /* objattr.c in Sources */,
+				AC710000000000000000B12C /* verbs.c in Sources */,
+				AC710000000000000000B12A /* dict.c in Sources */,
 				AC710000000000000000B126 /* globals.c in Sources */,
 				C384A68E2C6F480C0081FC50 /* JourneyMenuHandler.m in Sources */,
 				C3E7A1142F95100100A1B2C3 /* JourneyMenuItem.m in Sources */,
@@ -9431,6 +9458,11 @@
 				AC710000000000000000B104 /* klaus.c in Sources */,
 				AC710000000000000000B105 /* klausend.c in Sources */,
 				AC710000000000000000B106 /* dutch.c in Sources */,
+				AC710000000000000000B127 /* language.c in Sources */,
+				AC710000000000000000B12F /* message.c in Sources */,
+				AC710000000000000000B12D /* objattr.c in Sources */,
+				AC710000000000000000B12B /* verbs.c in Sources */,
+				AC710000000000000000B129 /* dict.c in Sources */,
 				AC710000000000000000B123 /* random.c in Sources */,
 				9650389909F2CD6D0083E64E /* debugcmd.c in Sources */,
 				9650389309F2CD6D0083E64E /* agil.c in Sources */,

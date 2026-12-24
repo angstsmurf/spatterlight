@@ -24,7 +24,7 @@
 integer dobj=0, iobj=0, actor=0;
 
 
-rbool printmsg, printdict, sortflag;
+static rbool printmsg, printdict, sortflag;
 static rbool dbg_msgrange; /* Print the range of messages for
 			     RandomMessage (only checked if
 			     dbg_nomsg isn't set) */
@@ -69,9 +69,6 @@ static long cmdsize(void)
     size+=command[i].cmdsize;
   return size*sizeof(integer);
 }
-
-
-extern long dictstrptr, dictstrsize;
 
 
 static int optcol; /* Characters printopt() has put on the current line */
@@ -201,15 +198,19 @@ static void info_out(void)
 
 
 
-/* Doprint=0 ==>don't print, = 1: do print unless size 0,
-   =2: print regardless */
+/* The doprint argument of print_descr().  A yes/no attribute will do for
+   the first two. */
+enum { DESCR_NEVER=0,
+       DESCR_IF_ANY=1,   /* Unless it is empty */
+       DESCR_ALWAYS=2 };
+
 static void print_descr(char *name,descr_ptr d, int doprint)
 {
   int j;
   descr_line *txt;
 
-  if (doprint==0) return;
-  if (doprint==1 && d.size==0) return;
+  if (doprint==DESCR_NEVER) return;
+  if (doprint==DESCR_IF_ANY && d.size==0) return;
   
   printf("%s (%ld,%ld)\n",name,d.start,d.size);
   txt=read_descr(d.start,d.size);
@@ -306,9 +307,9 @@ static void rooms_out(void)
 	printf("  Autoexec=%s\n",dict[room[i].autoverb]);
       }
       dump_attr(OBJ_KIND_ROOM,i+first_room);
-      print_descr("DESCR:",room_ptr[i],2);
-      print_descr("HELP:",help_ptr[i],1);
-      print_descr("SPECIAL:",special_ptr[i],1);
+      print_descr("DESCR:",room_ptr[i],DESCR_ALWAYS);
+      print_descr("HELP:",help_ptr[i],DESCR_IF_ANY);
+      print_descr("SPECIAL:",special_ptr[i],DESCR_IF_ANY);
     }
 }
 
@@ -370,7 +371,7 @@ static void nouns_out(void)
 	printf("  Initial=%d    Picture=%d    Related->%d\n",
 	       noun[i].initdesc,noun[i].pict,noun[i].related_name);
       dump_attr(OBJ_KIND_NOUN,i+first_noun);
-      print_descr("DESCR:",noun_ptr[i],2);
+      print_descr("DESCR:",noun_ptr[i],DESCR_ALWAYS);
       print_descr("TEXT:",text_ptr[i],noun[i].readable);
       print_descr("PUSH:",push_ptr[i],noun[i].pushable);
       print_descr("PULL:",pull_ptr[i],noun[i].pullable);
@@ -396,8 +397,8 @@ static void creat_out(void)
       printf("  ATTR:");
       if (creature[i].groupmemb) printf(" grp ");
       if (creature[i].hostile) printf(" hostile ");
-      if (creature[i].gender==0) printf(" thing ");
-      else if (creature[i].gender==1) printf(" woman ");
+      if (creature[i].gender==GENDER_THING) printf(" thing ");
+      else if (creature[i].gender==GENDER_WOMAN) printf(" woman ");
       else printf(" man ");
       if (creature[i].has_syns) printf(" syns ");
       if (creature[i].isglobal) printf(" global ");
@@ -417,9 +418,9 @@ static void creat_out(void)
       if (ver==3) printf("  Initial=%d    Pict=%d\n",
 			 creature[i].initdesc,creature[i].pict);
       dump_attr(OBJ_KIND_CREATURE,i+first_creat);
-      print_descr("DESCR:",creat_ptr[i],2);
-      print_descr("TALK:",talk_ptr[i],1);
-      print_descr("ASK:",ask_ptr[i],1);
+      print_descr("DESCR:",creat_ptr[i],DESCR_ALWAYS);
+      print_descr("TALK:",talk_ptr[i],DESCR_IF_ANY);
+      print_descr("ASK:",ask_ptr[i],DESCR_IF_ANY);
     }
 }
 
@@ -479,10 +480,10 @@ static void cmd_codes_out(integer *clist,int cnt)
       }
       for(j=0;j<opdata->argnum;j++) {
 	printf("\t");
-	if (ip<cnt || (optype&4))
+	int argkind=j==0 ? OPTYPE_ARG1(optype) : OPTYPE_ARG2(optype);
+	if (ip<cnt || (argkind&ARG_IMPLIED))
 	    ip+=argout(j==0 ? opdata->arg1 : opdata->arg2 , 
-		       ip<cnt ? clist[ip] : 0, optype>>2);
-	optype=optype<<2;
+		       ip<cnt ? clist[ip] : 0, argkind);
       }
       if (op==ACT_RandomMessage && !quick_rndmsg) { 
 	dbg_nomsg=save_dbg_nomsg;
@@ -564,7 +565,7 @@ static void msg_out(void)
   printf("\n\nMessages:\n");
   for(i=0;i<last_message;i++) {
     snprintf(s,sizeof(s),"MSG %d",i+1);
-    print_descr(s,msg_ptr[i],2);
+    print_descr(s,msg_ptr[i],DESCR_ALWAYS);
   }
 }
 
@@ -581,7 +582,7 @@ static void stdmsg_out(void)
   }
   for(i=0;i<NUM_ERR;i++) {
     snprintf(s,sizeof(s),"STD MSG %d",i+1);
-    print_descr(s,err_ptr[i],1);
+    print_descr(s,err_ptr[i],DESCR_IF_ANY);
   }
 }
 
@@ -680,7 +681,7 @@ static void propetc_out(void)
 
 
 
-rbool end_cmd_options;
+static rbool end_cmd_options;
 
 static void helpmsg(void)
 {
@@ -791,7 +792,7 @@ int main(int argc,char *argv[])
   fake_noun_out(); /* Global and flag nouns */
   printf("\n\n");
 
-  print_descr("INTRO:",intro_ptr,2);
+  print_descr("INTRO:",intro_ptr,DESCR_ALWAYS);
   commands_out();
   if (printmsg) msg_out();
   syn_out();

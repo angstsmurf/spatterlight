@@ -31,6 +31,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `harness/run_tools.sh` | runs the three tools of `../Makefile.tools` on ten games; `make check` runs it after the walkthroughs |
 | `goldens/tools.md5` | MD5 sums of those tool outputs (the outputs hold game text, so only sums are committed) |
 | `harness/os_glk_headless.c` | links the shipping Glk port (`../os_glk*.c`) against CheapGlk |
+| `harness/stdisk.py` | lists or extracts files from Atari ST disk images, for `fetch_games.sh` |
 | `logs/` | command logs of games played by hand (MDThief, Shades of Gray); not part of the suite |
 | `build/` | `agil_glk` and its objects (gitignored) |
 

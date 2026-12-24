@@ -31,20 +31,71 @@
 /*---------------------------------------------------------------------*/
 
 /*
- * Threshold for consecutive punctuation/spaces before we decide that a line
- * is in fact part of a table, and a small selection of characters to apply
- * a somewhat larger threshold to when looking for punctuation (typically,
- * characters that appear together multiple times in non-table text).
+ * What makes a table of a paragraph: a run of the same punctuation mark, a
+ * run of spaces inside a line, or lines with what may be a leader.  Marks
+ * that end sentences come in runs in ordinary text too, so they need a
+ * longer one.
  */
-static const int GAGT_THRESHOLD = 4,
-                 GAGT_COMMON_THRESHOLD = 8;
-static const char * const GAGT_COMMON_PUNCTUATION = ".!?";
+enum {
+  GAGT_PUNCTUATION_RUN = 4,
+  GAGT_SENTENCE_MARK_RUN = 8,
+  GAGT_SPACE_RUN = 4,
+  GAGT_MIN_LEADERS = 2
+};
 
 /* The widest run of spaces taken for a gap between two sentences. */
-static const int GAGT_SENTENCE_GAP = 7;
+enum { GAGT_SENTENCE_GAP = 7 };
 
-/* How much deeper than the first line a centred line is indented. */
-static const int GAGT_CENTRED_INDENT = 8;
+/* The fewest marks that draw a rule. */
+enum { GAGT_RULE_MARKS = 4 };
+
+/* The fewest lines that are taken for wrapped prose beside a rule. */
+enum { GAGT_MIN_PROSE_LINES = 2 };
+
+/*
+ * How much deeper than the first line a centred line is indented, and how
+ * close to equal its two margins are.
+ */
+enum { GAGT_CENTRED_INDENT = 8 };
+
+/* A paragraph's first line is indented by less than this. */
+enum { GAGT_FIRST_LINE_INDENT = 8 };
+
+/* The fewest short lines that make a list, and their least indentation. */
+enum { GAGT_MIN_LIST_LINES = 2, GAGT_MIN_LIST_INDENT = 2 };
+
+/* The screen widths that a line is short under, and long over. */
+static int
+gagt_short_width (void)
+{
+  return screen_width / 2;
+}
+
+static int
+gagt_long_width (void)
+{
+  return screen_width * 3 / 4;
+}
+
+
+/*
+ * gagt_is_sentence_mark()
+ * gagt_is_closing_mark()
+ *
+ * Is the character one that ends a sentence, or one that may follow it?
+ */
+static int
+gagt_is_sentence_mark (glui32 character)
+{
+  return character == '.' || character == '!' || character == '?';
+}
+
+static int
+gagt_is_closing_mark (glui32 character)
+{
+  return character == '"' || character == '\'' || character == ')';
+}
+
 
 /*
  * gagt_line_is_short()
@@ -56,18 +107,31 @@ static const int GAGT_CENTRED_INDENT = 8;
 static int
 gagt_line_is_short (const gagt_lineref_t line)
 {
-  return line->real_length < screen_width / 2;
+  return line->real_length < gagt_short_width ();
 }
 
 static int
 gagt_line_is_long (const gagt_lineref_t line)
 {
-  return line->real_length > screen_width * 3 / 4;
+  return line->real_length > gagt_long_width ();
 }
 
 
 /*
- * gagt_line_is_standout()
+ * gagt_line_edge()
+ *
+ * The column after the last character of a line that isn't a space.  Its
+ * text runs from its indent to here.
+ */
+static int
+gagt_line_edge (const gagt_lineref_t line)
+{
+  return line->indent + line->real_length;
+}
+
+
+/*
+ * gagt_find_standout()
  *
  * Return TRUE if a page buffer line appears to contain "standout" text.
  * This is one of:
@@ -79,7 +143,7 @@ gagt_line_is_long (const gagt_lineref_t line)
  * header lines.
  */
 static int
-gagt_line_is_standout (const gagt_lineref_t line)
+gagt_find_standout (const gagt_lineref_t line)
 {
   int index, all_formatted, upper_count, lower_count;
 
@@ -91,7 +155,7 @@ gagt_line_is_standout (const gagt_lineref_t line)
   all_formatted = TRUE;
   upper_count = lower_count = 0;
   for (index = line->indent;
-       index < line->buffer.length - line->outdent; index++)
+       index < gagt_line_edge (line); index++)
     {
       gagt_attrset_t attribute_set;
       glui32 character;
@@ -124,101 +188,39 @@ gagt_line_is_standout (const gagt_lineref_t line)
 
 
 /*
- * gagt_set_font_hint_proportional()
- * gagt_set_font_hint_proportional_newline()
- * gagt_set_font_hint_fixed_width()
+ * gagt_raise_font_hint()
+ * gagt_keep_newline()
  *
- * Helpers for assigning font hints.  Font hints have strengths, and these
- * functions ensure that gagt_assign_paragraph_font_hints() only increases
- * strengths, and doesn't need to worry about checking before setting.  In
- * the case of newline, the function also adds standout to the font hint if
- * appropriate.
+ * Helpers for assigning font hints.  The hints are declared in order of
+ * strength, and a line's hint is only ever raised, so the passes below can
+ * set one without looking at what earlier passes found.  Keeping a line's
+ * newline also notes whether the line stands out.
  */
 static void
-gagt_set_font_hint_proportional (gagt_lineref_t line)
+gagt_raise_font_hint (gagt_lineref_t line, gagt_font_hint_t font_hint)
 {
-  /* The only weaker hint than proportional is none. */
-  if (line->font_hint == HINT_NONE)
-    line->font_hint = HINT_PROPORTIONAL;
+  if (line->font_hint < font_hint)
+    line->font_hint = font_hint;
 }
 
 static void
-gagt_set_font_hint_proportional_newline (gagt_lineref_t line)
+gagt_keep_newline (gagt_lineref_t line)
 {
-  /*
-   * Proportional and none are weaker than newline.  Because of the way we
-   * set font hints, this function can't be called with a current line hint
-   * of proportional newline.
-   */
-  if (line->font_hint == HINT_NONE || line->font_hint == HINT_PROPORTIONAL)
-    {
-      if (gagt_line_is_standout (line))
-        line->font_hint = HINT_PROPORTIONAL_NEWLINE_STANDOUT;
-      else
-        line->font_hint = HINT_PROPORTIONAL_NEWLINE;
-    }
-}
-
-static void
-gagt_set_font_hint_fixed_width (gagt_lineref_t line)
-{
-  /* Fixed width font is the strongest hint. */
-  if (line->font_hint == HINT_NONE
-      || line->font_hint == HINT_PROPORTIONAL
-      || line->font_hint == HINT_PROPORTIONAL_NEWLINE
-      || line->font_hint == HINT_PROPORTIONAL_NEWLINE_STANDOUT)
-    line->font_hint = HINT_FIXED_WIDTH;
+  gagt_raise_font_hint (line, line->is_standout
+                              ? HINT_PROPORTIONAL_NEWLINE_STANDOUT
+                              : HINT_PROPORTIONAL_NEWLINE);
 }
 
 
 /*
- * gagt_punctuation_threshold()
- *
- * The length of a run of the punctuation character c that marks a table:
- * a larger one for punctuation that tends to come in runs in ordinary text.
- * Zero for characters that aren't punctuation.
- */
-static int
-gagt_punctuation_threshold (int c)
-{
-  static int is_initialized = FALSE;
-  static int threshold[UCHAR_MAX + 1];
-
-  /* On first call, set up the table on punctuation run thresholds. */
-  if (!is_initialized)
-    {
-      int character;
-
-      for (character = 0; character <= UCHAR_MAX; character++)
-        {
-          /*
-           * Set the threshold, either a normal value, or a larger one for
-           * punctuation characters that tend to have consecutive runs in
-           * non-table text.
-           */
-          if (ispunct (character))
-            {
-              threshold[character] = strchr (GAGT_COMMON_PUNCTUATION, character)
-                                     ? GAGT_COMMON_THRESHOLD : GAGT_THRESHOLD;
-            }
-        }
-
-      is_initialized = TRUE;
-    }
-
-  return threshold[c];
-}
-
-
-/*
- * gagt_line_edge()
  * gagt_first_word_length()
+ * gagt_next_word_fits()
  * gagt_line_is_nearly_filled()
  * gagt_line_is_filled()
  *
- * A line's right edge, the length of its first word, and whether the line
- * was filled: the next line's first word wouldn't have fitted on it within
- * width, the width the text was wrapped to.  The break after a filled line
+ * The length of a line's first word, whether the next line's would have
+ * fitted on a line within width, the width the text was wrapped to, and
+ * whether the line was filled, that is, it wouldn't.  The break after a filled line
  * is where the text ran out of room, not one that the author chose.
  *
  * A list of short entries has a widest one too, and a drawing has a line
@@ -229,12 +231,6 @@ gagt_punctuation_threshold (int c)
  * That much alone makes it nearly filled.
  */
 static int
-gagt_line_edge (const gagt_lineref_t line)
-{
-  return line->indent + line->real_length;
-}
-
-static int
 gagt_first_word_length (const gagt_lineref_t line)
 {
   int length;
@@ -244,6 +240,14 @@ gagt_first_word_length (const gagt_lineref_t line)
        length++)
     ;
   return length;
+}
+
+static int
+gagt_next_word_fits (const gagt_lineref_t line,
+                     const gagt_lineref_t next_line, int width)
+{
+  return gagt_line_edge (line) + 1
+         + gagt_first_word_length (next_line) <= width;
 }
 
 static int
@@ -262,8 +266,7 @@ gagt_line_is_filled (const gagt_lineref_t line,
                      const gagt_lineref_t next_line, int width)
 {
   return gagt_line_is_nearly_filled (line, width)
-         && gagt_line_edge (line) + 1
-            + gagt_first_word_length (next_line) > width;
+         && !gagt_next_word_fits (line, next_line, width);
 }
 
 
@@ -298,25 +301,14 @@ gagt_line_ends_sentence (const gagt_lineref_t line)
   if (line->real_length == 0)
     return FALSE;
   c = line->buffer.data[line->indent + line->real_length - 1];
-  return c < 128 && strchr (".!?:\"')", (int) c) != NULL;
+  return gagt_is_sentence_mark (c) || gagt_is_closing_mark (c) || c == ':';
 }
 
 
 /*
- * What a line says about its paragraph being a table: nothing, a run of
- * dots or the like between two pieces of text, which is either a table's
- * leader ("Chapter 1.........12") or an ellipsis in a sentence ("I'm
- * coming........damn tourists"), or a run that only a table has.
- */
-typedef enum {
-  EVIDENCE_NONE, EVIDENCE_LEADER, EVIDENCE_TABLE
-} gagt_evidence_t;
-
-/*
  * gagt_line_punctuation_evidence()
  *
- * Phase 2 -- try to identify paragraphs that are tables, based on
- *            looking for runs of punctuation.
+ * Look for signs of a table in runs of punctuation.
  *
  * Search the line for a run of apparent line drawing or other formatting
  * characters.  A paragraph with one is a "table", that is, it has some
@@ -334,7 +326,7 @@ gagt_line_punctuation_evidence (const gagt_lineref_t line)
   int run_start, is_common_run, has_leader;
 
   start = line->indent;
-  end = line->buffer.length - line->outdent;
+  end = gagt_line_edge (line);
 
   /*
    * Count consecutive punctuation in the line, excluding the indentation
@@ -357,9 +349,11 @@ gagt_line_punctuation_evidence (const gagt_lineref_t line)
           counts[character]++;
           total_counts++;
 
-          if (counts[character] >= gagt_punctuation_threshold (character))
+          if (counts[character]
+              >= (gagt_is_sentence_mark (character)
+                  ? GAGT_SENTENCE_MARK_RUN : GAGT_PUNCTUATION_RUN))
             {
-              if (!strchr (GAGT_COMMON_PUNCTUATION, (int) character))
+              if (!gagt_is_sentence_mark (character))
                 return EVIDENCE_TABLE;
               is_common_run = TRUE;
             }
@@ -404,16 +398,14 @@ gagt_is_sentence_gap (const gagt_lineref_t line, int index, int count)
 
   data = line->buffer.data;
   before = index - count - 1;
-  if (before > line->indent && data[before] < 128
-      && strchr ("\"')", data[before]))
+  if (before > line->indent && gagt_is_closing_mark (data[before]))
     before--;
-  if (before < line->indent
-      || data[before] >= 128 || !strchr (".!?", data[before]))
+  if (before < line->indent || !gagt_is_sentence_mark (data[before]))
     return FALSE;
 
   after = index;
-  if (after < line->buffer.length - 1 && data[after] < 128
-      && strchr ("\"'(", data[after]))
+  if (after < line->buffer.length - 1
+      && (data[after] == '"' || data[after] == '\'' || data[after] == '('))
     after++;
   return gagt_uni_isupper (data[after]);
 }
@@ -440,15 +432,47 @@ gagt_is_hanging_gap (const gagt_lineref_t line, int index)
 
   next_line = gagt_get_next_paragraph_line (line);
   return next_line && next_line->indent == index
-         && gagt_line_edge (line) > screen_width * 3 / 4;
+         && gagt_line_edge (line) > gagt_long_width ();
+}
+
+
+/*
+ * gagt_find_space_run()
+ *
+ * Find the next run of spaces wide enough for a table's, from index on in
+ * the line's text.  Return the index where the run ends, with its width in
+ * count, or -1 if there are no more.  The last character of the text isn't
+ * a space, so every run in it ends before one.
+ */
+static int
+gagt_find_space_run (const gagt_lineref_t line, int index, int *count)
+{
+  int spaces;
+
+  spaces = 0;
+  for (; index < gagt_line_edge (line); index++)
+    {
+      if (gagt_uni_isspace (line->buffer.data[index]))
+        spaces++;
+      else
+        {
+          if (spaces >= GAGT_SPACE_RUN)
+            {
+              *count = spaces;
+              return index;
+            }
+          spaces = 0;
+        }
+    }
+
+  return -1;
 }
 
 
 /*
  * gagt_line_space_evidence()
  *
- * Phase 3 -- try again to identify paragraphs that are tables, based
- *            this time on looking for runs of whitespace.
+ * Look for signs of a table in runs of spaces.
  *
  * Search the line for a run of four or more spaces (excluding any lead-in
  * or trailing spaces, wide gaps between sentences, and the gap after a
@@ -459,25 +483,12 @@ gagt_line_space_evidence (const gagt_lineref_t line)
 {
   int index, count;
 
-  /*
-   * Count consecutive spaces in the line, excluding the indentation and
-   * outdent, and judge each run where it ends.  The outdent follows the
-   * last character, so every run here ends before one.
-   */
-  count = 0;
-  for (index = line->indent;
-       index < line->buffer.length - line->outdent; index++)
+  for (index = gagt_find_space_run (line, line->indent, &count);
+       index >= 0; index = gagt_find_space_run (line, index, &count))
     {
-      if (gagt_uni_isspace (line->buffer.data[index]))
-        count++;
-      else
-        {
-          if (count >= GAGT_THRESHOLD
-              && !gagt_is_sentence_gap (line, index, count)
-              && !gagt_is_hanging_gap (line, index))
-            return EVIDENCE_TABLE;
-          count = 0;
-        }
+      if (!gagt_is_sentence_gap (line, index, count)
+          && !gagt_is_hanging_gap (line, index))
+        return EVIDENCE_TABLE;
     }
 
   return EVIDENCE_NONE;
@@ -485,25 +496,32 @@ gagt_line_space_evidence (const gagt_lineref_t line)
 
 
 /*
- * gagt_line_evidence()
- * gagt_is_table()
+ * gagt_examine_line()
  *
- * The stronger of the two kinds of evidence on a line, and whether the
- * paragraph that begins at first_line is a table: a line of it has a
- * table's run, or two of them have what may be a leader.
+ * Fill in what the passes below ask about a line again and again: whether
+ * it stands out, and the stronger of the two kinds of evidence on it.  The
+ * evidence depends on the next line of the paragraph, so a line that a
+ * split leaves as its paragraph's last has to be examined again.
  */
-static gagt_evidence_t
-gagt_line_evidence (const gagt_lineref_t line)
+static void
+gagt_examine_line (gagt_lineref_t line)
 {
-  gagt_evidence_t evidence;
-
-  evidence = gagt_line_punctuation_evidence (line);
-  if (evidence != EVIDENCE_TABLE
+  line->is_standout = gagt_find_standout (line);
+  line->evidence = gagt_line_punctuation_evidence (line);
+  if (line->evidence != EVIDENCE_TABLE
       && gagt_line_space_evidence (line) == EVIDENCE_TABLE)
-    evidence = EVIDENCE_TABLE;
-  return evidence;
+    line->evidence = EVIDENCE_TABLE;
 }
 
+
+/*
+ * gagt_has_leaders()
+ * gagt_is_table()
+ *
+ * Whether enough lines of the paragraph that begins at first_line have what
+ * may be a leader, and whether the paragraph is a table: it has leaders, or
+ * a line of it has a run that only a table has.
+ */
 static int
 gagt_has_leaders (gagt_lineref_t first_line)
 {
@@ -513,11 +531,11 @@ gagt_has_leaders (gagt_lineref_t first_line)
   leaders = 0;
   for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
     {
-      if (gagt_line_evidence (line) == EVIDENCE_LEADER)
+      if (line->evidence == EVIDENCE_LEADER)
         leaders++;
     }
 
-  return leaders >= 2;
+  return leaders >= GAGT_MIN_LEADERS;
 }
 
 static int
@@ -527,7 +545,7 @@ gagt_is_table (gagt_lineref_t first_line)
 
   for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
     {
-      if (gagt_line_evidence (line) == EVIDENCE_TABLE)
+      if (line->evidence == EVIDENCE_TABLE)
         return TRUE;
     }
 
@@ -548,7 +566,7 @@ gagt_line_is_rule (const gagt_lineref_t line)
 
   marks = 0;
   for (index = line->indent;
-       index < line->buffer.length - line->outdent; index++)
+       index < gagt_line_edge (line); index++)
     {
       glui32 character;
 
@@ -560,7 +578,7 @@ gagt_line_is_rule (const gagt_lineref_t line)
         return FALSE;
     }
 
-  return marks >= GAGT_THRESHOLD;
+  return marks >= GAGT_RULE_MARKS;
 }
 
 
@@ -591,7 +609,7 @@ gagt_find_prose_end (gagt_lineref_t first_line, gagt_lineref_t last_line)
   clean_end = evidence_line = NULL;
   for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
     {
-      if (gagt_line_evidence (line) != EVIDENCE_NONE)
+      if (line->evidence != EVIDENCE_NONE)
         {
           evidence_line = line;
           break;
@@ -605,24 +623,21 @@ gagt_find_prose_end (gagt_lineref_t first_line, gagt_lineref_t last_line)
         break;
     }
 
-  if (lines < 2 || long_lines * 2 < lines)
+  if (lines < GAGT_MIN_PROSE_LINES || long_lines * 2 < lines)
     return NULL;
   if (!evidence_line)
     return clean_end;
 
   if (gagt_line_ends_sentence (clean_end))
     {
-      int index, count;
+      int index, count, gap;
 
       /* Find where the first wide gap of the line with the run begins. */
-      count = 0;
-      for (index = evidence_line->indent;
-           index < evidence_line->buffer.length - evidence_line->outdent
-           && count < GAGT_THRESHOLD; index++)
-        count = gagt_uni_isspace (evidence_line->buffer.data[index])
-                ? count + 1 : 0;
+      index = gagt_find_space_run (evidence_line, evidence_line->indent,
+                                   &count);
+      gap = index < 0 ? gagt_line_edge (evidence_line) : index - count;
 
-      if (index - count - evidence_line->indent < screen_width / 2)
+      if (gap - evidence_line->indent < gagt_short_width ())
         return clean_end;
     }
 
@@ -639,6 +654,16 @@ gagt_find_prose_end (gagt_lineref_t first_line, gagt_lineref_t last_line)
  * heading.  Split a paragraph that is a table into the prose and the
  * rest, so that each gets hints of its own.  No blank line is added.
  */
+static void
+gagt_split_before (gagt_lineref_t line)
+{
+  gagt_lineref_t prior_line;
+
+  prior_line = gagt_get_prior_paragraph_line (line);
+  gagt_split_paragraph (line);
+  gagt_examine_line (prior_line);
+}
+
 static void
 gagt_separate_prose_from_table (gagt_paragraphref_t paragraph)
 {
@@ -676,9 +701,9 @@ gagt_separate_prose_from_table (gagt_paragraphref_t paragraph)
 
           rest = gagt_get_next_paragraph_line (prose_end);
           if (rule_above)
-            gagt_split_paragraph (line);
+            gagt_split_before (line);
           if (rest)
-            gagt_split_paragraph (rest);
+            gagt_split_before (rest);
         }
 
       line = rule_below;
@@ -740,7 +765,7 @@ gagt_is_prose_around_centred (gagt_lineref_t first_line)
 /*
  * gagt_is_indented_list()
  *
- * Phase 4.5 -- preserve line breaks in indented lists.
+ * Is the paragraph a list, whose line breaks are to be kept?
  *
  * If any remaining line is indented more deeply than the paragraph's
  * first line, then the paragraph isn't flowing prose; it's structured
@@ -748,16 +773,15 @@ gagt_is_prose_around_centred (gagt_lineref_t first_line)
  * prose with uniform indentation, so a more deeply indented line is a
  * reliable signal of a list rather than a wrapped paragraph.  A centred
  * line doesn't count when the rest is hard-wrapped prose: prose with one
- * under it is still prose, and Phase 5 keeps the centred line on a line
+ * under it is still prose, and gagt_hint_indented_lines() keeps the centred line on a line
  * of its own.
  *
- * Phase 5 below only keeps the newline significant for the single line
+ * gagt_hint_indented_lines() only keeps the newline significant for the single line
  * that returns to the first-line indentation after a nested block, so
  * sibling list items at the first-line indentation that follow such a
  * block get run together (for example the top-level inventory items
  * "sharp switchblade" and "two dollars" after a containing item's
- * contents).  Phase 8's "all lines short" safeguard doesn't rescue this
- * when a deeper line happens to be long.  So when this recognizes a list,
+ * contents).  gagt_hint_short_paragraph() doesn't rescue this when a deeper line happens to be long.  So when this recognizes a list,
  * the caller honours every line's newline.
  */
 static int
@@ -783,11 +807,11 @@ gagt_is_indented_list (gagt_lineref_t first_line)
    * Also a list: two or more short lines at the same indentation of two
    * or more spaces, then a line at a lower one, such as an inventory's
    * items followed by an unindented message ("The gladiator seems to be
-   * getting angrier.").  Without this, Phase 8 runs the items together
-   * once that message reaches half the screen width.  Indented prose has
+   * getting angrier.").  Without this, gagt_hint_short_paragraph() leaves
+   * the items run together once that message reaches half the screen width.  Indented prose has
    * long lines, so it doesn't match.
    */
-  if (!is_list && first_line->indent >= 2)
+  if (!is_list && first_line->indent >= GAGT_MIN_LIST_INDENT)
     {
       int count;
 
@@ -798,7 +822,7 @@ gagt_is_indented_list (gagt_lineref_t first_line)
            line = gagt_get_next_paragraph_line (line))
         count++;
 
-      if (count >= 2 && line && line->indent < first_line->indent)
+      if (count >= GAGT_MIN_LIST_LINES && line && line->indent < first_line->indent)
         is_list = TRUE;
     }
 
@@ -881,8 +905,8 @@ gagt_line_hangs_under (const gagt_lineref_t line,
 /*
  * gagt_hint_list_lines()
  *
- * Phase 4.5, continued -- keep the line breaks of an indented list, but
- *                         for those where an entry of it was wrapped.
+ * Keep the line breaks of an indented list, but for those where an entry
+ * of it was wrapped.
  *
  * A list's entry may be longer than a line, and what the paragraph finder
  * gives us as one list may be several paragraphs of prose, told apart by
@@ -907,12 +931,11 @@ gagt_line_hangs_under (const gagt_lineref_t line,
  * Every other line break is kept.
  */
 static void
-gagt_hint_list_lines (gagt_lineref_t first_line)
+gagt_hint_list_lines (gagt_lineref_t first_line, int width)
 {
   gagt_lineref_t line, next_line;
-  int width, runs_on, prior_runs_on;
+  int runs_on, prior_runs_on;
 
-  width = gagt_get_wrap_width (first_line);
   prior_runs_on = FALSE;
   for (line = first_line; line; line = next_line)
     {
@@ -943,16 +966,16 @@ gagt_hint_list_lines (gagt_lineref_t first_line)
           else
             runs_on = (!prior_runs_on
                        && line->indent - next_line->indent
-                          < GAGT_CENTRED_INDENT
-                       && !gagt_line_is_standout (line))
+                          < GAGT_FIRST_LINE_INDENT
+                       && !line->is_standout)
                       || (line->indent - next_line->indent == 1
                           && !gagt_line_ends_sentence (line));
         }
 
       if (runs_on)
-        gagt_set_font_hint_proportional (line);
+        gagt_raise_font_hint (line, HINT_PROPORTIONAL);
       else
-        gagt_set_font_hint_proportional_newline (line);
+        gagt_keep_newline (line);
       prior_runs_on = runs_on;
     }
 }
@@ -961,8 +984,7 @@ gagt_hint_list_lines (gagt_lineref_t first_line)
 /*
  * gagt_hint_indented_lines()
  *
- * Phase 5 -- try to identify lists by a simple initial look at line
- *            indentations.
+ * Try to identify lists by a simple initial look at line indentations.
  *
  * Look through the paragraph for apparent lists, and decide for each
  * line whether it's appropriate to output a newline, and render
@@ -993,7 +1015,7 @@ gagt_hint_indented_lines (gagt_lineref_t first_line)
        */
       if (!next_line)
         {
-          gagt_set_font_hint_proportional_newline (line);
+          gagt_keep_newline (line);
           continue;
         }
 
@@ -1007,15 +1029,15 @@ gagt_hint_indented_lines (gagt_lineref_t first_line)
        */
       if (next_line->indent > first_line->indent)
         {
-          gagt_set_font_hint_proportional_newline (line);
+          gagt_keep_newline (line);
           in_list = TRUE;
         }
       else
         {
           if (in_list)
-            gagt_set_font_hint_proportional_newline (line);
+            gagt_keep_newline (line);
           else
-            gagt_set_font_hint_proportional (line);
+            gagt_raise_font_hint (line, HINT_PROPORTIONAL);
           in_list = FALSE;
         }
     }
@@ -1055,13 +1077,25 @@ gagt_line_wraps_into (const gagt_lineref_t line,
 
 
 /*
+ * gagt_standout_wraps_into()
+ *
+ * Return TRUE if a line that stands out was only wrapped at the next line,
+ * and that one goes on standing out, in words.
+ */
+static int
+gagt_standout_wraps_into (const gagt_lineref_t line,
+                          const gagt_lineref_t next_line, int width)
+{
+  return gagt_line_wraps_into (line, next_line, width)
+         && next_line->is_standout
+         && gagt_line_has_letters (next_line);
+}
+
+
+/*
  * gagt_hint_standout_lines()
  *
- * Phase 6 -- look again for lines that look like they are supposed
- *            to stand out from their neighbors.
- *
- * Now rescan the paragraph, looking this time for lines that stand out
- * from their neighbours, and for rules.  Make newline significant for
+ * Look for lines that stand out from their neighbours, and for rules.  Make newline significant for
  * each such line, and the line above, if there is one.
  *
  * A sentence in capitals that is longer than a line stands out too, and
@@ -1079,12 +1113,10 @@ gagt_line_wraps_into (const gagt_lineref_t line,
  * because of "adjustments", it may not be the real paragraph first line.
  */
 static void
-gagt_hint_standout_lines (gagt_lineref_t first_line)
+gagt_hint_standout_lines (gagt_lineref_t first_line, int width)
 {
   gagt_lineref_t line, prior_line, next_line;
-  int width;
 
-  width = gagt_get_wrap_width (first_line);
   prior_line = NULL;
   for (line = first_line; line; prior_line = line, line = next_line)
     {
@@ -1093,34 +1125,30 @@ gagt_hint_standout_lines (gagt_lineref_t first_line)
       next_line = gagt_get_next_paragraph_line (line);
       if (gagt_line_is_rule (line))
         {
-          gagt_set_font_hint_proportional_newline (line);
+          gagt_keep_newline (line);
           if (prior_line)
-            gagt_set_font_hint_proportional_newline (prior_line);
+            gagt_keep_newline (prior_line);
           continue;
         }
-      if (!gagt_line_is_standout (line))
+      if (!line->is_standout)
         continue;
 
       wraps_above = prior_line
                     && gagt_line_wraps_into (prior_line, line, width);
       if (prior_line && !wraps_above)
-        gagt_set_font_hint_proportional_newline (prior_line);
+        gagt_keep_newline (prior_line);
 
       if (!((wraps_above && next_line
              && next_line->indent == line->indent
              && gagt_line_is_long (line))
-            || (gagt_line_wraps_into (line, next_line, width)
-                && gagt_line_is_standout (next_line)
-                && gagt_line_has_letters (next_line))))
-        gagt_set_font_hint_proportional_newline (line);
+            || gagt_standout_wraps_into (line, next_line, width)))
+        gagt_keep_newline (line);
     }
 }
 
 
 /*
  * gagt_hint_title_line()
- *
- * Phase 7 -- special case short lines at the paragraph start.
  *
  * Make a special case of lines that begin a paragraph, and are short and
  * followed by a much longer line.  This should catch games which output
@@ -1131,29 +1159,17 @@ gagt_hint_standout_lines (gagt_lineref_t first_line)
 static void
 gagt_hint_title_line (gagt_lineref_t first_line)
 {
-  if (gagt_get_next_paragraph_line (first_line))
-    {
-      gagt_lineref_t next_line;
+  gagt_lineref_t next_line;
 
-      next_line = gagt_get_next_paragraph_line (first_line);
-
-      /*
-       * See if the first line is less than half width, and the second line
-       * is more than three quarters width.  If it is, set newline as
-       * significant for the first paragraph line.
-       */
-      if (gagt_line_is_short (first_line) && gagt_line_is_long (next_line))
-        {
-          gagt_set_font_hint_proportional_newline (first_line);
-        }
-    }
+  next_line = gagt_get_next_paragraph_line (first_line);
+  if (next_line
+      && gagt_line_is_short (first_line) && gagt_line_is_long (next_line))
+    gagt_keep_newline (first_line);
 }
 
 
 /*
  * gagt_hint_short_paragraph()
- *
- * Phase 8 -- special case paragraphs of only short lines.
  *
  * Make a special case out of paragraphs where all lines are short.  This
  * catches elements like indented addresses.
@@ -1163,42 +1179,21 @@ gagt_hint_short_paragraph (gagt_lineref_t first_line)
 {
   gagt_lineref_t line;
 
-  if (gagt_get_next_paragraph_line (first_line))
+  for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
     {
-      int all_short;
-
-      all_short = TRUE;
-      for (line = first_line;
-           line; line = gagt_get_next_paragraph_line (line))
-        {
-          /* Clear flag if this line isn't 'short'. */
-          if (!gagt_line_is_short (line))
-            {
-              all_short = FALSE;
-              break;
-            }
-        }
-
-      /*
-       * If all lines were short, mark the complete paragraph as having
-       * significant newlines.
-       */
-      if (all_short)
-        {
-          for (line = first_line;
-               line; line = gagt_get_next_paragraph_line (line))
-            {
-              gagt_set_font_hint_proportional_newline (line);
-            }
-        }
+      if (!gagt_line_is_short (line))
+        return;
     }
+
+  for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
+    gagt_keep_newline (line);
 }
 
 
 /*
  * gagt_hint_indented_paragraph_starts()
  *
- * Phase 9 -- keep the breaks before indented paragraph starts.
+ * Keep the breaks before indented paragraph starts.
  *
  * Text written as paragraphs whose first lines are indented, with no blank
  * lines between them, reaches here as one paragraph that begins on an
@@ -1239,7 +1234,7 @@ gagt_hint_indented_paragraph_starts (gagt_lineref_t first_line)
       next_line = gagt_get_next_paragraph_line (line);
       if (next_line && next_line->indent > body_indent
           && gagt_line_ends_sentence (line))
-        gagt_set_font_hint_proportional_newline (line);
+        gagt_keep_newline (line);
     }
 }
 
@@ -1247,7 +1242,7 @@ gagt_hint_indented_paragraph_starts (gagt_lineref_t first_line)
 /*
  * gagt_hint_short_sentence_ends()
  *
- * Phase 10 -- keep the breaks after lines ended early.
+ * Keep the breaks after lines ended early.
  *
  * A line that ends a sentence, with room left on it for the next line's
  * first word, wasn't wrapped there: the text broke the line on purpose,
@@ -1256,16 +1251,13 @@ gagt_hint_indented_paragraph_starts (gagt_lineref_t first_line)
  *   his blade and attacks you back.
  *   The Sheriff  attacks you with his long sword!   He is quite adept  at
  *
- * Make newline significant there.  The paragraph's widest line gives the
- * width the text was wrapped to.
+ * Make newline significant there.
  */
 static void
-gagt_hint_short_sentence_ends (gagt_lineref_t first_line)
+gagt_hint_short_sentence_ends (gagt_lineref_t first_line, int width)
 {
   gagt_lineref_t line, next_line;
-  int width;
 
-  width = gagt_get_wrap_width (first_line);
   for (line = first_line; line; line = next_line)
     {
       next_line = gagt_get_next_paragraph_line (line);
@@ -1273,9 +1265,125 @@ gagt_hint_short_sentence_ends (gagt_lineref_t first_line)
           || !gagt_line_ends_sentence (line))
         continue;
 
-      if (gagt_line_edge (line) + 1
-          + gagt_first_word_length (next_line) <= width)
-        gagt_set_font_hint_proportional_newline (line);
+      if (gagt_next_word_fits (line, next_line, width))
+        gagt_keep_newline (line);
+    }
+}
+
+
+/*
+ * gagt_hint_single_line_page()
+ *
+ * There is no point in attempting alignment of text in a one paragraph,
+ * one line page.  This would be, for example, an error message from the
+ * interpreter parser.  Set the line for proportional with newline, and
+ * return TRUE.
+ */
+static int
+gagt_hint_single_line_page (const gagt_paragraphref_t paragraph,
+                            gagt_lineref_t first_line)
+{
+  if (gagt_get_first_paragraph () != paragraph
+      || gagt_get_next_paragraph (paragraph)
+      || gagt_get_next_paragraph_line (first_line))
+    return FALSE;
+
+  gagt_keep_newline (first_line);
+  return TRUE;
+}
+
+
+/*
+ * gagt_hint_list_tables()
+ *
+ * An object list is one entry to a line, so a line of it that looks like a
+ * table row is a table of its own, such as a creature drawn as a rule
+ * under the list.
+ */
+static void
+gagt_hint_list_tables (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+  int has_leaders;
+
+  has_leaders = gagt_has_leaders (first_line);
+  for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
+    {
+      if (line->evidence == EVIDENCE_TABLE
+          || (line->evidence == EVIDENCE_LEADER && has_leaders))
+        gagt_raise_font_hint (line, HINT_FIXED_WIDTH);
+    }
+}
+
+
+/*
+ * gagt_hint_table()
+ *
+ * If the paragraph appears to be a table, and has more than just a single
+ * line, mark all its lines as fixed font output, and return TRUE.
+ */
+static int
+gagt_hint_table (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line;
+
+  if (!gagt_get_next_paragraph_line (first_line)
+      || !gagt_is_table (first_line))
+    return FALSE;
+
+  for (line = first_line; line; line = gagt_get_next_paragraph_line (line))
+    gagt_raise_font_hint (line, HINT_FIXED_WIDTH);
+  return TRUE;
+}
+
+
+/*
+ * gagt_hint_heading()
+ *
+ * If the first paragraph line is standout or short, render it pro-
+ * portionally with a newline, and don't consider it as a further part of
+ * the paragraph.  A standout line that was only wrapped at the next one is
+ * no heading.  Return the first line of what is left, or NULL if that was
+ * all of the paragraph.
+ */
+static gagt_lineref_t
+gagt_hint_heading (gagt_lineref_t first_line)
+{
+  gagt_lineref_t next_line;
+
+  next_line = gagt_get_next_paragraph_line (first_line);
+  if (gagt_line_is_short (first_line)
+      || (first_line->is_standout
+          && !gagt_standout_wraps_into (first_line, next_line,
+                                        gagt_get_wrap_width (first_line))))
+    {
+      gagt_keep_newline (first_line);
+      return next_line;
+    }
+
+  return first_line;
+}
+
+
+/*
+ * gagt_hint_list_items()
+ *
+ * An object list entry always starts on a line of its own, however much the
+ * other passes took the paragraph for prose: a long entry, such as one with
+ * "(in the refrigerator)" after it, is otherwise run together with its
+ * neighbours.
+ */
+static void
+gagt_hint_list_items (gagt_lineref_t first_line)
+{
+  gagt_lineref_t line, prior_line;
+
+  prior_line = NULL;
+  for (line = first_line;
+       line; prior_line = line, line = gagt_get_next_paragraph_line (line))
+    {
+      if (line->is_list_item && prior_line)
+        gagt_keep_newline (prior_line);
     }
 }
 
@@ -1289,139 +1397,93 @@ gagt_hint_short_sentence_ends (gagt_lineref_t first_line)
  * okay in variable width, and for lines that look like they might be okay
  * in variable width, whether the newline should probably be rendered at the
  * end of the line, or if it might be omitted.
+ *
+ * The passes only raise a line's hint, so among those for prose the order
+ * doesn't matter, except that gagt_hint_indented_lines() comes first, to
+ * give every line a hint, and gagt_hint_short_sentence_ends() last, as it
+ * looks at the lines that are still to run on.
  */
 static void
 gagt_assign_paragraph_font_hints (const gagt_paragraphref_t paragraph)
 {
-  gagt_lineref_t line, first_line;
-  int is_table, has_leaders;
+  gagt_lineref_t first_line;
+  int width;
   assert (paragraph);
 
-  /*
-   * Note the first paragraph line.  This value is commonly used, and under
-   * certain circumstances, it's also modified later on.
-   */
   first_line = gagt_get_first_paragraph_line (paragraph);
   assert (first_line);
 
-  /*
-   * Phase 1 -- look for pages that consist of just one paragraph,
-   *            itself consisting of only one line.
-   *
-   * There is no point in attempting alignment of text in a one paragraph,
-   * one line page.  This would be, for example, an error message from the
-   * interpreter parser.  In this case, set the line for proportional with
-   * newline, and return immediately.
-   */
-  if (gagt_get_first_paragraph () == paragraph
-      && !gagt_get_next_paragraph (paragraph)
-      && !gagt_get_next_paragraph_line (first_line))
-    {
-      /*
-       * Set the first paragraph line for proportional with a newline, and
-       * return.
-       */
-      gagt_set_font_hint_proportional_newline (first_line);
-      return;
-    }
-
-  /*
-   * An object list is one entry to a line, so a line that looks like a
-   * table row is a table of its own, such as a creature drawn as a rule
-   * under the list.
-   */
+  /* What needs no more looking at: a lone line, and a table. */
+  if (gagt_hint_single_line_page (paragraph, first_line))
+    return;
   if (first_line->in_list)
-    {
-      has_leaders = gagt_has_leaders (first_line);
-      for (line = first_line;
-           line; line = gagt_get_next_paragraph_line (line))
-        {
-          gagt_evidence_t evidence;
-
-          evidence = gagt_line_evidence (line);
-          if (evidence == EVIDENCE_TABLE
-              || (evidence == EVIDENCE_LEADER && has_leaders))
-            gagt_set_font_hint_fixed_width (line);
-        }
-    }
-
-  /* Phases 2 and 3 -- is the paragraph a table? */
-  is_table = !first_line->in_list && gagt_is_table (first_line);
+    gagt_hint_list_tables (first_line);
+  else if (gagt_hint_table (first_line))
+    return;
 
   /*
-   * If the paragraph appears to be a table, and if it consists of more than
-   * just a single line, mark all lines as fixed font output and return.
+   * A heading comes off before the rest is judged, as it would pass for the
+   * paragraph's indentation.  From here on, first_line and width are those
+   * of the lines after it.
    */
-  if (is_table && gagt_get_next_paragraph_line (first_line))
-    {
-      for (line = first_line;
-           line; line = gagt_get_next_paragraph_line (line))
-        {
-          gagt_set_font_hint_fixed_width (line);
-        }
+  first_line = gagt_hint_heading (first_line);
+  if (!first_line)
+    return;
+  width = gagt_get_wrap_width (first_line);
 
-      /* Nothing more to do. */
-      return;
-    }
-
-  /*
-   * Phase 4 -- consider separating the first line from the rest of
-   *            the paragraph.
-   *
-   * Not a table, so the choice is between proportional rendering with a
-   * newline, and proportional rendering without...
-   *
-   * If the first paragraph line is standout or short, render it pro-
-   * portionally with a newline, and don't consider it as a further part of
-   * the paragraph.
-   */
-  line = gagt_get_next_paragraph_line (first_line);
-  if (gagt_line_is_short (first_line)
-      || (gagt_line_is_standout (first_line)
-          && !(gagt_line_wraps_into (first_line, line,
-                                     gagt_get_wrap_width (first_line))
-               && gagt_line_is_standout (line)
-               && gagt_line_has_letters (line))))
-    {
-      /* Set the first paragraph line for a newline. */
-      gagt_set_font_hint_proportional_newline (first_line);
-
-      /*
-       * Disassociate this line from the rest of the paragraph by moving on
-       * the value of the first_line variable.  If it turns out that there
-       * is no next paragraph line, then we have a one-line paragraph, and
-       * there's no more to do.
-       */
-      first_line = gagt_get_next_paragraph_line (first_line);
-      if (!first_line)
-        return;
-    }
-
-  /* Phase 4.5 -- an indented list keeps all of its line breaks. */
+  /* An indented list keeps its line breaks, and isn't prose. */
   if (gagt_is_indented_list (first_line))
     {
-      gagt_hint_list_lines (first_line);
-
-      /* Nothing more to do. */
+      gagt_hint_list_lines (first_line, width);
       return;
     }
 
-  /* Phases 5 to 10 -- prose, with the newlines that look significant. */
+  /* Prose, with the newlines that look significant. */
   gagt_hint_indented_lines (first_line);
-  gagt_hint_standout_lines (first_line);
+  gagt_hint_standout_lines (first_line, width);
   gagt_hint_title_line (first_line);
   gagt_hint_short_paragraph (first_line);
   gagt_hint_indented_paragraph_starts (first_line);
-  gagt_hint_short_sentence_ends (first_line);
+  gagt_hint_short_sentence_ends (first_line, width);
+}
+
+
+/*
+ * gagt_examine_page()
+ *
+ * Fill in the facts about each line that the hints are based on, and take
+ * the prose out of tables, which makes paragraphs of its own.  The special
+ * paragraphs must have been marked, as they are matched, and displayed,
+ * whole.
+ */
+void
+gagt_examine_page (void)
+{
+  gagt_paragraphref_t paragraph, next_paragraph;
+  gagt_lineref_t line;
+
+  for (paragraph = gagt_get_first_paragraph ();
+       paragraph; paragraph = next_paragraph)
+    {
+      /* The paragraphs that a split makes need no second look. */
+      next_paragraph = gagt_get_next_paragraph (paragraph);
+      if (paragraph->special)
+        continue;
+
+      for (line = gagt_get_first_paragraph_line (paragraph);
+           line; line = gagt_get_next_paragraph_line (line))
+        gagt_examine_line (line);
+      gagt_separate_prose_from_table (paragraph);
+    }
 }
 
 
 /*
  * gagt_assign_font_hints()
  *
- * 
  * Sets a font hint for each line of each page buffer paragraph that is not
- * a special paragraph.
+ * a special paragraph, and then, as it depends on which lines are joined,
+ * which line-end hyphens to keep.
  */
 void
 gagt_assign_font_hints (void)
@@ -1433,28 +1495,12 @@ gagt_assign_font_hints (void)
     {
       if (!paragraph->special)
         {
-          gagt_lineref_t line;
+          gagt_lineref_t first_line;
 
-          gagt_separate_prose_from_table (paragraph);
+          first_line = gagt_get_first_paragraph_line (paragraph);
           gagt_assign_paragraph_font_hints (paragraph);
-
-          /*
-           * An object list entry always starts on a line of its own, however
-           * much the heuristics above took the paragraph for prose: a long
-           * entry, such as one with "(in the refrigerator)" after it, is
-           * otherwise run together with its neighbours.
-           */
-          for (line = gagt_get_first_paragraph_line (paragraph);
-               line; line = gagt_get_next_paragraph_line (line))
-            {
-              gagt_lineref_t prior_line;
-
-              prior_line = gagt_get_prior_paragraph_line (line);
-              if (line->is_list_item && prior_line)
-                gagt_set_font_hint_proportional_newline (prior_line);
-            }
-
-          gagt_mark_kept_hyphens (gagt_get_first_paragraph_line (paragraph));
+          gagt_hint_list_items (first_line);
+          gagt_mark_kept_hyphens (first_line);
         }
     }
 }

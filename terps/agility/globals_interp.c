@@ -16,12 +16,15 @@
 /* interp.h */
 rbool stable_random;
 rbool debug_parse;
+rbool DEBUG_AGT_CMD;
 rbool DEBUG_EXEC_VERB;
 rbool DEBUG_DISAMBIG;
 rbool DEBUG_SMSG;
 rbool debug_disambig, debug_any;
 rbool DEBUG_OUT;
 FILE *debugfile;
+rbool PURE_INPUT=1;
+rbool PURE_TONE=0;
 rbool PURE_DOT;
 rbool notify_flag, listexit_flag, menu_mode;
 rbool cmd_saveable;
@@ -39,6 +42,7 @@ rbool fast_replay;
 rbool sound_on;
 integer *pictable;
 fc_type hold_fc;
+const game_hooks *hooks;
 unsigned short compass_rose;
 rbool quitflag, deadflag, winflag, endflag;
 rbool first_visit_flag, newlife_flag, room_firstdesc;
@@ -53,7 +57,8 @@ long tscore, old_score;
 long objscore;
 integer turncnt;
 integer curr_time;
-rbool *flag;
+rbool *flag;  /* flag[0] to flag[FLAG_NUM].  Flag 0 is not a real AGT flag,
+		but Spelunker's Tremendous Cave Adventure tests it */
 short *agt_counter;
 long *agt_var;
 long agt_number;
@@ -84,7 +89,6 @@ rbool textbold;
 /* exec.h */
 uchar do_disambig;
 rbool beforecmd;
-rbool supress_debug;
 rbool was_metaverb;
 integer oldloc;
 integer *creat_fix;

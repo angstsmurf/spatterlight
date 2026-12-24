@@ -60,9 +60,16 @@ static gagt_lineref_t gagt_page_head = NULL,
  * Definition of the current output line; this one is appended to on
  * agt_puts(), and transferred into the page buffer on agt_newline().
  */
-gagt_string_t gagt_current_buffer = { NULL, NULL, 0, 0 };
+static gagt_string_t gagt_current_buffer = { NULL, NULL, 0, 0 };
 
 typedef gagt_string_t *gagt_stringref_t;
+
+/* The current output line, for the display functions to show. */
+const gagt_string_t *
+gagt_get_current_buffer (void)
+{
+  return &gagt_current_buffer;
+}
 
 /*
  * gagt_string_append()
@@ -126,81 +133,36 @@ gagt_string_free (gagt_stringref_t buffer)
 
 
 /*
- * gagt_get_string_indent()
- * gagt_get_string_outdent()
- * gagt_get_string_real_length()
- * gagt_is_string_blank()
- * gagt_is_string_hyphenated()
+ * gagt_measure_line()
  *
- * Metrics functions for string_t buffers.
+ * Fill in a line's metrics from its text.  A line ending in a hyphen after
+ * a letter is hyphenated; os_glk_hyphen.c decides what becomes of it.
  */
-static int
-gagt_get_string_indent (const gagt_stringref_t buffer)
+static void
+gagt_measure_line (gagt_lineref_t line)
 {
-  int indent, index;
+  const gagt_string_t *buffer = &line->buffer;
+  int indent, outdent, edge;
 
-  indent = 0;
-  for (index = 0;
-       index < buffer->length && gagt_uni_isspace (buffer->data[index]);
-       index++)
-    indent++;
+  for (indent = 0;
+       indent < buffer->length && gagt_uni_isspace (buffer->data[indent]);
+       indent++)
+    ;
+  for (outdent = 0;
+       outdent < buffer->length
+       && gagt_uni_isspace (buffer->data[buffer->length - outdent - 1]);
+       outdent++)
+    ;
 
-  return indent;
-}
+  line->indent = indent;
+  line->outdent = outdent;
+  line->is_blank = indent == buffer->length;
+  line->real_length = line->is_blank ? 0 : buffer->length - indent - outdent;
 
-static int
-gagt_get_string_outdent (const gagt_stringref_t buffer)
-{
-  int outdent, index;
-
-  outdent = 0;
-  for (index = buffer->length - 1;
-       index >= 0 && gagt_uni_isspace (buffer->data[index]); index--)
-    outdent++;
-
-  return outdent;
-}
-
-
-static int
-gagt_get_string_real_length (const gagt_stringref_t buffer)
-{
-  int indent, outdent;
-
-  indent = gagt_get_string_indent (buffer);
-  outdent = gagt_get_string_outdent (buffer);
-
-  return indent == buffer->length ? 0 : buffer->length - indent - outdent;
-}
-
-static int
-gagt_is_string_blank (const gagt_stringref_t buffer)
-{
-  return gagt_get_string_indent (buffer) == buffer->length;
-}
-
-static int
-gagt_is_string_hyphenated (const gagt_stringref_t buffer)
-{
-  int is_hyphenated;
-
-  is_hyphenated = FALSE;
-
-  if (!gagt_is_string_blank (buffer)
-      && gagt_get_string_real_length (buffer) > 1)
-    {
-      int last;
-
-      last = buffer->length - gagt_get_string_outdent (buffer) - 1;
-
-      if (buffer->data[last] == '-')
-        {
-          if (gagt_uni_isalpha (buffer->data[last - 1]))
-            is_hyphenated = TRUE;
-        }
-    }
-
-  return is_hyphenated;
+  edge = buffer->length - outdent;
+  line->is_hyphenated = line->real_length > 1
+                        && buffer->data[edge - 1] == '-'
+                        && gagt_uni_isalpha (buffer->data[edge - 2]);
 }
 
 
@@ -302,11 +264,7 @@ agt_newline (void)
       gagt_string_transfer (&gagt_current_buffer, &line->buffer);
 
       /* Fill in the line buffer metrics. */
-      line->indent = gagt_get_string_indent (&line->buffer);
-      line->outdent = gagt_get_string_outdent (&line->buffer);
-      line->real_length = gagt_get_string_real_length (&line->buffer);
-      line->is_blank = gagt_is_string_blank (&line->buffer);
-      line->is_hyphenated = gagt_is_string_hyphenated (&line->buffer);
+      gagt_measure_line (line);
       line->keeps_hyphen = FALSE;
 
       /* The interpreter flags the lines of its object lists. */
@@ -317,6 +275,8 @@ agt_newline (void)
       /* For now, default the remaining page buffer fields for the line. */
       line->paragraph = NULL;
       line->font_hint = HINT_NONE;
+      line->is_standout = FALSE;
+      line->evidence = EVIDENCE_NONE;
 
       /* Add to the list, creating a new list if necessary. */
       line->next = NULL;

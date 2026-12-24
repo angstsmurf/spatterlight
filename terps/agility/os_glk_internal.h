@@ -24,7 +24,7 @@
  * The Glk port of AGiliTy is split over these files:
  *
  *   os_glk.c           module state, startup and options, glk_main
- *   os_glk_util.c      fatal errors, malloc, case-blind compares, debug
+ *   os_glk_util.c      fatal errors, malloc, UTF-32 string helpers, debug
  *   os_glk_charset.c   code page 437 to Latin-1 and Unicode
  *   os_glk_status.c    the status line
  *   os_glk_style.c     AGT colours and attributes, Glk style selection
@@ -37,8 +37,8 @@
  *   os_glk_delay.c     agt_delay, cut short by a keypress
  *   os_glk_title.c     the title screen, animated in the status grid
  *   os_glk_box.c       box drawing (agt_makebox, agt_endbox)
- *   os_glk_commands.c  "glk ..." command escapes and abbreviations
- *   os_glk_input.c     agt_input, agt_getkey and the event wait loop
+ *   os_glk_commands.c  "glk ..." command escapes
+ *   os_glk_input.c     agt_input, agt_getkey, abbreviations, the event wait loop
  *   os_glk_files.c     the file prompts (get_user_file)
  *   os_glk_pictures.c  Master's Edition pictures (pictcmd), Spatterlight only
  *   os_glk_music.c     Master's Edition songs (musiccmd), Spatterlight only
@@ -102,21 +102,16 @@ extern void gettempdir(void);
 
 /*
  * What only a Gargoyle-style library offers (Spatterlight defines GARGLK
- * too): the window title's program and story names, and z-machine colours
- * for the boxed title.  Elsewhere these do nothing.
+ * too): the window title's program and story names.  Elsewhere these do
+ * nothing.  The z-machine colours are all in os_glk_style.c.
  */
-#ifndef zcolor_Default
-#define zcolor_Default ((glui32) 0xffffffff)
-#endif
 #ifdef GARGLK
 # define gagt_host_set_program(name, info) \
     (garglk_set_program_name (name), garglk_set_program_info (info))
 # define gagt_host_set_story_name(name) garglk_set_story_name (name)
-# define gagt_host_title_colour(fg, bg) garglk_set_zcolors (fg, bg)
 #else
 # define gagt_host_set_program(name, info) ((void) (name), (void) (info))
 # define gagt_host_set_story_name(name) ((void) (name))
-# define gagt_host_title_colour(fg, bg) ((void) (fg), (void) (bg))
 #endif
 
 /*
@@ -129,6 +124,18 @@ extern void gettempdir(void);
 #ifndef TRUE
 # define TRUE (!FALSE)
 #endif
+
+
+/* Marks a function that does not return. */
+#ifdef __GNUC__
+# define GAGT_NORETURN __attribute__((__noreturn__))
+#else
+# define GAGT_NORETURN
+#endif
+
+/* The AGiliTy release this is a port of.  The banner texts matched in
+   os_glk_specials.c have it too, as the engine prints them. */
+#define GAGT_AGILITY_VERSION "1.1.2"
 
 
 /*---------------------------------------------------------------------*/
@@ -168,6 +175,8 @@ typedef struct {
  *     are also standout (for spacing in display functions);
  *   o fixed_width, for tables and other text that looks like it is a
  *     candidate for fixed font output.
+ *
+ * They are in order of strength; see gagt_raise_font_hint().
  */
 typedef enum {
   HINT_NONE,
@@ -176,6 +185,16 @@ typedef enum {
   HINT_PROPORTIONAL_NEWLINE_STANDOUT,
   HINT_FIXED_WIDTH
 } gagt_font_hint_t;
+
+/*
+ * What a line says about its paragraph being a table: nothing, a run of
+ * dots or the like between two pieces of text, which is either a table's
+ * leader ("Chapter 1.........12") or an ellipsis in a sentence ("I'm
+ * coming........damn tourists"), or a run that only a table has.
+ */
+typedef enum {
+  EVIDENCE_NONE, EVIDENCE_LEADER, EVIDENCE_TABLE
+} gagt_evidence_t;
 
 /*
  * Definition of a single line buffer.  This is a growable string and a
@@ -212,6 +231,9 @@ struct gagt_line_s
   int keeps_hyphen;               /* Hyphen stays when line is joined. */
   int is_list_item;               /* Line begins an object list entry. */
   int in_list;                    /* Line is part of an object list. */
+
+  int is_standout;                /* Line stands out from ordinary text. */
+  gagt_evidence_t evidence;       /* Signs of a table on the line. */
 
   gagt_paragraphref_t paragraph;  /* Paragraph containing the line. */
   gagt_font_hint_t font_hint;     /* Line's font hint. */
@@ -277,7 +299,7 @@ extern int gagt_replacement_enabled,
 /*---------------------------------------------------------------------*/
 
 /* os_glk_util.c */
-void gagt_fatal (const char *string);
+void gagt_fatal (const char *string) GAGT_NORETURN;
 void *gagt_malloc (size_t size);
 void *gagt_realloc (void *ptr, size_t size);
 void gagt_close_stream (strid_t *stream);
@@ -288,12 +310,13 @@ int gagt_uni_isupper (glui32 c);
 int gagt_uni_islower (glui32 c);
 int gagt_uni_is_box_drawing (glui32 c);
 glui32 gagt_strlen_uni (const glui32 *s);
+int gagt_strcmp_uni (const glui32 *s1, const glui32 *s2);
 int gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n);
 void gagt_debug (const char *function, const char *format, ...)
   AGT_PRINTF (2, 3);
 
 /* os_glk.c */
-void gagt_exit (void);
+void gagt_exit (void) GAGT_NORETURN;
 
 /* os_glk_charset.c */
 void gagt_cp_to_iso (const unsigned char *from_string, unsigned char *to_string);
@@ -315,20 +338,32 @@ unsigned char gagt_pack_current_attributes (void);
 void gagt_init_user_styles (void);
 glui32 gagt_select_style (gagt_attrset_t *attribute_set);
 extern int gagt_colours_enabled;
-int gagt_pc_colour_named (const char *word, int length);
-glui32 gagt_pc_colour_rgb (int colour);
-void gagt_colour_forget (void);
+/* The 16 text colours of the PC; backgrounds are among the first eight. */
+enum {
+  GAGT_PC_BLACK, GAGT_PC_BLUE, GAGT_PC_GREEN, GAGT_PC_CYAN,
+  GAGT_PC_RED, GAGT_PC_MAGENTA, GAGT_PC_BROWN, GAGT_PC_LIGHTGRAY,
+  GAGT_PC_DARKGRAY, GAGT_PC_LIGHTBLUE, GAGT_PC_LIGHTGREEN, GAGT_PC_LIGHTCYAN,
+  GAGT_PC_LIGHTRED, GAGT_PC_LIGHTMAGENTA, GAGT_PC_YELLOW, GAGT_PC_WHITE,
+  GAGT_PC_COLOUR_COUNT,
+  GAGT_PC_BRIGHT = 8    /* The bit that tells the two halves apart */
+};
+/* The parts of a colour scheme, in the order of the COLORS line. */
+enum { GAGT_SCHEME_NORMAL, GAGT_SCHEME_HIGHLIGHT, GAGT_SCHEME_BACK,
+       GAGT_SCHEME_STATUS_FG, GAGT_SCHEME_STATUS_BG, GAGT_SCHEME_PARTS };
+int gagt_scheme_parse (const char *colors, int scheme[GAGT_SCHEME_PARTS]);
 void gagt_colour_text (unsigned char packed);
 void gagt_colour_plain (void);
 void gagt_colour_input (void);
 void gagt_colour_status (void);
-void gagt_colour_title (glui32 shadow, glui32 *fg, glui32 *bg);
+void gagt_colour_title_plain (void);
+void gagt_colour_title_shadow (void);
+void gagt_colour_title_box (int fg, int bg);
 void gagt_colour_clear (winid_t window, int status);
 int gagt_colours_set (int on);
 
 /* os_glk_buffer.c */
-extern gagt_string_t gagt_current_buffer;
 void gagt_output_delete (void);
+const gagt_string_t *gagt_get_current_buffer (void);
 gagt_lineref_t gagt_get_first_page_line (void);
 gagt_lineref_t gagt_get_next_page_line (const gagt_lineref_t line);
 gagt_lineref_t gagt_get_prior_page_line (const gagt_lineref_t line);
@@ -345,6 +380,7 @@ gagt_lineref_t gagt_get_prior_paragraph_line (const gagt_lineref_t line);
 int gagt_get_paragraph_line_count (const gagt_paragraphref_t paragraph);
 
 /* os_glk_hints.c */
+void gagt_examine_page (void);
 void gagt_assign_font_hints (void);
 
 /* os_glk_hyphen.c */
@@ -407,6 +443,7 @@ void gagt_put_le16 (unsigned char *p, glui32 value);
 
 /* os_glk_pictures.c */
 void gagt_pictures_redraw (void);
+void gagt_pictures_reset (void);
 
 /* os_glk_music.c */
 void gagt_music_notify (const event_t *event);

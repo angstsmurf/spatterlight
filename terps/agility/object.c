@@ -29,60 +29,6 @@ int take_list_line(void)
 
 
 /* ------------------------------------------------------------------- */
-/*  Functions for manipulating parse_recs */
-/* ------------------------------------------------------------------- */
-
-/* Make artificial parse record for an object */
-parse_rec *make_parserec(int obj,parse_rec *rec)
-{
-  if (rec==NULL) rec=rmalloc(sizeof(parse_rec));
-  rec->obj=obj;
-  rec->info=D_NOUN; 
-  rec->noun=it_name(obj);
-  rec->adj=it_adj(obj);
-  rec->num=0;
-  return rec;
-}
-
-/* This is used by the parser to initialize a blank parse_rec */
-void tmpobj(parse_rec *objrec)
-{
-  objrec->info=D_NOUN;
-  objrec->num=0;
-  objrec->noun=objrec->adj=0;
-  objrec->obj=0;
-}
-
-parse_rec *copy_parserec(parse_rec *rec)
-{
-  parse_rec *newrec;
-  if (rec==NULL) return NULL;
-  newrec=rmalloc(sizeof(parse_rec));
-  memcpy(newrec,rec,sizeof(parse_rec));
-  return newrec;
-}
-
-void free_all_parserec(void)
-{
-  rfree(actor_rec);rfree(dobj_rec);rfree(iobj_rec);
-}
-
-/* Make act, dorec and iorec the command's actor and objects, each
-   global record a fresh copy that free_all_parserec() will free.  The
-   records already there are not freed. */
-void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec)
-{
-  actor=act->obj; actor_rec=copy_parserec(act);
-  dobj=dorec->obj; dobj_rec=copy_parserec(dorec);
-  if (iorec==NULL) {
-    iobj=0; iobj_rec=make_parserec(0,NULL);
-  } else {
-    iobj=iorec->obj; iobj_rec=copy_parserec(iorec);
-  }
-}
-
-
-/* ------------------------------------------------------------------- */
 /* Functions for doing basic manipulation of items and extracting      */
 /* nformation about these items                                         */
 /* (often used to blackbox the difference between nouns and creatures) */
@@ -185,6 +131,29 @@ rbool it_door(int obj,word nword)
   return (nword==ext_code[wdoor]);
 }
 
+int it_contents(integer obj)
+{
+  if (tnoun(obj)) return noun[obj-first_noun].contents;
+  else if (troom(obj)) return room[obj-first_room].contents;
+  else if (tcreat(obj)) return creature[obj-first_creat].contents;
+  else if (obj==LOC_PLAYER) return player_contents;
+  else if (obj==LOC_WORN) return player_worn;
+  else return 0;
+}
+
+rbool it_lockable(integer obj, word nword)
+{
+  if (tnoun(obj)) return noun[obj-first_noun].lockable;
+  else if (it_door(obj,nword)) return 1;
+  else return 0;
+}
+
+rbool it_locked(integer obj, word nword)
+{
+  if (tnoun(obj)) return noun[obj-first_noun].locked;
+  else if (it_door(obj,nword) && room[loc].locked_door) return 1;
+  else return 0;
+}
 
 /* ------------------------------------------------------------------- */
 /* Routines that manipulate the linked lists representing containment  */
@@ -207,7 +176,8 @@ static void set_next(int p, int newval)
   else {writeln("INT ERR: Invalid object in chain.");return;}
 }
 
-void add_object(int where,int item)
+/* Adds item to where's contents list */
+static void add_object(int where,int item)
 {
   int p, q;
 
@@ -231,17 +201,12 @@ void add_object(int where,int item)
 }
 
 
-/* Reset the per-game flags and rebuild everything that follows from the
-   object locations: contents lists, carried weight and size, and the
-   something_pos_near_noun marks.  Run at start-up and after every
-   restore. */
-void init_vals(void)
+/* Rebuild everything that follows from the object locations: contents
+   lists, carried weight and size, and the something_pos_near_noun marks. */
+static void rebuild_contents(void)
 {
   int i;
 
-  quitflag=winflag=deadflag=endflag=0;
-  cmd_saveable=0;
-  last_he=last_she=last_it=0;
   totwt=totsize=0;
   for(i=0;i<room_count();i++)
     room[i].contents=0;
@@ -262,6 +227,16 @@ void init_vals(void)
   }
   for(i=0;i<creat_count();i++)
     add_object(creature[i].location,i+first_creat);
+}
+
+/* Reset the per-game flags and rebuild what is computed from the object
+   locations.  Run at start-up and after every restore. */
+void init_vals(void)
+{
+  quitflag=winflag=deadflag=endflag=0;
+  cmd_saveable=0;
+  last_he=last_she=last_it=last_they=0;
+  rebuild_contents();
   objscore=0; /* Will need to recompute this ... */
 }
 
@@ -551,7 +526,7 @@ rbool in_scope_noflag(int item)
 }
 
 
-static int good_light(int obj,int roomlight,rbool active)
+static rbool good_light(int obj,int roomlight,rbool active)
      /* obj is a noun number */
      /* If active is false, we don't care if the light is actually turned
 	on is the valid light */
@@ -570,7 +545,7 @@ static int good_light(int obj,int roomlight,rbool active)
   return 1;
 }
 
-static int lightcheck(int parent,int roomlight,rbool active)
+static rbool lightcheck(int parent,int roomlight,rbool active)
      /* This checks to see if anything contained in parent is a valid 
 	room light */
      /* active=1 means that we only want active lights; 
@@ -865,40 +840,6 @@ int *get_nouns(void)
 
 
 
-/*---------------------------------------------------------------------*/
-/* goto_room, the basic primitive used to move the player around       */
-
-void goto_room(int newroom)
-{
-  int i, j;
-  
-/* Move group members in old room to new room */
-  safecontloop(i,j,loc+first_room)
-    if (it_group(i)) 
-      it_move(i,newroom+first_room);
-
-  /* v_go sets oldloc, for NO_BLOCK_HOSTILE. */
-  loc=newroom;
-  if (!room[loc].seen) {
-    room[loc].seen=1;
-    tscore+=room[loc].points;
-    first_visit_flag=1;
-    room_firstdesc=1;
-    v_look();
-  } else {
-    first_visit_flag=0;
-    if (verboseflag)
-      v_look(); /* But see v_go() for a special case involving SPECIAL */
-    room_firstdesc=0;
-  }
-  if (room[loc].end) endflag=1;
-  if (room[loc].win) winflag=1;
-  if (room[loc].killplayer) deadflag=1;
-  do_autoverb=1;  
-  set_statline();
-}
-
-
 static void rundesc(int i, descr_ptr dptr[],const char *shortdesc, int msgid)
 {
   if (dptr[i].size>0) 
@@ -925,17 +866,18 @@ void it_describe(int dob)
   if (troom(dob)) 
     print_descr(room_ptr[dob-first_room],1);
   else if (tnoun(dob))
-    rundesc(dob-first_noun,noun_ptr,noun[dob-first_noun].shortdesc,194);
+    rundesc(dob-first_noun,noun_ptr,noun[dob-first_noun].shortdesc,
+	    SM_EXAMINE_NOTHING);
   else if (tcreat(dob))
     rundesc(dob-first_creat,creat_ptr,
-	   creature[dob-first_creat].shortdesc,195);
+	   creature[dob-first_creat].shortdesc,SM_EXAMINE_CREATURE_NOTHING);
   else if (dob==-ext_code[wdoor])  /* i.e. DOOR */
     {
       if (room[loc].locked_door) 
-	sysmsg(21,"$You$ see a locked door.");
-      else sysmsg(22,"$You$ see a perfectly normal doorway.");
+	sysmsg(SM_DOOR_LOCKED,"$You$ see a locked door.");
+      else sysmsg(SM_DOOR_UNLOCKED,"$You$ see a perfectly normal doorway.");
     }
-  else sysmsg(194,"$You$ see nothing unexpected.");
+  else sysmsg(SM_EXAMINE_NOTHING,"$You$ see nothing unexpected.");
   /* Only an open container shows what it holds, as in the scope rules
      (it_open). The Atari ST runtime shows nothing in Dragonslayer's marble
      stone, which is neither open nor closable; listing such contents gave
@@ -949,7 +891,7 @@ void it_describe(int dob)
     if (agt_is_classic_runtime())
       print_contents(dob,2);
     else {
-      sysmsg(228,"Which contains:");
+      sysmsg(SM_WHICH_CONTAINS,"Which contains:");
       print_contents(dob,1);
     }
   }
@@ -1022,16 +964,16 @@ static void print_obj_where(int obj,int ind_lev,rbool sdesc_flag)
     /* This also relies on sdesc_flag being the same for parent 
        and child objects */
     if (parent>=first_creat && parent<=maxcreat)
-      sysmsg(221,"(Carried by");
+      sysmsg(SM_CARRIED_BY,"(Carried by");
     else 
-      sysmsg(222," (Inside");      
+      sysmsg(SM_INSIDE," (Inside");      
     t=objname(parent);
     writestr(t);rfree(t);
-    sysmsg(223,")");
+    sysmsg(SM_CLOSE_PAREN,")");
   }
 }
 
-static int print_obj(int obj,int ind_lev,rbool by_sdesc)
+static rbool print_obj(int obj,int ind_lev,rbool by_sdesc)
 /* Prints out s on a line of its own if obj isn't INVISIBLE */
 /* by_sdesc: always use the short description (show_contents() in a
    classic game) */
@@ -1040,9 +982,10 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
 /* ind_lev=indentation level */
 /* Return 1 if we actually printed something, 0 if obj is invisible */
 {
-  int sdesc_flag; /* True if should print out as sdesc rather than
+  rbool sdesc_flag; /* True if should print out as sdesc rather than
 		as adjective-noun */
-  int i, retval;
+  rbool printed;
+  int i;
   const char *s;
   char *t, *s0;
 
@@ -1070,14 +1013,14 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
     s=s0;
   }
 
-  retval=0;
+  printed=0;
   if (sdesc_flag && tnoun(obj) && noun[obj-first_noun].initdesc!=0) {
-    retval=1;
+    printed=1;
     msgout(noun[obj-first_noun].initdesc,1);
     noun[obj-first_noun].initdesc=0; /* Only show it once */
   }
   else if (!invischeck(s)) {
-    retval=1; /* We're actually going to print something */
+    printed=1; /* We're actually going to print something */
     list_line=1;
     in_list_entry=1;
     for(i=0;i<ind_lev;i++) writestr("   ");
@@ -1086,13 +1029,13 @@ static int print_obj(int obj,int ind_lev,rbool by_sdesc)
     print_obj_where(obj,ind_lev,sdesc_flag);
     if (tnoun(obj) && noun[obj-first_noun].light && noun[obj-first_noun].on
 	&& PURE_OBJ_DESC)
-      sysmsg(220," (Providing light)");
+      sysmsg(SM_GIVES_LIGHT," (Providing light)");
     writeln("");
     in_list_entry=0;
   }
   if (!sdesc_flag)
     rfree(s0);
-  return retval;
+  return printed;
 }
 
 
@@ -1105,7 +1048,7 @@ static int list_contents(int obj,int ind_lev,rbool by_sdesc)
   cnt=0;
 
   contloop(i,obj) {
-      int shown=print_obj(i,ind_lev,by_sdesc);
+      rbool shown=print_obj(i,ind_lev,by_sdesc);
       if (shown) cnt++;
       if (it_open(i) && (shown || !agt_is_classic_runtime()))
 	list_contents(i,ind_lev+1,by_sdesc);
@@ -1245,36 +1188,3 @@ void free_creat_fix(void)
 {
   rfree(creat_fix);
 }
-
-/* ------------------------------------------------------------------- */
-
-int it_contents(integer obj)
-{
-  if (tnoun(obj)) return noun[obj-first_noun].contents;
-  else if (troom(obj)) return room[obj-first_room].contents;
-  else if (tcreat(obj)) return creature[obj-first_creat].contents;
-  else if (obj==LOC_PLAYER) return player_contents;
-  else if (obj==LOC_WORN) return player_worn;
-  else return 0;
-}
-
-rbool it_lockable(integer obj, word nword)
-{
-  if (tnoun(obj)) return noun[obj-first_noun].lockable;
-  else if (it_door(obj,nword)) return 1;
-  else return 0;
-}
-
-rbool it_locked(integer obj, word nword)
-{
-  if (tnoun(obj)) return noun[obj-first_noun].locked;
-  else if (it_door(obj,nword) && room[loc].locked_door) return 1;
-  else return 0;
-}
-
-
-
-
-
-
-

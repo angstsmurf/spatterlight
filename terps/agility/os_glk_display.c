@@ -122,6 +122,10 @@ gagt_display_text_element (const glui32 *string,
       glui32 style;
       assert (attributes && string);
 
+      /* Nothing changes within a run of the same attributes. */
+      if (index > 0 && attributes[index] == attributes[index - 1])
+        continue;
+
       /*
        * Unpack the AGT font attributes for this character, and add fixed
        * width font coercion.
@@ -268,11 +272,9 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
 
     case HINT_NONE:
       gagt_fatal ("GLK: Page buffer line with no font hint");
-      gagt_exit ();
 
     default:
       gagt_fatal ("GLK: Invalid font hint encountered");
-      gagt_exit ();
     }
 
   return style;
@@ -288,10 +290,10 @@ gagt_display_hinted_line (const gagt_lineref_t line, glui32 current_style,
 static void
 gagt_display_tail (glui32 style, int fixed_width)
 {
+  const gagt_string_t *current = gagt_get_current_buffer ();
   style = gagt_display_provide_help_hint (style);
-  gagt_display_text_element (gagt_current_buffer.data,
-                             gagt_current_buffer.attributes,
-                             gagt_current_buffer.length, style, fixed_width);
+  gagt_display_text_element (current->data, current->attributes,
+                             current->length, style, fixed_width);
 }
 
 
@@ -365,7 +367,7 @@ gagt_display_auto (void)
     }
 
   /* If no paragraphs at all, but a current buffer, output a newline. */
-  if (!gagt_get_first_paragraph () && gagt_current_buffer.length > 0)
+  if (!gagt_get_first_paragraph () && gagt_get_current_buffer ()->length > 0)
     glk_put_char ('\n');
 
   gagt_display_tail (style, FALSE);
@@ -427,6 +429,7 @@ gagt_display_manual (int fixed_width)
 static void
 gagt_display_debug (void)
 {
+  const gagt_string_t *current = gagt_get_current_buffer ();
   gagt_lineref_t line;
   char buffer[256];
 
@@ -458,15 +461,15 @@ gagt_display_debug (void)
       glk_put_char ('\n');
     }
 
-  if (gagt_current_buffer.length > 0)
+  if (current->length > 0)
     {
       snprintf (buffer, sizeof(buffer),
                 "__,__->__ A=%-3d L=%-2d I=__ O=__ R=__ %s| ",
-                gagt_current_buffer.allocation, gagt_current_buffer.length,
+                current->allocation, current->length,
                 gagt_help_requested ? "HR" : "__");
       glk_put_string (buffer);
 
-      glk_put_buffer_uni (gagt_current_buffer.data, gagt_current_buffer.length);
+      glk_put_buffer_uni (current->data, current->length);
     }
 
   gagt_help_requested = FALSE;
@@ -490,6 +493,7 @@ gagt_output_flush (void)
    */
   gagt_paragraph_page ();
   gagt_mark_specials ();
+  gagt_examine_page ();
   gagt_assign_font_hints ();
 
   /*
@@ -517,7 +521,6 @@ gagt_output_flush (void)
 
     default:
       gagt_fatal ("GLK: Invalid font mode encountered");
-      gagt_exit ();
     }
 
   /* Empty the buffer, ready for new game strings. */

@@ -6,6 +6,9 @@
 /* This is part of the source for AGiliTy: the (Mostly) Universal  */
 /*       AGT Interpreter                                           */
 
+#ifndef INTERP_H
+#define INTERP_H
+
 /* This file contains variables and data structures used  
     by the interpreter but not read in from the gamefile.
    For the rest of the data structures, see agility.h and
@@ -31,8 +34,7 @@ extern rbool DEBUG_EXEC_VERB; /* This prints out a line indicating each command
 			 that exec_verb() is asked to run */
 extern rbool DEBUG_DISAMBIG; /* Print out dismabiguation debugging info */
 extern rbool DEBUG_SMSG;    /* Print out STANDARD message info */
-
-#define DEBUG_AGT_CMD flag[0]  /* This sends metacommand execution information
+extern rbool DEBUG_AGT_CMD; /* This sends metacommand execution information
 			to either the screen or debugfile, depending on 
 			whether DEBUG_OUT is true or false. */
 
@@ -52,30 +54,13 @@ extern FILE *debugfile; /* Where debugging output should be sent */
 /*  notes 								*/
 /* --------------------------------------------------------------------	*/
 
-/* The following are defined (and described) in agil.c */
-extern rbool PURE_INPUT, PURE_TONE;
+extern rbool PURE_INPUT;  /* Is the input line bold? */
+extern rbool PURE_TONE;   /* Is low level sound enabled? */
 
 extern rbool PURE_DOT; /* Treats period as a letter-character and not
 		      as punctuation. This should be set automatically
 		      during initialization based on whether any words
 		      in the dictionary have dots. */
-
-#define FORCE_PURE_DOT 0  /* This forces the period to be treated as a letter
-			     even if there are no words in the dictionary
-			     containing periods. The only reason to set
-			     this was if you were concerned that knowledge
-			     about the presence or absence of periods in the 
-			     dictionary would give puzzles away. */
-
-
-
-
-#define MEM_MARGIN (16*1024) /* 16K should be enough (SOGGY, the largest AGT
-				game, uses around 12K) */
-#define TAB_SIZE 3     /* Number of spaces in a tab */
-
-
-
 
 /* --------------------------------------------------------------------	*/
 /*  Variables and Flags related to Metaverbs 				*/
@@ -96,7 +81,7 @@ typedef enum {
   PENDING_RESTORE,   /* RESTORE */
   PENDING_RESTART,   /* RESTART */
   PENDING_NEWGAME,   /* agt_newgame(): run another game (Klaustrophobia) */
-  PENDING_QUIT       /* agt_quit() */
+  PENDING_QUIT       /* a test log ended early: leave the program */
 } pending_action;
 extern pending_action pending;
 
@@ -243,8 +228,21 @@ extern short ap,vp,np,pp,op; /* Points to first word in actor, verb, noun,
 
 
 
-/* The following needs to be kept consistant with ext_voc[] in
-   agil.c */
+/* What a particular game adds to the interpreter.  hooks is NULL for all
+   but Klaustrophobia (klaus.c), whose klaus_setup() sets it. */
+typedef struct {
+  void (*text)(const char *s);   /* Sees each string before it is printed */
+  rbool (*save)(void);           /* 1 if it did the SAVE itself */
+  rbool (*restore)(void);        /* 1 if it did the RESTORE itself */
+  rbool (*restore_bytes)(const uchar *buf, long size);
+				 /* 1 if it restored the file's contents */
+  fc_type (*next_part)(void);    /* At the end of the game: the game to go
+				    on to, or NULL */
+} game_hooks;
+extern const game_hooks *hooks;
+
+/* The following needs to be kept consistent with ext_voc[] in
+   language.c and dutch_voc[] in dutch.c */
 typedef enum{wthe,wmy,wa,wan,wthen,wp,wsc,wand,wc,wits,wall,wundo,wlook,wg,
 	       wpick,wgo,wexits,wtalk,wtake,wdoor,wagain,wbut,wexcept,
 	       wscene,weverything,wlistexit,wlistexits,wclose,
@@ -272,19 +270,21 @@ extern short last_he, last_she, last_it, last_they;
 #define AND_MARK (-ext_code[wand])
 #define ALL_MARK (-ext_code[wall])
 
-#define D_END  50    /* Marks end of disambiguation list */
-#define D_AND  51    /* Used to seperate multiple objects during disambig */
-#define D_NOUN 0   /* Noun match */
-#define D_SYN 1    /* Adjective/synonym only match */
-#define D_ADJ 2    /* Adj only match */
-#define D_FLAG 3   /* Flag noun */
-#define D_GLOBAL 4 /* Global noun */
-#define D_PIX 5     /* PIX name */
-#define D_PRO 6      /* Pronoun */
-#define D_ALL  7     /* ALL, or a header to an ALL EXCEPT _ AND _ ... list */
-#define D_INTERN 8     /* Internal nouns: DOOR, SCENE */
-#define D_NUM  9    /* A number, value is in obj */
-#define D_EITHER 10  /* EITHER or ANY, used only to resolve disambiguation */
+enum {
+  D_END=50,  /* Marks end of disambiguation list */
+  D_AND=51,  /* Used to seperate multiple objects during disambig */
+  D_NOUN=0,  /* Noun match */
+  D_SYN=1,  /* Adjective/synonym only match */
+  D_ADJ=2,  /* Adj only match */
+  D_FLAG=3,  /* Flag noun */
+  D_GLOBAL=4,  /* Global noun */
+  D_PIX=5,  /* PIX name */
+  D_PRO=6,  /* Pronoun */
+  D_ALL=7,  /* ALL, or a header to an ALL EXCEPT _ AND _ ... list */
+  D_INTERN=8,  /* Internal nouns: DOOR, SCENE */
+  D_NUM=9,  /* A number, value is in obj */
+  D_EITHER=10  /* EITHER or ANY, used only to resolve disambiguation */
+};
 
 #define D_MARK 0x80   /* Used as a temporary marker, usually to indicate
 			 this noun is being considered for elimination */
@@ -294,11 +294,13 @@ extern short last_he, last_she, last_it, last_they;
 /* --------------------------------------------------------------------	*/
 /* These are used for text boxes (quotes and the title)                 */
 /* --------------------------------------------------------------------	*/
-#define TB_TTL 1   /* We're printing the title */
-#define TB_BOLD 2   /* Print it bold */
-#define TB_BORDER 4 /* Give it a border */
-#define TB_CENTER 8  /* Center the text inside */
-#define TB_NOCENT 16 /* Don't center the whole box */
+enum {
+  TB_TTL=1,  /* We're printing the title */
+  TB_BOLD=2,  /* Print it bold */
+  TB_BORDER=4,  /* Give it a border */
+  TB_CENTER=8,  /* Center the text inside */
+  TB_NOCENT=16  /* Don't center the whole box */
+};
 
 
 /* --------------------------------------------------------------------	*/
@@ -306,6 +308,14 @@ extern short last_he, last_she, last_it, last_they;
 /* --------------------------------------------------------------------	*/
 void print_instructions(fc_type fc);
 void run_game(fc_type fc);
+fc_type new_game(void);  /* The game agt_newgame() named */
+void agt_newgame(fc_type fc);
+void set_default_options(void); /* Mandatory first call */
+void set_test_mode(fc_type fc); 
+    /* This sets up scripting and replaying for testing mode */
+void script(uchar); /* 0=turn off, 1=turn on */
+void logon(void);  /* Turn on logging */
+void replay(int delay); /* REPLAY */
 
 /* --------------------------------------------------------------------	*/
 /* In PARSER.C 								*/
@@ -313,29 +323,41 @@ void run_game(fc_type fc);
 rbool parse(void);  /* Returns true unless there is ambiguity */
 char *menu_cmd(void);  /* A typed command line to run, or NULL */
 void tokenise(char *buff);  /* The line into input[] and in_text[] */
+rbool is_number_word(const char *s, long *val);
+  /* All of s is a base-10 number */
+void tmpobj(parse_rec *objrec); 
+parse_rec *make_parserec(int obj,parse_rec *rec);
+
+
+/* --------------------------------------------------------------------	*/
+/* In MESSAGE.C 								*/
+/* --------------------------------------------------------------------	*/
+
+/* Legal values for gen_sysmsg context; they indicate who is calling it */
+enum {
+  MSG_PARSE=0,  /* The parser */
+  MSG_MAIN=1,  /* The main execution loop */
+  MSG_RUN=2,  /* The routines that execute the player's commands */
+  MSG_DESC=3  /* Printing out description. */
+};
+
+#include "stdmsg.h"  /* The STANDARD message numbers, SM_ */
+void gen_sysmsg(int msgid,char *s,int context,const char *pword);
+/* Prints either STANDARD message <msgid> or default msg <s>;
+   <context> determines what $$ substitutions are meaningful
+   <parseword> gives the $pword$ substitution for MSG_PARSE messages */
+void print_descr(descr_ptr dp,rbool nl);
+void quote(int msgnum);
 
 
 /* --------------------------------------------------------------------	*/
 /* In EXEC.C 								*/
 /* --------------------------------------------------------------------	*/
 
-/* Legal values for gen_sysmsg context; they indicate who is calling it */
-#define MSG_PARSE 0   /* The parser */
-#define MSG_MAIN 1    /* The main execution loop */
-#define MSG_RUN  2   /* The routines that execute the player's commands */
-#define MSG_DESC 3   /* Printing out description. */
-
-void gen_sysmsg(int msgid,char *s,int context,const char *pword);
-/* Prints either STANDARD message <msgid> or default msg <s>;
-   <context> determines what $$ substitutions are meaningful
-   <parseword> gives the $pword$ substitution for MSG_PARSE messages */
-
 void exec(parse_rec *actor,int vnum, parse_rec *lnoun,
 	  word prep, parse_rec *iobj);
 void set_statline(void);
 void newroom(void); 
-void print_descr(descr_ptr dp,rbool nl);
-void quote(int msgnum);
 void print_score(void);
 long read_number(void);
 
@@ -345,7 +367,6 @@ long read_number(void);
 /* --------------------------------------------------------------------	*/
 void init_stack(void);  /* Set up expression stack */
 void clear_stack(void);  /* Set stack back to empty state */
-void set_userstr(int i, const char *s);  /* User string i+1 = s, cut to fit */
 void read_userstr(int i);  /* User string i+1 = a line the player types */
 
 /* --------------------------------------------------------------------	*/
@@ -362,16 +383,24 @@ long load_weight(void); /* Weight the LoadWeight conditions test */
 rbool visible(int item);
 rbool genvisible(parse_rec *dobj);
 int *get_nouns(void);  /* Returns list of in scope nouns */
-void add_object(int loc, int item); /* Adds item to loc's contents list */
-void tmpobj(parse_rec *objrec); 
-parse_rec *make_parserec(int obj,parse_rec *rec);
-rbool is_number_word(const char *s, long *val);
-  /* All of s is a base-10 number (parser.c) */
 void compute_scope(void); /* Sets scope flags for all of the objects */
 void compute_seen(void);  /* Determine HAS_SEEN flag for nouns and creatures */
 
+void init_vals(void);  /* Compute dependent variables
+			  such as totwt, totsize, etc. */
 void init_creat_fix(void);
 void free_creat_fix(void);
+int take_list_line(void); /* Whether the line being ended
+			     belongs to an entry of an object list:
+			     LIST_ENTRY_START for an entry's first line,
+			     which the front end may keep on a line of its
+			     own, LIST_ENTRY_MORE for the rest of a wrapped
+			     entry, 0 for a line outside any list.
+			     print_obj() marks the lines; this reads and
+			     clears the mark, so call it once as each line
+			     ends (os_glk_buffer.c). */
+#define LIST_ENTRY_START 1
+#define LIST_ENTRY_MORE 2
 
 /* ------------------------------------------------------------------- 	*/
 /* The following are intended as building blocks to construct macros  	*/
@@ -407,13 +436,11 @@ void free_creat_fix(void);
 /* --------------------------------------------------------------------	*/
 /* In RUNVERB.C 							*/
 /* --------------------------------------------------------------------	*/
-int check_obj(parse_rec *act, int verbid, 
-	       parse_rec *donum, word prep, parse_rec *ionum);
-void v_undo(void);
+rbool v_undo(void);
 
 
 /* --------------------------------------------------------------------	*/
-/* In AGTDBG.C 								*/
+/* In DISASSEMBLE.C 							*/
 /* --------------------------------------------------------------------	*/
 void debug_cmd_out(int ip,integer op,int arg1,int arg2,int optype);
 void debug_head(int);
@@ -428,13 +455,12 @@ void init_state_sys(void);  /* Must be called before either of the following */
 uchar *getstate(uchar *gs); 
     /* Returns malloc'd block containing game state. */
 void putstate(uchar *gs); /* Restores games state. */
-void init_vals(void);  /* Compute dependent variables
-			  such as totwt, totsize, etc. */
 void restart_game(void);
 
 
 /* --------------------------------------------------------------------	*/
-/* In OS_<whatever>.C 							*/
+/* In OS_GLK.C and the other os_glk_*.c files (the variables are in	*/
+/*  GLOBALS_INTERP.C, like the rest)					*/
 /* --------------------------------------------------------------------	*/
 extern volatile int screen_width, status_width;
 extern int screen_height;
@@ -473,7 +499,6 @@ enum {
 };
 void agt_textcolor(int c);
 void agt_delay(int n); /* n in seconds */
-int agt_rand(int a,int b); /* Return random number from a to b, inclusive */
 rbool agt_deterministic(void); /* The host's testing mode: fixed seeds */
 void agt_newline(void); 
 void agt_puts(const char *s); /* Output string */
@@ -525,19 +550,8 @@ int musiccmd(int cmd,int song); /* an agt_music_cmd */
 /* --------------------------------------------------------------------	*/
 /* In INTERFACE.C 							*/
 /* --------------------------------------------------------------------	*/
-/* init_interface() (in os_?????.c) is responsible for initializing these */
+/* init_interface() (in os_glk.c) is responsible for initializing these */
 extern rbool par_fill_on, center_on;
-int take_list_line(void); /* (object.c) Whether the line being ended
-			     belongs to an entry of an object list:
-			     LIST_ENTRY_START for an entry's first line,
-			     which the front end may keep on a line of its
-			     own, LIST_ENTRY_MORE for the rest of a wrapped
-			     entry, 0 for a line outside any list.
-			     print_obj() marks the lines; this reads and
-			     clears the mark, so call it once as each line
-			     ends (os_glk_buffer.c). */
-#define LIST_ENTRY_START 1
-#define LIST_ENTRY_MORE 2
 extern rbool textbold;  /* Is the text currently bold? */
 
 void wait_return(void);
@@ -560,26 +574,15 @@ typedef enum {
 
 genfile get_user_file(int ft); /* an agt_file_kind */
 void set_default_filenames(fc_type fc);
-void script(uchar); /* 0=turn off, 1=turn on */
-void logon(void);  /* Turn on logging */
 void close_pfile(genfile f, int ft); /* an agt_file_kind */
-void replay(int delay); /* REPLAY */
 rbool yesno(const char*);
 void textbox(char *(txt[]),int len,unsigned long flags);
 void padout(int padleng); /* Outputs padleng spaces */
 #define MENU_TYPED (-2)  /* agt_menu: the player typed a command instead */
 int agt_menu(char *header,int size,int width,menuentry *menu,char **typed);
-fc_type new_game(void); 
-
-void set_test_mode(fc_type fc); 
-    /* This sets up scripting and replaying for testing mode */
-
 /* These are intended to be called by the os layer */
 void print_statline(void); 
 
-void agt_quit(void);
-void agt_newgame(fc_type fc);
-void set_default_options(void); /* Mandatory first call */
 
 /* --------------------------------------------------------------------	*/
 /* Object manipulation macros 						*/
@@ -591,6 +594,4 @@ void set_default_options(void); /* Mandatory first call */
 
 #define tdoor(x) ((x)==-ext_code[wdoor])
 
-
-
-
+#endif /* INTERP_H */

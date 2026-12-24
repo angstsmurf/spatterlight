@@ -9,7 +9,7 @@
     gamedata.c defines (n, v, r, i, o, l and AGT_*); the enum ignores them.
 
     The opcode numbers are those of the "ideal" format the readers translate
-    every version into (gamedata.c's FIX_LIST), not any one file format's.
+    every version into (agtread.c's FIX_LIST), not any one file format's.
 */
 
 #ifndef AGIL_OPCODES_H

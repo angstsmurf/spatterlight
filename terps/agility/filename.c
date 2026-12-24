@@ -31,17 +31,14 @@ static const struct {
   {"",     "rb",NULL},  /* fNONE */
   {DA1,    "rb",NULL}, {DA2,"rb",NULL}, {DA3,"rb",NULL}, {DA4,"rb",NULL},
   {DA5,    "rb",NULL}, {DA6,"rb",NULL}, {DSS,"rb",NULL},
-  {pHNT,   "rb",NULL}, {pOPT,"rb",NULL}, {pTTL,"rb",NULL},
+  {pOPT,   "rb",NULL}, {pTTL,"rb",NULL},
   {pSAV,   "rb","wb"},
   {pSCR,   "r", "a"},   /* Written with "w" in batch and test modes */
   {pLOG,   "r", "w"},
   {pAGX,   "rb","wb"},
-  {pINS,   "rb",NULL}, {pVOC,"rb",NULL}, {pCFG,"rb",NULL},
-  {pAGT,   "rb",NULL}, {pDAT,"rb",NULL}, {pMSG,"rb",NULL},
-  {pCMD,   "rb",NULL}, {pSTD,"rb",NULL},
-  {AGTpSTD,"rb",NULL}   /* fAGT_STD */
+  {pINS,   "rb",NULL}, {pVOC,"rb",NULL}, {pCFG,"rb",NULL}
 };
-_Static_assert(sizeof(ftinfo)/sizeof(ftinfo[0])==fAGT_STD+1,
+_Static_assert(sizeof(ftinfo)/sizeof(ftinfo[0])==fCFG+1,
 	       "ftinfo needs an entry for each filetype");
 
 #define extname(ft) (ftinfo[ft].ext)
@@ -50,7 +47,7 @@ _Static_assert(sizeof(ftinfo)/sizeof(ftinfo[0])==fAGT_STD+1,
 /* rw is true if we are writing, false if we are reading. */
 static const char *filetype_info(filetype ft, rbool rw)
 {
-  if (ft<fNONE || ft>fAGT_STD)
+  if (ft<fNONE || ft>fCFG)
     fatal("INTERNAL ERROR: Invalid filetype.");
   if (!rw) return ftinfo[ft].readmode;
   if (ft==fSCR && (BATCH_MODE || make_test)) return "w";
@@ -71,11 +68,6 @@ static rbool compat_ext(filetype ft, filetype ft_base)
 
   if (ft_base==fSAV || ft_base==fSCR || ft_base==fLOG)
     return (ft==ft_base);
-
-  if (ft_base==fAGT) {  /* Source code */
-    return (ft>=fAGT && ft<=fCMD) 
-      || ft==fTTL || ft==fCFG;
-  }
 
   fatal("INTERNAL ERROR: Invalid file class.");
   return 0;
@@ -125,7 +117,7 @@ static int search_for_ext(const char *name, filetype base_ft,
   *pft=fNONE;
   len=strlen(name);
   if (len==0) return 0;
-  for(t=fNONE+1;t<=fSTD;t++) 
+  for(t=fNONE+1;t<=fCFG;t++) 
     if (compat_ext(t,base_ft)) {
       xlen=strlen(extname(t));
       if (xlen==0 || xlen>len) continue;
@@ -169,8 +161,6 @@ char *formal_name(fc_type fc, filetype ft)
 {
   if (ft==fNONE)
     return rstrdup(fc->shortname);
-  if (ft==fAGT_STD)
-    return rstrdup(AGTpSTD);
   return assemble_filename("",fc->shortname,extname(ft));
 }
 
@@ -196,24 +186,6 @@ fc_type init_file_context(const char *name,filetype ft)
   return fc;
 }
 
-
-/* This creates new file contexts from old. */
-/* This is used to create save/log/script filenames from the game name.
-   With no name the new context has the game's short name, folder
-   included. */
-fc_type convert_file_context(fc_type fc,filetype ft,const char *name)
-{
-  file_context_rec *nfc;
-
-  if (name!=NULL)
-    return init_file_context(name,ft);
-  nfc=rmalloc(sizeof(file_context_rec));
-  nfc->gamename=NULL;
-  nfc->shortname=rstrdup(fc->shortname);
-  nfc->ext=NULL;
-  nfc->ft=fNONE;
-  return nfc;
-}
 
 void release_file_context(fc_type *pfc)
 {
@@ -270,10 +242,6 @@ static genfile findread(file_context_rec *fc, filetype ft)
 
   f=NULL;
 
-  if (ft==fAGT_STD) {
-    f=try_open_file(AGTpSTD,"",filetype_info(ft,0));
-    return f;
-  }
   if (ft==fAGX || ft==fNONE)  /* Try opening w/o added extension */
     f=try_open_file(fc->shortname,fc->ext,filetype_info(ft,0));
   if (f==NULL)
@@ -326,30 +294,18 @@ rbool fileexist(fc_type fc, filetype ft)
 }
 
 
-genfile writeopen(fc_type fc, filetype ft, 
-		  file_id_type *pfileid, char **errstr)
+genfile writeopen(fc_type fc, filetype ft, char **errstr)
 {
   char *name;
   genfile f;
 
   *errstr=NULL;
-  name=NULL;
-
   name=assemble_filename(NULL,fc->shortname,extname(ft));
   f=fopen(name,filetype_info(ft,1));
   if (f==NULL)
     *errstr=cannot_open(name,errno);
-  if (pfileid==NULL)
-    rfree(name);
-  else 
-    *pfileid=(void*)name;
+  rfree(name);
   return f;
-}
-
-
-rbool filevalid(genfile f, filetype ft)
-{
-  return (f!=NULL);
 }
 
 
@@ -406,10 +362,9 @@ void readclose(genfile f)
     fatal(strerror(errno));
 }
 
-void writeclose(genfile f, file_id_type fileid)
+void writeclose(genfile f)
 {
   assert(f!=NULL);
-  rfree(fileid);  
   fclose(f);
 }
 
@@ -430,12 +385,6 @@ void textrewind(genfile f)
 {
   assert(f!=NULL);
   rewind(f);
-}
-
-
-genfile badfile(filetype ft)
-{
-  return NULL;
 }
 
 

@@ -42,14 +42,47 @@
 #define NSTRINGS 91
 #define DGROUP 0xAB90L    /* Where DGROUP starts in the unpacked image */
 
+/* Unpacks src[0..n) into the end of dst[0..dlen); 0 if it does not fit. */
+static rbool exepack_runs(const uchar *src, long n, uchar *dst, long dlen)
+{
+  long i, j, len;
+  uchar cmd;
+
+  i = n;
+  while (i > 0 && src[i - 1] == 0xFF) i--;
+  j = dlen;
+  do {
+    if (i < 3) return 0;
+    cmd = src[i - 1];
+    len = src[i - 2] << 8 | src[i - 3];
+    i -= 3;
+    switch (cmd & 0xFE) {
+    case 0xB0:   /* Fill with the byte before */
+      if (i < 1 || j < len) return 0;
+      memset(dst + j - len, src[i - 1], len);
+      i--;
+      break;
+    case 0xB2:   /* Copy the bytes before */
+      if (i < len || j < len) return 0;
+      memmove(dst + j - len, src + i - len, len);
+      i -= len;
+      break;
+    default:
+      return 0;
+    }
+    j -= len;
+  } while (!(cmd & 1));
+  return 1;
+}
+
 /* Unpacks an EXEPACKed program's image (Microsoft's packer: a 16-byte
    header at the start of its code segment, the packed data before it, read
    backwards in runs that fill or copy).  rmalloc'd, NULL if the file is
    not such a program. */
 static uchar *exepack_unpack(const uchar *d, long n, long *img_len)
 {
-  long hdr, cs, st, i, j, dlen, len;
-  uchar *dst, cmd;
+  long hdr, cs, st, dlen;
+  uchar *dst;
 
   if (n < 64 || d[0] != 'M' || d[1] != 'Z') return NULL;
   hdr = (d[8] | d[9] << 8) * 16L;
@@ -66,32 +99,12 @@ static uchar *exepack_unpack(const uchar *d, long n, long *img_len)
   memset(dst, 0, dlen);
   memcpy(dst, d + hdr, cs);
   /* The packed data is d[hdr .. st); the runs are read from its end */
-  i = cs;
-  while (i > 0 && d[hdr + i - 1] == 0xFF) i--;
-  j = dlen;
-  for (;;) {
-    if (i < 3) goto bad;
-    cmd = d[hdr + i - 1];
-    len = d[hdr + i - 2] << 8 | d[hdr + i - 3];
-    i -= 3;
-    if ((cmd & 0xFE) == 0xB0) {
-      if (i < 1 || j < len) goto bad;
-      memset(dst + j - len, d[hdr + i - 1], len);
-      i--;
-      j -= len;
-    } else if ((cmd & 0xFE) == 0xB2) {
-      if (i < len || j < len) goto bad;
-      memmove(dst + j - len, d + hdr + i - len, len);
-      i -= len;
-      j -= len;
-    } else goto bad;
-    if (cmd & 1) break;
+  if (!exepack_runs(d + hdr, cs, dst, dlen)) {
+    rfree(dst);
+    return NULL;
   }
   *img_len = dlen;
   return dst;
- bad:
-  rfree(dst);
-  return NULL;
 }
 
 /* The program's strings, in order: str[k] and its length len[k]. */
@@ -115,38 +128,65 @@ static int find_strings(const uchar *img, long n, const uchar **str,
   return k;
 }
 
-/* The order the program prints in.  E_TEXT k prints string k; E_HEAD k s
-   clears the screen and prints the header (string 6, PRINT USING) with
-   room name k and the score base+s; E_WAIT prints string 7 and waits for
-   a key; E_BLANK n prints n empty lines; E_TURNS and E_SCORE are the last
-   two lines (strings 3 and 4, PRINT USING). */
-enum { E_END, E_TEXT, E_HEAD, E_WAIT, E_BLANK, E_TURNS, E_SCORE };
-#define T(k) E_TEXT, k
-#define H(k, s) E_HEAD, k, s
-#define W E_WAIT
-#define B(n) E_BLANK, n
+/* Strings with a part of their own */
+enum { STR_FILE=1, STR_TURNS=3, STR_SCORE=4, STR_HEAD=6, STR_WAIT=7 };
 
-static const uchar order[] = {
-  H(8, 0), T(9), B(1), T(10), T(11), T(12), T(13), B(1), T(14), T(15),
-  B(12), W,
-  H(16, 10), B(1), T(17), T(18), T(19), B(1), T(20), B(1), W,
-  T(21), T(22), T(23), T(24), T(25), T(26), T(27), T(28), T(29), B(1),
-  T(30), B(1), W,
-  H(31, 20), B(1), T(32), T(33), T(34), B(1), T(35), B(1), W,
-  T(36), T(37), T(38), T(39), T(40), T(41), B(6), W,
-  H(42, 30), B(1), T(43), T(44), B(1), T(45), B(1), W,
-  T(46), T(47), B(1), T(48), B(9), W,
-  H(49, 50), B(1), T(50), T(51), B(1), T(52), B(1), W,
-  T(53), T(54), B(11), W,
-  H(55, 70), B(1), T(56), T(57), T(58), B(1), T(59), B(1), W,
-  T(60), T(61), T(62), T(63), B(1), T(64), T(65), B(1), T(66), B(3), W,
-  H(67, 90), T(68), T(69), T(70), T(71), B(1), T(72), B(1), W,
-  T(73), T(74), B(1), T(75), T(76), T(77), T(78), T(79), T(80), T(81),
-  B(1), T(82), W,
-  H(83, 110), B(1), T(84), T(85), T(86), T(87), T(88), T(89), B(1), W,
-  T(2), B(1), E_TURNS, B(1), E_SCORE, T(5),
-  E_END
+#define FIRST_ROOM_ADJ 9   /* Added to the score before the first room */
+#define LAST_ROOM_ADJ 110  /* and after the last */
+
+/* What the program does, in order */
+typedef enum {
+  E_TEXT,   /* Print string n */
+  E_HEAD,   /* Clear the screen and print the header (STR_HEAD, PRINT USING)
+	       with string n, a room's name, and the score plus score */
+  E_WAIT,   /* Print STR_WAIT and wait for a key */
+  E_BLANK,  /* Print n empty lines */
+  E_TURNS,  /* Print STR_TURNS, PRINT USING */
+  E_SCORE   /* Print STR_SCORE, PRINT USING */
+} step_kind;
+
+static const struct {
+  uchar kind;   /* step_kind */
+  uchar n, score;
+} order[] = {
+  {E_HEAD, 8, 0}, {E_TEXT, 9, 0}, {E_BLANK, 1, 0}, {E_TEXT, 10, 0},
+  {E_TEXT, 11, 0}, {E_TEXT, 12, 0}, {E_TEXT, 13, 0}, {E_BLANK, 1, 0},
+  {E_TEXT, 14, 0}, {E_TEXT, 15, 0}, {E_BLANK, 12, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 16, 10}, {E_BLANK, 1, 0}, {E_TEXT, 17, 0}, {E_TEXT, 18, 0},
+  {E_TEXT, 19, 0}, {E_BLANK, 1, 0}, {E_TEXT, 20, 0}, {E_BLANK, 1, 0},
+  {E_WAIT, 0, 0}, {E_TEXT, 21, 0}, {E_TEXT, 22, 0}, {E_TEXT, 23, 0},
+  {E_TEXT, 24, 0}, {E_TEXT, 25, 0}, {E_TEXT, 26, 0}, {E_TEXT, 27, 0},
+  {E_TEXT, 28, 0}, {E_TEXT, 29, 0}, {E_BLANK, 1, 0}, {E_TEXT, 30, 0},
+  {E_BLANK, 1, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 31, 20}, {E_BLANK, 1, 0}, {E_TEXT, 32, 0}, {E_TEXT, 33, 0},
+  {E_TEXT, 34, 0}, {E_BLANK, 1, 0}, {E_TEXT, 35, 0}, {E_BLANK, 1, 0},
+  {E_WAIT, 0, 0}, {E_TEXT, 36, 0}, {E_TEXT, 37, 0}, {E_TEXT, 38, 0},
+  {E_TEXT, 39, 0}, {E_TEXT, 40, 0}, {E_TEXT, 41, 0}, {E_BLANK, 6, 0},
+  {E_WAIT, 0, 0},
+  {E_HEAD, 42, 30}, {E_BLANK, 1, 0}, {E_TEXT, 43, 0}, {E_TEXT, 44, 0},
+  {E_BLANK, 1, 0}, {E_TEXT, 45, 0}, {E_BLANK, 1, 0}, {E_WAIT, 0, 0},
+  {E_TEXT, 46, 0}, {E_TEXT, 47, 0}, {E_BLANK, 1, 0}, {E_TEXT, 48, 0},
+  {E_BLANK, 9, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 49, 50}, {E_BLANK, 1, 0}, {E_TEXT, 50, 0}, {E_TEXT, 51, 0},
+  {E_BLANK, 1, 0}, {E_TEXT, 52, 0}, {E_BLANK, 1, 0}, {E_WAIT, 0, 0},
+  {E_TEXT, 53, 0}, {E_TEXT, 54, 0}, {E_BLANK, 11, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 55, 70}, {E_BLANK, 1, 0}, {E_TEXT, 56, 0}, {E_TEXT, 57, 0},
+  {E_TEXT, 58, 0}, {E_BLANK, 1, 0}, {E_TEXT, 59, 0}, {E_BLANK, 1, 0},
+  {E_WAIT, 0, 0}, {E_TEXT, 60, 0}, {E_TEXT, 61, 0}, {E_TEXT, 62, 0},
+  {E_TEXT, 63, 0}, {E_BLANK, 1, 0}, {E_TEXT, 64, 0}, {E_TEXT, 65, 0},
+  {E_BLANK, 1, 0}, {E_TEXT, 66, 0}, {E_BLANK, 3, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 67, 90}, {E_TEXT, 68, 0}, {E_TEXT, 69, 0}, {E_TEXT, 70, 0},
+  {E_TEXT, 71, 0}, {E_BLANK, 1, 0}, {E_TEXT, 72, 0}, {E_BLANK, 1, 0},
+  {E_WAIT, 0, 0}, {E_TEXT, 73, 0}, {E_TEXT, 74, 0}, {E_BLANK, 1, 0},
+  {E_TEXT, 75, 0}, {E_TEXT, 76, 0}, {E_TEXT, 77, 0}, {E_TEXT, 78, 0},
+  {E_TEXT, 79, 0}, {E_TEXT, 80, 0}, {E_TEXT, 81, 0}, {E_BLANK, 1, 0},
+  {E_TEXT, 82, 0}, {E_WAIT, 0, 0},
+  {E_HEAD, 83, 110}, {E_BLANK, 1, 0}, {E_TEXT, 84, 0}, {E_TEXT, 85, 0},
+  {E_TEXT, 86, 0}, {E_TEXT, 87, 0}, {E_TEXT, 88, 0}, {E_TEXT, 89, 0},
+  {E_BLANK, 1, 0}, {E_WAIT, 0, 0}, {E_TEXT, 2, 0}, {E_BLANK, 1, 0},
+  {E_TURNS, 0, 0}, {E_BLANK, 1, 0}, {E_SCORE, 0, 0}, {E_TEXT, 5, 0}
 };
+#define NSTEPS (int)(sizeof order / sizeof order[0])
 
 /* QuickBASIC's PRINT USING for one numeric field of n '#'s: right-aligned,
    with a '%' in front if the number does not fit.  Writes no further than
@@ -200,15 +240,14 @@ static void put_line(const char *s, int n)
   writeln(buf);
 }
 
-void klaus_endgame(long turns, long base)
+void klaus_endgame(long dsize, long adj)
 {
   char line[200];
   const uchar *str[NSTRINGS];
   int len[NSTRINGS];
   uchar *exe, *img;
   long n, img_len, num[2];
-  const uchar *p;
-  long i;
+  int i, j, k;
 
   exe = (uchar*)game_folder_read(hold_fc, "ENDGAME.EXE", &n);
   if (exe == NULL) return;
@@ -220,42 +259,45 @@ void klaus_endgame(long turns, long base)
   rfree(exe);
   if (img == NULL) return;
   if (find_strings(img, img_len, str, len) != NSTRINGS
-      || len[1] != 10 || memcmp(str[1], "CLAUSE.$AV", 10) != 0) {
+      || len[STR_FILE] != 10 || memcmp(str[STR_FILE], "CLAUSE.$AV", 10) != 0) {
     rfree(img);
     return;
   }
 
   /* A screen of its own, laid out by line, so in the fixed-width font */
   agt_textcolor(AGT_FIXED_FONT);
-  base += 9;
-  for (p = order; *p != E_END; ) {
-    switch (*p++) {
+  adj += FIRST_ROOM_ADJ;
+  for (i = 0; i < NSTEPS; i++) {
+    k = order[i].n;
+    switch ((step_kind)order[i].kind) {
     case E_TEXT:
-      put_line((const char*)str[*p], len[*p]);
-      p++;
+      put_line((const char*)str[k], len[k]);
       break;
     case E_HEAD:
       agt_clrscr();
-      num[0] = base + p[1];
-      num[1] = turns;
-      print_using(line, sizeof line, str[6], len[6], str[p[0]], len[p[0]],
-		  num);
+      num[0] = adj + order[i].score;
+      num[1] = dsize;
+      print_using(line, sizeof line, str[STR_HEAD], len[STR_HEAD],
+		  str[k], len[k], num);
       put_line(line, strlen(line));
-      p += 2;
       break;
     case E_WAIT:
-      put_line((const char*)str[7], len[7]);
+      put_line((const char*)str[STR_WAIT], len[STR_WAIT]);
       agt_waitkey();
       break;
     case E_BLANK:
-      for (i = 0; i < *p; i++) writeln("");
-      p++;
+      for (j = 0; j < k; j++) writeln("");
       break;
     case E_TURNS:
+      num[0] = dsize;   /* What the program calls the turns */
+      print_using(line, sizeof line, str[STR_TURNS], len[STR_TURNS],
+		  NULL, 0, num);
+      put_line(line, strlen(line));
+      break;
     case E_SCORE:
-      num[0] = (p[-1] == E_TURNS) ? turns : base + 110;
-      print_using(line, sizeof line, str[p[-1] == E_TURNS ? 3 : 4],
-		  len[p[-1] == E_TURNS ? 3 : 4], NULL, 0, num);
+      num[0] = adj + LAST_ROOM_ADJ;
+      print_using(line, sizeof line, str[STR_SCORE], len[STR_SCORE],
+		  NULL, 0, num);
       put_line(line, strlen(line));
       break;
     }

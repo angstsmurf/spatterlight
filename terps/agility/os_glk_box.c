@@ -34,7 +34,6 @@
 static unsigned long gagt_box_flags = 0;
 static int gagt_box_busy = FALSE,
            gagt_box_width = 0,
-           gagt_box_height = 0,
            gagt_box_startx = 0;
 
 
@@ -92,7 +91,6 @@ agt_makebox (int width, int height, unsigned long flags)
   gagt_box_busy = TRUE;
   gagt_box_flags = flags;
   gagt_box_width = width;
-  gagt_box_height = height;
 
   /* If no centering requested, set the indent to zero. */
   if (gagt_box_flags & TB_NOCENT)

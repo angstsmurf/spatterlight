@@ -21,8 +21,7 @@
 
 #include "agility.h"
 #include "interp.h"
-#include "dutch.h"
-#include "klaus.h"
+#include "language.h"
 
 
 /* pictcmd() and agt_picture_available() are in os_glk_pictures.c, and
@@ -35,12 +34,15 @@
 
 
 /* Used for paragraph filling: how writestr() last ended a line */
-enum { FILL_NONE=0,
-       FILL_WRAPPED=1,  /* it wrapped a line */
-       FILL_SPACES=2 }; /* it wrapped only because of excess spaces,
+typedef enum {
+  FILL_NONE=0,
+  FILL_WRAPPED=1,  /* it wrapped a line */
+  FILL_SPACES=2    /* it wrapped only because of excess spaces,
 			   which were discarded, and has issued the
 			   new-line already */
+} fill_state;
 
+#define TAB_SIZE 3     /* Number of spaces in a tab */
 #define LINEBUFF_SIZE 100
 #define WRITE_COLLECT_MAX 90  /* writestr() stops collecting a segment
 				 here; a tab may add TAB_SIZE more */
@@ -53,7 +55,7 @@ static struct {
   rbool savenl;     /* A wrapped line's new-line is held back, for
 		       writestr() to turn into a space if the next line
 		       starts with a letter or digit */
-  rbool needfill;   /* FILL_ */
+  fill_state needfill;
   rbool quotemode;  /* textbox(): truncate instead of wrapping */
 } out;
 
@@ -94,7 +96,7 @@ void close_pfile(genfile f, int ft)
      /* ft is the agt_file_kind f was opened as */
 {
   if (ft==AGT_SCRIPT || ft==AGT_LOG_WRITE)
-    writeclose(f,NO_FILE_ID);
+    writeclose(f);
   else 
     readclose(f);
 }
@@ -106,7 +108,7 @@ static char *get_log(void)
   char *s;
   static int dead_log;
 
-  if (!filevalid(log_in,fLOG)) {  /* We are finishing up */
+  if (log_in==NULL) {  /* We are finishing up */
     if (++dead_log>100) fatal("Internal error: LOG.");
     assert(BATCH_MODE);
     s=rmalloc(2);
@@ -119,12 +121,11 @@ static char *get_log(void)
   readln(log_in,s,1000);
   if (texteof(log_in)) {  /* Reached end of logfile */
     close_pfile(log_in,AGT_LOG_READ);
-    log_in=BAD_TEXTFILE;
+    log_in=NULL;
     if (BATCH_MODE) {
       writeln("");
       writeln("ERROR: Unexpected end of log file.");
-      agt_quit(); /* This doesn't actually quit; it just sets things
-		     up so we *will* quit. */
+      pending=PENDING_QUIT;
       dead_log=0;
     } else {
       logflag&=~LOG_REPLAYING;    
@@ -323,7 +324,7 @@ void writestr(const char *s)
   char c;
   int endmark, old_x;
 
-  klaus_watch(s);
+  if (hooks!=NULL) hooks->text(s);
   if (out.savenl) {
     assert(par_fill_on);
     if (!isalnum(s[0])) agt_newline();
@@ -574,7 +575,7 @@ void prompt_out(int n)
   if (PURE_INPUT && n==PROMPT_COMMAND) agt_textcolor(AGT_EMPHASIS);
   if (n==PROMPT_COMMAND) {
     agt_newline();
-    gen_sysmsg(1,">",MSG_MAIN,NULL);
+    gen_sysmsg(SM_PROMPT,">",MSG_MAIN,NULL);
   }
   if (n==PROMPT_QUESTION) agt_puts("? ");
   agt_textcolor(AGT_NORMAL);
@@ -606,104 +607,9 @@ rbool yesno(const char *s)
     if (c!='y') 
       writestr(runtime_str(RS_YES_OR_NO));
     c=tolower(agt_getchar());
-    if (dutch_agt && c=='j') c='y';
+    if (c==lang->yes_key) c='y';
   } while (c!='y' && c!='n' && !quitflag);
   return (c=='y');
 }
 
 
-void set_test_mode(fc_type fc)
-{
-  char *errstr;
-
-  log_in=readopen(fc,fLOG,&errstr);
-
-  if (make_test) {
-    if (errstr==NULL)
-      fatal("Log file already exists.");    
-    log_out=writeopen(fc,fLOG,NULL,&errstr);
-    if (errstr!=NULL)
-      fatal("Couldn't create log file.");    
-    logflag=LOG_WRITING;
-    return;
-  }
-
-  logdelay=0;
-  if (errstr!=NULL)
-    fatal("Couldn't open log file.");
-  logflag=LOG_REPLAYING;
-
-  script_on=1;
-  scriptfile=writeopen(fc,fSCR,NULL,&errstr);
-  if (errstr!=NULL)
-    fatal("Couldn't open script file.");
-}
-
-
-void script(uchar onp)
-{
-  if (onp==script_on)
-    if (onp==0) writeln("Scripting wasn't on.");
-    else writeln("Scripting is already on.");
-  else if (onp==1) {
-    scriptfile=get_user_file(AGT_SCRIPT);
-    if (filevalid(scriptfile,fSCR)) script_on=1;
-  } else if (filevalid(scriptfile,fSCR)) {    
-    close_pfile(scriptfile,AGT_SCRIPT);
-    scriptfile=BAD_TEXTFILE;
-    script_on=0;
-  }
-}
-
-
-void logon(void)
-{
-  if (logflag&LOG_WRITING) {
-    writeln("Already logging");
-    return;}
-  log_out=get_user_file(AGT_LOG_WRITE);
-  if (filevalid(log_out,fLOG))
-    logflag|=LOG_WRITING;
-}
-
-void replay(int delay)
-{
-  if (logflag&LOG_REPLAYING) return; /* Nested replays are meaningless */
-  log_in=get_user_file(AGT_LOG_READ);
-  if (filevalid(log_in,fLOG)) {
-    logflag|=LOG_REPLAYING;
-    logdelay=delay;
-  }
-}
-
-
-void agt_quit(void)
-{
-  pending=PENDING_QUIT;
-}
-
-
-/* This should be rmalloc'd */
-static fc_type newgame_fc;
-
-fc_type new_game(void)
-{
-  return newgame_fc;
-}
-
-void agt_newgame(fc_type fc)
-{
-  newgame_fc=fc;
-  pending=PENDING_NEWGAME;
-}
-
-void set_default_options(void)
-{
-  init_flags();
-  flag=rmalloc(sizeof(rbool));
-  debug_parse=0;
-  DEBUG_AGT_CMD=0;
-  DEBUG_EXEC_VERB=0;
-  DEBUG_DISAMBIG=0;
-  DEBUG_SMSG=0;
-}

@@ -19,9 +19,8 @@
  */
 
 /*
- * os_glk_util.c -- Utility functions: fatal errors, non-failing malloc, case-blind
- * string compares, debug output, and the two os_none.c leftovers
- * (agt_tone, agt_rand), and agt_deterministic.
+ * os_glk_util.c -- Utility functions: fatal errors, non-failing malloc,
+ * UTF-32 string helpers and debug output.
  */
 
 #include "os_glk_internal.h"
@@ -34,8 +33,7 @@
 /*
  * gagt_fatal()
  *
- * Fatal error handler.  The function returns, expecting the caller to
- * abort() or otherwise handle the error.
+ * Fatal error handler.  Reports the error and exits; it does not return.
  */
 static const char *const GAGT_FATAL_PLEA =
   "Please record the details of this error, try to"
@@ -53,7 +51,7 @@ gagt_fatal (const char *string)
     {
       fprintf (stderr, "\n\nINTERNAL ERROR: %s\n\n%s", string,
                GAGT_FATAL_PLEA);
-      return;
+      gagt_exit ();
     }
 
   /* Cancel all possible pending window input events. */
@@ -67,6 +65,7 @@ gagt_fatal (const char *string)
   glk_put_string ((char *) string);
   glk_put_string ("\n\n");
   glk_put_string ((char *) GAGT_FATAL_PLEA);
+  gagt_exit ();
 }
 
 
@@ -74,7 +73,7 @@ gagt_fatal (const char *string)
  * gagt_malloc()
  * gagt_realloc()
  *
- * Non-failing malloc and realloc; call gagt_fatal() and exit if memory
+ * Non-failing malloc and realloc; call gagt_fatal() if memory
  * allocation fails.
  */
 void *
@@ -84,13 +83,23 @@ gagt_malloc (size_t size)
 
   pointer = malloc (size);
   if (!pointer)
-    {
-      gagt_fatal ("GLK: Out of system memory");
-      gagt_exit ();
-    }
+    gagt_fatal ("GLK: Out of system memory");
 
   return pointer;
 }
+
+void *
+gagt_realloc (void *ptr, size_t size)
+{
+  void *pointer;
+
+  pointer = realloc (ptr, size);
+  if (!pointer)
+    gagt_fatal ("GLK: Out of system memory");
+
+  return pointer;
+}
+
 
 /* Close *stream, if open, and set it to NULL. */
 void
@@ -101,21 +110,6 @@ gagt_close_stream (strid_t *stream)
       glk_stream_close (*stream, NULL);
       *stream = NULL;
     }
-}
-
-void *
-gagt_realloc (void *ptr, size_t size)
-{
-  void *pointer;
-
-  pointer = realloc (ptr, size);
-  if (!pointer)
-    {
-      gagt_fatal ("GLK: Out of system memory");
-      gagt_exit ();
-    }
-
-  return pointer;
 }
 
 
@@ -185,6 +179,22 @@ gagt_strlen_uni (const glui32 *s)
 
 
 /*
+ * gagt_strcmp_uni()
+ *
+ * strcmp() for zero-terminated UTF-32 strings.
+ */
+int
+gagt_strcmp_uni (const glui32 *s1, const glui32 *s2)
+{
+  /* Compares the terminators too, so "ABC" and "ABCD" differ. */
+  for (; *s1 == *s2; s1++, s2++)
+    if (*s1 == 0)
+      return 0;
+  return *s1 > *s2 ? 1 : -1;
+}
+
+
+/*
  * gagt_strncasecmpuni()
  *
  * strncasecmp() for a Glk Unicode buffer against a char string, comparing
@@ -233,56 +243,4 @@ gagt_debug (const char *function, const char *format, ...)
       fprintf (debugfile, ")\n");
       fflush (debugfile);
     }
-}
-
-
-/*---------------------------------------------------------------------*/
-/*  Functions not ported - functionally unchanged from os_none.c       */
-/*---------------------------------------------------------------------*/
-
-/*
- * agt_tone()
- *
- * Produce a hz-Hertz sound for ms milliseconds.  The Tone(hz,ms) opcode is
- * already gated engine-side by PURE_TONE && sound_on (token.c); the app gates
- * playback further on theme.doSound.  We reuse the same synthesised square-wave
- * BEEP path the ZX Spectrum tones ride.  This is non-blocking (the original DOS
- * agt_tone blocked for the duration), but consecutive Tone calls are chained
- * back-to-back by the app, which preserves AGT melodies.
- */
-void
-agt_tone (int hz, int ms)
-{
-  gagt_debug ("agt_tone", "hz=%d, ms=%d", hz, ms);
-  win_beep_freq (hz, ms);
-}
-
-
-/*
- * agt_rand()
- *
- * Return random number from a to b inclusive.  All randomness now flows
- * through get_random() (random.c), which draws from the shared
- * erkyrath_random() generator and handles deterministic seeding; agt_rand()
- * remains only as the os-layer entry point declared by interp.h.
- */
-int
-agt_rand (int a, int b)
-{
-  int result = get_random (a, b);
-  gagt_debug ("agt_rand", "a=%d, b=%d -> %d", a, b, result);
-  return result;
-}
-
-/*
- * agt_deterministic()
- *
- * Whether the host is in its testing mode, when the game's random numbers
- * are to repeat from run to run (random.c seeds them the same).  Gargoyle
- * has no testing mode.
- */
-rbool
-agt_deterministic (void)
-{
-  return gli_determinism != 0;
 }

@@ -564,8 +564,8 @@ static file_info fi_flagrec[]={  /* Ext R2-R2 */
 /* "0" pointers in this case will actually be equal to static_str
    (since that is the base point for all pointers to static strings.) */
 
-const char base_yesstr[]="yes";
-const char base_nostr[]="no";
+static const char base_yesstr[]="yes";
+static const char base_nostr[]="no";
 
 static void conv_fstr(const char **s, rbool yes, rbool to_intern) 
 {
@@ -597,14 +597,13 @@ static void fix_objflag_str(rbool to_intern)
 /* ------------------------------------------------------------- */
 
 
+/* Where the description block starts in the AGX file, which stays open
+   during play; -1 if the block is empty */
 static long descr_ofs;
 
 void agx_close_descr(void)
 {
-  if (mem_descr!=NULL)
-    rfree(mem_descr);
-  else if (descr_ofs!=-1)
-    buffclose(); /* This closes the whole AGX file */  
+  recfile_close(); /* This closes the whole AGX file */
 }
 
 descr_line *agx_read_descr(long start,long size)
@@ -613,16 +612,10 @@ descr_line *agx_read_descr(long start,long size)
   descr_line *txt;
   char *buff;
 
-  if (size<=0) return NULL;
+  if (size<=0 || descr_ofs==-1) return NULL;
 
-  if (mem_descr==NULL && descr_ofs!=-1)
-    buff=read_recblock(NULL,FT_CHAR,size,
-		       descr_ofs+start, size*ft_leng[FT_CHAR]);
-  else {
-    if (mem_descr == NULL)
-        return NULL;
-    buff=mem_descr+start;
-  }
+  buff=read_recblock(NULL,FT_CHAR,size,
+		     descr_ofs+start, size*ft_leng[FT_CHAR]);
 
   len=0;
   for(i=0;i<size;i++)   /* Count the number of lines */
@@ -1068,10 +1061,10 @@ static void agx_read_blocks(index_rec *index, rbool nonstandard)
 			    fi_verbentry,"Menu Vocabulary");
 
   /* Check that objflag and objprop fields are of correct size */
-  if ((long)index[AGX_BLK_OBJFLAG].numrec != objextsize(0))
+  if ((long)index[AGX_BLK_OBJFLAG].numrec != objextsize(OBJATTR_FLAG))
     fatal("Object flag block not of the correct size.");
 
-  if ((long)index[AGX_BLK_OBJPROP].numrec != objextsize(1))
+  if ((long)index[AGX_BLK_OBJPROP].numrec != objextsize(OBJATTR_PROP))
     fatal("Object property block not of the correct size.");  
 
   objflag=read_block(NULL,&index[AGX_BLK_OBJFLAG],FT_BYTE);
@@ -1117,19 +1110,11 @@ static void agx_read_blocks(index_rec *index, rbool nonstandard)
 }
 
 /* Block 11 is description block; it doesn't get read in by agxread() but
-   during play, unless it is small enough to keep in memory, when the file
-   can be closed now. */
+   during play. */
 static void agx_open_descr(const index_rec *index)
 {
-  if ((long)index[AGX_BLK_DESCR].blocksize<=descr_maxmem) {
-    /* ... if we decided to load descriptions into memory */
-    mem_descr=read_block(NULL,&index[AGX_BLK_DESCR],FT_CHAR);
-    buffclose(); /* Don't need to keep it open */
-    descr_ofs=-1;
-  } else {
-    descr_ofs=index[AGX_BLK_DESCR].file_offset;
-    mem_descr=NULL;
-  }
+  if (index[AGX_BLK_DESCR].blocksize==0) descr_ofs=-1;
+  else descr_ofs=index[AGX_BLK_DESCR].file_offset;
 }
 
 /* Return 0 on failure, 1 on success */
@@ -1142,14 +1127,15 @@ int read_agx(fc_type fc, rbool diag)
   int index_start;
   
   agx_file=1;
-  buffopen(fc,fAGX,16,NULL,1,&fsize);
+  fsize=recfile_open(fc,fAGX);
   if (fsize==0) {
     agx_file=0;
     return 0;
   }
 
   if (!agx_read_header(&filehead,&index_start,&index_recsize)) {
-    buffclose();
+    agx_file=0;
+    recfile_close();
     return 0;
   }
   index=agx_read_index(index_start,index_recsize,fsize);
@@ -1162,7 +1148,7 @@ int read_agx(fc_type fc, rbool diag)
 
   agx_open_descr(index);
 
-  reinit_dict();
+  reinit_dict(1);
   cmds_syns_canon();
   return 1;
 }      
@@ -1251,14 +1237,14 @@ void agx_create(fc_type fc)
 {
   int i;
 
-  bw_open(fc,fAGX);
+  recfile_create(fc,fAGX);
   gindex=rmalloc(sizeof(index_rec)*AGX_NUMBLOCK);
 
   gindex[AGX_BLK_INDEX].numrec=AGX_NUMBLOCK;
   for(i=1;i<AGX_NUMBLOCK;i++)  /* Initialize the rest to 0 */
     gindex[i].numrec=0;
 
-  /* This writes random data to the file; their only purpose
+  /* This writes zeros to the file; their only purpose
      is to prevent problems with seeking beyond the end of file */
   write_recarray(NULL,sizeof(file_head_rec),1,fi_header,0);
   write_recarray(NULL,sizeof(index_rec),AGX_NUMBLOCK,fi_index,16);
@@ -1341,8 +1327,8 @@ static void agx_finish_index(void)
   gindex[AGX_BLK_MENU].numrec=vm_size;
   gindex[AGX_BLK_COMBVERB].numrec=num_comb;
   gindex[AGX_BLK_PREP].numrec=num_prep;
-  gindex[AGX_BLK_OBJFLAG].numrec=objextsize(0);
-  gindex[AGX_BLK_OBJPROP].numrec=objextsize(1);
+  gindex[AGX_BLK_OBJFLAG].numrec=objextsize(OBJATTR_FLAG);
+  gindex[AGX_BLK_OBJPROP].numrec=objextsize(OBJATTR_PROP);
   gindex[AGX_BLK_ATTRTABLE].numrec=oflag_cnt;
   gindex[AGX_BLK_PROPTABLE].numrec=oprop_cnt;
   gindex[AGX_BLK_PROPSTR].numrec=propstr_size;
@@ -1396,6 +1382,7 @@ static long write_command(long cmdofs)
 {
   long i, cnt;
 
+  rfree(cmd_ptr);  /* agt2agx may have the offsets into the D$$ files */
   cmd_ptr=rmalloc(sizeof(long)*last_cmd);
   cnt=0;
   for(i=0;i<last_cmd;i++) {
@@ -1524,7 +1511,7 @@ void agx_wclose(void)
 {
   write_header();
   write_recarray(gindex,sizeof(index_rec),AGX_NUMBLOCK,fi_index,16);
-  bw_close();
+  recfile_finish();
   rfree(gindex);
 }
 

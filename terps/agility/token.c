@@ -164,7 +164,8 @@ static long *stack=NULL;
 static int sp=0; /* Stack pointer */
 static int stacksize=0; /* Actual space allocated to the stack */
 
-void set_userstr(int i, const char *s)
+/* User string i+1 = s, cut to fit */
+static void set_userstr(int i, const char *s)
 {
   rstrncpy(userstr[i],s,sizeof(tline));
 }
@@ -374,14 +375,14 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
     case COND_NOUNweightLT:return tnoun(dobj) && noun[dobj-first_noun].weight<arg1;
     case COND_SomethingInside:return it_contents(arg1)!=0;
     case COND_NOUNIsCreature:return tcreat(dobj);
-    case COND_NOUNIsMan:return tcreat(dobj) && creature[dobj-first_creat].gender==2; /* man */
-    case COND_NOUNIsWoman:return tcreat(dobj) && creature[dobj-first_creat].gender==1; /* woman */
-    case COND_NOUNIsThing:return tcreat(dobj) && creature[dobj-first_creat].gender==0; /* thing */
-    case COND_OBJECTIsMan:return tcreat(iobj) && creature[iobj-first_creat].gender==2;
-    case COND_OBJECTIsWoman:return tcreat(iobj) && creature[iobj-first_creat].gender==1; /* woman */
-    case COND_OBJECTIsThing:return tcreat(iobj) && creature[iobj-first_creat].gender==0; /* thing */      
-    case COND_ObjectIsCreature:return do_disambig==1 || tcreat(iobj);
-    case COND_ObjectPresent:return (do_disambig==1 || obj_cond(COND_Present,iobj,0));
+    case COND_NOUNIsMan:return tcreat(dobj) && creature[dobj-first_creat].gender==GENDER_MAN; /* man */
+    case COND_NOUNIsWoman:return tcreat(dobj) && creature[dobj-first_creat].gender==GENDER_WOMAN; /* woman */
+    case COND_NOUNIsThing:return tcreat(dobj) && creature[dobj-first_creat].gender==GENDER_THING; /* thing */
+    case COND_OBJECTIsMan:return tcreat(iobj) && creature[iobj-first_creat].gender==GENDER_MAN;
+    case COND_OBJECTIsWoman:return tcreat(iobj) && creature[iobj-first_creat].gender==GENDER_WOMAN; /* woman */
+    case COND_OBJECTIsThing:return tcreat(iobj) && creature[iobj-first_creat].gender==GENDER_THING; /* thing */      
+    case COND_ObjectIsCreature:return do_disambig==DISAMBIG_NOUN || tcreat(iobj);
+    case COND_ObjectPresent:return (do_disambig==DISAMBIG_NOUN || obj_cond(COND_Present,iobj,0));
       /* OR and NOT are handled higher up. */
       /* The following are all v1.8x metacommands */
     case COND_IsHostile:return tcreat(arg1) && creature[arg1-first_creat].hostile;
@@ -411,14 +412,14 @@ static int cond_state(int opc, int arg1, int arg2)
     case COND_AtLocationLT: return loc+first_room<arg1; 
     case COND_SongPlaying: return musiccmd(MUSIC_IS_PLAYING,-1);
     case COND_SoundIsOn: return musiccmd(MUSIC_SOUND_IS_ON,-1);
-    case COND_DirectionOK: return vb<=VERB_SPECIAL && vb>0 && 
+    case COND_DirectionOK: return is_direction_verb(vb) && 
 		 room[loc].path[vb-1]>=first_room;/*DirOK*/
     case COND_DirectionIs: return vb==arg1;
     case COND_BetweenRooms: return loc+first_room>=arg1 && 
 		 loc+first_room<=arg2; /* BetweenRooms  ?? */
     case COND_HasVisitedRoom: return room[arg1-first_room].seen;
     case COND_EnteredObject:  /* Entered Object? i.e. is iobj valid */
-      return do_disambig==1 || iobj>0; 
+      return do_disambig==DISAMBIG_NOUN || iobj>0; 
     case COND_TimeGT: return curr_time>arg1;
     case COND_TimeLT: return curr_time<arg1;
     case COND_FirstVisitToRoom: return first_visit_flag;
@@ -462,13 +463,13 @@ static int cond_state(int opc, int arg1, int arg2)
     case COND_NamePresent:return (actor!=0) && (it_loc(actor)==loc+first_room);
     case COND_NameIsNumber:return actor==arg1;
     case COND_NOUNIsNumber:return dobj==arg1;
-    case COND_ObjectIsNumber:return do_disambig==1 || iobj==arg1;
+    case COND_ObjectIsNumber:return do_disambig==DISAMBIG_NOUN || iobj==arg1;
     case COND_Chance:return get_random(1,100)<=arg1;
     case COND_PromptForYES:return yesno(MSG_YES_OR_NO);
     case COND_PromptForNO:return !yesno(MSG_YES_OR_NO);
     /* The Dutch RUN.EXE does not count ENTER/EXIT with a noun as a direction */
     case COND_VerbIsDirection:
-      return vb>0 && vb<=VERB_SPECIAL && !(dutch_agt && (vb==VERB_ENTER || vb==VERB_EXIT) && dobj>0);
+      return is_direction_verb(vb) && !(dutch_agt && (vb==VERB_ENTER || vb==VERB_EXIT) && dobj>0);
     case COND_BeforeCommand:return beforecmd;   
     case COND_AfterCommand:return !beforecmd; 
     case COND_HourEquals:return time_hours(curr_time)==arg1; /* HoursEqual */
@@ -840,42 +841,44 @@ static void exec_action(int opc,int arg1,int arg2)
 }
 
 
-int exec_instr(op_rec *oprec)
+static instr_result stop_command(meta_result *result, meta_result how)
+{
+  *result=how;
+  return INSTR_STOP;
+}
+
+instr_result exec_instr(op_rec *oprec, meta_result *result)
 /* This routine is responsible for executing all conditions and action
    tokens. Remember action tokens are numbered from 1000. */
-/* Return codes (exec.h):
-   INSTR_OK to continue running commands
-   INSTR_FAIL for a failed conditional token
-   INSTR_END+META_NEXT       Next metacommand
-   INSTR_END+META_END_CMDS   Stop running metacommands
-   INSTR_END+META_END_TURN   End turn
-   INSTR_END+META_REDIRECT   Redirection */
+/* instr_result is in exec.h; *result is set with INSTR_STOP: META_NEXT for
+   the next metacommand, META_END_CMDS to run no more of them,
+   META_END_TURN, or META_REDIRECT. */
 {
   rbool r;
 
   if (oprec->op<START_ACT) {
     r=(exec_cond(oprec->op,oprec->arg1,oprec->arg2)!=0); /* Bit tests */
-    return (oprec->negate ? r : !r); /* Is it prefixed by NOT? */
+    return (oprec->negate ? r : !r) ? INSTR_FAIL : INSTR_OK; /* Is it prefixed by NOT? */
   }
   switch(oprec->op)
     {
     case ACT_EndDisambig: /* EndDisambig <num> */
       if (do_disambig) {
 	disambig_score=oprec->arg1;
-	return INSTR_END+META_END_TURN;  /* "End turn" if disambiguating */
+	return stop_command(result,META_END_TURN);  /* "End turn" if disambiguating */
       }
       return INSTR_OK;  /* ... otherwise do nothing */
     case ACT_RedirectTo: case ACT_XRedirect:
-      return INSTR_END+META_REDIRECT; /* Redirect */	 	    
+      return stop_command(result,META_REDIRECT); /* Redirect */	 	    
     case ACT_WinGame: winflag=1; return INSTR_OK;  /* win game */
-    case ACT_EndGame: endflag=1; return INSTR_END+META_END_TURN; /* end game */
-    case ACT_QuitThisCMD: return INSTR_END+META_NEXT; /* end this command */
+    case ACT_EndGame: endflag=1; return stop_command(result,META_END_TURN); /* end game */
+    case ACT_QuitThisCMD: return stop_command(result,META_NEXT); /* end this command */
     case ACT_QuitAllCMDs:
-      return INSTR_END+META_END_CMDS; /* end all commands */
-    case ACT_DoneWithTurn: return INSTR_END+META_END_TURN; /* end turn */
+      return stop_command(result,META_END_CMDS); /* end all commands */
+    case ACT_DoneWithTurn: return stop_command(result,META_END_TURN); /* end turn */
     default: 
       exec_action(oprec->op,oprec->arg1,oprec->arg2);
-      if (oprec->failmsg) return INSTR_END+META_END_TURN;
+      if (oprec->failmsg) return stop_command(result,META_END_TURN);
       else return INSTR_OK;
     }
 }

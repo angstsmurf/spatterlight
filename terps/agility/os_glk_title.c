@@ -45,27 +45,33 @@ gagt_title_shown_live (void)
 /*
  * The title shown in the status grid window.
  *
- * lines, line_length and line_count are a saved copy of the title screen,
- * kept while the title occupies the grid so it can be repainted on resize
- * and redraw.  The box fields say where in those lines the box of a boxed
- * title (agt_titlebox()) is, so that it and its shadow can be painted in
- * their colours: the box's top left corner and its size, counting the
- * frame but not the shadow.  While in_grid is set, the title "owns" the
- * grid and the normal status line is suppressed; animating is set while it
- * is being drawn frame by frame, when a redraw must leave it alone.
+ * rows are a saved copy of the title screen, kept while the title occupies
+ * the grid so it can be repainted on resize and redraw.  If it is boxed (by
+ * agt_titlebox()), box says where in those rows the box is, so that it and
+ * its shadow can be painted in their colours: its top left corner and its
+ * size, counting the frame but not the shadow, and its PC colours.  While
+ * in_grid is set, the title "owns" the grid and the normal status line is
+ * suppressed; animating is set while it is being drawn frame by frame, when
+ * a redraw must leave it alone.
  */
+typedef struct {
+  glui32 *text;
+  int length;
+} gagt_title_row_t;
+
 static struct {
-  glui32 **lines;
-  int *line_length;
-  int line_count;
+  gagt_title_row_t *rows;
+  int row_count;
 
   int boxed;
-  int box_left, box_top, box_width, box_height;
-  glui32 box_fg, box_bg;
+  struct {
+    int left, top, width, height;
+    int fg, bg;
+  } box;
 
   int in_grid;
   int animating;
-} gagt_title = { NULL, NULL, 0, FALSE, 0, 0, 0, 0, 0, 0, FALSE, FALSE };
+} gagt_title;
 
 
 /*
@@ -88,54 +94,63 @@ gagt_title_is_animating (void)
 }
 
 /*
- * gagt_title_line_is_blank()
+ * gagt_title_row_is_blank()
  *
- * Return TRUE if a saved title line contains only spaces.
+ * Return TRUE if a saved title row contains only spaces.
  */
 static int
-gagt_title_line_is_blank (int row)
+gagt_title_row_is_blank (int row)
 {
   int i;
 
-  for (i = 0; i < gagt_title.line_length[row]; i++)
-    if (gagt_title.lines[row][i] != ' ')
+  for (i = 0; i < gagt_title.rows[row].length; i++)
+    if (gagt_title.rows[row].text[i] != ' ')
       return FALSE;
   return TRUE;
 }
 
 /*
  * gagt_title_free()
+ * gagt_title_alloc()
  *
- * Release the saved title lines.
+ * Release the saved title, and allocate one of count rows; the text of each
+ * is set by gagt_title_add_row().
  */
 static void
 gagt_title_free (void)
 {
   int row;
 
-  for (row = 0; row < gagt_title.line_count; row++)
-    free (gagt_title.lines[row]);
-  free (gagt_title.lines);
-  free (gagt_title.line_length);
+  for (row = 0; row < gagt_title.row_count; row++)
+    free (gagt_title.rows[row].text);
+  free (gagt_title.rows);
 
-  gagt_title.lines = NULL;
-  gagt_title.line_length = NULL;
-  gagt_title.line_count = 0;
+  gagt_title.rows = NULL;
+  gagt_title.row_count = 0;
   gagt_title.boxed = FALSE;
 }
 
-/*
- * gagt_title_alloc()
- *
- * Allocate the arrays for a saved title of count lines; the lines
- * themselves are allocated by the caller.
- */
 static void
 gagt_title_alloc (int count)
 {
-  gagt_title.lines = gagt_malloc (count * sizeof (*gagt_title.lines));
-  gagt_title.line_length =
-      gagt_malloc (count * sizeof (*gagt_title.line_length));
+  gagt_title_free ();
+  gagt_title.rows = gagt_malloc (count * sizeof (*gagt_title.rows));
+}
+
+/*
+ * gagt_title_add_row()
+ *
+ * Add a row of the given length to the saved title, and return its text,
+ * for the caller to fill in.
+ */
+static glui32 *
+gagt_title_add_row (int length)
+{
+  gagt_title_row_t *row = &gagt_title.rows[gagt_title.row_count++];
+
+  row->text = gagt_malloc ((length > 0 ? length : 1) * sizeof (*row->text));
+  row->length = length;
+  return row->text;
 }
 
 /*
@@ -149,7 +164,7 @@ static void
 gagt_title_capture (void)
 {
   gagt_lineref_t line;
-  int count, row;
+  int count;
 
   count = 0;
   for (line = gagt_get_first_page_line (); line;
@@ -158,27 +173,17 @@ gagt_title_capture (void)
 
   gagt_title_alloc (count);
 
-  row = 0;
   for (line = gagt_get_first_page_line (); line;
        line = gagt_get_next_page_line (line))
-    {
-      int len = line->buffer.length;
-
-      gagt_title.lines[row] = gagt_malloc ((len > 0 ? len : 1)
-                                           * sizeof (glui32));
-      memcpy (gagt_title.lines[row], line->buffer.data,
-              len * sizeof (glui32));
-      gagt_title.line_length[row] = len;
-      row++;
-    }
-  gagt_title.line_count = row;
+    memcpy (gagt_title_add_row (line->buffer.length), line->buffer.data,
+            line->buffer.length * sizeof (glui32));
 
   /* Trim trailing blank lines so the grid is sized to the visible title. */
-  while (gagt_title.line_count > 0
-         && gagt_title_line_is_blank (gagt_title.line_count - 1))
+  while (gagt_title.row_count > 0
+         && gagt_title_row_is_blank (gagt_title.row_count - 1))
     {
-      gagt_title.line_count--;
-      free (gagt_title.lines[gagt_title.line_count]);
+      gagt_title.row_count--;
+      free (gagt_title.rows[gagt_title.row_count].text);
     }
 
   /* The title is now saved, so discard it from the output buffers. */
@@ -190,12 +195,6 @@ gagt_title_capture (void)
  * the box itself, and its shadow.
  */
 enum { GAGT_TITLE_PLAIN, GAGT_TITLE_BOX, GAGT_TITLE_SHADOW };
-
-/*
- * The shadow is light grey in the original, on a screen that is black
- * outside the box; here the window's own background shows through.
- */
-static const glui32 GAGT_TITLE_SHADOW_COLOUR = 0xAAAAAA;
 
 /*
  * gagt_title_part()
@@ -210,15 +209,15 @@ gagt_title_part (int row, int column)
   if (!gagt_title.boxed)
     return GAGT_TITLE_PLAIN;
 
-  right = gagt_title.box_left + gagt_title.box_width - 1;
-  bottom = gagt_title.box_top + gagt_title.box_height - 1;
+  right = gagt_title.box.left + gagt_title.box.width - 1;
+  bottom = gagt_title.box.top + gagt_title.box.height - 1;
 
-  if (row >= gagt_title.box_top && row <= bottom
-      && column >= gagt_title.box_left && column <= right)
+  if (row >= gagt_title.box.top && row <= bottom
+      && column >= gagt_title.box.left && column <= right)
     return GAGT_TITLE_BOX;
-  if (column == right + 1 && row > gagt_title.box_top && row <= bottom)
+  if (column == right + 1 && row > gagt_title.box.top && row <= bottom)
     return GAGT_TITLE_SHADOW;
-  if (row == bottom + 1 && column > gagt_title.box_left && column <= right + 1)
+  if (row == bottom + 1 && column > gagt_title.box.left && column <= right + 1)
     return GAGT_TITLE_SHADOW;
   return GAGT_TITLE_PLAIN;
 }
@@ -232,23 +231,18 @@ gagt_title_part (int row, int column)
 static void
 gagt_title_colour (int part)
 {
-  glui32 fg, bg;
-
   switch (part)
     {
     case GAGT_TITLE_BOX:
-      gagt_host_title_colour (gagt_title.box_fg, gagt_title.box_bg);
+      gagt_colour_title_box (gagt_title.box.fg, gagt_title.box.bg);
       break;
     case GAGT_TITLE_SHADOW:
-      gagt_colour_title (GAGT_TITLE_SHADOW_COLOUR, &fg, &bg);
-      gagt_host_title_colour (fg, bg);
+      gagt_colour_title_shadow ();
       break;
     default:
-      gagt_colour_title (0, &fg, &bg);
-      gagt_host_title_colour (fg, bg);
+      gagt_colour_title_plain ();
       break;
     }
-  gagt_colour_forget ();
 }
 
 /*
@@ -266,11 +260,11 @@ gagt_title_paint (void)
   glk_set_window (gagt_status_window);
   glk_set_style (style_Normal);
 
-  for (row = 0; row < gagt_title.line_count; row++)
+  for (row = 0; row < gagt_title.row_count; row++)
     {
       part = GAGT_TITLE_PLAIN;
       glk_window_move_cursor (gagt_status_window, 0, row);
-      for (i = 0; i < gagt_title.line_length[row]; i++)
+      for (i = 0; i < gagt_title.rows[row].length; i++)
         {
           int here = gagt_title_part (row, i);
 
@@ -279,7 +273,7 @@ gagt_title_paint (void)
               gagt_title_colour (here);
               part = here;
             }
-          glk_put_char_uni (gagt_title.lines[row][i]);
+          glk_put_char_uni (gagt_title.rows[row].text[i]);
         }
       if (part != GAGT_TITLE_PLAIN)
         gagt_title_colour (GAGT_TITLE_PLAIN);
@@ -337,73 +331,107 @@ gagt_title_wait (glui32 milliseconds)
 }
 
 /*
+ * gagt_title_find_corner()
+ *
+ * Find the top left corner of the box in the saved rows: the first
+ * character of the first row that isn't blank.  Returns FALSE if all are.
+ */
+static int
+gagt_title_find_corner (int *top, int *left)
+{
+  int row, column;
+
+  for (row = 0; row < gagt_title.row_count; row++)
+    {
+      for (column = 0; column < gagt_title.rows[row].length; column++)
+        {
+          if (gagt_title.rows[row].text[column] != ' ')
+            {
+              *top = row;
+              *left = column;
+              return TRUE;
+            }
+        }
+    }
+
+  return FALSE;
+}
+
+/*
+ * gagt_title_store_text()
+ * gagt_title_blank_text()
+ *
+ * Write a string, or as many spaces, into the saved rows, as far as it is
+ * inside them.
+ */
+static void
+gagt_title_store_text (int row, int column, const char *text)
+{
+  if (row >= gagt_title.row_count)
+    return;
+  for (; *text && column < gagt_title.rows[row].length; text++, column++)
+    gagt_title.rows[row].text[column] = (unsigned char) *text;
+}
+
+static void
+gagt_title_blank_text (int row, int column, const char *text)
+{
+  if (row >= gagt_title.row_count)
+    return;
+  for (; *text && column < gagt_title.rows[row].length; text++, column++)
+    gagt_title.rows[row].text[column] = ' ';
+}
+
+/*
+ * gagt_title_show_text()
+ *
+ * Draw what gagt_title_store_text() stored of a string into the grid.
+ */
+static void
+gagt_title_show_text (int row, int column, const char *text)
+{
+  if (row >= gagt_title.row_count)
+    return;
+  glk_set_window (gagt_status_window);
+  glk_window_move_cursor (gagt_status_window, column, row);
+  for (; *text && column < gagt_title.rows[row].length; text++, column++)
+    glk_put_char_uni (gagt_title.rows[row].text[column]);
+  glk_set_window (gagt_main_window);
+}
+
+/*
  * gagt_title_type()
  *
  * Draw the saved title into the grid window by replaying the steps of a
  * typed title.  The cells the steps write to are blanked first, then each
- * step is written both to the grid and to the saved lines, so that a repaint
+ * step is written both to the saved rows and to the grid, so that a repaint
  * shows the title as far as it has been typed.  A keypress skips the rest
  * of the typing and shows the finished title.
  */
 static void
 gagt_title_type (const gagt_title_step_t *steps, int count)
 {
-  int top, left, step, i, skipped;
+  const gagt_title_step_t *step, *end = steps + count;
+  int top, left, skipped;
 
-  /* Find the top left corner of the box in the saved lines. */
-  for (top = 0; top < gagt_title.line_count; top++)
-    if (!gagt_title_line_is_blank (top))
-      break;
-  if (top == gagt_title.line_count)
+  if (!gagt_title_find_corner (&top, &left))
     return;
-  for (left = 0; gagt_title.lines[top][left] == ' '; left++)
-    ;
 
   /* Take the typed text back out of the box, and draw what remains. */
-  for (step = 0; step < count; step++)
-    {
-      int row = top + steps[step].row;
-
-      for (i = 0; steps[step].text[i] != '\0'; i++)
-        {
-          int column = left + steps[step].column + i;
-
-          if (row < gagt_title.line_count
-              && column < gagt_title.line_length[row])
-            gagt_title.lines[row][column] = ' ';
-        }
-    }
+  for (step = steps; step < end; step++)
+    gagt_title_blank_text (top + step->row, left + step->column, step->text);
   gagt_title_paint ();
 
   skipped = FALSE;
-  for (step = 0; step < count; step++)
+  for (step = steps; step < end; step++)
     {
-      int row = top + steps[step].row;
+      skipped = skipped || !gagt_title_wait (step->delay);
 
+      gagt_title_store_text (top + step->row, left + step->column,
+                             step->text);
       if (!skipped)
-        skipped = !gagt_title_wait (steps[step].delay);
-
-      if (row >= gagt_title.line_count)
-        continue;
-
-      if (!skipped)
-        {
-          glk_set_window (gagt_status_window);
-          glk_window_move_cursor (gagt_status_window,
-                                  left + steps[step].column, row);
-        }
-      for (i = 0; steps[step].text[i] != '\0'; i++)
-        {
-          int column = left + steps[step].column + i;
-
-          if (column >= gagt_title.line_length[row])
-            break;
-          gagt_title.lines[row][column] = (unsigned char) steps[step].text[i];
-          if (!skipped)
-            glk_put_char (steps[step].text[i]);
-        }
-      if (!skipped)
-        glk_set_window (gagt_main_window);
+        gagt_title_show_text (top + step->row, left + step->column,
+                              step->text);
     }
 
   if (skipped)
@@ -421,7 +449,7 @@ static void
 gagt_title_show_grid (void)
 {
   gagt_title.in_grid = TRUE;
-  gagt_status_set_height (gagt_title.line_count);
+  gagt_status_set_height (gagt_title.row_count);
 }
 
 /*
@@ -486,7 +514,7 @@ gagt_title_type_grid (void)
 {
   gagt_title_capture ();
 
-  if (gagt_title.line_count == 0)
+  if (gagt_title.row_count == 0)
     {
       gagt_title_free ();
       return;
@@ -553,6 +581,7 @@ gagt_title_collapse (void)
  * last (read_ttl() and title_tail).  On the 80 column screen the box starts
  * (79 - width) / 2 columns in, and a row down if it is at most 12 rows tall.
  */
+enum { GAGT_TITLE_BOX_EXTRA_WIDTH = 9, GAGT_TITLE_LOW_BOX_HEIGHT = 12 };
 static const glui32 GAGT_TITLE_FRAME_MS = 40;
 
 /* The box's frame, in the PC's code page 437 line drawing, and shadow. */
@@ -568,69 +597,22 @@ enum {
 };
 
 /*
- * The text colours of the PC: the COLORS line names them, and the box is in
- * its fourth (text) and fifth (background, one of the first eight) colours.
- * Without a COLORS line, the box is yellow on red.
- */
-static const struct {
-  const char *name;
-  glui32 rgb;
-} GAGT_TITLE_COLOURS[] = {
-  {"BLACK", 0x000000}, {"BLUE", 0x0000AA}, {"GREEN", 0x00AA00},
-  {"CYAN", 0x00AAAA}, {"RED", 0xAA0000}, {"MAGENTA", 0xAA00AA},
-  {"BROWN", 0xAA5500}, {"LIGHTGRAY", 0xAAAAAA}, {"DARKGRAY", 0x555555},
-  {"LIGHTBLUE", 0x5555FF}, {"LIGHTGREEN", 0x55FF55},
-  {"LIGHTCYAN", 0x55FFFF}, {"LIGHTRED", 0xFF5555},
-  {"LIGHTMAGENTA", 0xFF55FF}, {"YELLOW", 0xFFFF55}, {"WHITE", 0xFFFFFF}
-};
-enum { GAGT_TITLE_RED = 4, GAGT_TITLE_YELLOW = 14 };
-
-/*
  * gagt_title_box_colours()
  *
- * Set the box's colours from the title's COLORS line, if it has one.  Like
- * the runners, stop at the first word that isn't a colour, keeping the
- * colours set so far.
+ * Set the box's colours from the title's COLORS line, which may be NULL.
+ * The runners draw the box in the status line's colours, or in yellow on
+ * red where the line doesn't name them.
  */
 static void
 gagt_title_box_colours (const char *colors)
 {
-  int fg = GAGT_TITLE_YELLOW, bg = GAGT_TITLE_RED, field;
-  const char *word;
+  int scheme[GAGT_SCHEME_PARTS] = { 0 };
 
-  for (field = 0, word = colors; field <= 5 && word; field++)
-    {
-      int length, colour = -1, i;
-
-      while (*word == ' ' || *word == '\t')
-        word++;
-      for (length = 0; word[length] && word[length] != ' '
-           && word[length] != '\t'; length++)
-        ;
-      if (length == 0)
-        break;
-
-      /* The first word is COLORS itself. */
-      if (field > 0)
-        {
-          for (i = 0; i < (int) (sizeof (GAGT_TITLE_COLOURS)
-                                 / sizeof (GAGT_TITLE_COLOURS[0])); i++)
-            if ((int) strlen (GAGT_TITLE_COLOURS[i].name) == length
-                && strncasecmp (word, GAGT_TITLE_COLOURS[i].name,
-                                length) == 0)
-              colour = i;
-          if (colour < 0)
-            break;
-          if (field == 4)
-            fg = colour;
-          else if (field == 5)
-            bg = colour % 8;
-        }
-      word += length;
-    }
-
-  gagt_title.box_fg = GAGT_TITLE_COLOURS[fg].rgb;
-  gagt_title.box_bg = GAGT_TITLE_COLOURS[bg].rgb;
+  scheme[GAGT_SCHEME_STATUS_FG] = GAGT_PC_YELLOW;
+  scheme[GAGT_SCHEME_STATUS_BG] = GAGT_PC_RED;
+  gagt_scheme_parse (colors, scheme);
+  gagt_title.box.fg = scheme[GAGT_SCHEME_STATUS_FG];
+  gagt_title.box.bg = scheme[GAGT_SCHEME_STATUS_BG];
 }
 
 /*
@@ -669,8 +651,8 @@ gagt_title_put_line (int row, int column, const char *line)
 
   unicode = gagt_malloc ((length + 1) * sizeof (glui32));
   gagt_cp_to_uni (text, unicode);
-  for (i = 0; i < length && column + i < gagt_title.line_length[row]; i++)
-    gagt_title.lines[row][column + i] = unicode[i];
+  for (i = 0; i < length && column + i < gagt_title.rows[row].length; i++)
+    gagt_title.rows[row].text[column + i] = unicode[i];
 
   free (unicode);
   free (text);
@@ -728,11 +710,11 @@ gagt_title_draw_frame (int left, int top, int right, int bottom)
 static void
 gagt_title_explode (void)
 {
-  int left = gagt_title.box_left, top = gagt_title.box_top,
-      right = left + gagt_title.box_width - 1,
-      bottom = top + gagt_title.box_height - 1,
-      half = (gagt_title.box_width - 2) / 2,
-      rise = (gagt_title.box_height - 2) / 2,
+  int left = gagt_title.box.left, top = gagt_title.box.top,
+      right = left + gagt_title.box.width - 1,
+      bottom = top + gagt_title.box.height - 1,
+      half = (gagt_title.box.width - 2) / 2,
+      rise = (gagt_title.box.height - 2) / 2,
       frames, frame;
 
   /* The first frame is two or three columns wide, the last the full box. */
@@ -762,6 +744,48 @@ gagt_title_explode (void)
 }
 
 /*
+ * gagt_title_build_box()
+ *
+ * Save a title that is an empty box and its shadow, with room for them and
+ * no more below and to the right.
+ */
+static void
+gagt_title_build_box (int left, int top, int width, int height)
+{
+  int right = left + width - 1, bottom = top + height - 1, row, column;
+
+  gagt_title_alloc (bottom + 2);
+  gagt_title.boxed = TRUE;
+  gagt_title.box.left = left;
+  gagt_title.box.top = top;
+  gagt_title.box.width = width;
+  gagt_title.box.height = height;
+
+  for (row = 0; row <= bottom + 1; row++)
+    {
+      glui32 *text = gagt_title_add_row (right + 2);
+
+      for (column = 0; column <= right + 1; column++)
+        {
+          switch (gagt_title_part (row, column))
+            {
+            case GAGT_TITLE_BOX:
+              text[column] = gagt_title_frame_char (column, row,
+                                                    left, top, right, bottom);
+              break;
+            case GAGT_TITLE_SHADOW:
+              text[column] = row > bottom ? GAGT_SHADOW_BOTTOM
+                                          : GAGT_SHADOW_RIGHT;
+              break;
+            default:
+              text[column] = ' ';
+              break;
+            }
+        }
+    }
+}
+
+/*
  * agt_titlebox()
  *
  * Show the title as RUNF and MRUN do, in the status grid window, from the
@@ -773,77 +797,48 @@ gagt_title_explode (void)
 rbool
 agt_titlebox (char *title[], int tail)
 {
+  const char *colors = NULL;
   glui32 grid_width;
-  int colors, first, last, above, maxlen, width, height, top, left, rows,
-      row, i;
+  int count, above, maxlen, width, height, left, top, i;
 
   if (!gagt_status_window || !gagt_title_shown_live ())
     return FALSE;
 
-  colors = title[0] != NULL && strncasecmp (title[0], "COLORS", 6) == 0;
-  first = colors ? 1 : 0;
-  above = colors ? 2 : 1;       /* blank rows above the text */
-  for (last = first; title[last] != NULL; last++)
+  /* From here on, title is the lines of text alone. */
+  if (title[0] != NULL && strncasecmp (title[0], "COLORS", 6) == 0)
+    colors = *title++;
+  for (count = 0; title[count] != NULL; count++)
     ;
   if (tail < 0)
     {
-      if (last > first)
-        last--;
+      if (count > 0)
+        count--;
       tail = 0;
     }
 
   maxlen = 0;
-  for (i = first; i < last; i++)
+  for (i = 0; i < count; i++)
     if (gagt_title_text_length (title[i]) > maxlen)
       maxlen = gagt_title_text_length (title[i]);
 
-  width = maxlen + 9;
-  height = 2 + above + (last - first) + tail + 1;
+  /* Between the frame's rows: blank rows, the text, tail and a blank row. */
+  above = colors ? 2 : 1;
+  width = maxlen + GAGT_TITLE_BOX_EXTRA_WIDTH;
+  height = 1 + above + count + tail + 1 + 1;
   glk_window_get_size (gagt_status_window, &grid_width, NULL);
   if ((glui32) width + 1 > grid_width)
     return FALSE;
 
   left = ((int) grid_width - 1 - width) / 2;
-  top = height <= 12 ? 1 : 0;
-  rows = top + height + 1;
+  top = height <= GAGT_TITLE_LOW_BOX_HEIGHT ? 1 : 0;
 
-  /* Build the finished title: box, text and shadow. */
-  gagt_title_alloc (rows);
-  for (row = 0; row < rows; row++)
-    {
-      int length = left + width + 1;
-
-      gagt_title.lines[row] = gagt_malloc (length * sizeof (glui32));
-      for (i = 0; i < length; i++)
-        gagt_title.lines[row][i] = ' ';
-      gagt_title.line_length[row] = length;
-    }
-  gagt_title.line_count = rows;
-
-  for (row = top; row < top + height; row++)
-    {
-      for (i = left; i < left + width; i++)
-        gagt_title.lines[row][i] =
-            gagt_title_frame_char (i, row, left, top,
-                                   left + width - 1, top + height - 1);
-      if (row > top)
-        gagt_title.lines[row][left + width] = GAGT_SHADOW_RIGHT;
-    }
-  for (i = left + 1; i <= left + width; i++)
-    gagt_title.lines[top + height][i] = GAGT_SHADOW_BOTTOM;
-
-  for (i = first; i < last; i++)
-    gagt_title_put_line (top + 1 + above + i - first,
+  gagt_title_build_box (left, top, width, height);
+  gagt_title_box_colours (colors);
+  for (i = 0; i < count; i++)
+    gagt_title_put_line (top + 1 + above + i,
                          left + 1 + (width - 2
                                      - gagt_title_text_length (title[i])) / 2,
                          title[i]);
-
-  gagt_title.boxed = TRUE;
-  gagt_title.box_left = left;
-  gagt_title.box_top = top;
-  gagt_title.box_width = width;
-  gagt_title.box_height = height;
-  gagt_title_box_colours (colors ? title[0] : "");
 
   gagt_title_show_grid ();
   gagt_title_animate (gagt_title_explode);

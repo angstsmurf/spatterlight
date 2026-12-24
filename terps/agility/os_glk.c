@@ -19,8 +19,8 @@
  */
 
 /*
- * Glk interface for AGiliTy 1.1.2
- * -------------------------------
+ * Glk interface for AGiliTy
+ * -------------------------
  *
  * This module contains the the Glk porting layer for AGiliTy.  It
  * defines the Glk arguments list structure, the entry points for the
@@ -108,8 +108,9 @@ start_interface (fc_type fc)
 void
 close_interface (void)
 {
-  if (filevalid (scriptfile, fSCR))
+  if (scriptfile)
     close_pfile (scriptfile, AGT_SCRIPT);
+  gagt_pictures_reset ();
 
   gagt_debug ("close_interface", "");
 }
@@ -159,7 +160,39 @@ genfile
 agt_globalfile (int fid)
 {
   gagt_debug ("agt_globalfile", "fid=%d", fid);
-  return badfile (fCFG);
+  return NULL;
+}
+
+
+/*
+ * agt_tone()
+ *
+ * Produce a hz-Hertz sound for ms milliseconds.  The Tone(hz,ms) opcode is
+ * already gated engine-side by PURE_TONE && sound_on (token.c); the app gates
+ * playback further on theme.doSound.  We reuse the same synthesised square-wave
+ * BEEP path the ZX Spectrum tones ride.  This is non-blocking (the original DOS
+ * agt_tone blocked for the duration), but consecutive Tone calls are chained
+ * back-to-back by the app, which preserves AGT melodies.
+ */
+void
+agt_tone (int hz, int ms)
+{
+  gagt_debug ("agt_tone", "hz=%d, ms=%d", hz, ms);
+  win_beep_freq (hz, ms);
+}
+
+
+/*
+ * agt_deterministic()
+ *
+ * Whether the host is in its testing mode, when the game's random numbers
+ * are to repeat from run to run (random.c seeds them the same).  Gargoyle
+ * has no testing mode.
+ */
+rbool
+agt_deterministic (void)
+{
+  return gli_determinism != 0;
 }
 
 
@@ -179,7 +212,7 @@ init_interface (int argc, char *argv[])
    * is somehow responsible for.
    */
   script_on = center_on = par_fill_on = FALSE;
-  scriptfile = badfile (fSCR);
+  scriptfile = NULL;
   debugfile = stderr;
 
   /*
@@ -272,14 +305,6 @@ static char **gagt_saved_argv = NULL,   /* Recorded argv. */
             *gagt_game_message = NULL;  /* Error message. */
 
 /*
- * Flag to set if we want to test for a clean exit.  Without this it's a
- * touch tricky sometimes to corner AGiliTy into calling exit() for us; it
- * tends to require a broken game file.
- */
-static int gagt_clean_exit_test = FALSE;
-
-
-/*
  * GAGT_OPTIONS
  *
  * The command line options, once: the option without its "-", its help
@@ -312,8 +337,6 @@ static int gagt_clean_exit_test = FALSE;
      gagt_commands_enabled = FALSE) \
   X ("gD", "-gD        Turn on Glk port module debug tracing", \
      DEBUG_OUT = TRUE) \
-  X ("g#", "-g#        Test for clean exit (Glk module debugging only)", \
-     gagt_clean_exit_test = TRUE) \
   X ("1", "-1         IRUN Mode: Print messages in first person", \
      irun_mode = TRUE) \
   X ("d", "-d         Debug metacommand execution", \
@@ -322,8 +345,6 @@ static int gagt_clean_exit_test = FALSE;
      BATCH_MODE = TRUE) \
   X ("c", "-c         Create test file", \
      make_test = TRUE) \
-  X ("m", "-m         Force descriptions to be loaded from disk", \
-     descr_maxmem = 0) \
   X ("p", "-p         Debug parser", \
      debug_parse = TRUE) \
   X ("x", "-x         Debug verb execution loop", \
@@ -492,10 +513,7 @@ gagt_main (void)
 
   /* Ensure AGiliTy internal types have the right sizes. */
   if (sizeof (integer) < 2 || sizeof (agt_ulong) < 4)
-    {
-      gagt_fatal ("GLK: Types sized incorrectly, recompilation is needed");
-      gagt_exit ();
-    }
+    gagt_fatal ("GLK: Types sized incorrectly, recompilation is needed");
 
   /*
    * Initialize the interface.  As it happens, init_interface() is in our
@@ -509,10 +527,7 @@ gagt_main (void)
    */
   init_interface (gagt_saved_argc, gagt_saved_argv);
   if (!gagt_main_window)
-    {
-      gagt_fatal ("GLK: Can't open main window");
-      gagt_exit ();
-    }
+    gagt_fatal ("GLK: Can't open main window");
   gagt_colour_clear (gagt_main_window, FALSE);
   glk_set_window (gagt_main_window);
   glk_set_style (style_Normal);
@@ -572,10 +587,8 @@ static int gagt_startup_called = FALSE,
            gagt_main_called = FALSE;
 
 /*
- * We try to catch calls to exit() from the interpreter, and redirect them
- * to glk_exit().  To help tell these calls from a call to exit() from
- * glk_exit() itself, we need to monitor when interpreter code is running,
- * and when not.
+ * TRUE while interpreter code is running, so that gagt_finalizer() can tell
+ * the interpreter's calls to exit() from glk_exit()'s own.
  */
 static int gagt_agility_running = FALSE;
 
@@ -583,36 +596,10 @@ static int gagt_agility_running = FALSE;
 /*
  * gagt_finalizer()
  *
- * ANSI atexit() handler.  This is the first part of trying to catch and re-
- * direct the calls the core AGiliTy interpreter makes to exit() -- we really
- * want it to call glk_exit(), but it's hard to achieve.  There are three
- * basic approaches possible, and all have drawbacks:
- *
- *   o #define exit to gagt_something, and provide the gagt_something()
- *     function.  This type of macro definition is portable for the most
- *     part, but tramples the code badly, and messes up the build of the
- *     non-interpreter "support" binaries.
- *   o Use ld's --wrap to wrapper exit.  This only works with Linux's linker
- *     and so isn't at all portable.
- *   o Register an exit handler with atexit(), and try to cope in it after
- *     exit() has been called.
- *
- * Here we try the last of these.  The one sticky part of it is that in our
- * exit handler we'll want to call glk_exit(), which will in all likelihood
- * call exit().  And multiple calls to exit() from a program are "undefined".
- *
- * In practice, C runtimes tend to do one of three things: they treat the
- * exit() call from the exit handler as if it was a return; they recurse
- * indefinitely through the hander; or they do something ugly (abort, for
- * example).  The first of these is fine, ideal in fact, and seems to be the
- * Linux and SVR4 behavior.  The second we can avoid with a flag.  The last
- * is the problem case, seen only with SVR3 (and even then, it occurs only
- * on program exit, after everything's cleaned up, and for that matter only
- * on abnormal exit).
- *
- * Note that here we're not expecting to get a call to this routine, and if
- * we do, and interpreter code is still running, it's a sign that we need
- * to take actions we'd hoped not to have to take.
+ * atexit() handler.  The core interpreter calls exit() on a fatal error,
+ * where the port would want glk_exit(); this shows the output still
+ * buffered when it does.  gagt_exit() clears gagt_agility_running first,
+ * so nothing happens here then, nor after a normal return from glk_main().
  */
 static void
 gagt_finalizer (void)
@@ -647,9 +634,8 @@ gagt_finalizer (void)
 /*
  * gagt_exit()
  *
- * Glk_exit() local wrapper.  This is the second part of trying to catch
- * and redirect calls to exit().  Glk_finalizer() above needs to know that
- * we called glk_exit() already from here, so it doesn't try to do it again.
+ * Glk_exit() local wrapper: discards any buffered output, and keeps
+ * gagt_finalizer() from acting.  Does not return.
  */
 void
 gagt_exit (void)
@@ -679,33 +665,13 @@ glk_main (void)
   gagt_main_called = TRUE;
 
   /*
-   * Register gagt_finalizer() with atexit() to cleanup on exit.  Note that
-   * this module doesn't expect the atexit() handler to be called on all
-   * forms of exit -- see comments in gagt_finalizer() for more.
-   */
-  if (atexit (gagt_finalizer) != 0)
-    {
-      gagt_fatal ("GLK: Failed to register finalizer");
-      gagt_exit ();
-    }
-
-  /*
-   * If we're testing for a clean exit, deliberately call exit() to see what
-   * happens.  We're hoping for a clean process termination, but our exit
-   * code explores "undefined" ANSI.  If we get something ugly, like a core
-   * dump, we'll want to set GLK[AGIL]_CLEAN_EXIT.
-   */
-  if (gagt_clean_exit_test)
-    {
-      gagt_agility_running = TRUE;
-      exit (0);
-    }
-
-  /*
-   * The final part of trapping exit().  Set the running flag, and call the
-   * interpreter main function.  Clear the flag when the main function returns.
+   * Set the running flag, have gagt_finalizer() called on exit, and call
+   * the interpreter main function.  Clear the flag when it returns.
    */
   gagt_agility_running = TRUE;
+  if (atexit (gagt_finalizer) != 0)
+    gagt_fatal ("GLK: Failed to register finalizer");
+
   gagt_main ();
   gagt_agility_running = FALSE;
 }
@@ -747,8 +713,9 @@ glkunix_startup_code (glkunix_startup_t * data)
   assert (!gagt_startup_called);
   gagt_startup_called = TRUE;
 
-  gagt_host_set_program ("Agility 1.1.2",
-                         "AGiliTy 1.1.2 by Robert Masenten\n"
+  gagt_host_set_program ("Agility " GAGT_AGILITY_VERSION,
+                         "AGiliTy " GAGT_AGILITY_VERSION
+                         " by Robert Masenten\n"
                          "Glk port by Simon Baldwin\n");
 
   return gagt_startup_code (data->argc, data->argv);

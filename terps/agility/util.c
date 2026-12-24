@@ -99,31 +99,19 @@ void rprintf(const char *fmt, ...)
 /* help track down memory leaks.                                        */
 /*----------------------------------------------------------------------*/
 
-rbool rm_trap=1;
- 
-
-void *rmalloc(long size)
+/* Both return NULL when out of memory, or if size is 0 */
+void *rmalloc_try(long size)
 {
-  void *p;
-
   if (size>MAXSTRUC) {
     fatal("Memory allocation error: Over-sized structure requested.");
   }
   assert(size>=0);
   if (size==0) return NULL;
-  p=malloc((size_t)size);
-  if (p==NULL && rm_trap && size>0) 
-    {
-      fatal("Memory allocation error: Out of memory.");
-    }
-  if (rm_acct) ralloc_cnt++;
-  return p;
+  return malloc((size_t)size);
 }
 
-void *rrealloc(void *old,long size)
+void *rrealloc_try(void *old,long size)
 {
-  void *p;
-  
   if (size>MAXSTRUC) {
     fatal("Memory reallocation error: Oversized structure requested.");
   }
@@ -132,36 +120,27 @@ void *rrealloc(void *old,long size)
     r_free(old);
     return NULL;
   }
-  if (rm_acct && old==NULL) ralloc_cnt++;
-  p=realloc(old,(size_t)size);
-  if (p==NULL && rm_trap && size>0)
-    {
-      fatal("Memory reallocation error: Out of memory.");
-    }
+  return realloc(old,(size_t)size);
+}
+
+/* The same, but stop the program when out of memory */
+void *rmalloc(long size)
+{
+  void *p;
+
+  p=rmalloc_try(size);
+  if (p==NULL && size>0)
+    fatal("Memory allocation error: Out of memory.");
   return p;
 }
 
-/* As rmalloc and rrealloc, but out of memory they return NULL rather
-   than stop */
-void *rmalloc_try(long size)
+void *rrealloc(void *old,long size)
 {
   void *p;
-  rbool old_trap=rm_trap;
 
-  rm_trap=0;
-  p=rmalloc(size);
-  rm_trap=old_trap;
-  return p;
-}
-
-void *rrealloc_try(void *old,long size)
-{
-  void *p;
-  rbool old_trap=rm_trap;
-
-  rm_trap=0;
-  p=rrealloc(old,size);
-  rm_trap=old_trap;
+  p=rrealloc_try(old,size);
+  if (p==NULL && size>0)
+    fatal("Memory reallocation error: Out of memory.");
   return p;
 }
 
@@ -172,22 +151,13 @@ char *rstrdup(const char *s)
   if (s==NULL) return NULL;
   t=strdup(s);
   if (t==NULL)
-    {
-      if (rm_trap)
-      {
-        fatal("Memory duplication error: Out of memory.");
-      }
-      else
-        return NULL;
-    }
-  if (rm_acct) ralloc_cnt++;
+    fatal("Memory duplication error: Out of memory.");
   return t;
 }
 
 void r_free(void *p)
 {
   if (p==NULL) return;
-  if (rm_acct) rfree_cnt++;
   free(p);
 }
 
@@ -196,9 +166,6 @@ void r_free(void *p)
 /* String utilities: These are utilities to manipulate strings.         */
 /*----------------------------------------------------------------------*/
 
-/* rnstrncpy copies src to dest, copying at most (max-1) characters.
-   Unlike ANSI strncpy, it doesn't fill extra space will nulls and 
-   it always puts a terminating null. */
 /* The 32-bit FNV-1a hash of len bytes (klaus.c, klausend.c). */
 unsigned long fnv1a(const void *data, size_t len)
 {
@@ -210,6 +177,9 @@ unsigned long fnv1a(const void *data, size_t len)
   return hash;
 }
 
+/* rstrncpy copies src to dest, copying at most (max-1) characters.
+   Unlike ANSI strncpy, it doesn't fill extra space with nulls and 
+   it always puts a terminating null. */
 char *rstrncpy(char *dest,const char *src,int max)
 {
   int i;
@@ -321,13 +291,6 @@ void agtnwarn(const char *s,int n,int elev)
   if (ERR_LEVEL>=elev) 
     rprintf("Warning: %s%d.\n",s,n);
 }
-
-/* If non-NULL, fatal() recovers via longjmp() instead of exit().  This lets
-   the AGT reader be used in-process (e.g. by Spatterlight's importer, to
-   compute a game's IFID directly from its .D$$/.DA1 files) without a malformed
-   game taking down the host process.  The interactive interpreter never sets
-   this, so its behaviour is unchanged.  See agtifid.c. */
-jmp_buf *agt_fatal_jmp = NULL;
 
 void fatal(const char *s)
 {
@@ -487,340 +450,144 @@ char *readln(genfile f, char *buff, int n)
 
 
 /*-------------------------------------------------------------------------*/
-/* Buffered file Input: Routines to do buffered file I/O for files organized */
-/*  into records.  These routines are highly non-reentrant: they use a     */
-/*  global buffer and a global file id, so only they can only access one   */
-/*  file at a time.                                                        */
-/* buffopen() should not be called on a new file until buffclose has been  */
-/*  called on the old one.                                                 */
+/* The record files: the DA2-DA5 files of an AGT game, or an AGX file.      */
+/* Records are read and written a block (an array of them) at a time.      */
+/* One file at a time can be open for the AGX routines below; RESTART and  */
+/* SAVE put a memory buffer in its place (set_internal_buffer).            */
 /*-------------------------------------------------------------------------*/
 
-/* The state of the one file these routines (and the writing ones below)
-   have open, and of the memory buffer that RESTART reads and writes in
-   its place (set_internal_buffer) */
-static struct {
-  genfile file;
-  uchar *buffer;
-  long buffsize;      /* How big the buffer is */
-  long record_size;   /* Size of a record in the file */
-  long buff_frame;    /* The file index corrosponding to buffer[0] */
-  long buff_fcnt;     /* Number of records that can be held in the buffer */
-  long real_buff_fcnt; /* Number of records actually held in buffer */
-  long buff_rsize;    /* Minimum amount that must be read. */
-  long block_size;    /* Size of the current block 
-			 (for non-AGX files, this is just the filesize) */
-  long block_offset;  /* Offset of current block in file (this should
-			 be zero for non-AGX files) */
+static genfile rec_file;   /* The open AGX file */
+static uchar *int_buff;    /* If not NULL, used instead of it */
 
-  /* Writing only: first and last record in buffer written to.  This is
-     relative to the beginning of the buffer; bw_last points just beyond
-     the last one written to */
-  long bw_first, bw_last;
-  file_id_type bw_fileid;
-
-  /* If int_buff is not NULL, it is used instead of a file */
-  uchar *int_buff;
-  long ibuff_ofs, ibuff_rsize;
-} rf;
-
-
-static void buff_setrecsize(long recsize)
-{
-  char *errstr;
-
-  rf.record_size=recsize;
-  if (rf.record_size == 0)
-    return;
-  rf.real_buff_fcnt=rf.buff_fcnt=rf.buffsize/rf.record_size;
-  rf.buff_frame=0;
-    
-  /* Note that real_buff_cnt==buff_fcnt in this case because
-     the buffer will have already been resized to be <=
-     the block size-- so we don't need to worry about the 
-     buffer being larger than the data we're reading in. */
-
-  binseek(rf.file,rf.block_offset);
-  if (!binread(rf.file,rf.buffer,rf.record_size,rf.real_buff_fcnt,&errstr))
-    fatal(errstr);
-}
-
-
-/* Point the reader at a block of recnum records of bl_size bytes in all,
-   starting f_ofs bytes into the file, of which we look at the first
-   file_recsize bytes of each; (re)allocate the buffer to suit and fill it.
-   Returns the size of each record in the file.  what ("file" or "block")
-   and rectype only go into the warning for a block that does not divide
+/* Read a block of recnum records, bl_size bytes in all, starting offset
+   bytes into f.  want is the size of record the caller knows how to read;
+   a shorter record is filled up with zeros.  rectype and what ("file" or
+   "block") only go into the warning for a block that does not divide
    evenly. */
-static long buff_setblock(long f_ofs, long bl_size, long file_recsize,
-			  long recnum, const char *what, const char *rectype)
+static void load_block(rec_block *b, genfile f, long offset, long bl_size,
+		       long recnum, long want,
+		       const char *rectype, const char *what)
 {
-  char ebuff[200];
-  long recsize;
+  char ebuff[200], *errstr;
+  long i;
 
-  rf.block_offset=f_ofs;   /* Offset of this block */
-  rf.block_size=bl_size;   /* Size of the entire block (all records) */
-  if (rf.block_size % recnum !=0) {
-    /* Check that the number of records divides the block size evenly */
+  b->data=NULL;
+  b->recsize=b->used=b->stride=0;
+  if (recnum<=0) return;
+  if (bl_size % recnum !=0) {
     snprintf(ebuff,sizeof(ebuff),"Fractional record count in %s %s.",
 	     rectype,what);
     agtwarn(ebuff,0);
   }
-  rf.buff_rsize=recsize=rf.block_size/recnum;
-  if (rf.buff_rsize>file_recsize) rf.buff_rsize=file_recsize;
-  /* recsize is the size of each record in the file.
-     buff_rsize is the internal size of each record (the part
-     we actually look at, which may be smaller than recsize) */
+  b->recsize=bl_size/recnum;
+  b->used=(b->recsize<want) ? b->recsize : want;
+  b->stride=(b->recsize>want) ? b->recsize : want;
+  if (b->stride==0) return;
 
-  /* No point in having a buffer bigger than the block size */
-  rf.buffsize=BUFF_SIZE;
-  if (rf.block_size<rf.buffsize) rf.buffsize=rf.block_size; 
-
-  /* The buffer needs to be at least as big as one block, so
-     we have space to both read it in and so we can look at the
-     block without having to worry about how big it really is */
-  if (rf.buffsize<file_recsize) rf.buffsize=file_recsize;
-  if (rf.buffsize<recsize) rf.buffsize=recsize;
-
-  rfree(rf.buffer);
-  rf.buffer=rmalloc(rf.buffsize);
-
-  buff_setrecsize(recsize); /* Set up remaining stats */
-  return recsize;
+  b->data=rmalloc(b->stride*recnum);
+  memset(b->data,0,b->stride*recnum);
+  if (b->recsize==0) return;
+  binseek(f,offset);
+  if (!binread(f,b->data,b->recsize,recnum,&errstr)) fatal(errstr);
+  if (b->stride>b->recsize)   /* Spread them out, the last one first */
+    for(i=recnum-1;i>=0;i--) {
+      memmove(b->data+i*b->stride,b->data+i*b->recsize,b->recsize);
+      memset(b->data+i*b->stride+b->recsize,0,b->stride-b->recsize);
+    }
 }
 
-
-long buffopen(fc_type fc,filetype ext,long minbuff,char *rectype,long recnum,
-	      long *filesize_out)
-     /* Returns record size; print out error and halt on failure  */
-     /* rectype="noun","room", etc.  recnum=number of records expected */
-     /* If rectype==NULL, buffopen() will return 0 on failure instead of
-	halting */
-     /* If filesize_out isn't NULL, the size of the file goes there (0 on
-	failure) */
-     /* For AGX files, recsize should be set to minbuff... but
-	buff_setblock will be called before any major file activity 
-	(in particular, recnum should be 1) */
+uchar *block_record(const rec_block *b, long index)
 {
+  return b->data+index*b->stride;
+}
+
+void load_records(rec_block *b, fc_type fc, filetype ext, long want,
+		  const char *rectype, long recnum)
+{
+  genfile f;
   long filesize;
-  long recsize;
   char *errstr;
 
-  assert(rf.buffer==NULL); /* If not, it means these routines have been 
-			   called by someone else who isn't done yet */
-
-  if (filesize_out!=NULL) *filesize_out=0;
-  rf.file=readopen(fc,ext,&errstr);
-  if (errstr!=NULL) {
-    if (rectype==NULL) 
-      { rfree(errstr); return 0;}
-    else
-      fatal(errstr);
-  }
-
-  filesize=binsize(rf.file);
-  if (filesize_out!=NULL) *filesize_out=filesize;
-
-  recsize=buff_setblock(0,agx_file ? minbuff /* Just for the beginning */
-			           : filesize,
-			minbuff,recnum,"file",rectype);
-  if (!agx_file && DIAG) {
+  f=readopen(fc,ext,&errstr);
+  if (errstr!=NULL) fatal(errstr);
+  filesize=binsize(f);
+  load_block(b,f,0,filesize,recnum,want,rectype,"file");
+  readclose(f);
+  if (DIAG) {
     char *s;    
     s=formal_name(fc,ext);
     rprintf("Reading %s file %s (size:%ld)\n",rectype,s,filesize);
     rfree(s);
-    rprintf("  Record size=  Formal:%ld    File:%ld",minbuff,recsize);
+    rprintf("  Record size=  Formal:%ld    File:%ld",want,b->recsize);
   }
-  return recsize;
 }
 
-
-/* Compute the game signature: a checksum of relevant parts of the file */
-
-static void compute_sig(uchar *buff)
-{ 
-  long bp;
-  for(bp=0;bp<rf.buff_rsize;bp++) 
-    game_sig=( game_sig+buff[bp] ) & 0xFFFF;
-}
-
-uchar *buffread(long index)
+void free_records(rec_block *b)
 {
-  uchar *bptr;
-  char *errstr;
-
-  assert(rf.buff_rsize<=rf.record_size);
-  if (index>=rf.buff_frame && index<rf.buff_frame+rf.real_buff_fcnt)
-    bptr=rf.buffer+(index-rf.buff_frame)*rf.record_size;
-  else {
-    binseek(rf.file,rf.block_offset+index*rf.record_size);
-    rf.real_buff_fcnt=rf.block_size/rf.record_size-index;  /* How many records 
-						     could we read in? */
-    if (rf.real_buff_fcnt>rf.buff_fcnt) 
-      rf.real_buff_fcnt=rf.buff_fcnt;  /* Don't overflow buffer */
-    if (!binread(rf.file,rf.buffer,rf.record_size,rf.real_buff_fcnt,&errstr))
-      fatal(errstr);
-    rf.buff_frame=index;
-    bptr=rf.buffer;
-  }
-  if (!agx_file) compute_sig(bptr);
-  return bptr;
+  rfree(b->data);
 }
 
 
-void buffclose(void)
-{
-  readclose(rf.file);  
-  rfree(rf.buffer);
-}
-
-
-
-
-/*-------------------------------------------------------------------------*/
-/* Buffered file output: Routines to buffer output  for files organized    */
-/*  into records.  These routines are highly non-reentrant: they use a     */
-/*  global buffer and a global file id, so only they can only access one   */
-/*  file at a time.                                                        */
-/* This routine uses the same buffer and data structures as the reading    */
-/*  routines above, so  both sets of routines should not be used           */
-/*  concurrently                                                           */
-/*-------------------------------------------------------------------------*/
-
-
-
-/* Unlike is reading counterpart, this doesn't actually allocate
-   a buffer; that's done by bw_setblock() which should be called before
-   any I/O */
-void bw_open(fc_type fc,filetype ext)
+long recfile_open(fc_type fc, filetype ext)
 {
   char *errstr;
 
-  assert(rf.buffer==NULL);
+  assert(rec_file==NULL);
+  rec_file=readopen(fc,ext,&errstr);
+  if (errstr!=NULL) {
+    rfree(errstr);
+    rec_file=NULL;
+    return 0;
+  }
+  return binsize(rec_file);
+}
 
-  rf.file=writeopen(fc,ext,&rf.bw_fileid,&errstr);
+void recfile_close(void)
+{
+  readclose(rec_file);
+  rec_file=NULL;
+}
+
+void recfile_create(fc_type fc, filetype ext)
+{
+  char *errstr;
+
+  assert(rec_file==NULL);
+  rec_file=writeopen(fc,ext,&errstr);
   if (errstr!=NULL) fatal(errstr);
-  rf.bw_last=0;
-  rf.buffsize=0;
-  rf.buffer=NULL;
 }
 
-static void bw_seek(long offset)
+void recfile_finish(void)
 {
-  binseek(rf.file,offset);
+  writeclose(rec_file);
+  rec_file=NULL;
 }
-
-
-static void bw_flush(void)
-{
-  if (rf.bw_first==rf.bw_last) return; /* Nothing to do */
-  rf.bw_first+=rf.buff_frame; 
-  rf.bw_last+=rf.buff_frame;
-  bw_seek(rf.block_offset+rf.bw_first*rf.record_size);
-  binwrite(rf.file,rf.buffer,rf.record_size,rf.bw_last-rf.bw_first,1);
-  rf.bw_first=rf.bw_last=0;
-}
-
-
-static void bw_setblock(long fofs, long recnum, long rsize)
-     /* Set parameters for current block */
-{
-  /* First, flush old block if neccessary */
-  if (rf.buffer!=NULL) {
-      bw_flush();
-      rfree(rf.buffer);
-  }
-  rf.block_size=rsize*recnum;
-  rf.block_offset=fofs;
-  rf.record_size=rsize;
-  rf.buff_frame=0;rf.bw_first=rf.bw_last=0;
-  rf.buffsize=BUFF_SIZE;
-  if (rf.buffsize>rf.block_size) rf.buffsize=rf.block_size;
-  if (rf.buffsize<rsize) rf.buffsize=rsize;
-  if (rsize==0)
-    return;
-  rf.buff_fcnt=rf.buffsize/rsize;
-  rf.buffsize=rf.buff_fcnt*rsize;
-  rf.buffer=rmalloc(rf.buffsize);
-}
-
-/* This routine returns a buffer of the current recsize and with
- the specified index into the file */
-/* The buffer will be written to disk after the next call to
-   bw_getbuff() or bw_closebuff() */
-static uchar *bw_getbuff(long index)
-{
-  index-=rf.buff_frame;
-  if (index<rf.bw_first || index>rf.bw_last || index>=rf.buff_fcnt) {
-    bw_flush();
-    rf.bw_first=rf.bw_last=0;
-    rf.buff_frame=rf.buff_frame+index;
-    index=0;
-  }
-  if (index==rf.bw_last) rf.bw_last++;
-  return rf.buffer+rf.record_size*index;
-}
-
-
-/* This flushes all buffers to disk and closes all files */
-void bw_close(void)
-{
-  bw_flush();
-  rfree(rf.buffer);
-  writeclose(rf.file,rf.bw_fileid);
-}
-
-
-/*-------------------------------------------------------------------------*/
-/* Block reading and writing code and support for internal buffers         */
-/*-------------------------------------------------------------------------*/
-
-
-/* If the internal buffer is not NULL, it is used instead of a file */
-/* (This is used by RESTART, etc. to save state to memory rather than
-   to a file) */
 
 void set_internal_buffer(void *buff)
 {
-  rf.int_buff=(uchar*)buff;
+  int_buff=(uchar*)buff;
 }
 
-static void set_ibuff(long offset, long rsize)
-{
-  rf.ibuff_ofs=offset;
-  rf.record_size=rf.ibuff_rsize=rsize;
-}
-
-static uchar *get_ibuff(long index)
-{
-  return rf.int_buff+rf.ibuff_ofs+index*rf.ibuff_rsize;
-}
-
-/* This does a block write to the currently buffered file.
-   At the moment this itself does no buffering at all; it's intended
-   for high speed reading of blocks of chars for which we've already
-   allocated the space. */
-static void buff_blockread(void *buff,long size,long offset)
+/* Read size bytes, from the internal buffer if there is one */
+static void read_bytes(void *buff, long size, long offset)
 {
   char *errstr;
 
-  if (rf.int_buff!=NULL)
-    memcpy((char*)buff,rf.int_buff+offset,size);
+  if (int_buff!=NULL)
+    memcpy(buff,int_buff+offset,size);
   else {
-    binseek(rf.file,offset);
-    if (!binread(rf.file,buff,size,1,&errstr)) fatal(errstr);
+    binseek(rec_file,offset);
+    if (!binread(rec_file,buff,size,1,&errstr)) fatal(errstr);
   }
 }
 
-
-/* This writes buff to disk. */
-static void bw_blockwrite(char *buff,long size,long offset)
+static void write_bytes(const void *buff, long size, long offset)
 {
-  if (rf.int_buff!=NULL)
-    memcpy(rf.int_buff+offset,(char*)buff,size);
+  if (int_buff!=NULL)
+    memcpy(int_buff+offset,buff,size);
   else {
-    bw_flush();
-    bw_seek(offset);
-    binwrite(rf.file,buff,size,1,1);
+    binseek(rec_file,offset);
+    binwrite(rec_file,(void*)buff,size,1,1);
   }
 }
 
@@ -828,7 +595,6 @@ static void bw_blockwrite(char *buff,long size,long offset)
 /*-------------------------------------------------------------------------*/
 /* Platform-independent record-based file I/O: Routines to read and write  */
 /*   files according to the file_info data structures.                     */
-/* These routines use the buffered I/O routines above                      */
 /*-------------------------------------------------------------------------*/
 
  /* Length of file datatypes */
@@ -851,7 +617,7 @@ const size_t ft_leng[FT_COUNT]={
 };
 
 
-long compute_recsize(file_info *recinfo)
+long compute_recsize(const file_info *recinfo)
 {
   long cnt, bcnt;
 
@@ -939,29 +705,20 @@ static void put_le32(uchar *d, long n)
 
 #define p(t)  ((t*)(rec_desc->ptr))
 
-/* This is as large as the largest data structure we could run into */
-static const uchar zero_block[81]={0};
-
-static void read_filerec(const file_info *rec_desc, const uchar *filedata)
+/* filedata holds at least compute_recsize(rec_desc) bytes.  The file had
+   recsize of them; load_block() made the rest zeros, which is the value of
+   a field that is not there, except that a FT_CFG one is left alone. */
+static void read_filerec(const file_info *rec_desc, const uchar *filedata,
+			 long recsize)
 {
+  const uchar *file_end=filedata+recsize;
   uchar mask;
-  rbool past_eob; /* Are we past the end of block? */
-  const uchar *filebase;
 
   mask=1;
-  past_eob=0;
-  filebase=filedata;
   for(;rec_desc->ftype!=FT_END;rec_desc++) {
     if (mask!=1 && rec_desc->ftype!=FT_BOOL) { /* Just finished rboolean */
       mask=1;
       filedata+=1;
-    }
-    if (filebase==NULL || (filedata-filebase)>=rf.record_size ) {
-      /* We're past the end of the block; read in zeros for the rest
-	 of entries. */
-      past_eob=1;
-      filedata=zero_block;
-      filebase=NULL;
     }
     switch(rec_desc->ftype) 
       {
@@ -992,7 +749,7 @@ static void read_filerec(const file_info *rec_desc, const uchar *filedata)
 	*p(int)=agx_decode_version(get_u16(filedata));
 	break;
       case FT_CFG:
-	if (filedata[0]!=2 && !past_eob)
+	if (filedata[0]!=2 && filedata<file_end)
 	  *p(rbool)=filedata[0];
 	break;
       case FT_BOOL: 
@@ -1124,6 +881,24 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
 #undef p
 
 
+/* Point field_info at the first element of the array at base.  A DESCPTR
+   or CMDPTR field is an array of its own and already points at it. */
+static void first_element(file_info *field_info, void *base)
+{
+  for(;field_info->ftype!=FT_END;field_info++)
+    if (field_info->dtype!=DT_DESCPTR && field_info->dtype!=DT_CMDPTR)
+      field_info->ptr=(char*)base + field_info->offset;
+}
+
+static void next_element(file_info *field_info, long eltsize)
+{
+  for(;field_info->ftype!=FT_END;field_info++)
+    field_info->ptr=(char*)(field_info->ptr)
+      +(field_info->dtype==DT_DESCPTR ? (long)sizeof(descr_ptr)
+	: field_info->dtype==DT_CMDPTR ? (long)sizeof(long)
+	: eltsize);
+}
+
 /* This reads in a structure array */
 /* base=the beginning of the array. If NULL, this is malloc'd and returned 
    eltsize = the size of each structure
@@ -1131,128 +906,98 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
    field_info = the arrangement of fields within the strucutre
    rectype = string to print out for error messages
    file_offset = the offset of the beginning of the array into the file 
+   file_blocksize = its size there; not used with an internal buffer,
+     where the records are the size field_info says
    */
 void *read_recarray(void *base, long eltsize, long numelts, 
-		   file_info *field_info, char *rectype,
+		   file_info *field_info, const char *rectype,
 		   long file_offset, long file_blocksize) 
 {
   long i;
-  file_info *curr;
-  uchar *file_data;
+  rec_block b;
 
   if (numelts==0) return NULL;
 
-  if (rf.int_buff)
-    set_ibuff(file_offset,compute_recsize(field_info));
-  else
-    buff_setblock(file_offset, file_blocksize, compute_recsize(field_info),
-		  numelts, "block", rectype);
+  if (int_buff!=NULL) {
+    b.data=int_buff+file_offset;
+    b.stride=b.recsize=compute_recsize(field_info);
+  } else
+    load_block(&b,rec_file,file_offset,file_blocksize,numelts,
+	       compute_recsize(field_info),rectype,"block");
 
   if (base==NULL)
     base=rmalloc(eltsize*numelts);
 
-  for(curr=field_info;curr->ftype!=FT_END;curr++)
-    if (curr->dtype!=DT_DESCPTR && curr->dtype!=DT_CMDPTR)
-      curr->ptr=( (char*)base + curr->offset);
-
+  first_element(field_info,base);
   for(i=0;i<numelts;i++) {
-    if (!rf.int_buff)
-      file_data=buffread(i);
-    else
-      file_data=get_ibuff(i);
-    read_filerec(field_info,file_data);
-    for(curr=field_info;curr->ftype!=FT_END;curr++) 
-      if (curr->dtype==DT_DESCPTR)
-	curr->ptr=(char*)(curr->ptr)+sizeof(descr_ptr);
-      else if (curr->dtype==DT_CMDPTR)
-	curr->ptr=(char*)(curr->ptr)+sizeof(long);
-      else 
-	curr->ptr=(char*)(curr->ptr)+eltsize;  
+    read_filerec(field_info,block_record(&b,i),b.recsize);
+    next_element(field_info,eltsize);
   }
 
+  if (int_buff==NULL) free_records(&b);
   return base;
 }
 
 
-/* A NULL value means to write junk; we're just producing 
-   a placeholder for systems that can't seek beyond the end-of-file */
-
+/* Returns the number of bytes written.  A NULL base means to write zeros:
+   we're just producing a placeholder for systems that can't seek beyond
+   the end-of-file */
 long write_recarray(void *base, long eltsize, long numelts, 
 		   file_info *field_info, long file_offset) 
 {
-  long i;
-  file_info *curr;
-  uchar *file_data;
+  long i, recsize, size;
+  uchar *data;
 
-  if (numelts==0) return 0;
+  recsize=compute_recsize(field_info);
+  size=recsize*numelts;
+  if (size==0) return 0;
 
-  if (rf.int_buff)
-    set_ibuff(file_offset,compute_recsize(field_info));
-  else
-    bw_setblock(file_offset, numelts, compute_recsize(field_info));
-
-  if (base!=NULL)
-    for(curr=field_info;curr->ftype!=FT_END;curr++)
-      if (curr->dtype!=DT_DESCPTR && curr->dtype!=DT_CMDPTR)
-	curr->ptr=( (char*)base + curr->offset);
-
-  for(i=0;i<numelts;i++) {
-    if (rf.int_buff)
-      file_data=get_ibuff(i);
-    else
-      file_data=bw_getbuff(i);
-    if (base!=NULL) {
-      write_filerec(field_info,file_data);
-      for(curr=field_info;curr->ftype!=FT_END;curr++) 
-	if (curr->dtype==DT_DESCPTR)
-	  curr->ptr=(char*)(curr->ptr)+sizeof(descr_ptr);
-	else if (curr->dtype==DT_CMDPTR)
-	  curr->ptr=(char*)(curr->ptr)+sizeof(long);
-	else 
-	  curr->ptr=(char*)(curr->ptr)+eltsize;  
+  data=rmalloc(size);
+  memset(data,0,size);
+  if (base!=NULL) {
+    first_element(field_info,base);
+    for(i=0;i<numelts;i++) {
+      write_filerec(field_info,data+i*recsize);
+      next_element(field_info,eltsize);
     }
   }
-  return compute_recsize(field_info)*numelts;
+  write_bytes(data,size,file_offset);
+  rfree(data);
+  return size;
 }
 
 
-void read_globalrec(file_info *global_info, char *rectype,
+/* The same for a single record whose fields are global variables, which
+   global_info already points at */
+void read_globalrec(file_info *global_info, const char *rectype,
 		    long file_offset, long file_blocksize) 
 {
-  uchar *file_data;
+  rec_block b;
 
-  if (rf.int_buff) {
-    set_ibuff(file_offset,compute_recsize(global_info));
-    file_data=get_ibuff(0);
-  } else {
-    buff_setblock(file_offset, file_blocksize, compute_recsize(global_info),
-		  1, "block", rectype);
-    file_data=buffread(0);
+  if (int_buff!=NULL) {
+    read_filerec(global_info,int_buff+file_offset,
+		 compute_recsize(global_info));
+    return;
   }
-  read_filerec(global_info,file_data);
+  load_block(&b,rec_file,file_offset,file_blocksize,1,
+	     compute_recsize(global_info),rectype,"block");
+  read_filerec(global_info,b.data,b.recsize);
+  free_records(&b);
 }
 
 
 long write_globalrec(file_info *global_info, long file_offset) 
 {
-  uchar *file_data;
+  long size=compute_recsize(global_info);
+  uchar *data=rmalloc(size);
 
-  if (rf.int_buff) {
-    set_ibuff(file_offset,compute_recsize(global_info));
-    file_data=get_ibuff(0);
-  } else {
-    bw_setblock(file_offset, 1, compute_recsize(global_info));
-    file_data=bw_getbuff(0);
-  }
-  write_filerec(global_info,file_data);
-  return compute_recsize(global_info);
+  memset(data,0,size);
+  write_filerec(global_info,data);
+  write_bytes(data,size,file_offset);
+  rfree(data);
+  return size;
 }
 
-
-static file_info fi_temp[]={
-  {0,DT_DEFAULT,NULL,0},
-  endrec
-};
 
 /* The in-memory size of one element of an array read_recblock reads or
    write_recblock writes (FT_CHAR and FT_BYTE are handled apart) */
@@ -1282,13 +1027,14 @@ void *read_recblock(void *base,int ftype,long numrec,
 		    long offset, long bl_size)
 {
   int dsize;
+  file_info fi[]={{ftype,DT_DEFAULT,NULL,0},endrec};
 
   switch(ftype) 
     {
     case FT_CHAR: 
     case FT_BYTE: 
       if (base==NULL) base=rmalloc(numrec*sizeof(char));
-      buff_blockread(base,numrec,offset);
+      read_bytes(base,numrec,offset);
       if (ftype==FT_CHAR) {
 	long i;
 	for(i=0;i<numrec;i++) 
@@ -1299,36 +1045,33 @@ void *read_recblock(void *base,int ftype,long numrec,
       dsize=recblock_elt_size(ftype,"read_recblock");
     } 
 
-  fi_temp[0].ftype=ftype;
-  return read_recarray(base, dsize, numrec, fi_temp, "", offset, bl_size);
+  return read_recarray(base, dsize, numrec, fi, "", offset, bl_size);
 }
 
 
 long write_recblock(void *base,int ftype,long numrec, long offset)
 {
   int dsize;
+  file_info fi[]={{ftype,DT_DEFAULT,NULL,0},endrec};
 
   if (numrec==0) return 0;
   switch(ftype) 
     {
     case FT_CHAR: {
-      /* Encrypt in place, write, then decrypt again: base is the
-         caller's live text (static_str, dictstr). */
       long i;
+      uchar *text=rmalloc(numrec);
       for(i=0;i<numrec;i++) 
-	((uchar*)base)[i]=((uchar*)base)[i]^AGX_TEXT_KEY;
-      bw_blockwrite(base,numrec,offset);
-      for(i=0;i<numrec;i++) 
-	((uchar*)base)[i]=((uchar*)base)[i]^AGX_TEXT_KEY;
+	text[i]=((const uchar*)base)[i]^AGX_TEXT_KEY;
+      write_bytes(text,numrec,offset);
+      rfree(text);
       return numrec;
     }
     case FT_BYTE:
-      bw_blockwrite(base,numrec,offset);
+      write_bytes(base,numrec,offset);
       return numrec;
     default:
       dsize=recblock_elt_size(ftype,"write_recblock");
     } 
-  
-  fi_temp[0].ftype=ftype;
-  return write_recarray(base, dsize, numrec, fi_temp, offset);
+
+  return write_recarray(base, dsize, numrec, fi, offset);
 }

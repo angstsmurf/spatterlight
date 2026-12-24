@@ -12,9 +12,8 @@
 #include "agility.h"
 #include "interp.h"
 #include "exec.h"
-#include "klaus.h"
 
-long state_size;
+static long state_size;
 
 
 /*-------------------------------------------------------------------*/
@@ -156,9 +155,9 @@ static long walk_state(int mode)
     bp+=state_array(mode,userstr,sizeof(tline),MAX_USTR,fi_saveustr,bp);
   /* The size has always counted these two, present or not */
   if (objflag!=NULL || mode==STATE_SIZE)
-    bp+=state_block(mode,objflag,FT_BYTE,objextsize(0),bp);
+    bp+=state_block(mode,objflag,FT_BYTE,objextsize(OBJATTR_FLAG),bp);
   if (objprop!=NULL || mode==STATE_SIZE)
-    bp+=state_block(mode,objprop,FT_INT32,objextsize(1),bp);
+    bp+=state_block(mode,objprop,FT_INT32,objextsize(OBJATTR_PROP),bp);
   return bp;
 }
 
@@ -203,6 +202,7 @@ uchar *getstate(uchar *gs)
 void putstate(uchar *gs) /* Restores games state. */
 {
   long i;
+  rbool other_game=0;  /* From another part of a multi-part game */
 
   if (state_length(gs)!=state_size) {
     writeln("Size difference in save files!");
@@ -214,8 +214,7 @@ void putstate(uchar *gs) /* Restores games state. */
 	     " from an earlier chapter in a multi-part game such as"
 	     " Klaustrophobia");     
     if (yesno("?")) 
-      skip_descr=1; /* We don't want to overwrite the descriptions
-		       with the pointers from the save file. */ 
+      other_game=1;
     else {
       writestr("Do you want to try using it anyhow (WARNING: This could"
 	       " crash the interpreter)");
@@ -228,11 +227,14 @@ void putstate(uchar *gs) /* Restores games state. */
   }
 
 
+  /* Don't overwrite the descriptions with the other game's pointers */
+  skip_descr=other_game;
   set_internal_buffer(gs);
   walk_state(STATE_READ);
+  skip_descr=0;
   set_internal_buffer(NULL);
 
-  if (skip_descr)   /* Need to "fix" position information. This is a hack. */
+  if (other_game)   /* Need to "fix" position information. This is a hack. */
     /* Basically, this sets the position of each object to its default */
     /* The problem here is that the usual position info is invalid-- we've
        changed games, and hence dictionaries */
@@ -249,7 +251,6 @@ void putstate(uchar *gs) /* Restores games state. */
 	noun[i].position=NULL;
 
   init_vals();
-  skip_descr=0; /* If we set this to 1, restore it to its original state */
 /* Now do some simple consistency checking on major variables */
   if (loc>maxroom || loc<0 || turncnt<0 || 
       curr_lives<0 || curr_lives>max_lives) {
@@ -273,14 +274,14 @@ void savegame(void)
   genfile savefile;
   uchar *gs;
 
-  if (klaus_save()) return;  /* Kept for Klaustrophobia's next part */
+  if (hooks!=NULL && hooks->save()) return;
   gs=getstate(NULL);
   if (gs==NULL) {
     writeln("Insufficient memory to support SAVE.");
     return;
   }
   savefile=get_user_file(AGT_SAVE);
-  if (!filevalid(savefile,fSAV)) {
+  if (savefile==NULL) {
     writeln("That is not a valid save file.");
     rfree(gs);
     return;
@@ -288,7 +289,7 @@ void savegame(void)
   if (!binwrite(savefile,gs,state_length(gs),1,0))
     writeln("Error writing save file.");
   rfree(gs);
-  writeclose(savefile,NO_FILE_ID);
+  writeclose(savefile);
 }
 
 
@@ -300,9 +301,9 @@ rbool loadgame(void)
   uchar *gs;
   char *errstr;
 
-  if (klaus_restore()) return 1;  /* Klaustrophobia's previous part */
+  if (hooks!=NULL && hooks->restore()) return 1;
   loadfile=get_user_file(AGT_RESTORE);
-  if (!filevalid(loadfile,fSAV)) {
+  if (loadfile==NULL) {
     writeln("Unable to open file.");
     return 0;
   }
@@ -319,7 +320,7 @@ rbool loadgame(void)
     return 0;
   }
   readclose(loadfile);
-  if (klaus_restore_bytes(gs,size)) {  /* A DOS save of Klaustrophobia */
+  if (hooks!=NULL && hooks->restore_bytes(gs,size)) {
     rfree(gs);
     return 1;
   }

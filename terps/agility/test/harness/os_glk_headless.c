@@ -83,7 +83,7 @@ static int classic_filter(const char *line);
 
 __attribute__((constructor)) static void agil_headless_setup(void)
 {
-    /* The RNG (token.c get_random -> erkyrath_random) is seeded 1234 under
+    /* The RNG (random.c get_random -> erkyrath_random) is seeded 1234 under
        determinism, exactly as in the app with the Determinism option on.
        Without it every run is clock-seeded and nothing can be diffed. */
     gli_determinism = 1;
@@ -165,9 +165,9 @@ static void classic_save(const char *arg)
  */
 static void classic_restore(const char *arg)
 {
-    char name[256], gamename[256], line[300], msg[400];
+    char name[256], gamename[256], savename[100], msg[400];
     char *text;
-    long len;
+    long len, dsize;
     FILE *f;
 
     if (aver >= AGTME10) {
@@ -191,14 +191,13 @@ static void classic_restore(const char *arg)
     }
 
     classic_game_name(gamename, sizeof gamename);
-    classic_text_line(text, len, 1, line, sizeof line);
-    if (!classic_same_trimmed(line, gamename)) {
+    classic_save_id(text, len, savename, sizeof savename, &dsize);
+    if (strcmp(savename, gamename) != 0) {
         snprintf(msg, sizeof msg,
-                 "[#classicrestore: saved from game \"%s\"; restoring anyway]", line);
+                 "[#classicrestore: saved from game \"%s\"; restoring anyway]", savename);
         writeln(msg);
     }
-    if (!classic_text_line(text, len, 2, line, sizeof line)
-        || strtol(line, NULL, 10) != classic_dsize())
+    if (dsize != classic_dsize())
         writeln("[#classicrestore: the .D$$ size differs; restoring anyway]");
     if (!classic_restore_text(text, len))
         writeln("[#classicrestore: the file is too short; state is partial]");

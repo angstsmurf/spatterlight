@@ -389,6 +389,7 @@ musiccmd (int cmd, int song)
       if (gagt_channel)
         glk_schannel_destroy (gagt_channel);
       gagt_channel = NULL;
+      gagt_channel_tried = FALSE;   /* The next game may have songs too */
       free (gagt_songs);
       gagt_songs = NULL;
       gagt_song_count = 0;
