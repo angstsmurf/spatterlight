@@ -50,7 +50,7 @@ rbool argvalid(int argtype,int arg)
 {
   if (argtype&AGT_VAR) {  /* We have a variable */
     /* First, verify that arg actually indexes a variable */
-    if (arg<0 || arg>VAR_NUM) return 0;  /* Nope */ 
+    if (arg<0 || arg>maxvar) return 0;  /* Nope */
 
     if (argtype==AGT_VAR) return 1;  /* Pure variable; contents don't matter */
 
@@ -72,13 +72,13 @@ rbool argvalid(int argtype,int arg)
     {
     case AGT_NUM:return 1;
     case AGT_DIR:return (arg>=1 && arg<=12);
-    case AGT_FLAG:return (arg>=0 && arg<=FLAG_NUM);
-    case AGT_CNT:return (arg>=0 && arg<=CNT_NUM);
-    case AGT_QUEST:return (arg>=1 && arg<=MaxQuestion);
+    case AGT_FLAG:return (arg>=0 && arg<=maxflag);
+    case AGT_CNT:return (arg>=0 && arg<=maxcounter);
+    case AGT_QUEST:return (arg>=1 && arg<=num_question);
     case AGT_MSG:return (arg>=1 && arg<=last_message);
-    case AGT_ERR:return (arg>=1 && arg<=NUM_ERR);
-    case AGT_STR:return (arg>=1 && arg<=MAX_USTR);
-    case AGT_SUB:return (arg>=1 && arg<=MAX_SUB);
+    case AGT_ERR:return (arg>=1 && arg<=num_errmsg);
+    case AGT_STR:return (arg>=1 && arg<=num_userstr);
+    case AGT_SUB:return (arg>=1 && arg<=num_sub);
     case AGT_PIC:return (arg>=1 && arg<=maxpict);
     case AGT_PIX:return (arg>=1 && arg<=maxpix);
     case AGT_FONT:return (arg>=1 && arg<=maxfont);
@@ -156,6 +156,45 @@ static rbool argok(const opdef *opdata,int *arg1,int *arg2, int optype,
 /*  Routines for decoding opcodes and their arguments */
 /* ------------------------------------------------------------------- */
 
+/* Operations that only affect the stack: they don't stop disambiguation,
+   and they don't mark the end of an OR block. */
+static rbool op_only_stack(int opc)
+{
+  switch(opc)
+    {
+    case ACT_PushStack: case ACT_AddStack: case ACT_SubStack:
+    case ACT_MultStack: case ACT_DivStack:
+    case ACT_ModStack: case ACT_DupStack: case ACT_DiscardStack:
+    case ACT_PushProp: case ACT_PushObjProp:
+      return 1;
+    default:
+      return 0;
+    }
+}
+
+/* Does running opc settle a disambiguation?  Aside from the exceptions
+   here, all actions stop disambiguation (with success) and all conditions
+   let it continue. */
+static rbool op_stops_disambig(int opc)
+{
+  switch(opc)
+    {
+    case COND_VariableChance: case COND_Chance: case COND_PromptForYES:
+    case COND_PromptForNO:
+    case ACT_WinGame: case ACT_EndGame:
+      return 1;
+    case ACT_DoSubroutine: case ACT_Return:
+    case ACT_RedirectTo: case ACT_SetDisambigPriority:
+    case ACT_AND:
+    case ACT_Goto: case ACT_OnFailGoto:
+    case ACT_EndDisambig:
+    case ACT_XRedirect:
+      return 0;
+    default:
+      return opc>=START_ACT && opc<WIN_ACT && !op_only_stack(opc);
+    }
+}
+
 static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
 {
   integer opc;
@@ -193,41 +232,10 @@ static int decode_instr(op_rec *oprec, const integer *data, int maxleng)
     return 1;
   }
 
-  if (opc<START_ACT) oprec->endor=0; /* Conditional tokens don't end OR block */
+  /* Neither conditional tokens nor stack operations end an OR block */
+  if (opc<START_ACT || op_only_stack(opc)) oprec->endor=0;
 
-  /* Recall that oprec->disambig is initialized to 0 */
-  switch(opc) 
-    {
-    case COND_VariableChance: case COND_Chance: case COND_PromptForYES:
-    case COND_PromptForNO:
-      oprec->disambig=1; break; /* YesNo and Chance */
-    case ACT_WinGame: case ACT_EndGame:  
-      oprec->disambig=1; break; /* WinGame, EndGame */
-
-    case ACT_DoSubroutine: case ACT_Return:
-    case ACT_RedirectTo: case ACT_SetDisambigPriority:
-    case ACT_AND:
-    case ACT_Goto: case ACT_OnFailGoto:
-    case ACT_EndDisambig:
-    case ACT_XRedirect:
-      break;   /* Accept default of 0: these tokens don' trigger disambig */
-
-    case ACT_PushStack: case ACT_AddStack: case ACT_SubStack:
-    case ACT_MultStack: case ACT_DivStack:
-    case ACT_ModStack: case ACT_DupStack: case ACT_DiscardStack:
-    case ACT_PushProp: case ACT_PushObjProp:
-      oprec->endor=0;
-      break;  /* Operations that only affect the stack don't 
-		 stop disambiguation, either. They also
-		 don't mark the end of an OR block */
-
-    default: 
-      /* Aside from the above exceptions, all actions will stop
-	 disambiguation (with success) and all conditions will let it
-	 continue. */
-      oprec->disambig=(opc>=START_ACT && opc<WIN_ACT);
-    }
-
+  oprec->disambig=op_stops_disambig(opc);
   if (opc>=ACT_FailMessage && opc<=ACT_ErrStdMessage)  /* FailMessage group */
     oprec->failmsg=1;
 
@@ -361,7 +369,7 @@ static short subcnt=0;
 static short subsize=0;
 
 
-/* Empty the stack, as each scan starts. */
+/* Empty the stack, as each scan starts and ends. */
 static void clear_subcalls(void)
 {
   rfree(substack); subcnt=0; subsize=0;
@@ -727,35 +735,51 @@ static int extract_obj(word name, word adj)
 /* ------------------------------------------------------------------- */
 
 
+/* The actor and objects of the command being redirected */
+typedef struct {
+  integer actor, dobj, iobj;
+  parse_rec *actor_rec, *dobj_rec, *iobj_rec;
+} redir_from;
+
 /* 'real_obj' below is the dobj_obj/iobj_obj field; it takes
    precedence over anything else if it is nonzero. 
    It represents an *explicitly* declared object in
    the header */
 
-static void fix_objnum(integer *objnum, word match, 
-		       int real_obj,
-		       int who, int dob, int iob)
+/* Whose object a redirection's header word stands for */
+typedef enum { OBJ_KEEP, OBJ_NAMED, OBJ_ACTOR, OBJ_DOBJ, OBJ_IOBJ } redir_obj;
+
+static redir_obj redirect_source(word match, int real_obj)
 {
-  if (real_obj) *objnum=real_obj; 
-  else if (match==ext_code[wdobject]) *objnum=iob;
-  else if (match==ext_code[wdnoun]) *objnum=dob;
-  else if (match==ext_code[wdname]) *objnum=who;
+  if (real_obj) return OBJ_NAMED;
+  if (match==ext_code[wdobject]) return OBJ_IOBJ;
+  if (match==ext_code[wdnoun]) return OBJ_DOBJ;
+  if (match==ext_code[wdname]) return OBJ_ACTOR;
+  return OBJ_KEEP;
 }
 
-/* Returns TRUE if we changed *objrec, FALSE otherwise */
-/*  (This is needed for memory allocation purposes) */
-static rbool fix_objrec(parse_rec **objrec, word match, 
-		       int real_obj,
-		       parse_rec *actrec, parse_rec *dobjrec, 
-		       parse_rec *iobjrec)
+/* Sets one of the command's objects, its number and its record, from what
+   the actor, noun and object were before.  Returns true if *objrec changed,
+   in which case the old record is the caller's to free. */
+static rbool fix_obj(integer *objnum, parse_rec **objrec,
+		     word match, int real_obj, const redir_from *old)
 {
-  if (real_obj) *objrec=make_parserec(real_obj,NULL);
-  else if (match==ext_code[wdobject]) *objrec=copy_parserec(iobjrec);
-  else if (match==ext_code[wdnoun]) *objrec=copy_parserec(dobjrec);
-  else if (match==ext_code[wdname]) *objrec=copy_parserec(actrec);
-  else return 0; /* *objrec unchanged */
-
-  return 1;  /* *objrec changed */
+  switch(redirect_source(match,real_obj)) {
+    case OBJ_NAMED:
+      *objnum=real_obj; *objrec=make_parserec(real_obj,NULL);
+      return 1;
+    case OBJ_ACTOR:
+      *objnum=old->actor; *objrec=copy_parserec(old->actor_rec);
+      return 1;
+    case OBJ_DOBJ:
+      *objnum=old->dobj; *objrec=copy_parserec(old->dobj_rec);
+      return 1;
+    case OBJ_IOBJ:
+      *objnum=old->iobj; *objrec=copy_parserec(old->iobj_rec);
+      return 1;
+    case OBJ_KEEP: break;
+  }
+  return 0;
 }
 
 /* Classic AGT (before 1.5) redirects by words: the redirected verb,
@@ -771,25 +795,12 @@ static rbool fix_objrec(parse_rec **objrec, word match,
    scan (scan_metacommand with vcode 0). */
 static int classic_redirect_obj(word w, int oldobj, rbool any_scan)
 {
-  int i, first;
-
   if (!agt_pre_15() || w<=0 || oldobj!=0 || any_scan) return 0;
   if (w==ext_code[wdverb] || w==ext_code[wdnoun] || w==ext_code[wdobject]
       || w==ext_code[wdname] || w==ext_code[wdadjective]
       || w==ext_code[wdprep])
     return 0;
-  first=0;
-  nounloop(i)
-    if (noun[i].name==w) {
-      if (visible(i+first_noun)) return i+first_noun;
-      if (!first) first=i+first_noun;
-    }
-  creatloop(i)
-    if (creature[i].name==w) {
-      if (visible(i+first_creat)) return i+first_creat;
-      if (!first) first=i+first_creat;
-    }
-  return first;
+  return find_named(w);
 }
 
 static void objcode_fix(const cmd_rec *cmd, rbool any_scan)
@@ -798,8 +809,7 @@ static void objcode_fix(const cmd_rec *cmd, rbool any_scan)
   int actorword;
   word nounword, objword;
   int dobj_obj, iobj_obj;
-  int savedobj, saveactor;  
-  parse_rec *savedrec, *saveactrec, *saveirec;
+  redir_from old;
   rbool achange, dchange, ichange; /* Did the given _rec ptr change? */
 
   /* dobj_obj/iobj_obj take precedence over anything else */
@@ -808,27 +818,20 @@ static void objcode_fix(const cmd_rec *cmd, rbool any_scan)
   if (!dobj_obj) dobj_obj=classic_redirect_obj(nounword,dobj,any_scan);
   if (!iobj_obj) iobj_obj=classic_redirect_obj(objword,iobj,any_scan);
 
-  /* Make temporary copies of things for when more than one thing is
-     being shuffled around; we don't need to save iobj since
-     it's processed last */
-  saveactor=actor; saveactrec=actor_rec;
-  savedobj=dobj; savedrec=dobj_rec;
-  saveirec=iobj_rec; /* Saved only so it can be freed */
+  /* Keep the old ones for when more than one thing is being shuffled
+     around */
+  old.actor=actor; old.actor_rec=actor_rec;
+  old.dobj=dobj; old.dobj_rec=dobj_rec;
+  old.iobj=iobj; old.iobj_rec=iobj_rec;
 
-  /* Fix object numbers... */
-  fix_objnum(&actor,actorword,0,saveactor,savedobj,iobj);
-  fix_objnum(&dobj,nounword,dobj_obj,saveactor,savedobj,iobj);
-  fix_objnum(&iobj,objword,iobj_obj,saveactor,savedobj,iobj);
-
-  /* ... and records */
-  achange=fix_objrec(&actor_rec,actorword,0,saveactrec,savedrec,iobj_rec);
-  dchange=fix_objrec(&dobj_rec,nounword,dobj_obj,saveactrec,savedrec,iobj_rec);
-  ichange=fix_objrec(&iobj_rec,objword,iobj_obj,saveactrec,savedrec,iobj_rec);
+  achange=fix_obj(&actor,&actor_rec,actorword,0,&old);
+  dchange=fix_obj(&dobj,&dobj_rec,nounword,dobj_obj,&old);
+  ichange=fix_obj(&iobj,&iobj_rec,objword,iobj_obj,&old);
 
   /* Free up whatever needs freeing */
-  if (achange) rfree(saveactrec);
-  if (dchange) rfree(savedrec);
-  if (ichange) rfree(saveirec);
+  if (achange) rfree(old.actor_rec);
+  if (dchange) rfree(old.dobj_rec);
+  if (ichange) rfree(old.iobj_rec);
 }
 
 
@@ -864,15 +867,10 @@ static void redirect_exec(const cmd_rec *cmd, scan_state *sc)
 /* ------------------------------------------------------------------- */
 
 /* This is used to match the elements of metacommand trigger patterns */
-/* Sees if w2 matches COMMMAND pattern word w1; w1==0 corresponds to ANY */
-#define cmatch(w1,w2) ((w1)==0 || (w1)==(w2) || ((w1)==-1 && (w2)==0))
-
-/* The creature an actor stands for: creat_fix[] makes duplicate creatures
-   one.  Anything else (2 for EVERYBODY, -1 for a REDIRECT data line)
-   stands for itself, rather than indexing creat_fix out of bounds. */
-static integer actor_class(integer who)
+/* Sees if w matches COMMAND pattern word pat: 0 is ANY and -1 NOMATCH */
+static rbool cmatch(int pat, int w)
 {
-  return tcreat(who) ? creat_fix[who-first_creat] : who;
+  return pat==0 || pat==w || (pat==-1 && w==0);
 }
 
 static rbool cm_actor(int actnum,int who)
@@ -881,7 +879,7 @@ static rbool cm_actor(int actnum,int who)
   if (!agt_is_magx()) return 1; /* Bit of AGT brain-deadness. */
   if (actnum==CMD_ACTOR_PLAYER) return who==0;
   if (tcreat(actnum))
-    return actor_class(who)==actor_class(actnum);
+    return same_creature(who)==same_creature(actnum);
   if (actnum==CMD_ACTOR_ANYBODY) return (who!=0);
   return (who==0);
 }
@@ -931,7 +929,7 @@ static void scan_dbg(int vcode)
   char buff[220];
   word w;
 
-  if (vcode>=BASE_VERB && vcode<BASE_VERB+DUMB_VERB
+  if (vcode>=BASE_VERB && vcode<BASE_VERB+dummy_count()
       && syntbl[synlist[vcode]]!=0) 
     w=syntbl[synlist[vcode]];
   else w=syntbl[auxsyn[vcode]];
@@ -941,7 +939,11 @@ static void scan_dbg(int vcode)
   debugout(buff);
 }
 
-#define not_any(n,a) (n!=0 || a!=0)
+/* Does a COMMAND header's noun and adjective say anything but ANY? */
+static rbool not_any(word name, word adj)
+{
+  return name!=0 || adj!=0;
+}
 
 /* This returns true if we redirect from VERB OBJ {PREP OBJ}
    to something that has fewer objects or no (explicit) preposition.
@@ -1014,14 +1016,14 @@ static void scan_for_actor(integer m_actor, int *start, int *end)
   /* verbend[] is one past the last command, so scan from verbend-1
      down to verbptr inclusive; *end is exclusive. */
   for(i=verbend[DIR_ADDR_CODE]-1;i>=verbptr[DIR_ADDR_CODE];i--)
-    if (actor_class(command[i].actor)==actor_class(m_actor))
+    if (same_creature(command[i].actor)==same_creature(m_actor))
       break;
   *end=i+1;
 
   if (start==NULL) return;
 
   for(i=verbptr[DIR_ADDR_CODE];i<*end;i++) 
-    if (actor_class(command[i].actor)==actor_class(m_actor)) 
+    if (same_creature(command[i].actor)==same_creature(m_actor))
       break;
   *start=i;
 }
@@ -1217,7 +1219,7 @@ meta_result scan_metacommand(integer m_actor,int vcode,
   set_scan_range(&sc,1);
 
   result=scan_commands(&sc);
-  rfree(substack);
+  clear_subcalls();
   return result;
 }
 

@@ -18,6 +18,7 @@
 #include <ctype.h>
 #include <assert.h>
 #include "agility.h"
+#include "filename.h"
 #include "interp.h"
 #include "exec.h"
 #include "classicsave.h"
@@ -222,15 +223,15 @@ char *classic_save_text(long *len)
   out(w, "%d", loc + first_room);
   at_line(w, CSAVE_FLAG0);
   for (i = 0; i <= CLASSIC_MAX_FLAG; i++)
-    out_bool(w, i <= FLAG_NUM && flag[i], "TRUE", "FALSE");
+    out_bool(w, i <= maxflag && flag[i], "TRUE", "FALSE");
   /* A counter that is off is -1 in AGiliTy and 0 in the original. */
   nvars = classic_max_var();
   at_line(w, counter_line(0));
   for (i = 0; i <= nvars; i++)
-    out(w, "%d", i <= CNT_NUM && agt_counter[i] > 0 ? agt_counter[i] : 0);
+    out(w, "%d", i <= maxcounter && agt_counter[i] > 0 ? agt_counter[i] : 0);
   at_line(w, classic_var_line(0));
   for (i = 0; i <= nvars; i++)
-    out(w, "%ld", i <= VAR_NUM ? (long)agt_var[i] : 0L);
+    out(w, "%ld", i <= maxvar ? (long)agt_var[i] : 0L);
   at_line(w, room_line(0));
   for (i = 0; i < room_count(); i++) {
     out_bool(w, room[i].seen, "has", "has not");
@@ -383,16 +384,16 @@ rbool classic_restore_text(const char *text, long len)
   room_no = (int)in_num(r);
   for (i = 0; i <= CLASSIC_MAX_FLAG; i++) {
     int b = in_bool(r, "TRUE");
-    if (i <= FLAG_NUM) flag[i] = b;
+    if (i <= maxflag) flag[i] = b;
   }
   nvars = classic_max_var();
   for (i = 0; i <= nvars; i++) {
     long c = in_num(r);
-    if (i <= CNT_NUM) agt_counter[i] = (c > 0) ? (short)c : -1;
+    if (i <= maxcounter) agt_counter[i] = (c > 0) ? (short)c : -1;
   }
   for (i = 0; i <= nvars; i++) {
     long v = in_num(r);
-    if (i <= VAR_NUM) agt_var[i] = v;
+    if (i <= maxvar) agt_var[i] = v;
   }
   for (i = 0; i < room_count(); i++) {
     room[i].seen = in_bool(r, "has");

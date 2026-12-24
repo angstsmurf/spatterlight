@@ -237,58 +237,99 @@ static gagt_char_t gagt_char_table[] = {
                                 / sizeof (gagt_char_table[0])))
 
 
+/* The converters' tables, by character code, built from gagt_char_table. */
+static struct {
+  int built;
+  unsigned char cp_to_iso[UCHAR_MAX + 1];
+  glui32 cp_to_uni[UCHAR_MAX + 1];
+  unsigned char iso_to_cp[UCHAR_MAX + 1];
+} gagt_charset;
+
+/*
+ * gagt_charset_build()
+ *
+ * Build all three, the first time any is wanted.  A code that the main
+ * table has nothing for stands for itself.
+ */
+static void
+gagt_charset_build (void)
+{
+  int index;
+
+  if (gagt_charset.built)
+    return;
+
+  for (index = 0; index < GAGT_CHAR_COUNT; index++)
+    {
+      const unsigned char cp437 = gagt_char_table[index].cp437;
+      const unsigned char iso8859_1 = gagt_char_table[index].iso8859_1;
+
+      assert (cp437 < 0x20 || cp437 > SCHAR_MAX);
+      gagt_charset.cp_to_iso[cp437] = iso8859_1;
+      if (cp437 > SCHAR_MAX)
+        gagt_charset.cp_to_uni[cp437] = gagt_char_table[index].unicode;
+
+      /* Some Latin-1 characters stand for several of code page 437: the
+         first found is the one to go back to. */
+      if (gagt_charset.iso_to_cp[iso8859_1] == 0)
+        gagt_charset.iso_to_cp[iso8859_1] = cp437;
+    }
+
+  /* Many of the Latin-1 entries are faked as base ASCII, which must not
+     come back as what it was faked for. */
+  for (index = 0; index <= SCHAR_MAX; index++)
+    gagt_charset.iso_to_cp[index] = index;
+
+  for (index = 0; index <= UCHAR_MAX; index++)
+    {
+      if (gagt_charset.cp_to_iso[index] == 0)
+        gagt_charset.cp_to_iso[index] = index;
+      if (gagt_charset.cp_to_uni[index] == 0)
+        gagt_charset.cp_to_uni[index] = index;
+      if (gagt_charset.iso_to_cp[index] == 0)
+        gagt_charset.iso_to_cp[index] = index;
+    }
+
+  gagt_charset.built = TRUE;
+}
+
+/* Convert a string a byte at a time.  The input and output buffers may be
+   one and the same. */
+static void
+gagt_convert_bytes (const unsigned char *table,
+                    const unsigned char *from_string, unsigned char *to_string)
+{
+  int index;
+
+  for (index = 0; from_string[index] != '\0'; index++)
+    to_string[index] = table[from_string[index]];
+  to_string[index] = '\0';
+}
+
+
 /*
  * gagt_cp_to_iso()
+ * gagt_iso_to_cp()
  *
- * Convert a string from code page 437 into ISO 8859 Latin-1.  The input and
- * output buffers may be one and the same.
+ * Convert a string from code page 437 into ISO 8859 Latin-1, and back.  The
+ * input and output buffers may be one and the same.
  */
 void
 gagt_cp_to_iso (const unsigned char *from_string, unsigned char *to_string)
 {
-  static int is_initialized = FALSE;
-  static unsigned char table[UCHAR_MAX + 1];
-
-  int index;
-  unsigned char cp437, iso8859_1;
   assert (from_string && to_string);
 
-  if (!is_initialized)
-    {
-      int i;
+  gagt_charset_build ();
+  gagt_convert_bytes (gagt_charset.cp_to_iso, from_string, to_string);
+}
 
-      /*
-       * Create a lookup entry for each code in the main table.  Fill in gaps
-       * for 7-bit characters with their ASCII equivalent values.  Any
-       * remaining codes not represented in the main table will map to zeroes
-       * in the lookup table, as static variables are initialized to zero.
-       */
-      for (i = 0; i < GAGT_CHAR_COUNT; i++)
-        {
-          cp437 = gagt_char_table[i].cp437;
-          iso8859_1 = gagt_char_table[i].iso8859_1;
+void
+gagt_iso_to_cp (const unsigned char *from_string, unsigned char *to_string)
+{
+  assert (from_string && to_string);
 
-          assert (cp437 < 0x20 || (cp437 > SCHAR_MAX && cp437 <= UCHAR_MAX));
-          table[cp437] = iso8859_1;
-        }
-      for (index = 0; index <= SCHAR_MAX; index++)
-        {
-          if (table[index] == 0)
-            table[index] = index;
-        }
-
-      is_initialized = TRUE;
-    }
-
-  for (index = 0; from_string[index] != '\0'; index++)
-    {
-      cp437 = from_string[index];
-      iso8859_1 = table[cp437];
-
-    to_string[index] = iso8859_1 ? iso8859_1 : cp437;
-  }
-
-  to_string[index] = '\0';
+  gagt_charset_build ();
+  gagt_convert_bytes (gagt_charset.iso_to_cp, from_string, to_string);
 }
 
 
@@ -300,89 +341,11 @@ gagt_cp_to_iso (const unsigned char *from_string, unsigned char *to_string)
 void
 gagt_cp_to_uni (const unsigned char *from_string, glui32 *to_string)
 {
-  static int is_initialized = FALSE;
-  static glui32 table[UCHAR_MAX + 1];
-
   int index;
   assert (from_string && to_string);
 
-  if (!is_initialized)
-    {
-      int i;
-
-      for (index = 0; index <= UCHAR_MAX; index++)
-        table[index] = index;
-      for (i = 0; i < GAGT_CHAR_COUNT; i++)
-        {
-          if (gagt_char_table[i].cp437 > SCHAR_MAX)
-            table[gagt_char_table[i].cp437] = gagt_char_table[i].unicode;
-        }
-
-      is_initialized = TRUE;
-    }
-
+  gagt_charset_build ();
   for (index = 0; from_string[index] != '\0'; index++)
-    to_string[index] = table[from_string[index]];
-
+    to_string[index] = gagt_charset.cp_to_uni[from_string[index]];
   to_string[index] = 0;
-}
-
-
-/*
- * gagt_iso_to_cp()
- *
- * Convert a string from ISO 8859 Latin-1 to code page 437.  The input and
- * output buffers may be one and the same.
- */
-void
-gagt_iso_to_cp (const unsigned char *from_string, unsigned char *to_string)
-{
-  static int is_initialized = FALSE;
-  static unsigned char table[UCHAR_MAX + 1];
-
-  int index;
-  unsigned char iso8859_1, cp437;
-  assert (from_string && to_string);
-
-  if (!is_initialized)
-    {
-      int i;
-
-      /*
-       * Create a reverse lookup entry for each code in the main table,
-       * overriding all of the low table entries (that is, anything under
-       * 128) with their ASCII no matter what the table contained.
-       *
-       * Any codes not represented in the main table will map to zeroes in
-       * the reverse lookup table, since static variables are initialized to
-       * zero.  The first 128 characters are equivalent to ASCII.  Moreover,
-       * some ISO 8859 Latin-1 entries are faked as base ASCII; where an
-       * entry is already occupied, the main table entry is skipped, so the
-       * match, which is n:1 in the reverse direction, works in first-found
-       * mode.
-       */
-      for (i = 0; i < GAGT_CHAR_COUNT; i++)
-        {
-          cp437 = gagt_char_table[i].cp437;
-          iso8859_1 = gagt_char_table[i].iso8859_1;
-
-          assert (iso8859_1 <= UCHAR_MAX);
-          if (table[iso8859_1] == 0)
-            table[iso8859_1] = cp437;
-        }
-      for (index = 0; index <= SCHAR_MAX; index++)
-        table[index] = index;
-
-      is_initialized = TRUE;
-    }
-
-  for (index = 0; from_string[index] != '\0'; index++)
-    {
-      iso8859_1 = from_string[index];
-      cp437 = table[iso8859_1];
-
-      to_string[index] = cp437 ? cp437 : iso8859_1;
-    }
-
-  to_string[index] = '\0';
 }

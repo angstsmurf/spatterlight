@@ -28,6 +28,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `LOG.md` | engine bugs and runtime behaviour found while deriving the walkthroughs, oldest first |
 | `harness/games.sh` | the table: label, game file, title, win marker, status |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
+| `harness/corpus.sh` | what the two scripts share: finding the games, the temporary folder |
 | `harness/run_tools.sh` | runs the three tools of `../Makefile.tools` on ten games; `make check` runs it after the walkthroughs |
 | `goldens/tools.md5` | MD5 sums of those tool outputs (the outputs hold game text, so only sums are committed) |
 | `harness/os_glk_headless.c` | links the shipping Glk port (`../os_glk*.c`) against CheapGlk |

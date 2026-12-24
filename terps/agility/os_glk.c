@@ -41,6 +41,7 @@
  */
 
 #include "os_glk_internal.h"
+#include "filename.h"
 
 
 /*---------------------------------------------------------------------*/
@@ -58,22 +59,19 @@ strid_t gagt_transcript_stream = NULL,
         gagt_inputlog_stream = NULL;
 strid_t gagt_readlog_stream = NULL;
 
-gagt_font_mode_t gagt_font_mode = FONT_AUTOMATIC;
-gagt_delay_mode_t gagt_delay_mode = DELAY_SHORT;
-int gagt_replacement_enabled = TRUE,
-    gagt_extended_status_enabled = FALSE,
-    gagt_abbreviations_enabled = TRUE,
-    gagt_commands_enabled = TRUE;
+gagt_settings_t gagt_settings = {
+  .font_mode = FONT_AUTOMATIC,
+  .delay_mode = DELAY_SHORT,
+  .replacements = TRUE,
+  .extended_status = FALSE,
+  .abbreviations = TRUE,
+  .commands = TRUE,
+  .colours = FALSE
+};
 
 /*---------------------------------------------------------------------*/
 /*  I/O interface start and stop functions.                            */
 /*---------------------------------------------------------------------*/
-
-/* AGiliTy font_status values that indicate what font may be used. */
-enum {
-  GAGT_FIXED_REQUIRED = 1, GAGT_PROPORTIONAL_OKAY = 2
-};
-
 
 /*
  * start_interface()
@@ -90,12 +88,12 @@ start_interface (fc_type fc)
 {
   switch (font_status)
     {
-    case GAGT_FIXED_REQUIRED:
-      gagt_font_mode = FONT_FIXED_WIDTH;
+    case FONT_STATUS_FIXED:
+      gagt_settings.font_mode = FONT_FIXED_WIDTH;
       break;
 
-    case GAGT_PROPORTIONAL_OKAY:
-      gagt_font_mode = FONT_PROPORTIONAL;
+    case FONT_STATUS_ANY:
+      gagt_settings.font_mode = FONT_PROPORTIONAL;
       break;
 
     default:
@@ -105,12 +103,21 @@ start_interface (fc_type fc)
   gagt_debug ("start_interface", "fc=%p", fc);
 }
 
+/* Forget the pictures and songs: the next game, or the next part of this
+   one, has its own. */
+static void
+gagt_media_reset (void)
+{
+  gagt_pictures_reset ();
+  gagt_music_reset ();
+}
+
 void
 close_interface (void)
 {
   if (scriptfile)
     close_pfile (scriptfile, AGT_SCRIPT);
-  gagt_pictures_reset ();
+  gagt_media_reset ();
 
   gagt_debug ("close_interface", "");
 }
@@ -120,13 +127,9 @@ close_interface (void)
 /*  Miscellaneous Glk port startup and options functions               */
 /*---------------------------------------------------------------------*/
 
-/*
- * Default screen height and width, and also a default status width for
- * use with Glk libraries that don't support separate windows.
- */
+/* Default screen height and width. */
 static const int GAGT_DEFAULT_SCREEN_WIDTH = 80,
-                 GAGT_DEFAULT_SCREEN_HEIGHT = 25,
-                 GAGT_DEFAULT_STATUS_WIDTH = 76;
+                 GAGT_DEFAULT_SCREEN_HEIGHT = 25;
 
 
 /*
@@ -200,13 +203,11 @@ agt_deterministic (void)
  * init_interface()
  *
  * General initialization for the module; sets some variables, and creates
- * the Glk windows to work in.  Called from the AGiliTy main().
+ * the Glk windows to work in.
  */
 void
-init_interface (int argc, char *argv[])
+init_interface (void)
 {
-  glui32 status_height;
-
   /*
    * Begin with some default values for global variables that this module
    * is somehow responsible for.
@@ -230,11 +231,6 @@ init_interface (int argc, char *argv[])
   if (!gagt_main_window)
     return;
 
-  /*
-   * Set the main window to be the default window, for convenience.  We do
-   * this again in glk_main() -- this call is here just in case this version
-   * of init_interface() is ever called by AGiliTy's main.
-   */
   glk_set_window (gagt_main_window);
 
   /*
@@ -256,38 +252,10 @@ init_interface (int argc, char *argv[])
   screen_width = GAGT_DEFAULT_SCREEN_WIDTH;
   screen_height = GAGT_DEFAULT_SCREEN_HEIGHT;
 
-  /*
-   * Create a status window, with one or two lines as selected by user
-   * options or flags.  We can live without a status window if we have to.
-   */
-  status_height = gagt_status_normal_height ();
-  glk_stylehint_set (wintype_TextGrid, style_User1, stylehint_ReverseColor, 1);
-  gagt_status_window = glk_window_open (gagt_main_window,
-                                        winmethod_Above | winmethod_Fixed,
-                                        status_height, wintype_TextGrid, 0);
-  if (gagt_status_window)
-    {
-      /*
-       * Call gagt_status_redraw() to set the interpreter's status_width
-       * variable initial value.
-       */
-      gagt_status_redraw ();
-    }
-  else
-    {
-      /*
-       * No status window, so set a suitable default status width.  In this
-       * case, we're using a value four characters less than the set screen
-       * width.  AGiliTy's status line code will fill to this width with
-       * justified text, and we add two characters of bracketing when
-       * displaying status lines for Glks that don't support separate windows,
-       * making a total of 78 characters, which should be fairly standard.
-       */
-      status_width = GAGT_DEFAULT_STATUS_WIDTH;
-    }
+  gagt_status_open ();
 
   agt_clrscr ();
-  gagt_debug ("init_interface", "argc=%d, argv=%p", argc, argv);
+  gagt_debug ("init_interface", "");
 }
 
 
@@ -295,46 +263,44 @@ init_interface (int argc, char *argv[])
 /*  Replacements for AGiliTy main() and options parsing                */
 /*---------------------------------------------------------------------*/
 
-/*
- * The following values need to be passed between the startup_code and main
- * functions.
- */
-static int gagt_saved_argc = 0;         /* Recorded argc. */
-static char **gagt_saved_argv = NULL,   /* Recorded argv. */
-            *gagt_gamefile = NULL,      /* Name of game file. */
-            *gagt_game_message = NULL;  /* Error message. */
+/* What gagt_startup_code() leaves for gagt_main(): the game file named on
+   the command line, or else why there is none. */
+static struct {
+  char *gamefile;
+  const char *problem;
+} gagt_startup = { NULL, NULL };
 
 /*
  * GAGT_OPTIONS
  *
  * The command line options, once: the option without its "-", its help
- * line, and what it sets.  This list builds both gagt_parse_option() and
+ * line, and what it sets.  This list builds both gagt_match_option() and
  * glkunix_arguments[] below.  Spatterlight passes no options; Gargoyle
  * and the CheapGlk test build can.
  */
 #define GAGT_OPTIONS(X) \
   X ("gf", "-gf        Force Glk to use only a fixed width font", \
-     gagt_font_mode = FONT_FIXED_WIDTH) \
+     gagt_settings.font_mode = FONT_FIXED_WIDTH) \
   X ("gp", "-gp        Allow Glk to use only a proportional font", \
-     gagt_font_mode = FONT_PROPORTIONAL) \
+     gagt_settings.font_mode = FONT_PROPORTIONAL) \
   X ("ga", "-ga        Try to use a suitable Glk font automatically", \
-     gagt_font_mode = FONT_AUTOMATIC) \
+     gagt_settings.font_mode = FONT_AUTOMATIC) \
   X ("gd", "-gd        Delay for the full period in Glk", \
-     gagt_delay_mode = DELAY_FULL) \
+     gagt_settings.delay_mode = DELAY_FULL) \
   X ("gh", "-gh        Delay for approximately half the period in Glk", \
-     gagt_delay_mode = DELAY_SHORT) \
+     gagt_settings.delay_mode = DELAY_SHORT) \
   X ("gn", "-gn        Turn off all game delays in Glk", \
-     gagt_delay_mode = DELAY_OFF) \
+     gagt_settings.delay_mode = DELAY_OFF) \
   X ("gr", "-gr        Turn off Glk text replacement", \
-     gagt_replacement_enabled = FALSE) \
+     gagt_settings.replacements = FALSE) \
   X ("gx", "-gx        Turn off Glk abbreviation expansions", \
-     gagt_abbreviations_enabled = FALSE) \
+     gagt_settings.abbreviations = FALSE) \
   X ("gs", "-gs        Display a short status window in Glk", \
-     gagt_extended_status_enabled = FALSE) \
+     gagt_settings.extended_status = FALSE) \
   X ("gl", "-gl        Display an extended status window in Glk", \
-     gagt_extended_status_enabled = TRUE) \
+     gagt_settings.extended_status = TRUE) \
   X ("gc", "-gc        Turn off Glk command escapes in games", \
-     gagt_commands_enabled = FALSE) \
+     gagt_settings.commands = FALSE) \
   X ("gD", "-gD        Turn on Glk port module debug tracing", \
      DEBUG_OUT = TRUE) \
   X ("1", "-1         IRUN Mode: Print messages in first person", \
@@ -350,9 +316,26 @@ static char **gagt_saved_argv = NULL,   /* Recorded argv. */
   X ("x", "-x         Debug verb execution loop", \
      DEBUG_EXEC_VERB = TRUE) \
   X ("a", "-a         Debug disambiguation system", \
-     DEBUG_DISAMBIG = TRUE) \
+     show_disambig = TRUE) \
   X ("s", "-s         Debug STANDARD message handler", \
      DEBUG_SMSG = TRUE)
+
+
+/* Carry out the option rest begins with, and return its length; 0 if it is
+   none of GAGT_OPTIONS. */
+static size_t
+gagt_match_option (const char *rest)
+{
+#define GAGT_TRY_OPTION(name, help, action)             \
+  if (strncmp (rest, name, sizeof (name) - 1) == 0)     \
+    {                                                   \
+      action;                                           \
+      return sizeof (name) - 1;                         \
+    }
+  GAGT_OPTIONS (GAGT_TRY_OPTION)
+#undef GAGT_TRY_OPTION
+  return 0;
+}
 
 
 /*
@@ -374,17 +357,11 @@ gagt_parse_option (const char *option)
   assert (option[0] == '-');
   for (rest = option + 1; *rest;)
     {
-#define GAGT_TRY_OPTION(name, help, action)                     \
-      if (strncmp (rest, name, sizeof (name) - 1) == 0)         \
-        {                                                       \
-          action;                                               \
-          rest += sizeof (name) - 1;                            \
-          continue;                                             \
-        }
-      GAGT_OPTIONS (GAGT_TRY_OPTION)
-#undef GAGT_TRY_OPTION
+      size_t length = gagt_match_option (rest);
 
-      return FALSE;
+      if (length == 0)
+        return FALSE;
+      rest += length;
     }
 
   return TRUE;
@@ -445,13 +422,6 @@ gagt_startup_code (int argc, char *argv[])
 {
   int argv_index;
 
-  /*
-   * Before doing anything else, stash argc and argv away for use by
-   * gagt_main() below.
-   */
-  gagt_saved_argc = argc;
-  gagt_saved_argv = argv;
-
   /* Make the mandatory call for initialization. */
   set_default_options ();
 
@@ -479,27 +449,19 @@ gagt_startup_code (int argc, char *argv[])
     }
 
   /*
-   * Get the name of the game file.  Since we need this in our call from
-   * glk_main, we need to keep it in a module static variable.  If the game
-   * file name is omitted, then here we'll set the pointer to NULL, and
-   * complain about it later in main.  Passing the message string around
-   * like this is a nuisance...
+   * Get the name of the game file.  There is no window yet to complain in,
+   * so without exactly one, gagt_main() does that.
    */
   if (argv_index == argc - 1)
     {
-      gagt_gamefile = argv[argv_index];
-      gagt_game_message = NULL;
-      gagt_set_story_name (gagt_gamefile);
+      gagt_startup.gamefile = argv[argv_index];
+      gagt_set_story_name (gagt_startup.gamefile);
     }
+  else if (argv_index < argc - 1)
+    gagt_startup.problem = "More than one game file was given"
+                           " on the command line.";
   else
-    {
-      gagt_gamefile = NULL;
-      if (argv_index < argc - 1)
-        gagt_game_message = "More than one game file was given"
-                            " on the command line.";
-      else
-        gagt_game_message = "No game file was given on the command line.";
-    }
+    gagt_startup.problem = "No game file was given on the command line.";
 
   /* All startup options were handled successfully. */
   return TRUE;
@@ -509,23 +471,16 @@ static void
 gagt_main (void)
 {
   fc_type fc;
-  assert (gagt_saved_argc != 0 && gagt_saved_argv);
-
-  /* Ensure AGiliTy internal types have the right sizes. */
-  if (sizeof (integer) < 2 || sizeof (agt_ulong) < 4)
-    gagt_fatal ("GLK: Types sized incorrectly, recompilation is needed");
+  _Static_assert (sizeof (integer) >= 2 && sizeof (agt_ulong) >= 4,
+                  "AGiliTy's own types are too small");
+  assert (gagt_startup.gamefile || gagt_startup.problem);
 
   /*
-   * Initialize the interface.  As it happens, init_interface() is in our
-   * module here (above), and ignores argc and argv, but since the main() in
-   * AGiliTy passes them, we'll do so here, just in case we ever want to go
-   * back to using AGiliTy's main() function.
-   *
    * init_interface() can fail if there is a problem creating the main
    * window.  As it doesn't return status, we have to detect this by checking
    * that gagt_main_window is not NULL.
    */
-  init_interface (gagt_saved_argc, gagt_saved_argv);
+  init_interface ();
   if (!gagt_main_window)
     gagt_fatal ("GLK: Can't open main window");
   gagt_colour_clear (gagt_main_window, FALSE);
@@ -533,20 +488,17 @@ gagt_main (void)
   glk_set_style (style_Normal);
 
   /* If there's a problem with the game file, complain now. */
-  if (!gagt_gamefile)
-    {
-      assert (gagt_game_message);
-      gagt_startup_error (gagt_game_message, NULL, NULL);
-    }
+  if (gagt_startup.problem)
+    gagt_startup_error (gagt_startup.problem, NULL, NULL);
 
   /*
    * Create a game file context, and try to ensure it will open successfully
    * in run_game().
    */
-  fc = init_file_context (gagt_gamefile, fDA1);
+  fc = init_file_context (gagt_startup.gamefile, fDA1);
   errno = 0;
   if (!(fileexist (fc, fAGX) || fileexist (fc, fDA1)))
-    gagt_startup_error ("Can't find or open game '", gagt_gamefile,
+    gagt_startup_error ("Can't find or open game '", gagt_startup.gamefile,
                         errno != 0 ? strerror (errno) : NULL);
 
   /*

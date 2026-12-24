@@ -34,6 +34,7 @@
 #include <string.h>
 #include <ctype.h>
 #include "agility.h"
+#include "filename.h"
 #include "interp.h"
 #include "classicsave.h"
 #include "klaus.h"
@@ -99,9 +100,10 @@ static void klaus_watch(const char *s)
    folder, so another copy of the game elsewhere never sees it. */
 static void part_file_name(char *buf, size_t cap)
 {
-  const char *folder = game_folder(hold_fc);
+  char *folder = game_folder(hold_fc);
 
   snprintf(buf, cap, "agility-part-%08lx", fnv1a(folder, strlen(folder)));
+  rfree(folder);
 }
 
 static rbool part_write(const char *text, long len)
@@ -350,12 +352,11 @@ static rbool klaus_restore_bytes(const uchar *buf, long size)
    file context, or in part 3 shows the epilogue and returns NULL. */
 static fc_type klaus_next_part(void)
 {
-  char path[1100];
+  char *path, *leaf;
   fc_type nfc;
   genfile gf;
   char *err = NULL;
   char msg[300];
-  const char *folder = game_folder(hold_fc);
   int part = ks.part;
 
   if (!quitflag || ks.kept_loc != loc) return NULL;
@@ -365,12 +366,14 @@ static fc_type klaus_next_part(void)
   }
   /* KLAUS1 -> KLAUS2, in the same folder; readopen finds the .D$$ as it
      did for this part */
-  snprintf(path, sizeof path, "%s%s", folder, game_base(hold_fc));
-  path[strlen(folder) + 5] = '0' + part + 1;
+  path = formal_name(hold_fc, fNONE);
+  leaf = path + strlen(path) - strlen(game_base(hold_fc));
+  leaf[5] = '0' + part + 1;
   nfc = init_file_context(path, fDA1);
   gf = readopen(nfc, fDSS, &err);
   if (gf == NULL) {
     rfree(err);
+    rfree(path);
     release_file_context(&nfc);
     snprintf(msg, sizeof msg, "[The next part, KLAUS%d, is not in the "
 	     "game's folder.]", part + 1);
@@ -379,8 +382,8 @@ static fc_type klaus_next_part(void)
     return NULL;
   }
   readclose(gf);
-  snprintf(msg, sizeof msg, "[The next part, %s, is loaded.]",
-	   path + strlen(folder));
+  snprintf(msg, sizeof msg, "[The next part, %s, is loaded.]", leaf);
+  rfree(path);
   writeln("");
   writeln(msg);
   writeln("");

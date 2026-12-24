@@ -18,6 +18,7 @@
 #include <ctype.h>
 
 #include "agility.h"
+#include "filename.h"
 
 
 /*----------------------------------------------------------------------*/
@@ -33,7 +34,7 @@ static const struct {
   {DA5,    "rb",NULL}, {DA6,"rb",NULL}, {DSS,"rb",NULL},
   {pOPT,   "rb",NULL}, {pTTL,"rb",NULL},
   {pSAV,   "rb","wb"},
-  {pSCR,   "r", "a"},   /* Written with "w" in batch and test modes */
+  {pSCR,   "r", "w"},   /* Only for batch mode; see set_test_mode() */
   {pLOG,   "r", "w"},
   {pAGX,   "rb","wb"},
   {pINS,   "rb",NULL}, {pVOC,"rb",NULL}, {pCFG,"rb",NULL}
@@ -50,7 +51,6 @@ static const char *filetype_info(filetype ft, rbool rw)
   if (ft<fNONE || ft>fCFG)
     fatal("INTERNAL ERROR: Invalid filetype.");
   if (!rw) return ftinfo[ft].readmode;
-  if (ft==fSCR && (BATCH_MODE || make_test)) return "w";
   if (ftinfo[ft].writemode==NULL)
     fatal("INTERNAL ERROR: Writing a read-only filetype.");
   return ftinfo[ft].writemode;
@@ -194,7 +194,7 @@ void release_file_context(fc_type *pfc)
   rfree(fc->gamename);
   rfree(fc->shortname);
   rfree(fc->ext);
-  rfree(fc);
+  rfree(*pfc);
 }
 
 
@@ -358,14 +358,14 @@ rbool binwrite(genfile f, void *buff, long recsize, long recnum, rbool ferr)
 void readclose(genfile f)
 {
   assert(f!=NULL);
-  if (fclose(f)==EOF)
-    fatal(strerror(errno));
+  fclose(f);  /* All that was wanted has been read */
 }
 
-void writeclose(genfile f)
+/* Returns false if what was written may not all be in the file */
+rbool writeclose(genfile f)
 {
   assert(f!=NULL);
-  fclose(f);
+  return (fclose(f)!=EOF);
 }
 
 long binsize(genfile f)
@@ -403,20 +403,19 @@ const char *game_base(fc_type fc)
   return slash ? slash + 1 : name;
 }
 
-/* The game's folder, with its separator; "" for the current folder.  The
-   result is kept until the next call. */
-const char *game_folder(fc_type fc)
+/* The game's folder, with its separator, rmalloc'd; "" for the current
+   folder. */
+char *game_folder(fc_type fc)
 {
-  static char *folder_buf = NULL;
   const char *name = fc->shortname;
+  char *folder;
   size_t n = 0;
 
   if (name != NULL) n = game_base(fc) - name;
-  rfree(folder_buf);
-  folder_buf = rmalloc(n + 1);
-  if (n > 0) memcpy(folder_buf, name, n);
-  folder_buf[n] = 0;
-  return folder_buf;
+  folder = rmalloc(n + 1);
+  if (n > 0) memcpy(folder, name, n);
+  folder[n] = 0;
+  return folder;
 }
 
 /* The rest of an open file, rmalloc'd; NULL if it is empty, longer than
@@ -445,12 +444,14 @@ char *read_whole_file(FILE *f, long max, long *len)
    ENDGAME.EXE this way, and PRINT ORDER FORM the folder's ORDERFRM.AGT. */
 char *game_folder_read(fc_type fc, const char *file, long *len)
 {
-  char path[1024];
   FILE *f;
-  char *buf;
+  char *buf, *folder, *path;
 
-  snprintf(path, sizeof path, "%s%s", game_folder(fc), file);
+  folder = game_folder(fc);
+  path = assemble_filename(folder, file, NULL);
   f = fopen_any_case(path, "rb");
+  rfree(path);
+  rfree(folder);
   if (f == NULL) return NULL;
   buf = read_whole_file(f, 0x100000, len);
   fclose(f);

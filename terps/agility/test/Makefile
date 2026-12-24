@@ -8,7 +8,8 @@
 #                       a few games and compare MD5 sums with goldens/tools.md5
 #   make toolsbless     re-record goldens/tools.md5
 #   make bless          re-record every golden transcript
-#   make asan           AddressSanitizer build, then replay every walkthrough
+#   make asan           AddressSanitizer builds, then every walkthrough and
+#                       the tools check
 #   make gamescheck     verify games/ against games.manifest.tsv
 #   make gamesfetch     download the corpus from the IF Archive
 #   make gamescompile   build the source-only games with the DOS AGT compiler
@@ -29,16 +30,16 @@ B        = build
 DEFS     = -DGLK -D__unix -DGARGLK -DSPATTERLIGHT
 INCS     = -I$(AGT) -I$(CHEAP) -I$(COMMON)
 CFLAGS  ?= -O2
-WARN     = -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wformat-nonliteral -Wno-unused-parameter
+include $(AGT)/warnings.mk
 
-ENGINE   = agtread gamedata dict verbs objattr util agxfile auxfile filename \
+ENGINE   = agtread gamedata dict verbs objattr util agxfile auxfile titlefile filename \
            parser exec message runverb \
            metacommand savegame debugcmd agil token disassemble object interface \
            classicsave klaus klausend language dutch random globals globals_interp
 GLKPORT  = os_glk os_glk_util os_glk_charset os_glk_status os_glk_style \
            os_glk_buffer os_glk_paragraph os_glk_hints os_glk_hyphen \
            os_glk_specials os_glk_display os_glk_delay os_glk_title os_glk_box \
-           os_glk_commands os_glk_input os_glk_files os_glk_pictures \
+           os_glk_commands os_glk_input os_glk_event os_glk_files os_glk_pictures \
            os_glk_music os_glk_resources
 HEADERS  = $(wildcard $(AGT)/*.h)
 
@@ -74,7 +75,7 @@ $(CHEAP)/libcheapglk.a:
 	$(MAKE) -C $(CHEAP)
 
 walkthroughs: $(B)/agil_glk
-	sh harness/run_walkthroughs.sh
+	AGIL_BIN="$(CURDIR)/$<" sh harness/run_walkthroughs.sh
 
 check: walkthroughs
 	sh harness/run_tools.sh
@@ -86,10 +87,13 @@ toolsbless:
 	sh harness/run_tools.sh --bless
 
 bless: $(B)/agil_glk
-	sh harness/run_walkthroughs.sh --bless
+	AGIL_BIN="$(CURDIR)/$<" sh harness/run_walkthroughs.sh --bless
 
+# The tools' ASan build goes beside the plain one, in ../build/asan.
 asan: $(B)/asan/agil_glk
-	AGIL_BIN=$(CURDIR)/$(B)/asan/agil_glk sh harness/run_walkthroughs.sh
+	AGIL_BIN="$(CURDIR)/$<" sh harness/run_walkthroughs.sh
+	$(MAKE) -C $(AGT) -f Makefile.tools B=build/asan OPT="$(ASANFLAGS)"
+	AGIL_TOOLS="$(CURDIR)/$(AGT)/build/asan" sh harness/run_tools.sh
 
 # Not a prerequisite of check: an absent corpus is a legitimate state.
 gamescheck:

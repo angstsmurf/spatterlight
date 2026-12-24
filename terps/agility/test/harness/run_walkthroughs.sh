@@ -49,27 +49,23 @@ while [ $# -gt 0 ]; do
 done
 only_lc=$(printf '%s' "$only" | tr '[:upper:]' '[:lower:]')
 
-G=${1:-"$here/../games"}
+. "$here/corpus.sh"
+find_corpus "$@"
 GOLD="$here/../goldens"
 
+# The Makefile's targets have built the interpreter and say which it is.
 if [ -z "${AGIL_BIN:-}" ]; then
     make -C "$here/.." >/dev/null || exit 1
     AGIL_BIN="$here/../build/agil_glk"
 fi
 
-if [ ! -d "$G" ]; then
-    echo "no corpus at $G -- run 'make gamesfetch' (see GAMES.md); skipping"
-    exit 0
-fi
-
-case $G in /*) ;; *) G=$PWD/$G ;; esac   # the games run in $chain
-
-tmpdiff=${TMPDIR:-/tmp}/agil_walkthrough_diff.$$
+make_work agil_walkthrough
+tmpdiff=$work/diff
 # Every game runs with this directory as its working directory, so the files
 # a game writes -- #classicsave files, and the part file Klaustrophobia keeps
 # from one part to the next (klaus.c) -- never land in the source tree.
-chain=$(mktemp -d "${TMPDIR:-/tmp}/agil_walkthrough_chain.XXXXXX") || exit 1
-trap 'rm -f "$tmpdiff"; rm -rf "$chain"' EXIT INT TERM
+chain=$work/chain
+mkdir "$chain" || exit 1
 pass=0; fail=0; skip=0
 nwon=0; npartial=0; nnowin=0   # games run, by status field
 

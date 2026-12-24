@@ -11,15 +11,15 @@
 /* system dependent but not enough so to justify being put in */
 /* OS_<whatever>.c */
 /* --writestr() and writeln().*/
-/* --Hooks for sound, pictures, and fonts.  */
-/* --yesno() and wait_return() */
-/* --Some lower level file stuff */
+/* --Input, with the replaying and writing of logs */
+/* --The status line, textbox(), agt_menu(), yesno() and wait_return() */
 
 #include <stdlib.h>
 #include <ctype.h>
 #include <assert.h>
 
 #include "agility.h"
+#include "filename.h"
 #include "interp.h"
 #include "language.h"
 
@@ -28,9 +28,6 @@
    musiccmd() in os_glk_music.c.  They take their file names from pictlist,
    pixlist and songlist, any of which may be NULL.  There is no fontcmd():
    the port has no fonts to load. */
-
-
-/* musiccmd() is in os_glk_music.c */
 
 
 /* Used for paragraph filling: how writestr() last ended a line */
@@ -48,7 +45,7 @@ typedef enum {
 				 here; a tab may add TAB_SIZE more */
 #define DEBUG_FLUSH_AT 80     /* debugout() flushes past this */
 
-/* The line being assembled by writestr() and debugout() */
+/* The line being assembled by writestr() */
 static struct {
   char buff[LINEBUFF_SIZE];
   int lp;           /* Characters in buff */
@@ -62,32 +59,33 @@ static struct {
 
 void debugout(const char *s)
 {
-  int i;
+  char buff[LINEBUFF_SIZE];
+  int i, lp;
 
   if (DEBUG_OUT) fputs(s,debugfile);
   else {
-    out.lp=0;
+    lp=0;
     for(;*s!=0;s++) {
-      if (curr_x+out.lp>=screen_width || out.lp>DEBUG_FLUSH_AT) {
-	if (out.lp+curr_x>=screen_width)
-	  out.lp=screen_width-curr_x-1;
-	out.buff[out.lp]=0;
-	agt_puts(out.buff);
+      if (curr_x+lp>=screen_width || lp>DEBUG_FLUSH_AT) {
+	if (lp+curr_x>=screen_width)
+	  lp=(curr_x<screen_width) ? screen_width-curr_x-1 : 0;
+	buff[lp]=0;
+	agt_puts(buff);
 	agt_newline();
-	out.lp=0;
+	lp=0;
       }
       if (*s=='\n') 
-	{out.buff[out.lp]=0;
-	 agt_puts(out.buff);
+	{buff[lp]=0;
+	 agt_puts(buff);
 	 agt_newline();
-	 out.lp=0;}
+	 lp=0;}
       else if (*s=='\t') 
-	{for(i=0;i<TAB_SIZE;i++) out.buff[out.lp++]=' ';}
-      else if (*s>=0 && *s<=9) out.buff[out.lp++]=' ';
-      else out.buff[out.lp++]=*s;
+	{for(i=0;i<TAB_SIZE;i++) buff[lp++]=' ';}
+      else if (*s>=0 && *s<=9) buff[lp++]=' ';
+      else buff[lp++]=*s;
     }
-    out.buff[out.lp]=0;
-    agt_puts(out.buff);
+    buff[lp]=0;
+    agt_puts(buff);
   }
 }
 
@@ -145,45 +143,49 @@ static void put_log(const char *s)
 /* Write s to logfile_out */
 {
   textputs(log_out,s);
-  if (s[strlen(s)-1]!='\n')
+  if (s[0]==0 || s[strlen(s)-1]!='\n')
     textputs(log_out,"\n");
 }
 
 
-char *agt_readline(int in_type)
+/* A line typed (in_type as for agt_input()) or, for INPUT_KEY, a key as a
+   string: from the log being replayed if there is one, and copied to the
+   log being written */
+#define INPUT_KEY (-1)
+static char *logged_input(int in_type)
 {
   char *s;
 
   if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
   if (logflag&LOG_REPLAYING) {
     s=get_log();
-    agt_newline();
-  } else  
+    if (in_type!=INPUT_KEY) agt_newline();
+    else if (s[0]!=0) s[1]=0;
+  } else if (in_type==INPUT_KEY) {
+    s=rmalloc(2);
+    s[0]=agt_getkey(1);
+    s[1]=0;
+  } else
     s=agt_input(in_type);
   if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
 
   if (logflag&LOG_WRITING)
     put_log(s);
-  
   return s;
+}
+
+char *agt_readline(int in_type)
+{
+  return logged_input(in_type);
 }
 
 char agt_getchar(void)
 {
-  char c, *s, buff[2];
+  char c, *s;
 
-  if (PURE_INPUT) agt_textcolor(AGT_EMPHASIS);
-  if (logflag&LOG_REPLAYING) {
-    s=get_log();
-    c=s[0];
-    rfree(s);
-  } else 
-    c=agt_getkey(1);
-  if (PURE_INPUT) agt_textcolor(AGT_DE_EMPHASIS);
-  if (logflag&LOG_WRITING) {
-    buff[0]=c;buff[1]=0;
-    put_log(buff);
-  }
+  s=logged_input(INPUT_KEY);
+  c=s[0];
+  rfree(s);
   return c;
 }
 
@@ -234,7 +236,10 @@ static void run_format_code(uchar c)
     agt_textcolor(c-3);  /* \r code c is agt_textcolor value c-3 */
 }
 
-#define format_code(c) ((c>0 && c<=LAST_TEXTCODE)||((uchar)c==FORMAT_CODE))  
+static rbool format_code(char c)
+{
+  return (c>0 && c<=LAST_TEXTCODE) || (uchar)c==FORMAT_CODE;
+}
 
 /* Collect s from i into out.buff until the line is full, a new-line or a
    format code, or the end; returns the index it stopped at */
@@ -519,7 +524,7 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
    nothing was, or MENU_TYPED with *typed set to the (malloc'd) line when
    the player types something that isn't a number: a game that starts in
    menu mode may have no Menu entry to leave it by, and a typed command
-   is the way out. */
+   is the way out, also from a menu with no entries. */
 {
   int i,j;
   char sbuff[10];
@@ -528,7 +533,6 @@ int agt_menu(char *header,int size,int width,menuentry *menu,char **typed)
   long n;
 
   *typed=NULL;
-  if (size==0) return 0;
 
   width=width+5;
   numcol=screen_width/width;

@@ -18,9 +18,9 @@ rbool stable_random;
 rbool debug_parse;
 rbool DEBUG_AGT_CMD;
 rbool DEBUG_EXEC_VERB;
-rbool DEBUG_DISAMBIG;
+rbool show_disambig;
 rbool DEBUG_SMSG;
-rbool debug_disambig, debug_any;
+rbool trace_disambig, debug_any;
 rbool DEBUG_OUT;
 FILE *debugfile;
 rbool PURE_INPUT=1;
@@ -57,7 +57,7 @@ long tscore, old_score;
 long objscore;
 integer turncnt;
 integer curr_time;
-rbool *flag;  /* flag[0] to flag[FLAG_NUM].  Flag 0 is not a real AGT flag,
+rbool *flag;  /* flag[0] to flag[maxflag].  Flag 0 is not a real AGT flag,
 		but Spelunker's Tremendous Cave Adventure tests it */
 short *agt_counter;
 long *agt_var;
@@ -91,4 +91,3 @@ uchar do_disambig;
 rbool beforecmd;
 rbool was_metaverb;
 integer oldloc;
-integer *creat_fix;

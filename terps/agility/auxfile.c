@@ -1,5 +1,5 @@
 /*  auxfile.c--  Routines for reading and parsing the various secondary */
-/*    data files:  OPT, VOC, TTL, INS, CFG                    */        
+/*    data files:  CFG, OPT, VOC, INS                         */
 /* Copyright (C) 1996-1999,2001    Robert Masenten            */
 /* This program may be redistributed under the terms of the
    GNU General Public License, version 2; see agility.h for details. */
@@ -10,6 +10,7 @@
 #include <assert.h>
 #include <ctype.h>
 #include "agility.h"
+#include "filename.h"
 
 
 
@@ -28,8 +29,6 @@
   Secondary programs (such as agt2agx) usually only call this once, for
   the game specific configuration file.
       */
-
-#define opt(s) (strcasecmp(optstr[0],s)==0)
 
 /* The configuration options that just set or clear one flag; see
    cfg_flag_def in agility.h.  agtout lists the CFG_STORED ones. */
@@ -84,10 +83,10 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
 
   if (optnum==0 || optstr[0]==NULL) return;
 
-  if (strncasecmp(optstr[0],"no_",3)==0) {
-    optstr[0]+=3;
-    setflag=0;
-  } else setflag=1;
+  /* Below this, and in agil_option(), the option goes by its name without
+     the NO_ */
+  setflag=(strncasecmp(optstr[0],"no_",3)!=0);
+  if (!setflag) optstr[0]+=3;
 
   f=find_cfg_flag(optstr[0]);
   if (f!=NULL && (lastpass || (f->flags&CFG_FIRSTPASS)))
@@ -97,15 +96,15 @@ static void cfg_option(int optnum,char *optstr[], rbool lastpass)
     agil_option(optnum,optstr,setflag,lastpass); 
     return;
   }
-  else if (opt("debug")) {
+  /* The two that do more than set a flag */
+  else if (strcasecmp(optstr[0],"debug")==0) {
     if (!agx_file && aver<=AGTME10) debug_mode=setflag;
     if (setflag==0) debug_mode=0; /* Can always turn debugging support off */
   }
-  else if (opt("fixed_font")) font_status=1+!setflag;
+  else if (strcasecmp(optstr[0],"fixed_font")==0)
+    font_status=setflag ? FONT_STATUS_FIXED : FONT_STATUS_ANY;
   else agil_option(optnum,optstr,setflag,lastpass);
 }
-
-#undef opt
 
 #define MAX_CFG_TOKENS 50
 
@@ -140,11 +139,6 @@ void read_config(genfile cfgfile, rbool lastpass)
 {
   char buff[100];
 
-  if (lastpass) {
-    /* Default to smart disambiguation for 1.5 onwards */
-    if (aver>=AGT15) PURE_DISAMBIG=0;
-  }
-
   if (cfgfile==NULL) return;
 
   while(readln(cfgfile,buff,99)) {
@@ -167,7 +161,6 @@ void read_game_config(fc_type fc, rbool lastpass)
 
 /*-------------------------------------------------------------------------*/
 /* Read OPT file                                                          */
-/*  (most of these routines used to be in agil.c)                          */
 /*-------------------------------------------------------------------------*/
 
 /* .OPT reading routines */
@@ -210,273 +203,62 @@ void read_opt(fc_type fc)
 
 
 /*-------------------------------------------------------------------------*/
-/* Read and process TTL                                                    */
-/*  (most of these routines used to be in agil.c)                          */
-/*-------------------------------------------------------------------------*/
-
-/* Shades of Gray uses a custom interpreter that prints out the names
-   of the authors as the program loads. */
-/* Normally I wouldn't bother with this, but Shades of Gray is probably
-   the best known of all AGT games */
-
-#define SOGCREDIT 7
-static const char *sogauthor[SOGCREDIT]={
-  "Mark \"Sam\" Baker",
-  "Steve \"Aaargh\" Bauman",
-  "Belisana \"The\" Magnificent",
-  "Mike \"of Locksley\" Laskey",
-  "Judith \"Teela Brown\" Pintar",
-  "Hercules \"The Loyal\" SysOp",
-  "Cindy \"Nearly Amelia\" Yans"
-};
-
-/* The 1997 re-release came with a newer interpreter (S_RUN.EXE) that
-   prints plainer names, three columns apart, and a last line of its own.
-   The two releases have the same title file, so the game is told by its
-   signature. */
-
-#define SOG97_SIG 0xE16CL
-#define SOG97CREDIT 6
-static const char *sog97author[SOG97CREDIT]={
-  "Mark Baker",
-  "Steve Bauman",
-  "Liz Ellison",
-  "Cindy Yans",
-  "Mike Laskey",
-  "Judith Pintar"
-};
-static const char *sog97last="and Hercules (a CIS GAMERS Forum SysOp)";
-
-/* The 1997 re-release of Cosmoserve has an empty box for a title: its
-   interpreter (C_RUN.EXE) types the title into the box itself, as if at a
-   terminal, and corrects "BBS-Addicted" to "BBS-Enslaved" on the way.
-   These are the lines it leaves behind; the Glk port replays the typing
-   (GAGT_COSMOS97_TITLE in os_glk_cosmos97.h).  Positions are relative to the top
-   left corner of the box, as there; these are the script's last state
-   (its texts start one column early with a space, and it types each line
-   on row 7 before moving it up).  Change the two together. */
-
-#define COSBOX_WIDTH 53
-#define COSBOX_HEIGHT 16
-
-static const struct {int row, col; const char *text;} coscredit[]={
-  {5,17,"C O S M O S E R V E"},
-  {6,7,"An Adventure Game for the BBS-Enslaved"},
-  {7,15,"Written by Judith Pintar"},
-  {10,7,"/EXIT"}
-};
-
-static void cosmos97_title(descr_line *buff, int height)
-/* If the title is the empty box of Cosmoserve 97, fill it in */
-{
-  int top, left, i, j;
-  size_t k;
-
-  for(top=1;top<height;top++)  /* Line 0 is COLORS */
-    if (strlen(buff[top])>1) break;
-  if (top+COSBOX_HEIGHT>height+1) return;
-  for(left=0;rspace(buff[top][left]);left++);
-  for(i=2;i<COSBOX_HEIGHT-3;i++) {
-    if (strlen(buff[top+i])<(size_t)left+COSBOX_WIDTH) return;
-    for(j=4;j<COSBOX_WIDTH-5;j++)
-      if (buff[top+i][left+j]!=' ') return;
-  }
-  for(k=0;k<sizeof(coscredit)/sizeof(coscredit[0]);k++)
-    memcpy(buff[top+coscredit[k].row]+left+coscredit[k].col,
-	   coscredit[k].text,strlen(coscredit[k].text));
-  title_anim=TITLE_COSMOS97;
-}
-
-static void sog_credit(descr_line *buff, int row, int col, const char *text)
-/* Put one name into line row of the title, and note it for the Glk port,
-   which prints the names in turn as the interpreters did (TITLE_CREDITS) */
-{
-  if (strlen(text)+col>=strlen(buff[row])) return;
-  memcpy(buff[row]+col,text,strlen(text));
-  if (title_credits<MAX_TITLE_CREDITS) {
-    title_credit[title_credits].row=row-1;  /* Line 0 is COLORS */
-    title_credit[title_credits].col=col;
-    title_credit[title_credits].text=text;
-    title_credits++;
-  }
-  title_anim=TITLE_CREDITS;
-}
-
-static void sog_credits(descr_line *buff, int height)
-/* Put the Shades of Gray authors' names into the title, as its
-   interpreters print them while the game loads: the box first, then a
-   name about every second and a quarter */
-{
-  int i;
-
-  if (height<17) return;
-  if (game_sig==SOG97_SIG) {
-    for(i=0;i<SOG97CREDIT;i++) 
-      sog_credit(buff,i+8,8+3*i,sog97author[i]);
-    sog_credit(buff,15,6,sog97last);
-  } else
-    for(i=0;i<SOGCREDIT;i++) 
-      sog_credit(buff,i+8,9+i,sogauthor[i]);
-}
-
-static void fix_title(descr_line *buff, int height)
-/* What the games' own interpreters add to the title file's text.  (The
-   1.8x '$' line is handled as the file is read, since it is dropped.) */
-{
-  if (agt_is_soggy_runtime()) sog_credits(buff,height);
-  if (agt_is_cosmos_runtime()) cosmos97_title(buff,height);
-}
-
-static rbool check_dollar(char *s)
-/* Determines if s consists of an empty string with a single dollar sign
- and possibly whitespace */
-{
-  rbool dfound;
-  dfound=0;
-  for(;*s!=0;s++)
-    if (*s=='$' && !dfound) dfound=1;
-    else if (!rspace(*s)) return 0;
-  return dfound;
-}
-
-descr_line *read_ttl(fc_type fc)
-{
-  genfile ttlfile;
-  int i, j, height, raw, blank;
-  rbool endmark;
-  descr_line *buff; 
-
-  ttlfile=openfile(fc,fTTL,NULL,0);
-		   /* "Warning: Could not open title file '%s'." */ 
-  title_anim=TITLE_STILL;
-  title_tail=0;
-  title_credits=0;
-  if (ttlfile==NULL) return NULL;
-  build_fixchar();
-
-  buff=rmalloc(sizeof(descr_line));
-  i=0;
-  endmark=0;
-  while( NULL!=(buff[i]=readln(ttlfile,NULL,0)) ) {
-    if (strncmp(buff[i],"END OF FILE",11)==0) {endmark=1; break;}
-    /* The Atari ST release of The Artisan's Tomb ships a .TTL that is a
-       binary scratch file of the compiler's, opening with the banner the
-       compiler writes to its data files; it holds no title. */
-    else if (i==0 && strstr(buff[i],">> Temporary data file of strings")!=NULL)
-      break;
-    else if (agt_is_18x() && check_dollar(buff[i]))
-      statusmode=STATUS_NONE;
-    else {
-      for(j=0;buff[i][j]!=0;j++) 
-	buff[i][j]=fixchar[(uchar)buff[i][j]];
-      /* Advance i and set the next pointer to NULL */
-      buff=rrealloc(buff,sizeof(descr_line)*(++i + 1));
-      buff[i]=NULL;
-    }
-    rfree(buff[i]); 
-  }  
-  readclose(ttlfile);
-
-  /* The original runners read the title a line ahead and stop at the end
-     of the file without printing the line they have just read, so they
-     never show its last line (which is why so many titles end in a line of
-     asterisks); an "END OF FILE" line is the one left out when there is
-     one.  A ^Z is the end of the file to them.  Before the blank lines at
-     the end are discarded below, record what the box of the runners that
-     draw one (box_title) ends with: title_tail blank lines after the last
-     line kept here, or, at -1, without that line. */
-  for(raw=0;raw<i;raw++)
-    if (buff[raw][0]==0x1A) break;
-  for(blank=0;blank<raw && strlen(buff[raw-1-blank])<=1;blank++);
-  if (endmark) title_tail=blank;
-  else title_tail=(blank>0) ? blank-1 : -1;
-
-  rfree(buff[i]);
-  while(buff[i]==NULL || strlen(buff[i])<=1) { /* Discard 'empty' lines */
-    if (i==0) break;
-    rfree(buff[i]);
-    i--;
-  } 
-  height=i;
-
-  fix_title(buff,height);
-  return buff;
-}
-
-void free_line_list(descr_line *lines)
-{
-  int i;
-  if (lines==NULL) return;
-  for(i=0;lines[i]!=NULL;i++)
-    rfree(lines[i]);
-  rfree(lines);
-}
-
-
-/*-------------------------------------------------------------------------*/
 /* Read and convert VOC                                                    */
-/*  (most of these routines used to be in agil.c)                          */
 /*-------------------------------------------------------------------------*/
 
 
-static char *newvoc[]={"1 Menu","1 Restart","1 Undo"};
-static int newindex=0; /* Points into newvoc */
+/* The verbs of the menu that no VOC file lists, in alphabetical order */
+static const char *const added_verbs[]={"Menu","Restart","Undo"};
+#define NUM_ADDED ((int)(sizeof(added_verbs)/sizeof(added_verbs[0])))
 
-static void add_verbrec(char *verbline,rbool addnew)
+/* Add verb, and prep if it isn't "", to the menu, unless the verb is not
+   in the dictionary.  objnum is the number of objects the entry takes. */
+static void add_verbrec(int objnum, const char *verb, const char *prep)
 {
-  char s[3],*p;
-
-  while(rspace(*verbline)) verbline++;
-  if (*verbline==0 || verbline[0]=='!') return; /* Comment or empty line */
-
-  /* The following guarentees automatic initialization of the
-     verbrec structures */
-  if (!addnew) 
-    while (newindex<3 && strcasecmp(verbline+2,newvoc[newindex]+2)>0) 
-      add_verbrec(newvoc[newindex++],1);
+  verbentry_rec *v;
   
   verbinfo=rrealloc(verbinfo,(vm_size+1)*sizeof(verbentry_rec));
-
-  s[0]=verbline[0];s[1]=0;
-  verbinfo[vm_size].objnum=strtol(s,NULL,10)-1;
-
-  verbline+=2; /* Skip over number */
-
-  verbinfo[vm_size].verb=verbinfo[vm_size].prep=0;
-  p=verbline;
-  if (*p!=0) {
-    while(*p && !rspace(*p)) p++;
-    if (*p!=0) {
-      *p=0;
-      p++;
-    }
-    verbinfo[vm_size].verb=search_dict(verbline);
-    if (verbinfo[vm_size].verb==-1) {
-      verbinfo[vm_size].verb=0;return;}
-    if (*p!=0) {
-      verbinfo[vm_size].prep=search_dict(p);
-      if (verbinfo[vm_size].prep==-1) 
-	verbinfo[vm_size].prep=0;
-    }
+  v=&verbinfo[vm_size];
+  v->objnum=objnum;
+  v->verb=v->prep=0;
+  if (*verb!=0) {
+    v->verb=search_dict(verb);
+    if (v->verb==-1) {
+      v->verb=0;return;}
+  }
+  if (*prep!=0) {
+    v->prep=search_dict(prep);
+    if (v->prep==-1)
+      v->prep=0;
   }
   vm_size++;
 }
 
-static void init_verbrec(void)
-/* Need to insert special verbs into verbinfo */
-/* Fill in vnum field */
-/* UNDO, RESTART, MENU  */
+/* Add the added_verbs[] from *next on that belong before verb, or all the
+   rest of them if verb is NULL */
+static void add_added_verbs(int *next, const char *verb)
 {
-  verbinfo=NULL;
-  vm_size=0;  
-  newindex=0;
-  if (freeze_mode) newindex=1;  /* Don't include MENU option if we can't
-				   use it. */
+  while (*next<NUM_ADDED
+	 && (verb==NULL || strcasecmp(verb,added_verbs[*next])>0))
+    add_verbrec(0,added_verbs[(*next)++],"");
 }
 
-static void finish_verbrec(void)
+/* A line of a VOC file is a digit (one more than the number of objects),
+   a space, a verb and perhaps a preposition */
+static void add_voc_line(char *line, int *next)
 {
-  for(;newindex<3;newindex++) add_verbrec(newvoc[newindex],1);
+  char digit[2], *verb, *p;
+
+  while(rspace(*line)) line++;
+  if (*line==0 || line[0]=='!') return; /* Comment or empty line */
+
+  digit[0]=line[0];digit[1]=0;
+  verb=line+(line[1]==0 ? 1 : 2);
+  add_added_verbs(next,verb);
+
+  for(p=verb;*p!=0 && !rspace(*p);p++);
+  if (*p!=0) *p++=0;
+  add_verbrec(strtol(digit,NULL,10)-1,verb,p);
 }
 
 
@@ -484,84 +266,88 @@ void read_voc(fc_type fc)
 {
   char linbuf[80];
   genfile vocfile;
+  int next=freeze_mode ? 1 : 0;  /* Of added_verbs[]; don't include the MENU
+				    option if we can't use it. */
 
-  init_verbrec();
+  verbinfo=NULL;
+  vm_size=0;
   vocfile=openfile(fc,fVOC,NULL,0); 
   if (vocfile!=NULL) {  /* Vocabulary file exists */  
     while(readln(vocfile,linbuf,79))
-      add_verbrec(linbuf,0);
+      add_voc_line(linbuf,&next);
     readclose(vocfile);
-    finish_verbrec();
+    add_added_verbs(&next,NULL);
   }
 }
-
 
 
 
 /*-------------------------------------------------------------------------*/
 /* Read INS file                                                           */
-/*  (most of these routines used to be in agil.c)                          */
 /*-------------------------------------------------------------------------*/
 
 
-static genfile insfile=NULL;
-static char *ins_buff;
-
-static descr_line *ins_descr=NULL;
-static int ins_line;  /* Current instruction line */
+/* The instructions while they are open: from an AGX file (descr is set) or
+   an INS file (file is set) */
+static struct {
+  genfile file;
+  char *buff;          /* The last line read from file */
+  descr_line *descr;
+  int line;            /* The next line of descr */
+} ins;
 
 
 /* Return 1 on success, 0 on failure */
 rbool open_ins_file(fc_type fc, rbool report_error)
 {
-  ins_buff=NULL;
-  ins_line=0;
+  ins.buff=NULL;
+  ins.line=0;
 
-  if (ins_descr!=NULL) return 1;
+  if (ins.descr!=NULL) return 1;
 
-  if (insfile!=NULL) {
-    textrewind(insfile);
+  if (ins.file!=NULL) {
+    textrewind(ins.file);
     return 1;
   }
 
   if (agx_file) {
-    ins_descr=read_descr(ins_ptr.start,ins_ptr.size);
-    if (ins_descr!=NULL) return 1;
+    ins.descr=read_descr(ins_ptr.start,ins_ptr.size);
+    if (ins.descr!=NULL) return 1;
 
     /* Note that if the AGX file doesn't contain an INS block, we 
        don't immediatly give up but try opening <fname>.INS */
   }
 
-  insfile=openfile(fc, fINS, 
+  ins.file=openfile(fc, fINS,
 		   report_error  
    		     ? "Sorry, Instructions aren't available for this game" 
 		     : NULL,
 		   0);
-  return(insfile!=NULL);
+  return(ins.file!=NULL);
 }
 
 char *read_ins_line(void)
 {
-  if (ins_descr) {
-    if (ins_descr[ins_line]!=NULL)
-      return ins_descr[ins_line++];
+  if (ins.descr) {
+    if (ins.descr[ins.line]!=NULL)
+      return ins.descr[ins.line++];
     else return NULL;
   } else {
-    rfree(ins_buff);
-    ins_buff=readln(insfile,NULL,0);
-    return ins_buff;
+    rfree(ins.buff);
+    ins.buff=readln(ins.file,NULL,0);
+    return ins.buff;
   }
 }
 
 void close_ins_file(void)
 {
-  if (ins_descr) {
-    free_descr(ins_descr);
-    ins_descr=NULL;
-  } else if (insfile!=NULL) {
-    rfree(ins_buff);
-    readclose(insfile);
-    insfile=NULL;
+  if (ins.descr) {
+    free_descr(ins.descr);
+    ins.descr=NULL;
+  } else if (ins.file!=NULL) {
+    rfree(ins.buff);
+    readclose(ins.file);
+    ins.file=NULL;
   }
 }
 
@@ -586,4 +372,13 @@ descr_line *read_ins(fc_type fc)
     close_ins_file();
   }
   return txt;
+}
+
+void free_line_list(descr_line *lines)
+{
+  int i;
+  if (lines==NULL) return;
+  for(i=0;lines[i]!=NULL;i++)
+    rfree(lines[i]);
+  rfree(lines);
 }

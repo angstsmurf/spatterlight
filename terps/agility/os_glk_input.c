@@ -19,14 +19,11 @@
  */
 
 /*
- * os_glk_input.c -- Line and key input (agt_input, agt_getkey), input logs, and the Glk
- * event wait loop.
+ * os_glk_input.c -- Line and key input (agt_input, agt_getkey), and input logs.
  */
 
 #include "os_glk_internal.h"
 #include "language.h"
-
-static void gagt_event_wait (glui32 wait_type, event_t *event);
 
 
 /*---------------------------------------------------------------------*/
@@ -176,7 +173,7 @@ gagt_input_preprocess (char *buffer, int length)
 {
   char *typed;
 
-  if (!gagt_abbreviations_enabled && !gagt_commands_enabled)
+  if (!gagt_settings.abbreviations && !gagt_settings.commands)
     return FALSE;
 
   typed = buffer + strspn (buffer, "\t ");
@@ -187,10 +184,10 @@ gagt_input_preprocess (char *buffer, int length)
       return FALSE;
     }
 
-  if (gagt_abbreviations_enabled && lang->abbreviations)
+  if (gagt_settings.abbreviations && lang->abbreviations)
     gagt_expand_abbreviations (buffer, length);
 
-  if (gagt_commands_enabled)
+  if (gagt_settings.commands)
     {
       const char *rest;
 
@@ -199,12 +196,12 @@ gagt_input_preprocess (char *buffer, int length)
         {
           rest = typed + strlen ("help");
           if (strspn (rest, "\t ") == strlen (rest))
-            gagt_display_register_help_request ();
+            gagt_help_request ();
         }
 
       if (gagt_command_escape (buffer))
         {
-          gagt_display_silence_help_hints ();
+          gagt_help_silence ();
           buffer[0] = '\0';
           return TRUE;
         }
@@ -256,7 +253,7 @@ gagt_read_line (int in_type)
   /* Set this up as a read buffer for the main window, and wait. */
   gagt_colour_input ();
   glk_request_line_event (gagt_main_window, buffer, length - 1, 0);
-  gagt_event_wait (evtype_LineInput, &event);
+  gagt_event_wait (evtype_LineInput, evtype_None, &event);
 
   /* Terminate the input line with a NUL. */
   assert (event.val1 < (glui32) length);
@@ -328,6 +325,29 @@ gagt_key_string (char key, char buffer[3])
 
 
 /*
+ * gagt_wait_for_key()
+ *
+ * Request a single character from main window, and wait.  Ignore non-ASCII
+ * codes that Glk returns for special function keys; we just want one ASCII
+ * return value.  (Glk does treat Return as a special key, though, and we
+ * want to pass that back as ASCII return, a newline.)
+ */
+static char
+gagt_wait_for_key (void)
+{
+  event_t event;
+
+  do
+    {
+      glk_request_char_event (gagt_main_window);
+      gagt_event_wait (evtype_CharInput, evtype_None, &event);
+    }
+  while (event.val1 > UCHAR_MAX && event.val1 != keycode_Return);
+  return event.val1 == keycode_Return ? '\n' : (char) event.val1;
+}
+
+
+/*
  * agt_getkey()
  *
  * Read a single character and return it.  AGiliTy defines the echo_char
@@ -343,52 +363,26 @@ gagt_key_string (char key, char buffer[3])
 char
 agt_getkey (rbool echo_char)
 {
-  event_t event;
   char buffer[3];
   char logbuffer[GAGT_INPUTBUFFER_LENGTH + 1];
-  char key;
   assert (glk_stream_get_current ());
 
   gagt_input_prologue ();
 
   /*
    * If we have an input log to read from, use that as above until it is
-   * exhausted.  We take just the first character of a given line, adding
-   * a newline if necessary.
+   * exhausted.  We take just the first character of a given line.  A key
+   * from the player goes into any input log that is active.  Either way a
+   * newline is added if the key is not one.
    */
   if (gagt_readlog_next_line (logbuffer, sizeof (logbuffer)) > 0)
+    gagt_key_string (logbuffer[0], buffer);
+  else
     {
-      gagt_key_string (logbuffer[0], buffer);
-
-      /* Echo the character just read in input style. */
-      gagt_styled_string (style_Input, buffer);
-      gagt_input_finish (buffer, FALSE);
-      return buffer[0];
+      gagt_key_string (gagt_wait_for_key (), buffer);
+      if (gagt_inputlog_stream)
+        glk_put_string_stream (gagt_inputlog_stream, buffer);
     }
-
-  /*
-   * Request a single character from main window, and wait.  Ignore non-
-   * ASCII codes that Glk returns for special function keys; we just want
-   * one ASCII return value.  (Glk does treat Return as a special key,
-   * though, and we want to pass that back as ASCII return.)
-   */
-  do
-    {
-      glk_request_char_event (gagt_main_window);
-      gagt_event_wait (evtype_CharInput, &event);
-    }
-  while (event.val1 > UCHAR_MAX && event.val1 != keycode_Return);
-
-  /*
-   * Save the character into a short string buffer, converting Return
-   * to newline, and adding a newline if not Return.
-   */
-  key = event.val1 == keycode_Return ? '\n' : (char) event.val1;
-  gagt_key_string (key, buffer);
-
-  /* If there is an input log active, log this input string to it. */
-  if (gagt_inputlog_stream)
-    glk_put_string_stream (gagt_inputlog_stream, buffer);
 
   /*
    * No matter what echo_char says, as it happens, the output doesn't look
@@ -401,71 +395,4 @@ agt_getkey (rbool echo_char)
   gagt_debug ("agt_getkey", "echo_char=%d -> '%c'",
                echo_char, buffer[0] == '\n' ? '$' : buffer[0]);
   return buffer[0];
-}
-
-
-/*---------------------------------------------------------------------*/
-/*  Glk port event functions                                           */
-/*---------------------------------------------------------------------*/
-
-/*
- * We have some clever atexit() finalizer handling for exit() calls that
- * come from the core interpreter.  However, an exit() call could also come
- * from Glk; Xkill for example.  To tell the difference, we'll have the
- * event wait functions set a flag to indicate when glk_select() is active.
- */
-static int gagt_in_glk_select = FALSE;
-
-/*
- * gagt_event_wait_2()
- * gagt_event_wait()
- *
- * Process Glk events until one of the expected type, or types, arrives.
- * Return the event of that type.
- */
-void
-gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t * event)
-{
-  assert (event);
-
-  do
-    {
-      gagt_in_glk_select = TRUE;
-      glk_select (event);
-      gagt_in_glk_select = FALSE;
-
-      switch (event->type)
-        {
-        case evtype_Arrange:
-        case evtype_Redraw:
-          gagt_status_redraw ();
-          gagt_pictures_redraw ();
-          break;
-
-        case evtype_SoundNotify:
-          gagt_music_notify (event);
-          break;
-        }
-    }
-  while (!(event->type == wait_type_1 || event->type == wait_type_2));
-}
-
-static void
-gagt_event_wait (glui32 wait_type, event_t * event)
-{
-  assert (event);
-  gagt_event_wait_2 (wait_type, evtype_None, event);
-}
-
-
-/*
- * gagt_event_in_glk_select()
- *
- * Return TRUE if we're currently awaiting an event in glk_select().  Used
- * by the finalizer to distinguish interpreter and glk exit() calls.
- */
-int
-gagt_event_in_glk_select (void)
-{
-  return gagt_in_glk_select;
 }

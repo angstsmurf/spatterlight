@@ -43,8 +43,9 @@ static word input_back[MAXINPUT];
 static words in_text_back[MAXINPUT];
 static int ip_back, parse_ip;
 
-/* The following are global only for rfree() purposes and
-   in order to maintain state for disambiguation */
+/* The command as parsed so far. These outlive parse() because when the
+   player is asked which of several things was meant, the answer comes in
+   as the next line, and parse() picks the command up from here. */
 static int vnum;  /* Verb number from synonym scan */
 
 /* Pointers to negative-terminated arrays of possible nouns */
@@ -57,6 +58,13 @@ enum { AMBIG_FAILED=-1,  /* ambig_flag only: every choice was eliminated */
        AMBIG_NONE=0, AMBIG_ACTOR=1, AMBIG_NOUN=2, AMBIG_OBJECT=3 };
 
 static int ambig_flag=AMBIG_NONE;
+
+/* Where in the list disambig() got stuck, or one of these */
+enum { STUCK_NOWHERE=-1,      /* Everything went OK */
+       STUCK_NONE_LEFT=-2 };  /* All the choices were eliminated */
+static int disambig_ofs;
+
+static int max_disambig_score;  /* Of the nouns disambig_a_noun() is at */
 
 
 /* ------------------------------------------------------------------- */
@@ -341,10 +349,22 @@ static void restore_input(void)
 /* Misc. Parsing Routines (includes parsing of verbs and preps)      */
 /*-------------------------------------------------------------------*/
 
-#define w_and(w) (w==ext_code[wand] || w==ext_code[wc])
-#define w_but(w) (w==ext_code[wbut] || w==ext_code[wexcept])
-#define w_isterm(w) (w==ext_code[wp] || w==ext_code[wthen] || \
-		     w==ext_code[wsc] || w_and(w) || w==-1)
+static rbool w_and(word w)
+{
+  return w==ext_code[wand] || w==ext_code[wc];
+}
+
+static rbool w_but(word w)
+{
+  return w==ext_code[wbut] || w==ext_code[wexcept];
+}
+
+/* Does w end a noun phrase or a command? */
+static rbool w_isterm(word w)
+{
+  return w==ext_code[wp] || w==ext_code[wthen] || w==ext_code[wsc]
+    || w_and(w) || w==-1;
+}
 
 
 static word check_comb(int combptr)
@@ -833,64 +853,49 @@ static parse_rec *add_disambig_info(parse_rec *ilist, int ofs,
   */
 
 
-static int objcheck_cycle(rbool *success, parse_rec *act, int verbid, 
-		   parse_rec *dorec, word prp, parse_rec *iorec)
+/* Run the metacommands for one candidate. Returns true if they settle its
+   score, which goes in *score; if not, the built-in verbs decide. */
+static rbool objcheck_cycle(int *score, parse_rec *act, int verbid,
+			    parse_rec *dorec, word prp, parse_rec *iorec)
 {
   meta_result result;
 
   /* The xobj_rec don't really matter */
   set_cmd_objects(act,dorec,iorec);
 
-  *success=1;
-  result=scan_anybody_first(verbid,dobj,prp,iobj,debug_disambig);
-  if (result==META_END_TURN || result==META_DISAMBIG_HIT) {
-    free_all_parserec();
-    return (result==META_END_TURN) ? disambig_score : DISAMBIG_SUCC;
+  result=scan_anybody_first(verbid,dobj,prp,iobj,trace_disambig);
+  if (result!=META_END_TURN && result!=META_DISAMBIG_HIT) {
+    clear_stack();
+    result=scan_metacommand(actor,verbid,dobj,prp,iobj,NULL,trace_disambig);
   }
-  clear_stack();
-  result=scan_metacommand(actor,verbid,dobj,prp,iobj,NULL,debug_disambig);
+  free_all_parserec();
+
   switch (result)
     {
-    case META_DISAMBIG_HIT:
-      free_all_parserec();
-      return DISAMBIG_SUCC; /* We matched with something */
+    case META_DISAMBIG_HIT:  /* We matched with something */
+      *score=DISAMBIG_SUCC;
+      return 1;
+    case META_END_TURN:  /* End of turn, no match */
+      *score=disambig_score;
+      return 1;
     case META_NEXT:
-    case META_END_CMDS:break;  /* Nothing matched, but we still need to check
-		      built-in verbs */
-    case META_END_TURN:
-      free_all_parserec();
-      return disambig_score; /* End of turn, no match */
+    case META_END_CMDS:  /* Nothing matched */
+      return 0;
     default:
       writeln("INTERNAL ERROR: Invalid scan_metacommand return value.");      
+      return 0;
     }
-  *success=0;
-  free_all_parserec();
-  return 0;
 }
 
 
-
-static int check_obj(parse_rec *act, int verbid, 
-	       parse_rec *dorec, word prp, parse_rec *iorec)
+/* The score a built-in verb gives the candidate in dobj/dorec or, when
+   do_disambig is DISAMBIG_OBJECT, iobj/iorec; 0 if it would refuse it.
+   The tests are looser than the verbs' own in runverb.c: enough to choose
+   between two things of the same name. */
+static int builtin_score(int verbid, parse_rec *dorec, word prp,
+			 parse_rec *iorec)
 {
-  int result;
-  rbool success;
- 
-  if (iorec==NULL) 
-    do_disambig=DISAMBIG_NOUN;
-  else  
-    do_disambig=DISAMBIG_OBJECT;
-
-  disambig_score=0;
-  if (have_meta) {
-    beforecmd=1;
-    result=objcheck_cycle(&success,act,verbid,dorec,prp,iorec);
-    if (success) return result;
-  }
-
-  /* Check built-in verbs here */
-  if (verbid<BASE_VERB)
-    switch(verbid) {
+  switch(verbid) {
       case VERB_THROW: /* dobj prep iobj */
       case VERB_PUT: /* dobj prep iobj */
 	if (do_disambig==DISAMBIG_OBJECT && genvisible(iorec)) return DISAMBIG_SUCC;
@@ -946,19 +951,40 @@ static int check_obj(parse_rec *act, int verbid,
       default: /* All other verbs just use visibility check */
 	if (do_disambig==DISAMBIG_NOUN && genvisible(dorec)) return DISAMBIG_SUCC;
 	if (do_disambig==DISAMBIG_OBJECT && genvisible(iorec)) return DISAMBIG_SUCC;
-      }
+  }
+  return 0;
+}
+
+
+static int check_obj(parse_rec *act, int verbid,
+	       parse_rec *dorec, word prp, parse_rec *iorec)
+{
+  int score;
+
+  if (iorec==NULL)
+    do_disambig=DISAMBIG_NOUN;
+  else
+    do_disambig=DISAMBIG_OBJECT;
+
+  disambig_score=0;
+  if (have_meta) {
+    beforecmd=1;
+    if (objcheck_cycle(&score,act,verbid,dorec,prp,iorec)) return score;
+  }
+
+  if (verbid<BASE_VERB) {
+    score=builtin_score(verbid,dorec,prp,iorec);
+    if (score!=0) return score;
+  }
   
   if (have_meta && TWO_CYCLE) {
     beforecmd=0;
-    result=objcheck_cycle(&success,act,verbid,dorec,prp,iorec);
-    if (success) return result;
+    if (objcheck_cycle(&score,act,verbid,dorec,prp,iorec)) return score;
   }
 
   return disambig_score; /* Failed to find a match */
 }
 
-
-static int max_disambig_score;
 
 static int score_disambig(parse_rec *rec, int ambig_type)
 /* This is just a wrapper for check_obj */
@@ -1052,56 +1078,70 @@ static parse_rec *expand_all(parse_rec *nounrec)
  (Never eliminated: FLAG,GLOBAL,PIX,SYN,NOUN)
 */    
 
-#define MAX_DSCHEME 3
+/* The schemes, in the order they are tried */
+enum { DSCH_SYNTAX,   /* By the kind of match, before looking at scope */
+       DSCH_SCOPE,    /* By what the verb and COMMANDs make of it */
+       DSCH_KIND,     /* By the kind again, more strictly */
+       DSCH_FIRST,    /* Take the first */
+       DSCH_COUNT };
 #define MAX_DLEV 2
-/* We can assume that the earlier bits have already been disambiguated */
-/*  Parse of current command in lactor, vnum, lnoun, prep, and lobj */
+
+/* Each of these returns whether rec survives level dlev of its scheme.
+   We can assume that the earlier bits have already been disambiguated.
+   Parse of current command in lactor, vnum, lnoun, prep, and lobj */
+
+static rbool syntax_check(const parse_rec *rec, int dlev)
+{
+  switch(dlev) {
+  case 0: return (!PURE_ADJ || rec->info!=D_ADJ);
+  case 1: return (rec->info!=D_INTERN);   /* Elim SCENE and DOOR */
+  default: return (rec->info!=D_NUM || rec->obj!=0); /* Eliminate numbers w/o
+						corresponding word matches */
+  }
+}
+
+static rbool scope_level_check(parse_rec *rec, int dlev, int ambig_type)
+{
+  switch(dlev) {
+  case 0:
+    /* Just compute the scores, but don't eliminate anything yet */
+    /* if PURE_DISAMBIG, no intel dismbig */
+    if (PURE_DISAMBIG || rec->info==D_NUM)
+      rec->score=DISAMBIG_SUCC;
+    else rec->score=score_disambig(rec,ambig_type);
+    if (rec->score>=max_disambig_score)
+      max_disambig_score=rec->score;
+    return 1;
+  case 1: return (rec->score==max_disambig_score);
+  default:
+    return (rec->info==D_NUM
+	    || ( (verbflag[vnum]&VERB_GLOBAL)!=0 && rec->score>=DISAMBIG_PLAUSIBLE )
+	    || ( tnoun(rec->obj) && noun[rec->obj-first_noun].scope )
+	    || ( tcreat(rec->obj) && creature[rec->obj-first_creat].scope ));
+  }
+}
+
+static rbool kind_check(const parse_rec *rec, int dlev)
+{
+  switch(dlev) {
+  case 0: return 1; /* Reserved for alternative adjective checking */
+  case 1: return (rec->info!=D_PRO && rec->info!=D_ALL &&
+		  rec->info!=D_INTERN && rec->info!=D_NUM);
+  default: return 0;
+  }
+}
+
 /* pick_one is used to select the first noun in the case that all of
    them get eliminated during visibility testing (if none of the nouns
    are visible, we don't want to ask disambiguation questions) */
-
 static rbool disambig_check(parse_rec *rec, int dsch, int dlev, 
 			   int ambig_type, rbool pick_one)
 {
   switch(dsch) {
-  case 0: 
-    switch(dlev) {  /* Syntactic checks: pre-scope */
-    case 0:return (!PURE_ADJ || rec->info!=D_ADJ);
-    case 1:return (rec->info!=D_INTERN);   /* Elim SCENE and DOOR */      
-    case 2: return (rec->info!=D_NUM || rec->obj!=0); /* Eliminate numbers w/o 
-					       corrosponding word matches */
-    default:return 0;
-    }
-  case 1:
-    switch(dlev) { /* Scope checks */
-    case 0:  
-      /* Just compute the scores, but don't eliminate anything yet */
-      /* if PURE_DISAMBIG, no intel dismbig */
-      if (PURE_DISAMBIG || rec->info==D_NUM)
-	rec->score=DISAMBIG_SUCC;
-      else rec->score=score_disambig(rec,ambig_type);
-      if (rec->score>=max_disambig_score) 
-	max_disambig_score=rec->score;
-      return 1;
-    case 1: return (rec->score==max_disambig_score);
-    case 2:
-      return (rec->info==D_NUM
-	      || ( (verbflag[vnum]&VERB_GLOBAL)!=0 && rec->score>=DISAMBIG_PLAUSIBLE )
-	      || ( tnoun(rec->obj) && noun[rec->obj-first_noun].scope )
-	      || ( tcreat(rec->obj) && creature[rec->obj-first_creat].scope ));
-    default:return 1;
-    }
-  case 2: 
-    switch(dlev) {/* Syntax, take 2 */     
-    case 0: /* Reserved for alternative adjective checking */ 
-      return 1;
-      /* Kill internal matches */
-    case 1:return (rec->info!=D_PRO && rec->info!=D_ALL &&  
-		   rec->info!=D_INTERN && rec->info!=D_NUM);
-    default: return 0;
-    }
-  case 3: return pick_one;   
-  default: return 0;
+  case DSCH_SYNTAX: return syntax_check(rec,dlev);
+  case DSCH_SCOPE: return scope_level_check(rec,dlev,ambig_type);
+  case DSCH_KIND: return kind_check(rec,dlev);
+  default: return pick_one;
   }
 }
  
@@ -1131,10 +1171,10 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
   max_disambig_score=-1000;  /* Nothing built in returns anything lower than 0,
 				but some game author might come up with a 
 				clever application of negative scores */
-  for(dsch=0;dsch<=MAX_DSCHEME;dsch++) 
+  for(dsch=0;dsch<DSCH_COUNT;dsch++)
     for(dlev=0;dlev<=MAX_DLEV;dlev++) {
-      if (DEBUG_DISAMBIG)
-	rprintf("\nDISAMBIG%c%d:%d: ",(dsch==1?'*':' '),dsch,dlev);
+      if (show_disambig)
+	rprintf("\nDISAMBIG%c%d:%d: ",(dsch==DSCH_SCOPE?'*':' '),dsch,dlev);
       cnt=0;
       for(i=ofs;list[i].info!=D_END && list[i].info!=D_AND;i++)
 	if ( disambig_check( &list[i], dsch, dlev, ambig_type,
@@ -1142,17 +1182,17 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
 	     ) 
 	  {
 	    cnt++;
-	    if (DEBUG_DISAMBIG)
+	    if (show_disambig)
 	      rprintf("+%d ",list[i].obj);
 	  } else {
-	    if (DEBUG_DISAMBIG)
+	    if (show_disambig)
 	      rprintf("-%d ",list[i].obj);
 	    list[i].info|=D_MARK;  /* Mark it for deletion */
 	  }
       if (cnt!=0) {
 	list=purge_list(list);  /* Delete marked items */
 	if (cnt==1) return list;
-	if (dsch==1 && dlev==MAX_DLEV)
+	if (dsch==DSCH_SCOPE && dlev==MAX_DLEV)
 	  one_in_scope=1;
       } else {
 	clean_list(list); /* Remove marks; we're not purging */
@@ -1170,16 +1210,40 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
     list[0].info&=~D_MARK;
     list=purge_list(list);
   } else clean_list(list);
-  if (DEBUG_DISAMBIG) rprintf("\n");
+  if (show_disambig) rprintf("\n");
   return list;
 }
 
 
+/* "Do you mean the X, the Y, or the Z?" */
+static void ask_which(const parse_rec *list)
+{
+  int i;
+  char *s;
+
+  writestr(runtime_str(RS_DO_YOU_MEAN));
+  for(i=0;list[i].info!=D_END && list[i].info!=D_AND;i++) {
+    if (list[i+1].info==D_END || list[i+1].info==D_AND)
+      if (i>1) writestr(runtime_str(RS_COMMA_OR));
+      else writestr(runtime_str(RS_OR));
+    else if (i>0) writestr(",");
+    writestr(runtime_str(RS_THE));
+    if (list[i].info!=D_NUM || list[i].obj!=0)
+      s=objname(list[i].obj);
+    else {
+      s=rmalloc(30*sizeof(char));
+      snprintf(s,30,"%ld",list[i].num);
+    }
+    writestr(s);
+    rfree(s);
+  }
+  writeln("?");
+}
+
 /* Note that this routine must be _restartable_, when new input comes in. */
 /* Truenoun is 0 or else the "correct" noun for where disambig first
    got stuck. */
-/* Returns the offset at which it got stuck, or -1 if everything
- went ok. Return -2 if we eliminate everything */
+/* Returns the offset at which it got stuck, or one of the STUCK_ values */
 /* *tn_ofs* contains the offset where truenoun is supposed to be used */
 
 static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
@@ -1187,13 +1251,12 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 /* Note that ilist is double dereferenced: this is so we can realloc it */
 /* We can assume that the earlier bits have already been disambiguated */
 {
-  int ofs, i;
-  char *s;
+  int ofs;
   parse_rec *list;  /* *ilist, written back whenever it moves */
 
   list=*ilist;
   ofs=0;
-  if (list[0].info==D_END) return -1; /* No nouns, so no ambiguity */
+  if (list[0].info==D_END) return STUCK_NOWHERE; /* No nouns, so no ambiguity */
   if (list[0].info==D_ALL) ofs=1;  /* might have ALL EXCEPT construction */
 
   while(list[ofs].info!=D_END) { /* Go through each AND block */
@@ -1205,7 +1268,7 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
 	if ( list[ofs].info==D_END) {  /* We have eliminated all matches */
 	  gen_sysmsg(SM_ANSWER_UNCLEAR,"In that case, I don't know what you mean.",
 		     MSG_PARSE,"");
-	  return -2;
+	  return STUCK_NONE_LEFT;
 	}
       }
     }
@@ -1213,31 +1276,17 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
     assert(list[ofs].info!=D_END && list[ofs].info!=D_AND);
     if (list[ofs+1].info!=D_END &&  list[ofs+1].info!=D_AND)
             /* Disambiguation failed */
-      {  writestr(runtime_str(RS_DO_YOU_MEAN));
-	 for(i=ofs;list[i].info!=D_END && list[i].info!=D_AND;i++) {
-	   if (list[i+1].info==D_END || list[i+1].info==D_AND) 
-	     if (i>ofs+1) writestr(runtime_str(RS_COMMA_OR));
-	     else writestr(runtime_str(RS_OR));
-	   else if (i>ofs) writestr(",");
-	   writestr(runtime_str(RS_THE));
-	   if (list[i].info!=D_NUM || list[i].obj!=0)
-	     s=objname(list[i].obj);
-	   else { s=rmalloc(30*sizeof(char));
-		  snprintf(s,30,"%ld",list[i].num);}
-	   writestr(s);
-	   rfree(s);
-	 }
-	 writeln("?");
-	 return ofs;}
+      {
+	ask_which(&list[ofs]);
+	return ofs;
+      }
     /* Skip forward to next AND  */
     while(list[ofs].info!=D_END && list[ofs].info!=D_AND)
       ofs++; 
     if (list[ofs].info==D_AND) ofs++;
   }
-  return -1;
+  return STUCK_NOWHERE;
 }
-
-static int disambig_ofs; /* Offset where disambig failed */
 
 /* ambig_flag stores what we were disambiguating the last time this
    routine was called: it tells us where we failed so that if the 
@@ -1248,10 +1297,10 @@ static parse_rec *disambig(int ambig_set, parse_rec *list, parse_rec *truenoun)
 {
   if (ambig_flag==ambig_set || ambig_flag==AMBIG_NONE) /* restart where we left off...*/
     {
-      if (truenoun==NULL || truenoun[0].info==D_END) disambig_ofs=-1;
+      if (truenoun==NULL || truenoun[0].info==D_END) disambig_ofs=STUCK_NOWHERE;
       disambig_ofs=disambig_phrase(&list,truenoun,disambig_ofs,ambig_set);
-      if (disambig_ofs==-1) ambig_flag=AMBIG_NONE;  /* Success */
-      else if (disambig_ofs==-2) ambig_flag=AMBIG_FAILED;
+      if (disambig_ofs==STUCK_NOWHERE) ambig_flag=AMBIG_NONE;  /* Success */
+      else if (disambig_ofs==STUCK_NONE_LEFT) ambig_flag=AMBIG_FAILED;
       else ambig_flag=ambig_set;
   }
   return list;
@@ -1384,7 +1433,8 @@ static parse_rec *add_builtin_noun(parse_rec *nlist, word w)
   else if (w==ext_code[weveryone] || 
 	   w==ext_code[weverybody])
     nlist=add_rec(nlist,-ext_code[weverybody],0,D_INTERN);
-  else for (i=0;i<10;i++)    /* Match direction names */
+  else for (i=0;i<NUM_DIRS-2;i++)    /* Match direction names, but for
+					  IN and OUT */
     if (w==syntbl[auxsyn[i]]) 
       nlist=add_rec(nlist,-syntbl[auxsyn[i]],0,D_INTERN);
   return nlist;
@@ -1425,8 +1475,7 @@ static parse_rec *add_special_nouns(parse_rec *nlist, word w)
       nlist=add_rec(nlist,-w,0,D_FLAG);       
 
   for(i=0;i<MAX_PIX;i++)
-    if (pix_name[i]!=0 && w==pix_name[i] &&
-	(room[loc].PIX_bits & (1L<<i))!=0)
+    if (pix_name[i]!=0 && w==pix_name[i] && room_pix_on(i+1))
       nlist=add_rec(nlist,-w,0,D_PIX);         
   return nlist;
 }
@@ -1518,6 +1567,10 @@ static parse_rec *parse_noun(int is_actor)
       all_except=0; /* Only skip EXCEPT once */
       rfree(next);  
     }
+  /* ALL AND <noun>: ALL covers the noun, and what follows ALL in the list
+     is what it leaves out */
+  if (nounrec[0].info==D_ALL && nounrec[1].info==D_AND)
+    end_rec(&nounrec[1]);
   return nounrec;
  }
 
@@ -1602,10 +1655,8 @@ static void parse_verb_args(void)
   lnoun=parse_noun(0);
 		    /* leaves ip pointing just after it.; 
 		       lnoun[0].info==D_END means no noun. */
-  if (prep==0) {  /* prep==0 unless we've met the special TURN ON|OFF case */
-    pp=ip;prep=parse_prep();  /* Should be trivial */
-    op=ip;lobj=parse_noun(0);
-  }
+  pp=ip;prep=parse_prep();  /* Should be trivial */
+  op=ip;lobj=parse_noun(0);
 }
 
 
@@ -1944,124 +1995,117 @@ static void menu_noun_rec(int item, parse_rec *rec)
   rec->score=0;
 }
 
-/* Give up on a menu command: free what menu_cmd() built and return
-   typed, the command typed in place of a choice if any */
-static char *menu_abandon(menuentry *nounmenu, int *nounval, char *typed)
+/* A command being put together from the menus */
+typedef struct {
+  char cmd[4*MENU_WIDTH];  /* The choices so far, as text */
+  menuentry *nounmenu;
+  int *nounval;            /* Object id's for the menu entries */
+  int nm_size, nm_width;   /* Size and width of noun menu */
+} menu_state;
+
+/* Add w, after a space unless it is the first word */
+static void menu_add_word(menu_state *ms, const char *w)
 {
-  rfree(nounmenu);
-  rfree(nounval);
-  rfree(lnoun);
-  return typed;
+  size_t n=strlen(ms->cmd);
+
+  snprintf(ms->cmd+n,sizeof(ms->cmd)-n,"%s%s",(n>0) ? " " : "",w);
 }
 
+/* List what is in scope; returns 0, with a message, if nothing is */
+static rbool build_noun_menu(menu_state *ms)
+{
+  int i, n;
+  char *name;
+
+  ms->nounval=get_nouns();
+  for(n=0;ms->nounval[n]!=0;n++);
+  ms->nm_size=n;
+  if (n==0) {
+    gen_sysmsg(SM_NOUN_UNCLEAR,"I don't know what you are referring to.",
+	       MSG_PARSE,"");
+    return 0;
+  }
+  ms->nounmenu=rmalloc(n*sizeof(menuentry));
+  for(i=0;i<ms->nm_size;i++) {
+    name=objname(ms->nounval[i]);
+    snprintf(ms->nounmenu[i],MENU_WIDTH,"%s",name);
+    rfree(name);
+    n=strlen(ms->nounmenu[i]);
+    if (n>ms->nm_width) ms->nm_width=n;
+  }
+  return 1;
+}
+
+/* Ask for the next noun and put it in rec; returns 0 if none was chosen,
+   with *typed as agt_menu() sets it */
+static rbool menu_choose_noun(menu_state *ms, parse_rec *rec, char **typed)
+{
+  int choice;
+
+  choice=agt_menu(ms->cmd,ms->nm_size,ms->nm_width,ms->nounmenu,typed);
+  if (choice<0 || pending) return 0;
+  menu_noun_rec(ms->nounval[choice],rec);
+  menu_add_word(ms,ms->nounmenu[choice]);
+  return 1;
+}
+
+/* Ask for the nouns v takes: VERB PREP OBJ, VERB OBJ or VERB OBJ PREP OBJ */
+static rbool menu_nouns(menu_state *ms, const verbentry_rec *v,
+			parse_rec *nrec, parse_rec *orec, char **typed)
+{
+  if (v->objnum<1) return 1;
+  if (!build_noun_menu(ms)) return 0;
+  if (v->objnum==1)
+    return menu_choose_noun(ms,(v->prep!=0) ? orec : nrec,typed);
+  if (!menu_choose_noun(ms,nrec,typed)) return 0;
+  menu_add_word(ms,dict[v->prep]);
+  return menu_choose_noun(ms,orec,typed);
+}
+
+/* Returns a command typed in place of a choice, or NULL */
 char *menu_cmd(void)
 {
-  int i,j;
   int choice;
-  char *curr_cmd, *tmp1, *tmp2;  /* String of current command */
-  char *typed;  /* A command typed in place of a choice */
-  int objcnt; /* Number of objects taken by the current verb */
-  int verbword; /* Verb word */
-  parse_rec actrec;
-
-  parse_rec mobj; 
+  char *typed;
   int vn;  /* Verb number */
-  word prp;
+  rbool chosen;
+  const verbentry_rec *v;
+  parse_rec actrec, mobj;
+  menu_state ms;
 
-  menuentry *nounmenu;
-  int *nounval;  /* Object id's for the menu entries */
-  int nm_size, nm_width; /* Size and width of noun menu */
-  char echo[4*MENU_WIDTH];  /* The command the choices add up to */
-  size_t n;
-
-
-  nounval=NULL;
-  nounmenu=NULL;
   /* Get verb+prep */
   choice=agt_menu("",vm_size,vm_width,verbmenu,&typed);
   if (choice==MENU_TYPED) return typed;
   if (choice==-1 || pending) return NULL; 
+  v=&verbinfo[choice];
 
-  verbword=verbinfo[choice].verb;
-  prp=verbinfo[choice].prep;
-  objcnt=verbinfo[choice].objnum;
+  ms.cmd[0]=0;
+  ms.nounmenu=NULL;ms.nounval=NULL;
+  ms.nm_size=ms.nm_width=0;
 
   /* Now identify the verb */
   ip=0;
-  input[0]=verbword;input[1]=input[2]=-1;
-  if (objcnt<=1 && prp!=0) input[1]=prp;
+  input[0]=v->verb;input[1]=input[2]=-1;
+  menu_add_word(&ms,dict[v->verb]);
+  if (v->objnum<=1 && v->prep!=0) {
+    input[1]=v->prep;
+    menu_add_word(&ms,dict[v->prep]);
+  }
   vn=id_verb();    
-  if (objcnt>=2 || prp==0)
-    snprintf(echo,sizeof(echo),"%s",dict[verbword]);
-  else
-    snprintf(echo,sizeof(echo),"%s %s",dict[verbword],dict[prp]);
 
   lnoun=rmalloc(sizeof(parse_rec)*2);
   end_rec(&lnoun[0]);
   end_rec(&lnoun[1]);
   end_rec(&mobj);
-  
-  nm_size=nm_width=0;
-
-  if (objcnt>=1) {
-    /* Construct noun list */
-    nounval=get_nouns();
-    for(nm_size=0;nounval[nm_size]!=0;nm_size++);
-    if (nm_size==0) {  /* agt_menu() would return entry 0 of nothing */
-      gen_sysmsg(SM_NOUN_UNCLEAR,"I don't know what you are referring to.",
-		 MSG_PARSE,"");
-      return menu_abandon(nounmenu,nounval,NULL);
-    }
-    nounmenu=rmalloc(nm_size*sizeof(menuentry));
-    nm_width=0;
-    for(i=0;i<nm_size;i++) {
-      tmp1=objname(nounval[i]);
-      snprintf(nounmenu[i],MENU_WIDTH,"%s",tmp1);
-      j=strlen(nounmenu[i]);
-      if (j>nm_width) nm_width=j;
-      rfree(tmp1);
-    }
-
-    if (objcnt>=2 || prp==0)
-      curr_cmd=rstrdup(dict[verbword]);
-    else 
-      curr_cmd=concdup(dict[verbword],dict[prp]);
-
-    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
-    rfree(curr_cmd);
-    if (choice<0 || pending) 
-      return menu_abandon(nounmenu,nounval,typed);
-
-    n=strlen(echo);
-    snprintf(echo+n,sizeof(echo)-n," %s",nounmenu[choice]);
-    if (objcnt==1 && prp!=0) /* VERB PREP OBJ construction */ 
-      menu_noun_rec(nounval[choice],&mobj);
-    else {  /* Normal VERB OBJ construction */
-      menu_noun_rec(nounval[choice],&lnoun[0]);
-    }
+  chosen=menu_nouns(&ms,v,&lnoun[0],&mobj,&typed);
+  rfree(ms.nounmenu);rfree(ms.nounval);
+  if (!chosen) {
+    rfree(lnoun);
+    return typed;
   }
 
-  if (objcnt>=2) {
-    tmp1=objname(lnoun[0].obj);        /* Build up current command line */
-    tmp2=concdup(dict[verbword],tmp1); /* VERB NOUN */
-    rfree(tmp1);
-    curr_cmd=concdup(tmp2,dict[prp]);  /* VERB NOUN PREP */
-    rfree(tmp2);
-
-    choice=agt_menu(curr_cmd,nm_size,nm_width,nounmenu,&typed);
-    rfree(curr_cmd);
-    if (choice<0 || pending) 
-      return menu_abandon(nounmenu,nounval,typed);
-
-    menu_noun_rec(nounval[choice],&mobj);
-    n=strlen(echo);
-    snprintf(echo+n,sizeof(echo)-n," %s %s",dict[prp],nounmenu[choice]);
-  } 
-
-  rfree(nounmenu);rfree(nounval);
-
   /* The original runtime echoes the chosen command after the prompt */
-  writeln(echo);
+  writeln(ms.cmd);
 
   if (vn==VERB_UNDO) {
     undo_line();
@@ -2072,22 +2116,7 @@ char *menu_cmd(void)
 
   /* Now to actually execute the command that has been selected. */
   end_rec(&actrec);
-  exec(&actrec,vn,lnoun,prp,&mobj);
+  exec(&actrec,vn,lnoun,v->prep,&mobj);
   lnoun=NULL;  /* exec() is responsible for freeing lnoun */
   return NULL;
 }
-
-
-/* Grammer structures:
- sverb, dverb                     (n,s,e,w,...,q,l,....)
- overb noun              (close,examine,read,eat,drink,pull,light,ext)
- averb noun|ALL          (drop,get,wear,remove)
- TURN noun ON|OFF
- TURN ON|OFF noun 
- a-verb noun ABOUT obj   (tell, ask) 
- pverb noun [prep object]  (put, throw)
- w-verb noun [WITH object]  (attack, open, lock, unlock, push, shoot)
- SHOOT noun [AT object] 
- dummy noun [prep obj]
-( pverb obj noun  ==> pverb noun TO obj  e.g. give dog the bone)
-*/   

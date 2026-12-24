@@ -523,17 +523,3 @@ gagt_get_prior_paragraph_line (const gagt_lineref_t line)
   else
     return NULL;
 }
-
-
-/*
- * gagt_get_paragraph_line_count()
- *
- * Return the count of lines contained in the paragraph.
- */
-int
-gagt_get_paragraph_line_count (const gagt_paragraphref_t paragraph)
-{
-  assert (paragraph && paragraph->magic == GAGT_PARAGRAPH_MAGIC);
-
-  return paragraph->line_count;
-}

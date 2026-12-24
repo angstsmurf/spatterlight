@@ -32,13 +32,13 @@ extern rbool debug_parse; /* Prints out long parse diagnostic information
 		     disambiguation */
 extern rbool DEBUG_EXEC_VERB; /* This prints out a line indicating each command
 			 that exec_verb() is asked to run */
-extern rbool DEBUG_DISAMBIG; /* Print out dismabiguation debugging info */
+extern rbool show_disambig; /* Print out dismabiguation debugging info */
 extern rbool DEBUG_SMSG;    /* Print out STANDARD message info */
 extern rbool DEBUG_AGT_CMD; /* This sends metacommand execution information
 			to either the screen or debugfile, depending on 
 			whether DEBUG_OUT is true or false. */
 
-extern rbool debug_disambig, debug_any; 
+extern rbool trace_disambig, debug_any;
 	/* These determine if metacommands are traced during disambiguation 
 	 or during the scanning of ANY commands */
 
@@ -342,7 +342,7 @@ enum {
 };
 
 #include "stdmsg.h"  /* The STANDARD message numbers, SM_ */
-void gen_sysmsg(int msgid,char *s,int context,const char *pword);
+void gen_sysmsg(int msgid,const char *s,int context,const char *pword);
 /* Prints either STANDARD message <msgid> or default msg <s>;
    <context> determines what $$ substitutions are meaningful
    <parseword> gives the $pword$ substitution for MSG_PARSE messages */
@@ -357,6 +357,7 @@ void quote(int msgnum);
 void exec(parse_rec *actor,int vnum, parse_rec *lnoun,
 	  word prep, parse_rec *iobj);
 void set_statline(void);
+rbool show_intro(void);  /* 0 if the game has none */
 void newroom(void); 
 void print_score(void);
 long read_number(void);
@@ -367,6 +368,7 @@ long read_number(void);
 /* --------------------------------------------------------------------	*/
 void init_stack(void);  /* Set up expression stack */
 void clear_stack(void);  /* Set stack back to empty state */
+rbool peek_stack(long *val);  /* The top of the stack, left there */
 void read_userstr(int i);  /* User string i+1 = a line the player types */
 
 /* --------------------------------------------------------------------	*/
@@ -389,6 +391,8 @@ void compute_seen(void);  /* Determine HAS_SEEN flag for nouns and creatures */
 void init_vals(void);  /* Compute dependent variables
 			  such as totwt, totsize, etc. */
 void init_creat_fix(void);
+void default_position(int i); /* pos_prep from the position text of noun
+				 index i */
 void free_creat_fix(void);
 int take_list_line(void); /* Whether the line being ended
 			     belongs to an entry of an object list:
@@ -454,7 +458,7 @@ rbool loadgame(void);
 void init_state_sys(void);  /* Must be called before either of the following */
 uchar *getstate(uchar *gs); 
     /* Returns malloc'd block containing game state. */
-void putstate(uchar *gs); /* Restores games state. */
+rbool putstate(uchar *gs); /* Restores the game state; 0 if it can't */
 void restart_game(void);
 
 
@@ -466,7 +470,7 @@ extern volatile int screen_width, status_width;
 extern int screen_height;
 extern volatile int curr_x;  
 
-void init_interface(int argc,char *argv[]);
+void init_interface(void);
 void start_interface(fc_type fc);
 void close_interface(void);
 /* What a line of input is for (agt_input's and agt_readline's in_type) */
@@ -539,7 +543,6 @@ enum agt_music_cmd {
   MUSIC_STOP=4,
   MUSIC_SUSPEND=5,
   MUSIC_RESUME=6,
-  MUSIC_CLEANUP=7,
   MUSIC_SOUND_ON=8,
   MUSIC_SOUND_OFF=9,
   MUSIC_REPEAT_OWN=10    /* the game's own song, <game>.MUC, on repeat */

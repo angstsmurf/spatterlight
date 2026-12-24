@@ -20,7 +20,7 @@
 /* in interface.c. They're here rather than there because they need to */
 /* access item info in order to fill in the blanks */
 
-static rbool pronoun_mode;
+static rbool builtin_text;  /* Printing the interpreter's own wording */
 
 static word realverb=0; /* Name of current verb. (normally ~= input[vp])*/
 
@@ -267,6 +267,16 @@ static word just_seen_adj;  /* This determines if we just saw $adjective$; if so
 		      this is set to it, otherwise it is zero. See 
 		      num_name_func above. */
 
+/* Put the text for value val of variable, flag, attribute or property id
+   in fill_buff; nothing if there is no such property.  Returns 1, for a
+   match. */
+static int fill_objattr(char *fill_buff, int dtype, int id, int val)
+{
+  if (id!=BAD_PROP)
+    rstrncpy(fill_buff,get_objattr_str(dtype,id,val),FILL_SIZE);
+  return 1;
+}
+
 static int wordcode_match(const char **pvarname,char *fill_buff,
 			  int context,const char *pword) 
 /* Check <*p*pvarname> for a match; put subs text in fill_buf
@@ -291,36 +301,25 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
 
   fill_buff[0]=0; /* By default, return "\0" string */
   if (match_str(pvarname,"STR")) { /* String variable */
-    hold_id=extract_number(pvarname,MAX_USTR,'$');
+    hold_id=extract_number(pvarname,num_userstr,'$');
     if (hold_id<1) return 0;    
     rstrncpy(fill_buff,userstr[hold_id-1],FILL_SIZE);
     return 1;
   }
   else if (match_str(pvarname,"VAR")) {
-    hold_id=extract_number(pvarname,VAR_NUM,'$');
+    hold_id=extract_number(pvarname,maxvar,'$');
     if (hold_id<0) return 0;
-    hold_val=agt_var[hold_id];
-    rstrncpy(fill_buff,
-	     get_objattr_str(AGT_VAR,hold_id,hold_val),FILL_SIZE);
-    return 1;
+    return fill_objattr(fill_buff,AGT_VAR,hold_id,agt_var[hold_id]);
   } else if (match_str(pvarname,"FLAG")) {
-    hold_id=extract_number(pvarname,FLAG_NUM,'$');
+    hold_id=extract_number(pvarname,maxflag,'$');
     if (hold_id<0) return 0;
-    rstrncpy(fill_buff,
-	     get_objattr_str(AGT_FLAG,hold_id,flag[hold_id]),FILL_SIZE);
-    return 1;
+    return fill_objattr(fill_buff,AGT_FLAG,hold_id,flag[hold_id]);
   } else if (match_str(pvarname,"ATTR")) {
     extract_prop_val(pvarname,&hold_id,&hold_val,0,'$');
-    if (hold_id==BAD_PROP) return 1;
-    rstrncpy(fill_buff,
-	     get_objattr_str(AGT_OBJFLAG,hold_id,hold_val),FILL_SIZE);
-    return 1;
+    return fill_objattr(fill_buff,AGT_OBJFLAG,hold_id,hold_val);
   } else if (match_str(pvarname,"PROP")) {
-      extract_prop_val(pvarname,&hold_id,&hold_val,1,'$');
-      if (hold_id==BAD_PROP) return 1;
-      rstrncpy(fill_buff,
-	       get_objattr_str(AGT_OBJPROP,hold_id,hold_val),FILL_SIZE);
-      return 1;
+    extract_prop_val(pvarname,&hold_id,&hold_val,1,'$');
+    return fill_objattr(fill_buff,AGT_OBJPROP,hold_id,hold_val);
   }
   for(i=0;wordcode_noun_state[i].prefix!=NULL;i++) {
     rbool val=0;
@@ -383,7 +382,7 @@ static int wordcode_match(const char **pvarname,char *fill_buff,
       {time_out(fill_buff,FILL_SIZE);return 1;}
   }
 
-  if (pronoun_mode)
+  if (builtin_text || !PURE_PROSUB)
     for(i=0;wordcode_person[i].name!=NULL;i++)
       if (match_str(pvarname,wordcode_person[i].name))
 	return fill_str(fill_buff, irun_mode ? wordcode_person[i].me
@@ -433,13 +432,13 @@ static char *wordvar_match(char *fill_buff, const char **pvarname,
       }
   } else {  /* So match type is '#' */
     if (match_str(pvarname,"VAR")) {
-      hold_val=extract_number(pvarname,VAR_NUM,'#');
+      hold_val=extract_number(pvarname,maxvar,'#');
       if (hold_val<0) return NULL;
       hold_val=agt_var[hold_val];
     } 
     else if (match_str(pvarname,"CNT")|| 
 	     match_str(pvarname,"CTR")) {
-      hold_val=extract_number(pvarname,CNT_NUM,'#');
+      hold_val=extract_number(pvarname,maxcounter,'#');
       if (hold_val<0) return NULL;
       hold_val=cnt_val(agt_counter[hold_val]);
     }
@@ -619,7 +618,7 @@ static const int stdmsg_fallback[SM_LAST-SM_LAST_OLD]={
 #undef FALLBACK
 };
 
-void gen_sysmsg(int msgid,char *s,int context,const char *pword)
+void gen_sysmsg(int msgid,const char *s,int context,const char *pword)
 /* Prints either STANDARD message number <msgid> or default msg <s>;
    A <msgid> of 0 means there is no standard message counterpart.
    <context> determines what $$ substitutions are meaningful
@@ -643,14 +642,14 @@ void gen_sysmsg(int msgid,char *s,int context,const char *pword)
   if (DEBUG_SMSG) rprintf("\nSTD %d",msgid);
   
   use_game_msg=( (PURE_SYSMSG || s==NULL) 
-		 && msgid!=0 && msgid<=NUM_ERR 
+		 && msgid!=0 && msgid<=num_errmsg
 		 && err_ptr!=NULL );
 
   /* The Dutch runtime has its own standard messages */
   if (lang->sysmsg!=NULL) {
     const char *lang_s=lang->sysmsg(msgid);
     if (lang_s!=NULL) {
-      s=(char*)lang_s;
+      s=lang_s;
       use_game_msg=0;
     }
   }
@@ -674,24 +673,18 @@ void gen_sysmsg(int msgid,char *s,int context,const char *pword)
     /* Either the game doesn't redefine the message, or we're ignoring
        redefinitions */
     if (s==NULL) return;
-    pronoun_mode=1;
+    builtin_text=1;
     lineout(s,nl,context,pword);  
-    pronoun_mode=!PURE_PROSUB;
+    builtin_text=0;
   }
 }
 
 
-void sysmsg(int msgid,char *s)
+void sysmsg(int msgid,const char *s)
 {
   gen_sysmsg(msgid,s,MSG_RUN,NULL);
 }
 
-
-/* A command starts: messages use the game's choice of pronouns */
-void reset_pronoun_mode(void)
-{
-  pronoun_mode=!PURE_PROSUB;
-}
 
 /* The word $verb$ prints */
 void set_message_verb(word w)

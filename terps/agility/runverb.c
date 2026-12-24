@@ -128,7 +128,7 @@ enum { NV_PUSH, NV_PULL, NV_TURN, NV_PLAY, NV_CHANGE_LOCATIONS };
 static const struct {
   int cant_creat, cant_noun;
   descr_ptr **descr;
-  char *text;
+  const char *text;
   int msgid;
 } nv_info[]={
   {SM_NONE,SM_PUSH_CANT,&push_ptr,
@@ -227,24 +227,30 @@ static void v_examine(parse_rec *nounrec)
   it_describe(nounrec->obj);
 }
 
+/* Whether pict, from a pict field, numbers a picture: 0 is none, and an
+   AGX file can hold numbers without having the list of pictures */
+static rbool has_picture(int pict)
+{
+  return pict>=1 && pict<=maxpict;
+}
+
 static void v_view(parse_rec *nounrec)  /* VIEW a picture */
 {
   int i;
   int dob;
   dob=p_obj(nounrec);
 
-  if (tnoun(dob) && noun[dob-first_noun].pict!=0) 
+  if (tnoun(dob) && has_picture(noun[dob-first_noun].pict))
     pictcmd(PICT_SHOW,pictable[noun[dob-first_noun].pict-1]);
-  else if (tcreat(dob) && creature[dob-first_creat].pict!=0)
+  else if (tcreat(dob) && has_picture(creature[dob-first_creat].pict))
     pictcmd(PICT_SHOW,pictable[creature[dob-first_creat].pict-1]);
-  else if (dob==-ext_code[wscene] && room[loc].pict!=0)
+  else if (dob==-ext_code[wscene] && has_picture(room[loc].pict))
     /* View the room picture */
     pictcmd(PICT_SHOW,pictable[room[loc].pict-1]);
   else {  /* room.PIX_bits */
     if (dob<0)
       for(i=0;i<maxpix;i++)  /* Check them all */
-	if (dob==-pix_name[i] && 
-	    (room[loc].PIX_bits & (1L<<i) ) ) 
+	if (dob==-pix_name[i] && room_pix_on(i+1))
 	  {pictcmd(PICT_ROOM,i);return;}
     sysmsgd(SM_VIEW_CANT,"That can't be VIEWed here.",nounrec);
   }
@@ -303,7 +309,7 @@ static void v_eat(int vc,parse_rec *nounrec)
    if not, prints message msgbase+FIT_xxx-1 with default errs[FIT_xxx-1].
    Assumes objrec is in the noun range. */
 static rbool fits_on_player(parse_rec *objrec,int where,int msgbase,
-			  char *errs[])
+			  const char *const errs[])
 {
   int n;
 
@@ -315,7 +321,7 @@ static rbool fits_on_player(parse_rec *objrec,int where,int msgbase,
 
 static rbool can_wear(parse_rec *objrec)
 {
-  static char *errs[]={
+  static const char *const errs[]={
     "$The_n$$noun$ $n_is$ far too heavy to wear.",
     "$You're$ already loaded down with too much weight as it is.",
     "$The_n$$noun$ $n_is$ too big and bulky to wear.",
@@ -330,7 +336,7 @@ static rbool can_wear(parse_rec *objrec)
 
 static rbool can_carry(parse_rec *objrec)
 {
-  static char *errs[]={
+  static const char *const errs[]={
     "$The_n$$noun$ $n_is$ far too heavy to carry.",
     "$You're$ already carrying too much weight as it is.",    
     "$The_n$$noun$ $n_is$ too big and bulky to pick up.",
@@ -339,7 +345,35 @@ static rbool can_carry(parse_rec *objrec)
   return fits_on_player(objrec,LOC_PLAYER,SM_GET_TOO_HEAVY,errs);
 }
 
-static rbool take_one(parse_rec *objrec)
+/* GET, REMOVE, DROP and WEAR with ALL: do act to every noun that wanted
+   accepts, or to every noun if it is NULL. where is the place whose
+   contents to go through, in their order there, or 0 for all the nouns in
+   the game. Each noun is judged when its turn comes, so after act has been
+   done to those before it.  Returns how many were accepted. */
+static int for_each_all(int where,rbool (*wanted)(int obj),
+			void (*act)(parse_rec *objrec))
+{
+  int i,next;
+  int cnt=0;
+  parse_rec objrec;
+
+  if (where!=0) {
+    safecontloop(i,next,where)
+      if (wanted==NULL || wanted(i)) {
+	make_parserec(i,&objrec);
+	act(&objrec);
+	cnt++;
+      }
+  } else nounloop(i)
+    if (wanted==NULL || wanted(i+first_noun)) {
+      make_parserec(i+first_noun,&objrec);
+      act(&objrec);
+      cnt++;
+    }
+  return cnt;
+}
+
+static rbool get_one(parse_rec *objrec)
 {
   if (!can_carry(objrec)) return 0;
   get_obj(objrec->obj);
@@ -347,9 +381,20 @@ static rbool take_one(parse_rec *objrec)
   return 1;
 }
 
+/* What GET ALL tries to take; what turns out not to fit still counts */
+static rbool is_takeable(int obj)
+{
+  return noun[obj-first_noun].location==loc+first_room
+    && noun[obj-first_noun].movable;
+}
+
+static void get_one_of_all(parse_rec *objrec)
+{
+  get_one(objrec);
+}
+
 static rbool v_get(parse_rec *objrec)
 {
-  int cnt,i;
   int obj;
 
   obj=objrec->obj;
@@ -360,20 +405,10 @@ static rbool v_get(parse_rec *objrec)
     return 0;
 
   if (objrec->info==D_ALL) {
-    cnt=0;
-    nounloop(i) 
-      if (noun[i].location==loc+first_room && noun[i].movable) {
-   /* Need to add weight/size check */
-	parse_rec tmpnoun;
-	make_parserec(i+first_noun,&tmpnoun);
-	take_one(&tmpnoun);
-	cnt++;
-	}
-    if (cnt==0) {
-      sysmsgd(SM_GET_ALL_NONE,
-	      "There doesn't seem to be anything here to take.",objrec);
-      return 0;
-    } else return 1;
+    if (for_each_all(0,is_takeable,get_one_of_all)!=0) return 1;
+    sysmsgd(SM_GET_ALL_NONE,
+	    "There doesn't seem to be anything here to take.",objrec);
+    return 0;
   }
   if (it_door(obj,objrec->noun)) {
     if (room[loc].locked_door)
@@ -392,12 +427,29 @@ static rbool v_get(parse_rec *objrec)
   if (it_loc(obj)==LOC_PLAYER)
     {sysmsgd(SM_GET_ALREADY,
 	     "$You$ already have $the_n$$noun$.",objrec);return 1;}
-  return take_one(objrec);
+  return get_one(objrec);
+}
+
+static void remove_msg(parse_rec *objrec)
+{
+  sysmsgd(SM_DROPPED,"$You$ take off $the_n$$noun$.",objrec);
+}
+
+static rbool is_removable(int obj)
+{
+  return it_canmove(obj);
+}
+
+/* The object moves before the message with ALL and after it without; so
+   too with DROP and WEAR. The order shows if a message names a place. */
+static void remove_one_of_all(parse_rec *objrec)
+{
+  drop_obj(objrec->obj);
+  remove_msg(objrec);
 }
 
 static rbool v_remove(parse_rec *objrec)
 {
-  int i,j;
   integer obj;
 
   obj=objrec->obj;
@@ -405,13 +457,7 @@ static rbool v_remove(parse_rec *objrec)
     if (player_worn==0) {
       sysmsgd(SM_REMOVE_ALL_NONE,"$You're$ not wearing anything.",objrec);
       return 0;}
-    safecontloop(i,j,LOC_WORN)
-      if (it_canmove(i)) {
-	parse_rec tmp;
-	drop_obj(i);
-	make_parserec(i,&tmp);
-	sysmsgd(SM_DROPPED,"$You$ take off $the_n$$noun$.",&tmp);
-      }
+    for_each_all(LOC_WORN,is_removable,remove_one_of_all);
     return 1;
   }  
   if (it_loc(obj)!=LOC_WORN) 
@@ -420,7 +466,7 @@ static rbool v_remove(parse_rec *objrec)
     sysmsgd(SM_REMOVE_CANT,
 	    "$You're$ not able to remove $the_n$$noun$.",objrec);return 0;
    }
-  sysmsgd(SM_DROPPED,"$You$ take off $the_n$$noun$.",objrec);
+  remove_msg(objrec);
   drop_obj(obj);  /* Required to be consistent w/ AGT */
   return 1;
 }
@@ -434,28 +480,28 @@ static void drop_msg(parse_rec *objrec)
 
 /* Message 216, before something worn is moved: the default text is
    either "it" or $n_indir$ depending on the caller. */
-static void taking_off_first(int obj,char *text,
+static void taking_off_first(int obj,const char *text,
 			     parse_rec *nounrec,parse_rec *objrec)
 {
   if (it_loc(obj)==LOC_WORN)
     alt_sysmsg(SM_TAKING_OFF_FIRST,text,nounrec,objrec);
 }
 
+static void drop_one_of_all(parse_rec *objrec)
+{
+  drop_obj(objrec->obj);
+  drop_msg(objrec);
+}
+
 static void v_drop(parse_rec *objrec)
 {
-  int i, j;
   int obj;
   obj=objrec->obj;
   
   if (objrec->info==D_ALL) {
     if (player_contents==0) 
       sysmsgd(SM_DROP_ALL_NONE,"$You$ don't have anything to drop.",objrec);
-    else safecontloop(i,j,LOC_PLAYER) {
-      parse_rec tmp;
-      make_parserec(i,&tmp);
-      drop_obj(i);
-      drop_msg(&tmp);
-    }
+    else for_each_all(LOC_PLAYER,NULL,drop_one_of_all);
     return;
   }
   if (!it_possess(obj))
@@ -469,26 +515,27 @@ static void v_drop(parse_rec *objrec)
   drop_obj(obj);
 }
 
+/* What WEAR ALL tries to put on; what turns out not to fit still counts */
+static rbool is_wearable(int obj)
+{
+  return noun[obj-first_noun].location!=LOC_WORN && visible(obj)
+    && noun[obj-first_noun].wearable;
+}
+
+static void wear_one_of_all(parse_rec *objrec)
+{
+  if (!can_wear(objrec)) return;
+  it_move(objrec->obj,LOC_WORN);
+  sysmsgd(SM_WEAR_DONE,"$You$ put on $the_n$$adjective$ $noun$.",objrec);
+}
+
 static void v_wear(parse_rec *objrec)
 {
-  int i, cnt;
   int obj;
 
   obj=objrec->obj;
   if (objrec->info==D_ALL) {
-    cnt=0;
-    nounloop(i) 
-      if (noun[i].location!=LOC_WORN && visible(i+first_noun) && 
-	  noun[i].wearable) {
-	parse_rec tmp;
-	make_parserec(i+first_noun,&tmp);
-	if (can_wear(&tmp)) {
-	  it_move(i+first_noun,LOC_WORN);
-	  sysmsgd(SM_WEAR_DONE,"$You$ put on $the_n$$adjective$ $noun$.",&tmp);
-	}
-	cnt++;
-	}
-    if (cnt==0) 
+    if (for_each_all(0,is_wearable,wear_one_of_all)==0)
       sysmsgd(SM_WEAR_ALL_NONE,
 	      "There doesn't seem to be anything $you$ can wear here.",
 	      objrec);
@@ -511,78 +558,69 @@ static void v_wear(parse_rec *objrec)
 /* The unlock argument of do_lock() and v_lock() */
 enum { DO_LOCK=0, DO_UNLOCK=1 };
 
-static rbool do_lock(rbool unlock,
-		   parse_rec *nounrec, parse_rec *objrec)
+/* Why nounrec can't be locked or unlocked with objrec: the number of the
+   message that says so, with its default in *text; 0 if it can. */
+static int lock_refusal(rbool unlock,parse_rec *nounrec,parse_rec *objrec,
+			const char **text)
 {
-  int dnoun;
   int dob, iob;
-  word dobj_word;
+  rbool is_door;
 
   dob=p_obj(nounrec);
   iob=p_obj(objrec);
-  dobj_word=nounrec->noun;
+  is_door=it_door(dob,nounrec->noun);
 
-  if (it_door(dob,dobj_word) && unlock!=room[loc].locked_door) {
+  if (is_door && unlock!=room[loc].locked_door) {
     /* That is, trying to unlock an unlocked door, or lock a locked one. */
-    if (!unlock)
-      alt_sysmsg(SM_LOCK_DOOR_ALREADY,
-		 "The door is already locked.",nounrec,objrec);
-    else 
-      alt_sysmsg(SM_UNLOCK_DOOR_ALREADY,
-	     "There doesn't seem to be any door here that need unlocking.",
-	     nounrec,objrec);
-    return 0;
+    *text=unlock
+      ? "There doesn't seem to be any door here that need unlocking."
+      : "The door is already locked.";
+    return unlock ? SM_UNLOCK_DOOR_ALREADY : SM_LOCK_DOOR_ALREADY;
   }
-  if (!it_lockable(dob,dobj_word)) {
-    alt_sysmsg( (unlock ? SM_UNLOCK_CANT : SM_LOCK_CANT ),
-	       "$The_n$$noun$ can't be $verb$ed.",
-		nounrec,objrec);
-    return 0;
+  if (!it_lockable(dob,nounrec->noun)) {
+    *text="$The_n$$noun$ can't be $verb$ed.";
+    return unlock ? SM_UNLOCK_CANT : SM_LOCK_CANT;
   }
   if (tnoun(dob) && noun[dob-first_noun].closable && it_open(dob)) {
-    if (!unlock) {
-      alt_sysmsg(SM_LOCK_IS_OPEN,
-		 "$You$ will need to close $the_n$$noun$ first.",
-		 nounrec,objrec);
-      return 0;
-    } else {
-      alt_sysmsg(SM_UNLOCK_IS_OPEN,"$The_n$$noun$ $n_is$ already open!",
-		 nounrec,objrec); 
-      return 0;
-    }
+    *text=unlock ? "$The_n$$noun$ $n_is$ already open!"
+      : "$You$ will need to close $the_n$$noun$ first.";
+    return unlock ? SM_UNLOCK_IS_OPEN : SM_LOCK_IS_OPEN;
   }
-  if (it_locked(dob,dobj_word)!=unlock) {
-    alt_sysmsg( (unlock ? SM_UNLOCK_ALREADY : SM_LOCK_ALREADY),
-	       "$The_n$$noun$ $n_is$ already $verb$ed",
-		nounrec,objrec); 
-    return 0;
+  if (it_locked(dob,nounrec->noun)!=unlock) {
+    *text="$The_n$$noun$ $n_is$ already $verb$ed";
+    return unlock ? SM_UNLOCK_ALREADY : SM_LOCK_ALREADY;
   }
-  if (it_door(dob,dobj_word) || dob<0) { /* i.e. a door */
-    alt_sysmsg( (unlock ? SM_UNLOCK_DOOR_CANT : SM_LOCK_DOOR_CANT),
-	    "$You$ try to $verb$ $the_n$$noun$, but fail.",
-	    nounrec,objrec); 
-    return 0;
+  if (is_door || dob<0) { /* i.e. a door */
+    *text="$You$ try to $verb$ $the_n$$noun$, but fail.";
+    return unlock ? SM_UNLOCK_DOOR_CANT : SM_LOCK_DOOR_CANT;
   }
-  dnoun=dob-first_noun;
   if (iob==0) {
-    alt_sysmsg( (unlock ? SM_UNLOCK_NO_KEY : SM_LOCK_NO_KEY), 
-		"$You$ will need to use something to do that.",
-		nounrec,objrec);  
-    return 0;
+    *text="$You$ will need to use something to do that.";
+    return unlock ? SM_UNLOCK_NO_KEY : SM_LOCK_NO_KEY;
   }
   if (!player_has(iob)) {
-    alt_sysmsg( (unlock ? SM_UNLOCK_DONT_HAVE_KEY : SM_LOCK_DONT_HAVE_KEY),
-	       "$You$ don't have $the_o$$object$.",
-	    		nounrec,objrec); 
+    *text="$You$ don't have $the_o$$object$.";
+    return unlock ? SM_UNLOCK_DONT_HAVE_KEY : SM_LOCK_DONT_HAVE_KEY;
+  }
+  if (!matchclass(iob,noun[dob-first_noun].key)) {
+    *text="$The_o$$object$ doesn't fit.";
+    if (!unlock) return SM_LOCK_WRONG_KEY;
+    return vb==VERB_OPEN ? SM_OPEN_WRONG_KEY : SM_UNLOCK_WRONG_KEY;
+  }
+  return 0;
+}
+
+static rbool do_lock(rbool unlock,parse_rec *nounrec,parse_rec *objrec)
+{
+  int msgid;
+  const char *text=NULL;
+
+  msgid=lock_refusal(unlock,nounrec,objrec,&text);
+  if (msgid!=0) {
+    alt_sysmsg(msgid,text,nounrec,objrec);
     return 0;
   }
-  if (!matchclass(iob,noun[dnoun].key)) { 
-    alt_sysmsg( unlock ? (vb==VERB_OPEN ? SM_OPEN_WRONG_KEY : SM_UNLOCK_WRONG_KEY)
-		: SM_LOCK_WRONG_KEY,
-		"$The_o$$object$ doesn't fit.",nounrec,objrec); 
-    return 0;
-  }
-  noun[dnoun].locked=!unlock;
+  noun[p_obj(nounrec)-first_noun].locked=!unlock;
   return 1;
 }
 
@@ -729,6 +767,91 @@ static void v_turn(word prp, parse_rec *nounrec)
 
 
 
+/* Fire wep: print why not and return 0, or use up a shot. */
+static rbool fire_weapon(int wep,parse_rec *targrec,parse_rec *weprec)
+{
+  if (wep==0) {
+    sysmsgd(SM_SHOOT_NO_WEAPON,
+	    "It's not clear what $you$ want to $verb$ with.",targrec);
+    return 0;
+  }
+  if (!tnoun(wep) || !noun[wep-first_noun].shootable) {
+    alt_sysmsg(it_isweapon(wep) ? SM_SHOOT_NOT_SHOOTABLE : SM_SHOOT_NOT_WEAPON,
+	       "$The_o$$object$ doesn't seem to be able to fire.",
+	       targrec,weprec);
+    return 0;
+  }
+  if (noun[wep-first_noun].num_shots<=0) {
+    alt_sysmsg(SM_SHOOT_NO_AMMO,"$The_o$$object$ $o_is$ out of ammunition.",
+	       targrec,weprec);
+    return 0;
+  }
+  noun[wep-first_noun].num_shots--;
+  return 1;
+}
+
+/* The weapon is the one that kills targ */
+static void attack_kills(rbool missile,parse_rec *targrec,parse_rec *weprec)
+{
+  int targ=targrec->obj;
+  rbool hostile=creature[targ-first_creat].hostile;
+
+  if (missile)
+    alt_sysmsg(hostile ? SM_SHOOT_KILLS_HOSTILE : SM_SHOOT_KILLS,
+	       "$You$ shoot $the_n$$noun$; "
+	       "$n_pro$ vanishes in a cloud of red smoke.",
+	       targrec,weprec);
+  else
+    alt_sysmsg(hostile ? SM_ATTACK_KILLS_HOSTILE : SM_ATTACK_KILLS,
+	       "$You$ kill $the_o$$object$; "
+	       "$o_pro$ vanishes in a cloud of red smoke.",
+	       weprec,targrec);
+  it_destroy(targ);
+  if (!missile) drop_obj(weprec->obj);
+}
+
+/* It is some other weapon, which is lost or dropped unless it was fired */
+static void attack_fails(rbool missile,parse_rec *targrec,parse_rec *weprec)
+{
+  int wep=weprec->obj;
+  rbool hostile=creature[targrec->obj-first_creat].hostile;
+
+  if (missile) {
+    alt_sysmsg(hostile ? SM_SHOOT_FAILS_HOSTILE : SM_SHOOT_FAILS,
+	       "$You$ fire at $the_n$$noun$ with $the_o$$object$, but $your$ "
+	       "shots don't seem to have any effect.",targrec,weprec);
+    return;
+  }
+  if (hostile)
+    alt_sysmsg(SM_ATTACK_HOSTILE,NULL,weprec,targrec); /* Preliminary message */
+  if (noun[wep-first_noun].drinkable) {  /* i.e. a liquid */
+    alt_sysmsg(hostile ? SM_SPLASH_HOSTILE : SM_SPLASH,
+	       "$You$ splash $the_o$$object$ with "
+	       "$the_n$$noun$, but the liquid quickly evaporates "
+	       "without noticeable effect.",weprec,targrec);
+    it_destroy(wep);
+  } else {
+    alt_sysmsg(hostile ? SM_ATTACK_FAILS_HOSTILE : SM_ATTACK_FAILS,
+	       "$You$ strike at $the_o$$object$ with $the_n$$noun$, "
+	       "but $your$ weapon bounces off of $o_indir$ harmlessly",
+	       weprec,targrec);
+    drop_obj(wep);
+  }
+}
+
+/* A hostile creature puts up with only so many failed attacks */
+static void counterattack(parse_rec *targrec,parse_rec *weprec)
+{
+  creat_rec *targ=&creature[targrec->obj-first_creat];
+
+  if (!targ->hostile || ++targ->counter<targ->threshold) return;
+  alt_sysmsg(SM_COUNTERATTACK,
+	     "$The_n$$noun$ counterattacks! $N_pro$ fights "
+	     "viciously and $you$ $are$ unable to defend $your$self "
+	     "against $n_indir$.",targrec,weprec);
+  deadflag=1;
+}
+
 static void v_attack(uchar missile,parse_rec *targrec,parse_rec *weprec)
 /* Missile=1 if actually firing a weapon. */
 {
@@ -754,262 +877,218 @@ static void v_attack(uchar missile,parse_rec *targrec,parse_rec *weprec)
 	       targrec,weprec);
     return;
     }
-  if (missile) {
-    if (wep==0) {
-      sysmsgd(SM_SHOOT_NO_WEAPON,
-	      "It's not clear what $you$ want to $verb$ with.",targrec);
-      return;
-      }
-    else if (!tnoun(wep) || !noun[wep-first_noun].shootable) {
-      alt_sysmsg(it_isweapon(wep) ? SM_SHOOT_NOT_SHOOTABLE : SM_SHOOT_NOT_WEAPON,
-		 "$The_o$$object$ doesn't seem to be able to fire.",
-		 targrec,weprec);
-      return;
-    } 
-    else if (noun[wep-first_noun].num_shots<=0) { 
-      alt_sysmsg(SM_SHOOT_NO_AMMO,"$The_o$$object$ $o_is$ out of ammunition.",
-		 targrec,weprec);
-      return;}
-    else noun[wep-first_noun].num_shots--;
-  }
+  if (missile && !fire_weapon(wep,targrec,weprec)) return;
 
   if (targ==0) {
-    if (!missile) {
-      alt_sysmsg(SM_ATTACK_WHAT,"Attack what???",NULL,weprec);
-      return;
-    }
-    else {
+    if (missile)
       alt_sysmsg(SM_SHOOT_AIR,"$You$ fire a shot into the air.",NULL,weprec);
-      return;
-    }
+    else
+      alt_sysmsg(SM_ATTACK_WHAT,"Attack what???",NULL,weprec);
+    return;
   }
-
   if (wep==0) {  /* and !missile, but that's taken care of above */
     sysmsgd(creature[targ-first_creat].hostile ? SM_BARE_HANDS_HOSTILE : SM_BARE_HANDS,
 	   "$You$ attack $the_n$$noun$ with $your$ bare hands, but $n_pro$ "
 	   "evades $your$ attack.",targrec);
     return;
   }
- 
   if (matchclass(wep,creature[targ-first_creat].weapon))
-    {
-      if (missile) 
-	alt_sysmsg(creature[targ-first_creat].hostile ? SM_SHOOT_KILLS_HOSTILE : SM_SHOOT_KILLS,
-		"$You$ shoot $the_n$$noun$; "
-		"$n_pro$ vanishes in a cloud of red smoke."
-		,targrec,weprec);
-      else 
-	alt_sysmsg(creature[targ-first_creat].hostile ? SM_ATTACK_KILLS_HOSTILE : SM_ATTACK_KILLS,
-	      "$You$ kill $the_o$$object$; "
-	      "$o_pro$ vanishes in a cloud of red smoke.",
-	      weprec,targrec);
-      it_destroy(targ);
-      if (!missile) drop_obj(wep);
-      return; 
-    }
+    attack_kills(missile,targrec,weprec);
   else {
-    if (!missile) {
-      int msgnum;
-      if (creature[targ-first_creat].hostile) {
-	alt_sysmsg(SM_ATTACK_HOSTILE,NULL,weprec,targrec); /* Preliminary message */
-	msgnum=SM_ATTACK_FAILS_HOSTILE;
-      } else msgnum=SM_ATTACK_FAILS;
-      if (noun[wep-first_noun].drinkable) {  /* i.e. a liquid */
-	alt_sysmsg(msgnum==SM_ATTACK_FAILS_HOSTILE ? SM_SPLASH_HOSTILE
-		   : SM_SPLASH,"$You$ splash $the_o$$object$ with "
-		   "$the_n$$noun$, but the liquid quickly evaporates "
-		   "without noticeable effect.",weprec,targrec);
-	it_destroy(wep);
-      } else {
-	alt_sysmsg(msgnum,
-		   "$You$ strike at $the_o$$object$ with $the_n$$noun$, "
-		   "but $your$ weapon bounces off of $o_indir$ harmlessly",
-		   weprec,targrec);
-	drop_obj(wep);
-      }
-    }
-    else 
-      alt_sysmsg(creature[targ-first_creat].hostile ? SM_SHOOT_FAILS_HOSTILE : SM_SHOOT_FAILS ,
-	     "$You$ fire at $the_n$$noun$ with $the_o$$object$, but $your$ "
-	     "shots don't seem to have any effect.",targrec,weprec);
-
-    if (creature[targ-first_creat].hostile &&
-	++creature[targ-first_creat].counter>=
-	creature[targ-first_creat].threshold)
-      {
-	alt_sysmsg(SM_COUNTERATTACK,
-		   "$The_n$$noun$ counterattacks! $N_pro$ fights "
-		   "viciously and $you$ $are$ unable to defend $your$self "
-		   "against $n_indir$.",targrec,weprec);
-	deadflag=1;
-      }
+    attack_fails(missile,targrec,weprec);
+    counterattack(targrec,weprec);
   }
 }   
 
-/* child_proc is true if v_put is being called by v_put, and so
-   shouldn't print success messages */
-static rbool v_put(parse_rec *nounrec,word prp,
-		   parse_rec *objrec,rbool child_proc)
+/* Whether prp puts one thing inside another, rather than beside it */
+static rbool is_in_prep(word prp)
 {
-  rbool in_prep;
+  return prp==ext_code[win] || prp==ext_code[winto]
+    || prp==ext_code[winside];
+}
+
+/* Why nounrec can't be put prp objrec; as lock_refusal() */
+static int put_refusal(parse_rec *nounrec,word prp,parse_rec *objrec,
+		       const char **text)
+{
   int dob,iob;
   
   dob=p_obj(nounrec);
   iob=p_obj(objrec);
 
-  in_prep=(prp==ext_code[win] || prp==ext_code[winto] 
-	    || prp==ext_code[winside]);
-  
-  if (prp==0 || iob==0) 
-    { v_drop(nounrec); return 1;}
   if (!tnoun(dob)) {
-    alt_sysmsg(tcreat(dob) ? SM_PUT_A_CREATURE : SM_PUT_NOT_A_NOUN,
-	       "$You$ can't do that with $the_n$$noun$.",
-	       nounrec,objrec);
-    return 0;
+    *text="$You$ can't do that with $the_n$$noun$.";
+    return tcreat(dob) ? SM_PUT_A_CREATURE : SM_PUT_NOT_A_NOUN;
   }
   if (!noun[dob-first_noun].movable) {
-    alt_sysmsg(SM_PUT_CANT_MOVE,"$You$ can't move $the_n$$adjective$ $noun$.",
-	       nounrec,objrec);
-    return 0;
+    *text="$You$ can't move $the_n$$adjective$ $noun$.";
+    return SM_PUT_CANT_MOVE;
   }  
   if (tcreat(iob)) {
-    alt_sysmsg(SM_PUT_REFUSED,"$The_o$$object$ doesn't want $n_indir$.",
-	       nounrec,objrec);
-    return 0;
+    *text="$The_o$$object$ doesn't want $n_indir$.";
+    return SM_PUT_REFUSED;
   }
   if (!tnoun(iob)) {
-    alt_sysmsg(tcreat(iob) ? SM_PUT_ON_CREATURE : SM_PUT_BAD_OBJECT,
-	    "$You$ can't put something $prep$ $the_o$$object$.",
-	   nounrec,objrec);
-    return 0;
-    } 
+    *text="$You$ can't put something $prep$ $the_o$$object$.";
+    return SM_PUT_BAD_OBJECT;
+  }
   if (dob==iob) {
-    alt_sysmsg(SM_PUT_ON_ITSELF,
-	       "$You$ can't put something $prep$ $n_indir$self.",
-	   nounrec,objrec);
-    return 0;
+    *text="$You$ can't put something $prep$ $n_indir$self.";
+    return SM_PUT_ON_ITSELF;
   }
-  if (!it_open(iob) && in_prep) {
-    alt_sysmsg(SM_PUT_NOT_OPEN,
-	       "$The_o$$object$ $o_is$n't open.",nounrec,objrec);
-    return 0;
+  if (!it_open(iob) && is_in_prep(prp)) {
+    *text="$The_o$$object$ $o_is$n't open.";
+    return SM_PUT_NOT_OPEN;
   }
-  if (player_has(iob) && !in_prep) {
-    alt_sysmsg(is_within(iob,LOC_PLAYER,0) ? SM_PUT_ON_CARRIED : SM_PUT_ON_WORN,
-	   "$You$ can't put $the_n$$noun$ $prep$ something that $you$ "
-	   "$are$ carrying.",nounrec,objrec);
-    return 0;
+  if (player_has(iob) && !is_in_prep(prp)) {
+    *text="$You$ can't put $the_n$$noun$ $prep$ something that $you$ "
+      "$are$ carrying.";
+    return is_within(iob,LOC_PLAYER,0) ? SM_PUT_ON_CARRIED : SM_PUT_ON_WORN;
   }
-
-  if (in_prep) { /* PUT IN */
-    if (check_fit(dob,iob)!=FIT_OK) {
-	alt_sysmsg(SM_PUT_NO_ROOM,
-		   "$You$ can't fit $the_n$$noun$ into $the_o$$object$.",
-		   nounrec,objrec);
-	return 0;
-    }
-    taking_off_first(dob,"(Taking $n_indir$ off first)",nounrec,objrec);
-    it_move(dob,iob);
+  if (is_in_prep(prp) && check_fit(dob,iob)!=FIT_OK) {
+    *text="$You$ can't fit $the_n$$noun$ into $the_o$$object$.";
+    return SM_PUT_NO_ROOM;
   }
-  else { /* PUT <prep> with a preposition other than IN */
-    int parent;
-
-    parent=it_loc(iob);
-    if (!troom(parent)) {
-      parse_rec parent_rec;
-      make_parserec(parent,&parent_rec);
-      if (!v_put(nounrec,ext_code[win],&parent_rec,1)) return 0;
-    }
-    else { 
-      taking_off_first(dob,"(Taking $n_indir$ off first)",nounrec,objrec);
-      drop_obj(dob);
-    }
-    dob-=first_noun;
-    assert(noun[dob].pos_prep==0);  /* v_put should have ensured this */
-    noun[dob].pos_prep=prp;
-    noun[dob].pos_name=it_name(iob);
-    if (iob>0) noun[dob].nearby_noun=iob;
-  }
-  if (!child_proc)
-    alt_sysmsg(SM_PUT_DONE,"$You$ place $the_n$$noun$ $prep$ $the_o$$object$.",
-	       nounrec,objrec);
-  return 1;
+  return 0;
 }
 
+typedef enum {
+  PUT_REFUSED,  /* And said why */
+  PUT_DROPPED,  /* No place was named, so it was dropped instead, or
+		   v_drop() said why not */
+  PUT_DONE      /* And nothing said about it yet */
+} put_result;
+
+/* Put nounrec prp objrec. A preposition other than IN puts it into
+   whatever objrec is in, with a note of what it is next to. */
+static put_result put_object(parse_rec *nounrec,word prp,parse_rec *objrec)
+{
+  static const char taking_off[]="(Taking $n_indir$ off first)";
+  int dob,iob,parent,msgid;
+  const char *text=NULL;
+
+  dob=p_obj(nounrec);
+  iob=p_obj(objrec);
+
+  if (prp==0 || iob==0) {
+    v_drop(nounrec);
+    return PUT_DROPPED;
+  }
+  msgid=put_refusal(nounrec,prp,objrec,&text);
+  if (msgid!=0) {
+    alt_sysmsg(msgid,text,nounrec,objrec);
+    return PUT_REFUSED;
+  }
+
+  if (is_in_prep(prp)) {
+    taking_off_first(dob,taking_off,nounrec,objrec);
+    it_move(dob,iob);
+    return PUT_DONE;
+  }
+
+  parent=it_loc(iob);
+  if (!troom(parent)) {
+    parse_rec parent_rec;
+    make_parserec(parent,&parent_rec);
+    if (put_object(nounrec,ext_code[win],&parent_rec)==PUT_REFUSED)
+      return PUT_REFUSED;
+  }
+  else {
+    taking_off_first(dob,taking_off,nounrec,objrec);
+    drop_obj(dob);
+  }
+  dob-=first_noun;
+  assert(noun[dob].pos_prep==0);  /* moving it should have ensured this */
+  noun[dob].pos_prep=prp;
+  noun[dob].pos_name=it_name(iob);
+  if (iob>0) noun[dob].nearby_noun=iob;
+  return PUT_DONE;
+}
+
+static void v_put(parse_rec *nounrec,word prp,parse_rec *objrec)
+{
+  if (put_object(nounrec,prp,objrec)==PUT_DONE)
+    alt_sysmsg(SM_PUT_DONE,"$You$ place $the_n$$noun$ $prep$ $the_o$$object$.",
+	       nounrec,objrec);
+}
+
+
+/* A liquid thrown at a thing is gone */
+static void throw_liquid(int dob,int iob,parse_rec *nounrec,parse_rec *objrec)
+{
+  if (tnoun(iob) && noun[iob-first_noun].open)
+    alt_sysmsg(SM_THROW_LIQUID_INTO,
+	       "$You$ throw $the_n$$noun$ into $the_o$$object$, "
+	       "but $n_pro$ quickly evaporates.",
+	       nounrec,objrec);
+  else
+    alt_sysmsg(SM_THROW_LIQUID_ON,
+	       "$The_n$$noun$ splashes on $the_o$$object$ but "
+	       "quickly evaporates.",nounrec,objrec);
+  it_destroy(dob);
+}
+
+/* Anything else lands inside it, if it is open and there is room, or else
+   on the floor */
+static void throw_solid(int dob,int iob,parse_rec *nounrec,parse_rec *objrec)
+{
+  if (!tnoun(iob) || !noun[iob-first_noun].open) {
+    alt_sysmsg(SM_THROW_BOUNCES,
+	       "$The_n$$noun$ bounces off $the_o$$object$.",
+	       nounrec,objrec);
+    it_move(dob,first_room+loc);
+  } else if (check_fit(dob,iob)!=FIT_OK) {
+    alt_sysmsg(SM_THROW_NO_ROOM,
+	       "You $verb$ $the_n$$noun$ into $the_o$$object$, "
+	       "but there isn't enough room and $n_pro$ falls out.",
+	       nounrec,objrec);
+    it_move(dob,first_room+loc);
+  } else {
+    alt_sysmsg(SM_THROW_LANDS_INSIDE,
+	       "$The_n$$noun$ lands inside $the_o$$object$.",
+	       nounrec,objrec);
+    it_move(dob,iob);
+  }
+}
+
+static void throw_at(parse_rec *nounrec,parse_rec *objrec)
+{
+  int dob,iob;
+  dob=p_obj(nounrec);
+  iob=p_obj(objrec);
+
+  if (!noun[dob-first_noun].movable) {
+    alt_sysmsg(SM_THROW_CANT_MOVE,
+	       "$You$ can't move $the_n$$adjective$ $noun$.",
+	       nounrec,objrec);
+    return;
+  }
+  if (tcreat(iob)) {  /* If a creature, treat as an attack */
+    v_attack(0,objrec,nounrec);
+    return;
+  }
+  if (dob==iob) {
+    alt_sysmsg(SM_THROW_AT_ITSELF,
+	       "$You$ can't $verb$ $the_n$$noun$ $prep$ $n_indir$self.",
+	       nounrec,objrec);
+    return;
+  }
+  taking_off_first(dob,"(Taking it off first)",nounrec,objrec);
+  if (tnoun(dob) && noun[dob-first_noun].drinkable)
+    throw_liquid(dob,iob,nounrec,objrec);
+  else throw_solid(dob,iob,nounrec,objrec);
+}
 
 static void v_throw(parse_rec *nounrec,word prp,parse_rec *objrec)
 /* at, to, in, into, across, inside */
 {
-  int dob,iob;
-  dob=p_obj(nounrec);
-  iob=p_obj(objrec);
-
-  /* Need to check to see what the preposition is-- if it is AT
-     then we should send it to attack routine. */
   if (!player_has(nounrec->obj)) {
      alt_sysmsg(SM_DONT_HAVE,"$You$ don't have $the_n$$noun$.",nounrec,objrec);
      return;
   }
-  if (prp==0) {
-    v_drop(nounrec);
-    return;
-  }
-  if (prp!=ext_code[wat]) 
-    v_put(nounrec,prp,objrec,0);
-  else { /* prep is AT */
-    if (!noun[dob-first_noun].movable) {
-      alt_sysmsg(SM_THROW_CANT_MOVE,
-		 "$You$ can't move $the_n$$adjective$ $noun$.",
-	      nounrec,objrec);
-      return;
-    }
-    if (tcreat(iob))  /* If a creature, treat as an attack */
-      v_attack(0,objrec,nounrec);
-    else {  /* THROW AT somethin inanimate */
-      if (dob==iob) {
-	alt_sysmsg(SM_THROW_AT_ITSELF,
-		   "$You$ can't $verb$ $the_n$$noun$ $prep$ $n_indir$self.",
-	       nounrec,objrec);
-	return;
-      }
-      taking_off_first(dob,"(Taking it off first)",nounrec,objrec);
-
-      if (tnoun(dob) && noun[dob-first_noun].drinkable) {
-	/* A liquid */
-	if (tnoun(iob) && noun[iob-first_noun].open)
-	  alt_sysmsg(SM_THROW_LIQUID_INTO,
-		     "$You$ throw $the_n$$noun$ into $the_o$$object$, "
-		     "but $n_pro$ quickly evaporates.",
-		     nounrec,objrec);
-	else 
-	  alt_sysmsg(SM_THROW_LIQUID_ON,
-		     "$The_n$$noun$ splashes on $the_o$$object$ but "
-		     "quickly evaporates.",nounrec,objrec);
-	it_destroy(dob);
-      } else { /* _Not_ a liquid: */
-	if (tnoun(iob) && noun[iob-first_noun].open) 
-	  if (check_fit(dob,iob)==FIT_OK) {
-	    alt_sysmsg(SM_THROW_LANDS_INSIDE,
-		       "$The_n$$noun$ lands inside $the_o$$object$.",
-		       nounrec,objrec);
-	    it_move(dob,iob);
-	    return;
-	  } else {
-	    alt_sysmsg(SM_THROW_NO_ROOM,
-		       "You $verb$ $the_n$$noun$ into $the_o$$object$, "
-		       "but there isn't enough room and $n_pro$ falls out.",
-		       nounrec,objrec);
-	  } else
-	    alt_sysmsg(SM_THROW_BOUNCES,
-		       "$The_n$$noun$ bounces off $the_o$$object$.",
-		       nounrec,objrec);
-      /* At this point, either the object is closed or doesn't have enough 
-	 room */
-      it_move(dob,first_room+loc);
-      }
-    }
-  }
+  if (prp==0) v_drop(nounrec);
+  else if (prp==ext_code[wat]) throw_at(nounrec,objrec);
+  else v_put(nounrec,prp,objrec);
 }
 
 
@@ -1150,7 +1229,7 @@ static rbool checkgram(int v,int dob,word prp, int iob, redir_kind redirected)
   lax=PURE_GRAMMAR || redirected==REDIR_NARROWED;
 
  /* First of all, no constraints on dummy_verb grammer */
-  if (v>=BASE_VERB && v<TOTAL_VERB) return 1;
+  if (v>=BASE_VERB && v<verb_count()) return 1;
      
   if (!(verbflag[v]&VERB_TAKEOBJ) 
       && (dob!=0 || iob!=0 || prp>0)) 
@@ -1479,7 +1558,7 @@ static rbool run_builtin_verb(rbool objswap, redir_kind redirected)
   else switch(vb) {
 	
 	case VERB_THROW: v_throw(dobj_rec,prep,iobj_rec);break;
-	case VERB_PUT: v_put(dobj_rec,prep,iobj_rec,0);break;
+	case VERB_PUT: v_put(dobj_rec,prep,iobj_rec);break;
 
      /* _with_ verbs */
 	case VERB_OPEN: v_open(dobj_rec,iobj_rec);break;

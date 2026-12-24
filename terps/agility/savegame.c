@@ -10,6 +10,8 @@
 #include <stddef.h>
 
 #include "agility.h"
+#include "filename.h"
+#include "recfile.h"
 #include "interp.h"
 #include "exec.h"
 
@@ -36,8 +38,10 @@ static long state_size;
 #define r(ft,str,f) {ft,DT_DEFAULT,NULL,offsetof(str,f)}
 #define dptype   {FT_DESCPTR,DT_DESCPTR,NULL,0}
 
+static long base_score; /* tscore without objscore, which can be recomputed */
+
 static file_info fi_savehead[]={
-  g(FT_INT16,loc), g(FT_INT32,tscore), g(FT_INT16,turncnt),
+  g(FT_INT16,loc), g(FT_INT32,base_score), g(FT_INT16,turncnt),
   g(FT_BYTE,statusmode),
   g(FT_BOOL,first_visit_flag), g(FT_BOOL,newlife_flag),
   g(FT_BOOL,room_firstdesc), g(FT_BOOL,verboseflag),
@@ -99,6 +103,9 @@ static file_info fi_saveustr[]={
   {FT_TLINE,DT_DEFAULT,NULL,0},
   endrec
 };
+#undef g
+#undef r
+#undef dptype
 
 
 
@@ -108,14 +115,17 @@ static long state_length(const uchar *gs)
   return gs[0]+(((long)gs[1])<<8)+(((long)gs[2])<<16)+(((long)gs[3])<<24);
 }
 
-/* What walk_state() does with each section */
-enum { STATE_SIZE, STATE_WRITE, STATE_READ };
+/* What walk_state() does with each section.  STATE_READ_OTHER reads the
+   state of another part of a multi-part game: all but the pointers to the
+   descriptions, which would point into the other part's file. */
+enum { STATE_SIZE, STATE_WRITE, STATE_READ, STATE_READ_OTHER };
+#define is_reading(mode) ((mode)==STATE_READ || (mode)==STATE_READ_OTHER)
 
 /* One section of n values of ft at bp; returns its length */
 static long state_block(int mode, void *data, int ft, long n, long bp)
 {
   if (mode==STATE_WRITE) return write_recblock(data,ft,n,bp);
-  if (mode==STATE_READ) read_recblock(data,ft,n,bp,0);
+  if (is_reading(mode)) read_recblock(data,ft,n,bp,0);
   return ft_leng[ft]*n;
 }
 
@@ -124,7 +134,7 @@ static long state_array(int mode, void *data, long eltsize, long n,
 			file_info *fi, long bp)
 {
   if (mode==STATE_WRITE) return write_recarray(data,eltsize,n,fi,bp);
-  if (mode==STATE_READ) read_recarray(data,eltsize,n,fi,0,bp,0);
+  if (is_reading(mode)) read_recarray(data,eltsize,n,fi,0,bp,0);
   return compute_recsize(fi)*n;
 }
 
@@ -134,17 +144,24 @@ static long state_array(int mode, void *data, long eltsize, long n,
 static long walk_state(int mode)
 {
   long bp=6;
+  descr_ptr *unwanted=NULL;  /* Where STATE_READ_OTHER puts the pointers */
 
-  fi_saveroom[0].ptr=room_ptr;
-  fi_savenoun[0].ptr=noun_ptr;
-  fi_savecreat[0].ptr=creat_ptr;
+  if (mode==STATE_READ_OTHER) {
+    long n=rangefix(room_count());
+    if (n<rangefix(noun_count())) n=rangefix(noun_count());
+    if (n<rangefix(creat_count())) n=rangefix(creat_count());
+    unwanted=rmalloc((n+1)*sizeof(descr_ptr));
+  }
+  fi_saveroom[0].ptr=(unwanted!=NULL) ? unwanted : room_ptr;
+  fi_savenoun[0].ptr=(unwanted!=NULL) ? unwanted : noun_ptr;
+  fi_savecreat[0].ptr=(unwanted!=NULL) ? unwanted : creat_ptr;
 
   if (mode==STATE_WRITE) write_globalrec(fi_savehead,bp);
-  else if (mode==STATE_READ) read_globalrec(fi_savehead,0,bp,0);
+  else if (is_reading(mode)) read_globalrec(fi_savehead,0,bp,0);
   bp+=compute_recsize(fi_savehead);
-  bp+=state_block(mode,flag,FT_BYTE,FLAG_NUM+1,bp);
-  bp+=state_block(mode,agt_counter,FT_INT16,CNT_NUM+1,bp);
-  bp+=state_block(mode,agt_var,FT_INT32,VAR_NUM+1,bp);
+  bp+=state_block(mode,flag,FT_BYTE,maxflag+1,bp);
+  bp+=state_block(mode,agt_counter,FT_INT16,maxcounter+1,bp);
+  bp+=state_block(mode,agt_var,FT_INT32,maxvar+1,bp);
   bp+=state_array(mode,room,sizeof(room_rec),rangefix(room_count()),
 		  fi_saveroom,bp);
   bp+=state_array(mode,noun,sizeof(noun_rec),rangefix(noun_count()),
@@ -152,12 +169,13 @@ static long walk_state(int mode)
   bp+=state_array(mode,creature,sizeof(creat_rec),
 		  rangefix(creat_count()),fi_savecreat,bp);
   if (userstr!=NULL)
-    bp+=state_array(mode,userstr,sizeof(tline),MAX_USTR,fi_saveustr,bp);
+    bp+=state_array(mode,userstr,sizeof(tline),num_userstr,fi_saveustr,bp);
   /* The size has always counted these two, present or not */
   if (objflag!=NULL || mode==STATE_SIZE)
     bp+=state_block(mode,objflag,FT_BYTE,objextsize(OBJATTR_FLAG),bp);
   if (objprop!=NULL || mode==STATE_SIZE)
     bp+=state_block(mode,objprop,FT_INT32,objextsize(OBJATTR_PROP),bp);
+  rfree(unwanted);
   return bp;
 }
 
@@ -181,8 +199,8 @@ uchar *getstate(uchar *gs)
   gs[4]=game_sig&0xFF;
   gs[5]=(game_sig>>8)&0xFF;
 
-  tscore-=objscore;  /* Only include "permanent" part of score;
-			objscore we can recompute on RESTORE */
+  base_score=tscore-objscore;  /* Only include "permanent" part of score;
+				  objscore we can recompute on RESTORE */
   
   set_internal_buffer(gs);
   bp=walk_state(STATE_WRITE);
@@ -193,13 +211,14 @@ uchar *getstate(uchar *gs)
   gs[3]=(bp>>24) & 0x7F;  /* Don't trust top bit */
   if (new_block)
     gs=rrealloc(gs,bp); 
-  tscore+=objscore;
   return gs;
 }
 
 
 
-void putstate(uchar *gs) /* Restores games state. */
+/* Restores the game state.  Returns 0, with the reason printed and
+   nothing changed, if gs is for another game. */
+rbool putstate(uchar *gs)
 {
   long i;
   rbool other_game=0;  /* From another part of a multi-part game */
@@ -207,8 +226,11 @@ void putstate(uchar *gs) /* Restores games state. */
   if (state_length(gs)!=state_size) {
     writeln("Size difference in save files!");
     agt_delay(3);
-    return;
+    return 0;
   }
+  /* klaus.c carries a player from one part of Klaustrophobia to the next
+     as its own files do.  This is the general way, for a save file made
+     here in another part, and needs the two to be of the same size. */
   if (gs[4]+(((long)gs[5])<<8)!=game_sig) {
     writestr("This appears to be a save file for a different game. Is this"
 	     " from an earlier chapter in a multi-part game such as"
@@ -221,28 +243,22 @@ void putstate(uchar *gs) /* Restores games state. */
       if (!(yesno("?"))) {
 	writeln("Command cancelled!");
 	agt_delay(3);
-	return;
+	return 0;
       }
     }
   }
 
 
-  /* Don't overwrite the descriptions with the other game's pointers */
-  skip_descr=other_game;
   set_internal_buffer(gs);
-  walk_state(STATE_READ);
-  skip_descr=0;
+  walk_state(other_game ? STATE_READ_OTHER : STATE_READ);
+  tscore=base_score;
   set_internal_buffer(NULL);
 
   if (other_game)   /* Need to "fix" position information. This is a hack. */
     /* Basically, this sets the position of each object to its default */
     /* The problem here is that the usual position info is invalid-- we've
        changed games, and hence dictionaries */
-    nounloop(i) {
-      if (noun[i].position!=NULL && noun[i].position[0]!=0)
-	noun[i].pos_prep=-1;
-      else noun[i].pos_prep=0;
-    }
+    nounloop(i) default_position(i);
   else   /* Rebuild position information */
     nounloop(i) 
       if (noun[i].pos_prep==-1)
@@ -256,6 +272,7 @@ void putstate(uchar *gs) /* Restores games state. */
       curr_lives<0 || curr_lives>max_lives) {
     fatal("Save file inconsistent.");
   }
+  return 1;
 }
 
 void init_state_sys(void)
@@ -273,6 +290,7 @@ void savegame(void)
 {
   genfile savefile;
   uchar *gs;
+  rbool written;
 
   if (hooks!=NULL && hooks->save()) return;
   gs=getstate(NULL);
@@ -286,10 +304,10 @@ void savegame(void)
     rfree(gs);
     return;
   }
-  if (!binwrite(savefile,gs,state_length(gs),1,0))
-    writeln("Error writing save file.");
+  written=binwrite(savefile,gs,state_length(gs),1,0);
   rfree(gs);
-  writeclose(savefile);
+  if (!writeclose(savefile) || !written)
+    writeln("Error writing save file.");
 }
 
 
@@ -300,6 +318,7 @@ rbool loadgame(void)
   long size;
   uchar *gs;
   char *errstr;
+  rbool ok;
 
   if (hooks!=NULL && hooks->restore()) return 1;
   loadfile=get_user_file(AGT_RESTORE);
@@ -336,8 +355,9 @@ rbool loadgame(void)
       return 0;
     }
   }
-  putstate(gs);
+  ok=putstate(gs);
   rfree(gs);
+  if (!ok) return 0;
   set_statline();
   look_room();
   return 1;
@@ -350,11 +370,7 @@ void restart_game(void)
   agt_clrscr();	
   set_statline();
   do_look=do_autoverb=1;
-  if (intro_ptr.size>0) {
-    print_descr(intro_ptr,1);
-    wait_return();
-    agt_clrscr();
-  }
+  if (show_intro()) agt_clrscr();
   newroom();
 }
 

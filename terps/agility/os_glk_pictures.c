@@ -47,12 +47,12 @@
  */
 
 #include "os_glk_internal.h"
+#include "filename.h"
 
 #ifdef SPATTERLIGHT
 
 #include <stdint.h>
 #include <strings.h>
-#include <unistd.h>
 
 #define GAGT_PICT_USAGE 0x50696374  /* giblorb_ID_Pict, 'Pict' */
 #define GAGT_MAX_DIMENSION 4096
@@ -63,17 +63,32 @@
 #define GAGT_SCREEN_WIDTH 640
 #define GAGT_SCREEN_HEIGHT 480
 
+/* The DOS modes' screens, as width, height. */
+#define SCREEN_CGA_MEDIUM 320, 200      /* And VGA's 256 colours */
+#define SCREEN_CGA_HIGH 640, 200
+#define SCREEN_EGA 640, 350
+#define SCREEN_VGA 640, 480
+#define SCREEN_UNKNOWN 0, 0
+
+/* Glk 0.7.6's fixed point 1.0, for image rules. */
+#define GAGT_IMAGE_FULL 0x10000
+
 /* Extensions in order of preference, best picture first, with the screen
-   each was drawn for (0 x 0: unknown, square pixels). */
+   each was drawn for (unknown: square pixels). */
 static const struct {
   const char *ext;
   int width, height;
 } GAGT_PICTURE_TYPES[] = {
-  { ".P18", 640, 480 }, { ".P19", 320, 200 }, { ".P16", 640, 350 },
-  { ".P13", 320, 200 }, { ".P14", 640, 200 }, { ".P06", 640, 200 },
-  { ".P40", 0, 0 }, { ".P41", 0, 0 }, { ".P42", 0, 0 }, { ".P43", 0, 0 },
-  { ".PCX", 640, 350 },
-  { NULL, 0, 0 }
+  { ".P18", SCREEN_VGA },
+  { ".P19", SCREEN_CGA_MEDIUM },
+  { ".P16", SCREEN_EGA },
+  { ".P13", SCREEN_CGA_MEDIUM },
+  { ".P14", SCREEN_CGA_HIGH },
+  { ".P06", SCREEN_CGA_HIGH },
+  { ".P40", SCREEN_UNKNOWN }, { ".P41", SCREEN_UNKNOWN },
+  { ".P42", SCREEN_UNKNOWN }, { ".P43", SCREEN_UNKNOWN },
+  { ".PCX", SCREEN_EGA },
+  { NULL, SCREEN_UNKNOWN }
 };
 
 /* One entry per file looked for, found or not, so that nothing is decoded
@@ -174,12 +189,6 @@ enum {
 #define PCX_VGA_PALETTE_MARK 0x0C   /* Before the 768 bytes at the end */
 #define PCX_PALETTE_SIZE 768
 
-static int
-gagt_pcx_word (const unsigned char *data, int offset)
-{
-  return data[offset] | data[offset + 1] << 8;
-}
-
 /* Run-length decode one row of every plane, need bytes, into line; a short
    file leaves the rest zero.  Advances *p. */
 static void
@@ -249,10 +258,10 @@ gagt_pcx_decode (const unsigned char *data, long length,
       || data[PCX_ENCODING] != 1)
     return NULL;
   bpp = data[PCX_BITS_PER_PIXEL];
-  w = gagt_pcx_word (data, PCX_XMAX) - gagt_pcx_word (data, PCX_XMIN) + 1;
-  h = gagt_pcx_word (data, PCX_YMAX) - gagt_pcx_word (data, PCX_YMIN) + 1;
+  w = gagt_get_le16 (data + PCX_XMAX) - gagt_get_le16 (data + PCX_XMIN) + 1;
+  h = gagt_get_le16 (data + PCX_YMAX) - gagt_get_le16 (data + PCX_YMIN) + 1;
   planes = data[PCX_PLANES];
-  bpl = gagt_pcx_word (data, PCX_BYTES_PER_LINE);
+  bpl = gagt_get_le16 (data + PCX_BYTES_PER_LINE);
   if (w <= 0 || h <= 0 || w > GAGT_MAX_DIMENSION || h > GAGT_MAX_DIMENSION)
     return NULL;
   if (!((bpp == 8 && planes == 1) || (bpp == 1 && planes >= 1 && planes <= 4)))
@@ -316,58 +325,63 @@ gagt_picture_stretch (const unsigned char *pixels, int w, int h,
   return out;
 }
 
-/* Write an 8-bit palettised BMP: header, 256 colours, rows bottom up. */
-static long
-gagt_bmp_write (int fd, int w, int h,
-                const unsigned char *palette, const unsigned char *pixels)
+/* A BMP file: header, 256 colours of four bytes, rows bottom up. */
+enum {
+  BMP_FILE_SIZE = 2,          /* Long words, but for the three marked */
+  BMP_PIXELS_AT = 10,
+  BMP_INFO_SIZE = 14,         /* Of the header from here on */
+  BMP_WIDTH = 18, BMP_HEIGHT = 22,
+  BMP_PLANES = 26,            /* Word */
+  BMP_BITS_PER_PIXEL = 28,    /* Word */
+  BMP_IMAGE_SIZE = 34,
+  BMP_COLOURS = 46,
+  BMP_HEADER_SIZE = 54,
+  BMP_PALETTE_SIZE = 256 * 4  /* Blue, green, red, 0 */
+};
+
+/* The picture as an 8-bit palettised BMP, malloc'd; NULL if there is no
+   memory for it. */
+static unsigned char *
+gagt_bmp_make (int w, int h, const unsigned char *palette,
+               const unsigned char *pixels, long *length)
 {
-  FILE *file;
-  unsigned char header[54], quad[4];
+  unsigned char *bmp, *p;
   int rowbytes = (w + 3) & ~3, i, y;
   long imagesize = (long) rowbytes * h;
-  long filesize = 54 + 1024 + imagesize;
 
-  file = fdopen (fd, "wb");
-  if (!file)
+  *length = BMP_HEADER_SIZE + BMP_PALETTE_SIZE + imagesize;
+  bmp = calloc ((size_t) *length, 1);
+  if (!bmp)
+    return NULL;
+
+  bmp[0] = 'B';
+  bmp[1] = 'M';
+  gagt_put_le32 (bmp + BMP_FILE_SIZE, (glui32) *length);
+  gagt_put_le32 (bmp + BMP_PIXELS_AT, BMP_HEADER_SIZE + BMP_PALETTE_SIZE);
+  gagt_put_le32 (bmp + BMP_INFO_SIZE, BMP_HEADER_SIZE - BMP_INFO_SIZE);
+  gagt_put_le32 (bmp + BMP_WIDTH, (glui32) w);
+  gagt_put_le32 (bmp + BMP_HEIGHT, (glui32) h);
+  gagt_put_le16 (bmp + BMP_PLANES, 1);
+  gagt_put_le16 (bmp + BMP_BITS_PER_PIXEL, 8);
+  gagt_put_le32 (bmp + BMP_IMAGE_SIZE, (glui32) imagesize);
+  gagt_put_le32 (bmp + BMP_COLOURS, 256);
+
+  p = bmp + BMP_HEADER_SIZE;
+  for (i = 0; i < 256; i++, p += 4)
     {
-      close (fd);
-      return 0;
+      p[0] = palette[i * 3 + 2];
+      p[1] = palette[i * 3 + 1];
+      p[2] = palette[i * 3];
     }
+  for (y = h - 1; y >= 0; y--, p += rowbytes)
+    memcpy (p, pixels + (size_t) y * w, w);
+  return bmp;
+}
 
-  memset (header, 0, sizeof header);
-  header[0] = 'B';
-  header[1] = 'M';
-  gagt_put_le32 (header + 2, (glui32) filesize);
-  gagt_put_le32 (header + 10, 54 + 1024);   /* offset of the pixels */
-  gagt_put_le32 (header + 14, 40);          /* size of the info header */
-  gagt_put_le32 (header + 18, (glui32) w);
-  gagt_put_le32 (header + 22, (glui32) h);
-  gagt_put_le32 (header + 34, (glui32) imagesize);
-  header[26] = 1;     /* planes */
-  header[28] = 8;     /* bits per pixel */
-  header[47] = 1;     /* 256 colours */
-  fwrite (header, 1, sizeof header, file);
-
-  quad[3] = 0;
-  for (i = 0; i < 256; i++)
-    {
-      quad[0] = palette[i * 3 + 2];
-      quad[1] = palette[i * 3 + 1];
-      quad[2] = palette[i * 3];
-      fwrite (quad, 1, 4, file);
-    }
-
-  memset (quad, 0, sizeof quad);
-  for (y = h - 1; y >= 0; y--)
-    {
-      fwrite (pixels + (size_t) y * w, 1, w, file);
-      if (rowbytes > w)
-        fwrite (quad, 1, rowbytes - w, file);
-    }
-
-  if (fclose (file) != 0)
-    return 0;
-  return filesize;
+static int
+gagt_same_screen (int w, int h, int screen_w, int screen_h)
+{
+  return w == screen_w && h == screen_h;
 }
 
 /* A PCX file says what screen it was saved from; believe it over the
@@ -378,13 +392,14 @@ gagt_picture_screen_for (const unsigned char *data, long length,
 {
   int hs, vs;
 
-  if (*screen_w != 640 || *screen_h != 350
+  if (!gagt_same_screen (*screen_w, *screen_h, SCREEN_EGA)
       || length < PCX_SCREEN_HEIGHT + 2 || data[PCX_MAGIC_AT] != PCX_MAGIC)
     return;
-  hs = gagt_pcx_word (data, PCX_SCREEN_WIDTH);
-  vs = gagt_pcx_word (data, PCX_SCREEN_HEIGHT);
-  if ((hs == 320 && vs == 200) || (hs == 640 && vs == 200)
-      || (hs == 640 && vs == 480))
+  hs = gagt_get_le16 (data + PCX_SCREEN_WIDTH);
+  vs = gagt_get_le16 (data + PCX_SCREEN_HEIGHT);
+  if (gagt_same_screen (hs, vs, SCREEN_CGA_MEDIUM)
+      || gagt_same_screen (hs, vs, SCREEN_CGA_HIGH)
+      || gagt_same_screen (hs, vs, SCREEN_VGA))
     {
       *screen_w = hs;
       *screen_h = vs;
@@ -437,10 +452,10 @@ gagt_picture_geometry (int w, int h, int screen_w, int screen_h)
 static int
 gagt_picture_load (gagt_picture_t *picture)
 {
-  char *path, bmppath[1024];
-  unsigned char *data, *pixels, *stretched, palette[PCX_PALETTE_SIZE];
+  char *path;
+  unsigned char *data, *pixels, *stretched, *bmp, palette[PCX_PALETTE_SIZE];
   long length, bmplength;
-  int screen_w = 0, screen_h = 0, w, h, fd;
+  int screen_w = 0, screen_h = 0, w, h;
   gagt_geometry_t g;
 
   path = gagt_picture_find (picture->name, &screen_w, &screen_h);
@@ -458,7 +473,7 @@ gagt_picture_load (gagt_picture_t *picture)
     return FALSE;
 
   /* A 640x200 picture no wider than 320 is a 320x200 one (TIGER.P14) */
-  if (screen_w == 640 && screen_h == 200 && w <= 320)
+  if (gagt_same_screen (screen_w, screen_h, SCREEN_CGA_HIGH) && w <= 320)
     screen_w = 320;
 
   g = gagt_picture_geometry (w, h, screen_w, screen_h);
@@ -467,24 +482,13 @@ gagt_picture_load (gagt_picture_t *picture)
   if (!stretched)
     return FALSE;
 
-  /* Into glkimp's session folder; the app reads the file whenever it needs
-     the picture again. */
-  fd = gagt_temp_resource_open ("agtpict", ".bmp", bmppath, sizeof bmppath);
-  if (fd == -1)
-    {
-      free (stretched);
-      return FALSE;
-    }
-  bmplength = gagt_bmp_write (fd, w * g.scale_x, g.out_h, palette, stretched);
+  bmp = gagt_bmp_make (w * g.scale_x, g.out_h, palette, stretched, &bmplength);
   free (stretched);
-  if (bmplength == 0)
-    {
-      unlink (bmppath);
-      return FALSE;
-    }
-
-  picture->resno = gli_add_resource_from_path (GAGT_PICT_USAGE, bmppath,
-                                               0, (glui32) bmplength);
+  if (!bmp)
+    return FALSE;
+  picture->resno = gagt_temp_resource (GAGT_PICT_USAGE, "agtpict", ".bmp",
+                                       bmp, bmplength);
+  free (bmp);
   picture->width = (int) (w * g.points + 0.5);
   picture->height = (int) (h * g.aspect * g.points + 0.5);
   return picture->resno != 0;
@@ -643,7 +647,7 @@ gagt_picture_show_fullscreen (gagt_picture_t *picture)
            ? gagt_picture_window : gagt_main_window;
   glk_request_char_event (keywin);
   glk_request_mouse_event (gagt_picture_window);
-  gagt_event_wait_2 (evtype_CharInput, evtype_MouseInput, &event);
+  gagt_event_wait (evtype_CharInput, evtype_MouseInput, &event);
   if (event.type == evtype_MouseInput)
     glk_cancel_char_event (keywin);
   else
@@ -694,12 +698,12 @@ pictcmd (int cmd, int pict)
     return;
 
   /* Sized as on a 640x480 screen, the aspect ratio kept, but never wider
-     than the window (Glk 0.7.6; 0x10000 is 1.0). */
+     than the window. */
   glk_image_draw_scaled_ext (gagt_main_window, picture->resno,
                              imagealign_InlineUp, 0,
-                             picture->width, 0x10000,
+                             picture->width, GAGT_IMAGE_FULL,
                              imagerule_WidthFixed | imagerule_AspectRatio,
-                             0x10000);
+                             GAGT_IMAGE_FULL);
   glk_put_char_stream (glk_window_get_stream (gagt_main_window), '\n');
 }
 

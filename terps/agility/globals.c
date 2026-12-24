@@ -13,12 +13,11 @@
 
 #include "agility.h"
 
-uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
+uchar diag_mode, interp_arg, debug_da1, RAW_CMD_OUT;
 int ERR_LEVEL;
 rbool agx_file;
 rbool dutch_agt;
 rbool have_opt;
-rbool skip_descr;
 rbool no_auxsyn;
 rbool BATCH_MODE, make_test;
 rbool have_meta;
@@ -35,16 +34,15 @@ int font_status;
 #define X(name, value, undecided) rbool name=value;
 PURE_FLAGS(X)
 #undef X
-integer FLAG_NUM, CNT_NUM, VAR_NUM;
-integer MAX_USTR;
-integer MAX_SUB;
-integer DVERB;
-integer NUM_ERR;
-integer num_rflags, num_nflags, num_cflags;
-integer num_rprops, num_nprops, num_cprops;
+integer maxflag, maxcounter, maxvar;
+integer num_userstr;
+integer num_sub;
+integer num_dummy;
+integer num_errmsg;
+integer num_flags[OBJ_KINDS], num_props[OBJ_KINDS];
 integer oprop_cnt, oflag_cnt;
 integer maxroom, maxnoun, maxcreat;
-long MaxQuestion;
+long num_question;
 integer first_room, first_noun, first_creat, last_obj;
 long last_message, last_cmd;
 long numglobal;
@@ -57,10 +55,9 @@ integer start_room, treas_room, resurrect_room, max_lives;
 long max_score;
 integer start_time, delta_time;
 int ver,aver;
-title_anim_t title_anim;
 int title_tail;
-title_credit_t title_credit[MAX_TITLE_CREDITS];
-int title_credits;
+const title_step_t *title_steps;
+int title_step_count;
 long game_sig;
 int vm_size;
 int min_ver;
@@ -117,9 +114,7 @@ long *t_pictlist, *t_pixlist, *t_songlist, *t_fontlist;
 integer *room_inside, *noun_inside, *creat_inside;
 uchar fixchar[256];
 words *verblist;
-rbool *dbgflagptr;
-long *dbgvarptr;
-short *dbgcntptr;
+const game_state *disasm_game;
 uchar trans_ascii[256];
 jmp_buf *agt_fatal_jmp;
 
@@ -130,7 +125,7 @@ jmp_buf *agt_fatal_jmp;
 
 void init_flags(void)
 {
-  DIAG=def_DIAG; interp_arg=def_interp_arg;
+  diag_mode=def_DIAG; interp_arg=def_interp_arg;
   debug_da1=def_debug_da1; RAW_CMD_OUT=def_RAW_CMD_OUT;
   ERR_LEVEL=def_ERR_LEVEL;
   irun_mode=0;
@@ -138,12 +133,10 @@ void init_flags(void)
   bold_mode=0;
   dbg_nomsg=0; /* Print out MSG arguments to metacommands */
   debug_mode=0;
-  dbgflagptr=NULL;
-  dbgvarptr=NULL;
-  dbgcntptr=NULL;
+  disasm_game=NULL;
   no_auxsyn=0;
   BATCH_MODE=make_test=0;
-  font_status=0;
+  font_status=FONT_STATUS_UNKNOWN;
 }
 
 /* init_flags() for the tools that read a game without playing it (agt2agx,

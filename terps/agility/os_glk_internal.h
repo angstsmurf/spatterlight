@@ -66,22 +66,37 @@
 
 #include "glk.h"
 
+/*
+ * The host: all that the port needs from the library beyond Glk itself.
+ *
+ *   glkunix_fileref_get_filename()   both hosts
+ *   garglk_set_...()                 both, GARGLK; through the gagt_host_...
+ *                                    macros, which do nothing elsewhere,
+ *                                    but for the z-machine colours, which
+ *                                    are all in os_glk_style.c
+ *   gli_determinism, gli_sa_delays,  Spatterlight; Gargoyle has no testing
+ *   win_beep_freq()                  mode, no delays option (pauses are
+ *                                    always on) and no tone
+ *   gli_add_resource_from_path(),    Spatterlight only, for pictures and
+ *   tempdir, gettempdir()            songs (os_glk_resources.c)
+ */
 #ifdef SPATTERLIGHT
-/* Spatterlight's glk.h declares these; CheapGlk's, for the tests, does not. */
+/* Spatterlight's glk.h declares these five; CheapGlk's, for the tests, does
+   not. */
 extern char *glkunix_fileref_get_filename (frefid_t fref);
 extern void garglk_set_program_name (const char *name);
 extern void garglk_set_program_info (const char *info);
 extern void garglk_set_story_name (const char *name);
 extern void garglk_set_zcolors (glui32 fg, glui32 bg);
 
-extern glui32 gli_determinism;  /* testing mode: dice and clock repeat */
+extern int gli_determinism;     /* testing mode: dice and clock repeat */
 extern int gli_sa_delays;       /* the "delays" option: pauses are on */
 
 /* Synthesised square-wave tone (glkimp/connect.c); used by agt_tone(). */
 extern void win_beep_freq(int frequency, int millisecs);
 
-/* A picture file for the glk_image_* calls (glkimp/fileresource.c); used
-   by os_glk_pictures.c. */
+/* A picture or sound file for the glk_image_* and glk_schannel_* calls
+   (glkimp/fileresource.c). */
 extern glui32 gli_add_resource_from_path(glui32 usage, const char *path,
                                          glui32 offset, glui32 length);
 /* glkimp's per-session temp folder (glkimp/fileref.m), removed with
@@ -89,22 +104,12 @@ extern glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 extern char tempdir[];
 extern void gettempdir(void);
 #else
-/*
- * Gargoyle: glkstart.h declares glkunix_fileref_get_filename() and glk.h
- * the garglk_* calls.  There is no testing mode, no delays option (pauses
- * are always on) and no tone.
- */
 # include "glkstart.h"
 # define gli_determinism 0
 # define gli_sa_delays 1
 # define win_beep_freq(frequency, millisecs) ((void) (frequency), (void) (millisecs))
 #endif
 
-/*
- * What only a Gargoyle-style library offers (Spatterlight defines GARGLK
- * too): the window title's program and story names.  Elsewhere these do
- * nothing.  The z-machine colours are all in os_glk_style.c.
- */
 #ifdef GARGLK
 # define gagt_host_set_program(name, info) \
     (garglk_set_program_name (name), garglk_set_program_info (info))
@@ -285,13 +290,26 @@ extern strid_t gagt_transcript_stream, gagt_inputlog_stream;
 /* Input read log stream, for reading back an input log. */
 extern strid_t gagt_readlog_stream;
 
-/* Options that may be turned off or set by command line flags. */
-extern gagt_font_mode_t gagt_font_mode;
-extern gagt_delay_mode_t gagt_delay_mode;
-extern int gagt_replacement_enabled,
-           gagt_extended_status_enabled,
-           gagt_abbreviations_enabled,
-           gagt_commands_enabled;
+/*
+ * The port's settings: the command line options (os_glk.c) and the "glk"
+ * commands (os_glk_commands.c) set them.  All are ints, so that the
+ * commands' table can point at any of them.
+ */
+typedef struct {
+  int font_mode;            /* A gagt_font_mode_t */
+  int delay_mode;           /* A gagt_delay_mode_t */
+  int replacements;         /* Put the port's wording for special paragraphs */
+  int extended_status;      /* Two status lines, not one */
+  int abbreviations;        /* Expand one-letter commands */
+  int commands;             /* Accept "glk" commands */
+  int colours;              /* The game's own colours; set this one with
+                               gagt_colours_set() (os_glk_style.c) */
+} gagt_settings_t;
+extern gagt_settings_t gagt_settings;
+
+/* The test harness's hook: handed each command line first, it returns TRUE
+   for one the game should not see. */
+extern int (*gagt_input_filter) (const char *line);
 
 
 /*---------------------------------------------------------------------*/
@@ -324,6 +342,7 @@ void gagt_cp_to_uni (const unsigned char *from_string, glui32 *to_string);
 void gagt_iso_to_cp (const unsigned char *from_string, unsigned char *to_string);
 
 /* os_glk_status.c */
+void gagt_status_open (void);
 glui32 gagt_status_normal_height (void);
 void gagt_status_set_height (glui32 rows);
 void gagt_status_notify (void);
@@ -337,7 +356,6 @@ void gagt_unpack_attributes (unsigned char packed, gagt_attrset_t *attribute_set
 unsigned char gagt_pack_current_attributes (void);
 void gagt_init_user_styles (void);
 glui32 gagt_select_style (gagt_attrset_t *attribute_set);
-extern int gagt_colours_enabled;
 /* The 16 text colours of the PC; backgrounds are among the first eight. */
 enum {
   GAGT_PC_BLACK, GAGT_PC_BLUE, GAGT_PC_GREEN, GAGT_PC_CYAN,
@@ -377,7 +395,6 @@ gagt_paragraphref_t gagt_get_next_paragraph (const gagt_paragraphref_t paragraph
 gagt_lineref_t gagt_get_first_paragraph_line (const gagt_paragraphref_t paragraph);
 gagt_lineref_t gagt_get_next_paragraph_line (const gagt_lineref_t line);
 gagt_lineref_t gagt_get_prior_paragraph_line (const gagt_lineref_t line);
-int gagt_get_paragraph_line_count (const gagt_paragraphref_t paragraph);
 
 /* os_glk_hints.c */
 void gagt_examine_page (void);
@@ -394,8 +411,6 @@ int gagt_special_number (const gagt_specialref_t special);
 
 /* os_glk_display.c */
 void gagt_put_run (const glui32 *string, int start, int end);
-void gagt_display_register_help_request (void);
-void gagt_display_silence_help_hints (void);
 void gagt_styled_string (glui32 style, const char *message);
 void gagt_output_flush (void);
 void gagt_standout_string (const char *message);
@@ -424,19 +439,26 @@ void gagt_title_collapse (void);
 
 /* os_glk_commands.c */
 int gagt_command_escape (const char *string);
+void gagt_help_request (void);
+void gagt_help_silence (void);
+int gagt_help_take_request (void);
+int gagt_help_take_hint (void);
 
-/* os_glk_input.c */
-void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
+/* os_glk_files.c */
+frefid_t gagt_prompt_fileref (glui32 usage, glui32 fmode);
+
+/* os_glk_event.c */
+void gagt_event_wait (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
 int gagt_event_in_glk_select (void);
-extern int (*gagt_input_filter) (const char *line);
 
 #ifdef SPATTERLIGHT
 /* os_glk_resources.c */
 char *gagt_find_game_file (const char *name, int (*rank) (const char *rest),
                            int *best);
 unsigned char *gagt_read_game_file (const char *path, long max, long *length);
-int gagt_temp_resource_open (const char *prefix, const char *suffix,
-                             char *path, size_t size);
+glui32 gagt_temp_resource (glui32 usage, const char *prefix, const char *suffix,
+                           const unsigned char *bytes, long length);
+int gagt_get_le16 (const unsigned char *p);
 void gagt_put_le32 (unsigned char *p, glui32 value);
 void gagt_put_le16 (unsigned char *p, glui32 value);
 #endif
@@ -447,5 +469,6 @@ void gagt_pictures_reset (void);
 
 /* os_glk_music.c */
 void gagt_music_notify (const event_t *event);
+void gagt_music_reset (void);
 
 #endif /* OS_GLK_INTERNAL_H */

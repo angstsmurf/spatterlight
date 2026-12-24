@@ -40,7 +40,7 @@ void set_statline(void)
   recompute_score();
   set_compass_rose();
 
-  rstrncpy(l_stat,room[loc].name,81);
+  rstrncpy(l_stat,room[loc].name,sizeof(l_stat));
 
   time_out(timestr,sizeof(timestr));
 
@@ -100,7 +100,7 @@ static void ctx_restore(const cmd_ctx *c)
 }
 
 
-void alt_sysmsg(int msgid,char *s,
+void alt_sysmsg(int msgid,const char *s,
 		parse_rec *new_dobjrec,parse_rec *new_iobjrec)
 {
   cmd_ctx saved=ctx_get();
@@ -112,7 +112,7 @@ void alt_sysmsg(int msgid,char *s,
 }
 
 
-void sysmsgd(int msgid,char *s,parse_rec *new_dobjrec)
+void sysmsgd(int msgid,const char *s,parse_rec *new_dobjrec)
 /* Front end for sysmsg w/alternative direct object */
 {
   alt_sysmsg(msgid,s,new_dobjrec,NULL);
@@ -258,7 +258,7 @@ long read_number(void)
 
 
 
-void runptr(int i, descr_ptr dptr[], char *msg, int msgid, 
+void runptr(int i, descr_ptr dptr[], const char *msg, int msgid,
 	    parse_rec *nounrec, parse_rec *objrec)
 /* Prints out description unless it doesn't exist, in which
    case it prints out either system message #msgid or the message
@@ -326,16 +326,19 @@ void print_score(void)
 }
 
 
+/* The time for hr and min, which may be out of range either way */
+static int wrap_time(int hr, int min)
+{
+  while(min<0) {min+=60;hr--;}
+  hr+=min/60; min%=60;
+  while(hr<0) hr+=24;
+  return time_make(hr%24,min);
+}
+
+
 int normalize_time(int tnum) /* Convert hhmm so mm<60 */
 {
- int min,hr;
-
-  min=time_minutes(tnum);
-  hr=time_hours(tnum);
-  hr+=min/60; min=min%60;
-  while(hr<0) hr+=24;
-  hr=hr%24;
-  return time_make(hr,min);
+  return wrap_time(time_hours(tnum),time_minutes(tnum));
 }
 
 
@@ -349,11 +352,7 @@ void add_time(int dt)
   else {  /* Normal version */
     min+=time_minutes(dt);
     hr+=time_hours(dt);}
-  while(min<0) {min=min+60;hr--;}
-  hr+=min/60; min=min%60;
-  while(hr<0) hr+=24;
-  hr=hr%24;
-  curr_time=time_make(hr,min);
+  curr_time=wrap_time(hr,min);
 }
 
 
@@ -498,7 +497,7 @@ static void list_viewable(void)
     listpict(i,&listed);
 	   
   for(i=0;i<maxpix;i++)
-    if (room[loc].PIX_bits & (1L<<i))
+    if (room_pix_on(i+1))
       listpictname(dict[pix_name[i]],&listed);
   if (listed) writeln(""); /* Trailing newline */
 }
@@ -573,7 +572,7 @@ void animate_turn(void)
 {
   int i;
 
-  for(i=0;i<=CNT_NUM;i++)
+  for(i=0;i<=maxcounter;i++)
     if (agt_counter[i]>=0) ++agt_counter[i];
   creatloop(i)
     if (hostile_here(i) && creature[i].timethresh>0) 
@@ -700,7 +699,8 @@ static void runverbs(parse_rec *actor0,int vnum,
       if (quitflag || winflag || deadflag || endflag) 
 	break;
     }
-  assert(end_of_turn);
+  /* The game can end before the last noun is reached */
+  assert(end_of_turn || quitflag || winflag || deadflag || endflag);
   if (!PURE_AND) exec_increment_turn();
   end_turn();
   free_all_parserec();
@@ -730,7 +730,6 @@ void exec(parse_rec *who, int vnum,
 {
 
   cmd_saveable=0;
-  reset_pronoun_mode();
 
   if (vnum==verb_code(ext_code[wagain]) && lnoun[0].info==D_END
       && iob->info==D_END && 

@@ -11,34 +11,34 @@
 #include <assert.h>
 #include <ctype.h>
 #include "agility.h"
+#include "filename.h"
+#include "recfile.h"
 #include "language.h"
 
 #define MAX_BADTOK 10  /* How many bad tokens to report before giving
 			  up */
 
 
-static void check_cmd_version(void);
-static void build_cmd_table(void);
-static void fixcmd(integer*,int);
-
-/* This parses the block of integers of a command to standardize
-   the command numbers */
-static short *cmd_table;  /* Holds the command translation table used
-			     by fixcmd */
-static int topcmd;    /* The highest legal opcode in the current AGT version. */
-
-
-
 static genfile fd_desc;  /* File pointer for description file. */
 static long desc_size;  /* Size of description file. */
-
-static int top_quest; /* Highest question actually referenced */
-     /* This is computed by fixcmd */
-
-static int SL_NAME,SL_TEXT,SL_ROOM,SL_WORD;
-static integer MAX_CMD_SIZE;
-
 static rbool encrypt_desc=1; /* Are descriptions encrypted? */
+
+/* The string fields of the DA2-DA5 records, with their length byte */
+#define SL_TEXT ((int)sizeof(tline))
+#define SL_ROOM 31
+#define SL_NAME (aver>=AGT15 ? 16 : 23)
+#define SL_WORD SL_NAME
+
+/* The changes to aver, in the order they are made.  Each reader gets as far
+   as it needs to with the last guess, and only its own file can tell:
+     read_da1            the layout of DA1, starting again for every guess
+     aver_from_nouns     the size of the noun records
+     aver_from_code      the size of the code file
+     aver_from_endcmd    the numbering of the opcodes
+     aver_from_descr     whether the descriptions are plain text (this one
+                         waits for open_descr, which the caller calls)
+   The limits of set_version_limits() are those of DA1's version; none of
+   the later ones is meant to change them. */
 
 /* AGT files come in three layouts, set by readagt from the description
    file (see detect_layout).  agx files are always LAYOUT_DOS. */
@@ -56,6 +56,8 @@ static const struct {
 };
 
 static enum agt_layout layout=LAYOUT_DOS;
+
+#define MAX_DESC_REC 82  /* The longest desc_rec */
 
 
 /* ------------------------------------------------------------- */
@@ -308,10 +310,10 @@ static integer sget16(const uchar *p)  /* signed */
    itself, or for Amiga AGT its C string copied behind a length byte */
 static uchar *pfld(uchar *p, int leng)
 {
-  static uchar pb[82];
+  static uchar pb[sizeof(tline)+1];
   int n;
   if (!am_agt) return p;
-  for(n=0;n<leng-1 && n<81 && p[n]!=0;n++) pb[n+1]=p[n];
+  for(n=0;n<leng-1 && n<(int)sizeof(tline) && p[n]!=0;n++) pb[n+1]=p[n];
   pb[0]=n;
   return pb;
 }
@@ -321,34 +323,34 @@ static uchar getb(const uchar *p)
   return st_agt ? p[1] : p[0];
 }
 
-/* Turn nrec Amiga description lines (80 bytes, see am_agt) into DOS
-   Pascal lines at the 81-byte stride, in place: buff must have room
-   for nrec*81 bytes.  Works backwards since the lines grow. */
+/* Turn nrec Amiga description lines (see am_agt) into Pascal lines at the
+   stride of a tline, in place: buff must have room for nrec of them.
+   Works backwards since the lines grow. */
 static void am_repack(uchar *buff, long nrec)
 {
   long i;
   int j,n,hi;
   uchar *d;
   for(i=nrec-1;i>=0;i--) {
-    d=buff+i*81;
-    memmove(d+1,buff+i*80,80);
+    d=buff+i*sizeof(tline);
+    memmove(d+1,buff+i*DESC_REC,DESC_REC);
     /* Complemented lines are padded with ~' ', plain ones with spaces,
        so most of a complemented line has the high bit set.  (Its first
        byte alone is no guide: a line may start with a complemented £.) */
-    for(hi=0,j=1;j<=79;j++) hi+=(d[j]>=0x80);
-    if (2*hi>79)
-      for(j=1;j<=79;j++) d[j]=~d[j];
-    for(n=0;n<79 && d[n+1]!=0;n++);
+    for(hi=0,j=1;j<DESC_REC;j++) hi+=(d[j]>=0x80);
+    if (2*hi>DESC_REC-1)
+      for(j=1;j<DESC_REC;j++) d[j]=~d[j];
+    for(n=0;n<DESC_REC-1 && d[n+1]!=0;n++);
     d[0]=n;
   }
 }
 
-/* Repack ST description lines (82 bytes) into the DOS stride (81) */
+/* Repack ST description lines into the stride of a tline */
 static void st_repack(uchar *buff, long nrec)
 {
   long i;
   for(i=1;i<nrec;i++)
-    memmove(buff+i*81,buff+i*82,81);
+    memmove(buff+i*sizeof(tline),buff+i*DESC_REC,sizeof(tline));
 }
 
 
@@ -422,7 +424,7 @@ static slist add_words(const char *s, int len)
 /* A synonym list from a Pascal string (a record field) */
 static slist add_slist(uchar *buff)
 {
-  if (buff[0]>80) fatal("Invalid game file format");
+  if (buff[0]>=sizeof(tline)) fatal("Invalid game file format");
   return add_words((char*)buff+1,buff[0]);
 }
 
@@ -440,8 +442,8 @@ static void count_descr_words(int *wp, int *we)
 {
   static const char *const words[]={"the","you","and","of","to","is","a",
 				     "in","are","it",NULL};
-  uchar b[82];
-  char dec[2][82];
+  uchar b[MAX_DESC_REC];
+  char dec[2][sizeof(tline)];
   char *errstr=NULL;
   int line,k,j,n,w;
 
@@ -450,7 +452,7 @@ static void count_descr_words(int *wp, int *we)
   for(line=0;line<400;line++) {
     if (!binread(fd_desc,b,DESC_REC,1,&errstr)) {rfree(errstr);break;}
     n=b[0];
-    if (n>80) continue;
+    if (n>=(int)sizeof(tline)) continue;
     for(j=0;j<n;j++) {
       dec[0][j]=tolower(b[j+1]);
       dec[1][j]=(b[j+1]==' ') ? ' ' : tolower((b[j+1]-(j+1))&0xFF);
@@ -478,7 +480,7 @@ static void convert_agt_descr(uchar *s)
   int j,n;
 
   n=s[0];
-  if (n>80) {
+  if (n>=(int)sizeof(tline)) {
     s[0]=0;
     return;
   }
@@ -497,14 +499,14 @@ static void convert_agt_descr(uchar *s)
 
 
 /* Guess from a sample of description lines whether they are plain text.
-   *alpha and *cnt are what the DIAG line prints: the answer, then the
+   *alpha and *cnt are what the diag_mode line prints: the answer, then the
    non-blank count, or 0 when the word test settled it. */
 static rbool descr_looks_plain(int *alpha_out, int *cnt_out)
 {
   char *errstr;
   int i;
   int alpha=0, cnt=0;
-  char buff[82];  /* signed, as the tline it replaces: the test below
+  char buff[MAX_DESC_REC];  /* signed, as the tline it replaces: the test below
 		     skips lines with high-bit bytes */
   int wp, we;
 
@@ -543,7 +545,13 @@ static rbool descr_looks_plain(int *alpha_out, int *cnt_out)
   return 3*cnt<4*alpha;
 }
 
-/* Set encrypt_desc. A plain-text AGT135 game is taken to be AGT12. */
+/* A plain-text AGT135 game is taken to be AGT12 */
+static int aver_from_descr(int v)
+{
+  return (v==AGT135 && !am_agt && !encrypt_desc) ? AGT12 : v;
+}
+
+/* Set encrypt_desc */
 static void detect_descr_encryption(void)
 {
   int alpha=0,cnt=0;
@@ -552,12 +560,8 @@ static void detect_descr_encryption(void)
     encrypt_desc=0;  /* Complemented, not encrypted; am_repack undoes it */
   else if (aver>AGT135 || aver==AGTCOS)
     encrypt_desc=1;
-  else if (descr_looks_plain(&alpha,&cnt)) {
-    encrypt_desc=0;
-    if (aver==AGT135) aver=AGT12;
-  }
-  else encrypt_desc=1;
-  if (DIAG) {
+  else encrypt_desc=!descr_looks_plain(&alpha,&cnt);
+  if (diag_mode) {
     if (encrypt_desc) rprintf(" [encrypted]\n"); 
     else rprintf("  [plaintext: %d/%d]\n",alpha,cnt);}
 }
@@ -569,13 +573,14 @@ void open_descr(fc_type fc)
   fd_desc=readopen(fc,fDSS,&errstr);
   if (errstr!=NULL)  fatal(errstr);
   desc_size=binsize(fd_desc);
-  if (DIAG) {
+  if (diag_mode) {
     char *s;
     s=formal_name(fc,fDSS);
     rprintf("Opened file %s (size:%ld)\n",s,desc_size);
     rfree(s);
   }
   detect_descr_encryption();
+  aver=aver_from_descr(aver);
 }
 
 
@@ -596,7 +601,7 @@ descr_line *agt_read_descr(long start,long len)
   if (len==-1 || start==-1) return NULL;
   lines=rmalloc(sizeof(descr_line)*(len+1));
 
-  d=rmalloc(82*len);  /* Room for the widest (ST) line, and for
+  d=rmalloc(MAX_DESC_REC*len);  /* Room for the widest (ST) line, and for
 			  Amiga lines once am_repack has grown them */
   binseek(fd_desc,start*DESC_REC);
   binread(fd_desc,d,DESC_REC,len,&errstr);
@@ -731,6 +736,15 @@ static void sign_records(const rec_block *b, long recnum)
 }
 
 
+/* Free the records read through c, the last one of which it is at */
+static void finish_records(rec_block *b, const rec_cursor *c)
+{
+  if (diag_mode)
+    rprintf("   Internal:%ld\n",c->bp);  /* What we read of each record */
+  free_records(b);
+}
+
+
 static void read_da2(fc_type fc)
 {
   int i, j, numroom;
@@ -803,9 +817,7 @@ static void read_da2(fc_type fc)
       r->oclass=0;
       r->seen=0;
     }
-  if (DIAG)
-    rprintf("   Internal:%ld\n",c.bp);
-  free_records(&recs);
+  finish_records(&recs,&c);
 }
 
 
@@ -813,6 +825,12 @@ static void read_da2(fc_type fc)
 /*-------------------------------------------------------------------------*/
 /* Read DA3: The Noun File.                                                */
 /*-------------------------------------------------------------------------*/
+
+/* AGT 1.5/F has longer noun records than 1.5 */
+static int aver_from_nouns(int v, long recsize)
+{
+  return (v==AGT15 && recsize>263) ? AGT15F : v;
+}
 
 static void read_da3(fc_type fc)
 {
@@ -828,7 +846,7 @@ static void read_da3(fc_type fc)
   
   load_records(&recs,fc,fDA3,FRS_NOUN,"noun",numnoun);
   sign_records(&recs,numnoun);
-  if (aver==AGT15 && recs.recsize>263) aver=AGT15F;
+  aver=aver_from_nouns(aver,recs.recsize);
 
   c.bp=0;
   for(i=0;i<numnoun;i++)
@@ -883,9 +901,7 @@ static void read_da3(fc_type fc)
       n->pict=(ver==3) ? cur_i16(&c) : 0;
       clear_agx_only(*n);  /* AGT games don't support classes */
     }
-  if (DIAG)
-    rprintf("   Internal:%ld\n",c.bp);
-  free_records(&recs);
+  finish_records(&recs,&c);
 }
 
 
@@ -936,9 +952,7 @@ static void read_da4(fc_type fc)
       cr->pict=(ver==3) ? cur_i16(&c) : 0;
       clear_agx_only(*cr);  /* AGT games don't support classes */
     }
-  if (DIAG)
-    rprintf("   Internal:%ld\n",c.bp);
-  free_records(&recs);
+  finish_records(&recs,&c);
 }
 
 
@@ -1004,10 +1018,9 @@ static int translate_vnum(int vnum)
 }
 
 
-/* The longest Amiga command, in tokens */
+/* The length of a command in DA5, in tokens, and the longest Amiga one */
+#define DA5_CMD_TOKENS 30
 #define AM_MAX_CMD_TOKENS 100
-
-static long badtokcnt;
 
 /* The size of a DA6 code file, in words */
 #define DA6_WORDS_15 5000
@@ -1017,6 +1030,7 @@ static long badtokcnt;
 static void read_da5(fc_type fc)
 {
   long i, j;
+  int cmd_tokens=DA5_CMD_TOKENS;
   rec_cursor c;
   rec_block recs;
 
@@ -1030,8 +1044,8 @@ static void read_da5(fc_type fc)
        Revenge and Humongous Cave have).  The record size tells. */
     load_records(&recs,fc,fDA5,2+3*FLD(SL_WORD)+2*AM_MAX_CMD_TOKENS,
 		 "command",last_cmd);
-    MAX_CMD_SIZE=(recs.recsize-2-3*FLD(SL_WORD))/2;
-    if (MAX_CMD_SIZE>AM_MAX_CMD_TOKENS) MAX_CMD_SIZE=AM_MAX_CMD_TOKENS;
+    cmd_tokens=(recs.recsize-2-3*FLD(SL_WORD))/2;
+    if (cmd_tokens>AM_MAX_CMD_TOKENS) cmd_tokens=AM_MAX_CMD_TOKENS;
   } else
     load_records(&recs,fc,fDA5,FRS_CMD,"command",last_cmd);
   sign_records(&recs,last_cmd);
@@ -1052,39 +1066,22 @@ static void read_da5(fc_type fc)
       command[i].noun_adj=command[i].obj_adj=0; 
       command[i].noun_obj=command[i].obj_obj=0;
       if (aver<AGT15F) {
-	command[i].data=rmalloc(MAX_CMD_SIZE*sizeof(integer));
-	for(j=0;j<MAX_CMD_SIZE;j++)
+	command[i].data=rmalloc(cmd_tokens*sizeof(integer));
+	for(j=0;j<cmd_tokens;j++)
 	  command[i].data[j]=cur_si16(&c);
-	command[i].cmdsize=MAX_CMD_SIZE;
+	command[i].cmdsize=cmd_tokens;
       }
       else
 	cmd_ptr[i]=cur_i16(&c);
     }
-  if (DIAG)
-    rprintf("     Internal:%ld\n",c.bp);
-  free_records(&recs);
+  finish_records(&recs,&c);
 }
 
-/* Translate every command's opcodes into AGiliTy's own numbering */
-static void translate_commands(void)
+/* AGT 1.6 has a longer code file than 1.5/F */
+static int aver_from_code(int v, long fsize)
 {
-  long i;
-
-  check_cmd_version();  /* This uses the opcodes to check gamefile
-		       version information and change it if neccesary. */
-  build_cmd_table();   /* Create the command translation table for
-			 this version of AGT. */
-
-  badtokcnt=0;
-  if (!RAW_CMD_OUT)
-    for(i=0;i<last_cmd;i++)
-      fixcmd(command[i].data,command[i].cmdsize);
-  rfree(cmd_table);
-  if (badtokcnt>MAX_BADTOK)
-    agtnwarn("Total number of bad opcodes:",badtokcnt,1);
+  return (v==AGT15F && fsize==2*DA6_WORDS_16) ? AGT16 : v;
 }
-
-
 
 static void read_da6(fc_type fc)
 /* This will only be called for versions with a DA6 file--
@@ -1102,10 +1099,10 @@ static void read_da6(fc_type fc)
   fda6=openfile(fc,fDA6,"Could not open code file '%s'.",1);
   fsize=binsize(fda6);
   fullname=formal_name(fc,fDA6);
-  if (DIAG) rprintf("Reading code file %s (size:%ld)\n",fullname,fsize);
+  if (diag_mode) rprintf("Reading code file %s (size:%ld)\n",fullname,fsize);
 
   /* The code file holds a fixed number of 16-bit words */
-  if (aver==AGT15F && fsize==2*DA6_WORDS_16) aver=AGT16;
+  aver=aver_from_code(aver,fsize);
   if (aver>=AGTME10) cfile_size=DA6_WORDS_ME;
   else if (aver==AGT16) cfile_size=DA6_WORDS_16;
   else cfile_size=DA6_WORDS_15;
@@ -1149,7 +1146,6 @@ static int check_endcmd(void)
 {
   int count[MAX_TOKEN_ID+1];
   int i, tok, maxcnt, maxtok;
-  /* int nextcnt; */
 
   for(i=0;i<=MAX_TOKEN_ID;i++) count[i]=0;
   for(i=0;i<last_cmd;i++)
@@ -1157,10 +1153,9 @@ static int check_endcmd(void)
       tok=command[i].data[command[i].cmdsize-1];
       if (tok>=0 && tok<=MAX_TOKEN_ID) count[tok]++;
     }
-  maxcnt=maxtok=0; /* nextcnt=0;*/
+  maxcnt=maxtok=0;
   for(i=0;i<=MAX_TOKEN_ID;i++)
     if (count[i]>=maxcnt) {
-/*      nextcnt=maxcnt; */
       maxcnt=count[i];
       maxtok=i;}
   return maxtok;
@@ -1176,60 +1171,61 @@ static int compute_endcode(int v)
 }
 
 
-static void check_cmd_version(void)
-/* Run through the commands looking at the last legal byte. This is
-   normally the EndCmd token code, which can give us info on which
-   token encoding scheme is being used. */
+/* The version by the last legal opcode, normally the EndCmd token code,
+   which can give us info on which token encoding scheme is being used. */
+static int aver_from_endcmd(int v)
 {
   int endcode;
 
   endcode=check_endcmd();
-  if (DIAG) rprintf("  (EndCmd=%d)\n",endcode);
-  if (endcode<150) return; /* No metacommands, or something else is wrong. */
-  if (endcode==compute_endcode(aver)) return; /* We're okay */
+  if (diag_mode) rprintf("  (EndCmd=%d)\n",endcode);
+  if (endcode<150) return v; /* No metacommands, or something else is wrong. */
+  if (endcode==compute_endcode(v)) return v; /* We're okay */
 
  /* Check for the special cases we know about */
-  if (aver==AGT135) {
-    if (endcode==compute_endcode(AGT182)) {aver=AGT182;return;}
-    else if (endcode==compute_endcode(AGT118)) {aver=AGT118; return;}
+  if (v==AGT135) {
+    if (endcode==compute_endcode(AGT182)) return AGT182;
+    if (endcode==compute_endcode(AGT118)) return AGT118;
   }
-  if (aver==AGTME10)
-    if (endcode==compute_endcode(AGTME10A)) {aver=AGTME10A;return;}
-  if (aver==AGTMAST)
-    if (endcode==compute_endcode(AGTME155)) {aver=AGTME155;return;}
+  if (v==AGTME10 && endcode==compute_endcode(AGTME10A)) return AGTME10A;
+  if (v==AGTMAST && endcode==compute_endcode(AGTME155)) return AGTME155;
   
   /* If we still haven't fixed the problem, print out a warning and
    pray. */
   agtnwarn("Game has invalid EndCmd: ",endcode,1);
+  return v;
 }
 
 
+/* The translation of one version's opcodes, and what came of using it */
+typedef struct {
+  short *table;    /* The new number of each opcode */
+  int topcmd;      /* One more than the highest legal opcode */
+  long badtokcnt;  /* Invalid tokens found */
+  int top_quest;   /* Highest question the commands refer to */
+} opcode_map;
 
-static void build_cmd_table(void)
+static void build_opcode_map(opcode_map *m)
 {
   int told,tnew,fp;
   const cmd_fix_rec *fixtbl;
 
-  topcmd=compute_endcode(aver)+3;
-  cmd_table=rmalloc(sizeof(short)*topcmd);
+  m->badtokcnt=0;
+  m->top_quest=0;
+  m->topcmd=compute_endcode(aver)+3;
+  m->table=rmalloc(sizeof(short)*m->topcmd);
 
   fixtbl=FIX_LIST[aver];  
   fp=0;  /* Pointer into fix table */
   tnew=0;  /* This shouldn't be neccessary */
-  for(told=0;told<topcmd;) {
+  for(told=0;told<m->topcmd;) {
     if (told==fixtbl[fp].told) tnew=fixtbl[fp++].tnew;
-    cmd_table[told++]=tnew++;
+    m->table[told++]=tnew++;
   }
 }
 
 
-
-static void badtokerr(char *s, int tok)
-{
-  if (++badtokcnt<=MAX_BADTOK) agtnwarn(s,tok,1);
-}
-
-static void fixcmd(integer *clist,int cnt)
+static void fixcmd(opcode_map *m, integer *clist, int cnt)
 /* Okay, we need to go through the elements of clist (which is an array,
   actually), figure out which ones are commands (as opposed to arguments)
   and tweak them to hide version differences. */
@@ -1238,11 +1234,12 @@ static void fixcmd(integer *clist,int cnt)
 
   /* Now need to go through and adjust opcodes. */
   for(ip=0;ip<cnt;ip++)
-    if (clist[ip]>=topcmd || clist[ip]<0) 
-      badtokerr("Invalid token found: ",clist[ip]);
-    else { 
+    if (clist[ip]>=m->topcmd || clist[ip]<0) {
+      if (++m->badtokcnt<=MAX_BADTOK)
+	agtnwarn("Invalid token found: ",clist[ip],1);
+    } else {
 
-      clist[ip]=cmd_table[clist[ip]]; /* Translate */
+      clist[ip]=m->table[clist[ip]]; /* Translate */
 
      /* Now increment ip by the length of the instruction */ 
      /* Remember that we are already incrementing by one automatically */
@@ -1251,12 +1248,31 @@ static void fixcmd(integer *clist,int cnt)
       if (clist[ip]<=MAX_COND)   
 	ip+=cond_def[clist[ip]].argnum;
       else if (clist[ip]<WIN_ACT) {
-	if (clist[ip]==ACT_AskQuestion && ip+1<cnt) /* AskQuestion: Adjust top_quest */
-	  if (top_quest<clist[ip+1]) top_quest=clist[ip+1];
+	if (clist[ip]==ACT_AskQuestion && ip+1<cnt)
+	  if (m->top_quest<clist[ip+1]) m->top_quest=clist[ip+1];
 	ip+=act_def[clist[ip]-START_ACT].argnum;	  
       }
       /* else do nothing */
     }
+}
+
+/* Translate every command's opcodes into AGiliTy's own numbering, and
+   return the highest question they refer to */
+static int translate_commands(void)
+{
+  opcode_map map;
+  long i;
+
+  aver=aver_from_endcmd(aver);
+  build_opcode_map(&map);
+
+  if (!RAW_CMD_OUT)
+    for(i=0;i<last_cmd;i++)
+      fixcmd(&map,command[i].data,command[i].cmdsize);
+  rfree(map.table);
+  if (map.badtokcnt>MAX_BADTOK)
+    agtnwarn("Total number of bad opcodes:",map.badtokcnt,1);
+  return map.top_quest;
 }
 
 
@@ -1302,7 +1318,7 @@ static void fix_answer(char *s)
    held back to be read again (by isbool and isnum, which only look). */
 static struct {
   genfile fd;
-  char line[81];
+  tline line;
   int hold;
   int linenum;
   rbool unexpected_eof;
@@ -1314,7 +1330,7 @@ static void read_line(char *typestr)
 {
   if (da1.hold==0)
     { 
-      readln(da1.fd,da1.line,80);
+      readln(da1.fd,da1.line,sizeof(tline)-1);
       if (da1.line[0]==0 && texteof(da1.fd)) {
 	da1.unexpected_eof=1;
 	strcpy(da1.line,">End Of File<");} 
@@ -1333,7 +1349,7 @@ static void read_line(char *typestr)
 
 static void report(char *s)
 {
-  if (DIAG) rprintf("REPORT:%s at %d\n",s,da1.linenum);
+  if (diag_mode) rprintf("REPORT:%s at %d\n",s,da1.linenum);
 }
 
 static int isbool(void)
@@ -1388,8 +1404,8 @@ static void readjunk(void)
 static void readtext(tline s)
 {
   read_line("TEXT");
-  strncpy((char*)s,da1.line,80);
-  s[80]=0;
+  strncpy((char*)s,da1.line,sizeof(tline)-1);
+  s[sizeof(tline)-1]=0;
 }
 
 static long readfname(void)
@@ -1424,12 +1440,20 @@ static slist readslist(void)  /* Read in synonym list line */
 /*   deduce sizes.                                                         */
 /*-------------------------------------------------------------------------*/
 
-static int soggy_test(fc_type fc)
+#define FIRST_NOUN_SMALL 200  /* Also of the "Soggy" version */
+#define FIRST_NOUN_LARGE 300
+
+/* Whether a Cosmoserve-like game numbers its nouns from 200, not 300: then
+   the noun file does not divide into records, or not into ones of a
+   likely size, when it is counted from 300 */
+static rbool soggy_test(fc_type fc)
 {
+  const int max_rec=300;  /* No version has noun records this long */
+  int nouns=maxnoun-FIRST_NOUN_LARGE+1;
   genfile fda3;
   long fsize;
 
-  if (DIAG) {
+  if (diag_mode) {
     char *s;
     s=formal_name(fc,fDA3);
     rprintf("Testing %s for abnormal noun organization....",s);
@@ -1439,117 +1463,100 @@ static int soggy_test(fc_type fc)
   fsize=binsize(fda3);
   readclose(fda3);
 
-  if (fsize % (maxnoun-300+1)!=0) {
-    if (DIAG) rprintf("FOUND!\n");
+  if (fsize % nouns!=0 || fsize / nouns > max_rec) {
+    if (diag_mode) rprintf("FOUND!\n");
     return 1;
   }
-  if (fsize / (maxnoun-300+1) > 300) {
-    if (DIAG) rprintf("FOUND!\n");
-    return 1;
-  }
-  if (DIAG) rprintf("nope.\n");
+  if (diag_mode) rprintf("nope.\n");
   return 0;	       
 }
 
 
-/* Guess ver, unless it was forced, from the counts of rooms, nouns and
-   creatures. */
-static void deduce_ver(fc_type fc)
+/* Guess ver from the counts of rooms, nouns and creatures. */
+static int guess_ver(fc_type fc)
 {
-  if (ver==0) {
-    ver=1;
-    if (maxroom>=200) ver=2;
-    else if (maxnoun!=0) 
-      if (maxnoun<300) 
-	if (maxcreat!=0)
-	  if (maxcreat>=500) ver=4; /* SOGGY */
-	  else ver=1;    /* Small */ 
-	else if (aver==AGTCOS) ver=4; /* SOGGY */
-	else ver=1;  /* Small */
-      else if (aver!=AGTCOS) ver=2;    /* Large */
-      else if (soggy_test(fc)) ver=4;
-      else ver=2;
-    else if (maxcreat!=0) 
-      if (maxcreat>=500) 
-	if (aver!=AGTCOS) ver=2; /* Large */
-	else if (soggy_test(fc)) ver=4;  /* Either large or SOGGY */
-        else ver=2;
-      else ver=1;  /* Small */
-    else 
-      agtwarn("No nouns or creatures: unable to determine version."
-              "\nAssuming AGT Small",0);
+  rbool cosmos=(aver==AGTCOS);
+
+  if (maxroom>=200) return 2;
+  if (maxnoun==0 && maxcreat==0) {
+    agtwarn("No nouns or creatures: unable to determine version."
+	    "\nAssuming AGT Small",0);
+    return 1;
   }
+  /* Numbers too high for Small: Large, or else SOGGY */
+  if (maxnoun>=FIRST_NOUN_LARGE || (maxnoun==0 && maxcreat>=500))
+    return (cosmos && soggy_test(fc)) ? 4 : 2;
+  /* Nouns numbered as in Small with creatures as in Large are SOGGY's */
+  if (maxnoun!=0 && (maxcreat>=500 || (maxcreat==0 && cosmos))) return 4;
+  return 1;
+}
+
+/* The numbering of objects, by ver */
+static const struct {
+  int noun, creat, last;  /* The first noun and creature, the last object */
+} obj_limits[]={
+  {0,0,0},
+  {FIRST_NOUN_SMALL,300,399},  /* 1: Small */
+  {FIRST_NOUN_LARGE,500,699},  /* 2: Large */
+  {FIRST_NOUN_LARGE,500,699},  /* 3: Master's Edition */
+  {FIRST_NOUN_SMALL,500,699}   /* 4: "Soggy" Large */
+};
+
+/* The number of messages that DA1 has pointers for */
+static int message_count(void)
+{
+  if (aver==AGTCOS) return (ver==4) ? 810 : 700;
+  if (ver==1) return 250;
+  if (aver<=AGT12) return 500;
+  return (aver<AGTME155) ? 600 : 800;
+}
+
+static int question_count(void)
+{
+  if (aver==AGTCOS) return 10;
+  if (aver==AGT15 || aver==AGT15F) return 41;
+  return (aver<AGTME15) ? 25 : 100;  /* 100 is a guess. */
 }
 
 /* Set the limits that follow from ver and aver: object numbering, counts
-   of questions, messages and error messages, string lengths. */
+   of questions, messages and error messages. */
 static void set_version_limits(void)
 {
-  if (aver<AGTME15) 
-    MaxQuestion=25; 
-  else
-    MaxQuestion=100; /* This is a guess. */
-  if (aver==AGTCOS) 
-    MaxQuestion=10;
-  if (aver==AGT15 || aver==AGT15F) 
-    MaxQuestion=41;
   first_room=2;
-  if (ver==1)
-    {
-      first_noun=200;
-      first_creat=300;
-      last_obj=399;
-      last_message=250;
-    }
-  else /* ver 2 or 3 or 4 */ 
-    {
-      if (ver!=4) 
-	first_noun=300;
-      else first_noun=200;
-      first_creat=500;
-      last_obj=699;
-      if (aver<=AGT12) last_message=500;
-      else if (aver<AGTME155) last_message=600;
-      else last_message=800;
-    }
-  if (aver==AGTCOS) { 
-    if (ver==4) last_obj=610;
-    else last_obj=599;
-    if (ver==4) last_message=810; /* Soggy case */
-    else last_message=700;
-  }
+  first_noun=obj_limits[ver].noun;
+  first_creat=obj_limits[ver].creat;
+  last_obj=obj_limits[ver].last;
+  if (aver==AGTCOS) last_obj=(ver==4) ? 610 : 599;
 
-  if (agt_is_18x()) {
-    bold_mode=1;
-    build_fixchar();
-    fixchar['\\']=FORMAT_CODE;
-  }
-  
-  if (aver<AGTME10) 
-    { SL_TEXT=81;SL_NAME=SL_WORD=23;SL_ROOM=31;}
-  else 
-    { SL_TEXT=81;SL_NAME=SL_WORD=16;SL_ROOM=31;}
-  if (aver==AGT15 || aver==AGT15F) SL_NAME=SL_WORD=16;
+  num_question=question_count();
+  last_message=message_count();
+  num_errmsg=(aver>=AGT15) ? 185 : 0;  /* Number of standard error messages */
+  num_userstr=(aver>=AGTME10) ? 25 : 0;
+  num_sub=(aver>=AGTME10) ? AGT_SUBROUTINES : 0;
 
-  if (aver>=AGTME10) {
-    MAX_USTR=25;
-    MAX_SUB=AGT_SUBROUTINES;
-  }
-  else MAX_SUB=MAX_USTR=0;
-
-  if (aver>=AGT15)
-    NUM_ERR=185; /* Number of standard error messages */
-  else 
-    NUM_ERR=0;
-
-  DVERB=AGT_DUMMY_VERBS;
-  DVERB+=lang->num_extra_verbs;
-  FLAG_NUM=255;
-  CNT_NUM=VAR_NUM=50;
+  num_dummy=AGT_DUMMY_VERBS+lang->num_extra_verbs;
+  maxflag=255;
+  maxcounter=maxvar=50;
   exitmsg_base=1000;
+}
 
-  num_rflags=num_nflags=num_cflags=0;
-  num_rprops=num_nprops=num_cprops=0;
+/* How 1.8x games mark bold text */
+static void set_18x_display(void)
+{
+  if (!agt_is_18x()) return;
+  bold_mode=1;
+  build_fixchar();
+  fixchar['\\']=FORMAT_CODE;
+}
+
+/* Object attributes and the names of variables and flags: only AGX games
+   have them */
+static void clear_agx_tables(void)
+{
+  int i;
+
+  for(i=0;i<OBJ_KINDS;i++)
+    num_flags[i]=num_props[i]=0;
   objflag=NULL; objprop=NULL;
   attrtable=NULL; proptable=NULL;
   oflag_cnt=0; oprop_cnt=0;
@@ -1560,11 +1567,10 @@ static void set_version_limits(void)
 /* Allocate space for all of the 'immortal' data structures.  We do this
    all at once to avoid fragmentation; all of the following will be around
    for the life of the program (unless we restart) and so should be
-   allocated first.  If diag is true, we will also allocate space for noun
-   inside information; this is used by agtout */
-static void alloc_game_arrays(rbool diag)
+   allocated first.  for_dump: see readagt() */
+static void alloc_game_arrays(rbool for_dump)
 {
-  synlist=rmalloc(sizeof(slist)*TOTAL_VERB);
+  synlist=rmalloc(sizeof(slist)*verb_count());
   comblist=NULL; /* The original AGT didn't support multi-word verbs */
   num_comb=0;
   userprep=NULL; /* ... nor did it allow user-defined prepositions */
@@ -1574,12 +1580,12 @@ static void alloc_game_arrays(rbool diag)
     globalnoun=rmalloc(numglobal*sizeof(word));
 
   if (aver<AGTME15 && aver!=AGT10) {
-    question=rmalloc(MaxQuestion*sizeof(tline));
-    answer=rmalloc(MaxQuestion*sizeof(tline));
+    question=rmalloc(num_question*sizeof(tline));
+    answer=rmalloc(num_question*sizeof(tline));
   } 
   else if (aver>=AGTME15) {
-    quest_ptr=rmalloc(MaxQuestion*sizeof(descr_ptr));
-    ans_ptr=rmalloc(MaxQuestion*sizeof(descr_ptr));}
+    quest_ptr=rmalloc(num_question*sizeof(descr_ptr));
+    ans_ptr=rmalloc(num_question*sizeof(descr_ptr));}
   msg_ptr=rmalloc((last_message)*sizeof(descr_ptr));
 
   if (maxroom>=first_room) {
@@ -1587,7 +1593,7 @@ static void alloc_game_arrays(rbool diag)
     room_ptr=rmalloc(room_count()*sizeof(descr_ptr));
     help_ptr=rmalloc(room_count()*sizeof(descr_ptr));
     special_ptr=rmalloc(room_count()*sizeof(descr_ptr));
-    if (diag) room_inside=rmalloc(room_count()*sizeof(integer));
+    if (for_dump) room_inside=rmalloc(room_count()*sizeof(integer));
   }
     
   if (maxnoun>=first_noun) {
@@ -1598,7 +1604,7 @@ static void alloc_game_arrays(rbool diag)
     text_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
     turn_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
     play_ptr=rmalloc(noun_count()*sizeof(descr_ptr));
-    if (diag) noun_inside=rmalloc(noun_count()*sizeof(integer));
+    if (for_dump) noun_inside=rmalloc(noun_count()*sizeof(integer));
   }
 
   if (maxcreat>=first_creat) {
@@ -1606,17 +1612,17 @@ static void alloc_game_arrays(rbool diag)
     creat_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
     ask_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
     talk_ptr=rmalloc(creat_count()*sizeof(descr_ptr));
-    if (diag) creat_inside=rmalloc(creat_count()*sizeof(integer));
+    if (for_dump) creat_inside=rmalloc(creat_count()*sizeof(integer));
   }
 
   if (aver>=AGTME10) {
-    userstr=rmalloc(MAX_USTR*sizeof(tline));
-    sub_name=rmalloc(MAX_SUB*sizeof(word));
+    userstr=rmalloc(num_userstr*sizeof(tline));
+    sub_name=rmalloc(num_sub*sizeof(word));
   }
   command=rmalloc(sizeof(cmd_rec)*last_cmd);
 
   if (aver>=AGT15)
-    err_ptr=rmalloc(NUM_ERR*sizeof(descr_ptr));
+    err_ptr=rmalloc(num_errmsg*sizeof(descr_ptr));
 
 
   reinit_dict(0); /* The dictionary grows dynamically so we want to 
@@ -1624,11 +1630,13 @@ static void alloc_game_arrays(rbool diag)
 		    things */
 }
 
-static void deduce_sizes(fc_type fc, rbool diag)
+static void deduce_sizes(fc_type fc, rbool for_dump)
 {
-  deduce_ver(fc);
+  if (ver==0) ver=guess_ver(fc);
   set_version_limits();
-  alloc_game_arrays(diag);
+  set_18x_display();
+  clear_agx_tables();
+  alloc_game_arrays(for_dump);
 }
 
 
@@ -1651,21 +1659,21 @@ static void deduce_sizes(fc_type fc, rbool diag)
    the introduction.  Tells Master's Edition and AGT 1.0 files apart. */
 static int da1_read_header(void)
 {
-  MAX_CMD_SIZE=30;
   maxpict=maxpix=maxfont=maxsong=0;
   da1.linenum=0;da1.hold=0;
   game_sig=0;
   da1.unexpected_eof=0;
 
-  if (aver==0 && isbool()) aver=AGTMAST;
+  if (aver==0 && isbool()) return AGTMAST;
  /* From this point on can assume ME detected */
 
   freeze_mode=0;  /* The default values */
   if (aver>=AGTME10) {  /* 2 rbool */
     debug_mode=readrbool(); /* DEBUG */ 
     if (aver>=AGTME15) {
-      if (!isbool()) aver=AGTME10;
-      else freeze_mode=readrbool(); } /* FREEZE */ 
+      if (!isbool()) return AGTME10;
+      freeze_mode=readrbool();  /* FREEZE */
+    }
     ver=3;
   }
 
@@ -1700,34 +1708,30 @@ static int da1_read_header(void)
   return 0;
 }
 
+/* The lines the Master's Edition has for flag nouns */
+#define ME_FLAG_NOUNS 32
+
 /* Flag nouns, and in the Master's Edition global nouns. */
 static void da1_read_flag_nouns(void)
 {
   int i;
 
-  if (aver>=AGTME10)  {     
-       
-    (void)readdict();  /* ?!?! Not sure what this is */  
-
-    report("Reading global and flag nouns");
-
-    for(i=0;i<MAX_FLAG_NOUN;i++) 
-      flag_noun[i]=readdict();  /* Read in flag nouns; may be NONE */  
-    for(;i<32;i++)
-      readjunk();
-    
-    for(i=0;i<numglobal;i++)
-      globalnoun[i]=readdict();  /* Global nouns */
-  } else if (aver>=AGT15) {
-
-    (void)readdict();
-
-    report("Reading flag nouns");
-    for(i=0;i<MAX_FLAG_NOUN;i++)
-      flag_noun[i]=readdict();
-  } else
+  if (aver<AGT15) {
     for(i=0;i<MAX_FLAG_NOUN;i++)
       flag_noun[i]=0;
+    return;
+  }
+  (void)readdict();  /* ?!?! Not sure what this is */
+
+  report("Reading global and flag nouns");
+  for(i=0;i<MAX_FLAG_NOUN;i++)
+    flag_noun[i]=readdict();  /* Read in flag nouns; may be NONE */
+  if (aver>=AGTME10) {
+    for(;i<ME_FLAG_NOUNS;i++)
+      readjunk();
+    for(i=0;i<numglobal;i++)
+      globalnoun[i]=readdict();  /* Global nouns */
+  }
 }
 
 /* Questions and answers: their text before the Master's Edition 1.5,
@@ -1739,7 +1743,7 @@ static void da1_read_questions(void)
   report("Reading questions and junk");
   
   if (aver<AGTME15 && aver!=AGT10) {
-    for(i=0;i<MaxQuestion;i++)
+    for(i=0;i<num_question;i++)
       {
 	readtext(question[i]); /* Question[i]== question #(i+1) */
 	chop_newline(question[i]);
@@ -1750,7 +1754,7 @@ static void da1_read_questions(void)
     /* There are 400 lines of description pointers, meaning 
        200 descriptions. I'm guessing they're all questions and
        answers, which means that there are 100 questions here. */
-    for(i=0;i<MaxQuestion;i++) 
+    for(i=0;i<num_question;i++)
       {
 	readptr(&quest_ptr[i]);
 	readptr(&ans_ptr[i]);
@@ -1795,7 +1799,7 @@ static int da1_read_synonyms(void)
 
   report("Reading synonyms");
 
-  for(i=0;i<TOTAL_VERB;i++)
+  for(i=0;i<verb_count();i++)
     synlist[i]=synptr;  /* Is this correct? */
   addsyn(-1); /* Put an end-of-list marker in place */
 
@@ -1873,14 +1877,14 @@ static int da1_read_descptrs(void)
 
   report("Reading DESC ptrs"); 
   if (aver>=AGT15)
-    for(i=0;i<NUM_ERR;i++) 
+    for(i=0;i<num_errmsg;i++)
       readptr(&err_ptr[i]); /* Read in "standard" error messages. */
   else /* Otherwise need to initialize them to nothing */
-    for(i=0;i<NUM_ERR;i++)
+    for(i=0;i<num_errmsg;i++)
       { err_ptr[i].start=0;err_ptr[i].size=-1;}
 
   report("Reading messages");
-  if (DIAG) rprintf("  MSGS:1..%ld [%ld]\n",last_message,last_message);
+  if (diag_mode) rprintf("  MSGS:1..%ld [%ld]\n",last_message,last_message);
   for(i=0;i<last_message;i++)  
     readptr(&msg_ptr[i]);
 
@@ -1957,7 +1961,7 @@ static int da1_read_media(void)
       for(i=0;i<maxfont;i++) 
 	t_fontlist[i]=readfname(); /* Font filenames */
 
-      for(i=0;i<MAX_USTR;i++) 
+      for(i=0;i<num_userstr;i++)
 	readtext(userstr[i]); /* This is just a guess-- should be 
 				 tested. */
     } else {
@@ -1988,9 +1992,8 @@ static int da1_read_183_trailer(void)
   return 0;
 }
 
-static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
+static int try_read_da1(fc_type fc,genfile fda1,rbool for_dump)
 /* Returns new aver value to try, DA1_IS_DUTCH, or DA1_READ_OK. */
-/* diag determines if noun inside info will be read */
 /* VER values: 1=Small
                2=Large
 	       3=Master's Edition
@@ -2000,16 +2003,13 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
 /* NOTE:  This routine is allowed to set *ver*, but is not allowed to 
    change *aver*; should it be neccessary to change *aver*, then the routine
    should return the new *aver* value.  
-  (The only exception to this is in the very beginning-- and that may get
-     changed) 
-  [This is done to allow the user to force a version number]
 */ 
 {
   int result;
 
   da1.fd=fda1;
   if ((result=da1_read_header())!=0) return result;
-  deduce_sizes(fc,diag);
+  deduce_sizes(fc,for_dump);
   da1_read_flag_nouns();
   da1_read_questions();
   if ((result=da1_read_have_meta())!=0) return result;
@@ -2017,7 +2017,7 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
   if ((result=da1_read_descptrs())!=0) return result;
   if ((result=da1_read_media())!=0) return result;
   if ((result=da1_read_183_trailer())!=0) return result;
-  if (DIAG) rprintf("Read in  %d lines\n",da1.linenum);
+  if (diag_mode) rprintf("Read in  %d lines\n",da1.linenum);
   return DA1_READ_OK;
 }
 
@@ -2062,19 +2062,16 @@ static void free_da1_stuff(void)
   free_dict();
 }
 
-static rbool read_da1(fc_type fc, rbool diag)
-     /* diag is set by agtout to save extra diagnostic information */
-     /* It has nothing to do with DIAG */
+static rbool read_da1(fc_type fc, rbool for_dump)
 {
   genfile fda1;
   int i;
 
   ver=0;aver=0;
-  top_quest=0; /* Highest question actually referenced; set by fixcmd */
   fda1=openfile(fc,fDA1,NULL,0);
   if (fda1==NULL) return 0;
 
-  if (DIAG) {
+  if (diag_mode) {
     char *s;
     s=formal_name(fc,fDA1);
     rprintf("Reading info file %s\n",s);
@@ -2082,20 +2079,18 @@ static rbool read_da1(fc_type fc, rbool diag)
   }
   set_da1_null();
   set_language(0);
-  while( (i=try_read_da1(fc,fda1,diag))!=DA1_READ_OK)
+  while( (i=try_read_da1(fc,fda1,for_dump))!=DA1_READ_OK)
     {
       if (i==DA1_IS_DUTCH) i=aver; /* Same version, but now Dutch */
       else if (aver==i) {
-	rprintf("[Recoginiton loop: AVER=%d]\n",aver);
+	rprintf("[Recognition loop: AVER=%d]\n",aver);
 	fatal("AGT version not recognized\n");
       }
       aver=i;
-      /* fseek(fda1,0,SEEK_SET);  Go back to beginning... */ 
-      textrewind(fda1);
-      if (DIAG) 
+      textrewind(fda1);  /* Go back to beginning... */
+      if (diag_mode)
 	rprintf("...Found incompatibility; restarting, w/ AVER=%d\n",aver);
       free_da1_stuff();
-      /* set_da1_null();*/
       ver=0;
     }
   if (aver==0) aver=AGTSTD; /* i.e. if we didn't notice any differences from
@@ -2133,6 +2128,9 @@ static void apply_version_quirks(void)
   if (aver>=AGT15)
     box_title=1;
   else box_title=0;
+
+  /* Default to smart disambiguation for 1.5 onwards */
+  if (aver>=AGT15) PURE_DISAMBIG=0;
 }
 
 /* The sum of every object's points, unless the game gave max_score */
@@ -2189,10 +2187,10 @@ static void resolve_static_strings(void)
 
 /* Shrink the questions and answers to the ones the commands use
    (top_quest is computed by fixcmd) */
-static void trim_questions(void)
+static void trim_questions(int top_quest)
 {
-  if (RAW_CMD_OUT || top_quest>=MaxQuestion) return;
-  MaxQuestion=top_quest;
+  if (RAW_CMD_OUT || top_quest>=num_question) return;
+  num_question=top_quest;
   if (top_quest==0) 
     {rfree(question);rfree(answer);rfree(quest_ptr);rfree(ans_ptr);}
   else {
@@ -2224,16 +2222,13 @@ static void assign_flag_nouns(void)
   }
 }
 
-static void finish_read(rbool cleanup)
-/* cleanup=0 means it will leave cmd_ptr, 1=it cleans up cmd_ptr */
-/*  The only reason to set cleanup==0 is if we are writing a diagnostic
-    program of some sort */
+static void finish_read(int top_quest, rbool for_dump)
 {
   apply_version_quirks();
   compute_max_score();
-  if (cleanup) rfree(cmd_ptr); 
+  if (!for_dump) rfree(cmd_ptr);
   resolve_static_strings();
-  trim_questions();
+  trim_questions(top_quest);
   assign_flag_nouns();
   cmds_syns_canon();
 }
@@ -2274,46 +2269,62 @@ static enum agt_layout detect_layout(fc_type fc)
   genfile fd;
   char *errstr;
   long size;
-  uchar b[83];
+  const int dos=agt_layouts[LAYOUT_DOS].desc_rec;
+  const int st=agt_layouts[LAYOUT_ST].desc_rec;
+  const int amiga=agt_layouts[LAYOUT_AMIGA].desc_rec;
+  uchar b[MAX_DESC_REC+1];
   rbool have_start=0;
   enum agt_layout found=LAYOUT_DOS;
 
   fd=readopen(fc,fDSS,&errstr);
   if (errstr!=NULL) { rfree(errstr); return LAYOUT_DOS; }
   size=binsize(fd);
-  if (size>=160) {
-    have_start=binread(fd,b,83,1,&errstr);
+  if (size>=2*amiga) {
+    have_start=binread(fd,b,sizeof(b),1,&errstr);
     if (!have_start) rfree(errstr);
   }
-  if (size>=164 && size%82==0
-      && (size%81!=0 || (have_start && b[81]>80 && b[82]<=80)))
+  if (size>=2*st && size%st==0
+      && (size%dos!=0 || (have_start && b[dos]>=dos && b[st]<dos)))
     found=LAYOUT_ST;
-  else if (size>=160 && size%80==0 && have_start
-	   && memcmp(b," >> ",4)==0 && b[79]==0)
+  else if (size>=2*amiga && size%amiga==0 && have_start
+	   && memcmp(b," >> ",4)==0 && b[amiga-1]==0)
     found=LAYOUT_AMIGA;
   readclose(fd);
   return found;
 }
 
-rbool readagt(fc_type fc, rbool diag)
-/* If diag==1, then extra diagnostic information is preserved */
+rbool readagt(fc_type fc, rbool for_dump)
+/* for_dump is for agtout, and keeps what only it prints: how many nouns each
+   room, noun and creature holds (room_inside, noun_inside, creat_inside) and
+   where the commands start in the code file (cmd_ptr) */
 {
+  int top_quest=0;
+
   agx_file=0;
   build_fixchar();
   init_dict(); 
   layout=detect_layout(fc);
-  if (!read_da1(fc,diag)) return 0; /* Couldn't open DA1 file */
+  if (!read_da1(fc,for_dump)) return 0; /* Couldn't open DA1 file */
   read_da2(fc);
   read_da3(fc); 
   read_da4(fc); 
   read_da5(fc);
   if (have_meta) {
     if (aver>=AGT15F) read_da6(fc);  /* The code file */
-    translate_commands();
+    top_quest=translate_commands();
   }
   read_voc(fc);
   read_opt(fc);
-  finish_read(!diag);
+  finish_read(top_quest,for_dump);
   return 1;
 }
 
+
+/* Read an AGT game the way agt2agx and agtifid.c do, after
+   init_converter_flags().  Both must come to the same version and
+   signature, so what is read, and in which order, is only decided here. */
+rbool read_for_conversion(fc_type fc)
+{
+  read_game_config(fc,0);
+  return readagt(fc,0);
+}

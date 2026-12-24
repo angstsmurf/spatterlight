@@ -26,15 +26,22 @@
 void garglk_set_program_name(const char *name) { (void)name; }
 void garglk_set_program_info(const char *info) { (void)info; }
 void garglk_set_story_name(const char *name) { (void)name; }
+static int zcolors_trace(void)
+{
+    static int trace = -1;
+    if (trace < 0) {
+        const char *value = getenv("AGIL_ZCOLORS_TRACE");
+        trace = value && *value;
+    }
+    return trace;
+}
+
 /* With AGIL_ZCOLORS_TRACE set, the game's colours start on (in the app
    they start off, until "glk colours on") and go into the transcript as
    {fg/bg}, for checking them by hand; else they go nowhere. */
 void garglk_set_zcolors(glui32 fg, glui32 bg)
 {
-    static int trace = -1;
-    if (trace < 0)
-        trace = getenv("AGIL_ZCOLORS_TRACE") && *getenv("AGIL_ZCOLORS_TRACE");
-    if (trace)
+    if (zcolors_trace())
     {
         char tag[32];
         snprintf(tag, sizeof tag, "{%06x/%06x}", (unsigned)fg & 0xffffff,
@@ -71,8 +78,6 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 char tempdir[1024] = "";
 void gettempdir(void) {}
 
-/* os_glk_internal.h declares gli_determinism glui32; CheapGlk defines it
-   int, the same width, so the two link. */
 /* Key presses out of a command script the way the app's CommandScriptHandler
    types them (cgmisc.c): a "press any key" or yes/no prompt takes one key,
    and a line request that arrives while a script line is half-typed gets the
@@ -89,14 +94,15 @@ __attribute__((constructor)) static void agil_headless_setup(void)
     gli_determinism = 1;
     gli_script_keys = 1;
     gagt_input_filter = classic_filter;
-    if (getenv("AGIL_ZCOLORS_TRACE") && *getenv("AGIL_ZCOLORS_TRACE"))
-        gagt_colours_enabled = 1;
+    if (zcolors_trace())
+        gagt_settings.colours = 1;
 }
 
 #include <ctype.h>
 #include <string.h>
 #include <strings.h>
 #include "classicsave.h"
+#include "filename.h"
 
 /* The name a #classic command gives, upper-cased, with .$AV unless it
    has an extension; a path may name a folder. */
@@ -118,6 +124,25 @@ static int classic_arg(const char *arg, char *name, size_t cap)
     return 1;
 }
 
+/* What both commands begin with: the file name arg gives, or a complaint
+   and 0. */
+static int classic_begin(const char *cmd, const char *example,
+                         const char *arg, char *name, size_t cap)
+{
+    char msg[120];
+
+    if (aver >= AGTME10)
+        snprintf(msg, sizeof msg,
+                 "[%s: Master's Edition saves are not supported]", cmd);
+    else if (!classic_arg(arg, name, cap))
+        snprintf(msg, sizeof msg, "[%s: give a name, e.g. %s %s]",
+                 cmd, cmd, example);
+    else
+        return 1;
+    writeln(msg);
+    return 0;
+}
+
 /*
  * "#classicsave NAME" writes the game state as a save file of the original
  * DOS runtimes (RUN.EXE 1.x, RUNB, RUNF 1.5F), NAME.$AV in the current
@@ -132,14 +157,8 @@ static void classic_save(const char *arg)
     long len;
     FILE *f;
 
-    if (aver >= AGTME10) {
-        writeln("[#classicsave: Master's Edition saves are not supported]");
+    if (!classic_begin("#classicsave", "T1", arg, name, sizeof name))
         return;
-    }
-    if (!classic_arg(arg, name, sizeof name)) {
-        writeln("[#classicsave: give a name, e.g. #classicsave T1]");
-        return;
-    }
     text = classic_save_text(&len);
     f = fopen(name, "wb");
     if (f == NULL || text == NULL) {
@@ -170,14 +189,8 @@ static void classic_restore(const char *arg)
     long len, dsize;
     FILE *f;
 
-    if (aver >= AGTME10) {
-        writeln("[#classicrestore: Master's Edition saves are not supported]");
+    if (!classic_begin("#classicrestore", "START2", arg, name, sizeof name))
         return;
-    }
-    if (!classic_arg(arg, name, sizeof name)) {
-        writeln("[#classicrestore: give a name, e.g. #classicrestore START2]");
-        return;
-    }
     f = fopen(name, "rb");
     if (f == NULL) {
         writeln("[#classicrestore: cannot open the file]");

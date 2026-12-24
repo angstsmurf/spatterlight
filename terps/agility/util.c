@@ -25,6 +25,8 @@
 #include <errno.h>
 #include <setjmp.h>
 #include "agility.h"
+#include "filename.h"
+#include "recfile.h"
 
 
 long rangefix(long n)
@@ -159,6 +161,17 @@ void r_free(void *p)
 {
   if (p==NULL) return;
   free(p);
+}
+
+/* Copied to and from a void *, as the pointer can be of any type */
+void r_free_ptr(void *pp)
+{
+  void *p;
+
+  memcpy(&p,pp,sizeof(p));
+  r_free(p);
+  p=NULL;
+  memcpy(pp,&p,sizeof(p));
 }
 
 
@@ -513,7 +526,7 @@ void load_records(rec_block *b, fc_type fc, filetype ext, long want,
   filesize=binsize(f);
   load_block(b,f,0,filesize,recnum,want,rectype,"file");
   readclose(f);
-  if (DIAG) {
+  if (diag_mode) {
     char *s;    
     s=formal_name(fc,ext);
     rprintf("Reading %s file %s (size:%ld)\n",rectype,s,filesize);
@@ -559,7 +572,7 @@ void recfile_create(fc_type fc, filetype ext)
 
 void recfile_finish(void)
 {
-  writeclose(rec_file);
+  if (!writeclose(rec_file)) fatal("Could not finish writing the file.");
   rec_file=NULL;
 }
 
@@ -608,10 +621,10 @@ const size_t ft_leng[FT_COUNT]={
   [FT_DESCPTR]=8,     /* start and size */
   [FT_STR]=4,         /* offset into static_str */
   [FT_SLIST]=2,
-  [FT_PATHARRAY]=26,  /* 13 int16s */
+  [FT_PATHARRAY]=2*(NUM_DIRS+1),  /* int16s */
   [FT_CMDPTR]=4,
   [FT_DICTPTR]=4,     /* offset into dictstr */
-  [FT_TLINE]=81,      /* 80 characters and a NUL */
+  [FT_TLINE]=sizeof(tline),
   [FT_CHAR]=1,
   [FT_CFG]=1
 };
@@ -630,51 +643,6 @@ long compute_recsize(const file_info *recinfo)
     } else 
       cnt+=ft_leng[recinfo->ftype];
   return cnt;
-}
-
-static const int agx_version[]={0,0000,1800,2000,3200,3500,8200,8300,
-		   5000,5050,5070,10000,10050,15000,15500,16000,20000};
-
-/* The version code an AGX file stores (FT_VERSION), and the one the IFID
-   carries: the internal version, plus one for a "large" or "soggy" game. */
-int agx_version_code(int agtver, int size)
-{
-  int code=agx_version[agtver];
-  if (size==2 || size==4) code+=1;
-  return code;
-}
-
-static int agx_decode_version(int vercode)
-{
-  if (vercode&1) /* Large/Soggy */
-    if (vercode==3201) ver=4;
-    else ver=2;
-  else 
-    if (vercode<10000) ver=1;
-    else ver=3;
-  switch(vercode&(~1)) 
-    {
-    case 0000: return AGT10;
-    case 1800: return AGT118;
-    case 1900: return AGT12;
-    case 2000: return AGT12;
-    case 3200: return AGTCOS;
-    case 3500: return AGT135;
-    case 5000: return AGT15;
-    case 5050: return AGT15F;
-    case 5070: return AGT16;
-    case 8200: return AGT182;
-    case 8300: return AGT183;
-    case 8350: return AGT183;
-    case 10000:return AGTME10;
-    case 10050:return AGTME10A;
-    case 15000:return AGTME15;
-    case 15500:return AGTME155;
-    case 16000:return AGTME16;
-    case 20000:return AGX00;
-    default:agtwarn("Unrecognized AGT version",0);
-      return 0;
-    }
 }
 
 /* The following reads a section of a file into variables, doing
@@ -703,7 +671,11 @@ static void put_le32(uchar *d, long n)
   d[3]=(n>>24)&0xFF;
 }
 
-#define p(t)  ((t*)(rec_desc->ptr))
+/* The variable that a field of rec_desc is read into or written from */
+#define FIELD(t)  ((t*)(rec_desc->ptr))
+
+#define PATH_LEN (NUM_DIRS+1)      /* FT_PATHARRAY */
+#define TLINE_LEN (sizeof(tline)-1) /* FT_TLINE, without its NUL */
 
 /* filedata holds at least compute_recsize(rec_desc) bytes.  The file had
    recsize of them; load_block() made the rest zeros, which is the value of
@@ -724,70 +696,69 @@ static void read_filerec(const file_info *rec_desc, const uchar *filedata,
       {
       case FT_INT16:
 	if (rec_desc->dtype==DT_LONG)
-	  *p(long)=get_le16(filedata);
+	  *FIELD(long)=get_le16(filedata);
 	else 
-	  *p(integer)=get_le16(filedata);
+	  *FIELD(integer)=get_le16(filedata);
 	break;
       case FT_UINT16: 
-	*p(long)=get_u16(filedata);
+	*FIELD(long)=get_u16(filedata);
 	break;              
       case FT_CMDPTR: /* cmd ptr */
       case FT_INT32: 
-	*p(long)=get_le32(filedata);
+	*FIELD(long)=get_le32(filedata);
 	break;
       case FT_UINT32:
 	if (filedata[3]&0x80) 
 	  agtwarn("File value out of range",0);
-	*p(long)=fixsign32(filedata[0],filedata[1],
+	*FIELD(long)=fixsign32(filedata[0],filedata[1],
 			   filedata[2],filedata[3]&0x7F);
 	break;
-      case FT_BYTE: *p(uchar)=filedata[0];break;
+      case FT_BYTE: *FIELD(uchar)=filedata[0];break;
       case FT_CHAR: 
-	*p(uchar)=trans_ascii[filedata[0]^AGX_TEXT_KEY];
+	*FIELD(uchar)=trans_ascii[filedata[0]^AGX_TEXT_KEY];
 	break;
       case FT_VERSION:
-	*p(int)=agx_decode_version(get_u16(filedata));
+	*FIELD(int)=agx_decode_version(get_u16(filedata),&ver);
 	break;
       case FT_CFG:
 	if (filedata[0]!=2 && filedata<file_end)
-	  *p(rbool)=filedata[0];
+	  *FIELD(rbool)=filedata[0];
 	break;
       case FT_BOOL: 
-	*p(rbool)=( (filedata[0]&mask)!=0);
+	*FIELD(rbool)=( (filedata[0]&mask)!=0);
 	if (mask==0x80) {
 	  filedata++; mask=1;
 	} else
 	  mask<<=1;
 	break;
       case FT_DESCPTR:
-	if (skip_descr) break; 
-	p(descr_ptr)->start=get_le32(filedata);
-	p(descr_ptr)->size=get_le32(filedata+4);
+	FIELD(descr_ptr)->start=get_le32(filedata);
+	FIELD(descr_ptr)->size=get_le32(filedata+4);
 	break;
       case FT_STR:  /* ss_string ptr */
-	*p(char*)=static_str+get_le32(filedata);
+	*FIELD(char*)=static_str+get_le32(filedata);
 	break;
       case FT_SLIST: 
-	*p(slist)=get_le16(filedata);
+	*FIELD(slist)=get_le16(filedata);
 	break;
-      case FT_PATHARRAY: /* integer array[13] */ 
+      case FT_PATHARRAY: /* integer array[PATH_LEN] */
 	{ 
 	  int i;
-	  for(i=0;i<13;i++)
-	    p(integer)[i]=get_le16(filedata+2*i);
+	  for(i=0;i<PATH_LEN;i++)
+	    FIELD(integer)[i]=get_le16(filedata+2*i);
 	  break;
 	}
-      case FT_TLINE: { /* string of length at most 80 characters +null */
+      case FT_TLINE: { /* TLINE_LEN characters and a NUL */
 	uchar *s;
 	int i;
-	s=(uchar*)*p(tline);
-	for(i=0; i<80; i++) 
+	s=(uchar*)*FIELD(tline);
+	for(i=0;i<(int)TLINE_LEN;i++)
 	  s[i]=trans_ascii[filedata[i]^AGX_TEXT_KEY];
-	s[80]=0;
+	s[TLINE_LEN]=0;
 	break;
       }
       case FT_DICTPTR: /* ptr into dictstr */
-	*p(char*)=dictstr+get_le32(filedata);
+	*FIELD(char*)=dictstr+get_le32(filedata);
 	break;
       default:fatal("Unrecognized field type");
     }
@@ -796,8 +767,7 @@ static void read_filerec(const file_info *rec_desc, const uchar *filedata,
 }
 
 
-#define v(t) (*(t*)(rec_desc->ptr))
-/* Here is the corresponding routien for _writing_ to files */
+/* Here is the corresponding routine for _writing_ to files */
 /* This copies the contents of a record into a buffer */
 
 static void write_filerec(const file_info *rec_desc, uchar *filedata)
@@ -814,62 +784,62 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
       {
       case FT_INT16:
 	if (rec_desc->dtype==DT_LONG)
-	  put_le16(filedata,v(long));
+	  put_le16(filedata,*FIELD(long));
 	else
-	  put_le16(filedata,v(integer));
+	  put_le16(filedata,*FIELD(integer));
 	break;
       case FT_UINT16: 
-	put_le16(filedata,v(long));
+	put_le16(filedata,*FIELD(long));
 	break;      
       case FT_CMDPTR: /* cmd ptr */        
       case FT_INT32:
       case FT_UINT32:
-	put_le32(filedata,v(agt_ulong));
+	put_le32(filedata,*FIELD(agt_ulong));
 	break;
-      case FT_BYTE: filedata[0]=v(uchar);break;
-      case FT_CFG: filedata[0]=v(uchar);break;
-      case FT_CHAR: filedata[0]=v(uchar)^AGX_TEXT_KEY;break;
+      case FT_BYTE: filedata[0]=*FIELD(uchar);break;
+      case FT_CFG: filedata[0]=*FIELD(uchar);break;
+      case FT_CHAR: filedata[0]=*FIELD(uchar)^AGX_TEXT_KEY;break;
       case FT_VERSION:
 	{ 
-	  put_le16(filedata,agx_version_code(v(int),ver));
+	  put_le16(filedata,agx_version_code(*FIELD(int),ver));
 	  break;
 	}
       case FT_BOOL: 
 	if (mask==1) filedata[0]=0;
-	filedata[0]|=v(rbool)?mask:0;
+	filedata[0]|=*FIELD(rbool)?mask:0;
 	if (mask==0x80) {
 	  filedata++; mask=1;
 	} else
 	  mask<<=1;
 	break;
       case FT_DESCPTR:
-	put_le32(filedata,p(descr_ptr)->start);
-	put_le32(filedata+4,p(descr_ptr)->size);
+	put_le32(filedata,FIELD(descr_ptr)->start);
+	put_le32(filedata+4,FIELD(descr_ptr)->size);
 	break;
       case FT_STR:  /* ss_string ptr */
-	put_le32(filedata,v(char*)-static_str);
+	put_le32(filedata,*FIELD(char*)-static_str);
 	break;
       case FT_SLIST:
-	put_le16(filedata,v(slist));
+	put_le16(filedata,*FIELD(slist));
 	break;
-      case FT_PATHARRAY: /* integer array[13] */ 
+      case FT_PATHARRAY: /* integer array[PATH_LEN] */
 	{ 
 	  int i;
-	  for(i=0;i<13;i++)
-	    put_le16(filedata+2*i,p(integer)[i]);
+	  for(i=0;i<PATH_LEN;i++)
+	    put_le16(filedata+2*i,FIELD(integer)[i]);
 	  break;
 	}
-      case FT_TLINE: { /* string of length at most 80 characters +null */
+      case FT_TLINE: { /* TLINE_LEN characters and a NUL */
 	uchar *s;
 	int i;
-	s=(uchar*)v(tline);
-	for(i=0; i<80; i++) 
+	s=(uchar*)*FIELD(tline);
+	for(i=0;i<(int)TLINE_LEN;i++)
 	  filedata[i]=s[i]^AGX_TEXT_KEY;
-	filedata[80]=0;
+	filedata[TLINE_LEN]=0;
 	break;
       }
       case FT_DICTPTR: /* ptr into dictstr */
-	put_le32(filedata,v(char*)-dictstr);
+	put_le32(filedata,*FIELD(char*)-dictstr);
 	break;
       default:fatal("Unrecognized field type");
       }
@@ -877,8 +847,7 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
   }
 }
 
-#undef v
-#undef p
+#undef FIELD
 
 
 /* Point field_info at the first element of the array at base.  A DESCPTR

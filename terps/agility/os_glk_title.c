@@ -283,26 +283,6 @@ gagt_title_paint (void)
 }
 
 /*
- * The title of the 1997 re-release of Cosmoserve.  Its TTL file holds only
- * an empty box; the interpreter that came with the game, C_RUN.EXE, types
- * the title into it as if at a terminal, with a blinking underscore for a
- * cursor, and goes back to change "BBS-Addicted" into "BBS-Enslaved".
- *
- * These are that program's own steps, taken from its code: wait for the
- * given number of milliseconds (its Delay() arguments), then write the text
- * at a column and row counted from the top left corner of the box.  Each
- * step rewrites the whole of the line being typed.  read_ttl() has already
- * put the finished lines into the box, for when the typing isn't shown.
- */
-typedef struct {
-  int delay;          /* Milliseconds to wait before writing. */
-  int column, row;    /* Where to write, relative to the box. */
-  const char *text;
-} gagt_title_step_t;
-
-#include "os_glk_cosmos97.h"  /* GAGT_COSMOS97_TITLE */
-
-/*
  * gagt_title_wait()
  *
  * Pause for the given number of milliseconds.  Unlike the game's own
@@ -320,7 +300,7 @@ gagt_title_wait (glui32 milliseconds)
 
   glk_request_char_event (gagt_main_window);
   glk_request_timer_events (milliseconds);
-  gagt_event_wait_2 (evtype_CharInput, evtype_Timer, &event);
+  gagt_event_wait (evtype_CharInput, evtype_Timer, &event);
   glk_request_timer_events (0);
 
   if (event.type == evtype_CharInput)
@@ -402,28 +382,28 @@ gagt_title_show_text (int row, int column, const char *text)
 /*
  * gagt_title_type()
  *
- * Draw the saved title into the grid window by replaying the steps of a
- * typed title.  The cells the steps write to are blanked first, then each
- * step is written both to the saved rows and to the grid, so that a repaint
- * shows the title as far as it has been typed.  A keypress skips the rest
- * of the typing and shows the finished title.
+ * Draw the saved title into the grid window by replaying title_steps.  The
+ * cells the steps write to are blanked first, then each step is written both
+ * to the saved rows and to the grid, so that a repaint shows the title as
+ * far as it has been typed.  A keypress skips the rest of the typing and
+ * shows the finished title.
  */
 static void
-gagt_title_type (const gagt_title_step_t *steps, int count)
+gagt_title_type (void)
 {
-  const gagt_title_step_t *step, *end = steps + count;
+  const title_step_t *step, *end = title_steps + title_step_count;
   int top, left, skipped;
 
   if (!gagt_title_find_corner (&top, &left))
     return;
 
   /* Take the typed text back out of the box, and draw what remains. */
-  for (step = steps; step < end; step++)
+  for (step = title_steps; step < end; step++)
     gagt_title_blank_text (top + step->row, left + step->column, step->text);
   gagt_title_paint ();
 
   skipped = FALSE;
-  for (step = steps; step < end; step++)
+  for (step = title_steps; step < end; step++)
     {
       skipped = skipped || !gagt_title_wait (step->delay);
 
@@ -453,13 +433,6 @@ gagt_title_show_grid (void)
 }
 
 /*
- * The interpreters of Shades of Gray, RUN.EXE of 1993 and S_RUN.EXE of
- * 1997, show the title box with "Created by..." and nothing under it, then
- * print the authors' names into it one at a time, 1.25 seconds apart.
- */
-static const glui32 GAGT_TITLE_CREDIT_MS = 1250;
-
-/*
  * gagt_title_animate()
  *
  * Run an animation of the title in the grid, with redraws told to leave
@@ -474,40 +447,10 @@ gagt_title_animate (void (*animation) (void))
 }
 
 /*
- * gagt_title_type_credits()
- *
- * The animation of gagt_title_type_grid(): Cosmoserve 97's title, or the
- * game's credits, typed in.
- */
-static void
-gagt_title_type_credits (void)
-{
-  gagt_title_step_t credits[MAX_TITLE_CREDITS];
-  int i;
-
-  if (title_anim == TITLE_COSMOS97)
-    gagt_title_type (GAGT_COSMOS97_TITLE,
-                     sizeof (GAGT_COSMOS97_TITLE)
-                     / sizeof (GAGT_COSMOS97_TITLE[0]));
-  else
-    {
-      for (i = 0; i < title_credits; i++)
-        {
-          credits[i].delay = GAGT_TITLE_CREDIT_MS;
-          credits[i].column = title_credit[i].col;
-          credits[i].row = title_credit[i].row;
-          credits[i].text = title_credit[i].text;
-        }
-      gagt_title_type (credits, title_credits);
-    }
-}
-
-/*
  * gagt_title_type_grid()
  *
  * Show the just-built title box in the status grid window, and fill it in
- * as the game's own interpreter did: type the title of Cosmoserve 97, or
- * print the names of the authors of Shades of Gray (title_credit[]).
+ * as the game's own interpreter did (title_steps).
  */
 static void
 gagt_title_type_grid (void)
@@ -521,7 +464,7 @@ gagt_title_type_grid (void)
     }
 
   gagt_title_show_grid ();
-  gagt_title_animate (gagt_title_type_credits);
+  gagt_title_animate (gagt_title_type);
 }
 
 /*
@@ -536,7 +479,7 @@ gagt_title_type_grid (void)
 void
 gagt_title_box_closed (void)
 {
-  if (title_anim != TITLE_STILL
+  if (title_steps
       && gagt_status_window && gagt_title_shown_live ())
     gagt_title_type_grid ();
 }

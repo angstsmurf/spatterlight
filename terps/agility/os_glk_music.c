@@ -47,7 +47,7 @@
  * notes and starts again at 0.)  agil.c asks for it with musiccmd(MUSIC_REPEAT_OWN).
  *
  * ?SongPlaying is true from the start of a song until the channel's
- * notification that it has ended, which arrives in gagt_event_wait_2();
+ * notification that it has ended, which arrives in gagt_event_wait();
  * ?SoundIsOn is true when the player has not turned the sound off and
  * there is a channel to play on.  With no channel (sound turned off in
  * the app, or the headless CheapGlk build) both stay false, as they were
@@ -57,12 +57,12 @@
  */
 
 #include "os_glk_internal.h"
+#include "filename.h"
 
 #ifdef SPATTERLIGHT
 
 #include <stdint.h>
 #include <strings.h>
-#include <unistd.h>
 
 #define GAGT_SND_USAGE 0x536e6420   /* giblorb_ID_Snd, 'Snd ' */
 
@@ -74,6 +74,19 @@
 /* A whole song may not run longer than this, in milliseconds: 10 minutes,
    about 53 MB of WAV.  The longest known runs about two. */
 #define GAGT_MAX_SONG_MS (10 * 60 * 1000)
+
+/* A .MUC file: a header of three words, the first the number of notes, and
+   three words for each note. */
+enum { MUC_HEADER_SIZE = 6, MUC_NOTE_SIZE = 6 };
+
+typedef struct {
+  unsigned frequency;      /* Hz, 0 for a rest */
+  unsigned duration;       /* Milliseconds */
+  unsigned pause;          /* Milliseconds of silence after it */
+} gagt_note_t;
+
+/* The header of a WAV file with nothing but samples in it. */
+enum { WAV_HEADER_SIZE = 44, WAV_RIFF_AT = 8 /* What "RIFF" counts from */ };
 
 /* The songs looked for, found or not, by songlist[] index; one more, at
    maxsong, for the game's own song, <game>.MUC. */
@@ -112,42 +125,33 @@ gagt_song_rank (const char *rest)
   return strcasecmp (rest, ".MUC") == 0 ? 0 : -1;
 }
 
-/*
- * The notes of a .MUC file as a mono 16-bit WAV, malloc'd, or NULL if the
- * file is not one.  Each note's square wave starts on its own first half
- * period, as the PC speaker's does when Sound() reprograms the timer.
- */
-static unsigned char *
-gagt_song_render (const unsigned char *data, long length, long *wavlength)
+static gagt_note_t
+gagt_song_note (const unsigned char *data, long index)
 {
-  long count, i, total_ms = 0;
-  uint64_t samples = 0, at = 0;
-  unsigned char *wav;
-  int16_t *out;
+  const unsigned char *p = data + MUC_HEADER_SIZE + MUC_NOTE_SIZE * index;
+  gagt_note_t note;
 
-  if (length < 6)
-    return NULL;
-  count = data[0] | (data[1] << 8);
-  if (count == 0 || 6 + 6 * count > length)
-    return NULL;
+  note.frequency = gagt_get_le16 (p);
+  note.duration = gagt_get_le16 (p + 2);
+  note.pause = gagt_get_le16 (p + 4);
+  return note;
+}
 
-  for (i = 0; i < count; i++)
-    {
-      const unsigned char *note = data + 6 + 6 * i;
-      total_ms += (note[2] | (note[3] << 8)) + (note[4] | (note[5] << 8));
-    }
-  if (total_ms <= 0 || total_ms > GAGT_MAX_SONG_MS)
-    return NULL;
+/* Where in the song a time falls, in samples.  Each part's length is
+   rounded where it ends, counted from the start of the song, so that no
+   rounding builds up. */
+static uint64_t
+gagt_song_sample (long ms)
+{
+  return (uint64_t) ms * GAGT_SAMPLE_RATE / 1000;
+}
 
-  /* Each part's length in samples is rounded where it ends, counted from
-     the start of the song, so that no rounding builds up. */
-  samples = (uint64_t) total_ms * GAGT_SAMPLE_RATE / 1000;
-  wav = malloc (44 + samples * 2);
-  if (!wav)
-    return NULL;
-
+/* The header of a mono 16-bit WAV with bytes bytes of samples. */
+static void
+gagt_wav_header (unsigned char *wav, uint32_t bytes)
+{
   memcpy (wav, "RIFF", 4);
-  gagt_put_le32 (wav + 4, (uint32_t) (36 + samples * 2));
+  gagt_put_le32 (wav + 4, WAV_HEADER_SIZE - WAV_RIFF_AT + bytes);
   memcpy (wav + 8, "WAVEfmt ", 8);
   gagt_put_le32 (wav + 16, 16);
   gagt_put_le16 (wav + 20, 1);                          /* PCM */
@@ -157,38 +161,65 @@ gagt_song_render (const unsigned char *data, long length, long *wavlength)
   gagt_put_le16 (wav + 32, 2);
   gagt_put_le16 (wav + 34, 16);
   memcpy (wav + 36, "data", 4);
-  gagt_put_le32 (wav + 40, (uint32_t) (samples * 2));
-  out = (int16_t *) (wav + 44);
+  gagt_put_le32 (wav + 40, bytes);
+}
+
+/*
+ * The notes of a .MUC file as a mono 16-bit WAV, malloc'd, or NULL if the
+ * file is not one.  Each note's square wave starts on its own first half
+ * period, as the PC speaker's does when Sound() reprograms the timer.
+ */
+static unsigned char *
+gagt_song_render (const unsigned char *data, long length, long *wavlength)
+{
+  long count, i, total_ms = 0;
+  uint64_t samples, at = 0;
+  unsigned char *wav;
+  int16_t *out;
+
+  if (length < MUC_HEADER_SIZE)
+    return NULL;
+  count = gagt_get_le16 (data);
+  if (count == 0 || MUC_HEADER_SIZE + MUC_NOTE_SIZE * count > length)
+    return NULL;
+
+  for (i = 0; i < count; i++)
+    {
+      gagt_note_t note = gagt_song_note (data, i);
+      total_ms += note.duration + note.pause;
+    }
+  if (total_ms <= 0 || total_ms > GAGT_MAX_SONG_MS)
+    return NULL;
+
+  samples = gagt_song_sample (total_ms);
+  wav = malloc (WAV_HEADER_SIZE + samples * 2);
+  if (!wav)
+    return NULL;
+  gagt_wav_header (wav, (uint32_t) (samples * 2));
+  out = (int16_t *) (wav + WAV_HEADER_SIZE);
 
   total_ms = 0;
   for (i = 0; i < count; i++)
     {
-      const unsigned char *note = data + 6 + 6 * i;
-      unsigned frequency = note[0] | (note[1] << 8);
-      unsigned duration = note[2] | (note[3] << 8);
-      unsigned pause = note[4] | (note[5] << 8);
-      uint64_t start = at, end, k;
+      gagt_note_t note = gagt_song_note (data, i);
+      uint64_t start = at, end;
 
-      total_ms += duration;
-      end = (uint64_t) total_ms * GAGT_SAMPLE_RATE / 1000;
-      for (k = start; k < end; k++)
+      total_ms += note.duration;
+      for (end = gagt_song_sample (total_ms); at < end; at++)
         {
           int16_t value = 0;
-          if (frequency > 0)
-            value = (((k - start) * frequency * 2 / GAGT_SAMPLE_RATE) & 1)
+          if (note.frequency > 0)
+            value = (((at - start) * note.frequency * 2 / GAGT_SAMPLE_RATE) & 1)
                     ? -GAGT_AMPLITUDE : GAGT_AMPLITUDE;
-          out[k] = value;     /* Little-endian hosts only, as the app's */
+          out[at] = value;     /* Little-endian hosts only, as the app's */
         }
-      at = end;
 
-      total_ms += pause;
-      end = (uint64_t) total_ms * GAGT_SAMPLE_RATE / 1000;
-      for (k = at; k < end; k++)
-        out[k] = 0;
-      at = end;
+      total_ms += note.pause;
+      for (end = gagt_song_sample (total_ms); at < end; at++)
+        out[at] = 0;
     }
 
-  *wavlength = (long) (44 + samples * 2);
+  *wavlength = (long) (WAV_HEADER_SIZE + samples * 2);
   return wav;
 }
 
@@ -214,8 +245,6 @@ gagt_song_load (int song, glui32 *resno)
   char *path;
   unsigned char *data, *wav;
   long length = 0, wavlength = 0;
-  char wavpath[1024];
-  int fd, written;
 
   if (song < 0 || song > maxsong
       || (song < maxsong && (!songlist || !songlist[song])))
@@ -253,22 +282,9 @@ gagt_song_load (int song, glui32 *resno)
   if (!wav)
     return FALSE;
 
-  fd = gagt_temp_resource_open ("agtsong", ".wav", wavpath, sizeof wavpath);
-  if (fd == -1)
-    {
-      free (wav);
-      return FALSE;
-    }
-  written = write (fd, wav, (size_t) wavlength) == wavlength;
+  entry->resno = gagt_temp_resource (GAGT_SND_USAGE, "agtsong", ".wav",
+                                     wav, wavlength);
   free (wav);
-  if (close (fd) != 0 || !written)
-    {
-      unlink (wavpath);
-      return FALSE;
-    }
-
-  entry->resno = gli_add_resource_from_path (GAGT_SND_USAGE, wavpath,
-                                             0, (glui32) wavlength);
   if (!entry->resno)
     return FALSE;
   entry->broken = FALSE;
@@ -340,6 +356,20 @@ gagt_music_notify (const event_t *event)
     gagt_now.playing = gagt_now.repeat = FALSE;
 }
 
+/* Stop, and forget the songs: the next game may have some too. */
+void
+gagt_music_reset (void)
+{
+  gagt_song_stop ();
+  if (gagt_channel)
+    glk_schannel_destroy (gagt_channel);
+  gagt_channel = NULL;
+  gagt_channel_tried = FALSE;
+  free (gagt_songs);
+  gagt_songs = NULL;
+  gagt_song_count = 0;
+}
+
 int
 musiccmd (int cmd, int song)
 {
@@ -384,17 +414,6 @@ musiccmd (int cmd, int song)
         }
       return 0;
 
-    case MUSIC_CLEANUP:
-      gagt_song_stop ();
-      if (gagt_channel)
-        glk_schannel_destroy (gagt_channel);
-      gagt_channel = NULL;
-      gagt_channel_tried = FALSE;   /* The next game may have songs too */
-      free (gagt_songs);
-      gagt_songs = NULL;
-      gagt_song_count = 0;
-      return 0;
-
     case MUSIC_SOUND_ON:
       sound_on = 1;
       return 0;
@@ -421,6 +440,11 @@ void
 gagt_music_notify (const event_t *event)
 {
   (void) event;
+}
+
+void
+gagt_music_reset (void)
+{
 }
 
 int

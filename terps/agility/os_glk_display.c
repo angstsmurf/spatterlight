@@ -31,42 +31,18 @@
 /*---------------------------------------------------------------------*/
 
 /*
- * Flag for if the user entered "help" as their last input, or if hints have
- * been silenced as a result of already using a Glk command.
- */
-static int gagt_help_requested = FALSE,
-           gagt_help_hints_silenced = FALSE;
-
-/*
- * gagt_display_register_help_request()
- * gagt_display_silence_help_hints()
  * gagt_display_provide_help_hint()
  *
- * Register a request for help, and print a note of how to get Glk command
- * help from the interpreter unless silenced.
+ * Print a note of how to get Glk command help from the interpreter, if the
+ * player has just asked the game for help.
  */
-void
-gagt_display_register_help_request (void)
-{
-  gagt_help_requested = TRUE;
-}
-
-void
-gagt_display_silence_help_hints (void)
-{
-  gagt_help_hints_silenced = TRUE;
-}
-
-
 static glui32
 gagt_display_provide_help_hint (glui32 current_style)
 {
-  if (gagt_help_requested && !gagt_help_hints_silenced)
+  if (gagt_help_take_hint ())
     {
       gagt_styled_string(style_Emphasized, "[Try 'glk help' for help on special interpreter"
                       " commands]\n");
-
-      gagt_help_requested = FALSE;
       return style_Emphasized;
     }
 
@@ -140,7 +116,7 @@ gagt_display_text_element (const glui32 *string,
        */
       style = gagt_select_style (&attribute_set);
       if (style != set_style
-          || (gagt_colours_enabled && attributes[index] != set_packed))
+          || (gagt_settings.colours && attributes[index] != set_packed))
         {
           gagt_put_run (string, marker, index);
           marker = index;
@@ -431,6 +407,7 @@ gagt_display_debug (void)
 {
   const gagt_string_t *current = gagt_get_current_buffer ();
   gagt_lineref_t line;
+  const int help_requested = gagt_help_take_request ();
   char buffer[256];
 
   glk_set_style (style_Preformatted);
@@ -466,13 +443,11 @@ gagt_display_debug (void)
       snprintf (buffer, sizeof(buffer),
                 "__,__->__ A=%-3d L=%-2d I=__ O=__ R=__ %s| ",
                 current->allocation, current->length,
-                gagt_help_requested ? "HR" : "__");
+                help_requested ? "HR" : "__");
       glk_put_string (buffer);
 
       glk_put_buffer_uni (current->data, current->length);
     }
-
-  gagt_help_requested = FALSE;
 }
 
 
@@ -501,7 +476,7 @@ gagt_output_flush (void)
    * routines present somewhat different output, and are responsible for
    * displaying both the page buffer _and_ any buffered current line text.
    */
-  switch (gagt_font_mode)
+  switch (gagt_settings.font_mode)
     {
     case FONT_AUTOMATIC:
       gagt_display_auto ();

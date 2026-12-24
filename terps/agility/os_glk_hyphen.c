@@ -212,6 +212,61 @@ gagt_hyphen_get_half (const glui32 *data, int length, char *half, int size)
   return TRUE;
 }
 
+/* The words either side of a hyphen at the end of a line. */
+typedef struct {
+  const glui32 *data;       /* the line with the hyphen */
+  int start, hyphen;        /* its last letters: data[start] to data[hyphen - 1] */
+  int indent;               /* where its text starts */
+  const glui32 *next_data;  /* the line after it */
+  int next_start, next_end; /* its first letters */
+  int next_length;          /* where its text ends */
+  int is_whole;             /* both halves are there, and fit below */
+  char left[GAGT_HYPHEN_HALF_SIZE], right[GAGT_HYPHEN_HALF_SIZE];
+                            /* the halves, lower cased */
+} gagt_hyphen_halves_t;
+
+/*
+ * gagt_hyphen_find_halves()
+ *
+ * Find the letters up to the hyphen ending line and those starting
+ * next_line.
+ */
+static void
+gagt_hyphen_find_halves (const gagt_lineref_t line,
+                         const gagt_lineref_t next_line,
+                         gagt_hyphen_halves_t *halves)
+{
+  int index;
+
+  halves->data = line->buffer.data;
+  halves->indent = line->indent;
+  halves->hyphen = line->indent + line->real_length - 1;
+  for (index = halves->hyphen; index > halves->indent; index--)
+    {
+      if (!gagt_uni_isalpha (halves->data[index - 1]))
+        break;
+    }
+  halves->start = index;
+
+  halves->next_data = next_line->buffer.data;
+  halves->next_start = next_line->indent;
+  halves->next_length = next_line->indent + next_line->real_length;
+  for (index = halves->next_start; index < halves->next_length; index++)
+    {
+      if (!gagt_uni_isalpha (halves->next_data[index]))
+        break;
+    }
+  halves->next_end = index;
+
+  halves->is_whole =
+      gagt_hyphen_get_half (halves->data + halves->start,
+                            halves->hyphen - halves->start,
+                            halves->left, sizeof (halves->left))
+      && gagt_hyphen_get_half (halves->next_data + halves->next_start,
+                               halves->next_end - halves->next_start,
+                               halves->right, sizeof (halves->right));
+}
+
 /* What the shape of a line break says about its hyphen. */
 typedef enum {
   GAGT_HYPHEN_JOIN,   /* drop the hyphen and join the halves */
@@ -223,27 +278,17 @@ typedef enum {
  * gagt_hyphen_shape()
  *
  * Settle the clear cases from the characters either side of the break, in
- * this order, and otherwise copy the two halves, lower cased, into left and
- * right (each of size bytes).
+ * this order.
  */
 static gagt_hyphen_shape_t
-gagt_hyphen_shape (const gagt_lineref_t line, const gagt_lineref_t next_line,
-                   char *left, char *right, int size)
+gagt_hyphen_shape (const gagt_hyphen_halves_t *halves)
 {
-  const glui32 *data, *next_data;
-  int hyphen, start, next_start, end, index;
-
-  /* The left half: the letters before the hyphen. */
-  data = line->buffer.data;
-  hyphen = line->indent + line->real_length - 1;
-  for (start = hyphen; start > line->indent; start--)
-    {
-      if (!gagt_uni_isalpha (data[start - 1]))
-        break;
-    }
+  const glui32 *data = halves->data, *next_data = halves->next_data;
+  const int start = halves->start, next_start = halves->next_start;
+  const int next_end = halves->next_end;
 
   /* A compound that already has a hyphen, "hack-and-", keeps this one. */
-  if (start > line->indent + 1 && data[start - 1] == '-'
+  if (start > halves->indent + 1 && data[start - 1] == '-'
       && gagt_uni_isalpha (data[start - 2]))
     return GAGT_HYPHEN_KEEP;
 
@@ -251,40 +296,29 @@ gagt_hyphen_shape (const gagt_lineref_t line, const gagt_lineref_t next_line,
    * So does a letter on its own, "T-shirt" or "t-handle", but a lower case
    * vowel is the first syllable of a word: "a-" and "round".
    */
-  if (hyphen - start == 1)
+  if (halves->hyphen - start == 1)
     return strchr (GAGT_HYPHEN_VOWELS, (int) data[start]) == NULL
            ? GAGT_HYPHEN_KEEP : GAGT_HYPHEN_JOIN;
-
-  /* The right half: the letters starting the next line. */
-  next_data = next_line->buffer.data;
-  next_start = next_line->indent;
-  end = next_line->indent + next_line->real_length;
-  for (index = next_start; index < end; index++)
-    {
-      if (!gagt_uni_isalpha (next_data[index]))
-        break;
-    }
 
   /*
    * A hyphen before something other than a letter is no word break:
    * "Pre-" and "1956".  Characters outside ASCII are left alone.
    */
-  if (index == next_start)
-    return next_start < end && next_data[next_start] < 128
+  if (next_end == next_start)
+    return next_start < halves->next_length && next_data[next_start] < 128
            ? GAGT_HYPHEN_KEEP : GAGT_HYPHEN_JOIN;
 
   /* More of a compound, "black-" and "and-white", keeps the hyphen too. */
-  if (index + 1 < end && next_data[index] == '-'
-      && gagt_uni_isalpha (next_data[index + 1]))
+  if (next_end + 1 < halves->next_length && next_data[next_end] == '-'
+      && gagt_uni_isalpha (next_data[next_end + 1]))
     return GAGT_HYPHEN_KEEP;
 
-  if (!gagt_hyphen_get_half (data + start, hyphen - start, left, size)
-      || !gagt_hyphen_get_half (next_data + next_start, index - next_start,
-                                right, size))
+  if (!halves->is_whole)
     return GAGT_HYPHEN_JOIN;
 
   /* A capital after a lower case letter starts a word: "Anglo-Saxon". */
-  if (gagt_uni_islower (data[hyphen - 1]) && gagt_uni_isupper (next_data[next_start]))
+  if (gagt_uni_islower (data[halves->hyphen - 1])
+      && gagt_uni_isupper (next_data[next_start]))
     return GAGT_HYPHEN_KEEP;
 
   return GAGT_HYPHEN_WORDS;
@@ -338,14 +372,15 @@ static int
 gagt_line_keeps_hyphen (const gagt_lineref_t line,
                         const gagt_lineref_t next_line)
 {
-  char left[GAGT_HYPHEN_HALF_SIZE], right[GAGT_HYPHEN_HALF_SIZE];
+  gagt_hyphen_halves_t halves;
   gagt_hyphen_shape_t shape;
 
-  shape = gagt_hyphen_shape (line, next_line, left, right, sizeof (left));
+  gagt_hyphen_find_halves (line, next_line, &halves);
+  shape = gagt_hyphen_shape (&halves);
   if (shape != GAGT_HYPHEN_WORDS)
     return shape == GAGT_HYPHEN_KEEP;
 
-  return gagt_hyphen_keep (left, right);
+  return gagt_hyphen_keep (halves.left, halves.right);
 }
 
 void

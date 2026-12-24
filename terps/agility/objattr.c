@@ -33,42 +33,29 @@ static int obj_kind_of(integer obj, int *firstobj)
   return -1;
 }
 
+/* The index in objflag[] of attribute id for the first object of kind t, and
+   its bit there in *ofs; -1 if that kind of object doesn't have it */
 long lookup_objflag(int id, int t, char *ofs)
 {
   if (id<0 || id>=oflag_cnt) return -1;
-  switch (t) 
-    {
-    case OBJ_KIND_ROOM: *ofs=attrtable[id].rbit; return attrtable[id].r;
-    case OBJ_KIND_NOUN: *ofs=attrtable[id].nbit; return attrtable[id].n; 
-    case OBJ_KIND_CREATURE: *ofs=attrtable[id].cbit; return attrtable[id].c; 
-    default: rprintf("INT ERROR: Invalid object type.\n");
-      return -1;
-    }
+  if (t<0 || t>=OBJ_KINDS) fatal("INTERNAL ERROR: Invalid object type.");
+  *ofs=attrtable[id].bit[t];
+  return attrtable[id].start[t];
 }
 
+/* Likewise for property id and objprop[] */
 long lookup_objprop(int id, int t)
 {
   if (id<0 || id>=oprop_cnt) return -1;
-  switch (t) 
-    {
-    case OBJ_KIND_ROOM: return proptable[id].r;
-    case OBJ_KIND_NOUN: return proptable[id].n;
-    case OBJ_KIND_CREATURE: return proptable[id].c;
-    default: rprintf("INT ERROR: Invalid object type.\n");
-      return -1;
-    }
+  if (t<0 || t>=OBJ_KINDS) fatal("INTERNAL ERROR: Invalid object type.");
+  return proptable[id].start[t];
 }
 
+/* The entries that each object of kind t takes in objflag[] or objprop[] */
 int num_oattrs(int t, rbool isflag)
 {
-  switch(t) 
-    {
-    case OBJ_KIND_ROOM: return isflag ? num_rflags : num_rprops;
-    case OBJ_KIND_NOUN: return isflag ? num_nflags : num_nprops;
-    case OBJ_KIND_CREATURE: return isflag ? num_cflags : num_cprops;
-    default: rprintf("INT ERROR: Invalid object type.\n");
-        return 0;
-    }
+  if (t<0 || t>=OBJ_KINDS) fatal("INTERNAL ERROR: Invalid object type.");
+  return isflag ? num_flags[t] : num_props[t];
 }
 
 static rbool op_simpflag(uchar *pf, char ofs, int op)
@@ -91,7 +78,6 @@ static long calcindex(integer obj, integer objbase, int ocnt, int base)
 
   if (base==-1) rval=-1;
   else rval=(obj-objbase)*ocnt + base;
-  /* rprintf("INDEX %d + %d::%d ==> %d\n",base,obj,ocnt,rval); */
   return rval;
 }
 
@@ -155,7 +141,7 @@ const char *get_objattr_str(int dtype,int id,long val)
       return propstr[ proptable[id].str_list + val ];
     return "";
   } else if (dtype==AGT_VAR) {
-    if (!vartable || !propstr || id<0 || id>VAR_NUM) return "";
+    if (!vartable || !propstr || id<0 || id>maxvar) return "";
     max_val=vartable[id].str_cnt;
     if (val<0) val=0;
     if (val>=max_val) val=max_val-1;
@@ -169,11 +155,11 @@ const char *get_objattr_str(int dtype,int id,long val)
       return (val ? "yes" : "no");
   } else if (dtype==AGT_FLAG) {
     /* This uses yes/no as defaults, not on/off */
-    if (flagtable && id>=0 && id<=FLAG_NUM) 
+    if (flagtable && id>=0 && id<=maxflag)
       return val ? flagtable[id].ystr : flagtable[id].nstr;
     else
       return val ? "on" : "off";
   } else
-    rprintf("INTERNAL ERROR: Invalid data type for get_objattr_str().");
+    fatal("INTERNAL ERROR: Invalid data type for get_objattr_str().");
   return "";
 }

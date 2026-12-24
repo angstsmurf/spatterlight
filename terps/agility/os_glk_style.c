@@ -450,8 +450,6 @@ gagt_select_style (gagt_attrset_t * attribute_set)
  * Off, as it starts, the windows are the theme's; "glk colours on" turns
  * the mode on.
  */
-int gagt_colours_enabled = FALSE;
-
 static const struct {
   const char *name;
   glui32 rgb;
@@ -605,7 +603,7 @@ gagt_colour_text (unsigned char packed)
   gagt_attrset_t attributes;
   int colour;
 
-  if (!gagt_colours_enabled)
+  if (!gagt_settings.colours)
     return;
   gagt_unpack_attributes (packed, &attributes);
   if (attributes.color == AGT_NORMAL)
@@ -632,7 +630,7 @@ gagt_colour_text (unsigned char packed)
 void
 gagt_colour_plain (void)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_NORMAL],
                          gagt_scheme[GAGT_SCHEME_BACK]);
 }
@@ -640,7 +638,7 @@ gagt_colour_plain (void)
 void
 gagt_colour_input (void)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_HIGHLIGHT],
                          gagt_scheme[GAGT_SCHEME_BACK]);
 }
@@ -648,7 +646,7 @@ gagt_colour_input (void)
 void
 gagt_colour_status (void)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_name_pc (gagt_scheme[GAGT_SCHEME_STATUS_FG],
                          gagt_scheme[GAGT_SCHEME_STATUS_BG]);
 }
@@ -667,7 +665,7 @@ gagt_colour_status (void)
 void
 gagt_colour_title_plain (void)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_plain ();
   else
     gagt_colour_name (zcolor_Default, zcolor_Default);
@@ -676,7 +674,7 @@ gagt_colour_title_plain (void)
 void
 gagt_colour_title_shadow (void)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_name_pc (GAGT_PC_LIGHTGRAY, gagt_scheme[GAGT_SCHEME_BACK]);
   else
     gagt_colour_name (GAGT_PC_COLOURS[GAGT_PC_LIGHTGRAY].rgb, zcolor_Default);
@@ -730,7 +728,7 @@ gagt_colour_clear_as (winid_t window, int on, int status)
 void
 gagt_colour_clear (winid_t window, int status)
 {
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     gagt_colour_clear_as (window, TRUE, status);
   else if (window)
     glk_window_clear (window);
@@ -746,10 +744,10 @@ int
 gagt_colours_set (int on)
 {
   on = on != 0;
-  if (on == gagt_colours_enabled)
+  if (on == gagt_settings.colours)
     return TRUE;
   gagt_output_flush ();
-  gagt_colours_enabled = on;
+  gagt_settings.colours = on;
   gagt_colour_clear_as (gagt_status_window, on, !gagt_title_owns_grid ());
   gagt_colour_clear_as (gagt_main_window, on, FALSE);
   glk_set_window (gagt_main_window);
@@ -781,7 +779,7 @@ gagt_colour_clear (winid_t window, int status)
 int
 gagt_colours_set (int on)
 {
-  gagt_colours_enabled = FALSE;
+  gagt_settings.colours = FALSE;
   return !on;
 }
 

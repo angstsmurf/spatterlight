@@ -46,6 +46,10 @@ static glui32 *gagt_status_buffer = NULL,
  */
 static int gagt_inside_delay = FALSE;
 
+/* The status line's width with Glk libraries that don't support separate
+   windows. */
+enum { GAGT_DEFAULT_STATUS_WIDTH = 76 };
+
 
 /*
  * agt_statline()
@@ -77,7 +81,7 @@ agt_statline (const char *cp_string)
 glui32
 gagt_status_normal_height (void)
 {
-  return gagt_extended_status_enabled ? 2 : 1;
+  return gagt_settings.extended_status ? 2 : 1;
 }
 
 void
@@ -91,10 +95,42 @@ gagt_status_set_height (glui32 rows)
 
 
 /*
+ * gagt_status_open()
+ *
+ * Create the status window above the main window, with one or two lines as
+ * selected by user options or flags, and set the interpreter's
+ * status_width.  We can live without a status window if we have to.
+ */
+void
+gagt_status_open (void)
+{
+  glk_stylehint_set (wintype_TextGrid, style_User1, stylehint_ReverseColor, 1);
+  gagt_status_window = glk_window_open (gagt_main_window,
+                                        winmethod_Above | winmethod_Fixed,
+                                        gagt_status_normal_height (),
+                                        wintype_TextGrid, 0);
+  if (gagt_status_window)
+    gagt_status_redraw ();
+  else
+    {
+      /*
+       * No status window, so set a suitable default status width.  In this
+       * case, we're using a value four characters less than the set screen
+       * width.  AGiliTy's status line code will fill to this width with
+       * justified text, and we add two characters of bracketing when
+       * displaying status lines for Glks that don't support separate windows,
+       * making a total of 78 characters, which should be fairly standard.
+       */
+      status_width = GAGT_DEFAULT_STATUS_WIDTH;
+    }
+}
+
+
+/*
  * gagt_status_blank_row()
  *
- * Fill a status row with reverse-video spaces, leaving the cursor at its
- * start and the status window current.
+ * Fill a row of the status window, which must be the current one, with
+ * reverse-video spaces, leaving the cursor at its start.
  */
 static void
 gagt_status_blank_row (glui32 width, glui32 row)
@@ -102,8 +138,7 @@ gagt_status_blank_row (glui32 width, glui32 row)
   glui32 index;
 
   glk_window_move_cursor (gagt_status_window, 0, row);
-  glk_set_window (gagt_status_window);
-  if (gagt_colours_enabled)
+  if (gagt_settings.colours)
     {
       /* The status line's own colours, not reversed. */
       glk_set_style (style_Normal);
@@ -137,6 +172,7 @@ gagt_status_update_extended (void)
       int exit;
 
       /* Clear the second status line only. */
+      glk_set_window (gagt_status_window);
       gagt_status_blank_row (width, 1);
 
       /*
@@ -190,6 +226,7 @@ gagt_status_update (void)
   if (height > 0)
     {
       gagt_colour_clear (gagt_status_window, TRUE);
+      glk_set_window (gagt_status_window);
       gagt_status_blank_row (width, 0);
 
       /* Call print_statline() to refresh status line buffer contents. */
@@ -209,7 +246,7 @@ gagt_status_update (void)
                         ? width : gagt_strlen_uni (gagt_status_buffer);
           glk_put_buffer_uni (gagt_status_buffer, print_width);
 
-          if (gagt_extended_status_enabled)
+          if (gagt_settings.extended_status)
             gagt_status_update_extended ();
         }
       else
@@ -284,13 +321,12 @@ gagt_status_print (void)
 void
 gagt_status_notify (void)
 {
-  if (!BATCH_MODE)
-    {
-      if (gagt_status_window)
-        gagt_status_update ();
-      else
-        gagt_status_print ();
-    }
+  if (BATCH_MODE)
+    return;
+  if (gagt_status_window)
+    gagt_status_update ();
+  else
+    gagt_status_print ();
 }
 
 
@@ -307,46 +343,25 @@ gagt_status_notify (void)
 void
 gagt_status_redraw (void)
 {
-  if (!BATCH_MODE)
-    {
-      if (gagt_status_window)
-        {
-          glui32 width, height;
-          /*
-           * Measure the status window, and update the interpreter's
-           * status_width variable.
-           */
-          glk_window_get_size (gagt_status_window, &width, &height);
-          status_width = width;
+  glui32 width, height;
 
-          /*
-           * Rearrange the status window, without changing its actual
-           * arrangement in any way.  This is a hack to work round
-           * incorrect window repainting in Xglk; it forces a complete
-           * repaint of affected windows on Glk window resize and
-           * arrange events, and works in part because Xglk doesn't
-           * check for actual arrangement changes in any way before
-           * invalidating its windows.  The hack should be harmless to
-           * Glk libraries other than Xglk, moreover, we're careful to
-           * activate it only on resize and arrange events.
-           */
-          gagt_status_set_height (height);
+  if (BATCH_MODE || !gagt_status_window)
+    return;
 
-          /*
-           * If the title screen is occupying the grid, repaint it rather
-           * than the status line.  During the initial animation we leave it
-           * alone, so an arrange event (including the one from growing the
-           * window) doesn't paint the whole title at once.
-           */
-          if (gagt_title_owns_grid ())
-            {
-              if (!gagt_title_is_animating ())
-                gagt_title_paint ();
-            }
-          else
-            gagt_status_update ();
-        }
-    }
+  /* Measure the status window for the interpreter. */
+  glk_window_get_size (gagt_status_window, &width, &height);
+  status_width = width;
+
+  /*
+   * If the title screen is occupying the grid, repaint it rather than the
+   * status line.  During the initial animation we leave it alone, so an
+   * arrange event (including the one from growing the window) doesn't paint
+   * the whole title at once.
+   */
+  if (!gagt_title_owns_grid ())
+    gagt_status_update ();
+  else if (!gagt_title_is_animating ())
+    gagt_title_paint ();
 }
 
 
@@ -359,18 +374,18 @@ gagt_status_redraw (void)
 void
 gagt_status_in_delay (int inside_delay)
 {
-  if (!BATCH_MODE)
-    {
-      /* Save the new delay status flag. */
-      gagt_inside_delay = inside_delay;
+  if (BATCH_MODE)
+    return;
 
-      /*
-       * Update just the second line of the status window display, if
-       * extended status is being displayed.
-       */
-      if (gagt_status_window && gagt_extended_status_enabled)
-        gagt_status_update_extended ();
-    }
+  /* Save the new delay status flag. */
+  gagt_inside_delay = inside_delay;
+
+  /*
+   * Update just the second line of the status window display, if extended
+   * status is being displayed.
+   */
+  if (gagt_status_window && gagt_settings.extended_status)
+    gagt_status_update_extended ();
 }
 
 

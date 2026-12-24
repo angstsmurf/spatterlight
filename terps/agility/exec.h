@@ -54,11 +54,6 @@ extern rbool was_metaverb; /* Was the verb that just executed a metaverb? */
 	     NOTIFY, SCORE, etc. */
 extern integer oldloc;  /* Save old location for NO_BLOCK_HOSTILE purposes */
 
-/* This fixes a bug in the original AGT spec, causing "actor, verb ..."
-   commands to misfire if there is more than one creature of the same
-   name. */
-extern integer *creat_fix;
-
 
 /* --------------------------------------------------------------------	*/
 /* Defined in PARSER.C 							*/
@@ -73,18 +68,17 @@ void set_cmd_objects(parse_rec *act, parse_rec *dorec, parse_rec *iorec);
 void raw_lineout(const char *s, rbool do_repl, 
 		 int context, const char *pword);
 void msgout(int msgnum,rbool add_nl);
-void sysmsg(int msgid,char *s);
+void sysmsg(int msgid,const char *s);
 void time_out(char *s, size_t size);  /* The game clock, as text */
-void reset_pronoun_mode(void);  /* A command starts */
 void set_message_verb(word w);  /* The word $verb$ prints */
 
 /* --------------------------------------------------------------------	*/
 /* Defined in EXEC.C 							*/
 /* -------------------------------------------------------------------- */
 void goto_room(int newroom);  /* Move the player */
-void alt_sysmsg(int msgid,char *s,
+void alt_sysmsg(int msgid,const char *s,
 		parse_rec *new_dobjrec,parse_rec *new_iobjrec);
-void sysmsgd(int msgid,char *s,parse_rec *new_dobj_rec);
+void sysmsgd(int msgid,const char *s,parse_rec *new_dobj_rec);
 
 rbool ask_question(int qnum);
 void increment_turn(void);
@@ -94,7 +88,7 @@ void animate_turn(void);
 rbool match_answer(char *ans, int anum);
 
 void look_room(void);
-void runptr(int i, descr_ptr dp[], char *msg, int msgid, 
+void runptr(int i, descr_ptr dp[], const char *msg, int msgid,
 	    parse_rec *nounrec,parse_rec *objrec);
 
 /* Game times, and the time arguments of the metacommands, are hhmm:
@@ -123,6 +117,13 @@ rbool it_door(int obj,word noun); /* Is obj a door? */
 rbool is_within(integer obj1, integer obj2, rbool stop_if_closed);
 #define TREE_WALK_MAX 40000L /* Steps up the object tree that mean a loop */
 rbool tree_step_up(int *item, long *steps);
+rbool climb_tree(int *item, int stop, rbool open_only);
+rbool room_flag_on(int n);   /* In the current room; n is 1-based */
+void set_room_flag(int n, rbool on);
+rbool room_pix_on(int n);
+integer find_named(word w);  /* A noun or creature, a visible one first */
+integer same_creature(integer who); /* One number for creatures alike */
+void clear_position(int i);  /* i is a noun index */
 rbool hostile_here(int i);   /* i is a creature index */
 int first_hostile_here(void); /* A creature number, or 0 */
 

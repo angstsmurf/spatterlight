@@ -1,13 +1,12 @@
-/*
- * os_glk_cosmos97.h -- the title typing of Cosmoserve 97's C_RUN.EXE.
- *
- * Data only, included once by os_glk_title.c after gagt_title_step_t; see the
- * comment there.  Each step rewrites the whole line as C_RUN.EXE does, so
- * the steps are not to be compressed.  auxfile.c (coscredit[]) holds the
- * finished lines; change the two together.
- */
+/* cosmos97.h -- the title of Cosmoserve 97, as its C_RUN.EXE types it      */
+/* C_RUN.EXE types the title into an empty box, as if at a terminal, and
+   corrects "BBS-Addicted" to "BBS-Enslaved" on the way.  These are that
+   program's own steps, taken from its code: wait for so many milliseconds
+   (its Delay() arguments), then write the text.  Each step rewrites the
+   whole of the line being typed, so they are not to be compressed.  Data
+   only, included once by auxfile.c. */
 
-static const gagt_title_step_t GAGT_COSMOS97_TITLE[] = {
+static const title_step_t cosmos97_steps[] = {
   {300, 16,  7, " C  "},
   {100, 16,  7, " C _ "},
   {100, 16,  7, " C O "},

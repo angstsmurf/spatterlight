@@ -53,42 +53,103 @@ static char *getname(int inum)
 
 
 
-typedef enum { SPEC_NOUN, SPEC_OBJECT, SPEC_NAME } spec_obj;
-
-static void print_special_obj(spec_obj i)
+/* NOUN, OBJECT or NAME, and what it is now; obj is NULL if that isn't
+   known */
+static void print_special_obj(const char *name, const integer *obj)
 {
-  int dval;
   char *s;
-  switch(i)
-    {
-    case SPEC_NOUN: dval=dobj; dbgprintf("NOUN"); break;
-    case SPEC_OBJECT: dval=iobj; dbgprintf("OBJECT"); break;
-    case SPEC_NAME: dval=actor; dbgprintf("NAME"); break;
-    default: 
-      dval=0; /* Silence compiler warnings. */
-      fatal("INTERNAL ERROR: Invalid *dval* in print_special_obj.");
-    }
-  if (dbgflagptr==NULL)  
-    /* This determines whether we are linked with agtout or agil */
-    return;
-  s=getname(dval);
-  dbgprintf("(%d:%s)",dval,s);
+
+  dbgprintf("%s",name);
+  if (obj==NULL) return;
+  s=getname(*obj);
+  dbgprintf("(%d:%s)",*obj,s);
   rfree(s);
 }
 
-/* [Var12=34], or [Var12] in agtout, which has no values (ptr is NULL).
-   A game can name one it doesn't have; that shows as [Var220=?]. */
-#define printval(str,index,ptr,max) do { \
-    dbgprintf("[%s%d",str,index); \
-    if (ptr==NULL) dbgprintf("]"); \
-    else if (index<0 || index>max) dbgprintf("=?]"); \
-    else dbgprintf("=%ld]",(long)ptr[index]); \
-  } while(0)
+#define LIVE_OBJ(which) (disasm_game==NULL ? NULL : disasm_game->which)
 
-int argout(int dtype, int dval, int argkind)
+
+/* The top of the stack, and its value if there is a game running */
+static void print_tos(void)
+{
+  long val;
+
+  if (disasm_game==NULL) dbgprintf("TOS");
+  else if (disasm_game->stack_top(&val)) dbgprintf("TOS(%ld)",val);
+  else dbgprintf("TOS(xxx)");
+}
+
+
+/* Start [Var12=34], or print all of [Var12] if there are no values.  A game
+   can name one it doesn't have; that shows as [Var220=?].  True if the
+   caller has a value to print, with print_value(). */
+static rbool print_index(const char *name, int index, int max)
+{
+  dbgprintf("[%s%d",name,index);
+  if (disasm_game==NULL) dbgprintf("]");
+  else if (index<0 || index>max) dbgprintf("=?]");
+  else return 1;
+  return 0;
+}
+
+static void print_value(long val)
+{
+  dbgprintf("=%ld]",val);
+}
+
+
+static void print_item(int dtype, int item)
 {
   char *s;
 
+  if (item==-1) {
+    print_special_obj("NAME",LIVE_OBJ(actor));
+    return;
+  }
+  s=getname(item);
+  if (dtype&(AGT_ITEM|AGT_CREAT|AGT_SELF|AGT_WORN))
+    dbgprintf("<%d:%s>",item,s);
+  else
+    dbgprintf("{%d:%s}",item,s);
+  rfree(s);
+}
+
+
+/* Message msgnum of the cnt in list, which is NULL if there are none */
+static void print_numbered_msg(const char *name, int msgnum,
+			       const descr_ptr *list, long cnt)
+{
+  if (msgnum>cnt || msgnum<1 || list==NULL)
+    dbgprintf("ILLEGAL MESSAGE");
+  else {
+    dbgprintf("(%s%d)",name,msgnum);
+    if (!dbg_nomsg)
+      print_msg(list[msgnum-1]);
+  }
+}
+
+
+/* The question and its answer, from wherever the game keeps them */
+static void print_question(int q)
+{
+  if (q<1 || q>num_question) return;
+  if (question!=NULL) {
+    dbgprintf("\nQ%d:%s\n",q,question[q-1]);
+    dbgprintf("[A:%s]",answer[q-1]);
+  } else if (quest_ptr!=NULL) {
+    dbgprintf("\nQ%d: ",q);
+    print_msg(quest_ptr[q-1]);
+    dbgprintf("[A:");
+    print_msg(ans_ptr[q-1]);
+  }
+}
+
+
+/* Print an argument of type dtype (AGT_).  dval is its operand, which is
+   not looked at if argkind says there is none.  Returns the number of
+   operands used, 0 or 1. */
+int argout(int dtype, int dval, int argkind)
+{
   if (dtype&AGT_VAR) dtype=AGT_VAR;
 
   if (argkind==ARG_VARIABLE)
@@ -97,31 +158,22 @@ int argout(int dtype, int dval, int argkind)
     if (dtype>=AGT_VAR && dtype!=AGT_NUM) 
       dbgprintf("ILL:");
     if (argkind==ARG_NOUN)
-      print_special_obj(SPEC_NOUN);
+      print_special_obj("NOUN",LIVE_OBJ(noun));
     else 
-      print_special_obj(SPEC_OBJECT);
+      print_special_obj("OBJECT",LIVE_OBJ(object));
     return 0;
   }
 
   if (!interp_arg) 
     dbgprintf("%d",dval);
   else {
-    if (dtype<AGT_VAR) {
-      if (dval==-1) 
-	print_special_obj(SPEC_NAME);
-      else {
-	s=getname(dval);
-	if (dtype&(AGT_ITEM|AGT_CREAT|AGT_SELF|AGT_WORN)) 
-	  dbgprintf("<%d:%s>",dval,s);
-	else 
-	  dbgprintf("{%d:%s}",dval,s);
-	rfree(s);	
-      }
-    } else if ( (dtype&AGT_VAR)!=0) {
+    if (dtype<AGT_VAR)
+      print_item(dtype,dval);
+    else if (dtype==AGT_VAR) {
       if (dval==-1) 
 	print_tos();
-      else
-	printval("Var",dval,dbgvarptr,VAR_NUM);
+      else if (print_index("Var",dval,maxvar))
+	print_value(disasm_game->var[dval]);
     } else switch(dtype) 
       {
       case AGT_TIME:
@@ -129,48 +181,32 @@ int argout(int dtype, int dval, int argkind)
       case AGT_NUM:  /* Numeric */
         dbgprintf("%d",dval);break;
       case AGT_FLAG:  /* Flag */
-	printval("Flg",dval,dbgflagptr,FLAG_NUM);break;
+	if (print_index("Flg",dval,maxflag))
+	  print_value(disasm_game->flag[dval]);
+	break;
       case AGT_ROOMFLAG: /* Roomflag */
         dbgprintf("RoomFlag%d",dval);break;
       case AGT_QUEST:  /* Question */
-	if (dval<=MaxQuestion && dval>=1 && question!=NULL) {
-	  dbgprintf("\nQ%d:%s\n",dval,question[dval-1]);
-	  dbgprintf("[A:%s]",answer[dval-1]);      
-	} else if (quest_ptr!=NULL) {
-	  dbgprintf("\nQ%d: ",dval);
-	  print_msg(quest_ptr[dval-1]);
-	  dbgprintf("[A:");
-	  print_msg(ans_ptr[dval-1]);
-	}
+	print_question(dval);
 	break;
       case AGT_MSG: /* Message */
-	if (dval>last_message || dval<1 || msg_ptr==NULL) 
-	  dbgprintf("ILLEGAL MESSAGE");
-	else {
-	  dbgprintf("(Msg%d)",dval);
-	  if (!dbg_nomsg)
-	    print_msg(msg_ptr[dval-1]);
-	}
+	print_numbered_msg("Msg",dval,msg_ptr,last_message);
 	break;
-      case AGT_ERR: /* Message */
-	if (dval>NUM_ERR || dval<1 || err_ptr==NULL) 
-	  dbgprintf("ILLEGAL MESSAGE");
-	else {
-	  dbgprintf("(Std%d)",dval);
-	  if (!dbg_nomsg) 
-	    print_msg(err_ptr[dval-1]);
-	}
+      case AGT_ERR: /* Standard message */
+	print_numbered_msg("Std",dval,err_ptr,num_errmsg);
 	break;
       case AGT_STR: /* String */
-	if (dval-1>=MAX_USTR || userstr==NULL) 
+	if (dval<1 || dval>num_userstr || userstr==NULL)
 	  dbgprintf("ILLEGAL STRING");
 	else 
-	  dbgprintf("\nStr%d:%s",dval,userstr[dval]);
+	  dbgprintf("\nStr%d:%s",dval,userstr[dval-1]);
 	break;
       case AGT_CNT: /* Counter */
-	printval("Cnt",dval,dbgcntptr,CNT_NUM);break;
+	if (print_index("Cnt",dval,maxcounter))
+	  print_value(disasm_game->counter[dval]);
+	break;
       case AGT_DIR: /* Direction */
-	if (dval>=1 && dval<=13) 
+	if (dval>=1 && dval<=NUM_DIRS+1)
 	  dbgprintf("%s",exitname[dval-1]);
 	else dbgprintf("ILL_DIR(%d)",dval);
 	break;
@@ -247,28 +283,36 @@ const opdef *disasm_op_start(int ipc, integer opc)
 }
 
 
+/* Print argument argnum (0 or 1) of token opc, whose definition is opdata,
+   with argout(), and return the number of operands that used.
+   RandomMessage's two are the first and last of a range, so the texts of
+   just those are left out unless full_random is set. */
+int disasm_arg(const opdef *opdata, integer opc, int optype, int argnum,
+	       int dval, rbool full_random)
+{
+  rbool save_dbg_nomsg;
+  int used;
+
+  save_dbg_nomsg=dbg_nomsg;
+  if (opc==ACT_RandomMessage && !full_random) dbg_nomsg=1;
+  used=argout(argnum==0 ? opdata->arg1 : opdata->arg2, dval,
+	      argnum==0 ? OPTYPE_ARG1(optype) : OPTYPE_ARG2(optype));
+  dbg_nomsg=save_dbg_nomsg;
+  return used;
+}
+
+
 void debug_cmd_out(int ipc,integer opc,int arg1,int arg2, int optype)
 {
   int j;
   const opdef *opdata;
-  rbool save_dbg_nomsg;
-
-  save_dbg_nomsg=0; /* Just to silence compiler warnings. */
 
   opdata=disasm_op_start(ipc,opc);
-  if (opdata!=NULL) {
-    if (opc==ACT_RandomMessage) { /* RandomMessage needs special handling */
-      save_dbg_nomsg=dbg_nomsg;
-      dbg_nomsg=1;
-    }
+  if (opdata!=NULL)
     for(j=0;j<opdata->argnum;j++) {
       dbgprintf("\t");
-      argout(j==0 ? opdata->arg1 : opdata->arg2 , j==0 ? arg1 : arg2,
-	     j==0 ? OPTYPE_ARG1(optype) : OPTYPE_ARG2(optype));
+      disasm_arg(opdata,opc,optype,j,j==0 ? arg1 : arg2,0);
     }
-    if (opc==ACT_RandomMessage) 
-      dbg_nomsg=save_dbg_nomsg;
-  }
   debug_newline(opc,1);
 }
 
@@ -292,7 +336,7 @@ void cmd_head_out(int i, rbool annotate)
     dbgprintf("  %d:%s instead of %d:%s\n",w,dict[w],syntbl[auxsyn[v]],
 	      dict[syntbl[auxsyn[v]]]);
   }
-  if (v>=BASE_VERB && v<BASE_VERB+DUMB_VERB && syntbl[synlist[v]]!=0)
+  if (v>=BASE_VERB && v<BASE_VERB+dummy_count() && syntbl[synlist[v]]!=0)
     w=syntbl[synlist[v]];  /* Replace dummy verbs with their first 
 			      synonyms */
   if (command[i].actor>0) {

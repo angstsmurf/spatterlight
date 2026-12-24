@@ -30,7 +30,7 @@ int take_list_line(void)
 
 /* ------------------------------------------------------------------- */
 /* Functions for doing basic manipulation of items and extracting      */
-/* nformation about these items                                         */
+/* information about these items                                         */
 /* (often used to blackbox the difference between nouns and creatures) */
 
 
@@ -44,7 +44,7 @@ rbool matchclass(int obj, int oclass)
 }
 
 
-/* Functions for getting bascic information about items */
+/* Functions for getting basic information about items */
 
 static const char *it_sdesc(int item)
 {
@@ -269,6 +269,21 @@ static void set_location(int item, int newloc)
 
 static long contweight(integer obj);
 
+/* Noun index i is nowhere in particular */
+void clear_position(int i)
+{
+  noun[i].pos_prep=0;
+  noun[i].pos_name=0;
+  noun[i].nearby_noun=0;
+  noun[i].position=NULL;
+}
+
+/* Noun index i is where its position text says, if it has one */
+void default_position(int i)
+{
+  noun[i].pos_prep=(noun[i].position!=NULL && noun[i].position[0]!=0) ? -1 : 0;
+}
+
 void it_reposition(int item,int newloc,rbool save_pos)
 {
   integer i;
@@ -278,13 +293,7 @@ void it_reposition(int item,int newloc,rbool save_pos)
     if (player_has(item)) totwt-=noun[item-first_noun].weight+contweight(item);
     if (it_loc(item)==LOC_PLAYER) totsize-=noun[item-first_noun].size;
     
-    /* Set position to NULL */
-    if (!save_pos) {
-      noun[item-first_noun].pos_prep=0;
-      noun[item-first_noun].pos_name=0;
-      noun[item-first_noun].nearby_noun=0;
-      noun[item-first_noun].position=NULL;
-    }
+    if (!save_pos) clear_position(item-first_noun);
     
     set_location(item,newloc);
 
@@ -307,12 +316,7 @@ void it_reposition(int item,int newloc,rbool save_pos)
   }
 
   nounloop(i) 
-    if (noun[i].nearby_noun==item) {
-      noun[i].nearby_noun=0;
-      noun[i].pos_prep=0;
-      noun[i].pos_name=0;
-      noun[i].position=NULL;
-    }
+    if (noun[i].nearby_noun==item) clear_position(i);
 }
 
 
@@ -320,7 +324,9 @@ void it_reposition(int item,int newloc,rbool save_pos)
 /* ------------------------------------------------------------------- */
 /*  Routines to deal with size and weight      */
 
-static long contsize(integer obj)
+/* The size or weight of everything in obj */
+typedef enum { SUM_SIZE, SUM_WEIGHT } sum_kind;
+static long contsum(integer obj, sum_kind kind)
 {
   int i;
   long net;
@@ -328,25 +334,23 @@ static long contsize(integer obj)
   net=0;
   contloop(i,obj) {
     if (tnoun(i)) 
-      net+=noun[i-first_noun].size;
-    if (!agt_is_magx())  /* Under Magx, size isn't recursive */
-      net+=contsize(i);
+      net+=(kind==SUM_WEIGHT) ? noun[i-first_noun].weight
+	: noun[i-first_noun].size;
+    /* Under Magx, size isn't recursive */
+    if (kind==SUM_WEIGHT || !agt_is_magx())
+      net+=contsum(i,kind);
   }
   return net;
 }
 
+static long contsize(integer obj)
+{
+  return contsum(obj,SUM_SIZE);
+}
+
 static long contweight(integer obj)
 {
-  int i;
-  long net;
-
-  net=0;
-  contloop(i,obj) {
-    if (tnoun(i)) 
-      net+=noun[i-first_noun].weight;
-    net+=contweight(i);
-  }
-  return net;
+  return contsum(obj,SUM_WEIGHT);
 }
 
 /* The weight the LoadWeight conditions test.  AGT 1.7's Load_Weight
@@ -376,20 +380,35 @@ rbool tree_step_up(int *item, long *steps)
   return 1;
 }
 
+/* Walk *item up the tree until it is stop, a room, the player, what they
+   wear or nowhere, or, if open_only, something closed.  Returns 0 on a
+   loop in the tree, with *item somewhere in it. */
+rbool climb_tree(int *item, int stop, rbool open_only)
+{
+  long steps;
+
+  for(steps=0;*item!=stop && *item>maxroom && *item!=LOC_WORN;) {
+    if (open_only && !it_open(*item)) break;
+    if (!tree_step_up(item,&steps)) return 0;
+  }
+  return 1;
+}
+
 rbool is_within(integer obj1, integer obj2, rbool stop_if_closed)
      /* True if obj1 is contained in obj2 */     
 {
   int i;
-  long steps;
 
-  for(i=obj1, steps=0; i!=obj2 && i>=maxroom && i!=LOC_WORN; ) {
-    if (!tree_step_up(&i,&steps)) return 0;
-    if (stop_if_closed && !it_open(i)) break;
-  }
-  return i==obj2;
+  if (obj1==obj2) return 1;
+  if (obj1<=maxroom || obj1==LOC_WORN) return 0;
+  i=it_loc(obj1);  /* obj1 itself may be closed */
+  if (i==obj1) return 0;  /* Klaustrophobia has one */
+  return climb_tree(&i,obj2,stop_if_closed) && i==obj2;
 }
 
 
+/* What the player can carry, by weight and by size */
+#define PLAYER_CAPACITY 100
 
 int check_fit(int obj1, int obj2)
      /* Does obj1 fit inside obj2?  Return one of the FIT_... values 
@@ -406,7 +425,7 @@ int check_fit(int obj1, int obj2)
   assert(tnoun(obj1)); /* This should have been checked earlier */
   if (obj2==LOC_WORN) obj2=LOC_PLAYER; 
 
-  if (obj2==LOC_PLAYER) size=weight=100;
+  if (obj2==LOC_PLAYER) size=weight=PLAYER_CAPACITY;
   else {
     assert(tnoun(obj2)); /* check_fit shouldn't be called otherwise */
     size=noun[obj2-first_noun].size;
@@ -484,16 +503,37 @@ rbool player_has(int item)
 }
 
 
-/* Is room flag flagnum (1-based; 0 is none) set in the current room? */
-static rbool room_flag_on(int flagnum)
+/* The room flags and PIX names of the current room, numbered from 1 as the
+   metacommands and nouns do; 0 is none and never set. */
+rbool room_flag_on(int n)
 {
-  return flagnum && (room[loc].flag_noun_bits & (1L<<(flagnum-1)));
+  return n>0 && (room[loc].flag_noun_bits & (1UL<<(n-1)))!=0;
+}
+
+void set_room_flag(int n, rbool on)
+{
+  if (on) room[loc].flag_noun_bits|=1UL<<(n-1);
+  else room[loc].flag_noun_bits&=~(1UL<<(n-1));
+}
+
+rbool room_pix_on(int n)
+{
+  return n>0 && (room[loc].PIX_bits & (1UL<<(n-1)))!=0;
+}
+
+/* Is w one of the n names, with its room flag or PIX bit on here? */
+static rbool name_is_here(word w, const word *names, int n, rbool (*is_on)(int))
+{
+  int i;
+
+  for(i=0;i<n;i++)
+    if (names[i]!=0 && names[i]==w && is_on(i+1)) return 1;
+  return 0;
 }
 
 static rbool scope_check(int item, rbool use_flags)
 {
   int curloc;
-  long steps;
 
  if (it_isglobal(item)) return 1;  /* Global objects always in scope. */
 
@@ -501,9 +541,7 @@ static rbool scope_check(int item, rbool use_flags)
  if (use_flags && room_flag_on(it_flagnum(item))) return 1;
 
  curloc=it_loc(item); /* Should work for nouns or creatures */
- steps=0;
- while (curloc>maxroom && curloc!=LOC_WORN && it_open(curloc))
-   if (!tree_step_up(&curloc,&steps)) return 0;
+ if (!climb_tree(&curloc,0,1)) return 0;
  if (curloc==LOC_PLAYER || curloc==LOC_WORN || curloc==loc+first_room) return 1;
  else return 0;
 }
@@ -574,7 +612,7 @@ rbool islit(void)
 /* Is item visible to player? */
 /* visible only works for "normal" items; if the object could 
    be a virtual object (i.e. with negative item number), then use
-   gen_visible() below */
+   genvisible() below */
 rbool visible(int item)
 {
   assert(item>=0);
@@ -588,43 +626,52 @@ rbool visible(int item)
     return player_has(item);
 }
 
-rbool genvisible(parse_rec *dob)
+/* What sort of virtual object a pronoun stands for: its record only says
+   that it is a pronoun. */
+static int pronoun_kind(word w)
 {
   int i;
 
+  if (globalnoun!=NULL)
+    for(i=0;i<numglobal;i++)
+      if (globalnoun[i]==w) return D_GLOBAL;
+  for(i=0;i<MAX_FLAG_NOUN;i++)
+    if (flag_noun[i]!=0 && flag_noun[i]==w) return D_FLAG;
+  for(i=0;i<MAX_PIX;i++)
+    if (pix_name[i]!=0 && pix_name[i]==w) return D_PIX;
+  return D_INTERN;
+}
+
+rbool genvisible(parse_rec *dob)
+{
+  int info;
+
   if (dob->obj>0) return visible(dob->obj);
   
-  if (dob->info==D_INTERN) {
+  info=dob->info;
+  if (info==D_PRO) {
+    if (dob->obj==0) return 0;  /* It doesn't stand for anything yet */
+    info=pronoun_kind(-dob->obj);
+  }
+  if (info==D_INTERN) {
     if (dob->obj!=-ext_code[wdoor]) return 1;
     return islit(); /* If item is a is a door */
   }
-  if (dob->info==D_GLOBAL || dob->info==D_NUM) return 1;
-  if (dob->info==D_FLAG) {
-    for(i=0;i<MAX_FLAG_NOUN;i++)  /* Flag nouns */
-      if (flag_noun[i]!=0 && dob->obj==-flag_noun[i]
-	  && (room[loc].flag_noun_bits & (1L<<i))!=0)
-	 return 1;
-    return 0;
-  }
-  if (dob->info==D_PIX) {
-    for(i=0;i<MAX_PIX;i++)  /* PIX names */
-      if (pix_name[i]!=0 && dob->obj==-pix_name[i] && 
-	  (room[loc].PIX_bits & (1L<<i))!=0)
-	return 1;
-    return 0;
-  }
-  fatal("INTERNAL ERROR: Invalid gen_visible type.");
+  if (info==D_GLOBAL || info==D_NUM) return 1;
+  if (info==D_FLAG)
+    return name_is_here(-dob->obj,flag_noun,MAX_FLAG_NOUN,room_flag_on);
+  if (info==D_PIX)
+    return name_is_here(-dob->obj,pix_name,MAX_PIX,room_pix_on);
+  fatal("INTERNAL ERROR: Invalid genvisible type.");
   return 0;
 }
 
 
 
 
-/* Need to find a noun related to w */
-/* If there is an object with name w in scope, it returns 0
-   (since the object will have already been added to the menu).
-   if there are none, it returns the first object with name w. */
-static integer find_related(word w)
+/* The first visible noun or creature named w, else the first one named w,
+   else 0. */
+integer find_named(word w)
 {
   int i;
   int item;
@@ -652,42 +699,48 @@ static rbool it_shows_contents(int item)
   return item==LOC_PLAYER || item==LOC_WORN || troom(item) || it_open(item);
 }
 
-/* Call visit on each root of the scope: what the player carries and
-   wears, the current room, and the global things and those whose room
-   flag is set.  The visitor walks into contents itself. */
-static void for_each_scope_root(void (*visit)(integer item, void *ctx),
-				void *ctx)
-{
-  int i;
+typedef void (*scope_visitor)(integer item, void *ctx);
 
-  visit(LOC_PLAYER,ctx);
-  visit(LOC_WORN,ctx);
-  visit(loc+first_room,ctx);
-  nounloop(i)
-    if (noun[i].isglobal || room_flag_on(noun[i].flagnum))
-      visit(i+first_noun,ctx);
-  creatloop(i)
-    if (creature[i].isglobal || room_flag_on(creature[i].flagnum))
-      visit(i+first_creat,ctx);
-}
-
-
-static void add_to_scope(integer item, void *ctx)
+/* Call visit on item, on what a noun is related to, and on everything that
+   can be seen inside it */
+static void visit_with_contents(integer item, scope_visitor visit, void *ctx)
 {
   integer i;
 
-  if (tnoun(item)) {
-    noun[item-first_noun].scope=1;
-    i=find_related(noun[item-first_noun].related_name);
-    if (i!=0) {
-      if (tnoun(i)) noun[i-first_noun].scope=1;
-      else if (tcreat(i)) creature[i-first_creat].scope=1;
-    }
-  }
-  else if (tcreat(item)) creature[item-first_creat].scope=1;
+  if (tnoun(item) || tcreat(item)) visit(item,ctx);
   if (it_shows_contents(item))
-    contloop(i,item) 
-      add_to_scope(i,ctx);
+    contloop(i,item)
+      visit_with_contents(i,visit,ctx);
+  if (tnoun(item)) {
+    i=find_named(noun[item-first_noun].related_name);
+    if (i!=0) visit(i,ctx);
+  }
+}
+
+/* Call visit on each noun and creature in scope: what the player carries
+   and wears, what is in the current room, and the global things and those
+   whose room flag is set.  A thing may be visited more than once. */
+static void for_each_in_scope(scope_visitor visit, void *ctx)
+{
+  int i;
+
+  visit_with_contents(LOC_PLAYER,visit,ctx);
+  visit_with_contents(LOC_WORN,visit,ctx);
+  visit_with_contents(loc+first_room,visit,ctx);
+  nounloop(i)
+    if (noun[i].isglobal || room_flag_on(noun[i].flagnum))
+      visit_with_contents(i+first_noun,visit,ctx);
+  creatloop(i)
+    if (creature[i].isglobal || room_flag_on(creature[i].flagnum))
+      visit_with_contents(i+first_creat,visit,ctx);
+}
+
+
+static void mark_in_scope(integer item, void *ctx)
+{
+  (void)ctx;
+  if (tnoun(item)) noun[item-first_noun].scope=1;
+  else if (tcreat(item)) creature[item-first_creat].scope=1;
 }
 
 
@@ -697,7 +750,7 @@ void compute_scope(void)
 
   nounloop(i) noun[i].scope=0;
   creatloop(i) creature[i].scope=0;
-  for_each_scope_root(add_to_scope,NULL);
+  for_each_in_scope(mark_in_scope,NULL);
 }
 
 void compute_seen(void)
@@ -771,21 +824,9 @@ static void add_mnoun(noun_list *nl, int n)
 }
 
 
-/* This adds mitem and everything it contains */
 static void add_mitem(integer item, void *ctx)
 {
-  noun_list *nl=ctx;
-  integer i;
-
-  if (tnoun(item) || tcreat(item)) add_mnoun(nl,item);
-  if (it_shows_contents(item))
-    contloop(i,item) 
-      add_mitem(i,nl);
-  /* Need to check related nouns */
-  if (tnoun(item)) {
-    i=find_related(noun[item-first_noun].related_name);
-    if (i!=0) add_mnoun(nl,i);
-  }
+  add_mnoun(ctx,item);
 }
 
 
@@ -833,7 +874,7 @@ int *get_nouns(void)
   for(i=0;i<MAX_FLAG_NOUN;i++)
     if (room_flag_on(i+1))
       add_mnoun(&nl,-flag_noun[i]);
-  for_each_scope_root(add_mitem,&nl);
+  for_each_in_scope(add_mitem,&nl);
   qsort(nl.list,nl.leng,sizeof(int),cmp_nouns);
   return nl.list;
 }
@@ -848,18 +889,6 @@ static void rundesc(int i, descr_ptr dptr[],const char *shortdesc, int msgid)
     raw_lineout(shortdesc,1,MSG_DESC,NULL);
   else sysmsg(msgid,"$You$ see nothing unexpected.");
 } 
-
-/* The classic runtimes' List_Contents (AGT 1.7 DESCRIBE.PA4; checked
-   against RUN.EXE 1.35) differs from the Master's Edition one in three
-   ways: below the top level each entry ends in " (in the <noun>)" and
-   shows no position; what an INVISIBLE noun holds is not listed; and
-   EXAMINE lists a noun's contents a level down with no "Which contains:"
-   above them.  It also indents two spaces a level where we keep three:
-   the Glk front end tells a list from a paragraph by its indentation,
-   and descriptions indented three spaces are common.  The runtimes of
-   Cosmoserve and Shades of Gray (the 1992 and 1991 releases, tried in
-   DOSBox-X) list the same way.  Not 1.8x (see agt_is_classic_runtime). */
-
 
 void it_describe(int dob)
 {
@@ -977,8 +1006,6 @@ static rbool print_obj(int obj,int ind_lev,rbool by_sdesc)
 /* Prints out s on a line of its own if obj isn't INVISIBLE */
 /* by_sdesc: always use the short description (show_contents() in a
    classic game) */
-/* parent_descr is true if the parent has been described, false
-   otherwise (say if the parent is invisible). */
 /* ind_lev=indentation level */
 /* Return 1 if we actually printed something, 0 if obj is invisible */
 {
@@ -1039,6 +1066,16 @@ static rbool print_obj(int obj,int ind_lev,rbool by_sdesc)
 }
 
 
+/* The classic runtimes' List_Contents (AGT 1.7 DESCRIBE.PA4; checked
+   against RUN.EXE 1.35) differs from the Master's Edition one in three
+   ways: below the top level each entry ends in " (in the <noun>)" and
+   shows no position; what an INVISIBLE noun holds is not listed; and
+   EXAMINE lists a noun's contents a level down with no "Which contains:"
+   above them.  It also indents two spaces a level where we keep three:
+   the Glk front end tells a list from a paragraph by its indentation,
+   and descriptions indented three spaces are common.  The runtimes of
+   Cosmoserve and Shades of Gray (the 1992 and 1991 releases, tried in
+   DOSBox-X) list the same way.  Not 1.8x (see agt_is_classic_runtime). */
 static int list_contents(int obj,int ind_lev,rbool by_sdesc)
 /* obj=object to list contents of; ind_lev=indentation level */
 /* Returns number of objects contained in obj that were listed */
@@ -1085,7 +1122,7 @@ static void *compute_addr(int obj, int prop, const prop_struct *ptable)
   int ofs;
   void *base;
 
-  if (DIAG)
+  if (diag_mode)
     rprintf("(Accessing %s->%s)\n",dict[it_name(obj)],ptable[prop].name);
   if (troom(obj)) {
     base=(void*)(&room[obj-first_room]);
@@ -1165,26 +1202,34 @@ void setattr(int obj, int prop, rbool val)
 
 
 /* ------------------------------------------------------------------- */
-/*  This sets up the creat_fix[] array, which is used to determine the */
-/*  scan ranges for addressed creatures in cases where there is more */
-/*  than one creature of the same name */
+/*  Creatures with the same name and adjective count as one when a      */
+/*  COMMAND names its actor: without this, "actor, verb ..." commands   */
+/*  misfire if there is more than one creature of the same name.        */
+
+static integer *creat_fix;  /* By creature index: the first one like it */
 
 void init_creat_fix(void)
 {
   int i,j;
 
   creat_fix=rmalloc(rangefix(creat_count())*sizeof(integer));
-  for(i=0;i<creat_count();i++)
-    creat_fix[i]=i+first_creat;  
-  for(i=0;i<creat_count();i++)
-    if (creat_fix[i]==i+first_creat)  /* That is, it hasn't changed. */
-      for(j=i+1;j<creat_count();j++)
-	if (creature[i].name==creature[j].name &&
-	    creature[i].adj==creature[j].adj)
-	  creat_fix[j]=i+first_creat;  /* That is, j --> i */  
+  for(i=0;i<creat_count();i++) {
+    for(j=0;j<i;j++)
+      if (creature[i].name==creature[j].name &&
+	  creature[i].adj==creature[j].adj)
+	break;
+    creat_fix[i]=j+first_creat;
+  }
 }
 
 void free_creat_fix(void)
 {
   rfree(creat_fix);
+}
+
+/* The creature that stands for who.  Anything else (2 for EVERYBODY, -1
+   for a REDIRECT data line) stands for itself. */
+integer same_creature(integer who)
+{
+  return tcreat(who) ? creat_fix[who-first_creat] : who;
 }

@@ -31,102 +31,64 @@
 /*---------------------------------------------------------------------*/
 
 /*
- * gagt_get_user_file()
+ * gagt_prompt_fileref()
  *
- * Get a file name from the user through Glk's prompt (a file selection
- * dialog in Spatterlight and Gargoyle), and open it with fopen() in mode
- * fdtype: the interpreter reads and writes its files through stdio, not
- * through Glk streams.  Front-ended by get_user_file(), which converts the
- * AGT file type into Glk usage and filemode, and a mode for fopen().
+ * Ask the user for a file through Glk's prompt (a file selection dialog in
+ * Spatterlight and Gargoyle).  NULL if there is none, or if it is to be
+ * read and does not exist.
  */
-static genfile
-gagt_get_user_file (glui32 usage, glui32 fmode, const char *fdtype,
-                    filetype ft)
+frefid_t
+gagt_prompt_fileref (glui32 usage, glui32 fmode)
 {
   frefid_t fileref;
-  genfile retfile;
-  assert (fdtype);
 
-  /* Try to get a Glk file reference with these attributes. */
   fileref = glk_fileref_create_by_prompt (usage, fmode, 0);
-  if (!fileref)
-    return NULL;
-
-  /*
-   * Reject the file reference if we're expecting to read from it,
-   * and the referenced file doesn't exist.
-   */
-  if (fmode == filemode_Read && !glk_fileref_does_file_exist (fileref))
+  if (fileref && fmode == filemode_Read
+      && !glk_fileref_does_file_exist (fileref))
     {
       glk_fileref_destroy (fileref);
       return NULL;
     }
-
-  retfile = fopen (glkunix_fileref_get_filename (fileref), fdtype);
-  glk_fileref_destroy (fileref);
-  return retfile;
+  return fileref;
 }
 
 
 /*
  * get_user_file()
  *
- * Get a file name from the user for the given AGT file type, and open it.
+ * Get a file name from the user for the given AGT file type, and open it
+ * with fopen(): the interpreter reads and writes its files through stdio,
+ * not through Glk streams.
  */
 genfile
 get_user_file (int type)
 {
-  glui32 usage = 0, fmode = 0;
-  filetype ft = fNONE;
-  char *fdtype;
-  genfile retfile;
+  /* What the prompt and fopen() want for each type. */
+  static const struct {
+    glui32 usage, fmode;
+    const char *fopen_mode;
+  } kinds[] = {
+    [AGT_SCRIPT]    = {fileusage_Transcript, filemode_Write, "w"},
+    [AGT_SAVE]      = {fileusage_SavedGame, filemode_Write, "wb"},
+    [AGT_RESTORE]   = {fileusage_SavedGame, filemode_Read, "rb"},
+    [AGT_LOG_READ]  = {fileusage_InputRecord, filemode_Read, "r"},
+    [AGT_LOG_WRITE] = {fileusage_InputRecord, filemode_Write, "w"}
+  };
+  frefid_t fileref;
+  genfile retfile = NULL;
 
   gagt_output_flush ();
 
-  /* Map AGiliTy type to Glk usage and filemode. */
-  switch (type)
+  if (type < 0 || type >= (int) (sizeof (kinds) / sizeof (kinds[0])))
+    gagt_fatal ("GLK: Unknown file type encountered");
+
+  fileref = gagt_prompt_fileref (kinds[type].usage, kinds[type].fmode);
+  if (fileref)
     {
-    case AGT_SCRIPT:
-      ft = fSCR;
-      usage = fileusage_Transcript;
-      fmode = filemode_Write;
-      break;
-
-    case AGT_SAVE:
-      ft = fSAV;
-      usage = fileusage_SavedGame;
-      fmode = filemode_Write;
-      break;
-
-    case AGT_RESTORE:
-      ft = fSAV;
-      usage = fileusage_SavedGame;
-      fmode = filemode_Read;
-      break;
-
-    case AGT_LOG_READ:
-      ft = fLOG;
-      usage = fileusage_InputRecord;
-      fmode = filemode_Read;
-      break;
-
-    case AGT_LOG_WRITE:
-      ft = fLOG;
-      usage = fileusage_InputRecord;
-      fmode = filemode_Write;
-      break;
-
-    default:
-      gagt_fatal ("GLK: Unknown file type encountered");
+      retfile = fopen (glkunix_fileref_get_filename (fileref),
+                       kinds[type].fopen_mode);
+      glk_fileref_destroy (fileref);
     }
-
-  /* From these, determine a mode for the fopen() call. */
-  if (fmode == filemode_Write)
-    fdtype = usage == fileusage_SavedGame ? "wb" : "w";
-  else
-    fdtype = usage == fileusage_SavedGame ? "rb" : "r";
-
-  retfile = gagt_get_user_file (usage, fmode, fdtype, ft);
 
   gagt_debug ("get_user_file", "type=%d -> %p", type, retfile);
   return retfile;
@@ -149,6 +111,25 @@ set_default_filenames (fc_type fc)
 }
 
 
+/* The named file as a Glk stream; NULL if it can't be opened, or is to be
+   read and does not exist. */
+static strid_t
+gagt_named_stream (const char *name, glui32 fmode)
+{
+  frefid_t fref;
+  strid_t str = NULL;
+
+  fref = glk_fileref_create_by_name (fileusage_SavedGame
+                                     | fileusage_BinaryMode, (char *) name, 0);
+  if (!fref)
+    return NULL;
+  if (fmode != filemode_Read || glk_fileref_does_file_exist (fref))
+    str = glk_stream_open_file (fref, fmode, 0);
+  glk_fileref_destroy (fref);
+  return str;
+}
+
+
 /*
  * agt_write_named_file()
  * agt_read_named_file()
@@ -160,15 +141,9 @@ set_default_filenames (fc_type fc)
 rbool
 agt_write_named_file (const char *name, const char *data, long len)
 {
-  frefid_t fref;
   strid_t str;
 
-  fref = glk_fileref_create_by_name (fileusage_SavedGame
-                                     | fileusage_BinaryMode, (char *) name, 0);
-  if (!fref)
-    return FALSE;
-  str = glk_stream_open_file (fref, filemode_Write, 0);
-  glk_fileref_destroy (fref);
+  str = gagt_named_stream (name, filemode_Write);
   if (!str)
     return FALSE;
   glk_put_buffer_stream (str, (char *) data, (glui32) len);
@@ -179,23 +154,12 @@ agt_write_named_file (const char *name, const char *data, long len)
 char *
 agt_read_named_file (const char *name, long *len)
 {
-  frefid_t fref;
   strid_t str;
   char *buf = NULL, chunk[4096];
   long n = 0, cap = 0;
   glui32 got;
 
-  fref = glk_fileref_create_by_name (fileusage_SavedGame
-                                     | fileusage_BinaryMode, (char *) name, 0);
-  if (!fref)
-    return NULL;
-  if (!glk_fileref_does_file_exist (fref))
-    {
-      glk_fileref_destroy (fref);
-      return NULL;
-    }
-  str = glk_stream_open_file (fref, filemode_Read, 0);
-  glk_fileref_destroy (fref);
+  str = gagt_named_stream (name, filemode_Read);
   if (!str)
     return NULL;
   while ((got = glk_get_buffer_stream (str, chunk, sizeof chunk)) > 0)

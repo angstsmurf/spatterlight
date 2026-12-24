@@ -92,6 +92,7 @@
 
 #include <ctype.h>
 #include "agility.h"
+#include "filename.h"
 #include "interp.h"
 #include "exec.h"
 #include "klaus.h"
@@ -307,6 +308,7 @@ void agil_option(int optnum,char *optstr[], rbool setflag, rbool lastpass)
   else if (!agt_option(optnum,optstr,setflag)) /* Platform specific options */
     rprintf("Invalid option %s\n",optstr[0]);
 }
+#undef opt
 
 
 
@@ -397,8 +399,7 @@ static rbool end_answer(const char *s)
       writeln("Insufficient memory to support UNDO");
       return 0;
     }
-    putstate(undo_state);
-    return 1;
+    return putstate(undo_state);
   }
   if (tolower(s[0])=='q' || tolower(s[0])==lang->quit_key) {
     quitflag=1;
@@ -616,6 +617,19 @@ static int alloc_states(void)
   return can_save;
 }
 
+/* Let the disassembler show values; the arrays have just been allocated */
+static void show_state_in_disasm(void)
+{
+  static game_state now;
+
+  now.flag=flag;
+  now.counter=agt_counter;
+  now.var=agt_var;
+  now.noun=&dobj; now.object=&iobj; now.actor=&actor;
+  now.stack_top=peek_stack;
+  disasm_game=&now;
+}
+
 static int init(void)
 {
   int i;
@@ -624,7 +638,6 @@ static int init(void)
   init_creat_fix();
   if (!agx_file) dict[0][0]=0;  /*  Turn "ANY" into "" */
   l_stat[0]=r_stat[0]=0; /* Clear the status line */
-/*  lactor=lobj=lnoun=NULL;*/
   tscore=old_score=objscore=0;
   turncnt=0;
   curr_time=start_time;
@@ -633,21 +646,20 @@ static int init(void)
   first_visit_flag=newlife_flag=room_firstdesc=1;
   curr_lives=max_lives;
 
-  if (FLAG_NUM<0) FLAG_NUM=0;
-  dbgflagptr=flag=rmalloc(sizeof(rbool)*(FLAG_NUM+1)); 
-  for(i=0;i<=FLAG_NUM;i++) 
+  if (maxflag<0) maxflag=0;
+  flag=rmalloc(sizeof(rbool)*(maxflag+1));
+  for(i=0;i<=maxflag;i++)
     flag[i]=0;
-  dbgcntptr=agt_counter=rmalloc(sizeof(short)*(CNT_NUM+1));
-  for(i=0;i<=CNT_NUM;i++)
+  agt_counter=rmalloc(sizeof(short)*(maxcounter+1));
+  for(i=0;i<=maxcounter;i++)
     {agt_counter[i]=-1;}
-  dbgvarptr=agt_var=rmalloc(sizeof(*agt_var)*(VAR_NUM+1));
-  for(i=0;i<=VAR_NUM;i++)
+  agt_var=rmalloc(sizeof(*agt_var)*(maxvar+1));
+  for(i=0;i<=maxvar;i++)
     agt_var[i]=0;
+  show_state_in_disasm();
 
   for(i=0;i<noun_count();i++) {
-    if (noun[i].position==NULL || noun[i].position[0]=='\0') 
-      noun[i].pos_prep=0;
-    else noun[i].pos_prep=-1;
+    default_position(i);
     noun[i].pos_name=0;
     noun[i].initpos=noun[i].position;
   }
@@ -683,7 +695,7 @@ static void fix_dummy(void)
     dictionary indices, not actual strings) */
 
   if (!PURE_DUMMY) {
-    for(i=0;i<DUMB_VERB && i<50+MAX_SUB;i++)
+    for(i=0;i<dummy_count() && i<50+num_sub;i++)
       dict[ syntbl[auxsyn[i+BASE_VERB]] ][5]=' ';
 	   /* Convert underscores into spaces: 
 	      i.e. 'dummy_verb5' -> 'dummy verb5' */
@@ -692,7 +704,7 @@ static void fix_dummy(void)
   }
 
   if (!PURE_SUBNAME)     /* Replace the 'e' by a space */
-    for(i=0;i<MAX_SUB;i++)
+    for(i=0;i<num_sub;i++)
       snprintf(dict[sub_name[i]],25,"subroutin %d",i+1);
   /* This must be no longer than 25 characters with the terminating null */
   
@@ -709,8 +721,6 @@ static void fix_dummy(void)
   }
 }
 
-
-/* char *v */
 
 /* print_license's text after the heading, one entry to a line */
 static const char *const license_text[]={
@@ -839,7 +849,7 @@ static void reset_options(fc_type fc)
 {
   bold_mode=0;
   mars_fix=0; no_auxsyn=0;
-  debug_disambig=0;debug_any=1;
+  trace_disambig=0;debug_any=1;
   dbg_nomsg=1; /* Supress output of MSG arguments to metacommands */
   textbold=0;debug_mode=0;aver=0;
   verboseflag=1;notify_flag=0;logflag=0;menu_mode=0;
@@ -862,8 +872,7 @@ static void load_game(fc_type fc)
   if (!read_agx(fc,0) && !readagt(fc,0)) 
     fatal("Unable to load game.");
   if (have_opt) 
-    menu_mode=opt_data[5];   /* See agtread.c for discussion of OPT file
-				format */
+    menu_mode=opt_data[OPT_MENU_MODE];
   read_game_config(fc,1); /* Second pass, now the game is loaded */
   if (min_ver>AGIL_VERID) {
     if (FORCE_VERSION) 
@@ -879,6 +888,15 @@ static void load_game(fc_type fc)
   klaus_setup();
 }
 
+/* Print the intro and wait for a key; returns 0 if there is no intro */
+rbool show_intro(void)
+{
+  if (intro_ptr.size<=0) return 0;
+  print_descr(intro_ptr,1);
+  wait_return();
+  return 1;
+}
+
 /* The intro (before or after the title, as the game asks), the title and
    the instructions/information menu */
 static void show_opening(fc_type fc)
@@ -888,8 +906,7 @@ static void show_opening(fc_type fc)
 
   if (intro_first && intro_ptr.size>0) {
     agt_clrscr();
-    print_descr(intro_ptr,1);
-    wait_return();
+    show_intro();
   }
   if (agt_is_me()) {
     musiccmd(MUSIC_REPEAT_OWN,0); /* MRUN plays <game>.MUC on repeat from the start */
@@ -909,15 +926,12 @@ static void show_opening(fc_type fc)
     else if (choice=='a') print_license();
   } while ( (choice=='i' && have_ins) || choice=='a');
   close_ins_file();
-  if (!intro_first && intro_ptr.size>0) {
-    print_descr(intro_ptr,1);
-    wait_return();
-    agt_clrscr();
-  }
+  if (!intro_first && show_intro()) agt_clrscr();
 }
 
-static fc_type setup_game(fc_type fc)
-/* game_name is the common filename of the AGT game files */
+/* Load the game and show its opening; returns 0 if it has no rooms, and
+   so nothing to play. */
+static rbool setup_game(fc_type fc)
 {
   int can_save;
 
@@ -930,7 +944,7 @@ static fc_type setup_game(fc_type fc)
     set_test_mode(fc);
   start_interface(fc);
   show_opening(fc);
-  if (maxroom<first_room) {close_game();exit(EXIT_SUCCESS);}
+  if (maxroom<first_room) return 0;
   set_statline();
   if (can_save==0) {
     writeln("[Insufficient memory to support SAVE, RESTORE, or UNDO]");
@@ -939,7 +953,7 @@ static fc_type setup_game(fc_type fc)
     writeln("[Insufficient memory to support UNDO]");
   do_look=do_autoverb=1;
   newroom();  
-  return fc;
+  return 1;
 }
 
 
@@ -949,7 +963,6 @@ static void close_game(void)
     agx_close_descr();
   else
     close_descr();
-  musiccmd(MUSIC_CLEANUP,-1);  /* Clean up */
   close_interface();
 
  /* Now free everything in sight; this _shouldn't_ be necessary,
@@ -973,9 +986,12 @@ void run_game(fc_type fc)
       release_file_context(&fc);
       if (next!=NULL)
 	reset_random();  /* As if the next part were a new run */
-      fc=setup_game(new_game());
+      fc=new_game();
     }
-    else setup_game(fc);
+    if (!setup_game(fc)) {
+      close_game();
+      exit(EXIT_SUCCESS);
+    }
     pending=PENDING_NONE;
     mainloop();
     next=(hooks!=NULL) ? hooks->next_part() : NULL;
@@ -1076,6 +1092,6 @@ void set_default_options(void)
   debug_parse=0;
   DEBUG_AGT_CMD=0;
   DEBUG_EXEC_VERB=0;
-  DEBUG_DISAMBIG=0;
+  show_disambig=0;
   DEBUG_SMSG=0;
 }

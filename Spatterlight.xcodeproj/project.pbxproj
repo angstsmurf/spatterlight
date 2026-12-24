@@ -442,6 +442,7 @@
 		9650389609F2CD6D0083E64E /* agtread.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C109F29EE10083E64E /* agtread.c */; };
 		9650389709F2CD6D0083E64E /* agxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C209F29EE10083E64E /* agxfile.c */; };
 		9650389809F2CD6D0083E64E /* auxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C309F29EE10083E64E /* auxfile.c */; };
+		AC710000000000000000B131 /* titlefile.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A038 /* titlefile.c */; };
 		9650389909F2CD6D0083E64E /* debugcmd.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C609F29EE10083E64E /* debugcmd.c */; };
 		9650389A09F2CD6D0083E64E /* disassemble.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C709F29EE10083E64E /* disassemble.c */; };
 		9650389B09F2CD6D0083E64E /* exec.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C809F29EE10083E64E /* exec.c */; };
@@ -720,6 +721,7 @@
 		AC710000000000000000B002 /* agtread.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C109F29EE10083E64E /* agtread.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B003 /* agxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C209F29EE10083E64E /* agxfile.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B004 /* auxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C309F29EE10083E64E /* auxfile.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
+		AC710000000000000000B132 /* titlefile.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A038 /* titlefile.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B005 /* filename.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031CA09F29EE10083E64E /* filename.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B006 /* gamedata.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031CB09F29EE10083E64E /* gamedata.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
 		AC710000000000000000B007 /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E509F29EE10083E64E /* util.c */; settings = {COMPILER_FLAGS = "-DGLK -w"; }; };
@@ -748,6 +750,7 @@
 		AC710000000000000000B117 /* os_glk_title.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A017 /* os_glk_title.c */; };
 		AC710000000000000000B118 /* os_glk_commands.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A018 /* os_glk_commands.c */; };
 		AC710000000000000000B119 /* os_glk_input.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A019 /* os_glk_input.c */; };
+		AC710000000000000000B130 /* os_glk_event.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A02E /* os_glk_event.c */; };
 		AC710000000000000000B11A /* os_glk_files.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01A /* os_glk_files.c */; };
 		AC710000000000000000B11B /* os_glk_pictures.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01C /* os_glk_pictures.c */; };
 		AC710000000000000000B11C /* os_glk_music.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01D /* os_glk_music.c */; };
@@ -2722,6 +2725,7 @@
 		965031C109F29EE10083E64E /* agtread.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = agtread.c; sourceTree = "<group>"; };
 		965031C209F29EE10083E64E /* agxfile.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = agxfile.c; sourceTree = "<group>"; };
 		965031C309F29EE10083E64E /* auxfile.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = auxfile.c; sourceTree = "<group>"; };
+		AC710000000000000000A038 /* titlefile.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = titlefile.c; sourceTree = "<group>"; };
 		965031C409F29EE10083E64E /* changes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = changes.txt; sourceTree = "<group>"; };
 		965031C509F29EE10083E64E /* config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config.h; sourceTree = "<group>"; };
 		965031C609F29EE10083E64E /* debugcmd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = debugcmd.c; sourceTree = "<group>"; };
@@ -3494,6 +3498,21 @@
 		AC710000000000000000A006 /* dutch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dutch.c; sourceTree = "<group>"; };
 		AC710000000000000000A028 /* language.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = language.c; sourceTree = "<group>"; };
 		AC710000000000000000A02D /* message.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = message.c; sourceTree = "<group>"; };
+		AC710000000000000000A02E /* os_glk_event.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_event.c; sourceTree = "<group>"; };
+		AC710000000000000000A02F /* os_glk_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = os_glk_internal.h; sourceTree = "<group>"; };
+		AC710000000000000000A030 /* cosmos97.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cosmos97.h; sourceTree = "<group>"; };
+		AC710000000000000000A031 /* klaus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = klaus.h; sourceTree = "<group>"; };
+		AC710000000000000000A032 /* classicsave.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = classicsave.h; sourceTree = "<group>"; };
+		AC710000000000000000A033 /* dutch.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dutch.h; sourceTree = "<group>"; };
+		AC710000000000000000A034 /* agt2agx.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = agt2agx.c; sourceTree = "<group>"; };
+		AC710000000000000000A035 /* agtifid_main.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = agtifid_main.c; sourceTree = "<group>"; };
+		AC710000000000000000A036 /* agxwrite.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = agxwrite.c; sourceTree = "<group>"; };
+		AC710000000000000000A037 /* agxfile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = agxfile.h; sourceTree = "<group>"; };
+		AC710000000000000000A03D /* toolargs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = toolargs.h; sourceTree = "<group>"; };
+		AC710000000000000000A03C /* toolargs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = toolargs.c; sourceTree = "<group>"; };
+		AC710000000000000000A03B /* agxwrite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = agxwrite.h; sourceTree = "<group>"; };
+		AC710000000000000000A03A /* recfile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = recfile.h; sourceTree = "<group>"; };
+		AC710000000000000000A039 /* filename.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = filename.h; sourceTree = "<group>"; };
 		AC710000000000000000A02C /* objattr.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = objattr.c; sourceTree = "<group>"; };
 		AC710000000000000000A02B /* verbs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = verbs.c; sourceTree = "<group>"; };
 		AC710000000000000000A02A /* dict.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dict.c; sourceTree = "<group>"; };
@@ -5363,12 +5382,21 @@
 				AC710000000000000000A01B /* opcodes.h */,
 				AC710000000000000000A027 /* stdmsg.h */,
 				AC710000000000000000A029 /* language.h */,
+				AC710000000000000000A02F /* os_glk_internal.h */,
+				AC710000000000000000A030 /* cosmos97.h */,
+				AC710000000000000000A031 /* klaus.h */,
+				AC710000000000000000A032 /* classicsave.h */,
+				AC710000000000000000A033 /* dutch.h */,
 				965031BB09F29EE10083E64E /* agil.c */,
 				965031C109F29EE10083E64E /* agtread.c */,
 				AC710000000000000000A001 /* agtifid.c */,
 				AC710000000000000000A002 /* agtifid.h */,
+				AC710000000000000000A037 /* agxfile.h */,
+				AC710000000000000000A039 /* filename.h */,
+				AC710000000000000000A03A /* recfile.h */,
 				965031C209F29EE10083E64E /* agxfile.c */,
 				965031C309F29EE10083E64E /* auxfile.c */,
+				AC710000000000000000A038 /* titlefile.c */,
 				965031C609F29EE10083E64E /* debugcmd.c */,
 				965031C709F29EE10083E64E /* disassemble.c */,
 				965031C809F29EE10083E64E /* exec.c */,
@@ -5408,6 +5436,7 @@
 				AC710000000000000000A022 /* os_glk_box.c */,
 				AC710000000000000000A018 /* os_glk_commands.c */,
 				AC710000000000000000A019 /* os_glk_input.c */,
+				AC710000000000000000A02E /* os_glk_event.c */,
 				AC710000000000000000A01A /* os_glk_files.c */,
 				AC710000000000000000A01C /* os_glk_pictures.c */,
 				AC710000000000000000A01D /* os_glk_music.c */,
@@ -5416,6 +5445,12 @@
 				AC710000000000000000A026 /* globals_interp.c */,
 				965031BE09F29EE10083E64E /* agilstub.c */,
 				965031C009F29EE10083E64E /* agtout.c */,
+				AC710000000000000000A034 /* agt2agx.c */,
+				AC710000000000000000A035 /* agtifid_main.c */,
+				AC710000000000000000A036 /* agxwrite.c */,
+				AC710000000000000000A03B /* agxwrite.h */,
+				AC710000000000000000A03C /* toolargs.c */,
+				AC710000000000000000A03D /* toolargs.h */,
 				965031D609F29EE10083E64E /* os_curses.c */,
 				965031D709F29EE10083E64E /* os_dos.c */,
 				965031DA09F29EE10083E64E /* os_none.c */,
@@ -9202,6 +9237,7 @@
 				AC710000000000000000B002 /* agtread.c in Sources */,
 				AC710000000000000000B003 /* agxfile.c in Sources */,
 				AC710000000000000000B004 /* auxfile.c in Sources */,
+				AC710000000000000000B132 /* titlefile.c in Sources */,
 				AC710000000000000000B005 /* filename.c in Sources */,
 				AC710000000000000000B006 /* gamedata.c in Sources */,
 				AC710000000000000000B007 /* util.c in Sources */,
@@ -9448,6 +9484,7 @@
 				965038A609F2CD6D0083E64E /* util.c in Sources */,
 				9650389709F2CD6D0083E64E /* agxfile.c in Sources */,
 				9650389809F2CD6D0083E64E /* auxfile.c in Sources */,
+				AC710000000000000000B131 /* titlefile.c in Sources */,
 				9650389C09F2CD6D0083E64E /* filename.c in Sources */,
 				965038A209F2CD6D0083E64E /* parser.c in Sources */,
 				9650389B09F2CD6D0083E64E /* exec.c in Sources */,
@@ -9486,6 +9523,7 @@
 				AC710000000000000000B121 /* os_glk_box.c in Sources */,
 				AC710000000000000000B118 /* os_glk_commands.c in Sources */,
 				AC710000000000000000B119 /* os_glk_input.c in Sources */,
+				AC710000000000000000B130 /* os_glk_event.c in Sources */,
 				AC710000000000000000B11A /* os_glk_files.c in Sources */,
 				AC710000000000000000B11B /* os_glk_pictures.c in Sources */,
 				AC710000000000000000B11C /* os_glk_music.c in Sources */,

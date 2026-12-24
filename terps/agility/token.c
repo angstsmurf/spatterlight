@@ -1,4 +1,4 @@
-/*  token.c-- handles metacommand execution               */
+/*  token.c-- runs the individual metacommand tokens      */
 /* Copyright (C) 1996-1999,2001  Robert Masenten          */
 /* This program may be redistributed under the terms of the
    GNU General Public License, version 2; see agility.h for details. */
@@ -156,14 +156,6 @@ static void move_in_dir(int obj, int dir)
 }
 
 
-/* ------------------------------------------------------------------- */
-/*  Stack routines:   Manipulating the expression stack                */
-/* ------------------------------------------------------------------- */
-
-static long *stack=NULL;
-static int sp=0; /* Stack pointer */
-static int stacksize=0; /* Actual space allocated to the stack */
-
 /* User string i+1 = s, cut to fit */
 static void set_userstr(int i, const char *s)
 {
@@ -181,6 +173,14 @@ void read_userstr(int i)
   set_userstr(i,tmpstr);
   rfree(tmpstr);
 }
+
+/* ------------------------------------------------------------------- */
+/*  Stack routines:   Manipulating the expression stack                */
+/* ------------------------------------------------------------------- */
+
+static long *stack=NULL;
+static int sp=0; /* Stack pointer */
+static int stacksize=0; /* Actual space allocated to the stack */
 
 void init_stack(void)
 {
@@ -228,30 +228,27 @@ long pop_expr_stack(void)
 /* Texts used by more than one metacommand.  DivideVariable and the stack's
    divide and modulo share one wording; ComputeRemainder has its own. */
 static const char MSG_DIV_ZERO[]="GAME ERROR: Division by zero.";
-static char MSG_NO_STDMSG[]  /* sysmsg takes char * */
-  ="GAME ERROR: Standard message not defined.";
+static const char MSG_NO_STDMSG[]=
+  "GAME ERROR: Standard message not defined.";
 static const char MSG_SEE_PICTURE[]="Would you like to see the picture?";
 static const char MSG_YES_OR_NO[]="Yes or no? ";
 
-/* The stack opcodes, in their order from ACT_AddStack */
-enum { STACK_ADD, STACK_SUB, STACK_MULT, STACK_DIV, STACK_MOD };
-
-static void op_stack(int opnum) 
+static void op_stack(int opc)
 {
   long n1,n2;
   n1=pop_stack(); n2=pop_stack();
-  switch(opnum) 
+  switch(opc)
     {
-    case STACK_ADD: n1=n1+n2; break;
-    case STACK_SUB: n1=n1-n2; break;
-    case STACK_MULT: 
+    case ACT_AddStack: n1=n1+n2; break;
+    case ACT_SubStack: n1=n1-n2; break;
+    case ACT_MultStack:
       if (mult_rangecheck(n1,n2)) n1=n1*n2; 
       break;
-    case STACK_DIV: 
+    case ACT_DivStack:
       if (n2!=0) n1=n1/n2; 
       else writeln(MSG_DIV_ZERO);
       break;
-    case STACK_MOD: 
+    case ACT_ModStack:
       if (n2!=0) n1=n1%n2; 
       else writeln(MSG_DIV_ZERO);
       break;
@@ -260,13 +257,12 @@ static void op_stack(int opnum)
   push_stack(n1);
 }
 
-/* This is called from the disassembler */
-void print_tos(void)
+/* The value on top of the stack; false if there is none */
+rbool peek_stack(long *val)
 {
-  if (sp>0) 
-    dbgprintf("TOS(%ld)",stack[sp-1]);
-  else 
-    debugout("TOS(xxx)");
+  if (sp<=0) return 0;
+  *val=stack[sp-1];
+  return 1;
 }
 
 
@@ -281,57 +277,78 @@ void print_tos(void)
 static int open_loc(int item)
 {
   int i;
-  long steps;
 
   i=it_loc(item);
-  steps=0;
-  while(i>maxroom && i!=LOC_WORN && it_open(i) && tree_step_up(&i,&steps))
-    ;
+  climb_tree(&i,0,1);
   return i;
 }
 
-/* The conditions that come in two forms, on a thing given as the
-   argument and on the noun: one body for both. */
-static int obj_cond(int opc, int obj, int arg)
+/* Some conditions come in two forms, on a thing given as the argument and
+   on the noun.  Returns the first form of the second, and any other
+   condition as it is. */
+static int plain_cond(int opc)
 {
   switch(opc) {
-    case COND_Present: case COND_NOUNPresent:
+    case COND_NOUNPresent: return COND_Present;
+    case COND_NOUNIsWearing: return COND_IsWearing;
+    case COND_NOUNIsCarrying: return COND_IsCarrying;
+    case COND_NOUNIsNowhere: return COND_IsNowhere;
+    case COND_NOUNIsSomewhere: return COND_IsSomewhere;
+    case COND_NOUNInRoom: return COND_InRoom;
+    case COND_NOUNIsLocated: return COND_IsLocated;
+    case COND_NOUNIsOn: return COND_IsON;
+    case COND_NOUNIsOff: return COND_IsOFF;
+    case COND_NOUNIsOpen: return COND_IsOpen;
+    case COND_NOUNIsClosed: return COND_IsClosed;
+    case COND_NOUNIsLocked: return COND_IsLocked;
+    case COND_NOUNIsUnLocked: return COND_IsUnLocked;
+    case COND_NOUNIsEdible: return COND_IsEdible;
+    case COND_NOUNIsDrinkable: return COND_IsDrinkable;
+    case COND_NOUNIsPoisonous: return COND_IsPoisonous;
+    case COND_NOUNIsMovable: return COND_IsMovable;
+    default: return opc;
+  }
+}
+
+/* Those conditions, on obj.  Anything else leaves *handled 0. */
+static int obj_cond(int opc, int obj, int arg, rbool *handled)
+{
+  switch(opc) {
+    case COND_Present:
       return in_scope_noflag(obj);
-    case COND_IsWearing: case COND_NOUNIsWearing:
+    case COND_IsWearing:
       return is_within(obj,LOC_WORN,1);
-    case COND_IsCarrying: case COND_NOUNIsCarrying:
+    case COND_IsCarrying:
       return is_within(obj,LOC_PLAYER,1); 
-    case COND_IsNowhere: case COND_NOUNIsNowhere:
+    case COND_IsNowhere:
       return it_loc(obj)==0;
-    case COND_IsSomewhere: case COND_NOUNIsSomewhere:
+    case COND_IsSomewhere:
       return it_loc(obj)!=0;
-    case COND_InRoom: case COND_NOUNInRoom:
+    case COND_InRoom:
       return !player_has(obj) && in_scope(obj);
-    case COND_IsLocated: case COND_NOUNIsLocated:
+    case COND_IsLocated:
       return it_loc(obj)==arg;
-    case COND_IsON: case COND_NOUNIsOn:
+    case COND_IsON:
       return it_on(obj);
-    case COND_IsOFF: case COND_NOUNIsOff:
+    case COND_IsOFF:
       return !it_on(obj);
-    case COND_IsOpen: case COND_NOUNIsOpen:
+    case COND_IsOpen:
       return it_open(obj);
-    case COND_IsClosed: case COND_NOUNIsClosed:
+    case COND_IsClosed:
       return !it_open(obj);
-    case COND_IsLocked: case COND_NOUNIsLocked:
+    case COND_IsLocked:
       return tnoun(obj) && noun[obj-first_noun].locked;
-    case COND_IsUnLocked: case COND_NOUNIsUnLocked:
+    case COND_IsUnLocked:
       return !tnoun(obj) || !noun[obj-first_noun].locked;
-    case COND_IsEdible: case COND_NOUNIsEdible:
+    case COND_IsEdible:
       return tnoun(obj) && noun[obj-first_noun].edible;
-    case COND_IsDrinkable: case COND_NOUNIsDrinkable:
+    case COND_IsDrinkable:
       return tnoun(obj) && noun[obj-first_noun].drinkable;
-    case COND_IsPoisonous: case COND_NOUNIsPoisonous:
+    case COND_IsPoisonous:
       return tnoun(obj) && noun[obj-first_noun].poisonous;
-    case COND_IsMovable: case COND_NOUNIsMovable:
+    case COND_IsMovable:
       return tnoun(obj) && noun[obj-first_noun].movable;
-    default:
-      writeln("INTERNAL ERROR: Bad obj_cond value.");
-      return 2;
+    default: *handled=0; return 0;
   }
 }
 
@@ -342,6 +359,8 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
 {
   int i;
 
+  if (plain_cond(opc)!=opc)
+    return obj_cond(plain_cond(opc),dobj,arg1,handled);
   switch(opc)
     {
     case COND_IsCarryingTreasure:          /* CarryTreas */
@@ -350,23 +369,8 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
       contloop(i,LOC_WORN)
 	if (tnoun(i) && noun[i-first_noun].points>=arg1) return 1;	
       return 0;
-    case COND_Present: case COND_IsWearing: case COND_IsCarrying:
-    case COND_IsNowhere: case COND_IsSomewhere: case COND_InRoom:
-    case COND_IsLocated: case COND_IsON: case COND_IsOFF:
-    case COND_IsOpen: case COND_IsClosed: case COND_IsLocked:
-    case COND_IsUnLocked: case COND_IsEdible: case COND_IsDrinkable:
-    case COND_IsPoisonous: case COND_IsMovable:
-      return obj_cond(opc,arg1,arg2);
     case COND_Together:return open_loc(arg1)==open_loc(arg2);
     case COND_IsGroupMember:return it_group(arg1);
-    case COND_NOUNPresent: case COND_NOUNIsWearing: case COND_NOUNIsCarrying:
-    case COND_NOUNIsNowhere: case COND_NOUNIsSomewhere: case COND_NOUNInRoom:
-    case COND_NOUNIsLocated: case COND_NOUNIsOn:
-    case COND_NOUNIsOff: case COND_NOUNIsOpen: case COND_NOUNIsClosed:
-    case COND_NOUNIsLocked: case COND_NOUNIsUnLocked: case COND_NOUNIsEdible:
-    case COND_NOUNIsDrinkable: case COND_NOUNIsPoisonous:
-    case COND_NOUNIsMovable:
-      return obj_cond(opc,dobj,arg1);
     case COND_NOUNpointsEquals:return tnoun(dobj) && noun[dobj-first_noun].points==arg1;
     case COND_NOUNpointsGT:return tnoun(dobj) && noun[dobj-first_noun].points>arg1;
     case COND_NOUNpointsLT:return tnoun(dobj) && noun[dobj-first_noun].points<arg1;
@@ -382,7 +386,7 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
     case COND_OBJECTIsWoman:return tcreat(iobj) && creature[iobj-first_creat].gender==GENDER_WOMAN; /* woman */
     case COND_OBJECTIsThing:return tcreat(iobj) && creature[iobj-first_creat].gender==GENDER_THING; /* thing */      
     case COND_ObjectIsCreature:return do_disambig==DISAMBIG_NOUN || tcreat(iobj);
-    case COND_ObjectPresent:return (do_disambig==DISAMBIG_NOUN || obj_cond(COND_Present,iobj,0));
+    case COND_ObjectPresent:return (do_disambig==DISAMBIG_NOUN || in_scope_noflag(iobj));
       /* OR and NOT are handled higher up. */
       /* The following are all v1.8x metacommands */
     case COND_IsHostile:return tcreat(arg1) && creature[arg1-first_creat].hostile;
@@ -397,7 +401,7 @@ static int cond_object(int opc, int arg1, int arg2, rbool *handled)
     case COND_CanGo: 
       i=it_room(arg1);
       return troom(i) && troom(room[i-first_room].path[arg2-1]);
-    default: *handled=0; return 0;
+    default: return obj_cond(opc,arg1,arg2,handled);
     }
 }
 
@@ -435,11 +439,9 @@ static int cond_state(int opc, int arg1, int arg2)
     case COND_RoomNeedsLight:return room[loc].light!=0;
     case COND_FlagON:return flag[arg1];
     case COND_FlagOFF:return !flag[arg1];
-    case COND_RoomFlagOn:return room[loc].flag_noun_bits & (1 << (arg1-1) );
-    case COND_RoomFlagOff:
-      return !(room[loc].flag_noun_bits & (1 << (arg1-1) ) );
-    case COND_Room_PixHere:
-      return room[loc].PIX_bits & (1 << (arg1-1) ); /* Room Pix here? */
+    case COND_RoomFlagOn:return room_flag_on(arg1);
+    case COND_RoomFlagOff:return !room_flag_on(arg1);
+    case COND_Room_PixHere:return room_pix_on(arg1); /* Room Pix here? */
     case COND_ScoreEquals:return tscore==arg1;
     case COND_ScoreGT:return tscore>arg1;
     case COND_ScoreLT:return tscore<arg1;
@@ -640,8 +642,8 @@ static rbool act_move(int opc, int arg1, int arg2)
   return 1;
 }
 
-/* Variables, flags, counters, time, score, the stack, user strings,
-   properties and attributes. */
+/* Variables, flags, counters, time, score, the pronouns, the stack, user
+   strings, properties and attributes. */
 static rbool act_vars(int opc, int arg1, int arg2)
 {
   switch(opc)
@@ -661,12 +663,10 @@ static rbool act_vars(int opc, int arg1, int arg2)
     case ACT_TurnFlagOn:flag[arg1]=1;break;
     case ACT_TurnFlagOff:flag[arg1]=0;break;
     case ACT_ToggleFlag:flag[arg1]=!flag[arg1];break;
-    case ACT_TurnRoomFlagOn:room[loc].flag_noun_bits|=(1 << (arg1-1) );
-      break; /* Roomflag on */ 
-    case ACT_TurnRoomFlagOff:
-      room[loc].flag_noun_bits&=~(1 << (arg1-1) );break; /* Off */ 
+    case ACT_TurnRoomFlagOn:set_room_flag(arg1,1);break;
+    case ACT_TurnRoomFlagOff:set_room_flag(arg1,0);break;
     case ACT_ToggleRoomFlag:
-      room[loc].flag_noun_bits^=(1 << (arg1-1) );break; /* Toggle */
+      set_room_flag(arg1,!room_flag_on(arg1));break;
     case ACT_TurnCounterOn: /* if (agt_counter[arg1]==-1)*/
       agt_counter[arg1]=1;break;
     case ACT_TurnCounterOff:agt_counter[arg1]=-1;break;
@@ -725,7 +725,7 @@ static rbool act_vars(int opc, int arg1, int arg2)
     case ACT_PopStack: agt_var[arg1]=pop_stack(); break;
     case ACT_AddStack: case ACT_SubStack: case ACT_MultStack:
     case ACT_DivStack: case ACT_ModStack:
-      op_stack(opc-ACT_AddStack);
+      op_stack(opc);
       break;
     case ACT_DupStack: {
       long n;

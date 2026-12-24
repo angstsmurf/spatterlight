@@ -145,8 +145,6 @@ typedef enum {fNONE,
 #define AGT_DUMMY_VERBS 50
 #define AM_AGT_DUMMY_VERBS 48
 #define AGT_SUBROUTINES 15
-#define DUMB_VERB (DVERB+MAX_SUB)  /* Number of dummy verbs and subroutines */
-#define TOTAL_VERB (BASE_VERB+DUMB_VERB)  /* Total count of verbs */
 
 /* The built-in verbs, numbered as verbdef[] (language.c) lists them;
    0 is ANY.  The first OLD_VERB-1 are the original interpreters' own. */
@@ -328,23 +326,26 @@ typedef struct {
 
 /* These records are used to hold reference information for
    user-defined flags and properties */
-/* These give the base index offset in objflag/objprop of each flag/prop
+/* start[] gives the base index offset in objflag/objprop of each flag/prop
  for rooms, nouns, and creatures.  The flag record also contains the 
  bit offset in the given byte. */
 /* This approach allows for a single property to be located in different
    places for each of the three types of objects. */
-/* A value of -1 for any of the three fields indicates that this
+/* A value of -1 for any of the three indicates that this
    property doesn't exist for the given type of object. */
 
+/* The kind of object, as these tables index it */
+enum { OBJ_KIND_ROOM=0, OBJ_KIND_NOUN=1, OBJ_KIND_CREATURE=2, OBJ_KINDS };
+
 typedef struct {
-  long r,n,c;   
+  long start[OBJ_KINDS];
   long str_cnt;  /* values from 0..(str_cnt-1) have assoc strings */
   long str_list; /* Index into propstr[] array */
 } propdef_rec;
 
 typedef struct {
-  long r,n,c;
-  char rbit,nbit,cbit;
+  long start[OBJ_KINDS];
+  char bit[OBJ_KINDS];
   const char *ystr, *nstr; /* Yes and no strings */
 } attrdef_rec;
 
@@ -411,24 +412,6 @@ typedef struct {
 } prop_struct;
 
 
-/* The following data structure is used to store info on fields of a struct 
-   that may need to be read from/written to a file. */
-/* They are used by both the AGX and the Savefile routines */
-/* They should be organized in ftype==0 terminated arrays,
-   in the order they occur in the file (the file is assumed to have 
-   no padding, so we don't need file offsets: they can be computed) */
-/* The following is used for both global variables and fields in
-   structures. For global variables, ptr is set to point at the variable
-   and offset is 0. For fields, offset is set to the offset of the field
-   in the structure and ptr is set internally */
-typedef struct {
-  int ftype; /* Type in file */
-  int dtype; /* Data type of field in memory; often ignored */
-  void *ptr;   /* Pointer to variable */
-  size_t offset; /* Offset of field in structure */ 
-} file_info;
-
-
 /* This contains all of the information needed to find files. */
 typedef struct {
   char *gamename;   /* Name as entered by user */
@@ -447,17 +430,13 @@ typedef file_context_rec *fc_type;
 /* ------------------------------------------------------------------- */
 /* Flags used internally by the interpreter and reading routines */
 
-extern uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
+extern uchar diag_mode, interp_arg, debug_da1, RAW_CMD_OUT;
 extern int ERR_LEVEL;
 
 extern rbool agx_file;  /* Are we reading an AGX file? */
 extern rbool dutch_agt; /* Dutch-translated runtime (see
 			   language.h); set by set_language() */
 extern rbool have_opt;      /* Do we have an OPT file? */
-extern rbool skip_descr; /* Causes read_filerec() to skip over description
-			   pointers without actually reading them in.
-			   Used to support RESTORE for multi-part games
-			   such as Klaustrophobia */
 extern rbool no_auxsyn; /* Prevents building of auxsyn and preplist 
 		  synonym lists; used by agt2agx. */
 
@@ -495,8 +474,9 @@ extern rbool dbg_nomsg;  /* Causes printing of <msg> arguments by
 extern rbool irun_mode;  /* If true, all messages will be in 1st person */
 extern rbool verboseflag;
 
-extern int font_status; /* 0=unknown; 1=force fixed font,
-			   2=allow proportional font. */
+/* The font the game asks for; stored in AGX files */
+enum { FONT_STATUS_UNKNOWN=0, FONT_STATUS_FIXED=1, FONT_STATUS_ANY=2 };
+extern int font_status;
 
 
 /*   The following are AGT 'purity' flags; they turn off features of
@@ -607,21 +587,22 @@ PURE_FLAGS(X)
 /* ------------------------------------------------------------------- */
 /*  Variables containing limits and counts of objects  */
 
-extern integer FLAG_NUM, CNT_NUM, VAR_NUM;  /* (255, 50, 50) */
-extern integer MAX_USTR;  /* Maximum number of user strings (25)  */
-extern integer MAX_SUB;   /* Number of subroutines (AGT_SUBROUTINES) */
-extern integer DVERB;     /* Number of real dummy_verbs (AGT_DUMMY_VERBS,
+/* The highest flag, counter and variable (255, 50, 50): they start at 0,
+   so there is one more of each */
+extern integer maxflag, maxcounter, maxvar;
+extern integer num_userstr;  /* Number of user strings (25)  */
+extern integer num_sub;   /* Number of subroutines (AGT_SUBROUTINES) */
+extern integer num_dummy;     /* Number of real dummy_verbs (AGT_DUMMY_VERBS,
 			     more in Dutch games) */
-extern integer NUM_ERR;  /* For ME is 185 */
+extern integer num_errmsg;  /* For ME is 185 */
 
 /* Number of objflags and objprops for each type of object */
 /*  The flag counts are for groups of 8 flags. */
-extern integer num_rflags, num_nflags, num_cflags; 
-extern integer num_rprops, num_nprops, num_cprops;
+extern integer num_flags[OBJ_KINDS], num_props[OBJ_KINDS];
 extern integer oprop_cnt, oflag_cnt; /* Size of flag and property tables */
 
 extern integer maxroom, maxnoun, maxcreat;
-extern long MaxQuestion;
+extern long num_question;
 extern integer first_room, first_noun, first_creat, last_obj;
 
 /* How many rooms, nouns and creatures the game has. A damaged file can make
@@ -629,6 +610,10 @@ extern integer first_room, first_noun, first_creat, last_obj;
 static inline int room_count(void) { return maxroom-first_room+1; }
 static inline int noun_count(void) { return maxnoun-first_noun+1; }
 static inline int creat_count(void) { return maxcreat-first_creat+1; }
+
+/* The dummy verbs and subroutines together, and all verbs with them */
+static inline int dummy_count(void) { return num_dummy+num_sub; }
+static inline int verb_count(void) { return BASE_VERB+dummy_count(); }
 extern long last_message, last_cmd;
 extern long numglobal; /* Number of global nouns */
 extern long maxpict, maxpix, maxfont, maxsong;
@@ -649,29 +634,19 @@ extern integer start_time, delta_time;
 
 /* ver contains the size of the game, aver indicates its version */
 /*  See the #define's below for details */
-/* How the title screen is shown */
-typedef enum {
-  TITLE_STILL,     /* All at once */
-  TITLE_COSMOS97,  /* Cosmoserve 97: its interpreter typed the title out
-		      letter by letter (GAGT_COSMOS97_TITLE, os_glk_cosmos97.h) */
-  TITLE_CREDITS    /* Shades of Gray: its interpreters printed the names in
-		      title_credit[] into the box one at a time */
-} title_anim_t;
-
-/* Text read_ttl() put into the title for a TITLE_CREDITS title, in the
-   order it is to appear: row counted from the first line after COLORS,
-   column from the start of the line. */
+/* One step of an animated title: some games' own interpreters put text
+   into the box of the title a piece at a time */
 typedef struct {
-  int row, col;
+  int delay;        /* Milliseconds to wait before writing */
+  int column, row;  /* Where to write, from the top left of the title */
   const char *text;
-} title_credit_t;
-#define MAX_TITLE_CREDITS 8
+} title_step_t;
 extern int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
-extern title_anim_t title_anim;  /* How to show the title */
+/* read_ttl() sets these three. */
 extern int title_tail;  /* How the original runner ends the title */
-extern title_credit_t title_credit[MAX_TITLE_CREDITS];
-extern int title_credits;  /* Entries used in title_credit */
-/* read_ttl() sets these four. */
+extern const title_step_t *title_steps; /* The steps that put in the last of
+			the title's text, or NULL to show it all at once */
+extern int title_step_count;
 extern long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */
@@ -703,12 +678,12 @@ extern flagdef_rec *flagtable;
 extern char **propstr;
 extern long propstr_size;
 
-extern tline *userstr; /*[MAX_USTR];*/
-extern word *sub_name;  /* [MAX_SUB] Dictionary id's of all subroutines */
+extern tline *userstr; /*[num_userstr];*/
+extern word *sub_name;  /* [num_sub] Dictionary id's of all subroutines */
 
 /* Verb information */
 extern verbentry_rec *verbinfo; /* Verb information */
-extern short *verbptr,*verbend; /* [TOTAL_VERB] */
+extern short *verbptr,*verbend; /* [verb_count()] */
 extern slist *synlist;  /* [MAX_VERBS+1];*/
 extern slist *comblist; /* Global combination list */
 extern word *old_agt_verb; /* List of non-canonical verb synonyms in the
@@ -726,12 +701,13 @@ extern filename *pictlist,*pixlist,*fontlist,*songlist;
 extern uchar opt_data[OPT_SIZE];  /* Contents of OPT file. For the format
 				     of this block, see the comments to
 				     read_opt() in auxfile.c */
+#define OPT_MENU_MODE 5  /* The byte that starts the game in menu mode */
 
 /* These are built by reinit_dict */
 
-extern slist *auxsyn; /* [TOTAL_VERB]  Built-in synonym list */
-extern slist *preplist;  /* [TOTAL_VERB] */
-extern uchar *verbflag;  /* [TOTAL_VERB]  Verb flags; see below */
+extern slist *auxsyn; /* [verb_count()]  Built-in synonym list */
+extern slist *preplist;  /* [verb_count()] */
+extern uchar *verbflag;  /* [verb_count()]  Verb flags; see below */
 extern slist *auxcomb; /* Built-in combination lists (for multi-word
 			  verbs) */
 
@@ -742,7 +718,7 @@ extern slist *auxcomb; /* Built-in combination lists (for multi-word
 
 extern descr_ptr intro_ptr;
 extern descr_ptr title_ptr, ins_ptr; /* Only defined if agx_file is true */
-extern descr_ptr *err_ptr; /* [NUM_ERR];*/
+extern descr_ptr *err_ptr; /* [num_errmsg];*/
 
 extern descr_ptr *msg_ptr; /* [MAX_MSG];*/
 extern descr_ptr *help_ptr, *room_ptr, *special_ptr; /*[ROOM] */
@@ -909,48 +885,6 @@ enum {
 #define VERB_MULTI 4  /* Can the verb take mulitple objects? */
 #define VERB_GLOBAL 8  /* Does the verb have global scope? */
 
-/* ------------------------------------------------------------------ */
-/* SYMBOLIC CONSTANTS: FILE DATA TYPES                                */
-/*   Data type specifiers for file i/o routines                       */
-/*   The FT_* constants specify file data types                       */
-/*   The DT_* constants specify internal data types                   */
-/* ------------------------------------------------------------------ */
-
-enum {
-  FT_END=0,  /* End of list of fields/variables in file */
-  FT_INT16=1,  /* DT_SHORT */
-  FT_UINT16=2,  /* DT_LONG */
-  FT_INT32=3,  /* DT_LONG */
-  FT_UINT32=4,
-  FT_BYTE=5,  /* aka uchar; DT_UCHAR */
-  FT_VERSION=6,  /* Game version */
-  FT_BOOL=7,  /* DT_BOOL. Adjacent rbooleans are packed */
-  FT_DESCPTR=8,  /* DT_DESCPTR */
-  FT_STR=9,  /* Integer pointer into static string array */
-  FT_SLIST=10,  /* Synonym list index */
-  FT_WORD=FT_INT16,  /* Index into dictionary */
-  FT_PATHARRAY=11,  /* 13 integers in an array of directions */
-  FT_CMDPTR=12,  /* Pointer into command block */
-  FT_DICTPTR=13,  /* Pointer into dictionary text */
-  FT_TLINE=14,  /* TextLine */
-  FT_CHAR=15,  /* Characters. */
-  FT_CFG=16, /* Configuration byte; 0=false, 1=true,
-			  2=none (don't change) */
-  FT_COUNT  /* Number of file data types */
-};
-
-enum {
-  DT_DEFAULT=0,  /* Default internal type for <ftype> */
-  DT_LONG=1,
-  DT_DESCPTR=2,  /* Description pointer, which are treated specially */
-  DT_CMDPTR=3  /* Command block pointer, also treated specially */
-};
-
-/* This is the end marker for the file definitions used by the file I/O
-   routines */
-#define endrec {FT_END,0,NULL,0}
-
-
 /* ------------------------------------------------------------------- */
 /* Date type macros                                                    */
 /* ------------------------------------------------------------------- */
@@ -990,8 +924,6 @@ int verb_authorsyn(word);
 void addsyn(word);
 
 /* Commands to manipulate object flags */
-/* The kind of object, as the ObjFlag and ObjProp tables index it */
-enum { OBJ_KIND_ROOM=0, OBJ_KIND_NOUN=1, OBJ_KIND_CREATURE=2 };
 enum { OBJATTR_FLAG=0, OBJATTR_PROP=1 };  /* objflag[] or objprop[] */
 long objextsize(rbool prop);
 enum { OBJPROP_SET=1, OBJPROP_GET=2 };  /* op_objprop's op */
@@ -1061,7 +993,8 @@ extern const char *version_str,*portstr;
 void open_descr(fc_type fc);  
 void close_descr(void);
 descr_line *agt_read_descr(long start,long len);
-rbool readagt(fc_type fc, rbool diag);
+rbool readagt(fc_type fc, rbool for_dump);
+rbool read_for_conversion(fc_type fc);
 void free_all_agtread(void); /* Cleans up everything allocated in agtread
 			      should only be called at the very end of
 			      the program */
@@ -1069,22 +1002,21 @@ void free_all_agtread(void); /* Cleans up everything allocated in agtread
 
 /* ------------------------------------------------------------------- */
 /* In AGXFILE.C                                         	       */
-/*   Routines to read and write AGX files  			       */
+/*   Routines to read AGX files         			       */
 /* ------------------------------------------------------------------- */
 
-int read_agx(fc_type fc, rbool diag);
+int read_agx(fc_type fc, rbool for_dump);
 descr_line *agx_read_descr(long start,long size);
 void agx_close_descr(void);
 
-/* The following are in the order they should be called */
-void agx_create(fc_type fc);
-void write_descr(descr_ptr *dp,descr_line *txt);
-void agx_write(void);
-void agx_wclose(void);
+/* aver and ver as one number, the way the AGX header and the IFID have
+   them, and back again; size is what ver holds */
+int agx_version_code(int agtver, int size);
+int agx_decode_version(int vercode, int *size);
 
 /* ------------------------------------------------------------------- */
 /*  In AUXFILE.C                                                       */
-/*    Routines to read VOC, OPT, CFG, TTL, INS, etc. files             */
+/*    Routines to read the CFG, OPT, VOC and INS files                 */
 /* ------------------------------------------------------------------- */
 void read_opt(fc_type fc);
 void read_config(genfile cfgfile, rbool lastpass);
@@ -1101,9 +1033,8 @@ typedef struct {
 #define CFG_STORED 4     /* Stored in the game file (agtout lists it) */
 extern const cfg_flag_def cfg_flags[];  /* Ends with a NULL name */
 
-/* read_ttl and read_ins return NULL-terminated arrays of separately
+/* read_ins and read_ttl return NULL-terminated arrays of separately
    allocated lines: free them with free_line_list(), not free_descr() */
-descr_line *read_ttl(fc_type fc);
 void free_line_list(descr_line *lines);
 
 void read_voc(fc_type fc);
@@ -1115,6 +1046,12 @@ char *read_ins_line(void); /* Reuses buffer, so return value should be copied
 			  read_ins_line or close_ins_file */
 void close_ins_file(void);
 
+/* ------------------------------------------------------------------- */
+/*  In TITLEFILE.C                                                     */
+/* ------------------------------------------------------------------- */
+descr_line *read_ttl(fc_type fc); /* Free it with free_line_list().  May
+				     also set statusmode, for 1.8x games */
+
 void build_fixchar(void);
 
 /* ------------------------------------------------------------------- */
@@ -1123,13 +1060,23 @@ void build_fixchar(void);
 /*   tracing and by agtout to produce the metacommand output).         */
 /* ------------------------------------------------------------------- */
 
-extern rbool *dbgflagptr;
-extern long *dbgvarptr;
-extern short  *dbgcntptr;
+/* What the disassembler shows of a running game beside a command's
+   arguments: the values of what they name. */
+typedef struct {
+  const rbool *flag;       /* [maxflag+1] */
+  const short *counter;    /* [maxcounter+1] */
+  const long *var;         /* [maxvar+1] */
+  const integer *noun, *object, *actor;  /* The current command's */
+  rbool (*stack_top)(long *val);         /* False if the stack is empty */
+} game_state;
+extern const game_state *disasm_game;  /* NULL if no game is running, as in
+					  agtout */
 
 void dbgprintf(const char *fmt,...) AGT_PRINTF(1, 2);
 void debugout(const char *s);
 int argout(int dtype, int dval, int argkind);  /* argkind: ARG_ */
+int disasm_arg(const opdef *opdata, integer opc, int optype, int argnum,
+	       int dval, rbool full_random);
 
 /* How an instruction gives one of its arguments.  OP_TYPE() holds this for
    both, the first argument's in bits 2 and 3 and the second's in 0 and 1. */
@@ -1143,10 +1090,6 @@ enum { ARG_DIRECT=0,    /* The operand is the value */
 const opdef *disasm_op_start(int ipc, integer opc);
 void cmd_head_out(int i, rbool annotate);
 
-/* The current command's noun, object and actor: interp.h in the
-   interpreter, agtout.c for the stand-alone disassembler. */
-extern integer dobj, iobj, actor;
-
 /* ------------------------------------------------------------------- */
 /* In INTERFACE.C, AGIL.C and/or AGILSTUB.C                            */
 /*   agilstub.c provides minimal versions of these routines for use by */
@@ -1157,9 +1100,6 @@ void writeln(const char *s);
 void writestr(const char *s);
 void agil_option(int optnum,char *optstr[], rbool setflag, rbool lastpass);
 void close_interface(void);
-
-void print_tos(void); /* Called by the disassembler; in either TOKEN.C
-			 or AGTOUT.C */
 
 
 /* ------------------------------------------------------------------- */
@@ -1173,10 +1113,6 @@ extern uchar trans_ascii[256];  /* Table to translate ascii values read
 
 void build_trans_ascii(void); /* Set up the above table. */
 
-int agx_version_code(int agtver, int size); /* aver and ver as the AGX
-                                               header and the IFID encode
-                                               them */
-
 void rprintf(const char *fmt, ...) AGT_PRINTF(1, 2); /* General output routine, mainly used
 				       for diagnostics. There can be a newline
 				       at the end, but there shouldn't be
@@ -1184,11 +1120,13 @@ void rprintf(const char *fmt, ...) AGT_PRINTF(1, 2); /* General output routine, 
 
 
 /* Memory management routines.  rfree() clears the pointer it is given,
-   which must be a variable. */
+   which must be something that can be assigned to; it is evaluated once.
+   For the value of an expression there is r_free(). */
 
 void *rmalloc(long size);
 void r_free(void *p);
-#define rfree(p) (r_free(p),p=NULL)
+void r_free_ptr(void *pp);  /* pp is the address of a pointer */
+#define rfree(p) r_free_ptr(&(p))
 void *rrealloc(void *p,long size);
 void *rmalloc_try(long size);  /* NULL when out of memory */
 void *rrealloc_try(void *p,long size);
@@ -1217,89 +1155,5 @@ genfile openfile(fc_type fc,filetype ext,const char *err,rbool ferr);
 
 char *readln(genfile f, char *buff, int n); 
   /* Read a line from a 'text' file */
-
-/* A block of records in memory */
-typedef struct {
-  uchar *data;
-  long recsize;   /* The size of a record in the file */
-  long used;      /* How much of that the reader knows: the rest of a
-		     longer record is never looked at */
-  long stride;    /* From one record to the next in data */
-} rec_block;
-
-/* Read a whole file of recnum records, of which the reader wants the first
-   want bytes; stops the program if it can't.  rectype="noun","room",etc. */
-void load_records(rec_block *b, fc_type fc, filetype ext, long want,
-		  const char *rectype, long recnum);
-uchar *block_record(const rec_block *b, long index);
-void free_records(rec_block *b);
-
-/* The AGX file; only one can be open. */
-long recfile_open(fc_type fc, filetype ext); /* For reading; returns its
-						size, or 0 if it can't be */
-void recfile_close(void);
-void recfile_create(fc_type fc, filetype ext); /* For writing */
-void recfile_finish(void);
-
-/* "Universal" file routines */
-extern const size_t ft_leng[FT_COUNT];  /* File lengths of the data types */
-long compute_recsize(const file_info *recinfo);
-void *read_recblock(void *base,int ftype,long numrec, long offset,
-		    long blocksize);
-     /* Only works for FT_BYTE, FT_SLIST, FT_WORD, FT_DICTPTR, FT_INT16 */
-void *read_recarray(void *base, long eltsize, long numelts,
-		   file_info *field_info, const char *rectype,
-		   long file_offset,long file_blocksize);
-void read_globalrec(file_info *global_info, const char *rectype,
-		    long file_offset, long file_blocksize);
-
-long write_recarray(void *base, long eltsize, long numelts, 
-		    file_info *field_info, long file_offset);
-long write_globalrec(file_info *global_info, long file_offset);
-long write_recblock(void *base,int ftype,long numrec, long offset);
-
-void set_internal_buffer(void *p);
-/* Causes all of the above routines to write to the block of memory pointed 
-   at by p instead of to a file */
-
-
-
-/* ------------------------------------------------------------------- */
-/* In FILENAME.C 						       */
-/*   The low-level file routines                                       */
-/* ------------------------------------------------------------------- */
-
-
-fc_type init_file_context(const char *game_name, filetype ft);
-/* This sets up the filename system, based around a game with name
-   "gamename".  Must be called before any of the following are called
-   with relative filetypes (all filetypes that depend on the game's
-   name and location-- everything but the global config file.)  */
-/* ft indicates the file type class. At the moment, it can be
-   fAGX, fSAV, fSCR, fLOG
-      */
-void release_file_context(fc_type *pfc);
-
-
-char *formal_name(fc_type fc, filetype ft); /* Used for messages */
-rbool fileexist(fc_type fc, filetype ft);
-
-genfile readopen(fc_type fc, filetype ft, char **errstr);
-genfile writeopen(fc_type fc, filetype ft, char **errstr);
-void readclose(genfile f);
-void writeclose(genfile f);
-
-void binseek(genfile f, long offset);
-rbool binread(genfile f, void *buff, long recsize, long recnum, char **errstr);
-rbool binwrite(genfile f, void *buff, long recsize, long recnum, rbool ferr);
-long binsize(genfile f); /* Size of an open binary file */
-
-void textrewind(genfile f);
-
-
-const char *game_base(fc_type fc);   /* File name, no folder or extension */
-const char *game_folder(fc_type fc); /* Folder with separator; kept until the next call */
-char *read_whole_file(FILE *f, long max, long *len); /* rmalloc'd or NULL */
-char *game_folder_read(fc_type fc, const char *file, long *len);
 
 #endif /* AGILITY_H */

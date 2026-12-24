@@ -156,7 +156,11 @@ static void init0_dict(void)
 /* and massage strings into the correct form for the dictionary        */
 /* ------------------------------------------------------------------- */
 
-static rbool no_syn;
+/* reinit_dict() is entering the built-in words. agt2agx (no_auxsyn) wants
+   the words but not the synonym lists, since those should be created when
+   the interpreter loads the game file and not before. */
+static rbool entering_builtin;
+#define skip_syn() (entering_builtin && no_auxsyn)
 
 /* This splits dict[w] into space-separated pieces and adds them to
    the dictionary and to a growing synonym list, which it marks the end of. 
@@ -198,7 +202,7 @@ static void verb_multiword(int vp)
   int i;
   slist ptr;
 
-  if (no_syn) return;
+  if (skip_syn()) return;
   for(i=auxsyn[vp];syntbl[i]!=0;i++) {
     ptr=add_multi_word(syntbl[i]);
     if (ptr!=0) {
@@ -238,7 +242,7 @@ static void enter_verbs(int vp, const char *s)
 	  verb_multiword(vp);
 	have_multiword=0;
 	vp++;
-	if (vp>=TOTAL_VERB) break;
+	if (vp>=verb_count()) break;
 	auxsyn[vp]=synptr;  /* The following words will be the syn list */
       }
       else if (*p==',')
@@ -264,7 +268,7 @@ static int verb_entries(const char *s)
 
 void init_dict(void)
 {
-  dict=NULL;verblist=NULL;syntbl=NULL;no_syn=0;
+  dict=NULL;verblist=NULL;syntbl=NULL;entering_builtin=0;
   auxsyn=NULL;preplist=NULL;verbflag=NULL;
   auxcomb=NULL;
   old_agt_verb=NULL;
@@ -290,7 +294,7 @@ static void enter_dummy_verbs(void)
 		    or subroutineNNN\0 */
   int i;
 
-  for(i=0;i<DVERB;i++)
+  for(i=0;i<num_dummy;i++)
     {
       if (lang->num_extra_verbs>0 && i>=AGT_DUMMY_VERBS)
 	snprintf(buff,sizeof(buff),"%s",lang->extra_verb[i-AGT_DUMMY_VERBS]);
@@ -299,10 +303,10 @@ static void enter_dummy_verbs(void)
       addsyn(add0_dict(buff));
       addsyn(-1);
     }
-  for(i=0;i<MAX_SUB;i++)
+  for(i=0;i<num_sub;i++)
     {
       snprintf(buff,sizeof(buff),"subroutine%d",i+1);
-      auxsyn[i+BASE_VERB+DVERB]=synptr;
+      auxsyn[i+BASE_VERB+num_dummy]=synptr;
       addsyn( sub_name[i]=add0_dict(buff) ); 
       addsyn(-1);
     }
@@ -332,20 +336,20 @@ void reinit_dict(rbool have_dict)
 { 
   int i;
 
-  no_syn=no_auxsyn;
+  entering_builtin=1;
 
-  auxsyn=rmalloc(sizeof(slist)*TOTAL_VERB);
+  auxsyn=rmalloc(sizeof(slist)*verb_count());
   auxcomb=NULL; num_auxcomb=0;
-  preplist=rmalloc(sizeof(slist)*TOTAL_VERB);
-  memset(preplist, 0, sizeof(slist)*TOTAL_VERB);
-  verbflag=rmalloc(sizeof(uchar)*TOTAL_VERB);
+  preplist=rmalloc(sizeof(slist)*verb_count());
+  memset(preplist, 0, sizeof(slist)*verb_count());
+  verbflag=rmalloc(sizeof(uchar)*verb_count());
 
   if (have_dict) 
     rebuild_hash();
   else 
     init0_dict();
 
-  for(i=0;i<TOTAL_VERB;i++)
+  for(i=0;i<verb_count();i++)
     verbflag[i]=0;
 
   auxsyn[0]=synptr;
@@ -358,7 +362,7 @@ void reinit_dict(rbool have_dict)
   enter_verbs(1,lang->verbdef);
   set_verbflag(); /* Do additional verbflag initialization */
   enter_dummy_verbs();
-  no_syn=0;  /* Return to usual state */
+  entering_builtin=0;
   verblist=NULL;
 
   init_old_verbs();
@@ -396,13 +400,9 @@ word add_dict(const char *str)
 }
 
 /* Adds w to dynamically grown synonym list */
-/* If no_syn is set, then *don't* add a synonym: return immediatly */
-/*  (This is done by agt2agx to avoid creating the auxsyn lists,  */
-/*   since those should be created when the interpreter loads the */
-/*   game file and not before) */
 void addsyn(word w)
 {
-  if (no_syn) return;
+  if (skip_syn()) return;
   if (w==0) return;
   if (w==-1) w=0;
   if (synptr>=syntbl_size) {

@@ -74,10 +74,13 @@ typedef struct {
   int is_mode;
   const gagt_choice_t *choices;
   int listed;
-  const gagt_file_setting_t *file;
-  int *variable;
-  int (*get) (void);
-  int (*set) (int value);
+  const gagt_file_setting_t *file;     /* What it sets: a file, */
+  int *variable;                       /*   or one of gagt_settings, */
+  int (*set) (int value);              /*   through this if not NULL;
+                                            FALSE if it can't be done */
+  int (*available) (void);             /* If not always so, whether the
+                                          library can do it, */
+  const char *unavailable;             /*   and what to say if not */
 } gagt_setting_t;
 
 static const gagt_choice_t GAGT_ON_OFF[] = {
@@ -108,8 +111,7 @@ gagt_setting_report (const gagt_setting_t *setting,
   gagt_normal_string (".\n");
 }
 
-/* Close the file, or ask for one and open it.  A file to read must
-   exist. */
+/* Close the file, or ask for one and open it. */
 static int
 gagt_file_setting_set (const gagt_file_setting_t *file, int value)
 {
@@ -123,13 +125,12 @@ gagt_file_setting_set (const gagt_file_setting_t *file, int value)
       return TRUE;
     }
 
-  fileref = glk_fileref_create_by_prompt (file->usage, file->mode, 0);
+  fileref = gagt_prompt_fileref (file->usage, file->mode);
   if (fileref)
     {
-      if (file->mode != filemode_Read || glk_fileref_does_file_exist (fileref))
-        *file->stream = file->unicode
-                        ? glk_stream_open_file_uni (fileref, file->mode, 0)
-                        : glk_stream_open_file (fileref, file->mode, 0);
+      *file->stream = file->unicode
+                      ? glk_stream_open_file_uni (fileref, file->mode, 0)
+                      : glk_stream_open_file (fileref, file->mode, 0);
       glk_fileref_destroy (fileref);
     }
   if (!*file->stream)
@@ -146,11 +147,7 @@ gagt_file_setting_set (const gagt_file_setting_t *file, int value)
 static int
 gagt_setting_get (const gagt_setting_t *setting)
 {
-  if (setting->file)
-    return *setting->file->stream != NULL;
-  if (setting->variable)
-    return *setting->variable;
-  return setting->get ();
+  return setting->file ? *setting->file->stream != NULL : *setting->variable;
 }
 
 static int
@@ -158,12 +155,10 @@ gagt_setting_set (const gagt_setting_t *setting, int value)
 {
   if (setting->file)
     return gagt_file_setting_set (setting->file, value);
-  if (setting->variable)
-    {
-      *setting->variable = value;
-      return TRUE;
-    }
-  return setting->set (value);
+  if (setting->set)
+    return setting->set (value);
+  *setting->variable = value;
+  return TRUE;
 }
 
 static void
@@ -173,6 +168,11 @@ gagt_command_setting (const gagt_setting_t *setting, const char *argument)
   int current, index;
   assert (argument);
 
+  if (setting->available && !setting->available ())
+    {
+      gagt_normal_string (setting->unavailable);
+      return;
+    }
   current = gagt_setting_get (setting);
 
   if (strlen (argument) == 0)
@@ -251,62 +251,50 @@ static const gagt_file_setting_t GAGT_READLOG_FILE = {
 };
 
 static const gagt_setting_t GAGT_SCRIPT_SETTING = {
-  "Glk transcript", NULL, "is", FALSE, GAGT_ON_OFF, 2,
-  &GAGT_SCRIPT_FILE, NULL, NULL, NULL
+  .subject = "Glk transcript", .verb = "is", .choices = GAGT_ON_OFF, .listed = 2,
+  .file = &GAGT_SCRIPT_FILE
 };
 static const gagt_setting_t GAGT_INPUTLOG_SETTING = {
-  "Glk input logging", NULL, "is", FALSE, GAGT_ON_OFF, 2,
-  &GAGT_INPUTLOG_FILE, NULL, NULL, NULL
+  .subject = "Glk input logging", .verb = "is", .choices = GAGT_ON_OFF, .listed = 2,
+  .file = &GAGT_INPUTLOG_FILE
 };
 static const gagt_setting_t GAGT_READLOG_SETTING = {
-  "Glk read log", NULL, "is", FALSE, GAGT_ON_OFF, 2,
-  &GAGT_READLOG_FILE, NULL, NULL, NULL
+  .subject = "Glk read log", .verb = "is", .choices = GAGT_ON_OFF, .listed = 2,
+  .file = &GAGT_READLOG_FILE
 };
 
 
 /* The plain on/off settings. */
 static const gagt_setting_t GAGT_ABBREVIATIONS_SETTING = {
-  "Glk abbreviation expansions", NULL, "are", FALSE, GAGT_ON_OFF, 2,
-  NULL, &gagt_abbreviations_enabled, NULL, NULL
+  .subject = "Glk abbreviation expansions", .verb = "are", .choices = GAGT_ON_OFF, .listed = 2,
+  .variable = &gagt_settings.abbreviations
 };
 
 /* Special paragraph replacement. */
 static const gagt_setting_t GAGT_REPLACEMENTS_SETTING = {
-  "Glk replacements", NULL, "are", FALSE, GAGT_ON_OFF, 2,
-  NULL, &gagt_replacement_enabled, NULL, NULL
+  .subject = "Glk replacements", .verb = "are", .choices = GAGT_ON_OFF, .listed = 2,
+  .variable = &gagt_settings.replacements
 };
 
 /* Command escapes: once off, there's no way to turn them back on, as
    commands must be on already to get here. */
 static const gagt_setting_t GAGT_COMMANDS_SETTING = {
-  "Glk commands", NULL, "are", FALSE, GAGT_ON_OFF, 2,
-  NULL, &gagt_commands_enabled, NULL, NULL
+  .subject = "Glk commands", .verb = "are", .choices = GAGT_ON_OFF, .listed = 2,
+  .variable = &gagt_settings.commands
+};
+
+/* The game's own text colours, or the theme's. */
+static const gagt_setting_t GAGT_COLOURS_SETTING = {
+  .subject = "Game colours", .verb = "are", .choices = GAGT_ON_OFF, .listed = 2,
+  .variable = &gagt_settings.colours, .set = gagt_colours_set
 };
 
 
 /*
- * gagt_command_fonts()
- *
- * Set the value for gagt_font_mode depending on the argument from the
- * user's command escape.
- *
- * Despite our best efforts, font control may still be wrong in some games.
- * This command gives us a chance to correct that.
+ * The fonts setting.  Despite our best efforts, font control may still be
+ * wrong in some games.  This command gives us a chance to correct that.
+ * The usage line avoids mentioning the debug setting.
  */
-static int
-gagt_fonts_get (void)
-{
-  return gagt_font_mode;
-}
-
-static int
-gagt_fonts_set (int value)
-{
-  gagt_font_mode = (gagt_font_mode_t) value;
-  return TRUE;
-}
-
-/* The usage line avoids mentioning the debug setting. */
 static const gagt_choice_t GAGT_FONT_CHOICES[] = {
   {"fixed", NULL, NULL, FONT_FIXED_WIDTH},
   {"proportional", "variable", NULL, FONT_PROPORTIONAL},
@@ -315,108 +303,63 @@ static const gagt_choice_t GAGT_FONT_CHOICES[] = {
   {NULL, NULL, NULL, 0}
 };
 static const gagt_setting_t GAGT_FONTS_SETTING = {
-  "Glk font control", NULL, "is", TRUE, GAGT_FONT_CHOICES, 3,
-  NULL, NULL, gagt_fonts_get, gagt_fonts_set
+  .subject = "Glk font control", .verb = "is", .is_mode = TRUE,
+  .choices = GAGT_FONT_CHOICES, .listed = 3,
+  .variable = &gagt_settings.font_mode
 };
 
 
-/*
- * The colours setting: the game's own text colours, or the theme's.
- */
+/* The delays setting. */
 static int
-gagt_colours_get (void)
+gagt_delays_available (void)
 {
-  return gagt_colours_enabled;
+  return glk_gestalt (gestalt_Timer, 0) != 0;
 }
 
-static const gagt_setting_t GAGT_COLOURS_SETTING = {
-  "Game colours", NULL, "are", FALSE, GAGT_ON_OFF, 2,
-  NULL, NULL, gagt_colours_get, gagt_colours_set
+static const gagt_choice_t GAGT_DELAY_CHOICES[] = {
+  {"full", "on", NULL, DELAY_FULL},
+  {"short", "half", NULL, DELAY_SHORT},
+  {"none", "off", NULL, DELAY_OFF},
+  {NULL, NULL, NULL, 0}
+};
+static const gagt_setting_t GAGT_DELAYS_SETTING = {
+  .subject = "Glk delay mode", .verb = "is", .is_mode = TRUE,
+  .choices = GAGT_DELAY_CHOICES, .listed = 3,
+  .variable = &gagt_settings.delay_mode,
+  .available = gagt_delays_available,
+  .unavailable = "Glk delays are not available.\n"
 };
 
 
-/*
- * gagt_command_delays()
- *
- * Set a value for gagt_delay_mode depending on the argument from
- * the user's command escape.
- */
+/* The status line setting: one line, or two. */
 static int
-gagt_delays_get (void)
+gagt_statusline_available (void)
 {
-  return gagt_delay_mode;
+  return gagt_status_window != NULL;
 }
 
-static int
-gagt_delays_set (int value)
-{
-  gagt_delay_mode = (gagt_delay_mode_t) value;
-  return TRUE;
-}
-
-static void
-gagt_command_delays (const char *argument)
-{
-  static const gagt_choice_t choices[] = {
-    {"full", "on", NULL, DELAY_FULL},
-    {"short", "half", NULL, DELAY_SHORT},
-    {"none", "off", NULL, DELAY_OFF},
-    {NULL, NULL, NULL, 0}
-  };
-  static const gagt_setting_t setting = {
-    "Glk delay mode", NULL, "is", TRUE, choices, 3,
-    NULL, NULL, gagt_delays_get, gagt_delays_set
-  };
-
-  if (!glk_gestalt (gestalt_Timer, 0))
-    {
-      gagt_normal_string ("Glk delays are not available.\n");
-      return;
-    }
-  gagt_command_setting (&setting, argument);
-}
-
-
-/*
- * gagt_command_statusline()
- *
- * Turn the extended status line on and off.
- */
 static int
 gagt_statusline_set (int value)
 {
   /* Expand the status window to a second line, or shrink it to one. */
-  gagt_extended_status_enabled = value;
+  gagt_settings.extended_status = value;
   gagt_status_set_height (gagt_status_normal_height ());
   return TRUE;
 }
 
-static int
-gagt_statusline_get (void)
-{
-  return gagt_extended_status_enabled;
-}
-
-static void
-gagt_command_statusline (const char *argument)
-{
-  static const gagt_choice_t choices[] = {
-    {"extended", "full", NULL, TRUE},
-    {"short", "normal", NULL, FALSE},
-    {NULL, NULL, NULL, 0}
-  };
-  static const gagt_setting_t setting = {
-    "Glk status line mode", "Glk status line", "is", TRUE, choices, 2,
-    NULL, NULL, gagt_statusline_get, gagt_statusline_set
-  };
-
-  if (!gagt_status_window)
-    {
-      gagt_normal_string ("Glk status window is not available.\n");
-      return;
-    }
-  gagt_command_setting (&setting, argument);
-}
+static const gagt_choice_t GAGT_STATUSLINE_CHOICES[] = {
+  {"extended", "full", NULL, TRUE},
+  {"short", "normal", NULL, FALSE},
+  {NULL, NULL, NULL, 0}
+};
+static const gagt_setting_t GAGT_STATUSLINE_SETTING = {
+  .subject = "Glk status line mode", .usage_subject = "Glk status line",
+  .verb = "is", .is_mode = TRUE,
+  .choices = GAGT_STATUSLINE_CHOICES, .listed = 2,
+  .variable = &gagt_settings.extended_status, .set = gagt_statusline_set,
+  .available = gagt_statusline_available,
+  .unavailable = "Glk status window is not available.\n"
+};
 
 
 /*
@@ -522,13 +465,20 @@ gagt_command_license (const char *argument)
 }
 
 
+/* What a Glk subcommand does with its argument, and in the summary. */
+enum {
+  GAGT_CMD_ARGUMENT = 1,    /* Takes an argument */
+  GAGT_CMD_REPORTS = 2,     /* Without one, reports something for "glk summary" */
+  GAGT_CMD_SETTING = GAGT_CMD_ARGUMENT | GAGT_CMD_REPORTS
+};
+
 /* Glk subcommands and handler functions. */
 typedef const struct
 {
   const char * const command;                     /* Glk subcommand. */
   void (* const handler) (const char *argument);  /* Subcommand handler, */
   const gagt_setting_t * const setting;           /*   or the setting. */
-  const int takes_argument;                       /* Argument flag. */
+  const int flags;                                /* GAGT_CMD_... */
   const char * const help;  /* For glk help: {...} marks a command, shown
                                in the standout style. */
 } gagt_command_t;
@@ -538,30 +488,30 @@ static void gagt_command_summary (const char *argument);
 static void gagt_command_help (const char *argument);
 
 static gagt_command_t GAGT_COMMAND_TABLE[] = {
-  {"summary", gagt_command_summary, NULL, FALSE,
+  {"summary", gagt_command_summary, NULL, 0,
    "Prints a summary of all the current Glk AGiliTy settings.\n"},
-  {"script", NULL, &GAGT_SCRIPT_SETTING, TRUE,
+  {"script", NULL, &GAGT_SCRIPT_SETTING, GAGT_CMD_SETTING,
    "Logs the game's output to a file.\n\nUse {glk script on} to begin "
    "logging game output, and {glk script off} to end it.  Glk AGiliTy will "
    "ask you for a file when you turn scripts on.\n"},
-  {"inputlog", NULL, &GAGT_INPUTLOG_SETTING, TRUE,
+  {"inputlog", NULL, &GAGT_INPUTLOG_SETTING, GAGT_CMD_SETTING,
    "Records the commands you type into a game.\n\nUse {glk inputlog on}, "
    "to begin recording your commands, and {glk inputlog off} to turn off "
    "input logs.  You can play back recorded commands into a game with the "
    "{glk readlog} command.\n"},
-  {"readlog", NULL, &GAGT_READLOG_SETTING, TRUE,
+  {"readlog", NULL, &GAGT_READLOG_SETTING, GAGT_CMD_SETTING,
    "Plays back commands recorded with {glk inputlog on}.\n\nUse {glk "
    "readlog on}.  Command play back stops at the end of the file.  You can "
    "also play back commands from a text file created using any standard "
    "editor.\n"},
-  {"abbreviations", NULL, &GAGT_ABBREVIATIONS_SETTING, TRUE,
+  {"abbreviations", NULL, &GAGT_ABBREVIATIONS_SETTING, GAGT_CMD_SETTING,
    "Controls abbreviation expansion.\n\nGlk AGiliTy automatically expands "
    "several standard single letter abbreviations for you; for example, "
    "\"x\" becomes \"examine\".  Use {glk abbreviations on} to turn this "
    "feature on, and {glk abbreviations off} to turn it off.  While the "
    "feature is on, you can bypass abbreviation expansion for an individual "
    "game command by prefixing it with a single quote.\n"},
-  {"fonts", NULL, &GAGT_FONTS_SETTING, TRUE,
+  {"fonts", NULL, &GAGT_FONTS_SETTING, GAGT_CMD_SETTING,
    "Controls the way Glk AGiliTy uses fonts.\n\nAGT games normally assume "
    "80x25 monospaced font displays.  Glk can often use proportional "
    "fonts.  To try to improve text display, Glk AGiliTy will attempt to "
@@ -570,44 +520,44 @@ static gagt_command_t GAGT_COMMAND_TABLE[] = {
    "games, however, you may need to override it.  Use {glk fonts "
    "automatic}, {glk fonts proportional}, and {glk fonts fixed} to switch "
    "between Glk AGiliTy font modes.\n"},
-  {"colours", NULL, &GAGT_COLOURS_SETTING, TRUE,
+  {"colours", NULL, &GAGT_COLOURS_SETTING, GAGT_CMD_SETTING,
    "Shows the game in its own colours.\n\nAGT games have their own colours "
    "for text, the player's input and the status line, as on a PC: "
    "normally cyan text on black, but a game can choose others.  Use {glk "
    "colours on} to show them, and {glk colours off} to go back to your "
    "own colours.  {glk colors} works too.\n"},
-  {"delays", gagt_command_delays, NULL, TRUE,
+  {"delays", NULL, &GAGT_DELAYS_SETTING, GAGT_CMD_SETTING,
    "Shortens, or eliminates, AGT game delays.\n\nUse {glk delays full}, "
    "{glk delays short}, or {glk delays none}.  In Glk AGiliTy, you can "
    "also end an AGT game's delay early, by pressing Space while the game "
    "is delaying.\n"},
-  {"width", gagt_command_width, NULL, FALSE,
+  {"width", gagt_command_width, NULL, GAGT_CMD_REPORTS,
    "Prints the screen width available for fixed font display.\n\nEven "
    "though Glk AGiliTy tries to handle issues surrounding proportional "
    "font displays for you automatically, some game elements may still need "
    "to display in fixed width fonts.  These elements will be happiest if "
    "the available screen width is at least 80 columns.\n"},
-  {"replacements", NULL, &GAGT_REPLACEMENTS_SETTING, TRUE,
+  {"replacements", NULL, &GAGT_REPLACEMENTS_SETTING, GAGT_CMD_SETTING,
    "Controls game text scanning and replacement.\n\nGlk AGiliTy can "
    "monitor the game's output, and replace a few selected standard "
    "messages with equivalents, printed using a style that stands out "
    "better in Glk displays.  Use {glk replacements on} to turn this "
    "feature on, and {glk replacements off} to turn it off.\n"},
-  {"statusline", gagt_command_statusline, NULL, TRUE,
+  {"statusline", NULL, &GAGT_STATUSLINE_SETTING, GAGT_CMD_SETTING,
    "Controls the Glk AGiliTy status line display.\n\nUse {glk statusline "
    "extended} to display a full, two line status display, and {glk "
    "statusline short} for a single line status display.\n"},
-  {"version", gagt_command_version, NULL, FALSE,
+  {"version", gagt_command_version, NULL, GAGT_CMD_REPORTS,
    "Prints the version numbers of the Glk library and the Glk AGiliTy "
    "port.\n"},
-  {"commands", NULL, &GAGT_COMMANDS_SETTING, TRUE,
+  {"commands", NULL, &GAGT_COMMANDS_SETTING, GAGT_CMD_SETTING,
    "Turn off Glk commands.\n\nUse {glk commands off} to disable all Glk "
    "commands, including this one.  Once turned off, there is no way to "
    "turn Glk commands back on while inside the game.\n"},
-  {"license", gagt_command_license, NULL, FALSE,
+  {"license", gagt_command_license, NULL, 0,
    "Prints Glk AGiliTy's software license.\n"},
-  {"help", gagt_command_help, NULL, TRUE, NULL},
-  {NULL, NULL, NULL, FALSE, NULL}
+  {"help", gagt_command_help, NULL, GAGT_CMD_ARGUMENT, NULL},
+  {NULL, NULL, NULL, 0, NULL}
 };
 
 
@@ -672,18 +622,11 @@ gagt_command_summary (const char *argument)
   gagt_commandref_t entry;
   assert (argument);
 
-  /*
-   * Call handlers that have status to report with an empty argument,
-   * prompting each to print its current setting.
-   */
+  /* An empty argument prompts each to print its current setting. */
   for (entry = GAGT_COMMAND_TABLE; entry->command; entry++)
     {
-      if (entry->handler == gagt_command_summary
-            || entry->handler == gagt_command_license
-            || entry->handler == gagt_command_help)
-        continue;
-
-      gagt_command_run (entry, "");
+      if (entry->flags & GAGT_CMD_REPORTS)
+        gagt_command_run (entry, "");
     }
 }
 
@@ -771,6 +714,60 @@ gagt_command_help (const char *topic)
 
 
 /*
+ * gagt_next_word()
+ *
+ * The first word at *text, NUL-terminated there, with *text moved past it;
+ * "" if there is none.
+ */
+static char *
+gagt_next_word (char **text)
+{
+  char *word;
+
+  word = *text + strspn (*text, "\t ");
+  *text = word + strcspn (word, "\t ");
+  if (**text != '\0')
+    *(*text)++ = '\0';
+  return word;
+}
+
+
+/*
+ * gagt_command_dispatch()
+ *
+ * Run the Glk subcommand called name, or an unambiguous abbreviation of it;
+ * without a name, "help".
+ */
+static void
+gagt_command_dispatch (const char *name, const char *argument)
+{
+  gagt_commandref_t matched;
+  int ambiguous;
+
+  if (strlen (name) == 0)
+    {
+      gagt_command_help ("");
+      return;
+    }
+
+  matched = gagt_command_lookup (name, &ambiguous);
+  if (!matched)
+    {
+      gagt_command_unknown (name, ambiguous);
+      return;
+    }
+
+  gagt_command_run (matched, argument);
+  if (!(matched->flags & GAGT_CMD_ARGUMENT) && strlen (argument) > 0)
+    {
+      gagt_normal_string ("[The ");
+      gagt_standout_string (matched->command);
+      gagt_normal_string (" command ignores arguments.]\n");
+    }
+}
+
+
+/*
  * gagt_command_escape()
  *
  * This function is handed each input line.  If the line contains a specific
@@ -781,80 +778,67 @@ gagt_command_escape (const char *string)
 {
   static const char introducer[] = "glk";
   const size_t introducer_length = sizeof introducer - 1;
-  int posn;
-  char *string_copy, *name, *argument;
+  char *copy, *rest, *name, *argument;
   assert (string);
 
-  /*
-   * Return FALSE if the string doesn't begin with the Glk command escape
-   * introducer.
-   */
-  posn = strspn (string, "\t ");
-  if (strncasecmp (string + posn, introducer, introducer_length) != 0)
+  /* Not ours unless it begins with the introducer. */
+  string += strspn (string, "\t ");
+  if (strncasecmp (string, introducer, introducer_length) != 0)
     return FALSE;
+  string += introducer_length;
 
-  /* Take a copy of the string, without any leading space or introducer. */
-  string_copy = gagt_malloc (strlen (string + posn) + 1 - introducer_length);
-  strcpy (string_copy, string + posn + introducer_length);
+  /* The subcommand and its argument; anything after them is ignored. */
+  copy = gagt_malloc (strlen (string) + 1);
+  strcpy (copy, string);
+  rest = copy;
+  name = gagt_next_word (&rest);
+  argument = gagt_next_word (&rest);
 
-  /*
-   * Find the subcommand; the first word in the string copy.  Find its end,
-   * and ensure it terminates with a NUL.
-   */
-  posn = strspn (string_copy, "\t ");
-  name = string_copy + posn;
-  posn += strcspn (string_copy + posn, "\t ");
-  if (string_copy[posn] != '\0')
-    string_copy[posn++] = '\0';
+  gagt_normal_char ('\n');
+  gagt_command_dispatch (name, argument);
 
-  /*
-   * Now find any argument data for the command, ensuring it too terminates
-   * with a NUL.
-   */
-  posn += strspn (string_copy + posn, "\t ");
-  argument = string_copy + posn;
-  posn += strcspn (string_copy + posn, "\t ");
-  string_copy[posn] = '\0';
-
-  /*
-   * Try to handle the command and argument as a Glk subcommand.  If it
-   * doesn't run unambiguously, print command usage.  Treat an empty command
-   * as "help".
-   */
-  if (strlen (name) > 0)
-    {
-      gagt_commandref_t matched;
-      int ambiguous;
-
-      /* If the match was unambiguous, call the command handler. */
-      matched = gagt_command_lookup (name, &ambiguous);
-      if (matched)
-        {
-          gagt_normal_char ('\n');
-          gagt_command_run (matched, argument);
-
-          if (!matched->takes_argument && strlen (argument) > 0)
-            {
-              gagt_normal_string ("[The ");
-              gagt_standout_string (matched->command);
-              gagt_normal_string (" command ignores arguments.]\n");
-            }
-        }
-
-      /* No match, or the command was ambiguous. */
-      else
-        {
-          gagt_normal_char ('\n');
-          gagt_command_unknown (name, ambiguous);
-        }
-    }
-  else
-    {
-      gagt_normal_char ('\n');
-      gagt_command_help ("");
-    }
-
-  /* The string contained a Glk command; return TRUE. */
-  free (string_copy);
+  free (copy);
   return TRUE;
+}
+
+
+/*
+ * gagt_help_request()
+ * gagt_help_silence()
+ * gagt_help_take_request()
+ * gagt_help_take_hint()
+ *
+ * Whether to tell the player about "glk help".  The input code notes when
+ * the player asks the game for "help", and when a Glk command is used, after
+ * which no more hints are needed.  The display code takes the request, which
+ * is then forgotten; or the hint, if one is due.
+ */
+static int gagt_help_requested = FALSE,
+           gagt_help_silenced = FALSE;
+
+void
+gagt_help_request (void)
+{
+  gagt_help_requested = TRUE;
+}
+
+void
+gagt_help_silence (void)
+{
+  gagt_help_silenced = TRUE;
+}
+
+int
+gagt_help_take_request (void)
+{
+  const int requested = gagt_help_requested;
+
+  gagt_help_requested = FALSE;
+  return requested;
+}
+
+int
+gagt_help_take_hint (void)
+{
+  return !gagt_help_silenced && gagt_help_take_request ();
 }

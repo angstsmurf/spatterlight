@@ -21,6 +21,7 @@
  */
 
 #include "os_glk_internal.h"
+#include "filename.h"
 
 #ifdef SPATTERLIGHT
 
@@ -28,17 +29,18 @@
 #include <dirent.h>
 #include <unistd.h>
 
-/* The game's folder, as opendir() wants it. */
-static const char *
+/* The game's folder, as opendir() wants it; rmalloc'd. */
+static char *
 gagt_game_dir (void)
 {
-  static char folder[1024];
-  size_t n;
+  char *folder = game_folder (hold_fc);
+  size_t n = strlen (folder);
 
-  snprintf (folder, sizeof folder, "%s", game_folder (hold_fc));
-  n = strlen (folder);
   if (n == 0)
-    return ".";
+    {
+      rfree (folder);
+      return rstrdup (".");
+    }
   if (n > 1 && folder[n - 1] == '/')
     folder[n - 1] = '\0';
   return folder;
@@ -57,7 +59,7 @@ char *
 gagt_find_game_file (const char *name, int (*rank) (const char *rest),
                      int *best)
 {
-  const char *folder;
+  char *folder;
   DIR *dir;
   struct dirent *entry;
   size_t namelen = strlen (name);
@@ -67,7 +69,10 @@ gagt_find_game_file (const char *name, int (*rank) (const char *rest),
   folder = gagt_game_dir ();
   dir = opendir (folder);
   if (!dir)
-    return NULL;
+    {
+      rfree (folder);
+      return NULL;
+    }
 
   while ((entry = readdir (dir)) != NULL)
     {
@@ -89,6 +94,7 @@ gagt_find_game_file (const char *name, int (*rank) (const char *rest),
     }
 
   closedir (dir);
+  rfree (folder);
   if (path && best)
     *best = found;
   return path;
@@ -114,15 +120,10 @@ gagt_read_game_file (const char *path, long max, long *length)
   return data;
 }
 
-/*
- * gagt_temp_resource_open()
- *
- * Make a new, empty file in glkimp's session folder, named prefix, six
- * random characters and suffix, and open it for writing.  Returns the
- * descriptor, and the path in path[size]; -1 if it can't be made.
- * gli_add_resource_from_path() then hands the written file to glkimp.
- */
-int
+/* Make a new, empty file in glkimp's session folder, named prefix, six
+   random characters and suffix, and open it for writing.  Returns the
+   descriptor, and the path in path[size]; -1 if it can't be made. */
+static int
 gagt_temp_resource_open (const char *prefix, const char *suffix,
                          char *path, size_t size)
 {
@@ -139,7 +140,40 @@ gagt_temp_resource_open (const char *prefix, const char *suffix,
   return mkstemps (path, (int) strlen (suffix));
 }
 
-/* Little-endian fields of the BMP and WAV headers. */
+/*
+ * gagt_temp_resource()
+ *
+ * Put the bytes in a file of their own in glkimp's session folder, named
+ * from prefix and suffix, and hand it to glkimp as a picture or a sound
+ * (usage): the app reads the file whenever it needs it again.  Returns the
+ * resource number; 0 if it can't be done.
+ */
+glui32
+gagt_temp_resource (glui32 usage, const char *prefix, const char *suffix,
+                    const unsigned char *bytes, long length)
+{
+  char path[1024];
+  int fd, written;
+
+  fd = gagt_temp_resource_open (prefix, suffix, path, sizeof path);
+  if (fd == -1)
+    return 0;
+  written = write (fd, bytes, (size_t) length) == length;
+  if (close (fd) != 0 || !written)
+    {
+      unlink (path);
+      return 0;
+    }
+  return gli_add_resource_from_path (usage, path, 0, (glui32) length);
+}
+
+/* The little-endian fields of the files read and made. */
+int
+gagt_get_le16 (const unsigned char *p)
+{
+  return p[0] | p[1] << 8;
+}
+
 void
 gagt_put_le32 (unsigned char *p, glui32 value)
 {

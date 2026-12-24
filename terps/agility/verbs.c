@@ -14,8 +14,8 @@ void build_verblist(void)
 {
   int i;
 
-  verblist=rmalloc(sizeof(words)*TOTAL_VERB);
-  for(i=0;i<TOTAL_VERB;i++) {
+  verblist=rmalloc(sizeof(words)*verb_count());
+  for(i=0;i<verb_count();i++) {
     strncpy(verblist[i],dict[syntbl[auxsyn[i]]],sizeof(words));
     verblist[i][sizeof(words)-1]=0;
   }
@@ -34,7 +34,7 @@ int verb_builtin(word w)
 {
   int i;
 
-  for(i=1;i<TOTAL_VERB;i++)
+  for(i=1;i<verb_count();i++)
     if (in_synlist(auxsyn[i],w)) return i;
 
  /* Failed to find a match */
@@ -48,7 +48,7 @@ int verb_authorsyn(word w)
 
   /* Scan in reverse so later synonyms will override earlier ones */
   if (aver<AGX00) {
-    for(i=TOTAL_VERB-1;i>=BASE_VERB+DVERB;i--)
+    for(i=verb_count()-1;i>=BASE_VERB+num_dummy;i--)
       if (in_synlist(synlist[i],w)) return i;
     /* In AGT the dummy verbs are laid out in memory in a non-obvious
        order:
@@ -60,13 +60,13 @@ int verb_authorsyn(word w)
        For a few games this is relevant (e.g. SIGNAL in Shades of Gray),
        as the same synonym occurs in multiple dummy verbs, so we scan
        the dummy verb synonyms here in the same order as original AGT. */
-    for(i=DVERB-1;i>=0;i--) {
-      int vp=BASE_VERB+(((i%2)==0) ? i/2 : (i+DVERB-1)/2);
+    for(i=num_dummy-1;i>=0;i--) {
+      int vp=BASE_VERB+(((i%2)==0) ? i/2 : (i+num_dummy-1)/2);
       if (in_synlist(synlist[vp],w)) return vp;
     }
     i=BASE_VERB-1;
   } else
-    i=TOTAL_VERB-1;
+    i=verb_count()-1;
   for(;i>0;i--)
     if (in_synlist(synlist[i],w)) return i;
   return 0;
@@ -101,7 +101,7 @@ static int cmdverb_code(word w)
 {
   int i;
 
-  for(i=0;i<TOTAL_VERB;i++)
+  for(i=0;i<verb_count();i++)
     if (syntbl[auxsyn[i]]==w) return i;
   /* Hmm... that failed. Search the rest of the auxsyns in case the
      order of auxsyns has changed or something */
@@ -187,7 +187,7 @@ static void find_verb_ranges(void)
   word curr_vb;
   word all_word;
 
-  for(i=0;i<TOTAL_VERB;i++) {
+  for(i=0;i<verb_count();i++) {
     verbptr[i]=last_cmd; 
     verbend[i]=0;
   }
@@ -209,7 +209,7 @@ static void find_verb_ranges(void)
     if (i>verbend[curr_vb]) verbend[curr_vb]=i;
   }
 
-  for(i=0;i<TOTAL_VERB;i++) 
+  for(i=0;i<verb_count();i++)
     if (verbptr[i]==last_cmd)  /* No occurences of this verb */
       verbend[i]=last_cmd;
     else verbend[i]++; /* Point *after* last occurance */
@@ -225,7 +225,7 @@ static void strip_global_scope(void)
   global_word=search_dict("global_scope");
   if (global_word==0) global_word=-1;  /* Not used: prevent ANY matches */
 
-  for(i=0;i<TOTAL_VERB;i++) {
+  for(i=0;i<verb_count();i++) {
     j=synlist[i];
     if (syntbl[j]==0) continue;
     while(syntbl[j]!=0) j++;
@@ -242,11 +242,11 @@ void sort_cmd(void)
 {
   int i;
 
-  verbptr=rmalloc(sizeof(short)*TOTAL_VERB);
-  verbend=rmalloc(sizeof(short)*TOTAL_VERB);
+  verbptr=rmalloc(sizeof(short)*verb_count());
+  verbend=rmalloc(sizeof(short)*verb_count());
 
   if (mars_fix) {  /* Don't bother if mars scanning is active */
-    for(i=0;i<TOTAL_VERB;i++) {
+    for(i=0;i<verb_count();i++) {
       verbptr[i]=0;         /* That is, scan the whole space for all verbs */
       verbend[i]=last_cmd;}
     return;

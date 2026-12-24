@@ -63,7 +63,7 @@ int
 gagt_delays_enabled (void)
 {
   return glk_gestalt (gestalt_Timer, 0)
-         && gagt_delay_mode != DELAY_OFF
+         && gagt_settings.delay_mode != DELAY_OFF
          && !fast_replay && !BATCH_MODE;
 }
 
@@ -94,7 +94,7 @@ agt_delay (int seconds)
 
   /* Calculate the number of milliseconds to delay. */
   milliseconds = (seconds * GAGT_MS_PER_SEC)
-                 / (gagt_delay_mode == DELAY_SHORT ? 2 : 1);
+                 / (gagt_settings.delay_mode == DELAY_SHORT ? 2 : 1);
 
   /* Request timer events, and let a keypress cancel the delay. */
   glk_request_char_event (gagt_main_window);
@@ -110,7 +110,7 @@ agt_delay (int seconds)
       event_t event;
 
       /* Wait for the next timeout, or a character. */
-      gagt_event_wait_2 (evtype_CharInput, evtype_Timer, &event);
+      gagt_event_wait (evtype_CharInput, evtype_Timer, &event);
       if (event.type == evtype_CharInput)
         {
           /*

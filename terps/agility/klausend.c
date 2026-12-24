@@ -34,6 +34,7 @@
 #include <stdio.h>
 #include <string.h>
 #include "agility.h"
+#include "filename.h"
 #include "interp.h"
 #include "klaus.h"
 

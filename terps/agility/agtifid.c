@@ -27,8 +27,17 @@
 #include <setjmp.h>
 
 #include "agility.h"
+#include "filename.h"
 
 #include "agtifid.h"
+
+/* Free the game and its file context, if there is one */
+static void finish_ifid(fc_type fc)
+{
+    agt_fatal_jmp = NULL;
+    free_all_agtread();
+    if (fc) release_file_context(&fc);
+}
 
 char *agt_copy_ifid_for_file(const char *path)
 {
@@ -42,24 +51,17 @@ char *agt_copy_ifid_for_file(const char *path)
     agt_fatal_jmp = &env;
     if (setjmp(env) != 0) {
         /* A fatal error fired mid-parse: clean up and report failure. */
-        agt_fatal_jmp = NULL;
-        free_all_agtread();
-        if (fc) {
-            fc_type tmp = fc;
-            release_file_context(&tmp);
-        }
+        finish_ifid((fc_type)fc);
         return result;  /* still NULL */
     }
 
-    /* --- Minimal reader init, the same as agt2agx's, so version/signature
-       detection is identical to the converter. --- */
+    /* These are what agt2agx calls, so version/signature detection is
+       identical to the converter. */
     init_converter_flags();
 
     fc = init_file_context(path, fDA1);
 
-    read_game_config((fc_type)fc, 0);
-
-    if (readagt((fc_type)fc, 0) && aver >= 1 && aver <= AGX00) {
+    if (read_for_conversion((fc_type)fc) && aver >= 1 && aver <= AGX00) {
         int vercode = agx_version_code(aver, ver);
         char buf[32];
         snprintf(buf, sizeof buf, "AGT-%05d-%08X",
@@ -67,11 +69,6 @@ char *agt_copy_ifid_for_file(const char *path)
         result = strdup(buf);
     }
 
-    free_all_agtread();
-    if (fc) {
-        fc_type tmp = fc;
-        release_file_context(&tmp);
-    }
-    agt_fatal_jmp = NULL;
+    finish_ifid((fc_type)fc);
     return result;
 }

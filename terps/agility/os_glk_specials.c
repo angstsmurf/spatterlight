@@ -43,8 +43,7 @@ enum { GAGT_SPECIAL_MATCH_MAX = 5 };
 
 typedef const struct gagt_special_s
 {
-  const int line_count;
-  const char * const compare[GAGT_SPECIAL_MATCH_MAX + 1];
+  const char * const compare[GAGT_SPECIAL_MATCH_MAX + 1]; /* NULL at end */
   const char * const replace;
 } gagt_special_t;
 
@@ -57,67 +56,60 @@ typedef const struct gagt_special_s
  * to NULL/zero.  Replacement strings embed style encoding as |x, where x is
  * E(mphasized), S(ubheader), or N(ormal) for convenience.
  */
-/* The replacement for each form of the interpreter information block. */
+/* The interpreter's name, copyright and version, each line indented by the
+   string given; and the replacement for each form of the interpreter
+   information block. */
+#define GAGT_ABOUT(indent) \
+  indent "|SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n" \
+  indent "|ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n" \
+  indent "|EGlk version|N\n"
 #define GAGT_EXECUTED_BY \
-  "This game is being executed by:\n\n" \
-  "    |SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n" \
-  "    |ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n" \
-  "    |EGlk version|N\n"
+  "This game is being executed by:\n\n" GAGT_ABOUT ("    ")
 
 static gagt_special_t GAGT_SPECIALS[] = {
 
   /* Initial screen AGT game type line. */
-  {1,
-   {"[Created with Malmberg and Welch's Adventure Game Toolkit]"},
+  {{"[Created with Malmberg and Welch's Adventure Game Toolkit]"},
    "|ECreated with Malmberg and Welch's Adventure Game Toolkit|N\n"},
 
   /* Normal version of initial interpreter information block. */
-  {4,
-   {"This game is being executed by",
+  {{"This game is being executed by",
     "AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2",
     "Copyright (C) 1996-99,2001 by Robert Masenten",
     "Glk version"},
    GAGT_EXECUTED_BY},
 
   /* AGiliTy "information" screen header block. */
-  {5,
-   {"AGiliTy",
+  {{"AGiliTy",
     "The (Mostly) Universal AGT Interpreter, version 1.1.2",
     "Copyright (C) 1996-1999,2001 by Robert Masenten",
     "[Glk version]",
     "-----------------------------------------------------------"},
-   "|SAGiliTy, The (Mostly) Universal AGT Interpreter, Version 1.1.2|N\n"
-   "|ECopyright (C) 1996-1999,2001 by Robert Masenten|N\n"
-   "|EGlk version|N\n"},
+   GAGT_ABOUT ("")},
 
   /* "HIT ANY KEY" message, usually displayed after a game's introduction. */
-  {1,
-   {GAGT_WAIT_PROMPT},
+  {{GAGT_WAIT_PROMPT},
   "|E[Press any key...]|N"},
 
   /* Alternative, shrunken version of initial interpreter information block. */
-  {2,
-   {"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
+  {{"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
       " Robert Masenten",
     "Glk version"},
    GAGT_EXECUTED_BY},
 
   /* Alternative, minimal version of initial interpreter information block. */
-  {1,
-   {"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
+  {{"Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001"
       " Robert Masenten"},
    GAGT_EXECUTED_BY},
 
   /* Lengthy version of the "Created with..." message. */
-  {2,
-   {"This game was created with Malmberg and Welch's Adventure Game Toolkit;"
+  {{"This game was created with Malmberg and Welch's Adventure Game Toolkit;"
       " it is",
     "being executed by"},
    "|ECreated with Malmberg and Welch's Adventure Game Toolkit|N\n"},
 
   /* Three-line version of initial interpreter information block. */
-  {3,
-   {"AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2",
+  {{"AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2",
     "Copyright (C) 1996-99,2001 by Robert Masenten",
     "Glk version"},
    GAGT_EXECUTED_BY},
@@ -126,30 +118,26 @@ static gagt_special_t GAGT_SPECIALS[] = {
    * Assorted special verb output messages, with the extra icky quality that
    * we have to spot messages that wrap because we forced screen_width to 80.
    */
-  {2,
-   {"[Now in BRIEF mode (room descriptions will only be printed"
+  {{"[Now in BRIEF mode (room descriptions will only be printed"
       " when they are entered",
     "the first time)]"},
    "|E[Now in BRIEF mode: Room descriptions will only be printed"
    " when rooms are entered for the first time.]|N\n"},
 
-  {2,
-   {"[Now in VERBOSE mode (room descriptions will be printed"
+  {{"[Now in VERBOSE mode (room descriptions will be printed"
       " every time you enter a",
     "room)]"},
    "|E[Now in VERBOSE mode: Room descriptions will be printed"
    " every time you enter a room.]|N\n"},
 
-  {1,
-   {"[LISTEXIT mode on: room exits will be listed.]"},
+  {{"[LISTEXIT mode on: room exits will be listed.]"},
    "|E[LISTEXIT mode on: Room exits will be listed.]|N\n"},
 
-  {1,
-   {"[LISTEXIT mode off: room exits will not be listed.]"},
+  {{"[LISTEXIT mode off: room exits will not be listed.]"},
    "|E[LISTEXIT mode off: Room exits will not be listed.]|N\n"},
 
   /* End of table sentinel entry.  Do not delete. */
-  {0, {NULL}, NULL}
+  {{NULL}, NULL}
 };
 
 
@@ -179,29 +167,19 @@ static int
 gagt_compare_special_paragraph (const gagt_specialref_t special,
                                 const gagt_paragraphref_t paragraph)
 {
-  /* If the line counts match, compare line by line. */
-  if (special->line_count == gagt_get_paragraph_line_count (paragraph))
+  gagt_lineref_t line;
+  int index;
+
+  /* Compare line by line; both must end at the same time. */
+  for (index = 0, line = gagt_get_first_paragraph_line (paragraph);
+       special->compare[index] && line;
+       index++, line = gagt_get_next_paragraph_line (line))
     {
-      gagt_lineref_t line;
-      int index, is_match;
-
-      is_match = TRUE;
-      for (index = 0, line = gagt_get_first_paragraph_line (paragraph);
-           index < special->line_count && line;
-           index++, line = gagt_get_next_paragraph_line (line))
-        {
-          if (!gagt_compare_special_line (special->compare[index], line))
-            {
-              is_match = FALSE;
-              break;
-            }
-        }
-
-      return is_match;
+      if (!gagt_compare_special_line (special->compare[index], line))
+        return FALSE;
     }
 
-  /* Line count mismatch; return FALSE. */
-  return FALSE;
+  return !special->compare[index] && !line;
 }
 
 
@@ -239,38 +217,11 @@ gagt_find_equivalent_special (gagt_paragraphref_t paragraph)
 void
 gagt_mark_specials (void)
 {
-  static int is_verified = FALSE;
-
-  /*
-   * Verify special paragraphs table contents.  This checks that each entry
-   * ends with a NULL comparison, has a replacement, and that the line count
-   * matches.
-   */
-  if (!is_verified)
-    {
-      gagt_specialref_t special;
-
-      for (special = GAGT_SPECIALS; special->replace; special++)
-        {
-          int line_count, index;
-
-          line_count = 0;
-          for (index = 0; special->compare[index]; index++)
-            line_count++;
-
-          assert (special->line_count == line_count);
-          assert (special->replace);
-          assert (!special->compare[GAGT_SPECIAL_MATCH_MAX]);
-        }
-
-      is_verified = TRUE;
-    }
-
   /*
    * Search all paragraphs for special matches, if enabled.  When a special
    * match is found, mark the paragraph with a pointer to the matching entry.
    */
-  if (gagt_replacement_enabled)
+  if (gagt_settings.replacements)
     {
       gagt_paragraphref_t paragraph;
 

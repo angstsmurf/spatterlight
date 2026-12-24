@@ -29,46 +29,44 @@
 /* Tables of built in properties and attributes */
 /* ------------------------------------------------------------- */
 
-#define rnc(p) {#p,offsetof(room_rec,p),offsetof(noun_rec,p), \
+#define ALL_THREE(p) {#p,offsetof(room_rec,p),offsetof(noun_rec,p), \
     offsetof(creat_rec,p)}
-#define rn(p) {#p,offsetof(room_rec,p),offsetof(noun_rec,p),-1}
-#define nc(p) {#p,-1,offsetof(noun_rec,p),offsetof(creat_rec,p)}
-#define rc(p) {#p,offsetof(room_rec,p),-1,offsetof(creat_rec,p)}
-#define r(p) {#p, offsetof(room_rec,p), -1, -1}
-#define n(p) {#p, -1, offsetof(noun_rec,p),-1}
-#define c(p) {#p, -1, -1, offsetof(creat_rec,p)}
+#define ROOM_NOUN(p) {#p,offsetof(room_rec,p),offsetof(noun_rec,p),-1}
+#define NOUN_CREAT(p) {#p,-1,offsetof(noun_rec,p),offsetof(creat_rec,p)}
+#define ROOM_ONLY(p) {#p, offsetof(room_rec,p), -1, -1}
+#define NOUN_ONLY(p) {#p, -1, offsetof(noun_rec,p),-1}
+#define CREAT_ONLY(p) {#p, -1, -1, offsetof(creat_rec,p)}
 
 const prop_struct proplist[NUM_PROP]={
      /* The following are writable */
-  rnc(oclass),rnc(points),r(light),
-  n(num_shots),n(weight),n(size),
-  c(counter),c(timecounter),
+  ALL_THREE(oclass),ALL_THREE(points),ROOM_ONLY(light),
+  NOUN_ONLY(num_shots),NOUN_ONLY(weight),NOUN_ONLY(size),
+  CREAT_ONLY(counter),CREAT_ONLY(timecounter),
     /* The remaining properties are read-only */
-  nc(location),rn(key),c(weapon),c(threshold),c(timethresh),
-  nc(flagnum)
+  NOUN_CREAT(location),ROOM_NOUN(key),CREAT_ONLY(weapon),CREAT_ONLY(threshold),CREAT_ONLY(timethresh),
+  NOUN_CREAT(flagnum)
 };
 
 const prop_struct attrlist[NUM_ATTR]={
      /* The following are writable */
-  n(on),n(open),n(locked),n(movable),
-  c(groupmemb), c(hostile),
+  NOUN_ONLY(on),NOUN_ONLY(open),NOUN_ONLY(locked),NOUN_ONLY(movable),
+  CREAT_ONLY(groupmemb), CREAT_ONLY(hostile),
      /* The remaining attributes are read-only */
-  r(end),rn(win),r(killplayer),n(plural),
-  n(pushable),n(pullable),n(turnable),n(playable),n(readable),n(closable),
-  n(lockable),n(edible),n(wearable),n(drinkable),n(poisonous),n(light),
-  n(shootable),nc(isglobal),
+  ROOM_ONLY(end),ROOM_NOUN(win),ROOM_ONLY(killplayer),NOUN_ONLY(plural),
+  NOUN_ONLY(pushable),NOUN_ONLY(pullable),NOUN_ONLY(turnable),NOUN_ONLY(playable),NOUN_ONLY(readable),NOUN_ONLY(closable),
+  NOUN_ONLY(lockable),NOUN_ONLY(edible),NOUN_ONLY(wearable),NOUN_ONLY(drinkable),NOUN_ONLY(poisonous),NOUN_ONLY(light),
+  NOUN_ONLY(shootable),NOUN_CREAT(isglobal),
   /* This is writable again */
-  rnc(seen),  /* ATTR_SEEN */
-  nc(proper) /* This is not writable */
+  ALL_THREE(seen),  /* ATTR_SEEN */
+  NOUN_CREAT(proper) /* This is not writable */
 };
 
-#undef rnc
-#undef rn
-#undef nc
-#undef rc
-#undef r
-#undef c
-#undef n
+#undef ALL_THREE
+#undef ROOM_NOUN
+#undef NOUN_CREAT
+#undef ROOM_ONLY
+#undef CREAT_ONLY
+#undef NOUN_ONLY
 
 
 /* ------------------------------------------------------------- */
@@ -80,37 +78,36 @@ const prop_struct attrlist[NUM_ATTR]={
 
 /* All of the following are undefined again just after the table */
 
-#define n AGT_NUM
-#define v AGT_VAR
-#define r AGT_ROOM
-#define i AGT_ITEM
-
-#define o (AGT_ITEM|AGT_CREAT)  /* "object" */
-#define l (r|o|AGT_NONE|AGT_SELF|AGT_WORN)   /* "location" */
+#define OPT_NUM AGT_NUM
+#define OPT_VAR AGT_VAR
+#define OPT_ROOM AGT_ROOM
+#define OPT_ITEM AGT_ITEM
+#define OPT_OBJ (AGT_ITEM|AGT_CREAT)
+#define OPT_LOC (OPT_ROOM|OPT_OBJ|AGT_NONE|AGT_SELF|AGT_WORN)
 
 
 /* opcode, argnum, arg1, arg2 */
-#define a(s)  {#s,0,0,0}  
-#define b(s,a1) {#s,1,(a1),0}
-#define c(s,a1,a2) {#s,2,(a1),(a2)}
+#define OP0(s)  {#s,0,0,0}
+#define OP1(s,a1) {#s,1,(a1),0}
+#define OP2(s,a1,a2) {#s,2,(a1),(a2)}
 
 const opdef cond_def[]=
 {
-  AGT_COND_OPS(a,b,c)
+  AGT_COND_OPS(OP0,OP1,OP2)
 };
 
 
 const opdef act_def[]=
 {
-  AGT_ACT_OPS(a,b,c)
+  AGT_ACT_OPS(OP0,OP1,OP2)
 };
 
 const opdef end_def[]=
 {
-  AGT_END_OPS(a,b,c)
+  AGT_END_OPS(OP0,OP1,OP2)
 };
 
-const opdef illegal_def=a(ILLEGAL);
+const opdef illegal_def=OP0(ILLEGAL);
 
 /* The enums in opcodes.h must end where the ranges above say they do. */
 typedef char agt_cond_ops_end_at_MAX_COND[COND_CanGo==MAX_COND ? 1 : -1];
@@ -118,16 +115,16 @@ typedef char agt_act_ops_end_at_PREWIN_ACT
   [ACT_MoveInDirection==PREWIN_ACT ? 1 : -1];
 typedef char agt_end_ops_end_at_MAX_ACT[ACT_DoneWithTurn==MAX_ACT ? 1 : -1];
 
-#undef a
-#undef b
-#undef c
+#undef OP0
+#undef OP1
+#undef OP2
 
-#undef n 
-#undef v
-#undef r
-#undef i
-#undef o
-#undef l
+#undef OPT_NUM
+#undef OPT_VAR
+#undef OPT_ROOM
+#undef OPT_ITEM
+#undef OPT_OBJ
+#undef OPT_LOC
 
 
 /* ------------------------------------------------------------- */
@@ -164,7 +161,7 @@ char *objname(int i)  /* returns malloc'd name string of object i */
   char *s;
   size_t sLen;
 
-  if (i<0) 
+  if (i<0 && i>-dp)
     return rstrdup(dict[-i]);
   if (i==0)
     return rstrdup("....");

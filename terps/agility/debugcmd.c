@@ -133,79 +133,89 @@ static void writetbl(const char *s,int width)
 }
 
 
-typedef enum { VE_VAR, VE_CNT, VE_FLAG } var_edit_type;
+/* The variables, the counters and the flags: how each is listed and
+   changed */
 
-static const struct {
+static void fmt_var(char *buff, size_t size, int i)
+{
+  snprintf(buff,size,"[Var%3d]=%4ld",i,(long)agt_var[i]);
+}
+
+static void fmt_counter(char *buff, size_t size, int i)
+{
+  snprintf(buff,size,"[Cnt%3d]=%4ld",i,(long)agt_counter[i]);
+}
+
+static void fmt_flag(char *buff, size_t size, int i)
+{
+  snprintf(buff,size,"%3d%c",i,flag[i]?'t':'f');
+}
+
+static void change_var(int i)
+{
+  rprintf("[Var%d]=%ld; new value = ",i,(long)agt_var[i]);
+  agt_var[i]=read_number();
+}
+
+static void change_counter(int i)
+{
+  long n;
+
+  rprintf("[Cnt%d]=%ld (-1 means it's off); new value = ",
+	  i,(long)agt_counter[i]);
+  n=read_number();
+  if (n<-1 || n>(((long)1)<<15)-1 )
+    writeln("Invalid value for a counter.");
+  else agt_counter[i]=n;
+}
+
+static void change_flag(int i)
+{
+  flag[i]=!flag[i];
+}
+
+typedef struct {
   const char *title;
   const char *prompt;
   int width;  /* Of one entry in the table */
-} var_edit_info[]={
-  {"Variables","Variable to change",20},
-  {"Counters (-1 means the counter is off)","Counter to change",20},
-  {"Flags ( f=false [OFF]  and t=true [ON] )","Flag to toggle",5}
-};
+  void (*format)(char *buff, size_t size, int i);
+  void (*change)(int i);
+} var_kind;
 
-static void var_edit(var_edit_type vtype)
+static const var_kind edit_vars={
+  "Variables","Variable to change",20,fmt_var,change_var};
+static const var_kind edit_counters={
+  "Counters (-1 means the counter is off)","Counter to change",20,
+  fmt_counter,change_counter};
+static const var_kind edit_flags={
+  "Flags ( f=false [OFF]  and t=true [ON] )","Flag to toggle",5,
+  fmt_flag,change_flag};
+
+/* imax is the highest index there is */
+static void var_edit(const var_kind *kind, int imax)
 {
-  long n;
   int i;
-  int imax;
-  char sbuff[40];  /* "[Cnt%d]=%ld (-1 means it's off)" */
-
-  imax=(vtype==VE_VAR) ? VAR_NUM : (vtype==VE_CNT) ? CNT_NUM : FLAG_NUM;
+  char sbuff[40];
 
   for(;;) {
     agt_clrscr();
     writeln("");
-    writeln(var_edit_info[vtype].title);
+    writeln(kind->title);
     writeln("");
     for(i=0;i<=imax;i++) {
-      switch (vtype) {
-	case VE_VAR:
-	  snprintf(sbuff,sizeof(sbuff),"[Var%3d]=%4ld",i,(long)agt_var[i]);
-	  break;
-	case VE_CNT:
-	  snprintf(sbuff,sizeof(sbuff),"[Cnt%3d]=%4ld",i,(long)agt_counter[i]);
-	  break;
-	case VE_FLAG:
-	  snprintf(sbuff,sizeof(sbuff),"%3d%c",i,flag[i]?'t':'f');
-	  break;
-	}
-      writetbl(sbuff,var_edit_info[vtype].width);
+      kind->format(sbuff,sizeof(sbuff),i);
+      writetbl(sbuff,kind->width);
     }
     writeln("");writeln("");
     for(;;) {
-      writestr(var_edit_info[vtype].prompt);
+      writestr(kind->prompt);
       writestr(" (-1 to quit): ");
       i=read_number();
       if (i<0) return;
-      if (i>imax) {
-	writeln("Invalid index.");
-	continue;
-      }
-      switch (vtype) {
-      case VE_VAR:
-	snprintf(sbuff,sizeof(sbuff),"[Var%d]=%ld",i,(long)agt_var[i]);
-	writestr(sbuff);
-	writestr("; new value = ");
-	agt_var[i]=read_number();
-	break;
-      case VE_CNT:
-	snprintf(sbuff,sizeof(sbuff),"[Cnt%d]=%ld (-1 means it's off)",
-		 i,(long)agt_counter[i]);
-	writestr(sbuff);
-	writestr("; new value = ");
-	n=read_number();
-	if (n<-1 || n>(((long)1)<<15)-1 ) 
-	  writeln("Invalid value for a counter.");
-	else agt_counter[i]=n;
-	break;
-      case VE_FLAG:
-	flag[i]=!flag[i];
-	break;
-      }
-      break;
+      if (i<=imax) break;
+      writeln("Invalid index.");
     }
+    kind->change(i);
   }
 }
 
@@ -215,7 +225,7 @@ static void edit_str(void)
   int i;
   char buff[10];
 
-  if (MAX_USTR==0 || userstr==NULL) {
+  if (num_userstr==0 || userstr==NULL) {
     writeln("This game doesn't contain any user strings");
     return;
   }
@@ -223,7 +233,7 @@ static void edit_str(void)
     agt_clrscr();
     writeln("User Definable Strings");
     writeln("");
-    for(i=0;i<MAX_USTR;i++) {
+    for(i=0;i<num_userstr;i++) {
       snprintf(buff,sizeof(buff),"%2d:",i+1);
       writestr(buff);
       writeln(userstr[i]);
@@ -231,24 +241,11 @@ static void edit_str(void)
     writestr(" (0 to quit): ");
     i=read_number();
     if (i==0) return;
-    if (i>0 && i<=MAX_USTR) {
+    if (i>0 && i<=num_userstr) {
       writeln("Enter new string:");
       read_userstr(i-1);
     } else writeln("Invalid string number");
   }
-}
-
-static uchar attrcol;  /* Determines which column the attribute is put in */
-static uchar attrwidth; /* Number of attribute columns */
-
-static void next_col(void)
-{
-  if (++attrcol==attrwidth) {
-    writeln("");
-    attrcol=0;
-  }
-  else 
-    padout(10);
 }
 
 static void writeattr(const char *attrname,rbool attrval)
@@ -256,7 +253,6 @@ static void writeattr(const char *attrname,rbool attrval)
   writestr(attrname);
   padout(15-strlen(attrname));
   if (attrval) writestr("yes"); else writestr("no ");
-  next_col();
 }
 
 static void writegender(const char *gendername, uchar genderval)
@@ -269,7 +265,6 @@ static void writegender(const char *gendername, uchar genderval)
     case GENDER_WOMAN: writestr("Female");break;
     case GENDER_THING: writestr("Thing");break;
     }
-  next_col();
 }
 
 static void writeprop(const char *propname,int obj)
@@ -364,6 +359,16 @@ static uchar readgender(void)
 }
 
 
+/* The nth (from 1) of the cnt flags or properties that obj has */
+static int nth_objattr(int kind, int cnt, int obj, int n)
+{
+  int i;
+
+  for(i=0;i<cnt;i++)
+    if (have_objattr(kind,obj,i) && --n==0) break;
+  return i;
+}
+
 static void edit_objattr(int obj)
 {
   int i,k, kprop, n;
@@ -399,23 +404,109 @@ static void edit_objattr(int obj)
     n=read_number();
     if (n==0) return;
     if (n<1 || n>=k) continue;
-    k=0;
-    if (n<kprop) { /* Attribute */
-      for(i=0;i<oflag_cnt;i++)
-	if (have_objattr(OBJATTR_FLAG,obj,i)) 
-	  if (n==++k) break;
-      if (n==k && have_objattr(OBJATTR_FLAG,obj,i))
-	op_objflag(OBJFLAG_TOGGLE,obj,i);
-    } else { /* Property */
-      for(i=0;i<oprop_cnt;i++)
-	if (have_objattr(OBJATTR_PROP,obj,i)) 
-	  if (n==++k) break;
-      if (n==k && have_objattr(OBJATTR_PROP,obj,i))
-	op_objprop(OBJPROP_SET,obj,i,readval("New value:",AGT_NUM));
+    if (n<kprop)
+      op_objflag(OBJFLAG_TOGGLE,obj,
+		 nth_objattr(OBJATTR_FLAG,oflag_cnt,obj,n));
+    else {
+      i=nth_objattr(OBJATTR_PROP,oprop_cnt,obj,n-kprop+1);
+      op_objprop(OBJPROP_SET,obj,i,readval("New value:",AGT_NUM));
     }
   }
 }
 
+
+/* The fields of a room, noun or creature that the editors below can
+   change.  Each editor has a table of them in the order they are numbered,
+   so that field n is entry n-1; the yes/no fields (and a creature's
+   gender) come first and are shown in columns. */
+typedef enum { FLD_BOOL, FLD_GENDER, FLD_NUM, FLD_OBJ } field_kind;
+
+typedef struct {
+  const char *label;  /* With its number; * if it isn't in saved games */
+  field_kind kind;    /* An rbool, a uchar, or an integer that is a number
+			 or names an object */
+  size_t offset;      /* In room_rec, noun_rec or creat_rec */
+  const char *prompt; /* For a new value; the last two kinds only */
+  int argtype;        /* What it can be (AGT_), likewise */
+} edit_field;
+
+#define FLD_COUNT(table) ((int)(sizeof(table)/sizeof((table)[0])))
+#define FLD_SIZE(str,f) sizeof(((str*)0)->f)
+_Static_assert(sizeof(rbool)==1 && FLD_SIZE(noun_rec,plural)==1
+	       && FLD_SIZE(creat_rec,gender)==1,
+	       "yes/no and gender fields are one byte");
+
+static void show_field(const edit_field *fld, const void *rec)
+{
+  const uchar *p=(const uchar*)rec+fld->offset;
+
+  switch(fld->kind) {
+  case FLD_BOOL: writeattr(fld->label,*p);break;
+  case FLD_GENDER: writegender(fld->label,*p);break;
+  case FLD_NUM: writenum(fld->label,*(const integer*)p);break;
+  case FLD_OBJ: writeprop(fld->label,*(const integer*)p);break;
+  }
+}
+
+/* The first n fields, down cols columns */
+static void show_field_columns(const edit_field *fields, int n, int cols,
+			       const void *rec)
+{
+  int rows, row, col, i;
+
+  rows=(n+cols-1)/cols;
+  for(row=0;row<rows;row++)
+    for(col=0;col<cols;col++) {
+      i=col*rows+row;
+      if (i>=n) continue;
+      show_field(&fields[i],rec);
+      if (col==cols-1) writeln("");
+      else padout(10);
+    }
+}
+
+/* Fields number first to last, a line each */
+static void show_fields(const edit_field *fields, int first, int last,
+			const void *rec)
+{
+  int n;
+
+  for(n=first;n<=last;n++) show_field(&fields[n-1],rec);
+}
+
+static void change_field(const edit_field *fld, void *rec)
+{
+  uchar *p=(uchar*)rec+fld->offset;
+
+  switch(fld->kind) {
+  case FLD_BOOL: *p=!*p;break;
+  case FLD_GENDER: *p=readgender();break;
+  case FLD_NUM:
+  case FLD_OBJ: *(integer*)p=readval(fld->prompt,fld->argtype);break;
+  }
+}
+
+
+static const edit_field room_fields[]={
+  {"1.*WinGame:",FLD_BOOL,offsetof(room_rec,win),NULL,0},
+  {"2.*EndGame:",FLD_BOOL,offsetof(room_rec,end),NULL,0},
+  {"3.*Die:",FLD_BOOL,offsetof(room_rec,killplayer),NULL,0},
+  {"4. Seen:",FLD_BOOL,offsetof(room_rec,seen),NULL,0},
+  {"5. LockedDoor:",FLD_BOOL,offsetof(room_rec,locked_door),NULL,0},
+  {"6.*Key    =",FLD_OBJ,offsetof(room_rec,key),
+   "Key = ",AGT_ITEM|AGT_NONE},
+  {"7. Light  =",FLD_OBJ,offsetof(room_rec,light),
+   "Light = ",AGT_ITEM|AGT_NONE|AGT_SELF},
+  {"8. Points =",FLD_NUM,offsetof(room_rec,points),
+   "Points = ",AGT_NUM},
+  {"9. Class = ",FLD_OBJ,offsetof(room_rec,oclass),
+   "Class = ",AGT_ROOM|AGT_NONE},
+};
+#define ROOM_FLAGS 5  /* The yes/no ones */
+/* Fields after those in the table */
+enum { ROOM_EXIT1=FLD_COUNT(room_fields)+1,  /* One for each direction */
+       ROOM_SPECIAL=ROOM_EXIT1+NUM_DIRS, ROOM_FLAGBITS, ROOM_OBJATTR };
+_Static_assert(ROOM_SPECIAL==22,"room_edit's labels have the numbers in");
 
 static void room_edit(int i)
 {
@@ -427,21 +518,13 @@ static void room_edit(int i)
     print_objid(i+first_room);
     writeln("");
     writeln("");
-    attrcol=0;attrwidth=2;
-    writeattr("1.*WinGame:",room[i].win);
-     writeattr("4. Seen:",room[i].seen); 
-    writeattr("2.*EndGame:",room[i].end);
-     writeattr("5. LockedDoor:",room[i].locked_door);
-    writeattr("3.*Die:",room[i].killplayer);
+    show_field_columns(room_fields,ROOM_FLAGS,2,&room[i]);
     writeln("");writeln("");
-    writeprop("6.*Key    =",room[i].key);
-    writeprop("7. Light  =",room[i].light);
-     writenum("8. Points =",room[i].points);
-    writeprop("9. Class = ",room[i].oclass);
+    show_fields(room_fields,ROOM_FLAGS+1,FLD_COUNT(room_fields),&room[i]);
     writeln("");
     writeln("EXITS:");
     for(j=0;j<NUM_DIRS;j++) {
-      n=writedir(j+10,j,room[i].path[j]);
+      n=writedir(ROOM_EXIT1+j,j,room[i].path[j]);
       if (j%4==3) writeln(""); else padout(15-n);
     }
     writeprop("22. SPECIAL:",room[i].path[DIR_SPECIAL]);
@@ -449,135 +532,113 @@ static void room_edit(int i)
     writeln("24. Object properties and attributes.");
     writeln("");
     writeln("(Fields marked with an * are not saved or restored.)");
-    /* writeln(""); */
     writestr("Field to change (0 to exit)? ");
     n=read_number();
     if (n==0) return;
-    switch (n) 
-      {
-      case 1:room[i].win=!room[i].win;break;
-      case 2:room[i].end=!room[i].end;break;
-      case 3:room[i].killplayer=!room[i].killplayer;break;
-      case 4:room[i].seen=!room[i].seen;break;
-      case 5:room[i].locked_door=!room[i].locked_door;break; 
-      case 6:room[i].key=readval("Key = ",AGT_ITEM|AGT_NONE);break;
-      case 7:room[i].light=readval("Light = ",AGT_ITEM|AGT_NONE|AGT_SELF);
-	break;
-      case 8:room[i].points=readval("Points = ",AGT_NUM);break;
-      case 9:room[i].oclass=readval("Class = ",AGT_ROOM|AGT_NONE);break;
-      case 22:room[i].path[DIR_SPECIAL]=readval("SPECIAL: ",AGT_NUM);break;
-      case 23:readflags(&room[i].flag_noun_bits);break;
-      case 24:edit_objattr(i+first_room);break;
-      default:
-	if (n>=10 && n<22) { /* Direction */
-	  room[i].path[n-10]=readval(exitname[n-10],AGT_NUM);
-	}
-	else writeln("Invalid field");
-      }
+    if (n>=1 && n<=FLD_COUNT(room_fields))
+      change_field(&room_fields[n-1],&room[i]);
+    else if (n>=ROOM_EXIT1 && n<ROOM_SPECIAL)
+      room[i].path[n-ROOM_EXIT1]=readval(exitname[n-ROOM_EXIT1],AGT_NUM);
+    else if (n==ROOM_SPECIAL)
+      room[i].path[DIR_SPECIAL]=readval("SPECIAL: ",AGT_NUM);
+    else if (n==ROOM_FLAGBITS) readflags(&room[i].flag_noun_bits);
+    else if (n==ROOM_OBJATTR) edit_objattr(i+first_room);
+    else writeln("Invalid field");
   }
 }
 
 
-/* noun_edit's yes/no fields, in the order they are numbered: field n
-   is noun_attr[n-1]. The table shows them down three columns. */
-static const struct {
-  const char *label;
-  size_t offset;  /* Of an rbool (or uchar) in noun_rec */
-} noun_attr[]={
-  {" 1.*Pushable:",offsetof(noun_rec,pushable)},
-  {" 2.*Pullable:",offsetof(noun_rec,pullable)},
-  {" 3.*Turnable:",offsetof(noun_rec,turnable)},
-  {" 4.*Playable:",offsetof(noun_rec,playable)},
-  {" 5.*Readable:",offsetof(noun_rec,readable)},
-  {" 6.*Wearable:",offsetof(noun_rec,wearable)},
-  {" 7.*Closable:",offsetof(noun_rec,closable)},
-  {" 8.*Lockable:",offsetof(noun_rec,lockable)},
-  {" 9.*Light:",offsetof(noun_rec,light)},
-  {"10.*Plural:",offsetof(noun_rec,plural)},
-  {"11. Movable:",offsetof(noun_rec,movable)},
-  {"12.*Shootable:",offsetof(noun_rec,shootable)},
-  {"13. On:",offsetof(noun_rec,on)},
-  {"14.*Edible:",offsetof(noun_rec,edible)},
-  {"15.*Drinkable:",offsetof(noun_rec,drinkable)},
-  {"16.*Poisonous:",offsetof(noun_rec,poisonous)},
-  {"17. Open:",offsetof(noun_rec,open)},
-  {"18. Locked:",offsetof(noun_rec,locked)},
-  {"19.*Win Game:",offsetof(noun_rec,win)},
-  {"20.*Global:",offsetof(noun_rec,isglobal)},
-  {"21.*Proper:",offsetof(noun_rec,proper)}
+static const edit_field noun_fields[]={
+  {" 1.*Pushable:",FLD_BOOL,offsetof(noun_rec,pushable),NULL,0},
+  {" 2.*Pullable:",FLD_BOOL,offsetof(noun_rec,pullable),NULL,0},
+  {" 3.*Turnable:",FLD_BOOL,offsetof(noun_rec,turnable),NULL,0},
+  {" 4.*Playable:",FLD_BOOL,offsetof(noun_rec,playable),NULL,0},
+  {" 5.*Readable:",FLD_BOOL,offsetof(noun_rec,readable),NULL,0},
+  {" 6.*Wearable:",FLD_BOOL,offsetof(noun_rec,wearable),NULL,0},
+  {" 7.*Closable:",FLD_BOOL,offsetof(noun_rec,closable),NULL,0},
+  {" 8.*Lockable:",FLD_BOOL,offsetof(noun_rec,lockable),NULL,0},
+  {" 9.*Light:",FLD_BOOL,offsetof(noun_rec,light),NULL,0},
+  {"10.*Plural:",FLD_BOOL,offsetof(noun_rec,plural),NULL,0},
+  {"11. Movable:",FLD_BOOL,offsetof(noun_rec,movable),NULL,0},
+  {"12.*Shootable:",FLD_BOOL,offsetof(noun_rec,shootable),NULL,0},
+  {"13. On:",FLD_BOOL,offsetof(noun_rec,on),NULL,0},
+  {"14.*Edible:",FLD_BOOL,offsetof(noun_rec,edible),NULL,0},
+  {"15.*Drinkable:",FLD_BOOL,offsetof(noun_rec,drinkable),NULL,0},
+  {"16.*Poisonous:",FLD_BOOL,offsetof(noun_rec,poisonous),NULL,0},
+  {"17. Open:",FLD_BOOL,offsetof(noun_rec,open),NULL,0},
+  {"18. Locked:",FLD_BOOL,offsetof(noun_rec,locked),NULL,0},
+  {"19.*Win Game:",FLD_BOOL,offsetof(noun_rec,win),NULL,0},
+  {"20.*Global:",FLD_BOOL,offsetof(noun_rec,isglobal),NULL,0},
+  {"21.*Proper:",FLD_BOOL,offsetof(noun_rec,proper),NULL,0},
+  {"22. Shots  =",FLD_NUM,offsetof(noun_rec,num_shots),
+   "Shots =",AGT_NUM},
+  {"23. Points =",FLD_NUM,offsetof(noun_rec,points),
+   "Points =",AGT_NUM},
+  {"24. Weight =",FLD_NUM,offsetof(noun_rec,weight),
+   "Weight =",AGT_NUM},
+  {"25. Size   =",FLD_NUM,offsetof(noun_rec,size),
+   "Size =",AGT_NUM},
+  {"26.*Key    =",FLD_OBJ,offsetof(noun_rec,key),
+   "Key =",AGT_ITEM|AGT_NONE},
+  {"27. Class  =",FLD_OBJ,offsetof(noun_rec,oclass),
+   "Class =",AGT_ITEM|AGT_NONE},
+  {"28. Flag   =",FLD_NUM,offsetof(noun_rec,flagnum),
+   "Flag Number=",AGT_ROOMFLAG},
 };
-#define NUM_NOUN_ATTR ((int)(sizeof(noun_attr)/sizeof(noun_attr[0])))
-#define NOUN_ATTR_COLS 3
-#define NOUN_ATTR_ROWS ((NUM_NOUN_ATTR+NOUN_ATTR_COLS-1)/NOUN_ATTR_COLS)
-_Static_assert(sizeof(rbool)==1 && sizeof(((noun_rec*)0)->plural)==1,
-	       "noun_attr fields are one byte");
-
-static uchar *noun_attr_field(int i, int n)
-{
-  return (uchar*)&noun[i]+noun_attr[n].offset;
-}
-
-static void toggle(rbool *b)
-{
-  *b=!*b;
-}
+#define NOUN_FLAGS 21  /* The yes/no ones */
 
 static void noun_edit(int i)
 {
-  int n, row, col;
+  int n;
 
   for(;;) {
     agt_clrscr();
-    /* writeln("");*/
     writestr("NOUN       ");
     print_objid(i+first_noun);
-    /*    writeln("");*/
-    /* writeln("");*/
     writeprop("      Location=",noun[i].location);
     writeln("");
-    attrcol=0;attrwidth=NOUN_ATTR_COLS;
-    for(row=0;row<NOUN_ATTR_ROWS;row++)
-      for(col=0;col<NOUN_ATTR_COLS;col++) {
-	n=col*NOUN_ATTR_ROWS+row;
-	if (n<NUM_NOUN_ATTR)
-	  writeattr(noun_attr[n].label,*noun_attr_field(i,n));
-      }
-
-  writeln("");
-    writenum("22. Shots  =",noun[i].num_shots);
-    writenum("23. Points =",noun[i].points);
-    writenum("24. Weight =",noun[i].weight);
-    writenum("25. Size   =",noun[i].size);
-   writeprop("26.*Key    =",noun[i].key);
-   writeprop("27. Class  =",noun[i].oclass);
-    writenum("28. Flag   =",noun[i].flagnum);
-     writeln("");
-     /* writeln(""); */
+    show_field_columns(noun_fields,NOUN_FLAGS,3,&noun[i]);
+    writeln("");
+    show_fields(noun_fields,NOUN_FLAGS+1,FLD_COUNT(noun_fields),&noun[i]);
+    writeln("");
     writeln("29. Object properties and attributes.");
     writeln("");
     writeln("(Fields marked with an * are not saved or restored.)");
     writestr("Field to change (0 to exit)? ");
     n=read_number();
     if (n==0) return;
-    if (n>=1 && n<=NUM_NOUN_ATTR) {
-      toggle(noun_attr_field(i,n-1));
-      continue;
-    }
-    switch (n) 
-      {
-      case 22:noun[i].num_shots=readval("Shots =",AGT_NUM);break;
-      case 23:noun[i].points=readval("Points =",AGT_NUM);break;
-      case 24:noun[i].weight=readval("Weight =",AGT_NUM);break;
-      case 25:noun[i].size=readval("Size =",AGT_NUM);break;
-      case 26:noun[i].key=readval("Key =",AGT_ITEM|AGT_NONE);break;
-      case 27:noun[i].oclass=readval("Class =",AGT_ITEM|AGT_NONE);break;
-      case 28:noun[i].flagnum=readval("Flag Number=",AGT_ROOMFLAG);break;
-      case 29:edit_objattr(i+first_noun);break;
-      default:writeln("Invalid field");
-      }
+    if (n>=1 && n<=FLD_COUNT(noun_fields))
+      change_field(&noun_fields[n-1],&noun[i]);
+    else if (n==FLD_COUNT(noun_fields)+1) edit_objattr(i+first_noun);
+    else writeln("Invalid field");
   }
 }
 
+
+static const edit_field creat_fields[]={
+  {" 1. Hostile:",FLD_BOOL,offsetof(creat_rec,hostile),NULL,0},
+  {" 2. Grp member:",FLD_BOOL,offsetof(creat_rec,groupmemb),NULL,0},
+  {" 3.*Gender:",FLD_GENDER,offsetof(creat_rec,gender),NULL,0},
+  {" 4. Global:",FLD_BOOL,offsetof(creat_rec,isglobal),NULL,0},
+  {" 5.*Proper:",FLD_BOOL,offsetof(creat_rec,proper),NULL,0},
+  {" 6.*Weapon = ",FLD_OBJ,offsetof(creat_rec,weapon),
+   "Weapon =",AGT_ITEM|AGT_NONE},
+  {" 7. Points = ",FLD_NUM,offsetof(creat_rec,points),
+   "Points =",AGT_NUM},
+  {" 8.*Attack Threshold  = ",FLD_NUM,offsetof(creat_rec,threshold),
+   "Threshold =",AGT_NUM},
+  {" 9.   Attack counter  = ",FLD_NUM,offsetof(creat_rec,counter),
+   "Attack counter =",AGT_NUM},
+  {"10.*Attack Time Limit = ",FLD_NUM,offsetof(creat_rec,timethresh),
+   "Time limit =",AGT_NUM},
+  {"11.   Attack timer    = ",FLD_NUM,offsetof(creat_rec,timecounter),
+   "Timer =",AGT_NUM},
+  {"12. Class  = ",FLD_OBJ,offsetof(creat_rec,oclass),
+   "Class =",AGT_ITEM|AGT_NONE},
+  {"13. Flag   = ",FLD_NUM,offsetof(creat_rec,flagnum),
+   "Flag Number=",AGT_ROOMFLAG},
+};
+#define CREAT_FLAGS 5  /* The yes/no ones and the gender */
 
 static void creat_edit(int i)
 {
@@ -591,21 +652,10 @@ static void creat_edit(int i)
     writeln("");
     writeprop("Location =",creature[i].location);
     writeln("");
-    attrcol=0;attrwidth=2;
-    writeattr(" 1. Hostile:",creature[i].hostile);
-    writeattr(" 4. Global:",creature[i].isglobal);
-    writeattr(" 2. Grp member:",creature[i].groupmemb);
-    writeattr(" 5.*Proper:",creature[i].proper);
-    writegender(" 3.*Gender:",creature[i].gender);
+    show_field_columns(creat_fields,CREAT_FLAGS,2,&creature[i]);
     writeln("");writeln("");
-    writeprop(" 6.*Weapon = ",creature[i].weapon);
-     writenum(" 7. Points = ",creature[i].points);    
-     writenum(" 8.*Attack Threshold  = ",creature[i].threshold);
-     writenum(" 9.   Attack counter  = ",creature[i].counter);
-     writenum("10.*Attack Time Limit = ",creature[i].timethresh);
-     writenum("11.   Attack timer    = ",creature[i].timecounter);
-    writeprop("12. Class  = ",creature[i].oclass);
-     writenum("13. Flag   = ",creature[i].flagnum);
+    show_fields(creat_fields,CREAT_FLAGS+1,FLD_COUNT(creat_fields),
+		&creature[i]);
     writeln("");
     writeln("14. Object properties and attributes.");
     writeln("");
@@ -614,31 +664,12 @@ static void creat_edit(int i)
     writestr("Field to change (0 to exit)? ");
     n=read_number();
     if (n==0) return;
-    switch (n) 
-      {
-      case 1:toggle(&creature[i].hostile);break;
-      case 2:toggle(&creature[i].groupmemb);break;
-      case 3:creature[i].gender=readgender();break;
-      case 4:toggle(&creature[i].isglobal);break;
-      case 5:toggle(&creature[i].proper);break;
-      case 6:creature[i].weapon=readval("Weapon =",AGT_ITEM|AGT_NONE);break;
-      case 7:creature[i].points=readval("Points =",AGT_NUM);break;
-      case 8:creature[i].threshold=readval("Threshold =",AGT_NUM);break;
-      case 9:creature[i].counter=readval("Attack counter =",AGT_NUM);break;
-      case 10:creature[i].timethresh=readval("Time limit =",AGT_NUM);break;
-      case 11:creature[i].timecounter=readval("Timer =",AGT_NUM);break;
-      case 12:creature[i].oclass=readval("Class =",AGT_ITEM|AGT_NONE);break;
-      case 13:creature[i].flagnum=readval("Flag Number=",AGT_ROOMFLAG);break;
-      case 14:edit_objattr(i+first_creat);break;
-      default:writeln("Invalid field");
-      }
+    if (n>=1 && n<=FLD_COUNT(creat_fields))
+      change_field(&creat_fields[n-1],&creature[i]);
+    else if (n==FLD_COUNT(creat_fields)+1) edit_objattr(i+first_creat);
+    else writeln("Invalid field");
   }
 }
-
-#undef tog
-
-
-
 
 
 static void obj_edit(void)
@@ -655,9 +686,7 @@ static void obj_edit(void)
 
     if (troom(n)) room_edit(n-first_room);
     else if (tnoun(n)) noun_edit(n-first_noun);
-    else if (tcreat(n)) creat_edit(n-first_creat);
-    else writeln("[Not yet implemented]");
-    
+    else creat_edit(n-first_creat);
   }
 }
 
@@ -677,7 +706,7 @@ static void set_debug_options(void)
     snprintf(buff,sizeof(buff),"  2. Trace ANY metacommands: %s",yesnostr[debug_any]);
     writeln(buff);
     snprintf(buff,sizeof(buff),"  3. Trace during disambiguation: %s",
-	    yesnostr[debug_disambig]);
+	    yesnostr[trace_disambig]);
     writeln(buff);  
     writeln("");
     writeln("(<2> and <3> are ignored if <1> is not set; option <1> can"
@@ -690,7 +719,7 @@ static void set_debug_options(void)
       case 0:return;
       case 1:DEBUG_AGT_CMD=!DEBUG_AGT_CMD;break;
       case 2:debug_any=!debug_any;break;
-      case 3:debug_disambig=!debug_disambig;break;
+      case 3:trace_disambig=!trace_disambig;break;
       default:writeln("Not a valid option");
       }
   }
@@ -728,9 +757,9 @@ void get_debugcmd(void)
       case 8:d_listroom();break;
       case 9:d_listnoun();break;
       case 10:d_listcreat();break;
-      case 11:var_edit(VE_FLAG);break;
-      case 12:var_edit(VE_VAR);break;
-      case 13:var_edit(VE_CNT);break;
+      case 11:var_edit(&edit_flags,maxflag);break;
+      case 12:var_edit(&edit_vars,maxvar);break;
+      case 13:var_edit(&edit_counters,maxcounter);break;
       default:writeln("Not a valid option");
       }
     writeln("");

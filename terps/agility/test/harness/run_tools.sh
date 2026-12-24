@@ -11,6 +11,9 @@
 # committed; on a mismatch the outputs are left in ../build/tools for
 # comparing against a build of the previous commit.
 #
+# AGIL_TOOLS names a folder with the tools already built, as `make asan`
+# does; else they are built here.
+#
 # Every tool runs with the game's own directory (or a copy of it) as its
 # working directory and a bare file name, so no absolute path reaches the
 # output.
@@ -21,18 +24,16 @@ agt=$(cd "$here/../.." && pwd)
 
 bless=no
 if [ "${1:-}" = --bless ]; then bless=yes; shift; fi
-G=${1:-"$here/../games"}
+. "$here/corpus.sh"
+find_corpus "$@"
 SUMS="$here/../goldens/tools.md5"
 OUT="$here/../build/tools"
 
-make -s -C "$agt" -f Makefile.tools >/dev/null || exit 1
-T="$agt/build"
-
-if [ ! -d "$G" ]; then
-    echo "no corpus at $G -- run 'make gamesfetch' (see GAMES.md); skipping"
-    exit 0
+if [ -z "${AGIL_TOOLS:-}" ]; then
+    make -s -C "$agt" -f Makefile.tools >/dev/null || exit 1
+    AGIL_TOOLS="$agt/build"
 fi
-case $G in /*) ;; *) G=$PWD/$G ;; esac
+T=$AGIL_TOOLS
 
 # Raw AGT games from each loader (DOS classic, Master's Edition, the Atari
 # ST and Amiga layouts) and two AGX files.
@@ -41,8 +42,7 @@ st_crusade/CRUSADE.D$$ st_dslayer/HOBBS.D$$ am_crusade/CRUSADE.D$$
 am_hugecave/HUGECAVE.D$$ helvera/HELVERA.AGX creatcook/creatcook.agx'
 
 rm -rf "$OUT"; mkdir -p "$OUT"
-work=$(mktemp -d "${TMPDIR:-/tmp}/agil_tools.XXXXXX") || exit 1
-trap 'rm -rf "$work"' EXIT INT TERM
+make_work agil_tools
 missing=0
 
 for g in $GAMES; do

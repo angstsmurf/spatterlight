@@ -20,20 +20,22 @@
 # the tests by test/Makefile.
 
 CC= clang
-CFLAGS= -Wall -Wextra -Wshadow -Wstrict-prototypes -Wmissing-prototypes -Wformat-nonliteral -Wno-unused-parameter -O2 -DGLK -I.
+include warnings.mk
+OPT= -O2
+CFLAGS= $(WARN) $(OPT) -DGLK -I.
 B= build
 
 BASE= $(addprefix $(B)/,agilstub.o globals.o agtread.o gamedata.o dict.o verbs.o \
       objattr.o util.o agxfile.o \
-      auxfile.o filename.o language.o dutch.o)
+      auxfile.o titlefile.o filename.o language.o dutch.o)
 
 all: $(B)/agt_ifid $(B)/agtout $(B)/agt2agx
 
 $(B)/agt_ifid: $(B)/agtifid_main.o $(B)/agtifid.o $(BASE)
 	$(CC) $(CFLAGS) -o $@ $^
-$(B)/agtout: $(B)/agtout.o $(B)/disassemble.o $(BASE)
+$(B)/agtout: $(B)/agtout.o $(B)/toolargs.o $(B)/disassemble.o $(BASE)
 	$(CC) $(CFLAGS) -o $@ $^
-$(B)/agt2agx: $(B)/agt2agx.o $(BASE)
+$(B)/agt2agx: $(B)/agt2agx.o $(B)/toolargs.o $(B)/agxwrite.o $(BASE)
 	$(CC) $(CFLAGS) -o $@ $^
 
 $(B)/%.o: %.c $(wildcard *.h) | $(B)

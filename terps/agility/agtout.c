@@ -17,12 +17,10 @@
 /*  printf calls by  fprintf calls. */ 
 
 #include <ctype.h>
+#include <stddef.h>
 #include "agility.h"
-
-/* disassemble.c shows the current noun, object and actor, which belong
-   to the interpreter (interp.h, globals_interp.c); agtout has none. */
-integer dobj=0, iobj=0, actor=0;
-
+#include "filename.h"
+#include "toolargs.h"
 
 static rbool printmsg, printdict, sortflag;
 static rbool dbg_msgrange; /* Print the range of messages for
@@ -30,20 +28,8 @@ static rbool dbg_msgrange; /* Print the range of messages for
 			     dbg_nomsg isn't set) */
 static rbool quick_rndmsg; /* Don't give RandomMessage special treatment. */
 
-static long msgcnt(int game_ver,int game_aver)
-{
-  switch(game_ver) {
-    case 1:return 250;
-    case 2:if (game_aver==AGTCOS) return 700; /* Cosmosrv */
-      else if (game_aver<=AGT12) return 500;
-      else return 600;  /* 500? */
-    case 3:return 700;
-    case 4:return 900;
-  }
-  printf("INTERNAL ERROR: Invalid VER\n");
-  return 0;
-}
-
+/* The most commands the version's compiler takes.  Unlike the number of
+   messages, no file has this number, so the loaders don't need it. */
 static long cmdcnt(int game_ver,int game_aver)
 {
   switch(game_ver) {
@@ -71,30 +57,42 @@ static long cmdsize(void)
 }
 
 
-static int optcol; /* Characters printopt() has put on the current line */
-
 /* Print option s as set (opt=1), as NO_s (opt=0) or not at all (opt=2,
-   undecided), wrapping the line once it is past 60 characters;
-   printopt(NULL,0) starts a new list */
-static void printopt(char *s, char opt)
+   undecided).  *col is the number of characters on the line so far, which
+   is ended once it is past 60. */
+static void printopt(const char *s, rbool opt, int *col)
 {
-  if (s==NULL) {optcol=0;return;}
   if (opt==2) return;
   if (opt==1) printf("%s  ",s);
-  if (opt==0) {printf("NO_%s  ",s);optcol+=3;}
-  optcol+=strlen(s);
-  if (optcol>60) {
+  if (opt==0) {printf("NO_%s  ",s);*col+=3;}
+  *col+=strlen(s);
+  if (*col>60) {
     printf("\n");
-    optcol=0;
+    *col=0;
   }
 }
 
 
-static void nprintopt(char *s, char opt)
+static void settings_out(void)
 {
-  if (opt==1) opt=0; 
-  else if (opt==0) opt=1;
-  printopt(s,opt);
+  const cfg_flag_def *f;
+  char name[40];
+  int i, col;
+  rbool val;
+
+  printf("Settings:\n");
+  col=0;
+  printopt("INTRO_FIRST",intro_first,&col);
+  for(f=cfg_flags;f->name!=NULL;f++) {
+    if (!(f->flags&CFG_STORED)) continue;
+    for(i=0;f->name[i]!=0 && i<(int)sizeof(name)-1;i++)
+      name[i]=toupper(f->name[i]);
+    name[i]=0;
+    val=*f->flag;
+    if ((f->flags&CFG_INVERT) && val!=2) val=!val;
+    printopt(name,val,&col);
+  }
+  if (col>0) printf("\n");  /* (printopt may have just ended the line) */
 }
 
 
@@ -122,9 +120,9 @@ static void info_out(void)
 	 first_room,maxroom,first_noun,maxnoun,first_creat,maxcreat);
   printf("     ExitMsg Base:%d\n",exitmsg_base);
   printf("Max--\tVars: %d    Counters: %d    Flags: %d   User Strings: %d\n",
-	 VAR_NUM, CNT_NUM, FLAG_NUM, MAX_USTR);
+	 maxvar, maxcounter, maxflag, num_userstr);
   printf("\tMetacommands: %ld     Subroutines: %d    Error Messages: %d\n",
-	 last_cmd, MAX_SUB, NUM_ERR);
+	 last_cmd, num_sub, num_errmsg);
   if (aver>=AGTME10)
     printf("\tGlobal Nouns: %ld  Picts: %ld   RoomPIXs: %ld  Fonts: %ld   "
 	   "Songs: %ld\n",
@@ -146,8 +144,10 @@ static void info_out(void)
   }
   if (aver>=AGX00) {
     printf("\tObject flags: %d/%d/%d \tObject Props: %d/%d/%d\n",
-	   8*num_rflags,8*num_nflags,8*num_cflags,
-	   num_rprops,num_nprops,num_cprops);
+	   8*num_flags[OBJ_KIND_ROOM],8*num_flags[OBJ_KIND_NOUN],
+	   8*num_flags[OBJ_KIND_CREATURE],
+	   num_props[OBJ_KIND_ROOM],num_props[OBJ_KIND_NOUN],
+	   num_props[OBJ_KIND_CREATURE]);
     printf("\t(Total ObjFlags: %d \tTotal ObjProps: %d )\n",
 	   oflag_cnt,oprop_cnt);
   }
@@ -173,27 +173,10 @@ static void info_out(void)
 	 room_count(), first_noun-first_room,
 	 noun_count(), first_creat-first_noun, 
 	 creatcnt, last_obj-first_creat+1);
-  printf("      Message: %3ld/%3ld    Cmd: %4ld/%4ld\n",
-	 last_message,msgcnt(ver,aver), last_cmd,cmdcnt(ver,aver));  
+  printf("      Message: %3ld    Cmd: %4ld/%4ld\n",
+	 last_message, last_cmd,cmdcnt(ver,aver));
   printf("\n");
-  printf("Settings:\n"); 
-  printopt(NULL,0);
-  printopt("INTRO_FIRST",intro_first);
-  {
-    const cfg_flag_def *f;
-    char name[40];
-    int i;
-
-    for(f=cfg_flags;f->name!=NULL;f++)
-      if (f->flags&CFG_STORED) {
-	for(i=0;f->name[i]!=0 && i<(int)sizeof(name)-1;i++)
-	  name[i]=toupper(f->name[i]);
-	name[i]=0;
-	if (f->flags&CFG_INVERT) nprintopt(name,*f->flag);
-	else printopt(name,*f->flag);
-      }
-  }
-  if (optcol>0) printf("\n");  /* (printopt may have just ended the line) */
+  settings_out();
 }
 
 
@@ -269,6 +252,69 @@ static void print_slist(slist sp)
 }
 
  
+/* A yes/no field of a room, noun or creature and what to call it */
+typedef struct {
+  const char *label;
+  size_t offset;   /* Of the rbool in the record */
+} flag_label;
+
+/* Print the names of those in list, ended by a NULL label, that rec has */
+static void flags_out(const void *rec, const flag_label *list)
+{
+  for(;list->label!=NULL;list++)
+    if (*((const rbool*)rec+list->offset)) printf(" %s ",list->label);
+}
+
+#define RF(field) offsetof(room_rec,field)
+#define NF(field) offsetof(noun_rec,field)
+#define CF(field) offsetof(creat_rec,field)
+
+static const flag_label room_flags[]={
+  {"seen",RF(seen)}, {"lck door",RF(locked_door)}, {"WIN",RF(win)},
+  {"END",RF(end)}, {"DIE",RF(killplayer)}, {NULL,0}};
+
+static const flag_label noun_flags[]={
+  {"in_front",NF(something_pos_near_noun)}, {"WIN",NF(win)},
+  {"syns",NF(has_syns)}, {NULL,0}};
+
+static const flag_label noun_uses[]={
+  {"push",NF(pushable)}, {"pull",NF(pullable)}, {"turn",NF(turnable)},
+  {"play",NF(playable)}, {"read",NF(readable)}, {"close",NF(closable)},
+  {"lock",NF(lockable)}, {"eat",NF(edible)}, {"wear",NF(wearable)},
+  {"drink",NF(drinkable)}, {"move",NF(movable)}, {NULL,0}};
+
+static const flag_label noun_states[]={
+  {"on",NF(on)}, {"open",NF(open)}, {"locked",NF(locked)},
+  {"poison",NF(poisonous)}, {"light",NF(light)}, {"shoot",NF(shootable)},
+  {"global",NF(isglobal)}, {NULL,0}};
+
+static const flag_label creat_flags[]={
+  {"grp",CF(groupmemb)}, {"hostile",CF(hostile)}, {NULL,0}};
+
+static const flag_label creat_flags2[]={  /* After the gender */
+  {"syns",CF(has_syns)}, {"global",CF(isglobal)}, {NULL,0}};
+
+#undef RF
+#undef NF
+#undef CF
+
+
+/* End a line with how many nouns are in thing i, if they were counted */
+static void inside_out(const integer *inside, long i)
+{
+  if (inside!=NULL) printf("   #Nouns=%d",inside[i]);
+  printf("\n");
+}
+
+static void syns_out(rbool has_syns, slist syns)
+{
+  if (!has_syns) return;
+  printf("  Syns:");
+  print_slist(syns);
+  printf("\n");
+}
+
+
 static void rooms_out(void)
 {
   long i,j;
@@ -281,19 +327,11 @@ static void rooms_out(void)
       if (room[i].oclass!=0) 
 	printf("  (Class:%d)",room[i].oclass);
       printf("\n  ATTR:");
-      if (room[i].seen)
-	printf(" seen ");
-      if (room[i].locked_door)
-	printf(" lck door ");
-      if (room[i].win) printf(" WIN ");
-      if (room[i].end) printf(" END ");
-      if (room[i].killplayer) printf(" DIE ");
+      flags_out(&room[i],room_flags);
       printf("\n");
       printf("  Key=%d   Light=%d   Points=%d",
 	     room[i].key,room[i].light,room[i].points);
-      if (room_inside!=NULL)
-	printf("   #Nouns=%d\n",room_inside[i]);
-      else printf("\n");
+      inside_out(room_inside,i);
       for(j=0;j<NUM_DIRS;j++)
 	printf("  %s:%d",exitname[j],room[i].path[j]);
       printf("\n  SPECIAL:%d\n",room[i].path[DIR_SPECIAL]);
@@ -331,42 +369,19 @@ static void nouns_out(void)
       printf("  Pos:%s\n",(noun[i].position==NULL)?"<none>":noun[i].position);
       printf("  Location:%d (behind %d)   Points:%d",
 	     noun[i].location,noun[i].nearby_noun,noun[i].points);
-      if (noun_inside!=NULL)
-	printf("   #Nouns=%d\n",noun_inside[i]);
-      else printf("\n");
+      inside_out(noun_inside,i);
       printf("  Wt=%d  Size=%d  Key:%d   #Shots=%d\n",
 	     noun[i].weight,noun[i].size,noun[i].key,noun[i].num_shots);
       printf("  ATTR:");
       if (noun[i].plural) printf(" pl ");
 	else printf(" sing ");
-      if (noun[i].something_pos_near_noun) printf(" in_front ");
-      if (noun[i].win) printf(" WIN ");
-      if (noun[i].has_syns) printf(" syns ");
+      flags_out(&noun[i],noun_flags);
       printf("\n  CAN:");
-      if (noun[i].pushable) printf(" push ");
-      if (noun[i].pullable) printf(" pull ");
-      if (noun[i].turnable) printf(" turn ");
-      if (noun[i].playable) printf(" play ");
-      if (noun[i].readable) printf(" read ");
-      if (noun[i].closable) printf(" close ");
-      if (noun[i].lockable) printf(" lock ");
-      if (noun[i].edible) printf(" eat ");
-      if (noun[i].wearable) printf(" wear ");
-      if (noun[i].drinkable) printf(" drink ");
-      if (noun[i].movable) printf(" move ");
+      flags_out(&noun[i],noun_uses);
       printf("\n  ATT2:");
-      if (noun[i].on) printf(" on ");
-      if (noun[i].open) printf(" open ");
-      if (noun[i].locked) printf(" locked ");
-      if (noun[i].poisonous) printf(" poison ");
-      if (noun[i].light) printf(" light ");
-      if (noun[i].shootable) printf(" shoot ");
-      if (noun[i].isglobal) printf(" global ");
+      flags_out(&noun[i],noun_states);
       printf("\n");
-      if (noun[i].has_syns) {
-	  printf("  Syns:");
-	  print_slist(noun[i].syns);printf("\n");
-	}
+      syns_out(noun[i].has_syns,noun[i].syns);
       if (ver==3)
 	printf("  Initial=%d    Picture=%d    Related->%d\n",
 	       noun[i].initdesc,noun[i].pict,noun[i].related_name);
@@ -395,26 +410,19 @@ static void creat_out(void)
 	printf("  [flag %d]",creature[i].flagnum);
       printf("\n%s\n",creature[i].shortdesc);
       printf("  ATTR:");
-      if (creature[i].groupmemb) printf(" grp ");
-      if (creature[i].hostile) printf(" hostile ");
+      flags_out(&creature[i],creat_flags);
       if (creature[i].gender==GENDER_THING) printf(" thing ");
       else if (creature[i].gender==GENDER_WOMAN) printf(" woman ");
       else printf(" man ");
-      if (creature[i].has_syns) printf(" syns ");
-      if (creature[i].isglobal) printf(" global ");
+      flags_out(&creature[i],creat_flags2);
       printf("\n");
       printf("  Loc=%d   Weap=%d   Points=%d",
 	     creature[i].location,creature[i].weapon,creature[i].points);
-      if (creat_inside!=NULL)
-	printf("   #Nouns=%d\n",creat_inside[i]);
-      else printf("\n");
+      inside_out(creat_inside,i);
       printf("  Thres=%d(%d)  TimeThres=%d(%d)\n",
 	     creature[i].threshold,creature[i].counter,creature[i].timethresh,
 	     creature[i].timecounter);
-      if (creature[i].has_syns) {
-	printf("  Syns:");
-	print_slist(creature[i].syns);printf("\n");
-      }
+      syns_out(creature[i].has_syns,creature[i].syns);
       if (ver==3) printf("  Initial=%d    Pict=%d\n",
 			 creature[i].initdesc,creature[i].pict);
       dump_attr(OBJ_KIND_CREATURE,i+first_creat);
@@ -458,12 +466,10 @@ static void cmd_codes_out(integer *clist,int cnt)
 {
   int ip,j;
   const opdef *opdata;
-  char endflag;
-  char save_dbg_nomsg;
+  rbool endflag;
   int op, optype;
 
   ip=0;endflag=0;
-  save_dbg_nomsg=0;  /* Just to silence compiler warnings */
   while(ip<cnt && !endflag) {
     op=OP_CODE(clist[ip]);
     optype=OP_TYPE(clist[ip]);
@@ -474,22 +480,17 @@ static void cmd_codes_out(integer *clist,int cnt)
 	 because we hit an end code-- it might be possible to jump
 	 beyond it. */
       if (op>=END_ACT && aver<AGX00) endflag=1;
-      if (op==ACT_RandomMessage && !quick_rndmsg) {
-	save_dbg_nomsg=dbg_nomsg;
-	dbg_nomsg=1;
-      }
       for(j=0;j<opdata->argnum;j++) {
-	printf("\t");
 	int argkind=j==0 ? OPTYPE_ARG1(optype) : OPTYPE_ARG2(optype);
+
+	printf("\t");
 	if (ip<cnt || (argkind&ARG_IMPLIED))
-	    ip+=argout(j==0 ? opdata->arg1 : opdata->arg2 , 
-		       ip<cnt ? clist[ip] : 0, argkind);
+	  ip+=disasm_arg(opdata,op,optype,j,ip<cnt ? clist[ip] : 0,
+			 quick_rndmsg);
       }
-      if (op==ACT_RandomMessage && !quick_rndmsg) { 
-	dbg_nomsg=save_dbg_nomsg;
-	if (optype==0 && !dbg_nomsg && dbg_msgrange && ip>=2)
-	  print_message_range(clist[ip-2],clist[ip-1]);
-      }
+      if (op==ACT_RandomMessage && !quick_rndmsg && dbg_msgrange
+	  && optype==0 && !dbg_nomsg && ip>=2)
+	print_message_range(clist[ip-2],clist[ip-1]);
       printf("\n");
     }
   }
@@ -514,12 +515,6 @@ static void raw_cmd_codes_out(integer *clist,int cnt)
   printf("\n");
   if (j!=cnt)
     printf("  .... <Continues for %d more tokens> ....\n",cnt-j);
-}
-
-/* This is called from the disassembler */
-void print_tos(void)
-{
-  printf("TOS"); /* Reference to the Top of Stack */
 }
 
 static void commands_out(void)
@@ -551,7 +546,7 @@ static void strings_out(void)
   int i;
   printf("\n\nStrings:\n");
   if (userstr!=NULL)
-    for(i=0;i<MAX_USTR;i++)
+    for(i=0;i<num_userstr;i++)
       printf("%d:%s\n",i+1,userstr[i]);
   else printf(" <Not defined in this version of AGT>\n");
   printf("\n");
@@ -580,7 +575,7 @@ static void stdmsg_out(void)
     printf("<Not defined in this version of AGT>\n");
     return;
   }
-  for(i=0;i<NUM_ERR;i++) {
+  for(i=0;i<num_errmsg;i++) {
     snprintf(s,sizeof(s),"STD MSG %d",i+1);
     print_descr(s,err_ptr[i],DESCR_IF_ANY);
   }
@@ -591,8 +586,8 @@ static void syn_out(void)
   int i;
   int num_verb;
 
-  num_verb=BASE_VERB+DVERB;
-  if (aver>=AGTME10) num_verb+=MAX_SUB;
+  num_verb=BASE_VERB+num_dummy;
+  if (aver>=AGTME10) num_verb+=num_sub;
 
   build_verblist();
 
@@ -658,7 +653,7 @@ static void propetc_out(void)
   }
   if (vartable) {
     printf("\n\nItemized Variables:\n");
-    for(i=0;i<=VAR_NUM;i++) {
+    for(i=0;i<=maxvar;i++) {
       printf("%3d: ",i);
       if (vartable[i].str_cnt>0) {
 	propstr_out(vartable[i].str_list,vartable[i].str_cnt);
@@ -668,7 +663,7 @@ static void propetc_out(void)
   }
   if (flagtable) {
     printf("\n\nItemized Flags:\n");
-    for(i=0;i<=FLAG_NUM;i++) {
+    for(i=0;i<=maxflag;i++) {
       printf("%3d: ",i);
       if (flagtable[i].ystr!=NULL || flagtable[i].nstr!=NULL) {
 	printf("\"%s\" / \"%s\"",flagtable[i].ystr,flagtable[i].nstr);
@@ -679,9 +674,6 @@ static void propetc_out(void)
 }
 
 
-
-
-static rbool end_cmd_options;
 
 static void helpmsg(void)
 {
@@ -700,56 +692,42 @@ static void helpmsg(void)
   printf("-r Raw command out: don't disassemble metacommands (implies -a-)\n");
 }
 
-static rbool setarg(char **optptr)
+/* Take one option letter; see tool_args() */
+static tool_opt take_option(char **opt, char *next)
 {
-  if ( (*optptr)[1]=='+') {(*optptr)++;return 1;}
-  if ( (*optptr)[1]=='-') {(*optptr)++;return 0;}
-  return 1;
-}
-
-static void parse_options(char *opt)
-{
-  if (opt[0]=='-' && opt[1]==0)   /* -- */
-    {end_cmd_options=1;return;}
-  for(;*opt!=0;opt++)
-    switch(tolower(*opt))
-      {
-      case 'v': 
-	printdict=1; printmsg=1; DIAG=1;
-	interp_arg=1;
-	break;
-      case '?': case 'h':
-	  helpmsg();
-	  exit(EXIT_SUCCESS);
-      case 'd': printdict=setarg(&opt);break;
-      case 's': dbg_msgrange=setarg(&opt);break;
-      case 'q': quick_rndmsg=setarg(&opt);break;
-      case 'm': printmsg=setarg(&opt);break;
-      case 'i': DIAG=setarg(&opt);break;
-      case 'a': interp_arg=setarg(&opt);
-	  if (interp_arg)  RAW_CMD_OUT=0;
-	  break;
-      case 'x': debug_da1=setarg(&opt);
-	  if (debug_da1) DIAG=1;
-	  break;
-	case 'r': RAW_CMD_OUT=setarg(&opt);
-	  if (RAW_CMD_OUT) interp_arg=0;
-	  break;
-	case 'u': sortflag=!setarg(&opt);break;
-	default:printf("Do not recognize option %c\n",*opt);
-	  helpmsg();
-	  exit(EXIT_FAILURE);
-      }
+  switch(tolower(**opt)) {
+    case 'v':
+      printdict=1; printmsg=1; diag_mode=1;
+      interp_arg=1;
+      break;
+    case 'd': printdict=tool_flag(opt); break;
+    case 's': dbg_msgrange=tool_flag(opt); break;
+    case 'q': quick_rndmsg=tool_flag(opt); break;
+    case 'm': printmsg=tool_flag(opt); break;
+    case 'i': diag_mode=tool_flag(opt); break;
+    case 'a':
+      interp_arg=tool_flag(opt);
+      if (interp_arg) RAW_CMD_OUT=0;
+      break;
+    case 'x':
+      debug_da1=tool_flag(opt);
+      if (debug_da1) diag_mode=1;
+      break;
+    case 'r':
+      RAW_CMD_OUT=tool_flag(opt);
+      if (RAW_CMD_OUT) interp_arg=0;
+      break;
+    case 'u': sortflag=!tool_flag(opt); break;
+    default: return TOOL_OPT_UNKNOWN;
+  }
+  return TOOL_OPT_LETTER;
 }
 
 
 int main(int argc,char *argv[])
 {
-  int i;
   char *gamefile;
   fc_type fc;
-
-  end_cmd_options=0;
 
   init_flags();
   debug_mode=1;  /* Unless something turns it off explictly */
@@ -761,20 +739,8 @@ int main(int argc,char *argv[])
   quick_rndmsg=0; /* Don't print out arguments to RandomMessage 
 		   (except perhaps the range above) */
 
-  printf("AGTOut: Prints contents of AGT files in human readable form\n");
-  printf("%s\n",version_str);
-  printf("  Copyright (C) 1996-1999,2001 Robert Masenten\n");
-  printf("[%s]\n\n",portstr);
-
-  gamefile=NULL;
-  for(i=1;i<argc;i++)
-    if (argv[i][0]=='-' && !end_cmd_options)
-      parse_options(argv[i]+1);
-    else if (gamefile==NULL)
-      gamefile=argv[i];
-    else {helpmsg();exit(EXIT_FAILURE);}
-  if (gamefile==NULL)
-    {helpmsg();exit(EXIT_FAILURE);}
+  tool_banner("AGTOut: Prints contents of AGT files in human readable form");
+  gamefile=tool_args(argc,argv,helpmsg,take_option);
 
   fc=init_file_context(gamefile,fDA1);
   if (!read_agx(fc,1) && !readagt(fc,1))
