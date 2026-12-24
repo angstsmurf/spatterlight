@@ -21,16 +21,16 @@
  * A Quill game is a database plus the runner that plays it, and runners
  * differ: in where they keep the system messages, whether they pack their
  * text, keep a clock, have the PAUSE extras or the parser that fills
- * flags 25 and 26, and how a CPC runner sets its inks. Each is found by
+ * flags 25 and 26, how it picks its prompt, whether it wraps words, and how
+ * a CPC runner sets its inks. Each is found by
  * looking for a piece of its code (codescan.h). runner_detect() does it
  * all once the database header is read, from the 64K image the loader
  * leaves, which has the CPC runner below the database too.
  *
  * Still elsewhere: the loaders' own scans (trd_set_chars in load_disk.c,
  * the action numbering in load.c, the packers and loader stubs in
- * zxfind.c), the picture
- * engines' (illustrator.c, strumpf.c, vises.c), and c64_save_addr in savefile.c,
- * which belongs with the save format. */
+ * zxfind.c), the picture engines' (illustrator.c, strumpf.c, vises.c), and
+ * c64_save_addr in savefile.c, which belongs with the save format. */
 
 #include <string.h>
 
@@ -157,11 +157,6 @@ static void early_runner_clock(ushort zxptr)
 	}
 }
 
-/* Two early Spectrum games compress their text, each with a print routine
- * of its own in place of the runner's loop at 0x67B5. In both a byte with
- * bit 7 set is an entry of a dictionary, number code & 0x7F, stored plain
- * after that routine. */
-
 /* Where an early Spectrum runner loads the address of each system message,
  * with LD HL,addr, or 0 if this one does not. */
 static const ushort early_sys_site[EARLY_SYSMESS] = {
@@ -208,7 +203,10 @@ static int runner_has(ushort addr, const short *code, size_t len)
 }
 
 /* Whether the runner packs its text, and where it loads the system
- * messages from. */
+ * messages from. Two early Spectrum games compress their text, each with a
+ * print routine of its own in place of the runner's loop at 0x67B5. In both
+ * a byte with bit 7 set is an entry of a dictionary, number code & 0x7F,
+ * stored plain after that routine. Firelance's routine wraps words too. */
 static void early_text_detect(void)
 {
     /* Fortress of Keler: LD A,(HL); CPL; CP 0x1F; JR Z; INC HL; JP 0x6D84,
@@ -246,18 +244,18 @@ static void early_text_detect(void)
 	    runner.sys_sites = sites[i];
 }
 
-/* Whether the runner has the extra PAUSE functions (selected by flag 28):
- * later Spectrum runners do, with a dispatch that starts LD A,(5B1C); CP n
- * (Earthshock, The Big Sleaze). Plain runners, Brian the Bold's among them,
- * never read flag 28 and only pause, so a game there can keep its own
- * marker in flag 28. The C64 runner's PAUSE is a delay loop and nothing
- * else (I'm Innocent's self-playing ending keeps its step in flag 28), and
- * so is the CPC's: HALT six times, DEC A, JR NZ (0x138D, action 17 of the
- * table at 0x1580 in The Lost Phirious; the same bytes are in every CPC
- * Quill file of the corpus). Lost Phirious 2's GET ROBOT sets flag 28 to 1
- * before a PAUSE, and FIX ROBOT then needs it still 1. The later CPC runner's
- * PAUSE 255 and 254 are RAMsave and RAMload instead (runner.cpc.ram_pause):
- * 2. */
+/* Whether the runner has the extra PAUSE functions (selected by flag 28), 1,
+ * or the later CPC runner's, 2, or neither, 0. Later Spectrum runners do,
+ * with a dispatch that starts LD A,(5B1C); CP n (Earthshock, The Big Sleaze).
+ * Plain runners, Brian the Bold's among them, never read flag 28 and only
+ * pause, so a game there can keep its own marker in flag 28. The C64 runner's
+ * PAUSE is a delay loop and nothing else (I'm Innocent's self-playing ending
+ * keeps its step in flag 28), and so is the CPC's: HALT six times, DEC A, JR
+ * NZ (0x138D, action 17 of the table at 0x1580 in The Lost Phirious; the same
+ * bytes are in every CPC Quill file of the corpus). Lost Phirious 2's GET
+ * ROBOT sets flag 28 to 1 before a PAUSE, and FIX ROBOT then needs it still
+ * 1. The later CPC runner's PAUSE 255 and 254 are RAMsave and RAMload instead
+ * (runner.cpc.ram_pause). */
 static char find_pause_functions(void)
 {
     static const short patch[] = { 0x3A, 0x1C, 0x5B, 0xFE };  /* LD A,(0x5B1C); CP */

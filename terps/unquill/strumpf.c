@@ -20,7 +20,7 @@
 
 /* The address of the picture table, found from the routine's
  * LD HL,(table); ADD HL,BC; ADD HL,BC; LD E,(HL); INC HL; LD D,(HL);
- * LD A,E; OR D; JR Z,..; EX DE,HL; LD BC,0xA708; AND A; LD D,0.
+ * LD A,E; OR D; JR Z,..; EX DE,HL; LD BC,0xA708; LD D,0.
  * 0 if the game doesn't have it. */
 static ushort strumpf_table(void)
 {

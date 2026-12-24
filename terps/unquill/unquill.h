@@ -35,7 +35,7 @@ typedef unsigned short ushort;   /* -- ditto -- */
  * The environment variables UnQuill reads, each documented beside its
  * reader:
  *   UNQUILL_C64_SAVES     as -c: C64 games save in the C64's format
- *                         (unquill.c, savefile.c)
+ *                         (unquill.c)
  *   UNQUILL_RAWLOG        a file to log the game's text to before it is
  *                         reflowed (output.c, for test/wrapcheck.py)
  *   UNQUILL_LAYOUTLOG     a file to log each screen laid out to (screen.c,
@@ -43,7 +43,7 @@ typedef unsigned short ushort;   /* -- ditto -- */
  *   UNQUILL_ACCENTLOG     a file to add each new accented glyph to (font.c,
  *                         for test/accentcheck)
  * and those of the test build's Glk (cli_glk.c): UNQUILL_CLI_NOECHO,
- * UNQUILL_CLI_IMAGES and UNQUILL_CLI_PICTURES. */
+ * UNQUILL_CLI_IMAGES, UNQUILL_CLI_PICTURES and UNQUILL_CLI_COLOURS. */
 
 __attribute__((noreturn, format(printf, 1, 2)))
 void die(const char *fmt, ...);	/* a fatal error */
@@ -74,7 +74,7 @@ static inline unsigned long fnv1a(unsigned long h, const uchar *p, size_t n)
 void dec32(ushort);		/* a number, printed by opch32() */
 
 void unquill_load(void);	/* load the game, from the command line */
-/* The game file in infile anew, with its loading screen (partflow.c) */
+/* The game file in infile anew, with its loading screen */
 void reload_database(void);
 void load_tape_part(int n);	/* part n of the game's tape or disk */
 void open_main_window(void);	/* mainwin, or quit */

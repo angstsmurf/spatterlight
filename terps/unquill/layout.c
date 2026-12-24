@@ -100,11 +100,11 @@ static int row_ends_sentence(const screen_row *row)
     return 0;
 }
 
-/* Whether rows from..to-1 run on as text: rows are filled, more of them
+/* Whether rows from..to-1 run on as text: rows are filled, no fewer of them
  * than stop short in mid sentence (a narrow column, as Evil Realm's
  * justified one, is laid out), no two in a row are items, and a sentence
  * ends in them. A title page's long lines
- * fill their rows too, with no sentence in them (Subsunk's "BY PETER
+ * fill their rows too, with no sentence in them (Sub Sunk's "BY PETER
  * TORRANCE & COLIN LIDDLE" over 'WRITTEN USING"THE QUILL"DATABASE'). */
 static int rows_run_on(const screen_row *rows, int from, int to)
 {
@@ -282,7 +282,7 @@ static int graphics_paired(const screen_row *row, const screen_row *other,
 /* Whether row r is text: not set in, unless as running text is
  * (row_indented), its graphics, if any, uncoloured and fewer than its
  * letters (Custerd's Quest's quotes round "Great"). Letters may be
- * coloured, as they print as plain text: Subsunk's on the C64 are reversed,
+ * coloured, as they print as plain text: Sub Sunk's on the C64 are reversed,
  * a grey panel under the room's picture. Graphics that are half of a
  * picture two rows tall (graphics_paired) have to stay over the other
  * half: Eurorun's "Cicirun by" has the top of its maker's badge after it,
@@ -325,7 +325,7 @@ int rows_dropcap(const screen_row *rows, int nrows, int r)
 
 /* The first of the rows of text, and blank rows, that end the screen, after
  * its last picture or row set in; nrows if there are none. The Black
- * Jewel's living room follows the game's title, and Subsunk's rooms their
+ * Jewel's living room follows the game's title, and Sub Sunk's rooms their
  * pictures. */
 int layout_prose_start(const screen_row *rows, int nrows, uchar plain)
 {
@@ -617,7 +617,9 @@ void layout_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
  *
  * A row with nothing in it, or only spaces on a page (rows_page), is blank.
  * A framed initial (span_box) is drawn in the margin, with the rows beside
- * and under it as a paragraph round it. A run of rows with colours in it is
+ * and under it as a paragraph round it. A picture at the left with text
+ * beside it (span_margin_art) keeps that text beside it. A run of rows with
+ * colours in it is
  * drawn as one picture, at the Spectrum's proportions, unless it goes on
  * into the rows of text next to it (Hampstead's frame round its title):
  * then each row is printed as those are, cell by cell, so that they meet.
@@ -696,7 +698,7 @@ int rows_kind_is_art(enum rows_kind kind)
 	|| kind == ROWS_FRAME;
 }
 
-/* A kind's name, for the raw log and layoutcheck. */
+/* A kind's name, for test/layoutcheck.c. */
 const char *rows_kind_name(enum rows_kind kind)
 {
     static const char *const names[] = {

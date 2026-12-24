@@ -1,9 +1,9 @@
 /* globals.c: the loaded game, which unquill.h describes: its memory, the
- * database header read from it, which part of the file it is, and the
- * state that a save, an undo and a restart copy (flags, object positions,
- * RAM save). A variable of one module's, read by others (the status
- * window, the input count, the CPC inks, the font's symbols, the C64 save
- * option), is defined in that module and declared beside its functions.
+ * database header read from it, and the state that a save, an undo and a
+ * restart copy (flags, object positions, RAM save). A variable of one
+ * module's, read by others (the status window, the input count, the CPC inks,
+ * the font's symbols, the C64 save option), is defined in that module and
+ * declared beside its functions.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 

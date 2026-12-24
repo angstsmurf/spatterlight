@@ -16,14 +16,15 @@
 #include "zxfind.h"
 
 /* While capturing, what is printed through put_ch(), put_str() and opch32()
- * is collected here instead of being sent to a window, twice: as running
- * text with the colours of each character (cap.text), and as the characters
- * before their spaces and line feeds were folded (cap.raw), with a graphic
- * as CAP_GLYPH and its code and a colour code as CAP_ATTR and the
- * attribute. The Boggit centres its lines with spaces and PRINT-comma tabs
- * and stacks glyphs into letters two rows tall: such a description is
- * printed from cap.raw, laid out on the screen's columns (screen.c); any
- * other from cap.text. */
+ * is collected here instead of being sent to a window. What opch32() prints
+ * is collected twice: as running text with the colours of each character
+ * (cap.text), and as the characters before their spaces and line feeds were
+ * folded (cap.raw), with a graphic as CAP_GLYPH and its code and a colour
+ * code as CAP_ATTR and the attribute. put_ch() and put_str(), the
+ * interpreter's own text, go to cap.text alone. The Boggit centres its lines
+ * with spaces and PRINT-comma tabs and stacks glyphs into letters two rows
+ * tall: such a description is printed from cap.raw, laid out on the screen's
+ * columns (screen.c); any other from cap.text. */
 Capture cap = { .attr = ATTR_WHITE_PAPER };
 
 /* Room in buf, which has `len` elements of `size` bytes and space for *room,
@@ -233,7 +234,8 @@ void capture_begin(void)
     cap.on = 1;
 }
 
-/* A description's buffers are kept in *saved for laying it out again. */
+/* The capture under way is kept in *saved, for capture_pop() to go back
+ * to, and a new one begun. */
 void capture_push(Capture *saved)
 {
     op_flush();

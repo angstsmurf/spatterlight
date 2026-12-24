@@ -169,11 +169,11 @@ int draw_glyph(uchar ch)
     return draw_glyph_sized(ch, style_Normal, side, side);
 }
 
-/* In Preformatted text: one character cell wide, so the columns after it stay
- * in line, and as tall as the font is big. Spatterlight sets Preformatted in
- * the grid's font at the buffer's size, so a cell is the grid's cell scaled
- * by the two sizes; without a grid to measure, a typical monospaced advance
- * of 0.6 of the size. */
+/* The size of a graphic drawn in Preformatted text: one character cell wide,
+ * so the columns after it stay in line, and as tall as the font is big.
+ * Spatterlight sets Preformatted in the grid's font at the buffer's size, so
+ * a cell is the grid's cell scaled by the two sizes; without a grid to
+ * measure, a typical monospaced advance of 0.6 of the size. */
 void glyph_cell_size(double *width, double *height)
 {
     glui32 size = glyph_font_size(style_Preformatted), gridsize = 0;

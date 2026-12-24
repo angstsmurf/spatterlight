@@ -24,11 +24,12 @@
  * their names only differ at the part's number or letter: "Very Big Cave
  * Disk 1.z80" and "...Disk 2.z80", "SLEAZE1.SNA" and "SLEAZE2.SNA", "Side
  * A" and "Side B", "BugsyPart1.tap" and "BugsyPart2-TheCrimelord.tap". The
- * file is named after the folder, so each folder has one. Collections that
+ * file the position is kept in is named after the folder, so each folder
+ * has one. Collections that
  * give each tape side a folder of its own ("Boggit _E_, The - Part 1" and
  * "... - Part 2") count as one folder: their names, too, only differ at the
  * part's number or letter (see part_folders). Like every save
- * file it says which part saved it (see save_origin_write): a later part
+ * file the kept one says which part saved it (see save_origin_write): a later part
  * only takes a position saved in another part, from a file named as another
  * part's. It is an ordinary save file, so the player can also load it
  * through the dialog.
@@ -101,10 +102,11 @@ static const char *base_name(const char *path)
     return slash ? slash + 1 : path;
 }
 
-/* Whether the file named later is a later part than the one named earlier:
- * the names, without their extensions and ignoring case, are the same up to
- * a digit or a part letter (A to H, not inside a word), where later's is
- * the greater. */
+/* Whether the name `later` (len_l characters) is a later part's than
+ * `earlier` (len_e): ignoring case, the names are the same for at least
+ * three characters, up to a digit or a part letter (A to H, not inside a
+ * word), where later's is the greater. *at, if given, is set to where they
+ * part. */
 static int is_later_name_at(const char *earlier, size_t len_e,
 			    const char *later, size_t len_l, size_t *at)
 {
@@ -129,6 +131,7 @@ static int is_later_name_at(const char *earlier, size_t len_e,
     return 0;
 }
 
+/* The same of two file names, without their extensions. */
 static int is_later_part_at(const char *earlier, const char *later, size_t *at)
 {
     const char *dot_e = strrchr(earlier, '.'), *dot_l = strrchr(later, '.');
@@ -286,11 +289,11 @@ static int is_other_part(const char *from)
     return (*rest ? atoi(rest + 1) : 1) != parts_now.part;
 }
 
-/* After the position, the original runner's 0x102 bytes, a save file has
+/* After the position, the original runner's 0x104 bytes, a save file has
  * where it was saved: SAVE_TAG (with its 0), a version byte, the logic hash
  * of the part (4 bytes, most significant first), and the game file's name
- * with a 0. LOAD reads the position alone, so the runner's own save files
- * (and UnQuill's from before this) still load. */
+ * with a 0. LOAD reads the position alone, so the runner's own save files,
+ * which end there, load too. */
 void save_origin_write(strid_t str)
 {
     char name[PART_NAME_MAX];

@@ -5,15 +5,17 @@ This is UnQuill as a Glk interpreter: it plays Quill games, and nothing
 else. The disassembler, the Z-code converter and the options for them that
 the manual page below describes (-tx, -g, -O and the rest) are gone. The
 options left are -l, which treats a Spectrum database as a later one when
-the interpreter cannot tell, and -p N, which starts at part N of a tape or
-disk that holds several.
+the interpreter cannot tell, -p N, which starts at part N of a tape or
+disk that holds several, -c, which saves C64 games in the C64's format,
+-i, which reports how each part was loaded, and -t, which dumps the
+database's tables.
 
-It reads Spectrum .sna, .z80, .tzx, .mgt (+D disk) and .trd (TR-DOS disk)
-files, CPCEMU .sna snapshots, CPC .cdt tape and .dsk disk images, VICE .s64 snapshots and C64 .t64 tape and .d64
-disk images. Lines
-starting with # are the interpreter's own commands (#undo, #save, #restore,
-#restart, #quit, #transcript, #help, and #part N on a tape or disk with several
-parts), and never reach the game. In Spatterlight the text is drawn in the
+It reads Spectrum .sna, .z80, .tap, .tzx, .mgt (+D disk) and .trd (TR-DOS
+disk) files, CPCEMU .sna snapshots, CPC .cdt tape and .dsk disk images,
+VICE .s64 snapshots and C64 .t64 tape and .d64 disk images. Lines starting
+with # are the interpreter's own commands (#undo, #save, #restore,
+#restart, #quit, #transcript, #help, and #part N on a tape or disk with
+several parts), and never reach the game. In Spatterlight the text is drawn in the
 game's own ink and paper, on the paper its screen starts in; #colours off
 gives it back to the theme, and #colours on brings the game's colours back.
 Both clear the window.
@@ -21,9 +23,9 @@ Both clear the window.
 A tape or disk with several parts starts at the first. On a .t64 tape or
 .d64 disk each program with a database is a part, and on a CPC .cdt tape
 or a CPC or +3 .dsk disk each such file, in the order of the tape or the
-directory. A part that
-saves its position at the end is followed by the next one, which loads it. When
-any other part ends, the interpreter asks whether to load the next.
+directory. A part that saves its position at the end is followed by the
+next one, which loads it. When any other part ends, the interpreter asks
+whether to load the next.
 
 Each source file opens with a comment saying what it holds, and test/ has
 the transcript tests:

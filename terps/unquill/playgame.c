@@ -57,7 +57,7 @@ void initgame(void)
     maxcar1 = maxcar;
 
     obase = postab; /* Object initial positions table */
-    for (n = 0; n < NFLAGS - 1; n++)	/* not flag 36, as before */
+    for (n = 0; n < NFLAGS - 1; n++)	/* not flag 36 */
 	flags[n] = 0;
 
     clock_start();
@@ -340,7 +340,7 @@ static uchar matchword(char **wordbeg)
 
 void listat(uchar locno)
 {
-/* List items at location n */
+/* List the objects at location locno */
 
     uchar any = 0, n;
 

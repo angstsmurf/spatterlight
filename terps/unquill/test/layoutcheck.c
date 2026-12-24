@@ -2,11 +2,11 @@
  * from the games, without the games.
  *
  * Reads screens as screen.c's layout_log() writes them (UNQUILL_LAYOUTLOG),
- * each after a "# name" line, and prints each one's rows as the screen
- * shows them, each with the kind of span layout_span() gives it: "prose"
- * for the rows that run on as text, then "blank", "box", "picture",
- * "dropcap" or "plain", a span's later rows marked "+". Every picture is
- * taken to be drawn, as it is in Spatterlight.
+ * each after a "# name" line, and prints each one's rows as the screen shows
+ * them, each with the kind of span layout_span() gives it: "prose" for the
+ * rows that run on as text, then "blank", "box", "picture", "dropcap",
+ * "plain", "margin" or "frame", a span's later rows marked "+". Every picture
+ * is taken to be drawn, as it is in Spatterlight.
  *
  *     layoutcheck < layout/screens.txt > layout/spans.txt
  *

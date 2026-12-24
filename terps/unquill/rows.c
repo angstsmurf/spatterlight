@@ -86,8 +86,8 @@ static int frame_glyph(uchar ch)
  * ROOM" sign, the "N" on its map), unless VoiceOver is on: then the row is
  * printed cell by cell, its letters as text. Punctuation on the plain
  * colours is drawn with the picture: Sub Sunk's rooms are walled with "/"
- * and "|" between rows of graphics, and printed as text those rows were a
- * different width from the rest. Lines and shading in a coloured ink are a
+ * and "|" between rows of graphics, and printed as text those rows would be
+ * a different width from the rest. Lines and shading in a coloured ink are a
  * frame, not a picture (frame_glyph). */
 int row_coloured(const screen_row *row, uchar plain)
 {
@@ -313,9 +313,9 @@ int row_has_graphic(const screen_row *row, int from, int to)
     return 0;
 }
 
-/* Whether a row's last `n` cells end in an abbreviation, such as De Vises
- * Sten's "f.d.", rather than a sentence: a full stop two cells before the
- * last. */
+/* Whether a row's text, `n` cells long, ends in an abbreviation, such as
+ * De Vises Sten's "f.d.", rather than a sentence: a full stop two cells
+ * before the last. */
 int abbreviation(const screen_row *row, int n)
 {
     return n >= 3 && row->cells[n - 3] == '.';

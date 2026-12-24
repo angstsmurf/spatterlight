@@ -1,5 +1,5 @@
-/* colours.c: the colours of the screen's cells: the machines' palettes and
- * the CPC's inks.
+/* colours.c: the colours of the screen's cells: the machines' palettes,
+ * the CPC's inks, the colours a game starts in and the #colours mode.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 

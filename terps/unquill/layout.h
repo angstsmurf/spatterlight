@@ -50,7 +50,11 @@ struct layout_plan
 
 enum rows_kind
 {
-    ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN,
+    ROWS_BLANK,			/* nothing, or only spaces on a page */
+    ROWS_BOX,			/* a framed initial, a paragraph round it */
+    ROWS_PICTURE,		/* rows with colours, drawn as one picture */
+    ROWS_DROPCAP,		/* a drop cap hanging from its row */
+    ROWS_PLAIN,			/* a row printed as it is */
     ROWS_PROSE,			/* rows of text that run on */
     ROWS_MARGIN,		/* a picture at the left, text beside it */
     ROWS_FRAME			/* a frame round the screen drawn in pieces

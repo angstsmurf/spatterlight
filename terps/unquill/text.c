@@ -16,6 +16,11 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
+/* text.c: the game's texts, decoded and printed: a message, a location or
+ * an object by its number, and each machine's character codes (expch_*),
+ * with the colour codes, the dictionary of a compressed game and the early
+ * runners' packed texts (earlytext.c) on the way. */
+
 #include <ctype.h>
 #include <string.h>
 
@@ -161,6 +166,7 @@ void sysmess_text(uchar sysno)
 	print_text_at((ushort)addr);
 }
 
+/* Print the dictionary entry that code cch stands for. */
 static void expdict(uchar cch)
 {
     ushort d=dict;
@@ -188,7 +194,7 @@ static const uchar c64_colour_codes[16] = {
  * VICE). A character masked with 0x7F is drawn if it is then 0x20-0x5F,
  * as the screen code it is less 0x40 for each of its top two bits: 0x41-0x5A
  * are the lower case letters, 0xC1-0xDA the capitals, and 0xA0-0xBF, 0xC0
- * and 0xDB-0xDF graphics (Yellow Peril's title box, Subsunk's pictures).
+ * and 0xDB-0xDF graphics (Yellow Peril's title box, Sub Sunk's pictures).
  * 0xA0 is a blank. The rest, 127 and 0xFF among them, draw nothing. Of the
  * control codes ($9B7C), 0x0D and 0x8D end the line, 0x9D moves the cursor
  * left, 0x12 and 0x92 turn reverse on and off, and the colour codes set the
@@ -216,6 +222,15 @@ static void expch_c64(uchar cch)
 		set_attr((uchar)((cap.attr & ATTR_INVERSE) | i));
 }
 
+/* The CPC's symbols 0xA0-0xAF in Latin-1: ^ ´ ¨ £ © ¶ § ‘ ¼ ½ ¾ ± ÷ ¬ ¿ ¡.
+ * Latin-1 has no opening quote, so 0xA7 is an apostrophe, which is what the
+ * games close their quotes with: "‘The Nobody Inn'" (Danger! Adventurer at
+ * Work!), "‘DANCES WITH BUNNY RABBITS'". */
+static const uchar cpc_symbols[16] = {
+    '^', 0xB4, 0xA8, 0xA3, 0xA9, 0xB6, 0xA7, '\'',
+    0xBC, 0xBD, 0xBE, 0xB1, 0xF7, 0xAC, 0xBF, 0xA1
+};
+
 /* The CPC's text, as the runner's print routine (0x1981 in Lords of Magic)
  * takes it: 0x20 and up go to the screen as they are, 0x7F-0xFF being the
  * CPC's graphics and symbols, codes 0-4 set the pen (code - 1, so 0 is
@@ -227,15 +242,6 @@ static void expch_c64(uchar cch)
  * whose dictionary starts with the 0x80 that ends an empty entry, takes
  * codes above 164 as dictionary entries (The Big Sleaze's runner, 0x1742);
  * the others print them as graphics (Flook's title box). */
-/* The CPC's symbols 0xA0-0xAF in Latin-1: ^ ´ ¨ £ © ¶ § ‘ ¼ ½ ¾ ± ÷ ¬ ¿ ¡.
- * Latin-1 has no opening quote, so 0xA7 is an apostrophe, which is what the
- * games close their quotes with: "‘The Nobody Inn'" (Danger! Adventurer at
- * Work!), "‘DANCES WITH BUNNY RABBITS'". */
-static const uchar cpc_symbols[16] = {
-    '^', 0xB4, 0xA8, 0xA3, 0xA9, 0xB6, 0xA7, '\'',
-    0xBC, 0xBD, 0xBE, 0xB1, 0xF7, 0xAC, 0xBF, 0xA1
-};
-
 static void expch_cpc(uchar cch)
 {
     if      (cch >= DICT_CODE && zmem(dict) == 0x80) expdict(cch);
@@ -413,8 +419,7 @@ static void expch_spectrum(uchar cch)
     else if (cch == ZX_COMMA)
     {
 	/* PRINT's comma: on to the next half of the row. The spaces are
-	 * counted first, as opch32() leaves xpos alone while a message is
-	 * only being measured (probe()). */
+	 * counted first, as each one printed moves xpos. */
 	for (n = 16 - xpos % 16; n > 0; n--)
 	    opch32(' ');
 	zx.spaced = 1;

@@ -16,6 +16,11 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
+/* condact.c: the conditions and actions of the process and response
+ * tables: an entry's conditions (condtrue, cond_end) and its actions
+ * (runact), and the names and operand counts that the dump and the loaders
+ * ask for (act_name, cond_name, act_operands). */
+
 #include <ctype.h>
 
 #include "unquill.h"
@@ -70,8 +75,8 @@ const char *act_name(uchar code)
     return act < ACT_COUNT ? names[act] : NULL;
 }
 
-/* How many operands a Spectrum database's action byte takes, as dbver
- * numbers the actions, or -1 if it is no action. */
+/* How many operands the database's action byte takes, as dbver numbers
+ * the actions and the machine's INK takes them, or -1 if it is no action. */
 int act_operands(uchar code)
 {
     return act_operands_of(act_opcode(code),
@@ -94,7 +99,7 @@ const char *cond_name(uchar code)
  * from 23 rather than 20 and from 21 rather than 19. */
 enum {
     SM_NOT_WORN,		/* REMOVE something not worn */
-    SM_HANDS_FULL,		/* REMOVE, or DROP of a worn object, likewise */
+    SM_HANDS_FULL,		/* REMOVE, or DROP of a worn object, no hand free */
     SM_ALREADY_HAVE,	/* GET something carried */
     SM_NOT_HERE,		/* GET something not here */
     SM_DONT_HAVE,		/* DROP or WEAR something not carried */
@@ -152,8 +157,8 @@ static enum run_result do_get(uchar obj)
 /* A worn object is dropped as if taken off first: it needs a free hand,
  * and it was never counted in flag 1, so the count stays. That is what
  * the Spectrum runner (Alter Earth, 0x666D) and the C64 runner (Ship of
- * Doom, $963B) both do. Taking one off from the count let it wrap below
- * zero, and Alter Earth then found the player too heavy to fly. */
+ * Doom, $963B) both do. Taking one off the count would wrap it below
+ * zero, and Alter Earth would then find the player too heavy to fly. */
 static enum run_result do_drop(uchar obj)
 {
     enum run_result done = RUN_DONE;
@@ -172,8 +177,8 @@ static enum run_result do_drop(uchar obj)
 }
 
 /* WEAR and REMOVE in a database always name an object, but AUTOW and
- * AUTOR may not find one: that is answered as AUTOG and AUTOD answer it.
- * (It used to read objpos[255], past the end.) */
+ * AUTOR may not find one: that is answered as AUTOG and AUTOD answer it,
+ * before objpos[] is read. */
 static enum run_result do_wear(uchar obj)
 {
     enum run_result done = RUN_DONE;
@@ -239,7 +244,8 @@ static int ram_load(void)
 
 /* The functions that a runner with pause_functions == 1 gives PAUSE n when
  * flag 28 (PAUSE_FN) is below PAUSE_FN_COUNT. Clears flag 28, and returns
- * 0 if n is a plain pause after all (functions 0, 23 and 24). */
+ * 0 if n is a plain pause after all (function 0). From PAUSE_FN_COUNT up
+ * (23 and 24 among them) PAUSE is a pause, and flag 28 is left alone. */
 #define PAUSE_FN_COUNT 0x17
 
 static int pause_function(uchar n, enum run_result *cdone)
@@ -291,7 +297,7 @@ static int pause_function(uchar n, enum run_result *cdone)
     case 22:			/* the identity byte of a save file */
 	fileid = n;
 	break;
-    default:			/* 0, 23 and 24: a pause as any other */
+    default:			/* 0: a pause as any other */
 	done = 0;
 	break;
     }
@@ -466,8 +472,8 @@ static void act_paper(uchar colour)
 
 /* PLUS stops at 255 and MINUS at 0, as in the runner (Alter Earth, 0x66CB
  * and 0x66D4). April 7th takes 1 from flags 15 and 9 every turn; wrapping,
- * they flooded level 4 at once and blew up the generator. Castle Thade
- * Revisited's score wrapped past 255. */
+ * they would flood level 4 at once and blow up the generator. Castle Thade
+ * Revisited's score would wrap past 255. */
 static void flag_add(uchar flag, uchar n)
 {
     flags[flag] = flags[flag] + n > 255 ? 255 : (uchar)(flags[flag] + n);

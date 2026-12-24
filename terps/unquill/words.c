@@ -1,8 +1,9 @@
 /* words.c: the game's words, and what joins two halves of a word that a
  * row's end broke. A word run across the row's end, with a hyphen or
  * without, is one word or two by the lists here and by what the game's
- * own texts show, learned when it is loaded (learn_words). The padding
- * tracker (output.c) asks for what is printed as it comes, and
+ * own texts show, learned when it is loaded (learn_words). The row-end
+ * code of output.c (op_flush, op_row_end) asks for what is printed as it
+ * comes, and
  * screen_print_prose() (screen.c) for a screen laid out.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
@@ -436,8 +437,7 @@ static const char *hyphen_join(const char *left, int llen, const char *right,
 
 /* A hyphen that ends a row, as op_flush() and screen_print_prose() print it.
  * Both leave out a hyphen that starts the next row, and give what it says of
- * the two rows in `facts`. Two of these only one of them knows, and the other
- * prints as it did without:
+ * the two rows in `facts`. Two of these only one of them knows:
  *
  *   - HYPHEN_DOUBLE is op_flush()'s: "OPTIONS--SEARCH-" "-WAIT" is a list
  *     of words with "--" between them;

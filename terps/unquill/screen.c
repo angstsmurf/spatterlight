@@ -2,7 +2,9 @@
  *
  * A description is captured (capture.c), and printed laid out as the
  * game's screen when it has graphics characters in it, or is laid out with
- * spaces: its rows (rows.c) by the kinds layout.c finds them to be.
+ * spaces: its rows (rows.c) by the kinds layout.c finds them to be. Here
+ * too are out_char() and out_string(), the status grid, the CPC screen
+ * that waits for its inks, and layout_log().
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -124,7 +126,7 @@ static void screen_row_print(const screen_row *row, int dropcap, uchar bottom,
 
 /* Print what joins a word that `prev` breaks with a hyphen to the rest of
  * it, which starts `row` at column `from`: a hyphen that starts the row as
- * well (Subsunk's "majest-" "-ically") is left out. Returns the column the
+ * well (Sub Sunk's "majest-" "-ically") is left out. Returns the column the
  * row goes on from. */
 static int print_broken_word(const screen_row *prev, const screen_row *row,
 			     int from)
@@ -375,13 +377,6 @@ static void layout_log(uchar plain)
     fflush(log);
 }
 
-/* A CPC description laid out as the screen waits to be printed until
- * something else is printed or the game waits for the player: an INK
- * changes the colour a pen shows over the whole screen at once, and Sub
- * Sunk sets pen 3 to pastel yellow just after it describes its first room.
- * The cells keep their pens (cap.raw) until then. */
-static int screen_pending;
-
 /* Print rows as the screen shows them: those layout_plan() says run on
  * as text as prose, the rest in the Preformatted style, span by span
  * (layout_span). A span that can't be drawn is printed as the next kind it
@@ -575,15 +570,15 @@ static void print_message(uchar n)
     oneitem(msgtab, n);
 }
 
-/* Print a message, `print` printing number `n`. One with a picture in it,
- * two graphics characters side by side, is laid out as the Spectrum's
- * screen, as a description with graphics is: Sub Sunk's map is rows of 16
- * graphics on yellow, each row ended by the 32 columns, which as running
- * text ran into one another, and De Vises Sten's prompts start with a letter
- * in a frame of graphics three rows tall. A graphic on its own among
- * letters stays in the running text. So is a message laid out with spaces,
- * as a description is (message_laid_out): Twelve Days' title page is a
- * message of centred rows, with blank rows between them. */
+/* Print a message, `print` printing number `n`. One with a picture in it, two
+ * graphics characters side by side, is laid out as the Spectrum's screen, as
+ * a description with graphics is: Sub Sunk's map is rows of 16 graphics on
+ * yellow, each row ended by the 32 columns, which as running text would run
+ * into one another, and De Vises Sten's prompts start with a letter in a
+ * frame of graphics three rows tall. A graphic on its own among letters stays
+ * in the running text. A message laid out with spaces is treated the same, as
+ * a description is (message_laid_out): Twelve Days' title page is a message
+ * of centred rows, with blank rows between them. */
 static void laid_out(void (*print)(uchar), uchar n)
 {
     Capture saved;

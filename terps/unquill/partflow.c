@@ -28,8 +28,8 @@
  * position to another part, and parts.c keeps the bytes between them. A SAVE
  * or LOAD that the process table runs is the game's own. */
 
-/* input_count when the process table last kept the position for the next
- * part (see handoff_kept). */
+/* input_count when the game last kept the position for the next part (see
+ * handoff_kept). */
 static unsigned long kept_at;
 
 /* Set when the response table has kept the position for the next part:

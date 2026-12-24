@@ -13,7 +13,8 @@
 
 /* An engine draws location `loc`'s picture into `scr`, a ZX_SCREEN_SIZE
  * display file, and sets *paper to the paper the picture starts on;
- * render() returns 0 if the location has no picture. The picture fills
+ * render() returns 0 if the location has no picture (a `framed` engine
+ * may return 1 with its frame alone). The picture fills
  * the top `height` pixel rows, or with height 0 as deep as it shows
  * anything (see pic_draw_h). A `framed` engine draws a frame that stays on
  * screen at a location without a picture. */

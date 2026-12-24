@@ -66,8 +66,8 @@ void loaded_screen_keep(struct loaded *game, const uchar *screen)
 /* Load a .z80 snapshot (the common Spectrum emulator format, which the
  * plain .SNA reader below cannot handle because it is usually compressed).
  * We decompress the whole 48K image with the shared decompressz80 library
- * and copy the part the Quill engine cares about (0x5C00 upwards) into
- * the game's memory, exactly as the .SNA path does. */
+ * and copy it into the game's memory from 0x4000, the screen and system
+ * variables with it, as the .SNA path does. */
 static void load_z80(struct loading *ld)
 {
     struct loaded *game = ld->game;
@@ -81,7 +81,8 @@ static void load_z80(struct loading *ld)
     free(raw);
 
     /* DecompressZ80 returns the RAM image starting at 0x4000 (0xC000 bytes
-     * for a 48K snapshot, more for 128K). We need everything from 0x5C00. */
+     * for a 48K snapshot, more for 128K). It must reach the end of the game's
+     * memory. */
     if (!uncompressed
 	|| len < (size_t)((game->mem_base - 0x4000) + game->mem_size))
     {
@@ -138,12 +139,6 @@ void parts_end(struct parts *p, const char *medium)
 
 /* --- The database once loaded --------------------------------------------- */
 
-/* Whether a Spectrum database at `zxptr` reads as an early game: its table
- * pointers, and those of every location and message, all in RAM. A later
- * database read this way (its header has one byte more) points outside RAM
- * somewhere, which zmem() would otherwise find only once the game was being
- * played, after Very Big Cave had printed a screen of misread text. */
-
 /* A byte or word of the snapshot, or -1 outside it (where zmem() would
  * stop the game). */
 static int peek_byte(long addr)
@@ -165,6 +160,11 @@ static int peek_in_ram(long addr)
     return addr >= mem_base && peek_byte(addr) >= 0;
 }
 
+/* Whether a Spectrum database at `zxptr` reads as an early game: its table
+ * pointers, and those of every location and message, all in RAM. A later
+ * database read this way (its header has one byte more) points outside RAM
+ * somewhere, which zmem() would otherwise find only once the game was being
+ * played, after Very Big Cave had printed a screen of misread text. */
 static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
 {
     const struct quill_header *h = quill_header(0);
@@ -326,8 +326,8 @@ void take_image(struct loaded *game, int a, const uchar *img)
 }
 
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
- * fixed place in the file. The screen and the printer buffer, which hold
- * nothing of the game's, are skipped. */
+ * fixed place in the file: the machine's range first, then the RAM below
+ * it where the snapshot has that. */
 static void load_snapshot(struct loading *ld)
 {
     struct loaded *game = ld->game;

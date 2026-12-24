@@ -32,6 +32,9 @@
  *     is kept; the rest of the screen is zero, as test/mame/pictures.lua
  *     saves it.
  *
+ *   - With UNQUILL_CLI_COLOURS set, and not empty, the game's colours
+ *     start on, as after #colours on, so that the colour marks show.
+ *
  *   - Saves go to "unquill-cli.sav" in the current folder, and a
  *     transcript to "unquill-cli.txt" (which stays empty: echo streams are
  *     not kept). Loading when there is no save file is a cancelled file

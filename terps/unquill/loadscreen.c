@@ -41,7 +41,7 @@ void loadscreen_keep(const uchar *screen)
  * renderer (zx_title.h); here we just set up the window, hand it the captured
  * SCREEN$ with unquill's palette, and tear the window down afterward. */
 
-/* If a usable loading screen was captured from the snapshot, show it in a
+/* If a usable loading screen was kept from the game file, show it in a
  * graphics window and wait for a keypress before starting the game. Replaces
  * mainwin for the duration and opens a fresh text window afterwards. */
 void show_zx_loadscreen(void)

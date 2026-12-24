@@ -255,8 +255,9 @@ static const struct fix_bytes jason[] = { AT_(0x7FF9, "\x6B\x6B\x6B\x6E\x68\xA6"
 static const struct fix_bytes quann_tulla[] = { AT_(0x0804, "\x04") };
 
 /* The Helm, the C64 release (GameBase64 3493): the connection pointer of
- * the necropolis (37) is 0x8200, before the connection lists, not 0x82C1. 0x82C1 is where the list of location 36 ends, and the list there,
- * up to 36 and on to 38, is the necropolis's: location 38 leads back to 37. */
+ * the necropolis (37) is 0x8200, before the connection lists, not 0x82C1.
+ * 0x82C1 is where the list of location 36 ends, and the list there, up to
+ * 36 and on to 38, is the necropolis's: location 38 leads back to 37. */
 static const struct fix_bytes helm[] = { AT_(0x837F, "\xC1") };
 
 /* The Temple Curse (C64, GameBase64 7808, the only copy): the second

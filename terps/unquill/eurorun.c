@@ -419,7 +419,7 @@ static void run_commands(ushort at)
     }
 }
 
-/* The runner's call of the interpreter, 0x6973: XOR A; CP (IX+0x1A);
+/* The runner's call of the interpreter, from 0x6974: XOR A; CP (IX+0x1A);
  * JR Z; LD HL,(table); and the interpreter's command loop, 0xFC46:
  * LD B,(IX+0); LD A,B; CP 0x80; JR C. */
 int eurorun_detect(void)

@@ -25,8 +25,8 @@ void keler_entry(uchar n)
 	text_char(c);
 }
 
-/* Firelance's entries have bit 7 set on their last character. Its routine
- * toggles the case of the first letter of a text and of each sentence. */
+/* Firelance's routine toggles the case of the first letter of a text and
+ * of each sentence. */
 static uchar lance_capital;
 
 void lance_start(void)
@@ -46,6 +46,8 @@ static void lance_char(uchar c)
 	lance_capital = 0x20;
 }
 
+/* Firelance's dictionary entry n: its entries have bit 7 set on their last
+ * character. */
 static void lance_entry(uchar n)
 {
     ushort d = runner.dict;

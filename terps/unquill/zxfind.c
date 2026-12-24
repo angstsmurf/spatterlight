@@ -257,10 +257,11 @@ int zx_text_starts(const uchar *buf, size_t len, size_t sigoff,
 /* Reconstruct a Spectrum RAM image from the code blocks of a custom-loader tape
  * (one whose game data rides in headerless blocks, so the standard-header pass
  * placed nothing). The blocks are concatenated in tape order, then located by
- * trying each base from the top of RAM downward and accepting the first at
+ * trying each base from the top of RAM downward and taking, of those at
  * which the Quill database's own table pointers are self-consistent
- * (zx_quill_consistent). Returns 1 and copies the blocks into the absolute 64K
- * image 'img' on success. */
+ * (zx_quill_consistent), the one where most texts start after another's end.
+ * Returns 1 and copies the blocks into the absolute 64K image 'img' on
+ * success. */
 int zx_place_code(uchar *img, const uchar *codebuf, size_t codelen)
 {
     size_t   sigoff;
@@ -869,8 +870,7 @@ int zx_loader_inverts(const uchar *p, size_t len, struct zx_stub *block)
  * and returns into it. The stub moves the packed data down, then unpacks it
  * backwards to the top of memory, as literals up to a marker byte and copies
  * of what it has already unpacked, and jumps to the unpacked code that undoes
- * a second, run-length coding, also backwards. Each is done here on the 64K
- * image, from the block at `at`, `n` bytes long. Returns 1 if it was done. */
+ * a second, run-length coding, also backwards. zx_unpack() does both. */
 static const short zx_packer_entry[] = {	/* LD HL,stub ... */
     0x21, ANY, ANY, 0x01, 0x34, 0x00, 0x11, 0xC6, 0x5B, 0xD5, 0xED,
     0xB0, 0xB7, 0xC9 };
@@ -951,6 +951,8 @@ static int zx_unpack_runs(uchar *img, unsigned hl, unsigned de, unsigned bc)
     return 1;
 }
 
+/* Undo both codings on the 64K image, if the block at `at`, `n` bytes long,
+ * starts with that packer. Returns 1 if it was done. */
 int zx_unpack(uchar *img, unsigned at, size_t n)
 {
     unsigned stub, src, dst, cnt, de, rle;
@@ -1188,7 +1190,7 @@ static void tape_code_block(struct zx_tape_state *t, const uchar *payload,
     }
 }
 
-/* A data block, after a header of type `type` (-1 if none) with `addr`. */
+/* A data block, after a header of type w->type (-1 if none) with w->addr. */
 static void tape_data(struct zx_tape_state *t, const struct zx_tape_walk *w)
 {
     const uchar *payload = w->payload;
@@ -1236,15 +1238,17 @@ static int tape_image(struct zx_tape_state *t)
     int i;
 
     zx_lumpsoft(t->img);
-    /* Standard-loader game? The CODE blocks are already in place. Otherwise
-     * rebuild from the gathered custom-loader code blocks. */
+    /* A CODE block whose database doesn't fit where it loads (tape_data):
+     * it alone is placed where it does. */
     if (t->moved)
     {
 	memset(t->img, 0, 0x10000);
 	if (!zx_place_code(t->img, t->moved, t->movedlen))
 	    memset(t->img, 0, 0x10000);
     }
-    /* A later part in headerless blocks: its own come first. */
+    /* Standard-loader game? The CODE blocks are already in place. Otherwise
+     * rebuild from the gathered custom-loader code blocks: a later part in
+     * headerless blocks has its own come first. */
     if (!zx_find_signature(t->img) && t->partcode)
 	zx_place_code(t->img, t->codebuf + t->partcode,
 		      t->codelen - t->partcode);
@@ -1390,7 +1394,7 @@ out:
  * byte is its length (2 bytes), the byte, and 37 ED CB. The BASIC beside it
  * does CLEAR 24543 and reads it there. */
 #define MF3_BASE 0x5FE0
-#define MF3_MIN_RUNS 8
+#define MF3_MIN_RUNS 8		/* fewer runs than this: not such a file */
 
 int zx_mf3_unpack(uchar *img, const uchar *data, size_t len)
 {
@@ -1476,7 +1480,8 @@ static int z128_unpack(uchar *mem, unsigned at, const uchar *d, size_t len,
 }
 
 /* The +3DOS CODE file named `name` (11 characters, as cpm_name gives),
- * read to `at`, into `buf` (64K and a block); its length, or 0. */
+ * read to `at`, into `buf` (64K and a block); its length, or 0. *body is
+ * set to where it starts in the volume. */
 static size_t z128_file(const struct cpm_volume *vol, const char *name,
 			unsigned at, uchar *buf, const uchar **body)
 {

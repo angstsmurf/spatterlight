@@ -15,18 +15,6 @@
 
 #ifdef SPATTERLIGHT
 
-/* Columns `col` to `col + ncols` of rows with colours in them, as the
- * Spectrum shows them: one picture of 8 by 8 pixel cells. A whole run of rows
- * is as wide as 32 Preformatted cells and as tall as the Spectrum's square
- * cells make it; a single cell in a row of text is drawn as a graphic is, one
- * Preformatted cell wide and as tall as the font is big. A cell in the
- * screen's own paper is left transparent and its ink drawn in the text colour,
- * so plain cells look like the text around them; a cell with a paper of its
- * own is drawn in its own colours throughout. With `solid`, so is every cell
- * between the first and last columns with colour in them: those in the
- * screen's paper are part of the picture (the white ends of Sub Sunk's
- * bunks). Letters are drawn in the game's characters, from CHARS, or the
- * ROM's. */
 #define COLOUR_SCALE 4		/* picture pixels per Spectrum pixel */
 
 /* The cells of one picture, as draw_colour_cells is given them. */
@@ -78,7 +66,7 @@ static void colour_memo_add(unsigned long long hash, unsigned long long pixels,
 	ncolour_memo++;
 }
 
-/* Draw the cells into `rgba`, W1 by H1 pixels at 1x, zeroed: each in its
+/* Draw the cells into `rgba`, W1 pixels wide at 1x, zeroed: each in its
  * ink and paper, except that cells on the plain paper outside the coloured
  * columns are left clear, their ink `text`'s colour. With `solid`, the
  * columns from the first coloured one to the last are all picture. */
@@ -232,6 +220,18 @@ static glui32 colour_cells_image(const struct cell_rect *rect)
     return image;
 }
 
+/* Columns `col` to `col + ncols` of rows with colours in them, as the
+ * Spectrum shows them: one picture of 8 by 8 pixel cells. A whole run of rows
+ * is as wide as `ncols` Preformatted cells and as tall as the Spectrum's square
+ * cells make it; a single cell in a row of text is drawn as a graphic is, one
+ * Preformatted cell wide and as tall as the font is big. A cell in the
+ * screen's own paper is left transparent and its ink drawn in the text colour,
+ * so plain cells look like the text around them; a cell with a paper of its
+ * own is drawn in its own colours throughout. With `solid`, so is every cell
+ * between the first and last columns with colour in them: those in the
+ * screen's paper are part of the picture (the white ends of Sub Sunk's
+ * bunks). Letters are drawn in the game's characters, from CHARS, or the
+ * ROM's. */
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
 		      int ncols, uchar plain, int solid)
 {

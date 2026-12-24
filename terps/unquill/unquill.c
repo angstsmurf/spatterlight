@@ -1,7 +1,8 @@
 /* unquill.c: UnQuill's start. It reads the command line
  * (glkunix_startup_code), loads the game file and finds its database
  * (load_database, parse_header), and hands over to run_game (partflow.c).
- * Here too are die(), note(), glk_printf(), the transcript toggle, the -i
+ * Here too are die(), note(), glk_printf(), dec32(), env_log(), the
+ * machines' names, open_main_window(), the transcript toggle, the -i
  * report of each part that test/findcheck.sh compares, and zmem()/zword(),
  * the reads of the game's memory.
  *
@@ -373,7 +374,6 @@ int glkunix_startup_code(glkunix_startup_t *data)
     return TRUE;
 }
 
-/* Read the database header at `zxptr` into the globals. */
 /* Where the runtime points the UDG system variable as it starts, or 0:
  * the first LD HL,udg; LD (UDG),HL or LD DE,udg; LD (UDG),DE in memory, the
  * runtime being loaded below its database and anything else. A snapshot
@@ -393,6 +393,7 @@ static ushort runner_udg(void)
     return 0;
 }
 
+/* Read the database header at `zxptr` into the globals. */
 static void parse_header(ushort zxptr)
 {
     /* The UDGs: where the UDG system variable points, which the runtime sets
@@ -491,7 +492,7 @@ void reload_database(void)
     show_zx_loadscreen();
 }
 
-/* Start part n of the game's tape. */
+/* Start part n of the game's tape or disk. */
 void load_tape_part(int n)
 {
     parts_now.part = n;

@@ -15,7 +15,7 @@
 #include "c64find.h"
 #include "loaders.h"
 
-/* --- C64 .T64 (crunched Quill tape image) loading ---------------------- *
+/* --- C64 programs, and .T64 (crunched Quill tape image) loading --------- *
  * A .T64 holds crunched, self-extracting C64 programs. c64find.c unpacks
  * one with the shared unp64 library and finds the Quill database; here the
  * image is shifted so its header sits at 0x804 (where the running C64 Quill

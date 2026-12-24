@@ -33,7 +33,8 @@
 static time_t clock_last;		/* when clock_tick() last ran */
 static uchar clock_frames;		/* the countdown clock's frame counter */
 
-/* Start the clock as the runner starts it, then sets flags 26 and 27 to 1. */
+/* Start the clock as the runner does: flags 26 and 27 are set to 1, and
+ * flags 28 and 29 and the frame counter to what the runner starts them at. */
 void clock_start(void)
 {
     if (!runner.clock)

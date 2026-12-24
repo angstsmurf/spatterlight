@@ -257,7 +257,8 @@ glui32 glyph_uni(uchar ch)
 
 /* A graphics character where it can't be drawn: the C64's lines and
  * corners as the nearest characters, which keep Yellow Peril's title box a
- * box, the CPC's likewise, and the rest as '?'. */
+ * box, the CPC's likewise, its other graphics as '#', and the rest as
+ * '?'. */
 char glyph_ascii(uchar ch)
 {
     int sc = ch - C64_GLYPH + 0x40;

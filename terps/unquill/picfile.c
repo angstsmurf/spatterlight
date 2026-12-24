@@ -159,9 +159,9 @@ static uchar *tiff_deflate(const uchar *rgba, unsigned width, unsigned height,
  * Built at one pixel a Spectrum pixel and scaled only as it is written, a
  * full screen of coloured cells is 192K in memory rather than 3M; and
  * deflated (at the fastest level, which costs no more time than writing
- * them whole did), its flat colours take a few K of the file rather than
- * 3M: the file reached 30M in a game and 1.3G over the walkthroughs
- * uncompressed, and is now at most 0.5M and 18M. */
+ * them whole), its flat colours take a few K of the file rather than 3M:
+ * uncompressed the file would reach 30M in a game and 1.3G over the
+ * walkthroughs, where it is at most 0.5M and 18M. */
 static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
 		      unsigned scale, glui32 *offset, glui32 *length)
 {

@@ -30,7 +30,7 @@ int setting_delays(void)
 }
 
 /* Whether pictures are drawn slowly, as on the machine. Elsewhere the
- * loading screen is shown at once, as it always was. */
+ * loading screen is shown at once. */
 int setting_slowdraw(void)
 {
 #ifdef SPATTERLIGHT

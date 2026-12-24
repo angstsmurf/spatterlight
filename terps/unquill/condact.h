@@ -2,7 +2,7 @@
  *
  * What each condition and action is, and how many operands it takes, in one
  * place: the interpreter (condact.c), the dump (dump.c), the loaders' checks
- * of a database (load.c, cpcfind.c) and the fixes (gamefix.c) all read
+ * of a database (load.c, cpcfind.c) and the fixes (gamefixes.c) all read
  * them from here. Header only, with no globals, so that cpcfind.c can use
  * it in Babel's build, which has no unquill.h. */
 
@@ -47,7 +47,8 @@ enum act {
 /* How many operands action act (as numbered above) takes, or -1 if it is
  * no action: those before PAUSE none, SWAP, PLACE, PLUS, MINUS, LET and
  * BEEP two, the rest one. INK takes two (the pen and the colour) when
- * ink_pairs, which only a CPC runner whose INK sets one pen does not. */
+ * ink_pairs: on the CPC, unless the runner's INK sets one pen
+ * (runner.cpc.ink_pen). */
 static inline int act_operands_of(int act, int ink_pairs)
 {
     if (act < 0 || act >= ACT_COUNT)

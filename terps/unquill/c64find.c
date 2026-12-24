@@ -195,7 +195,7 @@ static int c64_find_moved_page(uchar *img, long *shift, long *from)
 
 /* How many pages the copy loop at img[i] moves, if it counts them: it
  * steps its STA's high byte (INC) and stops when that reaches a page (LDA,
- * CMP #). Subsunk's, at $C000, copies 7 pages from $C044 to $0801.
+ * CMP #). Sub Sunk's, at $C000, copies 7 pages from $C044 to $0801.
  * Yellow Peril's compares its LDA's, so is taken as moving the rest of the
  * program. Returns 0 if it does not count. */
 static long c64_mover_pages(uchar *img, long len, long i)
@@ -370,10 +370,6 @@ static uchar *c64_first_pass(const uchar *prg, long len, long *inlen)
     return img;
 }
 
-/* The next image of a program: the game behind an intro, or else what unp64
- * unpacks it to, or else the program it moves into place, or else a BASIC
- * program it carries. Returns a 64K buffer the caller frees, with *outlen
- * its length, or NULL. */
 /* The passes made last, each with its input: the same programs are unpacked
  * again to probe a file, to load it and to load each later part, and
  * unpacking is emulated 6502 code, most of the time it takes to start a C64
@@ -387,6 +383,10 @@ static struct pass_memo
 } pass_memo[PASS_MEMO];
 static int pass_memo_next;
 
+/* The next image of a program: the game behind an intro, or else what unp64
+ * unpacks it to, or else the program it moves into place, or else a BASIC
+ * program it carries. Returns a 64K buffer the caller frees, with *outlen
+ * its length, or NULL. */
 static uchar *c64_next_pass(uchar *in, long inlen, long *outlen)
 {
     uchar *img = calloc(UNP64_OUTPUT_CAPACITY, 1);

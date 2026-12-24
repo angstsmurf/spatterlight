@@ -13,7 +13,7 @@
  *
  * The new table goes in the free memory after the database: from the end
  * of the table of the objects' words to the top of free memory, which the
- * word at header + 0x18 gives. Each new entry goes before the old entries
+ * word at header + 0x19 gives. Each new entry goes before the old entries
  * with the same words, or after them if it says so, or else where its verb
  * sorts: the table is in verb order.
  */

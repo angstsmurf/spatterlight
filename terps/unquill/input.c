@@ -1,4 +1,4 @@
-/* input.c: pauses, key presses and command lines.
+/* input.c: pauses, the beep, key presses and command lines.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -61,9 +61,8 @@ static void wait_for_input(event_t *ev, int timer_ends)
  * the sound system queueing each note to start when the previous one ends,
  * so the interpreter does not have to block to keep a tune's rhythm.
  * Elsewhere the terminal bell, which has one pitch, rings, and the note's
- * length is waited out so that a tune keeps its rhythm: the old code
- * rounded every note up to a whole second, and the 15-note intro tune in
- * Bored of the Rings dragged on for 15 s instead of about 2.4. */
+ * length is waited out so that a tune keeps its rhythm: the 15-note intro
+ * tune in Bored of the Rings takes about 2.4 s. */
 void beep(uchar pitch, uchar duration)
 {
 #ifdef SPATTERLIGHT
@@ -78,7 +77,7 @@ void beep(uchar pitch, uchar duration)
 }
 
 /* Pause for the given number of milliseconds, yielding to the Glk event loop
- * so the display keeps updating, instead of busy-waiting on the system clock.
+ * so the display keeps updating.
  * Like the Delay() helper used by the Scott and Taylor interpreters it honours
  * the user's "delays" preference and libraries without timer support (such as
  * the stdio CLI harness) return at once; in addition a keypress cuts the pause

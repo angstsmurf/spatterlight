@@ -21,14 +21,9 @@
 
 #define PIC_CX (PIC_W / 8)	/* attribute cells across (32) */
 
-/* We render the picture into a genuine Spectrum display file - a 6912-byte
- * buffer laid out exactly as the hardware's screen memory: a 6144-byte 1bpp
- * bitmap in the non-linear display order, followed by a 768-byte grid of 8x8
- * attribute cells (ink, paper, bright). Drawing this way (rather than a private
- * colour-per-pixel buffer) lets the picture share the loading-screen blit and,
- * crucially, lets the fill be a faithful port of the ROM routine that walks the
- * same memory. The blit composes bitmap and attributes like the hardware: a set
- * bit shows ink, a clear bit shows paper. */
+/* The picture is a Spectrum display file, bitmap and attributes, as the
+ * engines draw it (see illustrator.c). The blit composes the two like the
+ * hardware: a set bit shows ink, a clear bit shows paper. */
 static winid_t picwin = NULL;
 static uchar  *picscr = NULL;	/* ZX_SCREEN_SIZE display file (bitmap + attrs) */
 static int     pic_scale = 1, pic_xoff = 0, pic_yoff = 0;
@@ -128,6 +123,8 @@ static void pic_layout(void)
     if (pic_yoff < 0) pic_yoff = 0;
 }
 
+static void pic_blit(void);
+
 /* Repaint the picture after a window resize (evtype_Arrange) or a redraw
  * request (evtype_Redraw). The Fixed cropping we leave behind on pic_layout
  * makes the window stop growing when the parent does, so we first reset the
@@ -135,8 +132,6 @@ static void pic_layout(void)
  * parent's new available space, then re-layout (which crops down) and re-blit
  * from the stored bitmap. Mirrors the Updates() / Look() flow used by the
  * Scott, Taylor and Plus interpreters. */
-static void pic_blit(void);
-
 void pic_relayout(void)
 {
     winid_t parent;
@@ -287,8 +282,7 @@ static int pic_already_shown(void)
 	&& !memcmp(pic_shown, picscr, ZX_SCREEN_SIZE);
 }
 
-/* Blit the bitmap+attributes to the picture window (run-length per row; ZX y
- * is flipped). */
+/* Blit the bitmap+attributes to the picture window, a row at a time. */
 static void pic_blit(void)
 {
     int sy;

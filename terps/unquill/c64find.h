@@ -8,7 +8,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-/* Where the C64 runner has the database: the byte before its header, as
+/* Where the C64 runner has the database: its header's first byte, as
  * find_database() gives it (the header is one byte longer than an early
  * Spectrum's). The loaders lay each game down so it is there. */
 #define C64_DB		0x804
@@ -26,7 +26,8 @@ uint8_t *c64_find_quill(const uint8_t *prg, long len, long *shift,
 int c64_has_quill(const uint8_t *prg, long len);
 
 /* The directory entries of a .T64 tape image that c64_t64_program() may be
- * asked for. At least 1, as some images give no count. */
+ * asked for. At least 1, as some images give no count, or 0 if the file is
+ * too short to hold one. */
 int c64_t64_entries(const uint8_t *raw, long filelen);
 
 /* The program of entry n (from 0) of a .T64 tape image, rebuilt as a .PRG:

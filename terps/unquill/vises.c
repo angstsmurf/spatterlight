@@ -172,7 +172,7 @@ static int step_row(int hl, uchar step)
     return h << 8 | l;
 }
 
-/* 0xFED8: a copy of the ROM's DRAW-LINE (0x24BA). b = |dy|, c = |dx|,
+/* 0xFED8: a copy of the ROM's DRAW-LINE from 0x24BA. b = |dy|, c = |dx|,
  * d = the y step, e = the x step, from COORDS. A step of 255 moves up or
  * right, 1 down or left. It plots every pixel it steps to but does not move
  * COORDS. A line that runs into the attributes or off the left or right edge
@@ -736,7 +736,7 @@ static int vises_detect(void)
 	&& !memcmp(&zxmemory[V_DISPATCH], sig, sizeof sig);
 }
 
-/* Picture `pic`, which is the location's number, on paper 0. */
+/* Picture `pic`, which is the location's number. *paper is always 0. */
 static int vises_render(uchar pic, uchar *scr, int *paper)
 {
     *paper = 0;

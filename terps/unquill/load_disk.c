@@ -91,6 +91,8 @@ void load_dsk(struct loading *ld)
     loaded_say(ld->game, ".dsk disk image loaded.\n");
 }
 
+/* A +D .mgt disk: its 48K snapshots that hold a database are the parts, and
+ * its first SCREEN$ file the loading screen. */
 void load_mgt(struct loading *ld)
 {
     long filelen;
