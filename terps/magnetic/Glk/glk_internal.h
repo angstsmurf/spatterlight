@@ -337,8 +337,6 @@ gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size);
 extern struct gms_reported_room gms_room;
 int
 gms_compass_is_shown (void);
-glui32
-gms_compass_status_rows (void);
 int
 gms_compass_command (int direction, char *command, size_t size);
 void

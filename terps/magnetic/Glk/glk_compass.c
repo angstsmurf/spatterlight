@@ -76,7 +76,7 @@ gms_compass_is_shown (void)
  *
  * Return the height the status window needs, with or without the compass.
  */
-glui32
+static glui32
 gms_compass_status_rows (void)
 {
   return gms_compass_is_shown () ? GMS_COMPASS_ROWS : 1;

@@ -151,14 +151,7 @@ gms_status_redraw (void)
 {
   if (gms_window.status)
     {
-      /*
-       * Rearrange the status window to the arrangement it has: Xglk then
-       * repaints it, which it otherwise fails to do on resize and arrange
-       * events.  It is harmless elsewhere.
-       */
-      gms_window_resize (gms_window.status, winmethod_Above | winmethod_Fixed,
-                         gms_compass_status_rows (), NULL);
-
+      gms_compass_arrange ();
       gms_status_update ();
     }
 }
