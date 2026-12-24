@@ -985,9 +985,9 @@ glkunix_argumentlist_t glkunix_arguments[] = {
 int
 glkunix_startup_code (glkunix_startup_t * data)
 {
-  garglk_set_program_name("Magnetic 2.3");
+  garglk_set_program_name("Magnetic " GMS_INTERPRETER_VERSION);
   garglk_set_program_info(
-      "Magnetic 2.3 by Niclas Karlsson, David Kinder,\n"
+      "Magnetic " GMS_INTERPRETER_VERSION " by Niclas Karlsson, David Kinder,\n"
       "Stefan Meier, and Paul David Doherty.\n"
       "Glk port by Simon Baldwin.\n"
       "Gargoyle tweaks by Tor Andersson.\n");
