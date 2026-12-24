@@ -1,6 +1,6 @@
 /*
- * emu_load.c -- loading a game into the interpreter: the streams it is read
- * from, ms_init(), ms_init_mem() and ms_freemem().
+ * emu_load.c -- loading a game into the interpreter: ms_init(),
+ * ms_init_mem() and ms_freemem().
  *
  * See emu.c for the authors and the licence:
  * Copyright (C) 1997-2023  Niclas Karlsson
@@ -23,71 +23,13 @@
 #include <time.h>
 #include "emu_internal.h"
 
-type8 ms_stream_is_open(const struct ms_stream *s)
+/* Forgets what is known of the game as it is being played, before it starts
+   again or another takes its place. */
+static void game_state_reset(void)
 {
-	return (type8)(s->fp != 0 || s->mem != 0);
-}
-
-static type8 ms_stream_open_file(struct ms_stream *s, const char *name)
-{
-	memset(s, 0, sizeof(*s));
-	if (name)
-		s->fp = fopen((const char *)name, "rb");
-	return ms_stream_is_open(s);
-}
-
-/* Wrap a memory block. With copy set, the stream keeps its own copy, so the
-   caller's buffer need not outlive the call. */
-static type8 ms_stream_open_mem(struct ms_stream *s, const type8 *data, type32 size, type8 copy)
-{
-	memset(s, 0, sizeof(*s));
-	if (!data || !size)
-		return 0;
-	if (copy)
-	{
-		if (!(s->mem = malloc(size)))
-			return 0;
-		memcpy(s->mem, data, size);
-		s->owned = 1;
-	}
-	else
-		s->mem = (type8 *)data;
-	s->size = size;
-	return 1;
-}
-
-void ms_stream_close(struct ms_stream *s)
-{
-	if (s->fp)
-		fclose(s->fp);
-	if (s->mem && s->owned)
-		free(s->mem);
-	memset(s, 0, sizeof(*s));
-}
-
-/* Returns the number of bytes read, like fread(buf, 1, n, fp). */
-type32 ms_stream_read(struct ms_stream *s, void *buf, type32 n)
-{
-	if (s->fp)
-		return (type32)fread(buf, 1, n, s->fp);
-	if (!s->mem || s->pos >= s->size)
-		return 0;
-	if (n > s->size - s->pos)
-		n = s->size - s->pos;
-	memcpy(buf, s->mem + s->pos, n);
-	s->pos += n;
-	return n;
-}
-
-/* Returns 0 on success, like fseek(fp, offset, SEEK_SET). */
-int ms_stream_seek(struct ms_stream *s, type32 offset)
-{
-	if (s->fp)
-		return fseek(s->fp, offset, SEEK_SET);
-	if (!s->mem || offset > s->size)
-		return -1;
-	s->pos = offset;
-	return 0;
+	undo_clear();
+	item_reset();
+	room_reset();
 }
 
 void ms_freemem(void)
@@ -97,9 +39,7 @@ void ms_freemem(void)
 	free(emu_game.code);
 	free(emu_game.strings);
 	free(emu_game.dict);
-	undo_clear();
-	emu_room.exits_last.have = 0;
-	emu_room.picture_room = emu_room.picture_wanted = emu_room.picture_shown = 0;
+	game_state_reset();
 	undo_free();
 	free(emu_game.restart);
 	emu_game = no_game;
@@ -108,26 +48,14 @@ void ms_freemem(void)
 	hints_free();
 }
 
-/* Opens the log of a logging build, once: ms_init() restarts with a null
-   name. */
-static void log_open(void)
-{
-#ifdef EMU_LOGGING
-	if (!dbg_log)
-		dbg_log = fopen(LOG_FILE, "wt");
-#endif
-}
-
 /* Restart the loaded game. Returns 0 if no game is loaded. */
-static type8 ms_restart(void)
+static type8 game_restart(void)
 {
 	ms_stop();
 	if (!emu_game.restart)
 		return MS_INIT_FAILED;
 	memcpy(emu_game.code, emu_game.restart, emu_game.undo_size);
-	undo_clear();
-	item_reset();
-	room_exits_clear();
+	game_state_reset();
 	ms_showpic(0, 0);
 
 	reset_cpu();
@@ -140,7 +68,8 @@ static type8 ms_restart(void)
    picture only appears after the player types GRAPHICS. The original
    interpreter evidently set it; do the same when there are pictures to
    show. The flag was found by diffing game memory around GRAPHICS.
-   Entries are keyed on the header's undo size and undo pc. */
+   Entries are keyed on the header's undo size and undo pc, as is the table
+   of names in Glk/glk_gameid.c: a new release needs a row in both. */
 static const struct
 {
 	type32 undo_size, undo_pc, flag;
@@ -154,36 +83,17 @@ static const struct
 
 /* Clear this before ms_init() to leave the flag as the story file has it.
    test/scripts/ *.rec were recorded that way and type GRAPHICS themselves. */
-type8 ms_graphics_at_start = 1;
+type8 graphics_at_start = 1;
 
-static void ms_graphics_on_at_start(type8 have_gfx)
+static void graphics_on_at_start(type8 have_gfx)
 {
 	size_t i;
 
-	if (!have_gfx || !ms_graphics_at_start || emu_game.version < 4)
+	if (!have_gfx || !graphics_at_start || emu_game.version < 4)
 		return;
-	if (emu_game.version == 5 && native_amiga)
-		return; /* it shows its pictures unasked */
 	if (emu_game.version == 5)
 	{
-		/* The 68000 code has its variables at a4, 0x7000 into the code.
-		   Its GRAPHICS command is "pea ...(pc); jsr print(a4); message
-		   number; lea flag(a4),a0; bsr ...; tst.b (a0); beq". */
-		type8 *start = emu_game.code + NATIVE_BASE, *verb;
-		type32 size = emu_game.mem_size - NATIVE_BASE - NATIVE_SPARE, flag;
-
-		for (i = 10; i + 12 <= size; i += 2)
-		{
-			verb = start + i;
-			if (read_w(verb) != 0x41EC || read_w(verb + 4) != 0x6100 ||
-				read_w(verb + 8) != 0x4A10 || verb[10] != 0x67 ||
-				read_w(verb - 10) != 0x487A || read_w(verb - 6) != 0x4EAC)
-				continue;
-			flag = A4_OFFSET + (type16s)read_w(verb + 2);
-			if (flag < size)
-				start[flag] = 0xff;
-			return;
-		}
+		native_graphics_on();
 		return;
 	}
 	for (i = 0; i < sizeof(gfx_flags) / sizeof(gfx_flags[0]); i++)
@@ -195,30 +105,44 @@ static void ms_graphics_on_at_start(type8 have_gfx)
 	}
 }
 
-/* Takes the sizes of the game's parts from its header. Returns 0 if the
-   header can't be right. */
-static int game_sizes(const struct ms_mag_header *h)
+/* The memory a game has. */
+static type32 game_memory(const struct ms_mag_header *h)
+{
+	if (h->version == 5)
+		return NATIVE_BASE + h->code + NATIVE_SPARE;
+	return h->version < 4 && h->code < 65536 ? 65536 : h->code;
+}
+
+/* Whether a header can be right: a version we know and, for 68000 code, a
+   size that leaves room for ours around it, or for the other games no more
+   memory to keep for undo than there is, and strings with the decoding
+   table (see decode_char()) in them. */
+static int header_ok(const struct ms_mag_header *h)
 {
 	type32 strings_size = h->string1 + h->string2;
 
+	if (h->version > 5 || strings_size < h->string1)
+		return 0;
+	if (h->version == 5)
+		return h->code <= 0x800000;
+	return h->undo_size <= game_memory(h) && h->decode <= strings_size &&
+		strings_size - h->decode >= 0x102;
+}
+
+/* Takes the sizes of the game's parts from its header. */
+static void game_sizes(const struct ms_mag_header *h)
+{
 	emu_game.version = h->version;
 	emu_game.string_size = h->string1;
+	emu_game.strings_length = h->string1 + h->string2;
 	emu_game.undo_size = h->undo_size;
 	emu_game.undo_pc = h->undo_pc;
 
-	if (emu_game.version > 5 || strings_size < h->string1)
-		return 0;
-	if ((emu_game.version < 4) && (h->code < 65536))
-		emu_game.mem_size = 65536;
-	else
-		emu_game.mem_size = h->code;
+	emu_game.mem_size = game_memory(h);
 	if (emu_game.version == 5)
 	{
 		/* 68000 code that runs on m68k.c: see native_setup(). All of its
 		   memory is kept for undo and restart. */
-		if (h->code > 0x800000)
-			return 0;
-		emu_game.mem_size = NATIVE_BASE + h->code + NATIVE_SPARE;
 		emu_game.undo_size = emu_game.mem_size;
 	}
 
@@ -226,14 +150,13 @@ static int game_sizes(const struct ms_mag_header *h)
 	   sure that undo_size is always positive. */
 	if (emu_game.undo_size == 0)
 		emu_game.undo_size = 8;
-	return 1;
 }
 
 /* Allocates the game's memory, strings, restart copy, dictionary and undo
    buffers. Returns 0 if out of memory, with some of them allocated. */
 static int game_alloc(const struct ms_mag_header *h)
 {
-	return (emu_game.code = malloc(emu_game.mem_size)) &&
+	return (emu_game.code = calloc(1, emu_game.mem_size)) &&
 		(emu_game.strings = malloc(h->string1 + h->string2)) &&
 		(emu_game.restart = malloc(emu_game.undo_size)) &&
 		(!h->dict || (emu_game.dict = malloc(h->dict))) &&
@@ -241,7 +164,7 @@ static int game_alloc(const struct ms_mag_header *h)
 }
 
 /* Reads the code, strings and dictionary that follow the header, turning
-   the graphics on as ms_graphics_on_at_start() says before the code is
+   the graphics on as graphics_on_at_start() says before the code is
    copied for restarts. Returns 0 if the story is too short. */
 static int game_read(struct ms_stream *fp, const struct ms_mag_header *h,
 	type8 have_gfx)
@@ -250,18 +173,17 @@ static int game_read(struct ms_stream *fp, const struct ms_mag_header *h,
 
 	if (emu_game.version == 5)
 	{
-		memset(emu_game.code, 0, emu_game.mem_size);
-		if (ms_stream_read(fp, emu_game.code + NATIVE_BASE, h->code) != h->code)
+		if (stream_read(fp, emu_game.code + NATIVE_BASE, h->code) != h->code)
 			return 0;
 		native_setup();
 	}
-	else if (ms_stream_read(fp, emu_game.code, h->code) != h->code)
+	else if (stream_read(fp, emu_game.code, h->code) != h->code)
 		return 0;
-	ms_graphics_on_at_start(have_gfx);
+	graphics_on_at_start(have_gfx);
 	memcpy(emu_game.restart, emu_game.code, emu_game.undo_size);	/* fast restarts */
-	if (ms_stream_read(fp, emu_game.strings, strings_size) != strings_size)
+	if (stream_read(fp, emu_game.strings, strings_size) != strings_size)
 		return 0;
-	if (h->dict && ms_stream_read(fp, emu_game.dict, h->dict) != h->dict)
+	if (h->dict && stream_read(fp, emu_game.dict, h->dict) != h->dict)
 		return 0;
 	emu_game.dict_length = h->dict;
 	emu_game.decode_table = emu_game.strings + h->decode;
@@ -272,7 +194,9 @@ static int game_read(struct ms_stream *fp, const struct ms_mag_header *h,
    the emulator. Takes ownership of all four streams: the story and hint
    streams are closed before returning, and the graphics and sound streams
    are handed to emu_media.c (which closes them if they are unusable). Streams
-   that are not open are skipped. Returns as ms_init(). */
+   that are not open are skipped. Returns as ms_init(). If the story's
+   header is no good, the game loaded before is stopped but otherwise left
+   as it was; if the rest is, there is no game. */
 static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	struct ms_stream *hnt, struct ms_stream *snd)
 {
@@ -280,46 +204,41 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	struct ms_mag_header h;
 
 	ms_stop();
-	undo_clear();
-	item_reset();
-	room_exits_clear();
-	ms_seed((type32)time(0));
-
-	if ((ms_stream_read(fp, header, MS_MAG_HEADER_SIZE) != MS_MAG_HEADER_SIZE) ||
-		!ms_read_mag_header(header, &h))
+	if ((stream_read(fp, header, MS_MAG_HEADER_SIZE) != MS_MAG_HEADER_SIZE) ||
+		!ms_read_mag_header(header, &h) || !header_ok(&h))
 		goto fail;
 
+	ms_seed((type32)time(0));
 	ms_freemem();
 	native_amiga = 0;
-	if (!game_sizes(&h))
-		goto fail;
-	if (!game_alloc(&h) || !game_read(fp, &h, ms_stream_is_open(gfx)))
+	game_sizes(&h);
+	if (!game_alloc(&h) || !game_read(fp, &h, stream_is_open(gfx)))
 		goto fail_free;
-	ms_stream_close(fp);
+	stream_close(fp);
 
 	reset_cpu();
 
 	if (emu_game.version >= 4)
 	{
 		/* Try loading the hints */
-		if (ms_stream_is_open(hnt))
+		if (stream_is_open(hnt))
 			init_hints(hnt);
 
 		/* Try loading the music */
 		media_open_snd(snd);
 	}
-	ms_stream_close(hnt);
-	ms_stream_close(snd);
+	stream_close(hnt);
+	stream_close(snd);
 
 	return media_open_gfx(gfx);
 
 fail_free:
 	ms_freemem();
 fail:
-	ms_stream_close(fp);
-	ms_stream_close(gfx);
-	ms_stream_close(hnt);
-	ms_stream_close(snd);
+	stream_close(fp);
+	stream_close(gfx);
+	stream_close(hnt);
+	stream_close(snd);
 	return MS_INIT_FAILED;
 }
 
@@ -330,16 +249,16 @@ type8 ms_init(const char *name, const char *gfxname, const char *hntname,
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-	log_open();
+	LOG_OPEN();
 	if (!name)
-		return ms_restart();
+		return game_restart();
 
 	ms_stop();
-	if (!ms_stream_open_file(&fp, name))
+	if (!stream_open_file(&fp, name))
 		return MS_INIT_FAILED;
-	ms_stream_open_file(&gfx, gfxname);
-	ms_stream_open_file(&hnt, hntname);
-	ms_stream_open_file(&snd, sndname);
+	stream_open_file(&gfx, gfxname);
+	stream_open_file(&hnt, hntname);
+	stream_open_file(&snd, sndname);
 	return ms_init_streams(&fp, &gfx, &hnt, &snd);
 }
 
@@ -350,15 +269,15 @@ type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, typ
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-	log_open();
+	LOG_OPEN();
 	if (!mag)
-		return ms_restart();
+		return game_restart();
 
 	ms_stop();
-	if (!ms_stream_open_mem(&fp, mag, mag_size, 0))
+	if (!stream_open_mem(&fp, mag, mag_size, 0))
 		return MS_INIT_FAILED;
-	ms_stream_open_mem(&gfx, gfxdata, gfx_size, 1);
-	ms_stream_open_mem(&hnt, hntdata, hnt_size, 0);
-	ms_stream_open_mem(&snd, snddata, snd_size, 1);
+	stream_open_mem(&gfx, gfxdata, gfx_size, 1);
+	stream_open_mem(&hnt, hntdata, hnt_size, 0);
+	stream_open_mem(&snd, snddata, snd_size, 1);
 	return ms_init_streams(&fp, &gfx, &hnt, &snd);
 }

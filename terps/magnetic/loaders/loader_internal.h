@@ -8,6 +8,16 @@
 #include "loaders.h"
 #include "ms_bytes.h"
 
+/* Who frees what, in all the loaders:
+   - a function that is given a struct ldr_buf to fill, or a pointer to
+     store in, fills it for its caller, who frees it, also after a failure
+     unless the comment says it is left empty;
+   - a function that returns a type8 * or a char * returns a malloc'ed
+     block that the caller frees;
+   - only the unpackers of unpack_68k.c, and join_parts() and open_image()
+     of loader_68k.c, take a block or a buffer over from the caller, and
+     free it if they return 0. */
+
 /* Growable byte buffer. Once an allocation fails, failed is set and
    further additions do nothing. */
 struct ldr_buf
@@ -35,7 +45,7 @@ int ldr_append_file(struct ldr_buf *b, const char *path);
 /* Disk images of the 68000 machines, read with amiga_disk.c, st_disk.c
    and mac_disk.c: an Amiga .adf, an Atari ST .st (or an .msa, once
    unpacked), a Macintosh HFS or MFS disk. */
-enum { AMIGA, ATARI_ST, MAC };
+enum { LDR_AMIGA, LDR_ATARI_ST, LDR_MAC };
 
 /* If the buffer holds an ST .msa, replaces it with the sectors it packs. */
 void ldr_disk_unpack_msa(struct ldr_buf *image);
@@ -67,6 +77,8 @@ void ldr_set_error(char *err, size_t err_size, const char *fmt, ...);
 int ldr_report_identity(char *ifid, size_t ifid_size, char *game_path,
 	size_t game_path_size, const char **title, const char *game_ifid,
 	const char *game_title, const char *path);
+/* Whether two names are the same but for case */
+int ldr_same_name(const char *a, const char *b);
 const char *ldr_base_name(const char *path);
 
 /* The folder path is in: path itself if it is a folder. Returns a
@@ -75,10 +87,6 @@ char *ldr_folder_of(const char *path, int *is_dir);
 
 /* Whether path ends with a dot and ext (lower case), ignoring case. */
 int ldr_has_extension(const char *path, const char *ext);
-
-/* dir and name joined by a slash, as a malloc'ed path; 0 if out of
-   memory. */
-char *ldr_join_path(const char *dir, const char *name);
 
 /* The first file in dir, in the order the system lists them, whose name
    match() accepts, as a malloc'ed path; 0 if there is none. */
@@ -93,6 +101,10 @@ void ldr_free_list(char **list, size_t count);
 /* Reads a whole file of min to max bytes into b. Returns 0, and b empty,
    if it can't be read or is of another size. */
 int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b);
+
+/* No disk image of an Amiga, an Atari ST or a Macintosh, nor a file of a
+   game for one, is larger than this. */
+#define LDR_MAX_DISK_SIZE 0x200000
 
 /* Finds the disks of the game path belongs to, path being a disk image or
    a folder with one. The images are the files with one of the extensions
@@ -151,7 +163,6 @@ static inline void ldr_bits_at(struct ldr_bit_reader *r, const type8 *p, const t
    LDR_TREE_BRANCH_HIGH); its low seven bits are the symbol or the next
    node. */
 #define LDR_TREE_BRANCH_HIGH 1
-#define LDR_TREE_PAD_ONES 2 /* bits past the end read as 1 */
 
 struct ldr_tree
 {
@@ -210,10 +221,8 @@ void ldr_mapi_begin(struct ldr_buf *out);
 void ldr_mapi_slot(struct ldr_buf *out, type32 slot);
 int ldr_mapi_end(struct ldr_buf *out, type32 pictures);
 
-/* Appends a picture to a MaPi file being built; ldr_add_mapi_blank adds
-   a single black pixel, for a picture number that has no picture (the
-   emulator doesn't check). */
-void ldr_add_mapi_picture(struct ldr_buf *out, const struct ldr_picture *pic);
+/* Appends a single black pixel to a MaPi file being built, for a picture
+   number that has no picture. */
 void ldr_add_mapi_blank(struct ldr_buf *out);
 
 /* Builds a whole MaPi file in out from decoded pictures: decode() is
@@ -235,7 +244,7 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 
 /* The Pawn's code is one piece on the 8-bit machines; this much of it is
    data that changes during play. */
-#define PAWN_UNDO_SIZE 0x3C00
+#define LDR_PAWN_UNDO_SIZE 0x3C00
 
 /* The number of elements of the array a. */
 #define LDR_COUNT(a) (sizeof(a) / sizeof((a)[0]))
@@ -248,6 +257,9 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 enum { LDR_PROGRAM_HEADER = 0x1C, LDR_PROGRAM_MAGIC = 0x601A };
 #define LDR_PROGRAM_MAX_BSS 0x100000
 
+/* The two bytes of a NOP, for a patch that takes an instruction out. */
+#define LDR_NOP 0x4E, 0x71
+
 /* Whether the two bytes at p are LEA (PC), the first instruction of every
    game's code. */
 static inline int ldr_starts_with_lea(const type8 *p)
@@ -259,12 +271,29 @@ static inline int ldr_starts_with_lea(const type8 *p)
    starts as every game's does: with LEA (PC). */
 int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
 
-/* Finishes a .mag: sets h->undo_pc from where undo_pc (if not 0) is found
-   in the code, writes the header and takes out the copy protection: if
-   protection (which may be 0) is found once, the two bytes at offset
-   protection_at from it become a NOP. h->code must be set. */
-void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
-	const char *protection, type32 protection_at);
+/* What the code of a game looks like at the places that matter, where
+   they aren't known as addresses: patterns for ldr_find_pattern(), either
+   of which may be 0. */
+struct ldr_code_patterns
+{
+	/* Undo snapshots are taken LDR_UNDO_PATTERN_TO_PC bytes past where
+	   this is found. (The size of the .mag header is 42 too, but this is
+	   a distance in the code.) */
+	const char *undo_pc;
+	/* The question about a word of the documentation, and the offset
+	   from there of the two bytes to take out */
+	const char *protection;
+	type8 protection_at;
+};
+
+enum { LDR_UNDO_PATTERN_TO_PC = 42 };
+
+/* Finishes a .mag: sets h->undo_pc from where the undo pattern is found in
+   the code, writes the header and takes out the copy protection: if its
+   pattern is found once, the two bytes there become a NOP. h->code must be
+   set. */
+void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h,
+	const struct ldr_code_patterns *patterns);
 
 /* The title and IFID of each game, for the loaders' tables. */
 #define LDR_PAWN "The Pawn", "MAGNETIC-1"
@@ -300,6 +329,8 @@ struct ldr_patch
 /* Applies patch to the len bytes at p if it fits in them and the bytes it
    replaces are what it expects. Returns whether it did. */
 int ldr_apply_patch(type8 *p, type32 len, const struct ldr_patch *patch);
+
+void ldr_error_memory(char *err, size_t err_size);
 
 /* The errors of a game on disk images: "Out of memory" if mag has
    failed, else that the image of the game titled title is damaged; and

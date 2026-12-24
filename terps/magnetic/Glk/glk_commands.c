@@ -12,15 +12,39 @@
 /*---------------------------------------------------------------------*/
 
 /*
- * gms_command_undo()
+ * gms_marked_string()
  *
- * Stub function for the undo command.  The real work is to return the
- * undo code to the input functions.
+ * Print a message in which text between braces is in the standout style.
  */
 static void
-gms_command_undo (const char *argument)
+gms_marked_string (const char *message)
 {
-  assert (argument);
+  int standout = FALSE;
+
+  while (*message)
+    {
+      size_t length = strcspn (message, "{}");
+      char *part;
+
+      if (length > 0)
+        {
+          part = gms_malloc (length + 1);
+          memcpy (part, message, length);
+          part[length] = '\0';
+          if (standout)
+            gms_standout_string (part);
+          else
+            gms_normal_string (part);
+          free (part);
+        }
+
+      message += length;
+      if (*message)
+        {
+          standout = *message == '{';
+          message++;
+        }
+    }
 }
 
 
@@ -33,19 +57,16 @@ static void
 gms_say_on_or_off (const char *name)
 {
   gms_normal_string (name);
-  gms_normal_string (" can be ");
-  gms_standout_string ("on");
-  gms_normal_string (", or ");
-  gms_standout_string ("off");
-  gms_normal_string (".\n");
+  gms_marked_string (" can be {on}, or {off}.\n");
 }
 
 
 /*
  * A stream the player turns on and off with a "glk" command: the
- * transcript, the input log and the read log.  name is how messages speak
- * of it.  usage and mode are for the file the player is asked for; echo
- * makes the stream the main window's echo stream while it is open.
+ * transcript, the input log being written, and the log input is read from.
+ * name is how messages speak of it.  usage and mode are for the file the
+ * player is asked for; echo makes the stream the main window's echo stream
+ * while it is open.
  */
 typedef struct {
   const char *name;
@@ -136,33 +157,6 @@ gms_command_stream (const gms_stream_command_t *command, const char *argument)
 
   else
     gms_say_on_or_off (command->name);
-}
-
-
-/*
- * gms_command_script()
- * gms_command_inputlog()
- * gms_command_readlog()
- *
- * Turn game output scripting (logging) on and off, turn game input logging
- * on and off, and set the game input log, to read input from a file.
- */
-static void
-gms_command_script (const char *argument)
-{
-  gms_command_stream (&GMS_SCRIPT, argument);
-}
-
-static void
-gms_command_inputlog (const char *argument)
-{
-  gms_command_stream (&GMS_INPUTLOG, argument);
-}
-
-static void
-gms_command_readlog (const char *argument)
-{
-  gms_command_stream (&GMS_READLOG, argument);
 }
 
 
@@ -402,14 +396,46 @@ static const gms_toggle_t GMS_TOGGLE_COMMANDS = {
 
 
 /*
- * gms_command_abbreviations()
+ * ms_openwindow()
  *
- * Turn abbreviation expansions on and off.
+ * The player asked the game for one of the Magnetic Windows windows.  There
+ * is a compass, and one items window for both the things carried and the
+ * things in the room, and a map if the game has one; asking for one turns it
+ * on or off.
  */
-static void
-gms_command_abbreviations (const char *argument)
+type8
+ms_openwindow (type8 window)
 {
-  gms_toggle (&GMS_TOGGLE_ABBREVIATIONS, argument);
+  static const struct {
+    type8 window;
+    const char *name;
+    const gms_toggle_t *toggle;
+  } WINDOWS[] = {
+    {MS_WINDOW_COMPASS, "compass", &GMS_TOGGLE_COMPASS},
+    {MS_WINDOW_INVENTORY, "items window", &GMS_TOGGLE_ITEMS},
+    {MS_WINDOW_ROOM, "items window", &GMS_TOGGLE_ITEMS},
+    {MS_WINDOW_MAP, "map", &GMS_TOGGLE_MAP}
+  };
+  size_t index;
+
+  for (index = 0; index < sizeof (WINDOWS) / sizeof (WINDOWS[0]); index++)
+    {
+      const gms_toggle_t *toggle = WINDOWS[index].toggle;
+      char message[64], *next;
+
+      if (window != WINDOWS[index].window || !toggle->available ())
+        continue;
+
+      *toggle->option = !*toggle->option;
+      toggle->changed (*toggle->option);
+
+      snprintf (message, sizeof (message), "[The %s is now %s.]\n",
+                WINDOWS[index].name, *toggle->option ? "on" : "off");
+      for (next = message; *next; next++)
+        ms_putchar (*next);
+      return 1;
+    }
+  return 0;
 }
 
 
@@ -573,29 +599,11 @@ gms_command_gamma (const char *argument)
 
   else
     {
-      gms_normal_string ("Glk automatic gamma correction mode can be ");
-      gms_standout_string ("high");
-      gms_normal_string (", ");
-      gms_standout_string ("normal");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
+      gms_marked_string ("Glk automatic gamma correction mode can be"
+                         " {high}, {normal}, or {off}.\n");
     }
 }
 
-
-
-/*
- * gms_command_compass()
- *
- * Show or hide the compass in the status window.  With no argument, show
- * it.
- */
-static void
-gms_command_compass (const char *argument)
-{
-  gms_toggle (&GMS_TOGGLE_COMPASS, argument);
-}
 
 
 /*
@@ -640,53 +648,12 @@ gms_command_items (const char *argument)
   if (strlen (argument) > 0 && gms_strcasecmp (argument, "on") != 0
       && gms_strcasecmp (argument, "off") != 0 && gms_items_possible ())
     {
-      gms_normal_string ("The Glk items window can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", ");
-      gms_standout_string ("tall");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
+      gms_marked_string ("The Glk items window can be {on}, {tall}, or"
+                         " {off}.\n");
       return;
     }
 
   gms_toggle (&GMS_TOGGLE_ITEMS, argument);
-}
-
-
-/*
- * gms_command_map()
- *
- * Show or hide the map.  With no argument, show it.
- */
-static void
-gms_command_map (const char *argument)
-{
-  gms_toggle (&GMS_TOGGLE_MAP, argument);
-}
-
-
-/*
- * gms_command_animations()
- *
- * Enable or disable picture animations.
- */
-static void
-gms_command_animations (const char *argument)
-{
-  gms_toggle (&GMS_TOGGLE_ANIMATIONS, argument);
-}
-
-
-/*
- * gms_command_prompts()
- *
- * Turn the extra "> " prompt output on and off.
- */
-static void
-gms_command_prompts (const char *argument)
-{
-  gms_toggle (&GMS_TOGGLE_PROMPTS, argument);
 }
 
 
@@ -722,19 +689,6 @@ gms_command_version (const char *argument)
   gms_normal_string ("The Glk library version is ");
   gms_command_print_version_number (version);
   gms_normal_string (".\n");
-}
-
-
-/*
- * gms_command_commands()
- *
- * Turn command escapes off.  Once off, there's no way to turn them back on.
- * Commands must be on already to enter this function.
- */
-static void
-gms_command_commands (const char *argument)
-{
-  gms_toggle (&GMS_TOGGLE_COMMANDS, argument);
 }
 
 
@@ -775,45 +729,9 @@ gms_command_license (const char *argument)
 
 
 /*
- * gms_marked_string()
- *
- * Print a message from the command table, in which text between braces is
- * in the standout style.
- */
-static void
-gms_marked_string (const char *message)
-{
-  int standout = FALSE;
-
-  while (*message)
-    {
-      size_t length = strcspn (message, "{}");
-      char *part;
-
-      if (length > 0)
-        {
-          part = gms_malloc (length + 1);
-          memcpy (part, message, length);
-          part[length] = '\0';
-          if (standout)
-            gms_standout_string (part);
-          else
-            gms_normal_string (part);
-          free (part);
-        }
-
-      message += length;
-      if (*message)
-        {
-          standout = *message == '{';
-          message++;
-        }
-    }
-}
-
-
-/*
- * Glk subcommands and handler functions.  takes_argument says whether the
+ * Glk subcommands.  A command that only turns a stream or a setting on and
+ * off names it in stream or toggle; the others have a handler function, but
+ * for "undo", whose work is all done by undo_return.  takes_argument says whether the
  * command uses an argument, undo_return what gms_command_escape() gives
  * for undo_command, and reports whether "glk summary" asks the command for
  * its setting.  help is what "glk help" prints for the command, with the
@@ -824,6 +742,8 @@ typedef const struct
 {
   const char * const command;
   void (* const handler) (const char *argument);
+  const gms_stream_command_t * const stream;
+  const gms_toggle_t * const toggle;
   const int takes_argument;
   const int undo_return;
   const int reports;
@@ -835,32 +755,32 @@ static void gms_command_summary (const char *argument);
 static void gms_command_help (const char *argument);
 
 static gms_command_t GMS_COMMAND_TABLE[] = {
-  {"summary", gms_command_summary, FALSE, FALSE, FALSE,
+  {"summary", gms_command_summary, NULL, NULL, FALSE, FALSE, FALSE,
    "Prints a summary of all the current Glk Magnetic settings.\n"},
 
-  {"undo", gms_command_undo, FALSE, TRUE, FALSE,
+  {"undo", NULL, NULL, NULL, FALSE, TRUE, FALSE,
    "Undoes a single game turn; give it again to go back further.\n\n"
    "Equivalent to the standalone game 'undo' command.\n"},
 
-  {"script", gms_command_script, TRUE, FALSE, TRUE,
+  {"script", NULL, &GMS_SCRIPT, NULL, TRUE, FALSE, TRUE,
    "Logs the game's output to a file.\n\n"
    "Use {glk script on} to begin logging game output, and"
    " {glk script off} to end it.  Glk Magnetic will ask you for a file"
    " when you turn scripts on.\n"},
 
-  {"inputlog", gms_command_inputlog, TRUE, FALSE, TRUE,
+  {"inputlog", NULL, &GMS_INPUTLOG, NULL, TRUE, FALSE, TRUE,
    "Records the commands you type into a game.\n\n"
    "Use {glk inputlog on}, to begin recording your commands, and"
    " {glk inputlog off} to turn off input logs.  You can play back"
    " recorded commands into a game with the {glk readlog} command.\n"},
 
-  {"readlog", gms_command_readlog, TRUE, FALSE, TRUE,
+  {"readlog", NULL, &GMS_READLOG, NULL, TRUE, FALSE, TRUE,
    "Plays back commands recorded with {glk inputlog on}.\n\n"
    "Use {glk readlog on}.  Command play back stops at the end of the"
    " file.  You can also play back commands from a text file created"
    " using any standard editor.\n"},
 
-  {"abbreviations", gms_command_abbreviations, TRUE, FALSE, TRUE,
+  {"abbreviations", NULL, NULL, &GMS_TOGGLE_ABBREVIATIONS, TRUE, FALSE, TRUE,
    "Controls abbreviation expansion.\n\n"
    "Glk Magnetic automatically expands several standard single letter"
    " abbreviations for you; for example, \"x\" becomes \"examine\"."
@@ -869,7 +789,7 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " you can bypass abbreviation expansion for an individual game command"
    " by prefixing it with a single quote.\n"},
 
-  {"graphics", gms_command_graphics, TRUE, FALSE, TRUE,
+  {"graphics", gms_command_graphics, NULL, NULL, TRUE, FALSE, TRUE,
    "Turns interpreter graphics on and off.\n\n"
    "Use {glk graphics on} to enable interpreter graphics, and"
    " {glk graphics off} to turn graphics off and close the graphics"
@@ -879,7 +799,7 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " ones displayed.  For graphics to be displayed, they must be turned on"
    " in both the game and the interpreter.\n"},
 
-  {"gamma", gms_command_gamma, TRUE, FALSE, TRUE,
+  {"gamma", gms_command_gamma, NULL, NULL, TRUE, FALSE, TRUE,
    "Sets the level of automatic gamma correction applied to game"
    " graphics.\n\n"
    "Use {glk gamma normal} to set moderate automatic colour contrast"
@@ -887,15 +807,15 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " correction, or {glk gamma off} to turn off all automatic gamma"
    " correction.\n"},
 
-  {"animations", gms_command_animations, TRUE, FALSE, TRUE,
+  {"animations", NULL, NULL, &GMS_TOGGLE_ANIMATIONS, TRUE, FALSE, TRUE,
    "Turns graphic animations on and off.\n\n"
-   "Use {glk animation on} to enable animations, or {glk animation off}"
+   "Use {glk animations on} to enable animations, or {glk animations off}"
    " to turn animations off.  Not all game graphics are animated, so this"
    " control works only on graphics that are animated.  When animation is"
    " off, Glk Magnetic displays only the static portions of a game's"
    " pictures.\n"},
 
-  {"compass", gms_command_compass, TRUE, FALSE, TRUE,
+  {"compass", NULL, NULL, &GMS_TOGGLE_COMPASS, TRUE, FALSE, TRUE,
    "Shows or hides the compass.\n\n"
    "Use {glk compass on}, or just {glk compass}, to show the exits of the"
    " current room at the right of the status line, or {glk compass off}"
@@ -903,7 +823,7 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " Collection report their exits.  Where the Glk library allows,"
    " clicking a direction goes that way.\n"},
 
-  {"items", gms_command_items, TRUE, FALSE, TRUE,
+  {"items", gms_command_items, NULL, NULL, TRUE, FALSE, TRUE,
    "Shows or hides the items window.\n\n"
    "Use {glk items on}, or just {glk items}, to list what you carry and"
    " wear and what is in the room in a window at the right, or"
@@ -914,7 +834,7 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " Scrolls Collection have item lists.  Where the Glk library allows,"
    " clicking a name examines the thing.\n"},
 
-  {"map", gms_command_map, TRUE, FALSE, TRUE,
+  {"map", NULL, NULL, &GMS_TOGGLE_MAP, TRUE, FALSE, TRUE,
    "Shows or hides the map.\n\n"
    "Use {glk map on}, or just {glk map}, to open a window at the right"
    " that draws the rooms you have been to on the current level and their"
@@ -923,30 +843,47 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    " the same.  Only Wonderland and the games of the Magnetic Scrolls"
    " Collection have a map.\n"},
 
-  {"prompts", gms_command_prompts, TRUE, FALSE, TRUE,
+  {"prompts", NULL, NULL, &GMS_TOGGLE_PROMPTS, TRUE, FALSE, TRUE,
    "Controls extra input prompting.\n\n"
    "Glk Magnetic can issue a replacement '>' input prompt if it detects"
    " that the game hasn't prompted after, say, an empty input line.  Use"
    " {glk prompts on} to turn this feature on, and {glk prompts off} to"
    " turn it off.\n"},
 
-  {"version", gms_command_version, FALSE, FALSE, TRUE,
+  {"version", gms_command_version, NULL, NULL, FALSE, FALSE, TRUE,
    "Prints the version numbers of the Glk library and the Glk Magnetic"
    " port.\n"},
 
-  {"commands", gms_command_commands, TRUE, FALSE, TRUE,
+  {"commands", NULL, NULL, &GMS_TOGGLE_COMMANDS, TRUE, FALSE, TRUE,
    "Turn off Glk commands.\n\n"
    "Use {glk commands off} to disable all Glk commands, including this"
    " one.  Once turned off, there is no way to turn Glk commands back on"
    " while inside the game.\n"},
 
-  {"license", gms_command_license, FALSE, FALSE, FALSE,
+  {"license", gms_command_license, NULL, NULL, FALSE, FALSE, FALSE,
    "Prints Glk Magnetic's software license.\n"},
 
-  {"help", gms_command_help, TRUE, FALSE, FALSE, NULL},
+  {"help", gms_command_help, NULL, NULL, TRUE, FALSE, FALSE, NULL},
 
-  {NULL, NULL, FALSE, FALSE, FALSE, NULL}
+  {NULL, NULL, NULL, NULL, FALSE, FALSE, FALSE, NULL}
 };
+
+
+/*
+ * gms_command_run()
+ *
+ * Carry out a command of the table with its argument.
+ */
+static void
+gms_command_run (gms_commandref_t entry, const char *argument)
+{
+  if (entry->stream)
+    gms_command_stream (entry->stream, argument);
+  else if (entry->toggle)
+    gms_toggle (entry->toggle, argument);
+  else if (entry->handler)
+    entry->handler (argument);
+}
 
 
 /*
@@ -970,17 +907,12 @@ gms_command_summary (const char *argument)
         continue;
 
       gms_summarising = TRUE;
-      entry->handler ("");
+      gms_command_run (entry, "");
       gms_summarising = FALSE;
     }
 }
 
 
-/*
- * gms_command_help()
- *
- * Document the available Glk commands.
- */
 /*
  * gms_command_lookup()
  *
@@ -1008,6 +940,11 @@ gms_command_lookup (const char *word, int *matches)
 }
 
 
+/*
+ * gms_command_help()
+ *
+ * Document the available Glk commands.
+ */
 static void
 gms_command_help (const char *command)
 {
@@ -1128,7 +1065,7 @@ gms_command_escape (const char *string, int *undo_command)
         {
           if (!matched->undo_return)
             gms_normal_char ('\n');
-          matched->handler (argument);
+          gms_command_run (matched, argument);
 
           if (!matched->takes_argument && strlen (argument) > 0)
             {

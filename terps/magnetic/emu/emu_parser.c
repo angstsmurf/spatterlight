@@ -128,7 +128,7 @@ static type8 dict_match_words(void)
 			set_input_pos(word_start());
 			flag = matchlen = 0;
 			word++;
-			while (dict_at(doff++)[0] < 0x80);
+			while (dict_at(doff++)[0] < DICT_WORD_END);
 			restart_word = 0;
 		}
 	}
@@ -279,9 +279,9 @@ static void do_findprop(void)
 {
 	type16 tmp;
 
-	if ((emu_game.version > 2) && ((read_reg(REG_D0, SIZE_WORD) & 0x3fff) > emu_game.fp_size))
+	if ((emu_game.version > 2) && ((read_reg(REG_D0, SIZE_WORD) & OBJECT_NUMBER) > emu_game.fp_size))
 	{
-		tmp = (type16)(((emu_game.fp_size - (read_reg(REG_D0, SIZE_WORD) & 0x3fff)) ^ 0xffff) << 1);
+		tmp = (type16)(((emu_game.fp_size - (read_reg(REG_D0, SIZE_WORD) & OBJECT_NUMBER)) ^ 0xffff) << 1);
 		tmp += emu_game.fp_tab;
 		tmp = read_w(effective(tmp));
 	}
@@ -293,7 +293,7 @@ static void do_findprop(void)
 			write_reg(REG_D0, SIZE_WORD, read_reg(REG_D0, SIZE_WORD) & 0x7fff);
 		tmp = (type16)read_reg(REG_D0, SIZE_WORD);
 	}
-	tmp &= 0x3fff;
+	tmp &= OBJECT_NUMBER;
 	write_reg(REG_A0, SIZE_LONG, tmp * OBJECT_RECORD_SIZE + emu_game.properties);
 }
 
@@ -310,7 +310,7 @@ static void line_a_read_line(void)
 	str = effective(tmp32);
 	{
 		/* First the questions about the item lists and the picture */
-		type8 data[16], kind;
+		type8 data[REQUEST_DATA_SIZE], kind;
 
 		if ((kind = game_request(data, &tmp16)) != 0)
 		{
@@ -331,7 +331,7 @@ static void line_a_read_line(void)
 			break;
 		if (!l1c)
 		{
-			l1c = ms_undo();
+			l1c = undo_turn();
 			undo_report(l1c != 0);
 			if (!l1c)
 			{
@@ -388,10 +388,10 @@ static void line_a_inventory_item(void)
 		{
 			do_findprop();
 			ptr2 = (type16)read_reg(REG_A0, SIZE_WORD);	/* object properties */
-			if ((effective(ptr2)[5]) & 1)
+			if (effective(ptr2)[OBJECT_LISTED] & 1)
 				break;	/* is_described or so */
-			l1c = effective(ptr2)[6];	/* some_flags */
-			tmp16 = read_w(effective(ptr2 + 8));	/* parent_object */
+			l1c = effective(ptr2)[OBJECT_PLACED];	/* some_flags */
+			tmp16 = read_w(effective(ptr2 + OBJECT_PARENT));	/* parent_object */
 			if (!l1c)
 			{
 				/* ordinary object? */
@@ -399,7 +399,7 @@ static void line_a_inventory_item(void)
 					emu_cpu.zflag = 0xff;	/* return if parent()=player */
 				break;	/* otherwise try next */
 			}
-			if (l1c & 0xcc)
+			if (l1c & OBJECT_NOT_CARRIED)
 				break;	/* skip worn, bodypart, room, hidden */
 			if (tmp16 == 0)
 			{
@@ -428,7 +428,7 @@ static void line_a_search_table(void)
 	{
 		if (read_reg(REG_D5, SIZE_BYTE))
 		{
-			l1c = ((type32)((read_w(effective(ptr)) & 0x3fff)) == read_reg(REG_D2, SIZE_WORD));
+			l1c = ((type32)((read_w(effective(ptr)) & OBJECT_NUMBER)) == read_reg(REG_D2, SIZE_WORD));
 		}
 		else
 		{
@@ -461,7 +461,7 @@ static void line_a_skip_words(void)
 	ptr = (type16)read_reg(REG_A1, SIZE_WORD);
 	do
 	{
-		while (dict_at(ptr++)[0] < 0x80);
+		while (dict_at(ptr++)[0] < DICT_WORD_END);
 		write_reg(REG_D2, SIZE_WORD, read_reg(REG_D2, SIZE_WORD) - 1);
 	}
 	while (read_reg(REG_D2, SIZE_WORD));
@@ -478,7 +478,7 @@ static void line_a_skip_word_pairs(void)
 	ptr2 = (type16)read_reg(REG_A1, SIZE_WORD);
 	do
 	{
-		while (dict_at(ptr++)[0] < 0x80);
+		while (dict_at(ptr++)[0] < DICT_WORD_END);
 		while (effective(ptr2++)[0]);
 		write_reg(REG_D0, SIZE_WORD, read_reg(REG_D0, SIZE_WORD) - 1);
 	}
@@ -546,7 +546,7 @@ static void line_a_get_key(void)
 		write_reg(REG_D1, SIZE_LONG, l1c);	/* d1=getkey() */
 	else
 	{
-		l1c = ms_undo();
+		l1c = undo_turn();
 		undo_report(l1c != 0);
 		if (!l1c)
 			write_reg(REG_D1, SIZE_LONG, '\n');
@@ -567,7 +567,7 @@ static void line_a_copy_dict_word(void)
 		l1c = dict_at(ptr2++)[0];
 		effective(ptr++)[0] = l1c;
 	}
-	while ((l1c & 0x80) == 0);
+	while ((l1c & DICT_WORD_END) == 0);
 	write_reg(REG_A0, SIZE_WORD, ptr);
 	write_reg(REG_A1, SIZE_WORD, ptr2);
 }
@@ -585,7 +585,7 @@ static void line_a_print_dict_word(void)
 		char_out(l1c, read_reg(REG_D1, SIZE_BYTE) != 0,
 			read_reg(REG_D2, SIZE_BYTE) != 0);
 	}
-	while (l1c < 0x80);
+	while (l1c < DICT_WORD_END);
 	write_reg(REG_A1, SIZE_WORD, ptr);
 }
 
@@ -617,7 +617,7 @@ static void line_a_scan_objects(void)
 	ptr = (type16)read_reg(REG_A0, SIZE_WORD);
 	while (read_reg(REG_D2, SIZE_WORD) > 0)
 	{
-		if (read_w(effective(ptr + 12)) & 0x3fff)
+		if (read_w(effective(ptr + OBJECT_LAST)) & OBJECT_NUMBER)
 		{
 			emu_cpu.cflag = 0xff;
 			break;
@@ -680,7 +680,7 @@ void do_line_a(type8 call)
 		/* Magnetic Windows: d1 = 2 or 3 says that the carried items or
 		   the room items window is out of date (d0 = the object that
 		   moved). */
-		if (emu_game.version == 4)
+		if (ms_is_magwin())
 			items_changed(read_reg(REG_D1, SIZE_LONG));
 		break;
 
@@ -749,7 +749,7 @@ void do_line_a(type8 call)
 
 	case LINE_A_PICTURE:	/* Do_picture(D0) */
 		ms_showpic(read_reg(REG_D0, SIZE_BYTE), (type8)read_reg(REG_D1, SIZE_BYTE));
-		emu_room.picture_shown = 1;
+		room_picture_shown();
 		break;
 
 	case LINE_A_NTH_STRING:
@@ -767,15 +767,14 @@ void do_line_a(type8 call)
 
 	case LINE_A_SAVE:	/* D7=Save_(filename A0) D1 bytes starting from A1 */
 		str = (emu_game.version < 4) ? (const char *)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
-		write_reg(REG_D7, SIZE_BYTE, ms_save_file(str, effective(read_reg(REG_A1, SIZE_WORD)),
+		write_reg(REG_D7, SIZE_BYTE, game_file(0, str, effective(read_reg(REG_A1, SIZE_WORD)),
 			(type16)read_reg(REG_D1, SIZE_WORD)));
 		break;
 
 	case LINE_A_LOAD:	/* D7=Load_(filename A0) D1 bytes starting from A1 */
 		str = (emu_game.version < 4) ? (const char *)effective(read_reg(REG_A0, SIZE_WORD)) : 0;
-		l1c = ms_load_file(str, effective(read_reg(REG_A1, SIZE_WORD)),
+		l1c = game_file(1, str, effective(read_reg(REG_A1, SIZE_WORD)),
 			(type16)read_reg(REG_D1, SIZE_WORD));
-		after_load(l1c);
 		write_reg(REG_D7, SIZE_BYTE, l1c);
 		break;
 
@@ -829,10 +828,25 @@ static type8 packet_exit_count(const type8 *p)
 	return p[4] > 2 * MS_DIR_COUNT ? 2 * MS_DIR_COUNT : p[4];
 }
 
-/* Whether a packet at a1reg with count exits ends inside memory. */
-static int packet_exits_fit(type32 a1reg, type8 count)
+/* Whether the packet at a1reg, of which there are at least six bytes, ends
+   inside memory: one with a name has to have the end of it there too. */
+static int packet_fits(type32 a1reg)
 {
-	return a1reg + 5 + 2 * (type32)count < emu_game.mem_size;
+	const type8 *p = emu_game.code + a1reg;
+	type32 room = emu_game.mem_size - a1reg;
+
+	switch (p[2])
+	{
+	case PACKET_ROOM_EXITS:
+	case PACKET_EXITS:
+		return 5 + 2 * (type32)packet_exit_count(p) < room;
+	case PACKET_PICTURE:
+	case PACKET_MUSIC:
+		return memchr(p + 3, 0, room - 3) != 0;
+	case PACKET_ITEM:
+		return memchr(p + 6, 0, room - 6) != 0;
+	}
+	return 1;
 }
 
 /* A command packet from the game to its windows: at a1reg a length word,
@@ -840,79 +854,62 @@ static int packet_exits_fit(type32 a1reg, type8 count)
 void command_packet(type32 a1reg)
 {
 	const type8 *p;
-	type8 count;
 
-	if (a1reg + 5 >= emu_game.mem_size)
+	if (emu_game.mem_size < 6 || a1reg > emu_game.mem_size - 6 || !packet_fits(a1reg))
+	{
+		LOG(("\nThe packet at %X runs past the end of memory\n", a1reg));
 		return;
+	}
 	p = emu_game.code + a1reg;
 
 	switch (p[2])
 	{
-	case 7: /* Picture */
+	case PACKET_PICTURE:
 		LOG_GFX(("PICTURE IS %s\n", p + 3));
 		/* gfx mode = normal, df is not called if graphics are off */
 		ms_showpic(a1reg + 3, 2);
-		emu_room.picture_shown = 1;
+		room_picture_shown();
 		break;
 
-	case 3: /* Exits: room, count, then pairs of direction and
-	           the room it leads to */
-		count = packet_exit_count(p);
-		if (packet_exits_fit(a1reg, count))
-		{
-			emu_room.exits_last.have = 1;
-			emu_room.exits_last.room = p[3];
-			emu_room.exits_last.count = count;
-			memcpy(emu_room.exits_last.data, p + 5, 2 * (size_t)count + 1);
-			/* A room entered that has a picture */
-			if (emu_room.exits_last.room != emu_room.picture_room)
-				emu_room.picture_wanted = p[5 + 2 * count] ? emu_room.exits_last.room : 0;
-			emu_room.picture_room = emu_room.exits_last.room;
-			room_exits_report(p + 5, count, emu_room.exits_last.room);
-		}
-		ms_exits(p + 5, count, p[3]);
+	case PACKET_EXITS:
+		room_entered(p + 5, packet_exit_count(p), p[3]);
 		break;
 
-	case 1: /* A room's exits for the map, laid out as in 3 */
-		count = packet_exit_count(p);
-		if (packet_exits_fit(a1reg, count))
-			room_exits_report(p + 5, count, p[3]);
+	case PACKET_ROOM_EXITS:
+		room_exits_report(p + 5, packet_exit_count(p), p[3]);
 		break;
 
-	case 9: /* A list of things follows: how many */
+	case PACKET_LIST:
 		item_packet(1, 0, 0);
 		break;
 
-	case 8: /* A thing of the list: the object, then the name of its icon */
+	case PACKET_ITEM:
 		item_packet(0, read_w(p + 4), p + 6);
 		break;
 
-	case 10: /* Open window commands */
+	case PACKET_WINDOW:
 		switch (p[3])
 		{
-		case 4: /* Help/Hints */
+		case PACKET_HINTS:
 			hints_show();
 			break;
-		case 0: /* Carried items */
-		case 1: /* Room items */
-		case 2: /* Map */
-		case 3: /* Compass */
+		case MS_WINDOW_INVENTORY:
+		case MS_WINDOW_ROOM:
+		case MS_WINDOW_MAP:
+		case MS_WINDOW_COMPASS:
 			if (!ms_openwindow(p[3]))
 				output_text(not_supported);
 			break;
 		}
 		break;
 
-	case 13: /* Music */
-		switch (p[3])
+	case PACKET_MUSIC:
+		if (!p[3])
+			ms_playmusic(0,0,0);	/* stop */
+		else
 		{
-		case 0: /* stop music */
-			ms_playmusic(0,0,0);
-			break;
-		default: /* play music */
 			LOG_SND(("MUSIC IS %s\n", p + 3));
 			ms_playtune((const char *)(p + 3));
-			break;
 		}
 		break;
 	}

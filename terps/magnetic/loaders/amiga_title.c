@@ -1,13 +1,11 @@
 /*
- * amiga_title.c -- the title pictures and title music of the Amiga
- * releases that loader_68k.c loads.
+ * amiga_title.c -- the title pictures of the Amiga releases that
+ * loader_68k.c loads. (Their music is in amiga_music.c.)
  */
 
 #include <stdlib.h>
 #include <string.h>
 
-#include "amiga_disk.h"
-#include "amiga_music.h"
 #include "loader_internal.h"
 #include "loader_68k.h"
 
@@ -192,36 +190,4 @@ unsigned int *amiga_ham_title(const type8 *front, type32 front_length,
 	*width = (type16)(row_bytes * 8);
 	*height = (type16)rows;
 	return rgb;
-}
-
-type8 *ms_title_music(const struct ms_title_tune *tune, type32 *length,
-	type32 *repeat)
-{
-	char folder[32];
-	const char *name = tune->program, *slash;
-	type8 *front, *music;
-	type32 front_length;
-
-	*length = *repeat = 0;
-	if (!tune->disk || !name)
-		return 0;
-	front = amiga_disk_read(tune->disk, tune->disk_size, name,
-		&front_length);
-	/* A cracked disk may have the drawer's files in its root. */
-	slash = strrchr(name, '/');
-	if (!front && slash)
-		front = amiga_disk_read(tune->disk, tune->disk_size,
-			slash + 1, &front_length);
-	if (!front)
-		return 0;
-	folder[0] = 0;
-	if (slash && (size_t)(slash - name) < sizeof(folder))
-	{
-		memcpy(folder, name, (size_t)(slash - name));
-		folder[slash - name] = 0;
-	}
-	music = amiga_title_music(tune->disk, tune->disk_size, folder,
-		front, front_length, length, repeat);
-	free(front);
-	return music;
 }

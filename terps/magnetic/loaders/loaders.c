@@ -1,12 +1,14 @@
 /*
  * loaders.c -- the entry points of loaders.h that load a game: which
  * loader takes a file. What the loaders share is in loader_util.c and
- * loader_mapi.c; the lookups the front end makes during play in tables.c.
+ * loader_mapi.c; the lookups the front end makes during play in records.c.
  */
 
 #include <stdlib.h>
 #include <string.h>
 
+#include "amiga_disk.h"
+#include "amiga_music.h"
 #include "loader_internal.h"
 
 /* Every loader recognises its games by their contents and passes anything
@@ -87,4 +89,31 @@ void ms_free_loaded_game(struct ms_loaded_game *game)
 	free(game->title_screen.rgb);
 	free(game->title_tune.disk);
 	memset(game, 0, sizeof(*game));
+}
+
+type8 *ms_title_music(const struct ms_title_tune *tune, type32 *length,
+	type32 *repeat)
+{
+	char folder[32];
+	const char *name = tune->program, *slash;
+	type8 *front, *music;
+	type32 front_length;
+
+	*length = *repeat = 0;
+	if (!tune->disk || !name)
+		return 0;
+	front = amiga_disk_read_game(tune->disk, tune->disk_size, name, &front_length);
+	if (!front)
+		return 0;
+	slash = strrchr(name, '/');
+	folder[0] = 0;
+	if (slash && (size_t)(slash - name) < sizeof(folder))
+	{
+		memcpy(folder, name, (size_t)(slash - name));
+		folder[slash - name] = 0;
+	}
+	music = amiga_title_music(tune->disk, tune->disk_size, folder,
+		front, front_length, length, repeat);
+	free(front);
+	return music;
 }

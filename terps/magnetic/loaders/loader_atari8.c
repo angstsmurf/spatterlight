@@ -64,18 +64,17 @@ struct atari_game
 	type32 code1, code2, string1, string2, dict;
 	type32 string2_size; /* if known; else it runs to the end of the disk */
 	/* Where undo snapshots are taken and where the question about a word
-	   of the documentation is asked, as patterns: see loader_cpc.c. Those
+	   of the documentation is asked, as patterns: see
+	   loader_internal.h. Those
 	   of The Guild of Thieves and Jinxter are guesses. */
-	const char *undo_pc;
-	const char *protection;
-	type8 protection_at;
+	struct ldr_code_patterns patterns;
 	type32 pictures[TABLE_PICTURES];
 };
 
 static const struct atari_game atari_games[] = {
 	{ LDR_PAWN, 0,
 	  D1 | 0x3990, 0, D1 | 0x11310, D1 | 0x1C710, 0, 0xA83,
-	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN,
+	  { LDR_UNDO_PAWN, LDR_PROTECTION_PAWN },
 	  { D2 | 0x00010, D2 | 0x00A90, D2 | 0x01A10, D2 | 0x02410,
 	    D2 | 0x1D190, D2 | 0x03310, D2 | 0x04110, D2 | 0x04A10,
 	    D2 | 0x05210, D2 | 0x05890, D2 | 0x1F910, D2 | 0x06390,
@@ -86,7 +85,7 @@ static const struct atari_game atari_games[] = {
 	    D2 | 0x19E10, D2 | 0x1A610 } },
 	{ LDR_GUILD, 1,
 	  D1 | 0x3890, D2 | 0x10, D2 | 0xC010, D2 | 0x1B110, 0, 0,
-	  LDR_UNDO_GUILD, LDR_PROTECTION,
+	  { LDR_UNDO_GUILD, LDR_PROTECTION },
 	  { D1 | 0x1B310, D1 | 0x09690, D1 | 0x14210, D2 | 0x1BE90,
 	    D1 | 0x11D90, D1 | 0x08990, D1 | 0x10090, D1 | 0x17490,
 	    D1 | 0x11110, D1 | 0x08190, D2 | 0x1E010, D1 | 0x0D610,
@@ -97,7 +96,7 @@ static const struct atari_game atari_games[] = {
 	    D1 | 0x14D90, 0 } },
 	{ LDR_JINXTER, 2,
 	  D1 | 0x3790, D2 | 0x10, D2 | 0xC710, D2 | 0x1A710, D1 | 0x6490, 0,
-	  LDR_UNDO_JINXTER, LDR_PROTECTION,
+	  { LDR_UNDO_JINXTER, LDR_PROTECTION },
 	  { D1 | 0x08690, D1 | 0x09990, D1 | 0x0A690, D1 | 0x0B390,
 	    D1 | 0x0C490, 0, 0, D1 | 0x0D890,
 	    D1 | 0x0E690, 0, D1 | 0x0F210, D1 | 0x10090,
@@ -446,7 +445,7 @@ static int add_code(const struct atari_set *s, struct ldr_buf *mag, type32 *undo
 
 	if (g->version == 0)
 	{
-		*undo_size = PAWN_UNDO_SIZE;
+		*undo_size = LDR_PAWN_UNDO_SIZE;
 		return (g->string1 & ~OFFSET_MASK) == (g->code1 & ~OFFSET_MASK) &&
 			add_blocks(mag, p, left, ((g->string1 - g->code1) & OFFSET_MASK) / BLOCK, &number);
 	}
@@ -534,7 +533,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	h.dict = dict_size;
 	h.decode = decode_at;
 	h.undo_size = undo_size;
-	ldr_finish_mag(mag, &h, g->undo_pc, g->protection, g->protection_at);
+	ldr_finish_mag(mag, &h, &g->patterns);
 	return 1;
 }
 

@@ -15,6 +15,7 @@
 
 #define SECTOR 512
 #define NODE 512
+#define HFS_FILE_RECORD 102 /* the size of a file's record in the catalog */
 #define VOLUME_HEADER 1024 /* the master directory block's place */
 #define DISK_COPY_HEADER 84
 #define LEAF_NODE 0xFF
@@ -128,12 +129,12 @@ static int find_file(const struct volume *v, const char *name, type8 *record)
 				return 0;
 			key = node[at];
 			data = at + ((key + 2) & ~1u);
-			if (key < 6 || node[at + 6] > key - 6 || data + 102 > NODE ||
+			if (key < 6 || node[at + 6] > key - 6 || data + HFS_FILE_RECORD > NODE ||
 				node[data] != FILE_RECORD)
 				continue;
 			if (ms_same_name(node + at + 7, node[at + 6], name, strlen(name)))
 			{
-				memcpy(record, node + data, 102);
+				memcpy(record, node + data, HFS_FILE_RECORD);
 				return 1;
 			}
 		}
@@ -250,7 +251,7 @@ type8 *mac_disk_read(const type8 *image, size_t size, const char *name,
 {
 	struct volume v;
 	struct mfs m;
-	type8 record[102], *data;
+	type8 record[HFS_FILE_RECORD], *data;
 
 	if (open_mfs(image, size, &m))
 		return mfs_read(&m, name, length);

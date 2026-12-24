@@ -15,7 +15,18 @@
 #define RANDOM_BELOW 0xA0, 0xFF
 #define RANDOM_WORD 0xA0, 0xFE
 #define RTS 0x4E, 0x75
-#define NOP 0x4E, 0x71
+#define NOP LDR_NOP
+
+/* The original disks of the Atari ST have numbers for names (see
+   own_disk_files()), picture n in file n + 2. How many of these are a
+   game's is in its row of m68k_games. On Jinxter's disk, file 7, picture
+   5's, is the second part of the program, and 9, 20 and 27 are as missing
+   as on the cracked disk. */
+static const char *const st_numbered_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27", "28", "29", "30", "31",
+};
 
 /* Jinxter 1.0. The calls are A100 and up; A0FE and A0FF are emu_native.c's
    random numbers, as in the Magnetic Windows games. */
@@ -99,15 +110,6 @@ static const char *const jinxter_st_pictures[] = {
 	"00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "0A", "0B",
 	"0C", "0D", "0E", "0F", "10", "11", "12", "13", "14", "15", "16", "17",
 	"18", "19", "1A", "1B", "1C",
-};
-
-/* The original disk has numbers for names (see own_disk_files()), picture
-   n in file n + 2. File 7, picture 5's, is the second part of the
-   program, and 9, 20 and 27 are as missing as on the cracked disk. */
-static const char *const jinxter_st_disk_pictures[] = {
-	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
-	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-	"27", "28", "29", "30",
 };
 
 /* Jinxter 1.2 for the Macintosh. Here the machine's side is not all in
@@ -258,12 +260,6 @@ static const struct ldr_patch corruption_st_patches[] = {
 };
 
 /* The disk has numbers for names: see own_disk_files(). */
-static const char *const corruption_st_pictures[] = {
-	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
-	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-	"27",
-};
-
 /* Fish! 1.03 for the Amiga. */
 static const struct ldr_patch fish_patches[] = {
 	/* Print the character in d1 */
@@ -370,12 +366,6 @@ static const struct ldr_patch fish_st_patches[] = {
 	{ 0xA792, 2, {0x4A, 0x2C}, {RTS}, 0 },
 	/* Where the game reads a command */
 	{ 0xBD5E, 2, {0x61, 0x00}, {CALL(0x07)}, 0 },
-};
-
-static const char *const fish_st_pictures[] = {
-	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
-	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-	"27", "28",
 };
 
 /* The Pawn 2.2 for the Amiga. The game and the code that starts it are
@@ -589,22 +579,35 @@ static const struct ldr_patch guild_patches[] = {
 
 /* The release before it, whose disk has no version. */
 static const struct ldr_patch guild_old_patches[] = {
+	/* Print the character in d1 */
 	{ 0x768A, 4, {0x60, 0x00, 0x0F, 0xE0}, {CALL(0x00), RTS}, 0 },
+	/* Read a line */
 	{ 0x768E, 4, {0x60, 0x00, 0x12, 0x18}, {CALL(0x01), RTS}, 0 },
+	/* Wait for a key */
 	{ 0x8912, 4, {0x61, 0x00, 0xF4, 0xC0}, {CALL(0x02), RTS}, 0 },
+	/* Load and save a file */
 	{ 0xAF4A, 4, {0x61, 0x00, 0xFF, 0x2E}, {CALL(0x03), RTS}, 0 },
 	{ 0xAF62, 4, {0x61, 0x00, 0xFF, 0x42}, {CALL(0x04), RTS}, 0 },
+	/* Show picture d0 */
 	{ 0xBA70, 4, {0x48, 0xE7, 0xFF, 0xFE}, {CALL(0x05), RTS}, 0 },
+	/* The call after a quit that does not return */
 	{ 0xA982, 2, {0x61, 0x00}, {CALL(0x06)}, 0 },
+	/* Switching between the text and the picture screen, and the
+	   colour of the pointer: nothing to do */
 	{ 0x707A, 2, {0x48, 0xE7}, {RTS}, 0 },
 	{ 0x70D2, 2, {0x48, 0xE7}, {RTS}, 0 },
 	{ 0x70F0, 2, {0x2F, 0x00}, {RTS}, 0 },
+	/* Line breaks */
 	{ 0xBA10, 2, {0x6D, 0x04}, {0x60, 0x04}, 0 },
+	/* The echo of a key */
 	{ 0xA96E, 4, {0x61, 0x00, 0x10, 0xBC}, {NOP, NOP}, 0 },
 	{ 0xAA68, 2, {0x67, 0x04}, {0x60, 0x04}, 0 },
+	/* Random numbers: one below d1, and a word */
 	{ 0xB058, 4, {0x3F, 0x00, 0x61, 0xA4}, {RANDOM_BELOW, RTS}, 0 },
 	{ 0xE84C, 4, {0x61, 0x00, 0xC7, 0xB2}, {RANDOM_WORD, NOP}, 0 },
+	/* The word from the documentation */
 	{ 0x859A, 2, {0x4A, 0x2C}, {RTS}, 0 },
+	/* Where the game reads a command */
 	{ 0x10C30, 2, {0x61, 0x00}, {CALL(0x07)}, 0 },
 };
 
@@ -654,14 +657,9 @@ static const struct ldr_patch guild_st_patches[] = {
 	{ 0x10BA4, 2, {0x61, 0x00}, {CALL(0x07)}, 0 },
 };
 
-static const char *const guild_st_pictures[] = {
-	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
-	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-	"27", "28", "29", "30",
-};
-
 /* The Pawn 2.1 for the Atari ST on a disk like Corruption's: a later
-   build, with four more bytes of code before the last of these. */
+   build, with four more bytes of code before what follows a quit, the echo
+   of a key, the random word and the command. */
 static const struct ldr_patch pawn_st_disk_patches[] = {
 	/* Print the character in d1 */
 	{ 0x3F40, 4, {0x60, 0x00, 0xC2, 0x52}, {CALL(0x00), RTS}, 0 },
@@ -688,12 +686,6 @@ static const struct ldr_patch pawn_st_disk_patches[] = {
 	{ 0xB1A2, 2, {0x61, 0x00}, {CALL(0x07)}, 0 },
 };
 
-static const char *const pawn_st_disk_pictures[] = {
-	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
-	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-	"27", "28", "29", "30", "31",
-};
-
 /* The Amiga's titles: the program that shows one, the picture and how
    many bytes of each of its rows of a plane go unshown. See
    amiga_ham_title(). */
@@ -706,116 +698,176 @@ static const struct amiga_title pawn_title =
 	{ PAWN_DIR "Pawn16", PAWN_DIR "Pawn26", 10, 1 };
 
 const struct m68k_game m68k_games[] = {
-	{ LDR_JINXTER, AMIGA, "j31", 197800,
-	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
-	  jinxter_patches, LDR_COUNT(jinxter_patches),
-	  jinxter_pictures, LDR_COUNT(jinxter_pictures),
-	  .packed = PACK_NONE, .amiga_title = &jinxter_title },
-	{ LDR_JINXTER, ATARI_ST, "JINXTER.REL", 209234,
-	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
-	  jinxter_st_patches, LDR_COUNT(jinxter_st_patches),
-	  jinxter_st_pictures, LDR_COUNT(jinxter_st_pictures),
-	  .packed = PACK_NONE, .title_picture = "1D", .title_palettes = 0x2CB18 },
+	{ LDR_JINXTER, .machine = LDR_AMIGA,
+	  .program = "j31", .program_size = 197800,
+	  .entry = 0xE822, .base = 0x701C, .status_flag = 0x701C + 0x32AA,
+	  .column = 0x701C - 0x66D6, .line_buffer = 0x701C + 0x638E,
+	  .column_bytes = 2,
+	  .patches = jinxter_patches, .patch_count = LDR_COUNT(jinxter_patches),
+	  .pictures = jinxter_pictures, .picture_count = LDR_COUNT(jinxter_pictures),
+	  .packed = M68K_PACK_NONE, .amiga_title = &jinxter_title },
+	{ LDR_JINXTER, .machine = LDR_ATARI_ST,
+	  .program = "JINXTER.REL", .program_size = 209234,
+	  .entry = 0xB074, .base = 0x701C, .status_flag = 0x701C - 0x53E,
+	  .column = 0x701C - 0x6484, .line_buffer = 0x701C + 0x2C8E,
+	  .column_bytes = 1,
+	  .patches = jinxter_st_patches, .patch_count = LDR_COUNT(jinxter_st_patches),
+	  .pictures = jinxter_st_pictures, .picture_count = LDR_COUNT(jinxter_st_pictures),
+	  .packed = M68K_PACK_NONE, .title_picture = "1D", .title_palettes = 0x2CB18 },
 	/* The original disk, laid out as Corruption's (.stx) */
-	{ LDR_JINXTER, ATARI_ST, "1", 90258,
-	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
-	  jinxter_st_patches, LDR_COUNT(jinxter_st_patches),
-	  jinxter_st_disk_pictures, LDR_COUNT(jinxter_st_disk_pictures),
-	  .back = "7", .back_size = 77592, .packed = PACK_HUFFMAN, .title_picture = "31",
+	{ LDR_JINXTER, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 90258,
+	  .entry = 0xB074, .base = 0x701C, .status_flag = 0x701C - 0x53E,
+	  .column = 0x701C - 0x6484, .line_buffer = 0x701C + 0x2C8E,
+	  .column_bytes = 1,
+	  .patches = jinxter_st_patches, .patch_count = LDR_COUNT(jinxter_st_patches),
+	  .pictures = st_numbered_pictures, .picture_count = 29,
+	  .back = "7", .back_size = 77592, .packed = M68K_PACK_HUFFMAN, .title_picture = "31",
 	  .title_palettes = 0x2CB18 },
-	{ LDR_JINXTER, MAC, "jinxter.ovr", 182140,
-	  0xA9CA, 0x701C, 0x701C - 0x86C, 0x701C - 0x672C, 0x701C + 0x2882, 2, 0x701C - 0x6706,
-	  jinxter_mac_patches, LDR_COUNT(jinxter_mac_patches),
-	  jinxter_mac_pictures, 1,
-	  .packed = PACK_NONE },
-	{ LDR_CORRUPTION, AMIGA, "c2", 160000,
-	  0xA26A, 0x7628, 0x7628 - 0x112C, 0x7628 - 0x5BE8, 0x7628 + 0x17F6, 2, 0,
-	  corruption_patches, LDR_COUNT(corruption_patches),
-	  corruption_pictures, LDR_COUNT(corruption_pictures),
+	{ LDR_JINXTER, .machine = LDR_MAC,
+	  .program = "jinxter.ovr", .program_size = 182140,
+	  .entry = 0xA9CA, .base = 0x701C, .status_flag = 0x701C - 0x86C,
+	  .column = 0x701C - 0x672C, .line_buffer = 0x701C + 0x2882,
+	  .column_bytes = 2, .inverted = 0x701C - 0x6706,
+	  .patches = jinxter_mac_patches, .patch_count = LDR_COUNT(jinxter_mac_patches),
+	  .pictures = jinxter_mac_pictures, .picture_count = 1,
+	  .packed = M68K_PACK_NONE },
+	{ LDR_CORRUPTION, .machine = LDR_AMIGA,
+	  .program = "c2", .program_size = 160000,
+	  .entry = 0xA26A, .base = 0x7628, .status_flag = 0x7628 - 0x112C,
+	  .column = 0x7628 - 0x5BE8, .line_buffer = 0x7628 + 0x17F6,
+	  .column_bytes = 2,
+	  .patches = corruption_patches, .patch_count = LDR_COUNT(corruption_patches),
+	  .pictures = corruption_pictures, .picture_count = LDR_COUNT(corruption_pictures),
 	  .front = "c1", .front_size = 41608, .front_kept = 0x60C, .back = "c15",
-	  .back_size = 34220, .packed = PACK_NONE, .amiga_title = &corruption_title },
-	{ LDR_CORRUPTION, MAC, "Corruption.ovr", 200140,
-	  0x813C, 0x701C, 0x701C - 0x28DC, 0x701C - 0x6708, 0x701C + 0x76, 2, 0x701C - 0x66E2,
-	  corruption_mac_patches, LDR_COUNT(corruption_mac_patches),
-	  corruption_mac_pictures, 1,
-	  .packed = PACK_NONE },
-	{ LDR_CORRUPTION, ATARI_ST, "1", 96632,
-	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
-	  corruption_st_patches, LDR_COUNT(corruption_st_patches),
-	  corruption_st_pictures, LDR_COUNT(corruption_st_pictures),
-	  .back = "29", .back_size = 81536, .packed = PACK_HUFFMAN, .title_picture = "28",
+	  .back_size = 34220, .packed = M68K_PACK_NONE, .amiga_title = &corruption_title },
+	{ LDR_CORRUPTION, .machine = LDR_MAC,
+	  .program = "Corruption.ovr", .program_size = 200140,
+	  .entry = 0x813C, .base = 0x701C, .status_flag = 0x701C - 0x28DC,
+	  .column = 0x701C - 0x6708, .line_buffer = 0x701C + 0x76,
+	  .column_bytes = 2, .inverted = 0x701C - 0x66E2,
+	  .patches = corruption_mac_patches, .patch_count = LDR_COUNT(corruption_mac_patches),
+	  .pictures = corruption_mac_pictures, .picture_count = 1,
+	  .packed = M68K_PACK_NONE },
+	{ LDR_CORRUPTION, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 96632,
+	  .entry = 0x9274, .base = 0x701C, .status_flag = 0x701C - 0x1AF8,
+	  .column = 0x701C - 0x6424, .line_buffer = 0x701C + 0xEAC,
+	  .column_bytes = 1,
+	  .patches = corruption_st_patches, .patch_count = LDR_COUNT(corruption_st_patches),
+	  .pictures = st_numbered_pictures, .picture_count = 26,
+	  .back = "29", .back_size = 81536, .packed = M68K_PACK_HUFFMAN, .title_picture = "28",
 	  .title_palettes = 0x1AC2C },
 	/* The release that calls itself 1.11: the same interpreter. */
-	{ LDR_CORRUPTION, ATARI_ST, "1", 96634,
-	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
-	  corruption_st_patches, LDR_COUNT(corruption_st_patches),
-	  corruption_st_pictures, LDR_COUNT(corruption_st_pictures),
-	  .back = "29", .back_size = 81536, .packed = PACK_HUFFMAN, .title_picture = "28",
+	{ LDR_CORRUPTION, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 96634,
+	  .entry = 0x9274, .base = 0x701C, .status_flag = 0x701C - 0x1AF8,
+	  .column = 0x701C - 0x6424, .line_buffer = 0x701C + 0xEAC,
+	  .column_bytes = 1,
+	  .patches = corruption_st_patches, .patch_count = LDR_COUNT(corruption_st_patches),
+	  .pictures = st_numbered_pictures, .picture_count = 26,
+	  .back = "29", .back_size = 81536, .packed = M68K_PACK_HUFFMAN, .title_picture = "28",
 	  .title_palettes = 0x1AC3E },
-	{ LDR_FISH, AMIGA, "f3", 160000,
-	  0xCD42, 0x75D8, 0x75D8 + 0x2144, 0x75D8 - 0x4150, 0x75D8 + 0x4B90, 2, 0,
-	  fish_patches, LDR_COUNT(fish_patches),
-	  fish_pictures, LDR_COUNT(fish_pictures),
+	{ LDR_FISH, .machine = LDR_AMIGA,
+	  .program = "f3", .program_size = 160000,
+	  .entry = 0xCD42, .base = 0x75D8, .status_flag = 0x75D8 + 0x2144,
+	  .column = 0x75D8 - 0x4150, .line_buffer = 0x75D8 + 0x4B90,
+	  .column_bytes = 2,
+	  .patches = fish_patches, .patch_count = LDR_COUNT(fish_patches),
+	  .pictures = fish_pictures, .picture_count = LDR_COUNT(fish_pictures),
 	  .front = "f1", .front_size = 37120, .front_kept = 0x5BC, .back = "f4",
-	  .back_size = 41600, .packed = PACK_NONE, .back_overlap = 10, .own_header = 1,
+	  .back_size = 41600, .packed = M68K_PACK_NONE, .back_overlap = 10, .own_header = 1,
 	  .amiga_title = &fish_title },
-	{ LDR_MYTH, AMIGA, "m1", 140288,
-	  0xAE08, 0x701C, 0x701C + 0x138E, 0x701C - 0x41D6, 0x701C + 0x32AE, 2, 0,
-	  myth_patches, LDR_COUNT(myth_patches),
-	  myth_pictures, LDR_COUNT(myth_pictures),
-	  .packed = PACK_NONE },
-	{ LDR_FISH, ATARI_ST, "1", 98386,
-	  0xA1A8, 0x701C, 0x701C - 0xDEC, 0x701C - 0x6484, 0x701C + 0x1EC2, 1, 0,
-	  fish_st_patches, LDR_COUNT(fish_st_patches),
-	  fish_st_pictures, LDR_COUNT(fish_st_pictures),
-	  .back = "30", .back_size = 75392, .packed = PACK_HUFFMAN, .title_picture = "29",
+	{ LDR_MYTH, .machine = LDR_AMIGA,
+	  .program = "m1", .program_size = 140288,
+	  .entry = 0xAE08, .base = 0x701C, .status_flag = 0x701C + 0x138E,
+	  .column = 0x701C - 0x41D6, .line_buffer = 0x701C + 0x32AE,
+	  .column_bytes = 2,
+	  .patches = myth_patches, .patch_count = LDR_COUNT(myth_patches),
+	  .pictures = myth_pictures, .picture_count = LDR_COUNT(myth_pictures),
+	  .packed = M68K_PACK_NONE },
+	{ LDR_FISH, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 98386,
+	  .entry = 0xA1A8, .base = 0x701C, .status_flag = 0x701C - 0xDEC,
+	  .column = 0x701C - 0x6484, .line_buffer = 0x701C + 0x1EC2,
+	  .column_bytes = 1,
+	  .patches = fish_st_patches, .patch_count = LDR_COUNT(fish_st_patches),
+	  .pictures = st_numbered_pictures, .picture_count = 27,
+	  .back = "30", .back_size = 75392, .packed = M68K_PACK_HUFFMAN, .title_picture = "29",
 	  .title_palettes = 0x2DD68 },
-	{ LDR_GUILD, ATARI_ST, "1", 143914,
-	  0x7F44, 0x1C, 0x1C + 0x2A3A, 0x1C + 0x32E, 0x1C + 0x5F7E, 1, 0,
-	  guild_st_patches, LDR_COUNT(guild_st_patches),
-	  guild_st_pictures, LDR_COUNT(guild_st_pictures),
-	  .packed = PACK_HUFFMAN, .title_picture = "31", .title_palettes = 0x23F00 },
-	{ LDR_PAWN, AMIGA, PAWN_DIR "Pawn22", 142080,
-	  0x7350, 0x1C, 0x1C + 0x42CC, 0x1C + 0x1EB4, 0x1C + 0x6BB0, 2, 0,
-	  pawn_patches, LDR_COUNT(pawn_patches),
-	  pawn_pictures, LDR_COUNT(pawn_pictures),
-	  .packed = PACK_NONE, .amiga_title = &pawn_title },
-	{ LDR_PAWN, ATARI_ST, "THE_PAWN.TOS", 124256,
-	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
-	  pawn_st_patches, LDR_COUNT(pawn_st_patches),
-	  pawn_st_pictures, LDR_COUNT(pawn_st_pictures),
-	  .packed = PACK_NONE, .title_picture = PAWN_ST_DIR "EQ.DAT", .title_palettes = 0x1CC5C },
-	{ LDR_PAWN, ATARI_ST, "AUTO/PAWN.PRG", 92468,
-	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
-	  pawn_st_patches, LDR_COUNT(pawn_st_patches),
-	  pawn_st_pictures, LDR_COUNT(pawn_st_pictures),
-	  .packed = PACK_ICE, .title_picture = PAWN_ST_DIR "EQ.DAT",
+	{ LDR_GUILD, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 143914,
+	  .entry = 0x7F44, .base = 0x1C, .status_flag = 0x1C + 0x2A3A,
+	  .column = 0x1C + 0x32E, .line_buffer = 0x1C + 0x5F7E,
+	  .column_bytes = 1,
+	  .patches = guild_st_patches, .patch_count = LDR_COUNT(guild_st_patches),
+	  .pictures = st_numbered_pictures, .picture_count = 29,
+	  .packed = M68K_PACK_HUFFMAN, .title_picture = "31", .title_palettes = 0x23F00 },
+	{ LDR_PAWN, .machine = LDR_AMIGA,
+	  .program = PAWN_DIR "Pawn22", .program_size = 142080,
+	  .entry = 0x7350, .base = 0x1C, .status_flag = 0x1C + 0x42CC,
+	  .column = 0x1C + 0x1EB4, .line_buffer = 0x1C + 0x6BB0,
+	  .column_bytes = 2,
+	  .patches = pawn_patches, .patch_count = LDR_COUNT(pawn_patches),
+	  .pictures = pawn_pictures, .picture_count = LDR_COUNT(pawn_pictures),
+	  .packed = M68K_PACK_NONE, .amiga_title = &pawn_title },
+	{ LDR_PAWN, .machine = LDR_ATARI_ST,
+	  .program = "THE_PAWN.TOS", .program_size = 124256,
+	  .entry = 0x7424, .base = 0x1C, .status_flag = 0x1C + 0x42C4,
+	  .column = 0x1C + 0x1B70, .line_buffer = 0x1C + 0x6B9C,
+	  .column_bytes = 1,
+	  .patches = pawn_st_patches, .patch_count = LDR_COUNT(pawn_st_patches),
+	  .pictures = pawn_st_pictures, .picture_count = LDR_COUNT(pawn_st_pictures),
+	  .packed = M68K_PACK_NONE, .title_picture = PAWN_ST_DIR "EQ.DAT", .title_palettes = 0x1CC5C },
+	{ LDR_PAWN, .machine = LDR_ATARI_ST,
+	  .program = "AUTO/PAWN.PRG", .program_size = 92468,
+	  .entry = 0x7424, .base = 0x1C, .status_flag = 0x1C + 0x42C4,
+	  .column = 0x1C + 0x1B70, .line_buffer = 0x1C + 0x6B9C,
+	  .column_bytes = 1,
+	  .patches = pawn_st_patches, .patch_count = LDR_COUNT(pawn_st_patches),
+	  .pictures = pawn_st_pictures, .picture_count = LDR_COUNT(pawn_st_pictures),
+	  .packed = M68K_PACK_ICE, .title_picture = PAWN_ST_DIR "EQ.DAT",
 	  .title_palettes = 0x1CC5C },
-	{ LDR_PAWN, ATARI_ST, "1", 109738,
-	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
-	  pawn_st_disk_patches, LDR_COUNT(pawn_st_disk_patches),
-	  pawn_st_disk_pictures, LDR_COUNT(pawn_st_disk_pictures),
-	  .packed = PACK_HUFFMAN, .title_picture = "32", .title_palettes = 0x1CC60 },
-	{ LDR_PAWN, MAC, "Pawn.ovr", 107392,
-	  0x681C, 0x1C, 0x1C + 0x364E, 0x1C + 0x1806, 0x1C + 0x5F5C, 2, 0,
-	  pawn_mac_patches, LDR_COUNT(pawn_mac_patches),
-	  pawn_mac_pictures, 1,
-	  .packed = PACK_MAC },
-	{ LDR_GUILD, MAC, "guild.ovr", 174208,
-	  0x7778, 0x1C, 0x1C + 0x29E6, 0x1C + 0x300, 0x1C + 0x5F2A, 2, 0x342,
-	  guild_mac_patches, LDR_COUNT(guild_mac_patches),
-	  guild_mac_pictures, 1,
-	  .packed = PACK_NONE },
-	{ LDR_GUILD, AMIGA, GUILD_DIR "guild3", 168064,
-	  0x8228, 0x1C, 0x1C + 0x2F00, 0x1C + 0x38E, 0x1C + 0x6446, 2, 0,
-	  guild_patches, LDR_COUNT(guild_patches),
-	  guild_pictures, LDR_COUNT(guild_pictures),
-	  .packed = PACK_NONE, .amiga_title = &guild_title },
-	{ LDR_GUILD, AMIGA, GUILD_DIR "guild3", 168064,
-	  0x821C, 0x1C, 0x1C + 0x2EFE, 0x1C + 0x38E, 0x1C + 0x6442, 2, 0,
-	  guild_old_patches, LDR_COUNT(guild_old_patches),
-	  guild_pictures, LDR_COUNT(guild_pictures),
-	  .packed = PACK_NONE, .amiga_title = &guild_title },
+	{ LDR_PAWN, .machine = LDR_ATARI_ST,
+	  .program = "1", .program_size = 109738,
+	  .entry = 0x7424, .base = 0x1C, .status_flag = 0x1C + 0x42C4,
+	  .column = 0x1C + 0x1B70, .line_buffer = 0x1C + 0x6B9C,
+	  .column_bytes = 1,
+	  .patches = pawn_st_disk_patches, .patch_count = LDR_COUNT(pawn_st_disk_patches),
+	  .pictures = st_numbered_pictures, .picture_count = LDR_COUNT(st_numbered_pictures),
+	  .packed = M68K_PACK_HUFFMAN, .title_picture = "32", .title_palettes = 0x1CC60 },
+	{ LDR_PAWN, .machine = LDR_MAC,
+	  .program = "Pawn.ovr", .program_size = 107392,
+	  .entry = 0x681C, .base = 0x1C, .status_flag = 0x1C + 0x364E,
+	  .column = 0x1C + 0x1806, .line_buffer = 0x1C + 0x5F5C,
+	  .column_bytes = 2,
+	  .patches = pawn_mac_patches, .patch_count = LDR_COUNT(pawn_mac_patches),
+	  .pictures = pawn_mac_pictures, .picture_count = 1,
+	  .packed = M68K_PACK_MAC },
+	{ LDR_GUILD, .machine = LDR_MAC,
+	  .program = "guild.ovr", .program_size = 174208,
+	  .entry = 0x7778, .base = 0x1C, .status_flag = 0x1C + 0x29E6,
+	  .column = 0x1C + 0x300, .line_buffer = 0x1C + 0x5F2A,
+	  .column_bytes = 2, .inverted = 0x342,
+	  .patches = guild_mac_patches, .patch_count = LDR_COUNT(guild_mac_patches),
+	  .pictures = guild_mac_pictures, .picture_count = 1,
+	  .packed = M68K_PACK_NONE },
+	{ LDR_GUILD, .machine = LDR_AMIGA,
+	  .program = GUILD_DIR "guild3", .program_size = 168064,
+	  .entry = 0x8228, .base = 0x1C, .status_flag = 0x1C + 0x2F00,
+	  .column = 0x1C + 0x38E, .line_buffer = 0x1C + 0x6446,
+	  .column_bytes = 2,
+	  .patches = guild_patches, .patch_count = LDR_COUNT(guild_patches),
+	  .pictures = guild_pictures, .picture_count = LDR_COUNT(guild_pictures),
+	  .packed = M68K_PACK_NONE, .amiga_title = &guild_title },
+	{ LDR_GUILD, .machine = LDR_AMIGA,
+	  .program = GUILD_DIR "guild3", .program_size = 168064,
+	  .entry = 0x821C, .base = 0x1C, .status_flag = 0x1C + 0x2EFE,
+	  .column = 0x1C + 0x38E, .line_buffer = 0x1C + 0x6442,
+	  .column_bytes = 2,
+	  .patches = guild_old_patches, .patch_count = LDR_COUNT(guild_old_patches),
+	  .pictures = guild_pictures, .picture_count = LDR_COUNT(guild_pictures),
+	  .packed = M68K_PACK_NONE, .amiga_title = &guild_title },
 };
 
 const size_t m68k_game_count = LDR_COUNT(m68k_games);

@@ -83,20 +83,20 @@ static const struct dos_game dos_games[] = {
 	  3, 0x2100, 0x43A0, NO_PATCH, NO_PATCH },
 	{ LDR_FISH, "FILE",
 	  '1', { 0x7E, 0x02, 0x01, 0x80, 0x03, 0x04, 0x05, 0x06 },
-	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
+	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { LDR_NOP }, 0 }, NO_PATCH },
 	{ LDR_GUILD, "GUILD",
 	  '1', { 0x7E, 0x02, 0x01, 0x05, 0x03, 0x04, 0x80, 0x06 },
-	  1, 0x5000, 0x6D5C, { 0x6D02, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
+	  1, 0x5000, 0x6D5C, { 0x6D02, 2, { 0xA4, 0x06 }, { LDR_NOP }, 0 }, NO_PATCH },
 	/* Jinxter 1.05 and 1.10. The fix is for a crash when something is
 	   thrown at a certain window. No copy of 1.10 was at hand to check
 	   its patches. */
 	{ LDR_JINXTER, "JINX",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x07 },
-	  2, 0x2C00, 0x4A08, { 0x4484, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 },
+	  2, 0x2C00, 0x4A08, { 0x4484, 2, { 0xA4, 0x06 }, { LDR_NOP }, 0 },
 	  { 0xD29E, 1, { 0x50, 0 }, { 0x58, 0 }, 0 } },
 	{ LDR_JINXTER, "JINX",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x09 },
-	  2, 0x2C00, 0x4A56, { 0x44CC, 2, { 0, 0 }, { 0x4E, 0x71 }, 1 },
+	  2, 0x2C00, 0x4A56, { 0x44CC, 2, { 0, 0 }, { LDR_NOP }, 1 },
 	  { 0xD28A, 1, { 0, 0 }, { 0x58, 0 }, 1 } },
 	/* No copy of Myth was at hand either. */
 	{ LDR_MYTH, "FILE",
@@ -106,10 +106,10 @@ static const struct dos_game dos_games[] = {
 	   starts like Jinxter's. */
 	{ LDR_FISH, "FILE",
 	  '0', { 0x7A, 0x02, 0x01, 0x05, 0x03, 0x04, 0x06, 0x07 },
-	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
+	  3, 0x2300, 0x3FA0, { 0x3A8E, 2, { 0xA4, 0x06 }, { LDR_NOP }, 0 }, NO_PATCH },
 	{ LDR_PAWN, "PAWN",
 	  '1', { 0x7E, 0x02, 0x01, 0x04, 0x03, 0x80, 0x05, 0x07 },
-	  0, 0x3600, 0x4420, { 0x40F6, 2, { 0xA4, 0x06 }, { 0x4E, 0x71 }, 0 }, NO_PATCH },
+	  0, 0x3600, 0x4420, { 0x40F6, 2, { 0xA4, 0x06 }, { LDR_NOP }, 0 }, NO_PATCH },
 };
 
 /* Files */
@@ -280,28 +280,35 @@ static int read_member(const char *dir, const char *prefix, char digit,
 	return ok;
 }
 
+/* As read_member, for a packed member. */
+static int unpack_member(const char *dir, const char *prefix, char digit,
+	struct ldr_buf *b, char *err, size_t err_size)
+{
+	struct ldr_buf packed = LDR_BUF_INIT;
+	int ok;
+
+	if (!read_member(dir, prefix, digit, &packed, err, err_size))
+		return 0;
+	ok = ldr_unpack(packed.p, packed.len, b);
+	ldr_buf_free(&packed);
+	if (!ok)
+		ldr_set_error(err, err_size, "The game file %s%c is damaged", prefix, digit);
+	return ok;
+}
+
 /* The .mag layout: header, code, string section 1 (file 3), string
    section 2 (file 2), dictionary. Strings past 64K of the first section
    count as part of the second. */
 static int build_mag(const char *dir, const char *prefix, const struct dos_game *g,
 	struct ldr_buf *mag, char *err, size_t err_size)
 {
-	struct ldr_buf packed = LDR_BUF_INIT;
 	type32 code_size, string1_size, string2_size, dict_size = 0, start;
 	struct ms_mag_header h = {0};
-	int ok;
 
 	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 
-	if (!read_member(dir, prefix, '1', &packed, err, err_size))
+	if (!unpack_member(dir, prefix, '1', mag, err, err_size))
 		return 0;
-	ok = ldr_unpack(packed.p, packed.len, mag);
-	ldr_buf_free(&packed);
-	if (!ok)
-	{
-		ldr_set_error(err, err_size, "The game file %s1 is damaged", prefix);
-		return 0;
-	}
 	code_size = mag->len - MS_MAG_HEADER_SIZE;
 
 	start = mag->len;
@@ -316,20 +323,13 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 	if (g->version > 1)
 	{
 		start = mag->len;
-		if (!read_member(dir, prefix, '0', &packed, err, err_size))
+		if (!unpack_member(dir, prefix, '0', mag, err, err_size))
 			return 0;
-		ok = ldr_unpack(packed.p, packed.len, mag);
-		ldr_buf_free(&packed);
-		if (!ok)
-		{
-			ldr_set_error(err, err_size, "The game file %s0 is damaged", prefix);
-			return 0;
-		}
 		dict_size = mag->len - start;
 	}
 	if (mag->failed)
 	{
-		ldr_set_error(err, err_size, "Out of memory");
+		ldr_error_memory(err, err_size);
 		return 0;
 	}
 

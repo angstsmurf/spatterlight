@@ -21,9 +21,6 @@ struct text_state
 };
 static struct text_state text_state;
 
-static const char undo_ok[] = "\n[Previous turn undone.]";
-static const char undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
-
 /* Forget everything about the text written so far, as for a new game. */
 void char_out_reset(void)
 {
@@ -165,8 +162,11 @@ static type8 decode_char(type32 *offset, type8 *mask)
 
 	while (c < 0x80)
 	{
-		type8 b = emu_game.strings[*offset];
+		type8 b;
 
+		if (*offset >= emu_game.strings_length)
+			ms_fatal("text from outside the strings");
+		b = emu_game.strings[*offset];
 		c = emu_game.decode_table[(b & *mask) ? 0x80 + c : c];
 		*mask <<= 1;
 		if (!*mask)
@@ -192,7 +192,11 @@ void write_string(int channel, int no_plural)
 			offset = 0;
 		else
 		{
-			offset = read_w(&emu_game.decode_table[0x100 + 2 * ptr]);
+			const type8 *entry = emu_game.decode_table + 0x100 + 2 * (type32)ptr;
+
+			if (entry + 2 > emu_game.strings + emu_game.strings_length)
+				ms_fatal("no such string");
+			offset = read_w(entry);
 			if (read_w(&emu_game.decode_table[0x100]))
 			{
 				if (ptr >= read_w(&emu_game.decode_table[0x100]))
@@ -223,23 +227,6 @@ void write_string(int channel, int no_plural)
 		text_state.offset = offset;
 		text_state.mask = mask;
 	}
-}
-
-/* Say whether an undo was done. */
-void undo_report(type8 done)
-{
-	output_text(done ? undo_ok : undo_fail);
-}
-
-void output_number(type16 number)
-{
-	type16 tens = number / 10;
-
-	text_state.space = text_state.joined = 0;
-	if (tens > 0)
-		ms_putchar('0'+tens);
-	number -= (tens*10);
-	ms_putchar('0'+number);
 }
 
 type16 output_text(const char *text)

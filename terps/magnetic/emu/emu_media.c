@@ -43,6 +43,25 @@ static struct media_gfx
 	struct ms_stream stream;
 } gfx;
 
+/* A MaPi file: 8 bytes, the offsets of its pictures, then the pictures.
+   An offset counts from the start of the file. */
+#define MAPI_HEADER_SIZE 8
+#define MAPI_PICTURES 32
+#define MAPI_TREE 0x42 /* where a picture's Huffman tree starts */
+
+/* An entry of the index of a MaP2 file: the picture's name (8 bytes, of
+   which 6 count), offset and length. One of a MaSd file: the tune's name
+   (8 bytes), tempo (a word), offset and length. */
+#define MAP2_ENTRY_SIZE 16
+#define MASD_ENTRY_SIZE 18
+#define ENTRY_NAME_SIZE 8
+
+/* Where the picture starts in the data of a MaP2 file's entry (the palette
+   is before it), and the size of the header that it and each frame of its
+   animation start with: see picture_at(). */
+#define MAP2_PICTURE 38
+#define MAP2_PICTURE_HEADER 10
+
 /* Version 1: the file after its header, its length, and the palettes of
    the lines of the picture last extracted, if it has them: see
    ms_line_palettes(). */
@@ -55,13 +74,14 @@ static struct media_gfx1
 	type16 line_palettes_top;
 } gfx1;
 
-/* Version 2: the header (16 bytes for each picture), the picture last
-   extracted and its name. */
+/* Version 2: the header (an entry for each picture), the picture last
+   extracted, the length of its data, and its name. */
 static struct media_gfx2
 {
 	type8 *hdr;
 	type16 hsize;
 	type8 *buf;
+	type32 buf_size;
 	const char *name;
 } gfx2;
 
@@ -90,25 +110,36 @@ struct lookup
 static struct media_anim
 {
 	struct picture frame_table[MAX_ANIMS];
+	type16 frame_count;
 	type16 pos_table_size;
 	type16 pos_table_count[MAX_POSITIONS];
 	struct ms_position pos_table[MAX_POSITIONS][MAX_ANIMS];
 	type8 *command_table;
+	type32 command_size;
 	type16s command_index;
 	struct lookup table[MAX_POSITIONS];
 	type16s pos_table_index;
 	type16s pos_table_max;
 	struct ms_position pos_array[MAX_FRAMES];
-	type8 repeat;
-	type16 v4_id, next_table;
+	type16 next_table;
 } anim;
 
-/* No animation; ms_extract2() sets one up. */
+/* No table of positions is playing. */
+static void anim_stop_tables(void)
+{
+	int i;
+
+	for (i = 0; i < MAX_POSITIONS; i++)
+		anim.table[i].flag = anim.table[i].count = -1;
+	anim.pos_table_index = -1;
+	anim.pos_table_max = -1;
+}
+
+/* No animation; media_extract_name() sets one up. */
 static void anim_reset(void)
 {
 	memset(&anim, 0, sizeof(anim));
-	anim.pos_table_index = -1;
-	anim.pos_table_max = -1;
+	anim_stop_tables();
 	anim.next_table = 1;
 }
 
@@ -126,20 +157,27 @@ static struct media_snd
    is closed too. */
 static type8 init_gfx1(const type8 *header)
 {
-	type32 size = read_l(header + 4) - 8;
+	type32 size = read_l(header + 4);
 
 	gfx1.data = 0;
+	if (size < MAPI_HEADER_SIZE + 4 * MAPI_PICTURES)
+	{
+		LOG_GFX(("The graphics file is damaged\n"));
+		stream_close(&gfx.stream);
+		return MS_INIT_TEXT;
+	}
+	size -= MAPI_HEADER_SIZE;
 	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)) || !(gfx1.data = malloc(size)) ||
-		ms_stream_read(&gfx.stream, gfx1.data, size) != size)
+		stream_read(&gfx.stream, gfx1.data, size) != size)
 	{
 		free(gfx1.data);
 		free(gfx.buf);
 		gfx1.data = gfx.buf = 0;
-		ms_stream_close(&gfx.stream);
+		stream_close(&gfx.stream);
 		return MS_INIT_TEXT;
 	}
-	ms_stream_close(&gfx.stream);
-	gfx1.size = size + 8;
+	stream_close(&gfx.stream);
+	gfx1.size = size + MAPI_HEADER_SIZE;
 	gfx.ver = 1;
 	return MS_INIT_GRAPHICS;
 }
@@ -154,13 +192,13 @@ static type8 init_indexed(struct ms_stream *stream, const type8 *header,
 	*hsize = read_w(header + 4);
 	*hdr = 0;
 	if (!(*buf = malloc(buf_size)) || !(*hdr = malloc(*hsize)) ||
-		ms_stream_seek(stream, 6) != 0 ||
-		ms_stream_read(stream, *hdr, *hsize) != *hsize)
+		stream_seek(stream, 6) != 0 ||
+		stream_read(stream, *hdr, *hsize) != *hsize)
 	{
 		free(*buf);
 		free(*hdr);
 		*buf = *hdr = 0;
-		ms_stream_close(stream);
+		stream_close(stream);
 		return MS_INIT_TEXT;
 	}
 	return MS_INIT_GRAPHICS;
@@ -172,12 +210,12 @@ void media_open_snd(struct ms_stream *file)
 {
 	type8 header2[8];
 
-	if (!ms_stream_is_open(file))
+	if (!stream_is_open(file))
 		return;
 	snd.stream = *file;
 	memset(file, 0, sizeof(*file));
-	if (ms_stream_read(&snd.stream, header2, 8) != 8)
-		ms_stream_close(&snd.stream);
+	if (stream_read(&snd.stream, header2, 8) != 8)
+		stream_close(&snd.stream);
 	else if (read_l(header2) == MS_FOURCC('M', 'a', 'S', 'd'))
 	{
 		init_indexed(&snd.stream, header2, &snd.buf, MAX_MUSIC_SIZE, &snd.hdr, &snd.hsize);
@@ -192,13 +230,13 @@ type8 media_open_gfx(struct ms_stream *file)
 {
 	type8 header2[8];
 
-	if (!ms_stream_is_open(file))
+	if (!stream_is_open(file))
 		return MS_INIT_TEXT;
 	gfx.stream = *file;
 	memset(file, 0, sizeof(*file));
-	if (ms_stream_read(&gfx.stream, header2, 8) != 8)
+	if (stream_read(&gfx.stream, header2, 8) != 8)
 	{
-		ms_stream_close(&gfx.stream);
+		stream_close(&gfx.stream);
 		return MS_INIT_TEXT;
 	}
 
@@ -211,7 +249,7 @@ type8 media_open_gfx(struct ms_stream *file)
 		gfx.ver = 2;
 		return MS_INIT_GRAPHICS;
 	}
-	ms_stream_close(&gfx.stream);
+	stream_close(&gfx.stream);
 	return MS_INIT_TEXT;
 }
 
@@ -224,8 +262,8 @@ type8 media_picture_version(void)
 
 /*
  * A MaPi file has up to 32 numbered pictures. Unused slots at the end
- * hold 0 or junk, and ms_extract1 doesn't check them, so the count stops
- * at the first offset that isn't larger than the one before.
+ * hold 0 or junk, so the count stops at the first offset that isn't larger
+ * than the one before.
  */
 type16 media_picture_count(void)
 {
@@ -233,14 +271,14 @@ type16 media_picture_count(void)
 	type32 prev = 0;
 
 	if (gfx.ver == 2)
-		return (type16)((gfx2.hsize + 15) / 16);
+		return (type16)(gfx2.hsize / MAP2_ENTRY_SIZE);
 	if (gfx.ver != 1)
 		return 0;
-	for (pic = 0; pic < 32; pic++)
+	for (pic = 0; pic < MAPI_PICTURES; pic++)
 	{
 		type32 off = read_l(gfx1.data + 4 * pic);
 
-		if (off <= prev || (pic < 31 && read_l(gfx1.data + 4 * pic + 4) <= off))
+		if (off <= prev || (pic + 1 < MAPI_PICTURES && read_l(gfx1.data + 4 * pic + 4) <= off))
 			break;
 		prev = off;
 	}
@@ -249,8 +287,8 @@ type16 media_picture_count(void)
 
 void media_picture_name(type16 pic, char name[9])
 {
-	memcpy(name, gfx2.hdr + 16 * pic, 8);
-	name[8] = 0;
+	memcpy(name, gfx2.hdr + MAP2_ENTRY_SIZE * pic, ENTRY_NAME_SIZE);
+	name[ENTRY_NAME_SIZE] = 0;
 }
 
 type8 media_have_pictures(void)
@@ -267,7 +305,7 @@ void media_free(void)
 	static const struct media_snd snd_none;
 
 	free(gfx.buf);
-	ms_stream_close(&gfx.stream);
+	stream_close(&gfx.stream);
 	gfx = gfx_none;
 	free(gfx1.data);
 	free(gfx1.line_palettes);
@@ -278,7 +316,7 @@ void media_free(void)
 	anim_reset();
 	free(snd.hdr);
 	free(snd.buf);
-	ms_stream_close(&snd.stream);
+	stream_close(&snd.stream);
 	snd = snd_none;
 }
 
@@ -297,13 +335,21 @@ static type8 is_blank(type16 line, type16 width)
    child (tree[2*node]), a 0-bit follows the right child (tree[2*node+1]).
    Leaf nodes have bit 7 set (>= 0x80). Leaf values >= 0x10 encode a run
    length (repeat current color), values < 0x10 set a new color index with
-   an implicit count of 1. */
-static void huffman_pixels(const type8 *tree, type8 tree_root,
-	const type8 *bitstream, type32 pixel_count)
+   an implicit count of 1. The root is the last node of the tree, and the
+   bitstream follows it. Returns 0 if the tree or the bitstream, which can't
+   go beyond end, is damaged. */
+static type8 huffman_pixels(const type8 *tree, type8 tree_root,
+	const type8 *end, type32 pixel_count)
 {
 	type8 bit_position = 7, color_index = 0, tree_node, leaf_value;
 	type16 remaining_runs = 0;
-	type32 pixel_index, byte_offset = 0;
+	type32 pixel_index, byte_offset = 0, length;
+	const type8 *bitstream;
+
+	if (end - tree < 2 * (tree_root + 1))
+		return 0;
+	bitstream = tree + 2 * (tree_root + 1);
+	length = (type32)(end - bitstream);
 
 	for (pixel_index = 0; pixel_index < pixel_count; pixel_index++, remaining_runs--)
 	{
@@ -312,6 +358,8 @@ static void huffman_pixels(const type8 *tree, type8 tree_root,
 			tree_node = tree_root;
 			while (tree_node < 0x80)
 			{
+				if (tree_node > tree_root || byte_offset >= length)
+					return 0;
 				if (bitstream[byte_offset] & (1 << bit_position))
 					tree_node = tree[2 * tree_node];
 				else
@@ -331,6 +379,7 @@ static void huffman_pixels(const type8 *tree, type8 tree_root,
 		}
 		gfx.buf[pixel_index] = color_index;
 	}
+	return 1;
 }
 
 /* Keeps the palettes for the lines, if the picture of datasize bytes at
@@ -366,7 +415,8 @@ static void read_line_palettes(const type8 *pic_buffer, type32 datasize,
      pal - receives the 16-entry RGB palette (each entry is a type16)
 
    Returns a pointer into gfx.buf containing the decompressed pixel data,
-   offset past any leading blank scanlines. Returns 0 on failure.
+   offset past any leading blank scanlines. Returns 0 if there is no such
+   picture or it is damaged.
 
    The picture's binary layout (at the offset found in gfx1.data):
      +0x02: left edge       +0x04: right edge (width = right - left)
@@ -379,22 +429,30 @@ static void read_line_palettes(const type8 *pic_buffer, type32 datasize,
    A picture may end with a palette for each of its lines, as height times
    16 words, followed by the four bytes "LPal". It is then drawn with those
    in place of the one at 0x1C; see ms_line_palettes(). */
-static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
+static type8 *extract_mapi(type8 pic, type16 * w, type16 * h, type16 * pal)
 {
-	type8 *tree, *pic_buffer;
+	type8 *pic_buffer;
 	type16 tree_root;
 	type32 pixel_index, datasize, pixel_count, pic_offset;
 	type32 pic_end, i;
 
 	/* Look up this picture's offset in the graphics data index table, and
 	   where it ends: at the next one's, or at the end of the file */
+	if (pic >= MAPI_PICTURES)
+		return 0;
 	pic_offset = read_l(gfx1.data + 4 * pic);
-	pic_end = pic + 1 < 32 ? read_l(gfx1.data + 4 * (pic + 1)) : 0;
+	if (pic_offset < MAPI_HEADER_SIZE || pic_offset > gfx1.size ||
+		gfx1.size - pic_offset < MAPI_TREE)
+	{
+		LOG_GFX(("Picture %d is outside the graphics file\n", pic));
+		return 0;
+	}
+	pic_end = pic + 1 < MAPI_PICTURES ? read_l(gfx1.data + 4 * (pic + 1)) : 0;
 	if (pic_end <= pic_offset || pic_end > gfx1.size)
 		pic_end = gfx1.size;
 	/* The whole graphics file is in memory: point into it.
-	   The -8 accounts for the 8-byte "MaPi" file header. */
-	pic_buffer = gfx1.data + pic_offset - 8;
+	   its data starts after the file's header. */
+	pic_buffer = gfx1.data + pic_offset - MAPI_HEADER_SIZE;
 	datasize = pic_end - pic_offset;
 
 	/* Read the 16-entry palette from the picture header */
@@ -406,15 +464,15 @@ static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	/* Locate the Huffman decode table and the compressed bitstream that
 	   follows it. Each interior node has two children (2 bytes each). */
 	tree_root = read_w(pic_buffer + 0x3c);
-	tree = pic_buffer + 0x42;
-	pixel_count = h[0] * w[0];
+	pixel_count = (type32)h[0] * w[0];
 
-	if (pixel_count > MAX_PICTURE_SIZE)
+	if (pixel_count > MAX_PICTURE_SIZE || tree_root > 0xff ||
+		!huffman_pixels(pic_buffer + MAPI_TREE, (type8)tree_root,
+			gfx1.data + gfx1.size - MAPI_HEADER_SIZE, pixel_count))
 	{
+		LOG_GFX(("Picture %d is damaged\n", pic));
 		return 0;
 	}
-
-	huffman_pixels(tree, (type8)tree_root, tree + tree_root * 2 + 2, pixel_count);
 
 	/* Delta decode: XOR each pixel with the one directly above it.
 	   The first scanline is stored literally. */
@@ -432,32 +490,25 @@ static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	return gfx.buf + i * w[0];
 }
 
-static type16s find_name_in_header(const char *name)
+/* The entry for a name, of which length bytes count, in the index of a
+   MaP2 or MaSd file; 0 if it has none. */
+static const type8 *index_find(const type8 *hdr, type16 hsize, type16 entry_size,
+	const char *name, size_t length)
 {
-	type16s header_pos = 0;
-	char pic_name[8];
-	type8 i;
+	type32 pos;
 
-	for (i = 0; i < 8; i++)
-		pic_name[i] = 0;
-	strncpy(pic_name,name,6);
-
-	while (header_pos < gfx2.hsize)
+	for (pos = 0; pos + entry_size <= hsize; pos += entry_size)
 	{
-		const char *hname = (const char *)(gfx2.hdr + header_pos);
-		if (strncmp(hname,pic_name,6) == 0)
-			return header_pos;
-		header_pos += 16;
+		if (strncmp((const char *)hdr + pos, name, length) == 0)
+			return hdr + pos;
 	}
-	return -1;
+	return 0;
 }
 
+/* Decodes a picture into gfx.buf, which picture_at() has seen it fits. */
 static void extract_frame(struct picture * pic)
 {
 	type32 i, x, y, bit_x, mask, ywb, yw, value, values[4];
-
-	if (pic->width * pic->height > MAX_PICTURE_SIZE)
-		ms_fatal("picture too large");
 
 	for (y = 0; y < pic->height; y++)
 	{
@@ -485,20 +536,36 @@ static void extract_frame(struct picture * pic)
 	}
 }
 
+/* Whether length bytes from p on are in the picture data last read. */
+static int in_picture2(const type8 *p, type32 length)
+{
+	return length <= (type32)(gfx2.buf + gfx2.buf_size - p);
+}
+
 /*
  * A picture of a MaP2 file, and each frame of its animation, starts with
  * the length of its data (4 bytes), its width and height, 2 bytes we
- * don't use, then the data.
+ * don't use, then the data. Returns 0 if it is damaged: empty, larger than
+ * gfx.buf, or with less data than it needs or more than there is.
  */
-static void picture_at(struct picture *pic, type8 *p)
+static type8 picture_at(struct picture *pic, type8 *p)
 {
-	pic->data = p + 10;
+	if (!in_picture2(p, MAP2_PICTURE_HEADER))
+		return 0;
+	pic->data = p + MAP2_PICTURE_HEADER;
 	pic->data_size = read_l2(p);
 	pic->width = read_w2(p + 4);
 	pic->height = read_w2(p + 6);
+	pic->mask = (type8*)0;
+	if (!pic->width || !pic->height ||
+		(type32)pic->width * pic->height > MAX_PICTURE_SIZE ||
+		!in_picture2(pic->data, pic->data_size))
+		return 0;
 	pic->wbytes = (type16)(pic->data_size / pic->height);
 	pic->plane_step = (type16)(pic->wbytes / 4);
-	pic->mask = (type8*)0;
+	/* The last byte read is of the last row's fourth plane. */
+	return (type8)((pic->height - 1) * (type32)pic->wbytes +
+		3 * (type32)pic->plane_step + (pic->width - 1) / 8 < pic->data_size);
 }
 
 /* Reads length bytes at offset in the graphics file into gfx2.buf. */
@@ -510,68 +577,74 @@ static type8 read_picture2(type32 offset, type32 length)
 	if (!gfx2.buf)
 		return 0;
 
-	if (ms_stream_seek(&gfx.stream, offset) != 0 ||
-		ms_stream_read(&gfx.stream, gfx2.buf, length) != length)
+	if (stream_seek(&gfx.stream, offset) != 0 ||
+		stream_read(&gfx.stream, gfx2.buf, length) != length)
 	{
 		free(gfx2.buf);
 		gfx2.buf = 0;
 		return 0;
 	}
+	gfx2.buf_size = length;
 	return 1;
 }
 
-/*
- * Reads the animation that follows a picture: its frames, the tables of
- * where they go, and the commands that play them (see ms_animate()).
- * Stops with ms_fatal() if a table is longer than ours.
- */
-static void read_animation(type8 *data)
+/* Reads the frames of an animation, and moves *at past them. A frame is a
+   picture and a word; if its width and height come again there, its mask
+   follows: the length of the mask, the mask, and a word. */
+static type8 read_frames(type8 **at)
 {
-	type8 *current;
-	type16 frame_count;
-	type16 value1, value2;
-	type32 i, j;
+	type8 *current = *at;
+	type16 i;
 
-	current = data + 6;
-	frame_count = read_w2(data + 2);
-	if (frame_count > MAX_ANIMS)
-		ms_fatal("animation frame array too short");
-
-	/* Loop through each animation frame */
-	for (i = 0; i < frame_count; i++)
+	for (i = 0; i < anim.frame_count; i++)
 	{
-		picture_at(&anim.frame_table[i], current);
+		struct picture *frame = &anim.frame_table[i];
 
-		current += anim.frame_table[i].data_size + 12;
-		value1 = read_w2(current - 2);
-		value2 = read_w2(current);
+		if (!picture_at(frame, current) || !in_picture2(frame->data, frame->data_size + 4))
+			return 0;
+		current = frame->data + frame->data_size + 2;
 
-		/* Get the mask */
-		if ((value1 == anim.frame_table[i].width) && (value2 == anim.frame_table[i].height))
+		if (read_w2(current - 2) == frame->width && read_w2(current) == frame->height)
 		{
-			type16 skip;
+			type16 length;
 
-			anim.frame_table[i].mask = (type8*)(current + 4);
-			skip = read_w2(current + 2);
-			current += skip + 6;
+			if (!in_picture2(current, 4))
+				return 0;
+			length = read_w2(current + 2);
+			/* Its lines are of whole words. */
+			if (!in_picture2(current + 4, (type32)length + 2) ||
+				length < (type32)frame->height * ((frame->width + 15) / 16 * 2))
+				return 0;
+			frame->mask = current + 4;
+			current += length + 6;
 		}
 	}
+	*at = current;
+	return 1;
+}
 
-	/* Get the positioning tables */
+/* Reads the tables of where the frames of an animation go, and moves *at
+   past them. How many there are is in the word before. */
+static type8 read_positions(type8 **at)
+{
+	type8 *current = *at;
+	type16 i, j, count;
+
 	anim.pos_table_size = read_w2(current - 2);
 	if (anim.pos_table_size > MAX_POSITIONS)
-		ms_fatal("animation position array too short");
+		return 0;
 
 	LOG_GFX_EXT(("POSITION TABLE DUMP\n"));
 	for (i = 0; i < anim.pos_table_size; i++)
 	{
-		anim.pos_table_count[i] = read_w2(current + 2);
+		if (!in_picture2(current, 4))
+			return 0;
+		count = anim.pos_table_count[i] = read_w2(current + 2);
 		current += 4;
+		if (count > MAX_ANIMS || !in_picture2(current, 8 * (type32)count))
+			return 0;
 
-		if (anim.pos_table_count[i] > MAX_ANIMS)
-			ms_fatal("animation position array too short");
-
-		for (j = 0; j < anim.pos_table_count[i]; j++)
+		for (j = 0; j < count; j++)
 		{
 			anim.pos_table[i][j].x = read_w2(current);
 			anim.pos_table[i][j].y = read_w2(current + 2);
@@ -581,26 +654,45 @@ static void read_animation(type8 *data)
 				i,j,anim.pos_table[i][j].x,anim.pos_table[i][j].y,anim.pos_table[i][j].number));
 		}
 	}
-
-	/* Get the command sequence table */
-	anim.command_table = current + 2;
-
-	for (i = 0; i < MAX_POSITIONS; i++)
-	{
-		anim.table[i].flag = -1;
-		anim.table[i].count = -1;
-	}
-	anim.command_index = 0;
-	anim.repeat = 0;
-	anim.pos_table_index = -1;
-	anim.pos_table_max = -1;
+	*at = current;
+	return 1;
 }
 
-type8 *ms_extract2(const char *name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
+/*
+ * Reads the animation that follows a picture: its frames, the tables of
+ * where they go, and the commands that play them (see ms_animate()).
+ * Returns 0, with no animation, if it is damaged or has more than our
+ * tables hold.
+ */
+static type8 read_animation(type8 *data)
+{
+	type8 *current = data + 6;
+
+	anim.frame_count = 0;
+	if (in_picture2(data, 6) && read_w2(data + 2) <= MAX_ANIMS)
+	{
+		anim.frame_count = read_w2(data + 2);
+		if (read_frames(&current) && read_positions(&current) && in_picture2(current, 2))
+		{
+			anim.command_table = current + 2;
+			anim.command_size = (type32)(gfx2.buf + gfx2.buf_size - anim.command_table);
+			anim.command_index = 0;
+			anim.next_table = 1;
+			anim_stop_tables();
+			return 1;
+		}
+	}
+	LOG_GFX(("The animation of %s is damaged\n", gfx2.name));
+	anim.frame_count = 0;
+	anim.pos_table_size = 0;
+	return 0;
+}
+
+type8 *media_extract_name(const char *name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
 {
 	struct picture main_pic;
-	type32 offset = 0, length = 0, i;
-	type16s header_pos;
+	type32 offset, length, i;
+	const type8 *entry;
 	type8* anim_data;
 
 	if (is_anim != 0)
@@ -609,32 +701,35 @@ type8 *ms_extract2(const char *name, type16 * w, type16 * h, type16 * pal, type8
 
 	anim.pos_table_size = 0;
 
-	header_pos = find_name_in_header(name);
-	if (header_pos < 0)
+	entry = index_find(gfx2.hdr, gfx2.hsize, MAP2_ENTRY_SIZE, name, 6);
+	if (!entry)
 		return 0;
 
-	offset = read_l(gfx2.hdr + header_pos + 8);
-	length = read_l(gfx2.hdr + header_pos + 12);
+	offset = read_l(entry + 8);
+	length = read_l(entry + 12);
 
-	if (offset == 0 || !read_picture2(offset, length))
+	if (offset == 0 || length < MAP2_PICTURE || !read_picture2(offset, length) ||
+		!picture_at(&main_pic, gfx2.buf + MAP2_PICTURE))
+	{
+		LOG_GFX(("Picture %s is damaged\n", name));
 		return 0;
+	}
 
 	for (i = 0; i < 16; i++)
 		pal[i] = read_w2(gfx2.buf + 4 + (2 * i));
 
-	picture_at(&main_pic, gfx2.buf + 38);
 	extract_frame(&main_pic);
 
 	*w = main_pic.width;
 	*h = main_pic.height;
 
 	/* Check for an animation */
-	anim_data = gfx2.buf + 48 + main_pic.data_size;
-	if ((anim_data[0] != 0xD0) || (anim_data[1] != 0x5E))
+	anim_data = main_pic.data + main_pic.data_size;
+	if (in_picture2(anim_data, 2) && ((anim_data[0] != 0xD0) || (anim_data[1] != 0x5E)) &&
+		read_animation(anim_data))
 	{
 		if (is_anim != 0)
 			*is_anim = 1;
-		read_animation(anim_data);
 	}
 	return gfx.buf;
 }
@@ -653,17 +748,17 @@ type16 ms_picture_standard_width(void)
 
 	if (gfx.ver != 2 || !gfx2.hdr)
 		return 0;
-	for (pos = 0; pos + 16 <= gfx2.hsize; pos += 16)
+	for (pos = 0; pos + MAP2_ENTRY_SIZE <= gfx2.hsize; pos += MAP2_ENTRY_SIZE)
 	{
 		type32 offset = read_l(gfx2.hdr + pos + 8);
 		type32 length = read_l(gfx2.hdr + pos + 12);
 		type8 size[4];
 		type16 width;
 
-		if (offset == 0 || length < 48)
+		if (offset == 0 || length < MAP2_PICTURE + MAP2_PICTURE_HEADER)
 			continue;
-		if (ms_stream_seek(&gfx.stream, offset + 42) != 0 ||
-			ms_stream_read(&gfx.stream, size, 4) != 4)
+		if (stream_seek(&gfx.stream, offset + MAP2_PICTURE + 4) != 0 ||
+			stream_read(&gfx.stream, size, 4) != 4)
 			continue;
 		width = read_w2(size);
 		if (width == 0 || width > 1024 || read_w2(size + 2) == 0)
@@ -706,22 +801,24 @@ type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_a
 		switch (gfx.ver)
 		{
 		case 1:
-			return ms_extract1((type8)pic,w,h,pal);
+			return extract_mapi((type8)pic,w,h,pal);
 		case 2:
-			return ms_extract2((const char *)(emu_game.code + pic),w,h,pal,is_anim);
+			return media_extract_name((const char *)(emu_game.code + pic),w,h,pal,is_anim);
 		}
 	}
 	return 0;
 }
 
 /* Adds to anim.pos_array the next position of each table that is
-   playing; ms_fatal() if there are more than it holds. */
+   playing. A table started beyond its end has none. */
 static void anim_add_positions(type16 *count)
 {
 	type16 i;
 
 	for (i = 0; i < anim.pos_table_size; i++)
 	{
+		if (anim.table[i].flag >= anim.pos_table_count[i])
+			anim.table[i].flag = -1;
 		if (anim.table[i].flag > -1)
 		{
 			if (*count >= MAX_FRAMES)
@@ -741,92 +838,87 @@ static void anim_add_positions(type16 *count)
 	}
 }
 
-/* Command 1: start a table of positions at a frame, for a count of them. */
-static void anim_load_table(void)
+/* Whether the command being run has count bytes of arguments. */
+static type8 anim_has_args(type32 count)
 {
-	type16 ttable;
-
-	LOG_GFX_EXT(("Load Frame Table: %d  Start at: %d  Count: %d\n",
-		anim.command_table[anim.command_index],anim.command_table[anim.command_index+1],
-		anim.command_table[anim.command_index+2]));
-	ttable = anim.command_table[anim.command_index];
-	anim.command_index++;
-
-	if (ttable-1 >= MAX_POSITIONS)
-		ms_fatal("animation table too short");
-
-	anim.table[ttable-1].flag = (type16s)(anim.command_table[anim.command_index]-1);
-	anim.command_index++;
-	anim.table[ttable-1].count = (type16s)(anim.command_table[anim.command_index]-1);
-	anim.command_index++;
-
-	/* Workaround for Wonderland "catter" animation */
-	if (anim.v4_id == 0)
-	{
-		if (strcmp(gfx2.name,"catter") == 0)
-		{
-			if (anim.command_index == 96)
-				anim.table[ttable-1].count = 9;
-			if (anim.command_index == 108)
-				anim.table[ttable-1].flag = -1;
-			if (anim.command_index == 156)
-				anim.table[ttable-1].flag = -1;
-		}
-	}
+	return (type8)((type32)anim.command_index + count <= anim.command_size);
 }
 
-/* Command 3: the end, or with a v4_id (which nothing sets) go round again. */
-static type8 anim_end(void)
+/* Command 1: start a table of positions at a frame, for a count of them.
+   Returns 0 if we have no such table. */
+static type8 anim_load_table(void)
 {
-	type16 j;
+	const type8 *args = anim.command_table + anim.command_index;
+	struct lookup *table;
 
-	LOG_GFX_EXT(("Stop/Repeat Param: %d\n", anim.command_table[anim.command_index]));
-	if (anim.v4_id == 0)
-	{
-		anim.command_index = -1;
+	if (!anim_has_args(3) || args[0] < 1 || args[0] > MAX_POSITIONS)
 		return 0;
-	}
-	else
+	LOG_GFX_EXT(("Load Frame Table: %d  Start at: %d  Count: %d\n",
+		args[0],args[1],args[2]));
+	table = &anim.table[args[0] - 1];
+	table->flag = (type16s)(args[1] - 1);
+	table->count = (type16s)(args[2] - 1);
+	anim.command_index += 3;
+
+	/* Workaround for Wonderland "catter" animation */
+	if (strcmp(gfx2.name,"catter") == 0)
 	{
-		anim.command_index = 0;
-		anim.repeat = 1;
-		anim.pos_table_index = -1;
-		anim.pos_table_max = -1;
-		for (j = 0; j < MAX_POSITIONS; j++)
-		{
-			anim.table[j].flag = -1;
-			anim.table[j].count = -1;
-		}
+		if (anim.command_index == 96)
+			table->count = 9;
+		if (anim.command_index == 108)
+			table->flag = -1;
+		if (anim.command_index == 156)
+			table->flag = -1;
 	}
 	return 1;
 }
 
-/* Command 5: start the next table, for a count of positions. */
-static void anim_start_next_table(void)
+/* Command 5: start the next table, for a count of positions. Returns 0 if
+   there is none. */
+static type8 anim_start_next_table(void)
 {
-	type16 ttable;
+	type8 count;
 
-	ttable = anim.next_table;
-	anim.command_index++;
+	if (!anim_has_args(3) || anim.next_table > MAX_POSITIONS)
+		return 0;
+	count = anim.command_table[anim.command_index + 1];
 
-	anim.table[ttable-1].flag = 0;
-	anim.table[ttable-1].count = anim.command_table[anim.command_index];
+	anim.table[anim.next_table-1].flag = 0;
+	anim.table[anim.next_table-1].count = count;
 
-	anim.pos_table_max = anim.command_table[anim.command_index];
+	anim.pos_table_max = count;
 	anim.pos_table_index = 0;
-	anim.command_index++;
-	anim.command_index++;
+	anim.command_index += 3;
 	anim.next_table++;
+	return 1;
+}
+
+/* The animation has ended. */
+static type8 anim_end(void)
+{
+	anim.command_index = -1;
+	return 0;
+}
+
+/* As anim_end(), for commands that make no sense or stop short. */
+static type8 anim_damaged(void)
+{
+	LOG_GFX(("The animation of %s is damaged\n", gfx2.name));
+	return anim_end();
 }
 
 /*
  * Runs the next command of the animation. Returns 0 if ms_animate() is to
  * return 0: the animation has ended, or the command was 4, which is not
- * read. An unknown command is fatal.
+ * read.
  */
 static type8 anim_command(void)
 {
-	type8 command = anim.command_table[anim.command_index];
+	type8 command;
+
+	if (anim.command_index < 0 || !anim_has_args(1))
+		return anim_damaged();
+	command = anim.command_table[anim.command_index];
 	anim.command_index++;
 
 	anim.pos_table_max = -1;
@@ -835,30 +927,26 @@ static type8 anim_command(void)
 	switch (command)
 	{
 	case 0x00:
-		anim.command_index = -1;
-		return 0;
+	case 0x03: /* with a byte that says whether to go round again */
+		return anim_end();
 	case 0x01:
-		anim_load_table();
-		return 1;
+		return anim_load_table() ? 1 : anim_damaged();
 	case 0x02:
+		if (!anim_has_args(1))
+			return anim_damaged();
 		LOG_GFX_EXT(("Animate: %d\n", anim.command_table[anim.command_index]));
 		anim.pos_table_max = anim.command_table[anim.command_index];
 		anim.pos_table_index = 0;
 		anim.command_index++;
 		return 1;
-	case 0x03:
-		return anim_end();
 	case 0x04:
-		LOG_GFX_EXT(("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
-			anim.command_table[anim.command_index],anim.command_table[anim.command_index+1]));
+		LOG_GFX_EXT(("Unknown Command: %d WARNING:not parsed\n", command));
 		anim.command_index += 3;
 		return 0;
 	case 0x05:
-		anim_start_next_table();
-		return 1;
-	default:
-		ms_fatal("unknown animation command");
+		return anim_start_next_table() ? 1 : anim_damaged();
 	}
+	return anim_damaged();
 }
 
 type8 ms_animate(struct ms_position ** positions, type16 * count)
@@ -895,7 +983,7 @@ type8 ms_animate(struct ms_position ** positions, type16 * count)
 
 type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8 ** mask)
 {
-	if (number >= 0)
+	if (number >= 0 && number < anim.frame_count)
 	{
 		extract_frame(anim.frame_table + number);
 		*width = anim.frame_table[number].width;
@@ -906,45 +994,27 @@ type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8
 	return 0;
 }
 
-type8 ms_anim_is_repeating(void)
-{
-	return anim.repeat;
-}
-
-static type16s find_name_in_sndheader(const char *name)
-{
-	type16s header_pos = 0;
-
-	while (header_pos < snd.hsize)
-	{
-		const char *hname = (const char *)(snd.hdr + header_pos);
-		if (strcmp(hname,name) == 0)
-			return header_pos;
-		header_pos += 18;
-	}
-	return -1;
-}
-
 static type8 *sound_extract(const char *name, type32 * length, type16 * tempo)
 {
-	type32 offset = 0;
-	type16s header_pos = find_name_in_sndheader(name);
+	type32 offset;
+	const type8 *entry = index_find(snd.hdr, snd.hsize, MASD_ENTRY_SIZE, name,
+		ENTRY_NAME_SIZE);
 
-	if (header_pos < 0)
+	if (!entry)
 		return 0;
 
-	*tempo = read_w(snd.hdr + header_pos + 8);
-	offset = read_l(snd.hdr + header_pos + 10);
-	*length = read_l(snd.hdr + header_pos + 14);
+	*tempo = read_w(entry + 8);
+	offset = read_l(entry + 10);
+	*length = read_l(entry + 14);
 
 	if (offset != 0)
 	{
 		if (!snd.buf)
 			return 0;
-		if (ms_stream_seek(&snd.stream, offset) != 0)
+		if (stream_seek(&snd.stream, offset) != 0)
 			return 0;
 		if (*length > MAX_MUSIC_SIZE ||
-			ms_stream_read(&snd.stream, snd.buf, *length) != *length)
+			stream_read(&snd.stream, snd.buf, *length) != *length)
 			return 0;
 		return snd.buf;
 	}

@@ -182,7 +182,7 @@ type16 ldr_palette_entry(type32 red, type32 green, type32 blue, type32 max)
 /* Appends a picture as a MaPi record: left edge at 2, right edge at 4,
    height at 6, the palette at 0x1C, the number of the tree's root at 0x3C,
    the tree at 0x42, then the bit stream. */
-void ldr_add_mapi_picture(struct ldr_buf *out, const struct ldr_picture *pic)
+static void add_mapi_picture(struct ldr_buf *out, const struct ldr_picture *pic)
 {
 	struct code_tree *tree = calloc(1, sizeof(*tree));
 	struct emit_ctx e;
@@ -226,7 +226,7 @@ void ldr_add_mapi_blank(struct ldr_buf *out)
 	memset(&pic, 0, sizeof(pic));
 	pic.width = pic.height = 1;
 	pic.pixels = &pixel;
-	ldr_add_mapi_picture(out, &pic);
+	add_mapi_picture(out, &pic);
 }
 
 int ldr_build_mapi(struct ldr_buf *out, ldr_slot_decoder decode, void *context)
@@ -241,7 +241,7 @@ int ldr_build_mapi(struct ldr_buf *out, ldr_slot_decoder decode, void *context)
 		ldr_mapi_slot(out, slot);
 		if (decode(context, slot, &pic))
 		{
-			ldr_add_mapi_picture(out, &pic);
+			add_mapi_picture(out, &pic);
 			free(pic.pixels);
 			pictures++;
 		}

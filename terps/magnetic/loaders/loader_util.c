@@ -14,9 +14,6 @@
 #include <sys/stat.h>
 
 #include "loader_internal.h"
-#include "amiga_disk.h"
-#include "st_disk.h"
-#include "mac_disk.h"
 
 /* Growable byte buffer */
 
@@ -89,62 +86,26 @@ void ldr_buf_free(struct ldr_buf *b)
 	memset(b, 0, sizeof(*b));
 }
 
-int ldr_append_file(struct ldr_buf *b, const char *path)
+static int append_open_file(struct ldr_buf *b, FILE *f)
 {
-	FILE *f = fopen(path, "rb");
 	type8 chunk[65536];
 	size_t n;
 
-	if (!f)
-		return 0;
 	while ((n = fread(chunk, 1, sizeof(chunk), f)) > 0)
 		ldr_buf_add(b, chunk, (type32)n);
-	fclose(f);
 	return !b->failed;
 }
 
-/* Disk images */
-
-void ldr_disk_unpack_msa(struct ldr_buf *image)
+int ldr_append_file(struct ldr_buf *b, const char *path)
 {
-	size_t length;
-	type8 *sectors = st_disk_unpack_msa(image->p, image->len, &length);
+	FILE *f = fopen(path, "rb");
+	int ok;
 
-	if (sectors)
-	{
-		ldr_buf_free(image);
-		ldr_buf_add(image, sectors, length);
-		free(sectors);
-	}
-}
-
-int ldr_disk_valid(int machine, const struct ldr_buf *image)
-{
-	if (machine == MAC)
-		return mac_disk_valid(image->p, image->len);
-	if (machine == ATARI_ST)
-		return st_disk_valid(image->p, image->len);
-	return amiga_disk_valid(image->p, image->len);
-}
-
-type8 *ldr_disk_read(int machine, const struct ldr_buf *image, const char *name,
-	type32 *length)
-{
-	if (machine == MAC)
-		return mac_disk_read(image->p, image->len, name, length);
-	if (machine == ATARI_ST)
-		return st_disk_read(image->p, image->len, name, length);
-	return amiga_disk_read(image->p, image->len, name, length);
-}
-
-int ldr_disk_list(int machine, const struct ldr_buf *image, const char *path,
-	ldr_disk_visitor visit, void *context)
-{
-	if (machine == MAC)
+	if (!f)
 		return 0;
-	if (machine == ATARI_ST)
-		return st_disk_list(image->p, image->len, path, visit, context);
-	return amiga_disk_list(image->p, image->len, path, visit, context);
+	ok = append_open_file(b, f);
+	fclose(f);
+	return ok;
 }
 
 void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
@@ -185,6 +146,11 @@ int ldr_report_identity(char *ifid, size_t ifid_size, char *game_path,
 		*title = game_title;
 	return strlen(game_ifid) < ifid_size &&
 		strlen(path ? path : game_path) < game_path_size;
+}
+
+int ldr_same_name(const char *a, const char *b)
+{
+	return ms_same_name(a, strlen(a), b, strlen(b));
 }
 
 const char *ldr_base_name(const char *path)
@@ -230,7 +196,9 @@ int ldr_has_extension(const char *path, const char *ext)
 	return 1;
 }
 
-char *ldr_join_path(const char *dir, const char *name)
+/* dir and name joined by a slash, as a malloc'ed path; 0 if out of
+   memory. */
+static char *join_path(const char *dir, const char *name)
 {
 	size_t len = strlen(dir) + strlen(name) + 2;
 	char *path = malloc(len);
@@ -252,7 +220,7 @@ char *ldr_find_file(const char *dir,
 	while ((e = readdir(d)))
 		if (match(e->d_name, context))
 		{
-			path = ldr_join_path(dir, e->d_name);
+			path = join_path(dir, e->d_name);
 			break;
 		}
 	closedir(d);
@@ -287,7 +255,7 @@ size_t ldr_list_files(const char *dir, const char *ext, char ***list)
 				break;
 			*list = grown;
 		}
-		if (!(path = ldr_join_path(dir, e->d_name)))
+		if (!(path = join_path(dir, e->d_name)))
 			break;
 		(*list)[count++] = path;
 	}
@@ -323,15 +291,17 @@ int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b)
 {
 	FILE *f;
 	long size;
+	int ok;
 
 	memset(b, 0, sizeof(*b));
 	if (!(f = fopen(path, "rb")))
 		return 0;
 	fseek(f, 0, SEEK_END);
 	size = ftell(f);
+	rewind(f);
+	ok = size >= min && size <= max && append_open_file(b, f);
 	fclose(f);
-	if (size < min || size > max || !ldr_append_file(b, path) ||
-		b->len < (type32)min || b->len > (type32)max)
+	if (!ok || b->len < (type32)min || b->len > (type32)max)
 	{
 		ldr_buf_free(b);
 		return 0;
@@ -397,6 +367,10 @@ const char *ldr_first_name(const char *a, const char *b)
 
 /* Huffman trees */
 
+/* With LDR_TREE_BRANCH_HIGH in the flags of a tree: bits past the end read
+   as 1. */
+#define TREE_PAD_ONES 2
+
 int ldr_tree_symbol(struct ldr_bit_reader *r, const struct ldr_tree *t)
 {
 	type32 node = 0;
@@ -409,7 +383,7 @@ int ldr_tree_symbol(struct ldr_bit_reader *r, const struct ldr_tree *t)
 
 		if (bit < 0)
 		{
-			if (!(t->flags & LDR_TREE_PAD_ONES))
+			if (!(t->flags & TREE_PAD_ONES))
 				return -1;
 			bit = 1;
 		}
@@ -470,7 +444,7 @@ int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)
 	/* The last bits may lie past the end of the file. */
 	tree.nodes = in + 1;
 	tree.size = in[0];
-	tree.flags = LDR_TREE_PAD_ONES;
+	tree.flags = TREE_PAD_ONES;
 	count = be16(in + 1 + tree.size);
 	ldr_bits_at(&r, in + 3 + tree.size, in + in_len);
 	for (i = 0; i < count; i++)
@@ -537,16 +511,17 @@ static void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32
 	}
 }
 
-void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
-	const char *protection, type32 protection_at)
+void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h,
+	const struct ldr_code_patterns *patterns)
 {
 	type8 *code = mag->p + MS_MAG_HEADER_SIZE;
 	type32 found;
 
-	if (undo_pc && (found = ldr_find_pattern(code, h->code, undo_pc)))
-		h->undo_pc = found + MS_MAG_HEADER_SIZE;
+	if (patterns->undo_pc &&
+		(found = ldr_find_pattern(code, h->code, patterns->undo_pc)))
+		h->undo_pc = found + LDR_UNDO_PATTERN_TO_PC;
 	ms_put_mag_header(mag->p, h);
-	ldr_nop_pattern(code, h->code, protection, protection_at);
+	ldr_nop_pattern(code, h->code, patterns->protection, patterns->protection_at);
 }
 
 int ldr_apply_patch(type8 *p, type32 len, const struct ldr_patch *patch)
@@ -556,6 +531,11 @@ int ldr_apply_patch(type8 *p, type32 len, const struct ldr_patch *patch)
 		return 0;
 	memcpy(p + patch->at, patch->new, patch->count);
 	return 1;
+}
+
+void ldr_error_memory(char *err, size_t err_size)
+{
+	ldr_set_error(err, err_size, "Out of memory");
 }
 
 void ldr_error_damaged(char *err, size_t err_size, const struct ldr_buf *mag,

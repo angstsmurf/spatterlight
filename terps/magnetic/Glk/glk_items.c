@@ -18,16 +18,16 @@
  */
 enum { GMS_ITEMS_WIDTH = 10, GMS_ITEMS_MAX = 64 };
 
-/* The width the items window was last given, in characters. */
-static glui32 gms_items_width = 0;
-
-/* What the items window shows, so that it is only redrawn on a change. */
-static glui32 gms_items_shown = 0;
-
-/* Whether the open items window is the tall one, and whether the other
-   windows were last redrawn around a tall one; see gms_items_arrange(). */
-static int gms_items_open_tall = FALSE;
-static int gms_items_drawn_tall = FALSE;
+/*
+ * The items window: the width it was last given, in characters; a signature
+ * of what it shows, so that it is only redrawn on a change; whether the open
+ * one is the tall one, and whether the other windows were last redrawn
+ * around a tall one (see gms_items_arrange()).
+ */
+static struct {
+  glui32 width, shown;
+  int open_tall, drawn_tall;
+} gms_items_state = { 0, 0, FALSE, FALSE };
 
 
 /*
@@ -78,9 +78,9 @@ gms_items_fit (void)
    * The sizes read back are rounded, so a difference of one character is
    * left alone; otherwise the width could go back and forth.
    */
-  if (width + 1 < gms_items_width || width > gms_items_width + 1)
+  if (width + 1 < gms_items_state.width || width > gms_items_state.width + 1)
     {
-      gms_items_width = width;
+      gms_items_state.width = width;
       gms_window_resize (gms_window.items, winmethod_Right | winmethod_Fixed,
                          width, gms_window.items);
     }
@@ -139,7 +139,7 @@ gms_items_arrange (void)
 {
   if (gms_option.items && gms_items_possible ())
     {
-      if (gms_window.items && gms_items_open_tall != gms_option.items_tall)
+      if (gms_window.items && gms_items_state.open_tall != gms_option.items_tall)
         gms_items_close ();
 
       if (!gms_window.items)
@@ -148,15 +148,15 @@ gms_items_arrange (void)
 
           glk_window_get_size (gms_window.main, &width, NULL);
           width = gms_items_width_for (width);
-          gms_items_width = width;
+          gms_items_state.width = width;
           gms_window.items = glk_window_open (gms_items_split
                                                 (gms_option.items_tall),
                                               winmethod_Right
                                               | winmethod_Fixed,
                                               width,
                                               wintype_TextBuffer, 0);
-          gms_items_open_tall = gms_option.items_tall;
-          gms_items_shown = 0;
+          gms_items_state.open_tall = gms_option.items_tall;
+          gms_items_state.shown = 0;
 #if defined (GLK_MODULE_GARGLK_MORE_PROMPT)
           /*
            * The window is redrawn every turn, so a [more] prompt in it
@@ -170,9 +170,9 @@ gms_items_arrange (void)
   else
     gms_items_close ();
 
-  if (gms_items_drawn_tall != (gms_window.items && gms_items_open_tall))
+  if (gms_items_state.drawn_tall != (gms_window.items && gms_items_state.open_tall))
     {
-      gms_items_drawn_tall = !gms_items_drawn_tall;
+      gms_items_state.drawn_tall = !gms_items_state.drawn_tall;
       gms_redraw_all ();
     }
 }
@@ -197,16 +197,7 @@ gms_items_reopen (int tall)
 }
 
 
-/*
- * Item icons need a way to make a picture into a Glk image: the temporary
- * files of Spatterlight, or Gargoyle's garglk_add_resource_from_memory().
- * Without one, the items window lists names only.
- */
-#if defined (SPATTERLIGHT) || defined (GLK_MODULE_GARGLK_MEMORY_RESOURCES)
-#define GMS_ITEM_ICONS
-#endif
-
-#if defined (GMS_ITEM_ICONS)
+#if defined (GMS_MEMORY_RESOURCES)
 
 /*
  * The icons are 24 pixels square and one bit deep, which is small on a
@@ -223,10 +214,13 @@ enum {
 };
 
 static struct {
-  char name[9];
-  glui32 image, width, height;
-} gms_icon_cache[GMS_ICON_CACHE];
-static int gms_icon_count = 0;
+  struct {
+    char name[9];
+    glui32 image, width, height;
+  } entry[GMS_ICON_CACHE];
+  int count;
+  char path[GMS_PATH_SIZE];   /* Spatterlight's file; gms_resource_append() */
+} gms_icons;
 
 
 /*
@@ -239,17 +233,8 @@ static int gms_icon_count = 0;
 static glui32
 gms_png_chunk (type8 *out, glui32 length)
 {
-  glui32 crc = 0xffffffffu, index;
-  int bit;
-
   put_be32 (out, length);
-  for (index = 4; index < 8 + length; index++)
-    {
-      crc ^= out[index];
-      for (bit = 0; bit < 8; bit++)
-        crc = (crc >> 1) ^ (0xedb88320u & (0u - (crc & 1)));
-    }
-  put_be32 (out + 8 + length, crc ^ 0xffffffffu);
+  put_be32 (out + 8 + length, gms_get_buffer_crc (out + 4, 4 + length));
   return 12 + length;
 }
 
@@ -262,13 +247,12 @@ gms_png_chunk (type8 *out, glui32 length)
  * icon is small.  Returns the PNG, to be freed, and its length, or NULL.
  */
 static type8 *
-gms_icon_png (const type8 *bits, glui32 width, glui32 height,
-              glui32 row_bytes, glui32 scale, glui32 *length)
+gms_icon_png (const struct ms_bitmap *icon, glui32 scale, glui32 *length)
 {
   static const type8 signature[8] = {
     0x89, 'P', 'N', 'G', '\r', '\n', 0x1a, '\n'
   };
-  glui32 out_width = width * scale, out_height = height * scale;
+  glui32 out_width = icon->width * scale, out_height = icon->height * scale;
   glui32 out_row = 1 + (out_width + 7) / 8;
   glui32 raw_size = out_row * out_height;
   glui32 blocks = (raw_size + 0xfffe) / 0xffff;
@@ -301,7 +285,7 @@ gms_icon_png (const type8 *bits, glui32 width, glui32 height,
   raw = png + position + 8 + idat_size - raw_size;
   for (y = 0; y < out_height; y++)
     {
-      const type8 *source = bits + (y / scale) * row_bytes;
+      const type8 *source = icon->bits + (y / scale) * icon->stride;
       type8 *row = raw + y * out_row;
 
       row[0] = 0;
@@ -352,10 +336,6 @@ gms_icon_png (const type8 *bits, glui32 width, glui32 height,
 }
 
 
-/* Spatterlight's temporary file of icons; see gms_resource_append(). */
-static char gms_icon_path[1024];
-
-
 /*
  * gms_item_icon()
  *
@@ -366,9 +346,8 @@ static glui32
 gms_item_icon (type16 item, glui32 *width, glui32 *height)
 {
   char name[9];
-  const type8 *data;
-  type32 size;
-  glui32 bits_size, row_bytes, length, image = 0;
+  struct ms_bitmap icon;
+  glui32 length, image = 0;
   int index;
 
   if (!gms_option.graphics
@@ -376,57 +355,43 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
       || !ms_item_icon (item, name, sizeof (name)))
     return 0;
 
-  for (index = 0; index < gms_icon_count; index++)
+  for (index = 0; index < gms_icons.count; index++)
     {
-      if (strcmp (gms_icon_cache[index].name, name) == 0)
+      if (strcmp (gms_icons.entry[index].name, name) == 0)
         {
-          *width = gms_icon_cache[index].width;
-          *height = gms_icon_cache[index].height;
-          return gms_icon_cache[index].image;
+          *width = gms_icons.entry[index].width;
+          *height = gms_icons.entry[index].height;
+          return gms_icons.entry[index].image;
         }
     }
 
-  /*
-   * An icon is a width, a height and a length, then rows of bits.  The
-   * length is that of the rows in Wonderland and of the whole icon in the
-   * Collection, so it is not used.
-   */
-  data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &size);
-  if (data && size >= 6)
+  *width = *height = 0;
+  if (ms_map_picture (gms_tables.map, gms_tables.map_size, name, &icon)
+      && icon.width <= GMS_ICON_MAX_SIDE && icon.height <= GMS_ICON_MAX_SIDE)
     {
-      *width = le16 (data);
-      *height = le16 (data + 2);
-      row_bytes = (*width + 7) / 8;
-      bits_size = row_bytes * *height;
-      if (*width > 0 && *width <= GMS_ICON_MAX_SIDE
-          && *height > 0 && *height <= GMS_ICON_MAX_SIDE
-          && bits_size <= size - 6 && row_bytes * 8 >= *width)
-        {
-          type8 *png = gms_icon_png (data + 6, *width, *height, row_bytes,
-                                     GMS_ICON_ZOOM * GMS_ICON_OVERSAMPLE,
-                                     &length);
+      type8 *png = gms_icon_png (&icon, GMS_ICON_ZOOM * GMS_ICON_OVERSAMPLE,
+                                 &length);
 
-          if (png)
-            {
-              image = gms_resource_append (giblorb_ID_Pict, gms_icon_path,
-                                           sizeof (gms_icon_path),
-                                           "magneticiconsXXXXXX.png",
-                                           png, length, NULL, 0);
-              free (png);
-            }
+      if (png)
+        {
+          image = gms_resource_append (giblorb_ID_Pict, gms_icons.path,
+                                       sizeof (gms_icons.path),
+                                       "magneticiconsXXXXXX.png",
+                                       png, length, NULL, 0);
+          free (png);
         }
-      *width *= GMS_ICON_ZOOM;
-      *height *= GMS_ICON_ZOOM;
+      *width = icon.width * GMS_ICON_ZOOM;
+      *height = icon.height * GMS_ICON_ZOOM;
     }
 
   /* A failure is remembered too, so that it isn't tried again each turn. */
-  if (gms_icon_count < GMS_ICON_CACHE)
+  if (gms_icons.count < GMS_ICON_CACHE)
     {
-      strcpy (gms_icon_cache[gms_icon_count].name, name);
-      gms_icon_cache[gms_icon_count].image = image;
-      gms_icon_cache[gms_icon_count].width = *width;
-      gms_icon_cache[gms_icon_count].height = *height;
-      gms_icon_count++;
+      strcpy (gms_icons.entry[gms_icons.count].name, name);
+      gms_icons.entry[gms_icons.count].image = image;
+      gms_icons.entry[gms_icons.count].width = *width;
+      gms_icons.entry[gms_icons.count].height = *height;
+      gms_icons.count++;
     }
   return image;
 }
@@ -445,7 +410,7 @@ static void
 gms_items_list (const char *heading, type8 list)
 {
   type16 items[GMS_ITEMS_MAX], count, index;
-  int links = gms_compass_links_possible ();
+  int links = gms_links_possible (wintype_TextBuffer);
 
   count = ms_items (list, items, GMS_ITEMS_MAX);
   if (count == 0 && list == MS_ITEMS_WORN)
@@ -460,7 +425,7 @@ gms_items_list (const char *heading, type8 list)
     glk_put_string ("nothing\n");
   for (index = 0; index < count; index++)
     {
-      char name[64];
+      char name[GMS_NAME_SIZE];
       int icon = FALSE;
 
       if (!ms_item_name (items[index], name, sizeof (name)))
@@ -468,7 +433,7 @@ gms_items_list (const char *heading, type8 list)
 
       if (links)
         glk_set_hyperlink (items[index]);
-#if defined (GMS_ITEM_ICONS)
+#if defined (GMS_MEMORY_RESOURCES)
       {
         glui32 image, width, height;
 
@@ -513,7 +478,7 @@ gms_items_signature (void)
       hash = (hash ^ count ^ 0x100) * 16777619u;
       for (index = 0; index < count; index++)
         {
-          char name[64];
+          char name[GMS_NAME_SIZE];
           const char *letter;
 
           hash = (hash ^ items[index]) * 16777619u;
@@ -542,9 +507,9 @@ gms_items_update (void)
     return;
 
   signature = gms_items_signature ();
-  if (signature == gms_items_shown)
+  if (signature == gms_items_state.shown)
     return;
-  gms_items_shown = signature;
+  gms_items_state.shown = signature;
 
   glk_set_window (gms_window.items);
   glk_window_clear (gms_window.items);
@@ -566,7 +531,7 @@ gms_items_update (void)
 int
 gms_click_item (glui32 link, char *command, size_t size)
 {
-  char name[64];
+  char name[GMS_NAME_SIZE];
 
   if (link == 0 || link > 0xffff
       || !ms_item_name ((type16) link, name, sizeof (name)))

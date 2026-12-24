@@ -12,7 +12,7 @@
 /*  Glk port music functions                                           */
 /*---------------------------------------------------------------------*/
 
-#if defined (GMS_MUSIC)
+#if defined (GMS_MEMORY_RESOURCES)
 
 #include "gi_blorb.h"
 
@@ -26,12 +26,14 @@
 enum { GMS_MUSIC_CACHE = 16 };
 
 static struct {
-  type32 length, sum;
-  glui32 sound;
-} gms_music_cache[GMS_MUSIC_CACHE];
-static int gms_music_count = 0;
-static char gms_music_path[1024];
-static schanid_t gms_music_channel = NULL;
+  struct {
+    type32 length, sum;
+    glui32 sound;
+  } entry[GMS_MUSIC_CACHE];
+  int count;
+  char path[GMS_PATH_SIZE];   /* Spatterlight's file; gms_resource_append() */
+  schanid_t channel;          /* for the title music too */
+} gms_music;
 
 
 /*
@@ -72,7 +74,7 @@ gms_music_make (const type8 *midi_data, type32 length, type16 tempo)
     }
 
   return gms_resource_append (giblorb_ID_Snd,
-                              gms_music_path, sizeof (gms_music_path),
+                              gms_music.path, sizeof (gms_music.path),
                               "magneticmusicXXXXXX.mid", head, HEADER + extra,
                               midi_data + HEADER, length - HEADER);
 }
@@ -94,20 +96,20 @@ gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
   for (index = 0; index < length; index++)
     sum = sum * 31 + midi_data[index];
 
-  for (entry = 0; entry < gms_music_count; entry++)
+  for (entry = 0; entry < gms_music.count; entry++)
     {
-      if (gms_music_cache[entry].length == length
-          && gms_music_cache[entry].sum == sum)
-        return gms_music_cache[entry].sound;
+      if (gms_music.entry[entry].length == length
+          && gms_music.entry[entry].sum == sum)
+        return gms_music.entry[entry].sound;
     }
 
   sound = gms_music_make (midi_data, length, tempo);
-  if (sound != 0 && gms_music_count < GMS_MUSIC_CACHE)
+  if (sound != 0 && gms_music.count < GMS_MUSIC_CACHE)
     {
-      gms_music_cache[gms_music_count].length = length;
-      gms_music_cache[gms_music_count].sum = sum;
-      gms_music_cache[gms_music_count].sound = sound;
-      gms_music_count++;
+      gms_music.entry[gms_music.count].length = length;
+      gms_music.entry[gms_music.count].sum = sum;
+      gms_music.entry[gms_music.count].sound = sound;
+      gms_music.count++;
     }
   return sound;
 }
@@ -127,9 +129,12 @@ gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
  */
 enum { GMS_TITLE_MUSIC_NOTIFY = 0x7469746c, GMS_WAV_HEADER = 44 };
 
-static char gms_title_music_path[1024];
-static glui32 gms_title_music_round = 0;
-static int gms_title_music_playing = FALSE;
+/* round is the sound of the part that goes round, or 0. */
+static struct {
+  char path[GMS_PATH_SIZE];
+  glui32 round;
+  int playing;
+} gms_title_tune = { "", 0, FALSE };
 
 
 /*
@@ -151,8 +156,8 @@ gms_title_music_part (const type8 *wav, type32 from, type32 to)
       header[4 + index] = (type8) (riff >> (8 * index));
       header[40 + index] = (type8) (length >> (8 * index));
     }
-  return gms_resource_append (giblorb_ID_Snd, gms_title_music_path,
-                              sizeof (gms_title_music_path),
+  return gms_resource_append (giblorb_ID_Snd, gms_title_tune.path,
+                              sizeof (gms_title_tune.path),
                               "magnetictitleXXXXXX.wav", header,
                               sizeof (header), wav + from, length);
 }
@@ -190,8 +195,8 @@ gms_title_music_start (const struct ms_title_tune *tune)
     return;
   if (tune->name)
     {
-      gms_title_music_playing = ms_playtune (tune->name)
-                                && gms_music_channel;
+      gms_title_tune.playing = ms_playtune (tune->name)
+                                && gms_music.channel;
       return;
     }
   wav = ms_title_music (tune, &length, &repeat);
@@ -214,17 +219,17 @@ gms_title_music_start (const struct ms_title_tune *tune)
     }
   free (wav);
 
-  if (!gms_music_channel)
-    gms_music_channel = glk_schannel_create (0);
-  if (!gms_music_channel || (once == 0 && round == 0))
+  if (!gms_music.channel)
+    gms_music.channel = glk_schannel_create (0);
+  if (!gms_music.channel || (once == 0 && round == 0))
     return;
-  gms_title_music_round = round;
-  gms_title_music_playing = TRUE;
+  gms_title_tune.round = round;
+  gms_title_tune.playing = TRUE;
   if (once != 0)
-    glk_schannel_play_ext (gms_music_channel, once, 1,
+    glk_schannel_play_ext (gms_music.channel, once, 1,
                            round != 0 ? GMS_TITLE_MUSIC_NOTIFY : 0);
   else
-    glk_schannel_play_ext (gms_music_channel, round, (glui32) -1, 0);
+    glk_schannel_play_ext (gms_music.channel, round, (glui32) -1, 0);
 }
 
 
@@ -237,9 +242,9 @@ gms_title_music_start (const struct ms_title_tune *tune)
 void
 gms_title_music_notify (const event_t *event)
 {
-  if (event->val2 == GMS_TITLE_MUSIC_NOTIFY && gms_title_music_playing
-      && gms_title_music_round != 0)
-    glk_schannel_play_ext (gms_music_channel, gms_title_music_round,
+  if (event->val2 == GMS_TITLE_MUSIC_NOTIFY && gms_title_tune.playing
+      && gms_title_tune.round != 0)
+    glk_schannel_play_ext (gms_music.channel, gms_title_tune.round,
                            (glui32) -1, 0);
 }
 
@@ -252,13 +257,13 @@ gms_title_music_notify (const event_t *event)
 void
 gms_title_music_stop (void)
 {
-  if (gms_title_music_playing)
-    glk_schannel_stop (gms_music_channel);
-  gms_title_music_playing = FALSE;
-  gms_title_music_round = 0;
-  if (gms_title_music_path[0])
-    remove (gms_title_music_path);
-  gms_title_music_path[0] = '\0';
+  if (gms_title_tune.playing)
+    glk_schannel_stop (gms_music.channel);
+  gms_title_tune.playing = FALSE;
+  gms_title_tune.round = 0;
+  if (gms_title_tune.path[0])
+    remove (gms_title_tune.path);
+  gms_title_tune.path[0] = '\0';
 }
 
 #endif
@@ -271,7 +276,7 @@ gms_title_music_stop (void)
  */
 void ms_playmusic(type8 * midi_data, type32 length, type16 tempo)
 {
-#if defined (GMS_MUSIC)
+#if defined (GMS_MEMORY_RESOURCES)
   glui32 sound;
 
   if (!glk_gestalt (gestalt_Sound, 0))
@@ -279,18 +284,18 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo)
 
   if (!midi_data)
     {
-      if (gms_music_channel)
-        glk_schannel_stop (gms_music_channel);
+      if (gms_music.channel)
+        glk_schannel_stop (gms_music.channel);
       return;
     }
 
   sound = gms_music_sound (midi_data, length, tempo);
   if (sound == 0)
     return;
-  if (!gms_music_channel)
-    gms_music_channel = glk_schannel_create (0);
-  if (gms_music_channel)
-    glk_schannel_play (gms_music_channel, sound);
+  if (!gms_music.channel)
+    gms_music.channel = glk_schannel_create (0);
+  if (gms_music.channel)
+    glk_schannel_play (gms_music.channel, sound);
 #else
   (void) midi_data;
   (void) length;

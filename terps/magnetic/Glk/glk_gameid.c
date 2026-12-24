@@ -1,67 +1,11 @@
 /*
- * glk_gameid.c -- game identification: the CRC of the game file and the
- * table of the games that were released.
+ * glk_gameid.c -- game identification: the table of the games that were
+ * released.
  *
  * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
-
-
-/*---------------------------------------------------------------------*/
-/*  Glk port CRC functions                                             */
-/*---------------------------------------------------------------------*/
-
-/* CRC table initialization polynomial. */
-static const glui32 GMS_CRC_POLYNOMIAL = 0xedb88320;
-
-
-/*
- * gms_get_buffer_crc()
- *
- * Return the CRC of the bytes in buffer[0..length-1].
- *
- * This algorithm is taken from the PNG specification, version 1.0.
- */
-glui32
-gms_get_buffer_crc (const void *void_buffer, size_t length)
-{
-  static int is_initialized = FALSE;
-  static glui32 crc_table[UCHAR_MAX + 1];
-
-  const char *buffer = (const char *) void_buffer;
-  glui32 crc;
-  size_t index;
-
-  /* Build the static CRC lookup table on first call. */
-  if (!is_initialized)
-    {
-      for (index = 0; index < UCHAR_MAX + 1; index++)
-        {
-          int bit;
-
-          crc = (glui32) index;
-          for (bit = 0; bit < CHAR_BIT; bit++)
-            crc = crc & 1 ? GMS_CRC_POLYNOMIAL ^ (crc >> 1) : crc >> 1;
-
-          crc_table[index] = crc;
-        }
-
-      is_initialized = TRUE;
-
-      /* CRC lookup table self-test, after is_initialized set -- recursion. */
-      assert (gms_get_buffer_crc ("123456789", 9) == 0xcbf43926);
-    }
-
-  /*
-   * Start with all ones in the crc, then update using table entries.  Xor
-   * with all ones again, finally, before returning.
-   */
-  crc = 0xffffffff;
-  for (index = 0; index < length; index++)
-    crc = crc_table[(crc ^ buffer[index]) & UCHAR_MAX] ^ (crc >> CHAR_BIT);
-  return crc ^ 0xffffffff;
-}
 
 
 /*---------------------------------------------------------------------*/
@@ -79,7 +23,8 @@ static const char *gms_gameid_game_name = NULL;
 /*
  * The following game database is built from upstream/games.txt, and is used
  * to identify the game being run.  Magnetic Scrolls games don't generally
- * supply a status line, so this data can be used instead.
+ * supply a status line, so this data can be used instead.  A Magnetic Windows
+ * release also needs a row in gfx_flags, in emu/emu_load.c.
  */
 typedef const struct {
   const type32 undo_size;   /* Header word at offset 0x22 */

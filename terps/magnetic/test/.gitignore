@@ -1,4 +1,6 @@
 mt
+mt-asan
 m68ktest
 obj/
+obj-asan/
 *.d

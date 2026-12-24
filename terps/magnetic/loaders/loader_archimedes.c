@@ -72,27 +72,27 @@ struct arc_game
 	type8 version;
 	type32 undo_size;
 	/* Where undo snapshots are taken and where the question about a word
-	   of the documentation is asked, as patterns: see loader_cpc.c. */
-	const char *undo_pc;
-	const char *protection;
-	type8 protection_at;
+	   of the documentation is asked, as patterns: see
+	   loader_internal.h. */
+	struct ldr_code_patterns patterns;
 	/* The slot of each picture of the file, if they aren't in order. */
 	type8 order[LDR_MAPI_SLOTS];
 };
 
 static const struct arc_game arc_games[] = {
 	{ LDR_PAWN, "Pawn", 0, 0x3600,
-	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, { 0 } },
+	  { LDR_UNDO_PAWN, LDR_PROTECTION_PAWN }, { 0 } },
 	{ LDR_GUILD, "GUILD", 1, 0x5000,
-	  LDR_UNDO_GUILD, LDR_PROTECTION, { 0 } },
+	  { LDR_UNDO_GUILD, LDR_PROTECTION }, { 0 } },
+	/* The undo pattern is LDR_UNDO_JINXTER with its open byte filled in. */
 	{ LDR_JINXTER, "Jinxter", 2, 0x2C00,
-	  "2f1e700010186710b06c", LDR_PROTECTION,
+	  { "2f1e700010186710b06c", LDR_PROTECTION },
 	  { 16, 21, 22, 11, 0, 6, 3, 15, 24, 7, 12, 13, 1, 28, 26, 17,
 	    23, 9, 4, 18, 25, 20, 10, 8, 19, 14, 2 } },
 	{ LDR_CORRUPTION, "Corruption", 3, 0x2100,
-	  LDR_UNDO_CORRUPTION, 0, 0, { 0 } },
+	  { LDR_UNDO_CORRUPTION, 0, 0 }, { 0 } },
 	{ LDR_FISH, "Fish!", 3, 0x2300,
-	  "6608f055225f225f", LDR_PROTECTION, { 0 } },
+	  { "6608f055225f225f", LDR_PROTECTION }, { 0 } },
 };
 
 /* The disk */
@@ -271,21 +271,9 @@ fail:
 /* The same for the image in a file. */
 static int open_disk(const char *path, struct arc_disk *d)
 {
-	FILE *f;
-	long size;
-
 	memset(d, 0, sizeof(*d));
-	if (!ldr_has_extension(path, "adf") || !(f = fopen(path, "rb")))
-		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if (size < MIN_IMAGE_SIZE || size > DISK_SIZE || !ldr_append_file(&d->image, path))
-	{
-		ldr_buf_free(&d->image);
-		return 0;
-	}
-	return open_image(d);
+	return ldr_has_extension(path, "adf") &&
+		ldr_read_file(path, MIN_IMAGE_SIZE, DISK_SIZE, &d->image) && open_image(d);
 }
 
 /* Finds the game of path: an .adf file, or the first one of a folder
@@ -371,7 +359,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 	h.dict = dict_size;
 	h.decode = string1_size; /* start of the decoding table */
 	h.undo_size = g->undo_size;
-	ldr_finish_mag(mag, &h, g->undo_pc, g->protection, g->protection_at);
+	ldr_finish_mag(mag, &h, &g->patterns);
 	return 1;
 }
 

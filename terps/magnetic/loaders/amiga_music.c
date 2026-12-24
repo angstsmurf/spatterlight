@@ -26,7 +26,9 @@
 
 #include "amiga_music.h"
 #include "amiga_disk.h"
+#include "loader_internal.h"
 #include "m68k.h"
+#include "ms_bytes.h"
 
 enum
 {
@@ -602,18 +604,6 @@ static int state_of(struct music *m, const type8 *p, type32 length,
 
 /* ---- The whole ------------------------------------------------------- */
 
-static void put16(type8 *p, type32 v)
-{
-	p[0] = (type8)v;
-	p[1] = (type8)(v >> 8);
-}
-
-static void put32(type8 *p, type32 v)
-{
-	put16(p, v & 0xffff);
-	put16(p + 2, v >> 16);
-}
-
 /* Makes the first frames of m->sound a WAV file, in the same block, which
    it takes from m: the tunes are tens of megabytes, and a copy would
    double that. */
@@ -628,24 +618,24 @@ static type8 *wave(struct music *m, size_t frames, type32 *length)
 	m->room = 0;
 	memmove(out + 44, out, bytes);
 	memcpy(out, "RIFF", 4);
-	put32(out + 4, (type32)(36 + bytes));
+	put_le32(out + 4, (type32)(36 + bytes));
 	memcpy(out + 8, "WAVEfmt ", 8);
-	put32(out + 16, 16);
-	put16(out + 20, 1);          /* PCM */
-	put16(out + 22, 2);          /* channels */
-	put32(out + 24, RATE);
-	put32(out + 28, RATE * 4);   /* bytes a second */
-	put16(out + 32, 4);          /* bytes a frame */
-	put16(out + 34, 16);         /* bits a sample */
+	put_le32(out + 16, 16);
+	put_le16(out + 20, 1);          /* PCM */
+	put_le16(out + 22, 2);          /* channels */
+	put_le32(out + 24, RATE);
+	put_le32(out + 28, RATE * 4);   /* bytes a second */
+	put_le16(out + 32, 4);          /* bytes a frame */
+	put_le16(out + 34, 16);         /* bits a sample */
 	memcpy(out + 36, "data", 4);
-	put32(out + 40, (type32)bytes);
+	put_le32(out + 40, (type32)bytes);
 	/* Little-endian, whatever the order of the host. */
 	for (i = 0; i < frames * 2; i++)
 	{
 		short sample;
 
 		memcpy(&sample, out + 44 + i * 2, sizeof(sample));
-		put16(out + 44 + i * 2, (type32)(unsigned short)sample);
+		put_le16(out + 44 + i * 2, (type32)(unsigned short)sample);
 	}
 	*length = (type32)(44 + bytes);
 	return out;
@@ -811,11 +801,11 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	/* The front programs are in the format of the Atari ST, where they
 	   were written: a header of 28 bytes with the lengths of the code and
 	   of the memory to clear after it. They need no relocating. */
-	if (front_length < 28 || front[0] != 0x60 || front[1] != 0x1a)
+	if (front_length < LDR_PROGRAM_HEADER || be16(front) != LDR_PROGRAM_MAGIC)
 		return 0;
-	text = (type32)front[2] << 24 | (type32)front[3] << 16 | (type32)front[4] << 8 | front[5];
-	bss = (type32)front[10] << 24 | (type32)front[11] << 16 | (type32)front[12] << 8 | front[13];
-	if (text > front_length - 28 || bss > MEMORY || text > MEMORY - PROGRAM - bss)
+	text = be32(front + 2);
+	bss = be32(front + 10);
+	if (text > front_length - LDR_PROGRAM_HEADER || bss > MEMORY || text > MEMORY - PROGRAM - bss)
 		return 0;
 	m = calloc(1, sizeof(*m));
 	memory = calloc(1, MEMORY);

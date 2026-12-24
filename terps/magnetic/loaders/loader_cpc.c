@@ -74,13 +74,10 @@ struct cpc_game
 	type8 version;
 	/* Where undo snapshots are taken and where the question about a word
 	   of the documentation is asked. The code differs from that of every
-	   other release, so both are found by what the code looks like there:
-	   hex digits, ?? for any byte. Snapshots are taken 42 bytes past
-	   the first pattern, or at undo_at where there is one. Corruption
-	   and Fish! are untested on the CPC. */
-	const char *undo_pc;
-	const char *protection;
-	type8 protection_at; /* offset of the two bytes to patch out */
+	   other release, so both are found by what the code looks like
+	   there. If undo_at is found, snapshots are taken just there instead.
+	   Corruption and Fish! are untested on the CPC. */
+	struct ldr_code_patterns patterns;
 	const char *undo_at;
 	/* Myth's question about the membership number of the club it was
 	   given to is skipped instead: the pattern starts with the branch
@@ -91,22 +88,22 @@ struct cpc_game
 
 static const struct cpc_game cpc_games[] = {
 	{ LDR_PAWN, "PAWN", 0,
-	  LDR_UNDO_PAWN, LDR_PROTECTION_PAWN, 0, 0 },
+	  { LDR_UNDO_PAWN, LDR_PROTECTION_PAWN }, 0, 0 },
 	{ LDR_GUILD, "GUILD", 1,
-	  LDR_UNDO_GUILD, LDR_PROTECTION,
+	  { LDR_UNDO_GUILD, LDR_PROTECTION },
 	  "a400????f7bef1fba62c" /* Spectrum +3 */, 0 },
 	{ LDR_JINXTER, "JINX", 2,
-	  0, LDR_PROTECTION,
+	  { 0, LDR_PROTECTION },
 	  "a400????f7bff1fba62c", 0 },
 	{ LDR_CORRUPTION, "CORR", 3,
-	  LDR_UNDO_CORRUPTION, 0, 0, 0, 0 },
+	  { LDR_UNDO_CORRUPTION, 0, 0 }, 0, 0 },
 	/* Spectrum +3 only */
 	{ LDR_MYTH, "FILE", 3,
-	  0, 0, 0,
+	  { 0, 0, 0 },
 	  "294f????a400????f7bff19fa62c",
 	  "??14a8e7fffea410aadf7fff" },
 	{ LDR_FISH, "FILE", 3,
-	  0, LDR_PROTECTION,
+	  { 0, LDR_PROTECTION },
 	  "294f????a400????f7bef1fba62c", 0 },
 };
 
@@ -435,11 +432,12 @@ static void descramble(type8 *p, type32 len, type32 start)
 static void finish_mag(const struct cpc_game *g, struct ldr_buf *mag, struct ms_mag_header *h)
 {
 	type8 *code = mag->p + MS_MAG_HEADER_SIZE;
+	struct ldr_code_patterns patterns = g->patterns;
 	type32 at;
 
-	if (g->undo_at)
-		h->undo_pc = ldr_find_pattern(code, h->code, g->undo_at);
-	ldr_finish_mag(mag, h, h->undo_pc ? 0 : g->undo_pc, g->protection, g->protection_at);
+	if (g->undo_at && (h->undo_pc = ldr_find_pattern(code, h->code, g->undo_at)))
+		patterns.undo_pc = 0;
+	ldr_finish_mag(mag, h, &patterns);
 	if (g->skip_question && (at = ldr_find_pattern(code, h->code, g->skip_question)))
 		code[at] = 0x60;
 }
@@ -520,7 +518,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	{
 		ok = (missing = !read_file(s, 1, &packed)) == 0 && ldr_unpack(packed.p, packed.len, mag);
 		ldr_buf_free(&packed);
-		undo_size = PAWN_UNDO_SIZE;
+		undo_size = LDR_PAWN_UNDO_SIZE;
 	}
 	else
 	{

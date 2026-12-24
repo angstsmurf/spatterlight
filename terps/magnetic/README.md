@@ -11,7 +11,8 @@ headless tests):
   registers, the instructions). `emu_text.c` (decoding and writing the
   game's text), `emu_parser.c` (the game's calls to the interpreter:
   input, the dictionary, Magnetic Windows command packets),
-  `emu_load.c` (loading a game), `emu_media.c` (pictures, animations and
+  `emu_load.c` (loading a game), `emu_stream.c` (the files or memory it
+  is read from), `emu_media.c` (pictures, animations and
   music), `emu_hints.c` (hints), `emu_items.c` (the item windows and
   requests to the game), `emu_undo.c` (undo), `emu_native.c` (games in
   68000 machine code, run by `m68k.c`) and `emu_native_amiga.c` (the
@@ -19,11 +20,13 @@ headless tests):
   share its state through
   `emu_internal.h`. `defs.h` is the interpreter's interface to the front
   end, and `ms_bytes.h` reads and writes the `.mag` header.
-- `loaders/loaders.c` and `loader_*.c`, with `tables.c`, `unpack_68k.c`,
-  `amiga_title.c`, `amiga_disk.c`, `st_disk.c`, `mac_disk.c` and
-  `amiga_music.c`: the original releases, read from their disk images and
+- `loaders/loaders.c` and `loader_*.c`, with `records.c`, `unpack_68k.c`,
+  `amiga_title.c`, `disk_68k.c`, `amiga_disk.c`, `st_disk.c`,
+  `mac_disk.c`, `apple2_disk.c` and `amiga_music.c`: the original releases, read from their disk images and
   files and turned into the files `emu.c` runs.
-- `Glk/glk.c`: the Glk front end, with `glk_graphics.c` (pictures),
+- `Glk/glk.c`: the Glk front end, with `glk_output.c` (the game's text),
+  `glk_input.c` (commands, typed or clicked), `glk_graphics.c`
+  (pictures), `glk_gamma.c` (their colours),
   `glk_title.c` (title pictures), `glk_status.c` (the status line),
   `glk_compass.c`, `glk_items.c`, `glk_map.c`, `glk_hints.c`,
   `glk_music.c`, `glk_files.c` (saving, restoring and the game's file
@@ -37,7 +40,8 @@ them; each loader's header says more):
   Collection Volume 1 (Corruption, Fish!, Guild of Thieves). These are a
   set of resource files ONE, TWO.RSC, THREE.RSC ... (Wonderland) or
   CONE.RSC, CTWO.RSC ... with a one-letter game prefix (Collection).
-  (loader_mw.c)
+  (loader_mw.c, with loader_mw_rset.c for the set of files and
+  loader_mw_media.c for the pictures, hints, map and sounds)
 - Magnetic Windows, Amiga and Atari ST: Wonderland and the Magnetic
   Scrolls Collection Volume 1, as images of their four disks (.adf for
   the Amiga, .st or .msa for the ST), which must be in the same folder.
@@ -62,7 +66,7 @@ them; each loader's header says more):
   Guild of Thieves, from their first disk side, and Jinxter, from two
   sides, all without pictures; and Corruption, from two sides, with its
   double high resolution pictures if the third side is there as well.
-  (loader_apple2.c)
+  (loader_apple2.c, with apple2_disk.c for the disk images)
 - The Acorn Archimedes releases, as .adf disk images: Corruption and
   Fish!; The Pawn, The Guild of Thieves and Jinxter are untested.
   (loader_archimedes.c)
@@ -75,7 +79,8 @@ them; each loader's header says more):
   the Macintosh (a disk image, .dsk, .img or .image, or the game's .ovr
   file with its .pic file beside it). These carry no story for an
   interpreter: the game is 68000 code in one program with the machine's
-  side of it, and that program is what runs. (loader_68k.c)
+  side of it, and that program is what runs. (loader_68k.c,
+  with disk_68k.c for finding the files on the disks)
 
 Left as upstream has them, and built by nothing here: `upstream/`
 (the command-line front end `main.c`, `myth.c`, `passwd.c`, and the
@@ -108,6 +113,15 @@ check-headers` checks the first rule):
   interface in `defs.h` that nothing here calls (`ms_count()`,
   `ms_status()`, `ms_is_running()`).
 
+What to do about things that are wrong:
+
+- Damaged data fails the load, or gives nothing: no picture, no animation,
+  no hints, no exits. Sizes, offsets and links read from a file, or from
+  the game's memory, are checked before they are used.
+- A state the interpreter can't be in with a sound game is `ms_fatal()`.
+- Neither is silent: what is dropped leaves a line in the log (the `LOG`
+  macros of `emu_internal.h`) or a message to the player.
+
 `test/` has the headless test suite: `make -C test check`, or
 `test/run_tests.sh`, with the walkthroughs it plays in `test/scripts/`
 and the undo scripts in `test/undo/`. Before the games, `check` compiles every source with
@@ -115,4 +129,6 @@ and the undo scripts in `test/undo/`. Before the games, `check` compiles every s
 checks that the Xcode project and `test/Makefile` list every source
 (`make -C test check-sources` on its own); `make -C test appcheck`
 compares what the Glk front end sends to the app before and after a
-commit. `HISTORY.md` is the history of the work on the loaders.
+commit. `make -C test damage`, a part of `check`, gives damaged copies of
+a few games to `magtest` built with the address and undefined behaviour
+sanitizers. `HISTORY.md` is the history of the work on the loaders.

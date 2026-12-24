@@ -32,26 +32,36 @@
 
 struct emu_cpu emu_cpu;
 struct emu_game emu_game;
-struct emu_room emu_room;
 
-/* The instruction being run: its two bytes after the opcode, the fields
-   decoded from them, and its operands (see get_arg() and set_arg1()). */
-static type8 byte1, byte2, regnr, admode, opsize;
-static type8 *arg1, *arg2, is_reversible, tmparg[4] = {0, 0, 0, 0};
-static type32 arg1i;
+/* The instruction being run: its two bytes, the fields decoded from them
+   (see set_info()), and its operands (see get_arg() and set_arg1()). */
+static struct
+{
+	type8 byte1, byte2;
+	type8 regnr, admode, opsize;
+	type8 *arg1, *arg2;	/* where the operands are */
+	type8 is_reversible;	/* arg1 is in the game's memory, */
+	type32 arg1i;		/* at this address */
+	type8 tmparg[4];	/* for an operand that is in neither memory nor
+				   a register */
+} ins;
 
 static type32 rseed = 0;
 
 
 #ifdef EMU_LOGGING
-FILE *dbg_log;
 #ifndef LOG_FILE
 #error LOG_FILE must be defined to be the name of the log file.
 #endif
-#endif
 
+static FILE *dbg_log;
 
-#ifdef EMU_LOGGING
+void log_open(void)
+{
+	if (!dbg_log)
+		dbg_log = fopen(LOG_FILE, "wt");
+}
+
 void out(char *format,...)
 {
 	va_list a;
@@ -176,9 +186,9 @@ type32 ms_count(void)
 
 static type8 *reg_align(type8 * ptr, type8 size)
 {
-	if (size == 1)
+	if (size == SIZE_WORD)
 		ptr += 2;
-	if (size == 0)
+	if (size == SIZE_BYTE)
 		ptr += 3;
 	return ptr;
 }
@@ -196,10 +206,10 @@ type32 read_reg(int i, int s)
 
 	switch (s)
 	{
-	case 0:
-		return reg_align(ptr, 0)[0];
-	case 1:
-		return read_w(reg_align(ptr, 1));
+	case SIZE_BYTE:
+		return reg_align(ptr, SIZE_BYTE)[0];
+	case SIZE_WORD:
+		return read_w(reg_align(ptr, SIZE_WORD));
 	default:
 		return read_l(ptr);
 	}
@@ -218,11 +228,11 @@ void write_reg(int i, int s, type32 val)
 
 	switch (s)
 	{
-	case 0:
-		reg_align(ptr, 0)[0] = (type8)val;
+	case SIZE_BYTE:
+		reg_align(ptr, SIZE_BYTE)[0] = (type8)val;
 		break;
-	case 1:
-		write_w(reg_align(ptr, 1), (type16)val);
+	case SIZE_WORD:
+		write_w(reg_align(ptr, SIZE_WORD), (type16)val);
 		break;
 	default:
 		write_l(ptr, val);
@@ -234,9 +244,9 @@ void write_reg(int i, int s, type32 val)
 
 static void set_info(type8 b)
 {
-	regnr = (type8)(b & 0x07);
-	admode = (type8)((b >> 3) & 0x07);
-	opsize = (type8)(b >> 6);
+	ins.regnr = (type8)(b & 0x07);
+	ins.admode = (type8)((b >> 3) & 0x07);
+	ins.opsize = (type8)(b >> 6);
 }
 
 /* read a word and increase pc */
@@ -246,8 +256,8 @@ static void read_word(void)
 	type8 *epc;
 
 	epc = effective(emu_cpu.pc);
-	byte1 = epc[0];
-	byte2 = epc[1];
+	ins.byte1 = epc[0];
+	ins.byte2 = epc[1];
 	emu_cpu.pc += 2;
 }
 
@@ -257,105 +267,107 @@ static void set_arg1(void)
 {
 	type8 tmp[2], l1c;
 
-	is_reversible = 1;
-	switch (admode)
+	ins.is_reversible = 1;
+	switch (ins.admode)
 	{
 	case 0:
-		arg1 = reg_align((type8 *) & emu_cpu.dreg[regnr], opsize);	/* Dx */
-		is_reversible = 0;
-		LOG((" d%.1d", regnr));
+		ins.arg1 = reg_align((type8 *) & emu_cpu.dreg[ins.regnr], ins.opsize);	/* Dx */
+		ins.is_reversible = 0;
+		LOG((" d%.1d", ins.regnr));
 		break;
 	case 1:
-		arg1 = reg_align((type8 *) & emu_cpu.areg[regnr], opsize);	/* Ax */
-		is_reversible = 0;
-		LOG((" a%.1d", regnr));
+		ins.arg1 = reg_align((type8 *) & emu_cpu.areg[ins.regnr], ins.opsize);	/* Ax */
+		ins.is_reversible = 0;
+		LOG((" a%.1d", ins.regnr));
 		break;
 	case 2:
-		arg1i = read_reg(REG_A0 + regnr, SIZE_LONG);		/* (Ax) */
-		LOG((" (a%.1d)", regnr));
+		ins.arg1i = read_reg(REG_A0 + ins.regnr, SIZE_LONG);		/* (Ax) */
+		LOG((" (a%.1d)", ins.regnr));
 		break;
 	case 3:
-		arg1i = read_reg(REG_A0 + regnr, SIZE_LONG);		/* (Ax)+ */
-		write_reg(REG_A0 + regnr, SIZE_LONG, read_reg(REG_A0 + regnr, SIZE_LONG) + (1 << opsize));
-		LOG((" (a%.1d)+", regnr));
+		ins.arg1i = read_reg(REG_A0 + ins.regnr, SIZE_LONG);		/* (Ax)+ */
+		write_reg(REG_A0 + ins.regnr, SIZE_LONG, read_reg(REG_A0 + ins.regnr, SIZE_LONG) + (1 << ins.opsize));
+		LOG((" (a%.1d)+", ins.regnr));
 		break;
 	case 4:
-		write_reg(REG_A0 + regnr, SIZE_LONG, read_reg(REG_A0 + regnr, SIZE_LONG) - (1 << opsize));
-		arg1i = read_reg(REG_A0 + regnr, SIZE_LONG);		/* -(Ax) */
-		LOG((" -(a%.1d)", regnr));
+		write_reg(REG_A0 + ins.regnr, SIZE_LONG, read_reg(REG_A0 + ins.regnr, SIZE_LONG) - (1 << ins.opsize));
+		ins.arg1i = read_reg(REG_A0 + ins.regnr, SIZE_LONG);		/* -(Ax) */
+		LOG((" -(a%.1d)", ins.regnr));
 		break;
 	case 5:
 		{
 			type16s i = (type16s) read_w(effective(emu_cpu.pc));
-			arg1i = read_reg(REG_A0 + regnr, SIZE_LONG) + i;
+			ins.arg1i = read_reg(REG_A0 + ins.regnr, SIZE_LONG) + i;
 			emu_cpu.pc += 2;	/* offset.w(Ax) */
-			LOG((" %X(a%.1d)", i, regnr));
+			LOG((" %X(a%.1d)", i, ins.regnr));
 		}
 		break;
 	case 6:
-		tmp[0] = byte1;
-		tmp[1] = byte2;
+		tmp[0] = ins.byte1;
+		tmp[1] = ins.byte2;
 		read_word();	/* offset.b(Ax, Dx/Ax) [1d1c] */
-		LOG((" %.2X(a%.1d,", (int) byte2, regnr));
-		arg1i = read_reg(regnr + 8, SIZE_LONG) + (type8s) byte2;
-		LOG(((byte1 >> 4) > 8 ? "a%.1d" : "d%.1d",
-			(byte1 >> 4) > 8 ? (byte1 >> 4) - 8 : byte1 >> 4));
-		if (byte1 & 0x08)
+		LOG((" %.2X(a%.1d,", (int) ins.byte2, ins.regnr));
+		ins.arg1i = read_reg(ins.regnr + 8, SIZE_LONG) + (type8s) ins.byte2;
+		LOG(((ins.byte1 >> 4) > 8 ? "a%.1d" : "d%.1d",
+			(ins.byte1 >> 4) > 8 ? (ins.byte1 >> 4) - 8 : ins.byte1 >> 4));
+		if (ins.byte1 & 0x08)
 		{
 			LOG((".l)"));
-			arg1i += (type32s) read_reg(byte1 >> 4, SIZE_LONG);
+			ins.arg1i += (type32s) read_reg(ins.byte1 >> 4, SIZE_LONG);
 		}
 		else
 		{
 			LOG((".w)"));
-			arg1i += (type16s) read_reg(byte1 >> 4, SIZE_WORD);
+			ins.arg1i += (type16s) read_reg(ins.byte1 >> 4, SIZE_WORD);
 		}
-		byte1 = tmp[0];
-		byte2 = tmp[1];
+		ins.byte1 = tmp[0];
+		ins.byte2 = tmp[1];
 		break;
 	case 7:		/* specials */
-		switch (regnr)
+		switch (ins.regnr)
 		{
 		case 0:
-			arg1i = read_w(effective(emu_cpu.pc));	/* $xxxx.W */
+			ins.arg1i = read_w(effective(emu_cpu.pc));	/* $xxxx.W */
 			emu_cpu.pc += 2;
-			LOG((" %.4X.w", arg1i));
+			LOG((" %.4X.w", ins.arg1i));
 			break;
 		case 1:
-			arg1i = read_l(effective(emu_cpu.pc));	/* $xxxx */
+			ins.arg1i = read_l(effective(emu_cpu.pc));	/* $xxxx */
 			emu_cpu.pc += 4;
-			LOG((" %.4X", arg1i));
+			LOG((" %.4X", ins.arg1i));
 			break;
 		case 2:
-			arg1i = (type16s) read_w(effective(emu_cpu.pc)) + emu_cpu.pc;	/* $xxxx(PC) */
+			ins.arg1i = (type16s) read_w(effective(emu_cpu.pc)) + emu_cpu.pc;	/* $xxxx(PC) */
 			emu_cpu.pc += 2;
-			LOG((" %.4X(pc)", arg1i));
+			LOG((" %.4X(pc)", ins.arg1i));
 			break;
 		case 3:
 			l1c = effective(emu_cpu.pc)[0];		/* $xx(PC,A/Dx) */
-			LOG((" ???2", arg1i));
+			LOG((" ???2"));
 			if (l1c & 0x08)
-				arg1i = emu_cpu.pc + (type32s) read_reg(l1c >> 4, SIZE_LONG);
+				ins.arg1i = emu_cpu.pc + (type32s) read_reg(l1c >> 4, SIZE_LONG);
 			else
-				arg1i = emu_cpu.pc + (type16s) read_reg(l1c >> 4, SIZE_WORD);
+				ins.arg1i = emu_cpu.pc + (type16s) read_reg(l1c >> 4, SIZE_WORD);
 			l1c = effective(emu_cpu.pc)[1];
 			emu_cpu.pc += 2;
-			arg1i += (type8s) l1c;
+			ins.arg1i += (type8s) l1c;
 			break;
 		case 4:
-			arg1i = emu_cpu.pc;	/* #$xxxx */
-			if (opsize == 0)
-				arg1i += 1;
+			ins.arg1i = emu_cpu.pc;	/* #$xxxx */
+			if (ins.opsize == SIZE_BYTE)
+				ins.arg1i += 1;
 			emu_cpu.pc += 2;
-			if (opsize == 2)
+			if (ins.opsize == SIZE_LONG)
 				emu_cpu.pc += 2;
-			LOG((" #%.4X", arg1i));
+			LOG((" #%.4X", ins.arg1i));
 			break;
+		default:	/* the 68000 has no others */
+			ms_fatal("no such addressing mode");
 		}
 		break;
 	}
-	if (is_reversible)
-		arg1 = effective(arg1i);
+	if (ins.is_reversible)
+		ins.arg1 = effective(ins.arg1i);
 }
 
 /* get addressing mode and set arg2 [1bc5] */
@@ -363,16 +375,16 @@ static void set_arg1(void)
 static void set_arg2_nosize(int use_dx, type8 b)
 {
 	if (use_dx)
-		arg2 = (type8 *) emu_cpu.dreg;
+		ins.arg2 = (type8 *) emu_cpu.dreg;
 	else
-		arg2 = (type8 *) emu_cpu.areg;
-	arg2 += (b & 0x0e) << 1;
+		ins.arg2 = (type8 *) emu_cpu.areg;
+	ins.arg2 += (b & 0x0e) << 1;
 }
 
 static void set_arg2(int use_dx, type8 b)
 {
 	set_arg2_nosize(use_dx, b);
-	arg2 = reg_align(arg2, opsize);
+	ins.arg2 = reg_align(ins.arg2, ins.opsize);
 }
 
 /* [1b9e] */
@@ -381,9 +393,9 @@ static void swap_args(void)
 {
 	type8 *tmp;
 
-	tmp = arg1;
-	arg1 = arg2;
-	arg2 = tmp;
+	tmp = ins.arg1;
+	ins.arg1 = ins.arg2;
+	ins.arg2 = tmp;
 }
 
 /* [1cdc] */
@@ -410,13 +422,13 @@ type32 pop(void)
 static void get_arg(void)
 {
 	LOG((" %.4X", emu_cpu.pc));
-	set_info(byte2);
-	arg2 = effective(emu_cpu.pc);
+	set_info(ins.byte2);
+	ins.arg2 = effective(emu_cpu.pc);
 	emu_cpu.pc += 2;
-	if (opsize == 2)
+	if (ins.opsize == SIZE_LONG)
 		emu_cpu.pc += 2;
-	if (opsize == 0)
-		arg2 += 1;
+	if (ins.opsize == SIZE_BYTE)
+		ins.arg2 += 1;
 	set_arg1();
 }
 
@@ -476,12 +488,12 @@ static void set_flags(void)
 	type32 value;
 
 	emu_cpu.zflag = emu_cpu.nflag = 0;
-	if (opsize > SIZE_LONG)
+	if (ins.opsize > SIZE_LONG)
 		return;
-	value = arg_read(arg1, opsize);
+	value = arg_read(ins.arg1, ins.opsize);
 	if (value == 0)
 		emu_cpu.zflag = 0xff;
-	if (value >> ((8 << opsize) - 1))
+	if (value >> ((8 << ins.opsize) - 1))
 		emu_cpu.nflag = 0xff;
 }
 
@@ -548,22 +560,22 @@ static void do_add_sub(type8 sub, type8 address)
 {
 	if (address)
 	{
-		type32 value = arg_read_signed(arg2, opsize);
+		type32 value = arg_read_signed(ins.arg2, ins.opsize);
 
-		write_l(arg1, sub ? read_l(arg1) - value : read_l(arg1) + value);
+		write_l(ins.arg1, sub ? read_l(ins.arg1) - value : read_l(ins.arg1) + value);
 		return;
 	}
 	emu_cpu.cflag = 0;
 	if (sub)
 	{
-		if (arg_read(arg2, opsize) > arg_read(arg1, opsize))
+		if (arg_read(ins.arg2, ins.opsize) > arg_read(ins.arg1, ins.opsize))
 			emu_cpu.cflag = 0xff;
-		arg_write(arg1, opsize, arg_read(arg1, opsize) - arg_read(arg2, opsize));
+		arg_write(ins.arg1, ins.opsize, arg_read(ins.arg1, ins.opsize) - arg_read(ins.arg2, ins.opsize));
 	}
 	else
 	{
-		arg_write(arg1, opsize, arg_read(arg1, opsize) + arg_read(arg2, opsize));
-		if (arg_read(arg2, opsize) > arg_read(arg1, opsize))
+		arg_write(ins.arg1, ins.opsize, arg_read(ins.arg1, ins.opsize) + arg_read(ins.arg2, ins.opsize));
+		if (arg_read(ins.arg2, ins.opsize) > arg_read(ins.arg1, ins.opsize))
 			emu_cpu.cflag = 0xff;
 	}
 	emu_cpu.vflag = 0;
@@ -591,9 +603,9 @@ static type32 logic(enum logic_op op, type32 a, type32 b)
 
 static void do_logic(enum logic_op op)
 {
-	type32 a = arg_read(arg1, opsize), b = arg_read(arg2, opsize);
+	type32 a = arg_read(ins.arg1, ins.opsize), b = arg_read(ins.arg2, ins.opsize);
 
-	arg_write(arg1, opsize, logic(op, a, b));
+	arg_write(ins.arg1, ins.opsize, logic(op, a, b));
 	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();	/* [1c2b] */
 }
@@ -604,40 +616,40 @@ static void do_cmp(void)
 {
 	type8 *tmp;
 
-	tmp = arg1;
-	memcpy(tmparg, arg1, opsize == 2 ? 4 : opsize ? 2 : 1);
-	arg1 = tmparg;
+	tmp = ins.arg1;
+	memcpy(ins.tmparg, ins.arg1, ins.opsize == SIZE_LONG ? 4 : ins.opsize ? 2 : 1);
+	ins.arg1 = ins.tmparg;
 	do_sub(0);
-	arg1 = tmp;
+	ins.arg1 = tmp;
 }
 
 /* [2973] */
 
 static void do_move(void)
 {
-	if (admode == 1)
+	if (ins.admode == 1)
 	{
 		/* To Ax: a word fills the whole register, sign extended, and the
 		   flags are left alone, in every game. The interpreters of the DOS
 		   Pawn and Jinxter and the CPC Guild do the same. */
-		write_reg(REG_A0 + regnr, SIZE_LONG, arg_read_signed(arg2, opsize));
+		write_reg(REG_A0 + ins.regnr, SIZE_LONG, arg_read_signed(ins.arg2, ins.opsize));
 		return;
 	}
-	arg_write(arg1, opsize, arg_read(arg2, opsize));
+	arg_write(ins.arg1, ins.opsize, arg_read(ins.arg2, ins.opsize));
 	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();
 }
 
 static type8 do_btst(type8 a)
 {
-	a &= admode ? 0x7 : 0x1f;
-	while (admode == 0 && a >= 8)
+	a &= ins.admode ? 0x7 : 0x1f;
+	while (ins.admode == 0 && a >= 8)
 	{
 		a -= 8;
-		arg1 -= 1;
+		ins.arg1 -= 1;
 	}
 	emu_cpu.zflag = 0;
-	if ((arg1[0] & (1 << a)) == 0)
+	if ((ins.arg1[0] & (1 << a)) == 0)
 		emu_cpu.zflag = 0xff;
 	return a;
 }
@@ -653,17 +665,17 @@ static void do_bop(type8 b, type8 a)
 		LOG(("no bop???"));
 	if (b == 0x40)
 	{
-		arg1[0] ^= (1 << a);	/* bchg */
+		ins.arg1[0] ^= (1 << a);	/* bchg */
 		LOG(("bchg"));
 	}
 	if (b == 0x80)
 	{
-		arg1[0] &= ((1 << a) ^ 0xff);	/* bclr */
+		ins.arg1[0] &= ((1 << a) ^ 0xff);	/* bclr */
 		LOG(("bclr"));
 	}
 	if (b == 0xc0)
 	{
-		arg1[0] |= (1 << a);	/* bset */
+		ins.arg1[0] |= (1 << a);	/* bset */
 		LOG(("bset"));
 	}
 }
@@ -671,24 +683,23 @@ static void do_bop(type8 b, type8 a)
 static void check_btst(void)
 {
 	LOG(("btst"));
-	set_info((type8)(byte2 & 0x3f));
+	set_info((type8)(ins.byte2 & 0x3f));
 	set_arg1();
-	set_arg2(1, byte1);
-	do_bop(byte2, arg2[0]);
+	set_arg2(1, ins.byte1);
+	do_bop(ins.byte2, ins.arg2[0]);
 }
 
 static void check_lea(void)
 {
 	LOG(("lea"));
-	if ((byte2 & 0xc0) == 0xc0)
+	if ((ins.byte2 & 0xc0) == 0xc0)
 	{
-		set_info(byte2);
-		opsize = 2;
+		set_info(ins.byte2);
+		ins.opsize = SIZE_LONG;
 		set_arg1();
-		set_arg2(0, byte1);
-		write_w(arg2, 0);
-		if (is_reversible)
-			write_l(arg2, arg1i);
+		set_arg2(0, ins.byte1);
+		if (ins.is_reversible)
+			write_l(ins.arg2, ins.arg1i);
 		else
 			ms_fatal("illegal addressing mode for LEA");
 	}
@@ -705,15 +716,15 @@ static void check_movem(void)
 	type16 mask, i;
 
 	LOG(("movem"));
-	set_info((type8)(byte2 - 0x40));
+	set_info((type8)(ins.byte2 - 0x40));
 	read_word();
-	mask = (type16)(byte1 << 8 | byte2);
+	mask = (type16)(ins.byte1 << 8 | ins.byte2);
 	for (i = 0; i < 16; i++)
 	{
 		if (mask & 1 << i)
 		{
 			set_arg1();
-			arg_write(arg1, opsize, read_reg(REG_A7 - i, opsize));
+			arg_write(ins.arg1, ins.opsize, read_reg(REG_A7 - i, ins.opsize));
 		}
 	}
 }
@@ -726,15 +737,15 @@ static void check_movem2(void)
 	type16 mask, i;
 
 	LOG(("movem (2)"));
-	set_info((type8)(byte2 - 0x40));
+	set_info((type8)(ins.byte2 - 0x40));
 	read_word();
-	mask = (type16)(byte1 << 8 | byte2);
+	mask = (type16)(ins.byte1 << 8 | ins.byte2);
 	for (i = 0; i < 16; i++)
 	{
 		if (mask & 1 << i)
 		{
 			set_arg1();
-			write_reg(REG_D0 + i, opsize, arg_read(arg1, opsize));
+			write_reg(REG_D0 + i, ins.opsize, arg_read(ins.arg1, ins.opsize));
 		}
 	}
 }
@@ -766,11 +777,11 @@ static void logic_immediate(enum logic_op op)
 	static const char *const names[] = { "eor", "and", "or" };
 
 	(void)names;
-	if (byte2 == 0x3c || byte2 == 0x7c)
+	if (ins.byte2 == 0x3c || ins.byte2 == 0x7c)
 	{
 		read_word();
-		LOG(("%s_ccr #%.2x", names[op], byte2));
-		ccr_set((type8)logic(op, ccr_get(), byte2));
+		LOG(("%s_ccr #%.2x", names[op], ins.byte2));
+		ccr_set((type8)logic(op, ccr_get(), ins.byte2));
 	}
 	else
 	{
@@ -786,12 +797,12 @@ static void ops_00_0f(void)
 {
 	type8 l1c;
 
-	if (byte1 & 1)
+	if (ins.byte1 & 1)
 	{
 		check_btst();
 		return;
 	}
-	switch (byte1)
+	switch (ins.byte1)
 	{
 	case 0x00:
 		logic_immediate(LOGIC_OR);
@@ -817,11 +828,11 @@ static void ops_00_0f(void)
 
 	case 0x08:
 		/* bit operations (immediate) */
-		set_info((type8)(byte2 & 0x3f));
+		set_info((type8)(ins.byte2 & 0x3f));
 		l1c = (effective(emu_cpu.pc))[1];
 		emu_cpu.pc += 2;
 		set_arg1();
-		do_bop(byte2, l1c);
+		do_bop(ins.byte2, l1c);
 		break;
 
 	case 0x0a:
@@ -845,16 +856,81 @@ static void ops_00_0f(void)
 static void op_move(void)
 {
 	static const type8 size_bits[4] = { 0, 0x00, 0x80, 0x40 };
-	type8 size = size_bits[byte1 >> 4], l1c;
+	type8 size = size_bits[ins.byte1 >> 4], l1c;
 
 	LOG(("%s", size == 0x00 ? "move.b" : size == 0x80 ? "move.l" : "move.w"));
-	set_info((type8)((byte2 & 0x3f) | size));
+	set_info((type8)((ins.byte2 & 0x3f) | size));
 	set_arg1();
 	swap_args();
-	l1c = (byte1 >> 1 & 0x07) | (byte2 >> 3 & 0x18) | (byte1 << 5 & 0x20);
+	l1c = (ins.byte1 >> 1 & 0x07) | (ins.byte2 >> 3 & 0x18) | (ins.byte1 << 5 & 0x20);
 	set_info((type8)(l1c | size));
 	set_arg1();
 	do_move();
+}
+
+/* The operands of the two-operand instructions: arg1 is what byte2 gives and
+   arg2 the data register of byte1, or the other way round if byte1 is
+   even, so that arg1 is where the result goes. */
+static void set_args_dx(void)
+{
+	set_info(ins.byte2);
+	set_arg1();
+	set_arg2(1, ins.byte1);
+	if ((ins.byte1 & 0x01) == 0)
+		swap_args();
+}
+
+/* The size of an instruction whose other operand is an address register:
+   long if byte1 is odd, else word. */
+static void set_info_ax(void)
+{
+	set_info((type8)(ins.byte2 & ((ins.byte1 & 0x01) ? 0xbf : 0x7f)));
+}
+
+/* ADD and SUB, by do_add() or do_sub() */
+static void add_or_sub(void (*operation)(type8 address))
+{
+	if ((ins.byte2 & 0xc0) == 0xc0)
+	{
+		set_info_ax();
+		set_arg1();
+		set_arg2_nosize(0, ins.byte1);
+		swap_args();
+		operation(1);
+	}
+	else
+	{
+		set_args_dx();
+		operation(0);
+	}
+}
+
+/* EXG: the operands are the data (or address) registers of byte2 and
+   byte1. */
+static void op_exg(int dx2, int dx1)
+{
+	type32 tmp32;
+
+	ins.opsize = SIZE_LONG;
+	set_arg2(dx2, (type8)(ins.byte2 << 1));
+	swap_args();
+	set_arg2(dx1, ins.byte1);
+	tmp32 = read_l(ins.arg1);
+	write_l(ins.arg1, read_l(ins.arg2));
+	write_l(ins.arg2, tmp32);
+}
+
+static void op_bsr(void)
+{
+	LOG(("bsr"));
+	push(ins.byte2 == 0 ? emu_cpu.pc + 2 : emu_cpu.pc);
+	branch(ins.byte2);
+}
+
+static void op_rts(void)
+{
+	LOG(("rts\n"));
+	emu_cpu.pc = pop();
 }
 
 /* 40-4F various commands */
@@ -862,9 +938,9 @@ static void op_move(void)
 static void op_clr(void)
 {
 	LOG(("clr"));
-	set_info(byte2);
+	set_info(ins.byte2);
 	set_arg1();
-	arg_write(arg1, opsize, 0);
+	arg_write(ins.arg1, ins.opsize, 0);
 	emu_cpu.nflag = emu_cpu.cflag = 0;
 	emu_cpu.zflag = 0xff;
 }
@@ -873,19 +949,18 @@ static void op_clr(void)
 static void op_move_ccr(void)
 {
 	LOG(("move_ccr"));
-	set_info((type8)(byte2 & 0x7f));
+	set_info((type8)(ins.byte2 & 0x7f));
 	set_arg1();
-	byte2 = arg1[1];
-	ccr_set(byte2);
+	ccr_set(ins.arg1[1]);
 }
 
 static void op_neg(void)
 {
 	LOG(("neg"));
-	set_info(byte2);
+	set_info(ins.byte2);
 	set_arg1();
-	arg_write(arg1, opsize, 0 - arg_read(arg1, opsize));
-	emu_cpu.cflag = arg_read(arg1, opsize) ? 0xff : 0;
+	arg_write(ins.arg1, ins.opsize, 0 - arg_read(ins.arg1, ins.opsize));
+	emu_cpu.cflag = arg_read(ins.arg1, ins.opsize) ? 0xff : 0;
 	emu_cpu.vflag = 0;
 	set_flags();
 }
@@ -893,10 +968,10 @@ static void op_neg(void)
 static void op_not(void)
 {
 	LOG(("not"));
-	set_info(byte2);
+	set_info(ins.byte2);
 	set_arg1();
-	tmparg[0] = tmparg[1] = tmparg[2] = tmparg[3] = 0xff;
-	arg2 = tmparg;
+	ins.tmparg[0] = ins.tmparg[1] = ins.tmparg[2] = ins.tmparg[3] = 0xff;
+	ins.arg2 = ins.tmparg;
 	do_logic(LOGIC_EOR);
 }
 
@@ -905,51 +980,51 @@ static void op_48(void)
 {
 	type32 tmp32;
 
-	if ((byte2 & 0xf8) == 0x40)
+	if ((ins.byte2 & 0xf8) == 0x40)
 	{
 		LOG(("swap"));
-		opsize = 2;	/* SWAP */
-		admode = 0;
-		regnr = byte2 & 0x07;
+		ins.opsize = SIZE_LONG;	/* SWAP */
+		ins.admode = 0;
+		ins.regnr = ins.byte2 & 0x07;
 		set_arg1();
-		tmp32 = read_w(arg1);
-		write_w(arg1, read_w(arg1 + 2));
-		write_w(arg1 + 2, (type16)tmp32);
+		tmp32 = read_w(ins.arg1);
+		write_w(ins.arg1, read_w(ins.arg1 + 2));
+		write_w(ins.arg1 + 2, (type16)tmp32);
 		set_flags();
 	}
-	else if ((byte2 & 0xf8) == 0x80)
+	else if ((ins.byte2 & 0xf8) == 0x80)
 	{
 		LOG(("ext.w"));
-		opsize = 1;	/* EXT.W */
-		admode = 0;
-		regnr = byte2 & 0x07;
+		ins.opsize = SIZE_WORD;	/* EXT.W */
+		ins.admode = 0;
+		ins.regnr = ins.byte2 & 0x07;
 		set_arg1();
-		if (arg1[1] > 0x7f)
-			arg1[0] = 0xff;
+		if (ins.arg1[1] > 0x7f)
+			ins.arg1[0] = 0xff;
 		else
-			arg1[0] = 0;
+			ins.arg1[0] = 0;
 		set_flags();
 	}
-	else if ((byte2 & 0xf8) == 0xc0)
+	else if ((ins.byte2 & 0xf8) == 0xc0)
 	{
 		LOG(("ext.l"));
-		opsize = 2;	/* EXT.L */
-		admode = 0;
-		regnr = byte2 & 0x07;
+		ins.opsize = SIZE_LONG;	/* EXT.L */
+		ins.admode = 0;
+		ins.regnr = ins.byte2 & 0x07;
 		set_arg1();
-		if (read_w(arg1 + 2) > 0x7fff)
-			write_w(arg1, 0xffff);
+		if (read_w(ins.arg1 + 2) > 0x7fff)
+			write_w(ins.arg1, 0xffff);
 		else
-			write_w(arg1, 0);
+			write_w(ins.arg1, 0);
 		set_flags();
 	}
-	else if ((byte2 & 0xc0) == 0x40)
+	else if ((ins.byte2 & 0xc0) == 0x40)
 	{
 		LOG(("pea"));
-		set_info((type8)((byte2 & 0x3f) | 0x80));	/* PEA */
+		set_info((type8)((ins.byte2 & 0x3f) | 0x80));	/* PEA */
 		set_arg1();
-		if (is_reversible)
-			push(arg1i);
+		if (ins.is_reversible)
+			push(ins.arg1i);
 		else
 			ms_fatal("illegal addressing mode for PEA");
 	}
@@ -963,7 +1038,7 @@ static void op_48(void)
 static void op_tst(void)
 {
 	LOG(("tst"));
-	set_info(byte2);
+	set_info(ins.byte2);
 	set_arg1();
 	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();
@@ -972,36 +1047,34 @@ static void op_tst(void)
 /* [3290] 0x4E: RTS, NOP, JMP and JSR */
 static void op_4e(void)
 {
-	if (byte2 == 0x75)
+	if (ins.byte2 == 0x75)
 	{
-		/* RTS */
-		LOG(("rts\n"));
-		emu_cpu.pc = pop();
+		op_rts();
 	}
-	else if (byte2 == 0x71)
+	else if (ins.byte2 == 0x71)
 	{
 		/* NOP */
 		LOG(("nop"));
 	}
-	else if ((byte2 & 0xc0) == 0xc0)
+	else if ((ins.byte2 & 0xc0) == 0xc0)
 	{
 		/* indir JMP */
 		LOG(("jmp"));
-		set_info((type8)(byte2 | 0xc0));
+		set_info((type8)(ins.byte2 | 0xc0));
 		set_arg1();
-		if (is_reversible)
-			emu_cpu.pc = arg1i;
+		if (ins.is_reversible)
+			emu_cpu.pc = ins.arg1i;
 		else
 			ms_fatal("illegal addressing mode for JMP");
 	}
-	else if ((byte2 & 0xc0) == 0x80)
+	else if ((ins.byte2 & 0xc0) == 0x80)
 	{
 		LOG(("jsr"));
-		set_info((type8)(byte2 | 0xc0));		/* indir JSR */
+		set_info((type8)(ins.byte2 | 0xc0));		/* indir JSR */
 		set_arg1();
 		push(emu_cpu.pc);
-		if (is_reversible)
-			emu_cpu.pc = arg1i;
+		if (ins.is_reversible)
+			emu_cpu.pc = ins.arg1i;
 		else
 			ms_fatal("illegal addressing mode for JSR");
 	}
@@ -1012,31 +1085,31 @@ static void op_4e(void)
 /* 40-4F: the instructions above by an even first byte; an odd one is LEA. */
 static void ops_40_4f(void)
 {
-	if (byte1 & 0x01)
+	if (ins.byte1 & 0x01)
 	{
 		check_lea();
 		return;
 	}
-	switch (byte1)
+	switch (ins.byte1)
 	{
 	case 0x40:
 		/* [31d5] */
 		ms_fatal("unimplemented instructions NEGX and MOVE SR,xx");
 		break;
 	case 0x42:
-		if ((byte2 & 0xc0) == 0xc0)
+		if ((ins.byte2 & 0xc0) == 0xc0)
 			ms_fatal("unimplemented instruction MOVE CCR,xx");
 		else
 			op_clr();
 		break;
 	case 0x44:
-		if ((byte2 & 0xc0) == 0xc0)
+		if ((ins.byte2 & 0xc0) == 0xc0)
 			op_move_ccr();
 		else
 			op_neg();
 		break;
 	case 0x46:
-		if ((byte2 & 0xc0) == 0xc0)
+		if ((ins.byte2 & 0xc0) == 0xc0)
 			ms_fatal("unimplemented instruction MOVE xx,SR");
 		else
 			op_not();
@@ -1045,7 +1118,7 @@ static void ops_40_4f(void)
 		op_48();
 		break;
 	case 0x4a:
-		if ((byte2 & 0xc0) == 0xc0)
+		if ((ins.byte2 & 0xc0) == 0xc0)
 			ms_fatal("unimplemented instruction TAS");
 		else
 			op_tst();
@@ -1064,240 +1137,138 @@ static void ops_50_5f(void)
 {
 	type8 l1c, address;
 
-	switch (byte1 >> 1)
+	if ((ins.byte2 & 0xc0) == 0xc0)
 	{
-	case 0x28: case 0x29: case 0x2a: case 0x2b:
-	case 0x2c: case 0x2d: case 0x2e: case 0x2f:
-
-		if ((byte2 & 0xc0) == 0xc0)
+		set_info((type8)(ins.byte2 & 0x3f));
+		set_arg1();
+		if (ins.admode == 1)
 		{
-			set_info((type8)(byte2 & 0x3f));
-			set_arg1();
-			if (admode == 1)
+			/* DBcc */
+			LOG(("dbcc"));
+			if (condition(ins.byte1) == 0)
 			{
-				/* DBcc */
-				LOG(("dbcc"));
-				if (condition(byte1) == 0)
-				{
-					/* The counter is the low word of Dn, n as for An */
-					arg1 = reg_align((type8 *) &emu_cpu.dreg[regnr], SIZE_WORD);
-					write_w(arg1, (type16)(read_w(arg1) - 1));
-					if (read_w(arg1) != 0xffff)
-						branch(0);
-					else
-						emu_cpu.pc += 2;
-				}
+				/* The counter is the low word of Dn, n as for An */
+				ins.arg1 = reg_align((type8 *) &emu_cpu.dreg[ins.regnr], SIZE_WORD);
+				write_w(ins.arg1, (type16)(read_w(ins.arg1) - 1));
+				if (read_w(ins.arg1) != 0xffff)
+					branch(0);
 				else
 					emu_cpu.pc += 2;
 			}
 			else
-			{
-				/* Scc */
-				LOG(("scc"));
-				arg1[0] = condition(byte1) ? 0xff : 0;
-			}
-		}
-		else
-		{
-			set_info(byte2);
-			set_arg1();
-			address = (admode == 1);
-			if (address)
-				arg1 = (type8 *) &emu_cpu.areg[regnr];	/* all of An */
-			l1c = byte1 >> 1 & 0x07;
-			tmparg[0] = tmparg[1] = tmparg[2] = 0;
-			tmparg[3] = l1c ? l1c : 8;
-			arg2 = reg_align(tmparg, opsize);
-			if ((byte1 & 0x01) == 1)
-			{
-				LOG(("subq #%.8X", arg_read_signed(arg2, opsize)));
-				do_sub(address);	/* SUBQ */
-			}
-			else
-			{
-				LOG(("addq #%.8X", arg_read_signed(arg2, opsize)));
-				do_add(address);	/* ADDQ */
-			}
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-	}
-}
-
-/* 60-6F [26ba] Bcc */
-static void ops_60_6f(void)
-{
-	switch (byte1 >> 1)
-	{
-	case 0x30:
-		if (byte1 == 0x61)
-		{
-			/* BRA, BSR */
-			LOG(("bsr"));
-			if (byte2 == 0)
-				push(emu_cpu.pc + 2);
-			else
-				push(emu_cpu.pc);
-		}
-		else
-			LOG(("bra"));
-		if ((byte1 == 0x60) && (byte2 == 0xfe))
-		{
-			ms_flush();	/* flush stdout */
-			ms_stop();	/* infinite loop - just exit */
-		}
-		branch(byte2);
-		break;
-
-	case 0x31: case 0x32: case 0x33: case 0x34:
-	case 0x35: case 0x36: case 0x37:
-
-		if (condition(byte1) == 0)
-		{
-			LOG(("beq.s"));
-			if (byte2 == 0)
 				emu_cpu.pc += 2;
 		}
 		else
 		{
-			LOG(("bra"));
-			branch(byte2);
+			/* Scc */
+			LOG(("scc"));
+			ins.arg1[0] = condition(ins.byte1) ? 0xff : 0;
 		}
-		break;
+		return;
+	}
+	set_info(ins.byte2);
+	set_arg1();
+	address = (ins.admode == 1);
+	if (address)
+		ins.arg1 = (type8 *) &emu_cpu.areg[ins.regnr];	/* all of An */
+	l1c = ins.byte1 >> 1 & 0x07;
+	ins.tmparg[0] = ins.tmparg[1] = ins.tmparg[2] = 0;
+	ins.tmparg[3] = l1c ? l1c : 8;
+	ins.arg2 = reg_align(ins.tmparg, ins.opsize);
+	if ((ins.byte1 & 0x01) == 1)
+	{
+		LOG(("subq #%.8X", arg_read_signed(ins.arg2, ins.opsize)));
+		do_sub(address);	/* SUBQ */
+	}
+	else
+	{
+		LOG(("addq #%.8X", arg_read_signed(ins.arg2, ins.opsize)));
+		do_add(address);	/* ADDQ */
+	}
+}
 
-	default:
-		ms_fatal("Constants aren't and variables don't");
+/* 60-6F [26ba] BRA, BSR, Bcc */
+static void ops_60_6f(void)
+{
+	if (ins.byte1 == 0x61)
+		op_bsr();
+	else if (ins.byte1 == 0x60)
+	{
+		LOG(("bra"));
+		if (ins.byte2 == 0xfe)
+		{
+			ms_flush();	/* flush stdout */
+			ms_stop();	/* infinite loop - just exit */
+		}
+		branch(ins.byte2);
+	}
+	else if (condition(ins.byte1) == 0)
+	{
+		LOG(("beq.s"));
+		if (ins.byte2 == 0)
+			emu_cpu.pc += 2;
+	}
+	else
+	{
+		LOG(("bra"));
+		branch(ins.byte2);
 	}
 }
 
 /* 70-7F [260a] MOVEQ */
 static void ops_70_7f(void)
 {
-	switch (byte1 >> 1)
-	{
-	case 0x38: case 0x39: case 0x3a: case 0x3b:
-	case 0x3c: case 0x3d: case 0x3e: case 0x3f:
-
-		LOG(("moveq"));
-		arg1 = (type8 *) & emu_cpu.dreg[byte1 >> 1 & 0x07];
-		if (byte2 > 127)
-			emu_cpu.nflag = arg1[0] = arg1[1] = arg1[2] = 0xff;
-		else
-			emu_cpu.nflag = arg1[0] = arg1[1] = arg1[2] = 0;
-		arg1[3] = byte2;
-		emu_cpu.zflag = byte2 ? 0 : 0xff;
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-	}
+	LOG(("moveq"));
+	ins.arg1 = (type8 *) & emu_cpu.dreg[ins.byte1 >> 1 & 0x07];
+	if (ins.byte2 > 127)
+		emu_cpu.nflag = ins.arg1[0] = ins.arg1[1] = ins.arg1[2] = 0xff;
+	else
+		emu_cpu.nflag = ins.arg1[0] = ins.arg1[1] = ins.arg1[2] = 0;
+	ins.arg1[3] = ins.byte2;
+	emu_cpu.zflag = ins.byte2 ? 0 : 0xff;
 }
 
-/* 80-8F [2f36] */
+/* 80-8F [2f36] OR */
 static void ops_80_8f(void)
 {
-	switch (byte1 >> 1)
-	{
-	case 0x40: case 0x41: case 0x42: case 0x43:
-	case 0x44: case 0x45: case 0x46: case 0x47:
-
-		if ((byte2 & 0xc0) == 0xc0)
-			ms_fatal("unimplemented instructions DIVS and DIVU");
-		else if (((byte2 & 0xf0) == 0) && ((byte1 & 0x01) != 0))
-			ms_fatal("unimplemented instruction SBCD");
-		else
-		{
-			LOG(("or?"));
-			set_info(byte2);
-			set_arg1();
-			set_arg2(1, byte1);
-			if ((byte1 & 0x01) == 0)
-				swap_args();
-			do_logic(LOGIC_OR);
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-	}
+	if ((ins.byte2 & 0xc0) == 0xc0)
+		ms_fatal("unimplemented instructions DIVS and DIVU");
+	if (((ins.byte2 & 0xf0) == 0) && ((ins.byte1 & 0x01) != 0))
+		ms_fatal("unimplemented instruction SBCD");
+	LOG(("or?"));
+	set_args_dx();
+	do_logic(LOGIC_OR);
 }
 
 /* 90-9F [3005] SUB */
 static void ops_90_9f(void)
 {
-	switch (byte1 >> 1)
-	{
-	case 0x48: case 0x49: case 0x4a: case 0x4b:
-	case 0x4c: case 0x4d: case 0x4e: case 0x4f:
-
-		LOG(("sub"));
-		if ((byte2 & 0xc0) == 0xc0)
-		{
-			if ((byte1 & 0x01) == 1)
-				set_info((type8)(byte2 & 0xbf));
-			else
-				set_info((type8)(byte2 & 0x7f));
-			set_arg1();
-			set_arg2_nosize(0, byte1);
-			swap_args();
-			do_sub(1);
-		}
-		else
-		{
-			set_info(byte2);
-			set_arg1();
-			set_arg2(1, byte1);
-			if ((byte1 & 0x01) == 0)
-				swap_args();
-			do_sub(0);
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-	}
+	LOG(("sub"));
+	add_or_sub(do_sub);
 }
 
 /* A0-AF various special commands [LINE_A] */
 static void ops_a0_af(void)
 {
-	switch (byte1 >> 1)
+	switch (ins.byte1 >> 1)
 	{
 	case 0x50: case 0x56: case 0x57:		/* [2521] */
-		do_line_a(byte2);
-		LOG(("LINE_A A0%.2X", byte2));
+		do_line_a(ins.byte2);
+		LOG(("LINE_A A0%.2X", ins.byte2));
 		break;
 
 	case 0x51:
-		LOG(("rts\n"));
-		emu_cpu.pc = pop();	/* RTS */
+		op_rts();
 		break;
 
 	case 0x52:
-		LOG(("bsr"));
-		if (byte2 == 0)
-			push(emu_cpu.pc + 2);	/* BSR */
-		else
-			push(emu_cpu.pc);
-		branch(byte2);
+		op_bsr();
 		break;
 
-	case 0x53:
-		if ((byte2 & 0xc0) == 0xc0)
-		{
-			/* TST [321d] */
+	case 0x53:	/* TST [321d] */
+		if ((ins.byte2 & 0xc0) == 0xc0)
 			ms_fatal("unimplemented instructions LINE_A #$6C0-#$6FF");
-		}
-		else
-		{
-			LOG(("tst"));
-			set_info(byte2);
-			set_arg1();
-			emu_cpu.cflag = emu_cpu.vflag = 0;
-			set_flags();
-		}
+		op_tst();
 		break;
 
 	case 0x54:
@@ -1310,170 +1281,65 @@ static void ops_a0_af(void)
 	}
 }
 
-/* B0-BF [2fe4] */
+/* B0-BF [2fe4] CMP, EOR */
 static void ops_b0_bf(void)
 {
-	switch (byte1 >> 1)
+	if ((ins.byte2 & 0xc0) == 0xc0)
 	{
-	case 0x58: case 0x59: case 0x5a: case 0x5b:
-	case 0x5c: case 0x5d: case 0x5e: case 0x5f:
-
-		if ((byte2 & 0xc0) == 0xc0)
-		{
-			LOG(("cmp"));
-			if ((byte1 & 0x01) == 1)
-				set_info((type8)(byte2 & 0xbf));
-			else
-				set_info((type8)(byte2 & 0x7f));
-			set_arg1();
-			set_arg2(0, byte1);
-			swap_args();
-			do_cmp();	/* CMP */
-		}
-		else
-		{
-			if ((byte1 & 0x01) == 0)
-			{
-				LOG(("cmp"));
-				set_info(byte2);
-				set_arg1();
-				set_arg2(1, byte1);
-				swap_args();
-				do_cmp();	/* CMP */
-			}
-			else
-			{
-				LOG(("eor"));
-				set_info(byte2);
-				set_arg1();
-				set_arg2(1, byte1);
-				do_logic(LOGIC_EOR);	/* EOR */
-			}
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
+		LOG(("cmp"));
+		set_info_ax();
+		set_arg1();
+		set_arg2(0, ins.byte1);
+		swap_args();
+		do_cmp();
+		return;
+	}
+	set_args_dx();
+	if ((ins.byte1 & 0x01) == 0)
+	{
+		LOG(("cmp"));
+		do_cmp();
+	}
+	else
+	{
+		LOG(("eor"));
+		do_logic(LOGIC_EOR);
 	}
 }
 
 /* C0-CF [2f52] EXG, AND */
 static void ops_c0_cf(void)
 {
-	type32 tmp32;
-
-	switch (byte1 >> 1)
+	if ((ins.byte2 & 0xc0) == 0xc0)
+		ms_fatal("unimplemented instructions MULU and MULS");
+	if ((ins.byte1 & 0x01) && (ins.byte2 & 0xf8) == 0x40)
 	{
-	case 0x60: case 0x61: case 0x62: case 0x63:
-	case 0x64: case 0x65: case 0x66: case 0x67:
-
-		if ((byte1 & 0x01) == 0)
-		{
-			if ((byte2 & 0xc0) == 0xc0)
-				ms_fatal("unimplemented instruction MULU");
-			else
-			{
-				/* AND */
-				LOG(("and"));
-				set_info(byte2);
-				set_arg1();
-				set_arg2(1, byte1);
-				if ((byte1 & 0x01) == 0)
-					swap_args();
-				do_logic(LOGIC_AND);
-			}
-		}
-		else
-		{
-			if ((byte2 & 0xf8) == 0x40)
-			{
-				LOG(("exg (dx)"));
-				opsize = 2;	/* EXG Dx,Dx */
-				set_arg2(1, (type8)(byte2 << 1));
-				swap_args();
-				set_arg2(1, byte1);
-				tmp32 = read_l(arg1);
-				write_l(arg1, read_l(arg2));
-				write_l(arg2, tmp32);
-			}
-			else if ((byte2 & 0xf8) == 0x48)
-			{
-				opsize = 2;	/* EXG Ax,Ax */
-				LOG(("exg (ax)"));
-				set_arg2(0, (type8)(byte2 << 1));
-				swap_args();
-				set_arg2(0, byte1);
-				tmp32 = read_l(arg1);
-				write_l(arg1, read_l(arg2));
-				write_l(arg2, tmp32);
-			}
-			else if ((byte2 & 0xf8) == 0x88)
-			{
-				opsize = 2;	/* EXG Dx,Ax */
-				LOG(("exg (dx,ax)"));
-				set_arg2(0, (type8)(byte2 << 1));
-				swap_args();
-				set_arg2(1, byte1);
-				tmp32 = read_l(arg1);
-				write_l(arg1, read_l(arg2));
-				write_l(arg2, tmp32);
-			}
-			else
-			{
-				if ((byte2 & 0xc0) == 0xc0)
-					ms_fatal("unimplemented instruction MULS");
-				else
-				{
-					set_info(byte2);
-					set_arg1();
-					set_arg2(1, byte1);
-					if ((byte1 & 0x01) == 0)
-						swap_args();
-					do_logic(LOGIC_AND);
-				}
-			}
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
+		LOG(("exg (dx)"));
+		op_exg(1, 1);
+	}
+	else if ((ins.byte1 & 0x01) && (ins.byte2 & 0xf8) == 0x48)
+	{
+		LOG(("exg (ax)"));
+		op_exg(0, 0);
+	}
+	else if ((ins.byte1 & 0x01) && (ins.byte2 & 0xf8) == 0x88)
+	{
+		LOG(("exg (dx,ax)"));
+		op_exg(0, 1);
+	}
+	else
+	{
+		LOG(("and"));
+		set_args_dx();
+		do_logic(LOGIC_AND);
 	}
 }
 
 /* D0-DF [2fc8] ADD */
 static void ops_d0_df(void)
 {
-	switch (byte1 >> 1)
-	{
-	case 0x68: case 0x69: case 0x6a: case 0x6b:
-	case 0x6c: case 0x6d: case 0x6e: case 0x6f:
-
-		LOG(("add"));
-		if ((byte2 & 0xc0) == 0xc0)
-		{
-			if ((byte1 & 0x01) == 1)
-				set_info((type8)(byte2 & 0xbf));
-			else
-				set_info((type8)(byte2 & 0x7f));
-			set_arg1();
-			set_arg2_nosize(0, byte1);
-			swap_args();
-			do_add(1);
-		}
-		else
-		{
-			set_info(byte2);
-			set_arg1();
-			set_arg2(1, byte1);
-			if ((byte1 & 0x01) == 0)
-				swap_args();
-			do_add(0);
-		}
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
-	}
+	LOG(("add"));
+	add_or_sub(do_add);
 }
 
 /*
@@ -1484,12 +1350,12 @@ static void do_shift(type8 left, type8 rotate, type8 steps)
 {
 	type32 top, value;
 
-	if (opsize > SIZE_LONG)
+	if (ins.opsize > SIZE_LONG)
 		return;
-	top = (type32)1 << ((8 << opsize) - 1);
+	top = (type32)1 << ((8 << ins.opsize) - 1);
 	while (steps-- > 0)
 	{
-		value = arg_read(arg1, opsize);
+		value = arg_read(ins.arg1, ins.opsize);
 		if (left)
 		{
 			emu_cpu.cflag = value & top ? 0xff : 0;	/* [3527] */
@@ -1504,52 +1370,40 @@ static void do_shift(type8 left, type8 rotate, type8 steps)
 			if (emu_cpu.cflag && rotate)
 				value |= top;
 		}
-		arg_write(arg1, opsize, value);
+		arg_write(ins.arg1, ins.opsize, value);
 	}
 }
 
 /* E0-EF [3479] LSR ASL ROR ROL */
 static void ops_e0_ef(void)
 {
-	type8 l1c;
+	type8 steps, kind;	/* kind 3 is a rotate */
 
-	switch (byte1 >> 1)
+	LOG(("lsr,asl,ror,rol"));
+	if ((ins.byte2 & 0xc0) == 0xc0)
 	{
-	case 0x70: case 0x71: case 0x72: case 0x73:
-	case 0x74: case 0x75: case 0x76: case 0x77:
-
-		LOG(("lsr,asl,ror,rol"));
-		if ((byte2 & 0xc0) == 0xc0)
+		set_info((type8)(ins.byte2 & 0xbf));		/* OP Dx */
+		set_arg1();
+		steps = 1;
+		kind = (ins.byte1 >> 1) & 0x03;
+	}
+	else
+	{
+		set_info((type8)(ins.byte2 & 0xc7));
+		set_arg1();
+		if ((ins.byte2 & 0x20) == 0)
 		{
-			set_info((type8)(byte2 & 0xbf));		/* OP Dx */
-			set_arg1();
-			l1c = 1;	/* steps=1 */
-			byte2 = (byte1 >> 1) & 0x03;
+			/* immediate */
+			steps = (ins.byte1 >> 1) & 0x07;
+			if (steps == 0)
+				steps = 8;
 		}
 		else
-		{
-			set_info((type8)(byte2 & 0xc7));
-			set_arg1();
-			if ((byte2 & 0x20) == 0)
-			{
-				/* immediate */
-				l1c = (byte1 >> 1) & 0x07;
-				if (l1c == 0)
-					l1c = 8;
-			}
-			else
-			{
-				l1c = (type8)read_reg(byte1 >> 1 & 0x07, SIZE_BYTE);
-			}
-			byte2 = (byte2 >> 3) & 0x03;
-		}
-		do_shift(byte1 & 0x01, byte2 == 3, l1c);
-		set_flags();
-		break;
-
-	default:
-		ms_fatal("Constants aren't and variables don't");
+			steps = (type8)read_reg(ins.byte1 >> 1 & 0x07, SIZE_BYTE);
+		kind = (ins.byte2 >> 3) & 0x03;
 	}
+	do_shift(ins.byte1 & 0x01, kind == 3, steps);
+	set_flags();
 }
 
 /* F0-FF [24f3] LINE_F */
@@ -1572,13 +1426,13 @@ static void ops_f0_ff(void)
 	else
 	{
 		/* programmable shortcuts from table */
-		LOG(("LINK: %.2X,%.2X", byte1, byte2));
-		ptr = (byte1 & 7) << 8 | byte2;
+		LOG(("LINK: %.2X,%.2X", ins.byte1, ins.byte2));
+		ptr = (ins.byte1 & 7) << 8 | ins.byte2;
 		if (ptr >= emu_game.fl_size)
 		{
-			if ((byte1 & 8) == 0)
+			if ((ins.byte1 & 8) == 0)
 				push(emu_cpu.pc);
-			ptr = byte1 << 8 | byte2 | 0x0800;
+			ptr = ins.byte1 << 8 | ins.byte2 | 0x0800;
 			ptr = emu_game.fl_tab + 2 * (ptr ^ 0xffff);
 			emu_cpu.pc = (type32) ptr + (type16s) read_w(effective(ptr));
 		}
@@ -1611,7 +1465,7 @@ type8 ms_rungame(void)
 	LOG(("%.8X: ", emu_cpu.pc));
 	emu_cpu.i_count++;
 	read_word();
-	ops[byte1 >> 4]();
+	ops[ins.byte1 >> 4]();
 	LOG(("\n"));
 	return emu_cpu.running;
 }

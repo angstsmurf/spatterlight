@@ -240,3 +240,12 @@ damaged:
 	free(out);
 	return 0;
 }
+
+type8 *amiga_disk_read_game(const type8 *image, size_t size, const char *path,
+	type32 *length)
+{
+	type8 *file = amiga_disk_read(image, size, path, length);
+	const char *slash = strrchr(path, '/');
+
+	return file || !slash ? file : amiga_disk_read(image, size, slash + 1, length);
+}

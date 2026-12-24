@@ -474,6 +474,7 @@ int st_disk_ipf_sectors(const type8 *ipf, size_t size,
 
 #define STX_HEADER 16
 #define STX_RECORD 16
+#define STX_SECTOR 512
 #define STX_NO_DATA 0x18 /* status: record not found, or checksum error */
 
 int st_disk_stx_sectors(const type8 *stx, size_t size,
@@ -502,13 +503,14 @@ int st_disk_stx_sectors(const type8 *stx, size_t size,
 		id[1] = record[14] >> 7;
 		if (!(flags & 1))
 		{
-			if (count * 512 > length - STX_RECORD)
+			if (count * STX_SECTOR > length - STX_RECORD)
 				return 0;
 			for (n = 0; n < (int)count; n++)
 			{
 				id[2] = (type8)(n + 1);
 				id[3] = 2;
-				if (!visit(context, id[0], id[1], id, record + STX_RECORD + n * 512, 512))
+				if (!visit(context, id[0], id[1], id, record + STX_RECORD + n * STX_SECTOR,
+						STX_SECTOR))
 					return 0;
 			}
 		}

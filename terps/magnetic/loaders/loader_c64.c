@@ -60,15 +60,15 @@ struct c64_game
 
 static const struct c64_game c64_games[] = {
 	{ LDR_PAWN, "PAWN", 0, 2, 0x3FB0,
-	  { 0x3DE6, 2, { 0 }, { 0x4E, 0x71 }, 1 },
+	  { 0x3DE6, 2, { 0 }, { LDR_NOP }, 1 },
 	  { 4, 26, 13, 23, 0, 8, 29, 5, 18, 19, 3, 9, 12, 11, 16, 22,
 	    17, 21, 28, 6, 27, 25, 24, 2, 1, 20, 14, 7, 15, 10, -1, -1 } },
 	{ LDR_GUILD, "SWAG", 1, 2, 0x6CAC,
-	  { 0x6C52, 2, { 0 }, { 0x4E, 0x71 }, 1 },
+	  { 0x6C52, 2, { 0 }, { LDR_NOP }, 1 },
 	  { 9, 17, 20, 0, 26, 19, 11, 12, 4, 5, 2, 13, 14, 8, 6, 1,
 	    15, 16, 3, 24, 21, 28, 22, 25, 18, 23, 7, 10, 27, -1, -1, -1 } },
 	{ LDR_JINXTER, "ARSE", 2, 2, 0x488C,
-	  { 0x4310, 2, { 0 }, { 0x4E, 0x71 }, 1 },
+	  { 0x4310, 2, { 0 }, { LDR_NOP }, 1 },
 	  { 4, 0, 5, 6, 7, -1, 8, 1, 9, 10, 11, 12, 13, 14, 15, 16,
 	    17, 2, 3, 27, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 26, 26 } },
 	{ LDR_CORRUPTION, "COKE", 3, 2, 0x4336,
@@ -76,7 +76,7 @@ static const struct c64_game c64_games[] = {
 	  { 24, 8, 9, 25, 10, 13, 15, 16, 17, 1, 18, 23, 21, 6, 5, 4,
 	    12, 14, 2, 3, 11, 20, 7, 22, 19, 0, -1, -1, -1, -1, -1, -1 } },
 	{ LDR_FISH, "GLUG", 3, 2, 0x3F72,
-	  { 0x3A6C, 2, { 0 }, { 0x4E, 0x71 }, 1 },
+	  { 0x3A6C, 2, { 0 }, { LDR_NOP }, 1 },
 	  { 3, 21, 8, 11, 18, 16, 17, 4, 2, 5, 1, 6, 9, 10, 14, 20,
 	    22, 24, 25, 0, 15, 23, 7, 19, 13, 12, 26, -1, -1, -1, -1, -1 } },
 	{ LDR_MYTH, "GODS", 3, 1, 0x3940,
@@ -116,20 +116,20 @@ static type8 *read_image(const char *path, const struct c64_game **game)
 	return b.p;
 }
 
-struct c64_disks
+struct c64_set
 {
 	const struct c64_game *game;
-	type8 *image[2]; /* the second is 0 if it is missing or not needed */
+	type8 *disk[2];  /* the second is 0 if it is missing or not needed */
 	char *path[2];   /* in the order of their names */
 };
 
-static void free_disks(struct c64_disks *d)
+static void free_set(struct c64_set *d)
 {
 	int i;
 
 	for (i = 0; i < 2; i++)
 	{
-		free(d->image[i]);
+		free(d->disk[i]);
 		free(d->path[i]);
 	}
 	memset(d, 0, sizeof(*d));
@@ -138,10 +138,10 @@ static void free_disks(struct c64_disks *d)
 /* The callbacks of find_disks(). */
 static int take_first(void *ctx, const char *path, int given)
 {
-	struct c64_disks *d = ctx;
+	struct c64_set *d = ctx;
 
 	(void)given;
-	if (!(d->image[0] = read_image(path, &d->game)))
+	if (!(d->disk[0] = read_image(path, &d->game)))
 		return 0;
 	d->path[0] = strdup(path);
 	return 1;
@@ -149,30 +149,30 @@ static int take_first(void *ctx, const char *path, int given)
 
 static int want_more(void *ctx)
 {
-	const struct c64_disks *d = ctx;
+	const struct c64_set *d = ctx;
 
-	return d->game->sides > 1 && !d->image[1];
+	return d->game->sides > 1 && !d->disk[1];
 }
 
 /* The other side is a different disk of the same game. */
 static void take_other(void *ctx, const char *path)
 {
-	struct c64_disks *d = ctx;
+	struct c64_set *d = ctx;
 	const struct c64_game *other_game;
 	type8 *image = read_image(path, &other_game);
 
-	if (!image || other_game != d->game || !memcmp(image, d->image[0], D64_SIZE))
+	if (!image || other_game != d->game || !memcmp(image, d->disk[0], D64_SIZE))
 	{
 		free(image);
 		return;
 	}
-	d->image[1] = image;
+	d->disk[1] = image;
 	d->path[1] = strdup(path);
 }
 
 /* Finds the disks of the game path belongs to: path is a .d64 file or a
    folder with one. Returns 0 if there is no game. */
-static int find_disks(const char *path, struct c64_disks *d)
+static int find_disks(const char *path, struct c64_set *d)
 {
 	static const char *const extensions[] = { "d64", 0 };
 	static const struct ldr_disk_search search =
@@ -180,20 +180,20 @@ static int find_disks(const char *path, struct c64_disks *d)
 
 	memset(d, 0, sizeof(*d));
 	if (!ldr_find_disks(path, &search, d) || !d->path[0] ||
-		(d->image[1] && !d->path[1]))
+		(d->disk[1] && !d->path[1]))
 	{
-		free_disks(d);
+		free_set(d);
 		return 0;
 	}
 
 	if (d->path[1] && ldr_first_name(d->path[0], d->path[1]) == d->path[1])
 	{
-		type8 *image = d->image[0];
+		type8 *image = d->disk[0];
 		char *name = d->path[0];
 
-		d->image[0] = d->image[1];
+		d->disk[0] = d->disk[1];
 		d->path[0] = d->path[1];
-		d->image[1] = image;
+		d->disk[1] = image;
 		d->path[1] = name;
 	}
 	return 1;
@@ -281,9 +281,9 @@ static int add_file(const struct c64_files *files, type32 number, long scramble_
 /* Reads the file list and finds the code, which tells which image is
    which side: the first instruction of every game is 49 FA, and a
    scrambled file may be packed, with a length before the code. */
-static int read_files(const struct c64_disks *d, struct c64_files *files)
+static int read_files(const struct c64_set *d, struct c64_files *files)
 {
-	const type8 *list = d->image[0] + 2 * SECTOR;
+	const type8 *list = d->disk[0] + 2 * SECTOR;
 	type32 i, k;
 
 	memset(files, 0, sizeof(*files));
@@ -304,7 +304,7 @@ static int read_files(const struct c64_disks *d, struct c64_files *files)
 		for (k = 0; k < 2; k++)
 		{
 			const struct c64_file *file = &files->file[i];
-			const type8 *data = sector_at(d->image[k], file->track, file->sector);
+			const type8 *data = sector_at(d->disk[k], file->track, file->sector);
 			type8 plain[SECTOR];
 			int scrambled = 0;
 
@@ -319,16 +319,16 @@ static int read_files(const struct c64_disks *d, struct c64_files *files)
 			}
 			files->code = i;
 			files->scrambled = scrambled;
-			files->side[0] = files->side[3] = d->image[0];
+			files->side[0] = files->side[3] = d->disk[0];
 			if (file->side == 1 || file->side == 2)
 			{
-				files->side[file->side] = d->image[k];
-				files->side[3 - file->side] = d->image[1 - k];
+				files->side[file->side] = d->disk[k];
+				files->side[3 - file->side] = d->disk[1 - k];
 			}
 			else
 			{
-				files->side[1] = d->image[0];
-				files->side[2] = d->image[1];
+				files->side[1] = d->disk[0];
+				files->side[2] = d->disk[1];
 			}
 			return files->count > 4;
 		}
@@ -343,7 +343,7 @@ static int read_files(const struct c64_disks *d, struct c64_files *files)
    for. The second file is scrambled as if it continued the first. Files
    2 and 3 are the strings, plain, and the file after the first part of
    the code is the dictionary, scrambled. */
-static int build_mag(const struct c64_disks *d, const struct c64_files *files,
+static int build_mag(const struct c64_set *d, const struct c64_files *files,
 	struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct c64_game *g = d->game;
@@ -428,7 +428,7 @@ static void patch(struct ldr_buf *mag, type32 offset, type8 expect, const type8 
 static void fix_mag(const struct c64_game *g, struct ldr_buf *mag)
 {
 	static const type8 zero = 0, pawn_note[5] = { 0x68, 0x4B, 0x8B, 0xE0, 0x1E },
-		pawn_e0 = 0x86, guild_a[2] = { 0x4B, 0xFE }, guild_b[4] = { 0x3F, 0x06, 0x4E, 0x71 };
+		pawn_e0 = 0x86, guild_a[2] = { 0x4B, 0xFE }, guild_b[4] = { 0x3F, 0x06, LDR_NOP };
 	static const struct ldr_patch jinxter = { 0xD212, 1, { 0x50 }, { 0x58 }, 0 };
 
 	if (g->version == 0)
@@ -627,7 +627,7 @@ static int is_picture(const struct c64_files *files, type32 number)
 /* Builds a MaPi file: see loader_msdos.c. */
 struct gfx_context
 {
-	const struct c64_disks *d;
+	const struct c64_set *d;
 	const struct c64_files *files;
 };
 
@@ -648,7 +648,7 @@ static int decode_slot(void *context, type32 slot, struct ldr_picture *pic)
 	return ok;
 }
 
-static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
+static int build_gfx(const struct c64_set *d, const struct c64_files *files,
 	struct ldr_buf *out)
 {
 	struct gfx_context c;
@@ -669,23 +669,23 @@ static int c64_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
-	struct c64_disks d;
+	struct c64_set d;
 	struct c64_files files;
 	int ok;
 
 	if (!find_disks(path, &d))
 		return -1;
-	if (d.game->sides > 1 && !d.image[1])
+	if (d.game->sides > 1 && !d.disk[1])
 	{
 		ldr_error_other_disk(err, err_size, d.game->title);
-		free_disks(&d);
+		free_set(&d);
 		return 0;
 	}
 	if (!read_files(&d, &files))
 	{
 		ldr_set_error(err, err_size, "Can't find the game on the disk image of %s",
 			d.game->title);
-		free_disks(&d);
+		free_set(&d);
 		return 0;
 	}
 	if ((ok = build_mag(&d, &files, &mag, err, err_size)))
@@ -696,7 +696,7 @@ static int c64_load(const char *path, struct ms_loaded_game *game,
 	}
 	else
 		ldr_buf_free(&mag);
-	free_disks(&d);
+	free_set(&d);
 	return ok;
 }
 
@@ -704,14 +704,14 @@ static int c64_load(const char *path, struct ms_loaded_game *game,
 static int c64_identify(const char *path, char *ifid, size_t ifid_size,
 	char *game_path, size_t game_path_size, const char **title)
 {
-	struct c64_disks d;
+	struct c64_set d;
 	int ok;
 
 	if (!find_disks(path, &d))
 		return -1;
 	ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
 		d.game->ifid, d.game->title, d.path[0]);
-	free_disks(&d);
+	free_set(&d);
 	return ok;
 }
 

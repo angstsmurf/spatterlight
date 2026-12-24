@@ -6,7 +6,7 @@
  * four disks: .adf for the Amiga, .st or .msa for the ST. The two have the
  * same files, on differently numbered disks.
  *
- * The resource sets are those of the MS-DOS release (see loader_mw.c),
+ * The resource sets are those of the MS-DOS release (see loader_mw_rset.c),
  * with other names: a game's set is the three files <name>.1 (the four
  * bytes with the offset of the directory), <name>.2 (the resources) and
  * <name>.3 (the directory). The first and the last are on disk One with
@@ -43,11 +43,9 @@
  * score passes 100, and emu_native.c takes that out as well.
  */
 
-#include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <sys/stat.h>
 
 #include "loader_mw.h"
 #include "amiga_disk.h"
@@ -58,14 +56,13 @@ static const struct mw_amiga_game
 	const char *set;
 	const struct mw_game *game;
 } mw_amiga_games[] = {
-	{ "all", &mw_games[0] },
-	{ "corr", &mw_games[1] },
-	{ "guild", &mw_games[2] },
-	{ "fish", &mw_games[3] },
+	{ "all", &mw_games[MW_WONDERLAND] },
+	{ "corr", &mw_games[MW_CORRUPTION] },
+	{ "guild", &mw_games[MW_GUILD] },
+	{ "fish", &mw_games[MW_FISH] },
 };
 
 #define ADF_SIZE 901120
-#define MAX_DISK_SIZE 2000000
 
 struct name_search
 {
@@ -76,12 +73,9 @@ struct name_search
 static int match_name(void *context, const char *name, int is_folder, type32 size)
 {
 	struct name_search *search = context;
-	const char *a = name, *b = search->name;
 
 	(void)size;
-	while (*a && tolower((unsigned char)*a) == *b)
-		a++, b++;
-	if (!*a && !*b && !is_folder)
+	if (!is_folder && ms_same_name(name, strlen(name), search->name, strlen(search->name)))
 		search->found = 1;
 	return !search->found;
 }
@@ -89,7 +83,7 @@ static int match_name(void *context, const char *name, int is_folder, type32 siz
 /* The disks read here are an Amiga's or an ST's. */
 static int machine_of(const struct ldr_buf *disk)
 {
-	return amiga_disk_valid(disk->p, disk->len) ? AMIGA : ATARI_ST;
+	return amiga_disk_valid(disk->p, disk->len) ? LDR_AMIGA : LDR_ATARI_ST;
 }
 
 static int disk_has_file(const struct ldr_buf *disk, const char *name)
@@ -118,22 +112,17 @@ static const struct ldr_buf empty = LDR_BUF_INIT;
 /* Reads a disk image: an Amiga .adf, or an Atari ST .st or .msa. */
 static int read_disk(const char *path, struct ldr_buf *disk)
 {
-	struct stat st;
 	int ok = 0;
 
 	*disk = empty;
-	if (!is_disk_name(path) || stat(path, &st) || st.st_size > MAX_DISK_SIZE ||
-		!ldr_append_file(disk, path))
-	{
-		ldr_buf_free(disk);
+	if (!is_disk_name(path) || !ldr_read_file(path, 0, LDR_MAX_DISK_SIZE, disk))
 		return 0;
-	}
 	if (ldr_has_extension(path, "adf"))
-		ok = disk->len == ADF_SIZE && ldr_disk_valid(AMIGA, disk);
+		ok = disk->len == ADF_SIZE && ldr_disk_valid(LDR_AMIGA, disk);
 	else
 	{
 		ldr_disk_unpack_msa(disk);
-		ok = !disk->failed && ldr_disk_valid(ATARI_ST, disk);
+		ok = !disk->failed && ldr_disk_valid(LDR_ATARI_ST, disk);
 	}
 	if (!ok)
 		ldr_buf_free(disk);
@@ -159,7 +148,7 @@ static const struct mw_amiga_game *mw_amiga_game_of(const char *path, struct ldr
 	}
 	if (!disk_has_file(disk, "fish.3") && (disk_has_file(disk, "all.5") ||
 		disk_has_file(disk, "all.3") || disk_has_file(disk, "all.4")))
-		return &mw_amiga_games[0];
+		return &mw_amiga_games[0]; /* Wonderland */
 	ldr_buf_free(disk);
 	return 0;
 }
@@ -262,7 +251,7 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 	ldr_buf_add(out, index, index_size);
 	if (out->failed)
 	{
-		ldr_set_error(err, err_size, "Out of memory");
+		ldr_error_memory(err, err_size);
 		return 0;
 	}
 	return 1;
@@ -460,7 +449,7 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 
 	if (!(ag = mw_amiga_game_of(path, &disk)))
 		return load_from_program_disk(path, game, err, err_size);
-	wonderland = ag->game == &mw_games[0];
+	wonderland = ag->game == &mw_games[MW_WONDERLAND];
 
 	/* Disk One is the one with the set's directory. Wonderland's
 	   resources go on over disks Three and Four, and the disk opened may

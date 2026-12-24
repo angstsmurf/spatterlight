@@ -1,7 +1,7 @@
 /*
  * loader_68k.h -- what loader_68k.c shares with its table of releases
- * (loader_68k_games.c), its unpackers (unpack_68k.c) and the Amiga's
- * titles (amiga_title.c).
+ * (loader_68k_games.c), its disks (disk_68k.c), its unpackers
+ * (unpack_68k.c) and the Amiga's titles (amiga_title.c).
  */
 
 #ifndef MAGNETIC_LOADER_68K_H
@@ -10,8 +10,9 @@
 #include <stddef.h>
 #include "defs.h"
 
-enum { PACK_NONE, PACK_HUFFMAN, PACK_ICE, PACK_MAC };
+enum { M68K_PACK_NONE, M68K_PACK_HUFFMAN, M68K_PACK_ICE, M68K_PACK_MAC };
 
+struct ldr_buf;
 struct ldr_patch;
 
 struct amiga_title
@@ -42,9 +43,9 @@ struct m68k_game
 	type32 front_size, front_kept;
 	const char *back;
 	type32 back_size;
-	int packed;              /* the program's file is Huffman coded (PACK_HUFFMAN)
-	                            or packed with Pack-Ice (PACK_ICE) or
-	                            as the Mac's Pawn is (PACK_MAC) */
+	int packed;              /* the program's file is Huffman coded (M68K_PACK_HUFFMAN)
+	                            or packed with Pack-Ice (M68K_PACK_ICE) or
+	                            as the Mac's Pawn is (M68K_PACK_MAC) */
 	type32 back_overlap;     /* bytes of the program's end that the back
 	                            file is put over */
 	int own_header;          /* the game's file has a header of its own
@@ -69,5 +70,21 @@ type8 *unpack_68k_ice(type8 *packed, type32 *length);
 unsigned int *amiga_ham_title(const type8 *front, type32 front_length,
 	const type8 *picture, type32 picture_length, const struct amiga_title *t,
 	type16 *width, type16 *height);
+
+/* disk_68k.c. A buffer holds a disk image or, in place of one, the game's
+   files themselves ("loose files"): begin makes the empty buffer such a
+   one, and add puts in the file of that name from the folder, whatever its
+   case, if it is there. */
+void m68k_loose_begin(struct ldr_buf *disk);
+void m68k_loose_add(struct ldr_buf *disk, const char *dir, const char *name);
+int m68k_is_loose(const type8 *data, size_t size);
+
+/* If the buffer holds an .ipf or .stx image of the ST's Corruption, puts
+   its files there instead, as loose files, and returns 1. */
+int m68k_own_disk_files(struct ldr_buf *disk);
+
+/* Reads a file of the game, malloc'ed; 0 if it isn't there. */
+type8 *m68k_disk_read(const struct ldr_buf *disk, int machine, const char *name,
+	type32 *length);
 
 #endif

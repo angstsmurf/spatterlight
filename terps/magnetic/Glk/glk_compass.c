@@ -1,5 +1,5 @@
 /*
- * glk_compass.c -- the status window compass, exits, and picture clicks.
+ * glk_compass.c -- the status window compass, and exits.
  *
  * See glk.c for the authors and the licence.
  */
@@ -8,7 +8,7 @@
 
 
 /*---------------------------------------------------------------------*/
-/*  Glk port compass and picture click functions                       */
+/*  Glk port compass functions                                         */
 /*---------------------------------------------------------------------*/
 
 /*
@@ -23,10 +23,6 @@
  * Directions that lead nowhere show as dots, or for up, down, in and out,
  * not at all.  Where the Glk library has hyperlinks, the directions can be
  * clicked to go that way.
- *
- * Wonderland also lists the things in each picture and where they are; a
- * click on one examines it, where the library reports mouse clicks in
- * graphics windows.
  */
 /* The compass shares the status window. */
 enum { GMS_COMPASS_ROWS = 3, GMS_COMPASS_WIDTH = 14 };
@@ -88,19 +84,6 @@ gms_compass_status_rows (void)
 
 
 /*
- * gms_compass_links_possible()
- *
- * Return TRUE if the compass directions can be hyperlinks.
- */
-int
-gms_compass_links_possible (void)
-{
-  return glk_gestalt (gestalt_Hyperlinks, 0)
-         && glk_gestalt (gestalt_HyperlinkInput, wintype_TextGrid);
-}
-
-
-/*
  * gms_compass_arrange()
  *
  * Give the status window the height it needs with or without the compass.
@@ -141,7 +124,7 @@ gms_compass_draw (glui32 width, glui32 height)
     return;
 
   left = width - GMS_COMPASS_WIDTH - 1;
-  links = gms_compass_links_possible ();
+  links = gms_links_possible (wintype_TextGrid);
 
   glk_window_move_cursor (gms_window.status, left + 3, 1);
   glk_put_char ('+');
@@ -196,43 +179,6 @@ ms_exits (const type8 *exits, type8 count, type8 room)
 
   /* The status window is redrawn before the next input. */
   gms_compass_arrange ();
-}
-
-
-/*
- * gms_click_picture()
- *
- * Turn a mouse click at x, y in the graphics window into a command, if
- * there is something in the picture there.  Return TRUE if the command
- * buffer, of the given size, was filled.
- */
-int
-gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size)
-{
-  glui32 window_width, window_height;
-  char name[64];
-  int pixel = gms_graphics.pixel;
-
-  if (!gms_tables.hotspots || !gms_window.graphics || !gms_graphics_are_displayed ()
-      || gms_picture.width == 0 || gms_picture.height == 0 || pixel < 1
-      || !gms_picture.name[0])
-    return FALSE;
-
-  /* The picture is centered in the window, each pixel a square. */
-  glk_window_get_size (gms_window.graphics, &window_width, &window_height);
-  x -= ((int) window_width - gms_picture.width * pixel) / 2;
-  y -= ((int) window_height - gms_picture.height * pixel) / 2;
-  if (x < 0 || y < 0
-      || x >= gms_picture.width * pixel || y >= gms_picture.height * pixel)
-    return FALSE;
-
-  if (!ms_hotspot_at (gms_tables.hotspots, gms_tables.hotspots_size,
-                      gms_picture.name,
-                      x / pixel, y / pixel, name, sizeof (name)))
-    return FALSE;
-
-  snprintf (command, size, "examine %s", name);
-  return TRUE;
 }
 
 

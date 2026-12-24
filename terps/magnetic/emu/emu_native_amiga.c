@@ -37,13 +37,28 @@
  *         where it reads a command: the call is made, and the line that
  *         A101 reads next is one that an undo can come back to
  */
+enum
+{
+	AMIGA_PRINT, AMIGA_READ_LINE, AMIGA_WAIT_KEY, AMIGA_LOAD, AMIGA_SAVE,
+	AMIGA_PICTURE, AMIGA_QUIT, AMIGA_COMMAND
+};
+
 #define NATIVE_AMIGA_MAGIC MS_FOURCC('M', 'S', 'A', 'O')
 
 type8 native_amiga;
 
-static type32 amiga_status_flag, amiga_column, amiga_line_buffer;
-static type8 amiga_column_byte, amiga_status_open;
-static type8 amiga_spaces, amiga_key, amiga_command;
+static struct
+{
+	/* From the block: where the game's variables are in memory, and
+	   whether the column is a byte */
+	type32 status_flag, column, line_buffer;
+	type8 column_byte;
+
+	type8 status_open;	/* the status line has no new line yet */
+	type8 spaces;		/* in the status line: none, one or more */
+	type8 key;		/* the one amiga_wait_key() has to give */
+	type8 command;		/* the next line read is a command (A107) */
+} amiga;
 
 /* Reads the block. Returns 0 if this isn't such a game. */
 int native_amiga_setup(void)
@@ -54,17 +69,17 @@ int native_amiga_setup(void)
 	native_amiga = 0;
 	if (size < 0x400 || read_l(block) != NATIVE_AMIGA_MAGIC)
 		return 0;
-	amiga_status_flag = read_l(block + 12);
-	amiga_column = read_l(block + 16);
-	amiga_line_buffer = read_l(block + 20);
-	amiga_column_byte = read_l(block + 24) == 1;
+	amiga.status_flag = read_l(block + 12);
+	amiga.column = read_l(block + 16);
+	amiga.line_buffer = read_l(block + 20);
+	amiga.column_byte = read_l(block + 24) == 1;
 	if (read_l(block + 4) >= size || read_l(block + 8) >= size ||
-		amiga_status_flag >= size || amiga_column >= size - 1 ||
-		amiga_line_buffer >= size - 0x100)
+		amiga.status_flag >= size || amiga.column >= size - 1 ||
+		amiga.line_buffer >= size - 0x100)
 		return 0;
-	amiga_status_flag += NATIVE_BASE;
-	amiga_column += NATIVE_BASE;
-	amiga_line_buffer += NATIVE_BASE;
+	amiga.status_flag += NATIVE_BASE;
+	amiga.column += NATIVE_BASE;
+	amiga.line_buffer += NATIVE_BASE;
 	native_amiga = 1;
 	return 1;
 }
@@ -73,34 +88,34 @@ int native_amiga_setup(void)
    something else is printed or read. */
 static void amiga_end_status(void)
 {
-	if (amiga_status_open)
+	if (amiga.status_open)
 		ms_statuschar('\n');
-	amiga_status_open = 0;
+	amiga.status_open = 0;
 }
 
 /* A100: a character, for the status line while the game's flag says so
    (its spaces counted into one, or a tab for more), else the story. */
 static void amiga_print(type8 c)
 {
-	if (emu_game.code[amiga_status_flag])
+	if (emu_game.code[amiga.status_flag])
 	{
-		if (c >= ' ' && amiga_column_byte)
-			emu_game.code[amiga_column]++;
+		if (c >= ' ' && amiga.column_byte)
+			emu_game.code[amiga.column]++;
 		else if (c >= ' ')
-			write_w(emu_game.code + amiga_column, (type16)(read_w(emu_game.code + amiga_column) + 1));
+			write_w(emu_game.code + amiga.column, (type16)(read_w(emu_game.code + amiga.column) + 1));
 		if (c == ' ')
 		{
-			if (amiga_spaces < 2)
-				amiga_spaces++;
+			if (amiga.spaces < 2)
+				amiga.spaces++;
 			return;
 		}
-		if (amiga_spaces && c != '\n')
-			ms_statuschar((type8)(amiga_spaces > 1 ? '\t' : ' '));
-		amiga_spaces = 0;
+		if (amiga.spaces && c != '\n')
+			ms_statuschar((type8)(amiga.spaces > 1 ? '\t' : ' '));
+		amiga.spaces = 0;
 		if (c >= ' ' || c == '\n')
 		{
 			ms_statuschar(c);
-			amiga_status_open = c != '\n';
+			amiga.status_open = c != '\n';
 		}
 		return;
 	}
@@ -116,14 +131,14 @@ static int amiga_read_line(struct m68k *cpu)
 	type32 length, kind;
 
 	amiga_end_status();
-	if (!native_get_line(line, &length, &kind, amiga_command))
+	if (!native_get_line(line, &length, &kind, amiga.command))
 		return 0;
-	amiga_command = 0;
+	amiga.command = 0;
 	if (kind)
 		length = 1; /* requests are for Magnetic Windows: empty line */
-	memcpy(emu_game.code + amiga_line_buffer, line, length);
-	emu_game.code[amiga_line_buffer + length - 1] = 0;
-	cpu->a[1] = amiga_line_buffer + length;
+	memcpy(emu_game.code + amiga.line_buffer, line, length);
+	emu_game.code[amiga.line_buffer + length - 1] = 0;
+	cpu->a[1] = amiga.line_buffer + length;
 	return 1;
 }
 
@@ -141,11 +156,11 @@ static int amiga_wait_key(struct m68k *cpu)
 			return 0;
 		if (c == '\n')
 			break;
-		if (c && !amiga_key)
-			amiga_key = c;
+		if (c && !amiga.key)
+			amiga.key = c;
 	}
-	cpu->d[1] = (cpu->d[1] & 0xffffff00) | (amiga_key ? amiga_key : '\n');
-	amiga_key = 0;
+	cpu->d[1] = (cpu->d[1] & 0xffffff00) | (amiga.key ? amiga.key : '\n');
+	amiga.key = 0;
 	return 1;
 }
 
@@ -153,57 +168,53 @@ static int amiga_wait_key(struct m68k *cpu)
    memory at a1, d1 bytes long. d7 is 0 if it worked. */
 static void amiga_load_save(struct m68k *cpu, int load)
 {
-	type32 name = cpu->a[0], address = cpu->a[1], length = cpu->d[1] & 0xffff;
-	type8 failed = 1;
+	type32 name = cpu->a[0], length = cpu->d[1] & 0xffff;
+	const char *file = 0;
+	type8 *memory = 0;
 
-	if (name < emu_game.mem_size && memchr(emu_game.code + name, 0, emu_game.mem_size - name) &&
-		address < emu_game.mem_size && length <= emu_game.mem_size - address)
+	if (name < emu_game.mem_size && memchr(emu_game.code + name, 0, emu_game.mem_size - name))
 	{
-		const char *file = name && emu_game.code[name] ? (const char *)(emu_game.code + name) : 0;
-
-		if (load)
-		{
-			failed = ms_load_file(file, emu_game.code + address, (type16)length);
-			after_load(failed);
-		}
-		else
-			failed = ms_save_file(file, emu_game.code + address, (type16)length);
+		if (name && emu_game.code[name])
+			file = (const char *)(emu_game.code + name);
+		memory = native_range(cpu->a[1], length);
 	}
-	cpu->d[7] = failed ? 0xffffffff : 0;
+	cpu->d[7] = game_file(load, file, memory, (type16)length) ? 0xffffffff : 0;
 }
 
 /* Returns 0 if the call is to be made again when the game next runs, -1
-   if number isn't one. */
-int native_amiga_call(struct m68k *cpu, int number)
+   if number isn't one. stop is set to 0 for the calls that come often and
+   leave the game where it is. */
+int native_amiga_call(struct m68k *cpu, int number, int *stop)
 {
+	*stop = number != AMIGA_PRINT && number != AMIGA_COMMAND;
 	switch (number)
 	{
-	case 0:
+	case AMIGA_PRINT:
 		amiga_print((type8)(cpu->d[1] & 0x7f));
 		break;
 
-	case 1:
+	case AMIGA_READ_LINE:
 		return amiga_read_line(cpu);
 
-	case 2:
+	case AMIGA_WAIT_KEY:
 		return amiga_wait_key(cpu);
 
-	case 3:
-	case 4:
-		amiga_load_save(cpu, number == 3);
+	case AMIGA_LOAD:
+	case AMIGA_SAVE:
+		amiga_load_save(cpu, number == AMIGA_LOAD);
 		break;
 
-	case 5:
+	case AMIGA_PICTURE:
 		ms_showpic(cpu->d[0] & 0xffff, 1);
 		break;
 
-	case 6:
+	case AMIGA_QUIT:
 		ms_flush();
 		ms_stop();
 		break;
 
-	case 7:
-		amiga_command = 1;
+	case AMIGA_COMMAND:
+		amiga.command = 1;
 		cpu->a[7] -= 4;
 		m68k_poke32(cpu, cpu->a[7], cpu->pc + 4);
 		cpu->pc += (type32)(type16s)m68k_peek16(cpu, cpu->pc + 2);
@@ -222,5 +233,5 @@ void native_amiga_reset(type32 stack)
 	native_cpu.a[7] = stack;
 	native_cpu.pc = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 4);
 	native_cpu.a[4] = native_cpu.a[6] = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 8);
-	amiga_spaces = amiga_key = amiga_command = amiga_status_open = 0;
+	amiga.spaces = amiga.key = amiga.command = amiga.status_open = 0;
 }

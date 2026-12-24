@@ -79,7 +79,7 @@
  * by matching against it. Its pictures are c16 to c41.
  *
  * Corruption for the ST (the disk says 1.9, the game 1.0) is on a disk of
- * its own layout that only an .ipf image holds: see own_disk_files(). Its
+ * its own layout that only an .ipf image holds: see m68k_own_disk_files(). Its
  * program is Huffman coded, with a second file after it as on the Amiga,
  * and is otherwise like Jinxter's; the pictures are the Amiga's. Fish!
  * 1.0 for the ST, from a Pasti (.stx) image, is on such a disk too, and
@@ -134,180 +134,10 @@
 #include <string.h>
 #include <sys/stat.h>
 
-#include "st_disk.h"
 #include "loader_internal.h"
 #include "loader_68k.h"
 
-#define MAX_DISK_SIZE 0x200000
 #define MAC_PREFIX 0x8C  /* what is before the program in the Mac's file */
-
-/* The Mac game may also be its files in a folder, not on a disk image.
-   Then they are gathered in the buffer where the image would be: this
-   mark, then for each file its name, a zero, its length and its
-   contents. */
-static const char loose_mark[8] = "MSLoose";
-
-static int same_name(const char *a, const char *b)
-{
-	return ms_same_name(a, strlen(a), b, strlen(b));
-}
-
-/* Adds the file of that name in the folder, whatever its case. */
-static void loose_add(struct ldr_buf *disk, const char *dir, const char *name)
-{
-	const char *ext = strrchr(name, '.');
-	char **list = 0;
-	size_t count, i;
-	struct stat info;
-
-	count = ext ? ldr_list_files(dir, ext + 1, &list) : 0;
-	for (i = 0; i < count; i++)
-		if (same_name(ldr_base_name(list[i]), name) && !stat(list[i], &info) &&
-			info.st_size <= MAX_DISK_SIZE)
-		{
-			type32 at;
-
-			ldr_buf_add(disk, name, (type32)strlen(name) + 1);
-			at = disk->len;
-			ldr_buf_add_be32(disk, 0);
-			if (!ldr_append_file(disk, list[i]))
-				disk->failed = 1;
-			if (!disk->failed)
-				put_be32(disk->p + at, disk->len - at - 4);
-			break;
-		}
-	ldr_free_list(list, count);
-}
-
-static type8 *loose_read(const struct ldr_buf *disk, const char *name, type32 *length)
-{
-	type32 at = sizeof(loose_mark);
-
-	while (at < disk->len)
-	{
-		const char *file = (const char *)disk->p + at;
-		type32 size;
-		type8 *data;
-
-		at += (type32)strlen(file) + 1;
-		size = be32(disk->p + at);
-		at += 4;
-		if (same_name(file, name))
-		{
-			if (!(data = malloc(size ? size : 1)))
-				return 0;
-			memcpy(data, disk->p + at, size);
-			*length = size;
-			return data;
-		}
-		at += size;
-	}
-	return 0;
-}
-
-/* Corruption for the ST is not on a disk the ST's system can read. Track
-   0 is: a small volume with a program that reads the rest. Tracks 79
-   down to 1 of side 0 each have five sectors of 1024 bytes, numbered
-   from the track's number plus 172, and together, in that order, they
-   are one run of bytes. It starts with a table of 64 offsets into itself,
-   as many as are in use and then -1: file n is what is between offset n
-   and the next. The program on track 0 loads file 0 and starts it, and
-   that loads the game, files 1 and 29. The rest are the pictures. */
-#define OWN_TRACKS 79
-#define OWN_SECTORS 5
-#define OWN_SECTOR_SIZE 1024
-#define OWN_FIRST_ID 172
-#define OWN_SIZE (OWN_TRACKS * OWN_SECTORS * OWN_SECTOR_SIZE)
-#define OWN_TABLE 64
-
-struct own_disk
-{
-	type8 *bytes;
-	type8 have[OWN_TRACKS * OWN_SECTORS];
-};
-
-static int own_disk_sector(void *context, int track, int side, const type8 *id,
-	const type8 *data, size_t length)
-{
-	struct own_disk *t = context;
-	int number = id[2] - (track + OWN_FIRST_ID);
-
-	if (side == 0 && track >= 1 && track <= OWN_TRACKS && length == OWN_SECTOR_SIZE &&
-		number >= 0 && number < OWN_SECTORS)
-	{
-		number += (OWN_TRACKS - track) * OWN_SECTORS;
-		memcpy(t->bytes + number * OWN_SECTOR_SIZE, data, length);
-		t->have[number] = 1;
-	}
-	return 1;
-}
-
-/* If the buffer holds an .ipf or .stx image of such a disk, puts its files
-   there instead, as loose files named by their numbers, and returns 1. */
-static int own_disk_files(struct ldr_buf *disk)
-{
-	struct own_disk t;
-	struct ldr_buf files;
-	type32 n, from, to;
-	char name[12];
-	int complete;
-
-	memset(&t, 0, sizeof(t));
-	memset(&files, 0, sizeof(files));
-	if (!(t.bytes = malloc(OWN_SIZE)))
-		return 0;
-	complete = st_disk_ipf_sectors(disk->p, disk->len, own_disk_sector, &t) ||
-		st_disk_stx_sectors(disk->p, disk->len, own_disk_sector, &t);
-	for (n = 0; n < OWN_TRACKS * OWN_SECTORS; n++)
-		complete = complete && t.have[n];
-	if (complete)
-	{
-		ldr_buf_add(&files, loose_mark, sizeof(loose_mark));
-		for (n = 0; n + 1 < OWN_TABLE; n++)
-		{
-			from = be32(t.bytes + 4 * n);
-			to = be32(t.bytes + 4 * n + 4);
-			if (from < 4 * OWN_TABLE || from >= to || to > OWN_SIZE)
-				break;
-			snprintf(name, sizeof(name), "%u", (unsigned)n);
-			ldr_buf_add(&files, name, (type32)strlen(name) + 1);
-			ldr_buf_add_be32(&files, to - from);
-			ldr_buf_add(&files, t.bytes + from, to - from);
-		}
-		complete = n > 0 && !files.failed;
-	}
-	free(t.bytes);
-	if (!complete)
-	{
-		ldr_buf_free(&files);
-		return 0;
-	}
-	ldr_buf_free(disk);
-	*disk = files;
-	return 1;
-}
-
-static int is_loose(const struct ldr_buf *disk)
-{
-	return disk->len >= sizeof(loose_mark) &&
-		!memcmp(disk->p, loose_mark, sizeof(loose_mark));
-}
-
-static type8 *disk_read(const struct ldr_buf *disk, const struct m68k_game *g,
-	const char *name, type32 *length)
-{
-	const char *slash;
-	type8 *p;
-
-	if (g->machine != AMIGA)
-		return is_loose(disk) ? loose_read(disk, name, length) :
-			ldr_disk_read(g->machine, disk, name, length);
-	p = ldr_disk_read(AMIGA, disk, name, length);
-	/* A cracked disk may have the drawer's files in its root. */
-	if (!p && (slash = strrchr(name, '/')))
-		p = ldr_disk_read(AMIGA, disk, slash + 1, length);
-	return p;
-}
 
 /* Parts of the Mac program are stored with every bit inverted, and the
    program puts them right when it starts: a list of pairs of first
@@ -336,8 +166,8 @@ static type8 *join_parts(const struct ldr_buf *disk, const struct m68k_game *g,
 	type8 *program, type32 *length)
 {
 	type32 front_length = 0, back_length = 0, memory, total;
-	type8 *front = g->front ? disk_read(disk, g, g->front, &front_length) : 0;
-	type8 *back = disk_read(disk, g, g->back, &back_length);
+	type8 *front = g->front ? m68k_disk_read(disk, g->machine, g->front, &front_length) : 0;
+	type8 *back = m68k_disk_read(disk, g->machine, g->back, &back_length);
 	type8 *all = 0;
 
 	if (g->back_overlap > *length)
@@ -386,21 +216,21 @@ static type8 *read_program(const struct ldr_buf *disk, const struct m68k_game *g
 	size_t k;
 	int pass;
 
-	if (!(p = disk_read(disk, g, g->program, &length)))
+	if (!(p = m68k_disk_read(disk, g->machine, g->program, &length)))
 		return 0;
 	if (length != g->program_size)
 	{
 		free(p);
 		return 0;
 	}
-	if (g->machine == MAC && g->packed != PACK_MAC && length > MAC_PREFIX)
+	if (g->machine == LDR_MAC && g->packed != M68K_PACK_MAC && length > MAC_PREFIX)
 	{
 		/* A header and the code that unscrambles the rest. */
 		length -= MAC_PREFIX;
 		memmove(p, p + MAC_PREFIX, length);
 	}
-	if (g->packed && !(p = g->packed == PACK_ICE ? unpack_68k_ice(p, &length)
-			: g->packed == PACK_MAC ? unpack_68k_mac(p, &length)
+	if (g->packed && !(p = g->packed == M68K_PACK_ICE ? unpack_68k_ice(p, &length)
+			: g->packed == M68K_PACK_MAC ? unpack_68k_mac(p, &length)
 			: unpack_68k_program(p, &length)))
 		return 0;
 	if (length < LDR_PROGRAM_HEADER)
@@ -447,8 +277,8 @@ static const struct
 	const char *extension;
 	int machine;
 } kinds[] = {
-	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST }, { "ipf", ATARI_ST }, { "stx", ATARI_ST },
-	{ "dsk", MAC }, { "img", MAC }, { "image", MAC }, { "ovr", MAC },
+	{ "adf", LDR_AMIGA }, { "st", LDR_ATARI_ST }, { "msa", LDR_ATARI_ST }, { "ipf", LDR_ATARI_ST }, { "stx", LDR_ATARI_ST },
+	{ "dsk", LDR_MAC }, { "img", LDR_MAC }, { "image", LDR_MAC }, { "ovr", LDR_MAC },
 };
 
 static int m68k_name_matches(const char *path)
@@ -471,13 +301,13 @@ static const struct m68k_game *open_image(int machine, int tracks,
 
 	if (tracks)
 	{
-		if (disk->failed || !own_disk_files(disk))
+		if (disk->failed || !m68k_own_disk_files(disk))
 			disk->failed = 1;
 	}
-	else if (machine == ATARI_ST)
+	else if (machine == LDR_ATARI_ST)
 		ldr_disk_unpack_msa(disk);
 	if (!disk->failed &&
-		((machine != AMIGA && is_loose(disk)) || ldr_disk_valid(machine, disk)))
+		((machine != LDR_AMIGA && m68k_is_loose(disk->p, disk->len)) || ldr_disk_valid(machine, disk)))
 		for (i = 0; i < m68k_game_count; i++)
 			if (m68k_games[i].machine == machine &&
 				(*program = read_program(disk, &m68k_games[i])))
@@ -491,7 +321,6 @@ static const struct m68k_game *open_disk(const char *path, struct ldr_buf *disk,
 	type8 **program)
 {
 	size_t i;
-
 	int machine = -1;
 	struct stat info;
 
@@ -500,31 +329,34 @@ static const struct m68k_game *open_disk(const char *path, struct ldr_buf *disk,
 			machine = kinds[i].machine;
 
 	memset(disk, 0, sizeof(*disk));
-	if (machine < 0 || stat(path, &info) || info.st_size > MAX_DISK_SIZE ||
-		(!ldr_has_extension(path, "ovr") && !ldr_append_file(disk, path)))
-	{
-		ldr_buf_free(disk);
+	if (machine < 0)
 		return 0;
+	if (!ldr_has_extension(path, "ovr"))
+	{
+		if (!ldr_read_file(path, 0, LDR_MAX_DISK_SIZE, disk))
+			return 0;
+		if (m68k_is_loose(disk->p, disk->len))
+			/* A file that only looks like what is built below. */
+			disk->failed = 1;
 	}
-	if (ldr_has_extension(path, "ovr"))
+	else if (stat(path, &info) || info.st_size > LDR_MAX_DISK_SIZE)
+		return 0;
+	else
 	{
 		/* The game's file: take the games' files from its folder. */
 		int is_dir;
 		char *dir = ldr_folder_of(path, &is_dir);
 
-		ldr_buf_add(disk, loose_mark, sizeof(loose_mark));
+		m68k_loose_begin(disk);
 		for (i = 0; dir && i < m68k_game_count; i++)
-			if (m68k_games[i].machine == MAC &&
-				same_name(ldr_base_name(path), m68k_games[i].program))
+			if (m68k_games[i].machine == LDR_MAC &&
+				ldr_same_name(ldr_base_name(path), m68k_games[i].program))
 			{
-				loose_add(disk, dir, m68k_games[i].program);
-				loose_add(disk, dir, m68k_games[i].pictures[0]);
+				m68k_loose_add(disk, dir, m68k_games[i].program);
+				m68k_loose_add(disk, dir, m68k_games[i].pictures[0]);
 			}
 		free(dir);
 	}
-	else if (is_loose(disk))
-		/* A file that only looks like what is built here. */
-		disk->failed = 1;
 	return open_image(machine, ldr_has_extension(path, "ipf") ||
 		ldr_has_extension(path, "stx"), disk, program);
 }
@@ -572,8 +404,8 @@ static int build_mag(const struct m68k_game *g, type8 *program, struct ldr_buf *
 	type32 bss = be32(program + 10);
 	/* The ST's own loader and the Mac application read the whole file,
 	   and the program has data behind what its header counts. */
-	type32 size = g->program_size - (g->machine == MAC ? MAC_PREFIX : 0);
-	type32 extra = g->machine != AMIGA && size > image ? size - image : 0;
+	type32 size = g->program_size - (g->machine == LDR_MAC ? MAC_PREFIX : 0);
+	type32 extra = g->machine != LDR_AMIGA && size > image ? size - image : 0;
 	type8 header[MS_MAG_HEADER_SIZE];
 	struct ms_mag_header h = {0};
 	size_t k;
@@ -623,11 +455,11 @@ static int build_gfx(const struct m68k_game *g, const struct ldr_buf *disk,
 	type32 image = LDR_PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
 	type8 *file, *all = 0;
 
-	if (g->machine == MAC)
+	if (g->machine == LDR_MAC)
 	{
 		/* One file: the offset of each picture and of the end, then the
 		   pictures. */
-		all = disk_read(disk, g, g->pictures[0], &all_length);
+		all = m68k_disk_read(disk, g->machine, g->pictures[0], &all_length);
 		if (all && all_length >= 8 && be32(all) <= all_length)
 			count = be32(all) / 4;
 	}
@@ -637,7 +469,7 @@ static int build_gfx(const struct m68k_game *g, const struct ldr_buf *disk,
 	{
 		ldr_mapi_slot(out, slot);
 		file = 0;
-		if (g->machine == MAC)
+		if (g->machine == LDR_MAC)
 		{
 			type32 from = slot + 1 < count ? be32(all + 4 * slot) : 0;
 			type32 to = slot + 1 < count ? be32(all + 4 * slot + 4) : 0;
@@ -646,9 +478,9 @@ static int build_gfx(const struct m68k_game *g, const struct ldr_buf *disk,
 				memcpy(file, all + from, length = to - from);
 		}
 		else if (slot < g->picture_count)
-			file = disk_read(disk, g, g->pictures[slot], &length);
+			file = m68k_disk_read(disk, g->machine, g->pictures[slot], &length);
 		else if (slot == g->picture_count && g->title_picture)
-			file = disk_read(disk, g, g->title_picture, &length);
+			file = m68k_disk_read(disk, g->machine, g->title_picture, &length);
 		if (file && is_picture(file, length))
 		{
 			ldr_buf_add(out, file, length);
@@ -693,9 +525,9 @@ static int m68k_load(const char *path, struct ms_loaded_game *game,
 		if (g->amiga_title)
 		{
 			type32 front_length, picture_length;
-			type8 *front = disk_read(&disk, g, g->amiga_title->front,
+			type8 *front = m68k_disk_read(&disk, g->machine, g->amiga_title->front,
 				&front_length);
-			type8 *picture = disk_read(&disk, g, g->amiga_title->picture,
+			type8 *picture = m68k_disk_read(&disk, g->machine, g->amiga_title->picture,
 				&picture_length);
 
 			if (front && picture)
@@ -718,7 +550,7 @@ static int m68k_load(const char *path, struct ms_loaded_game *game,
 	else
 	{
 		ldr_buf_free(&mag);
-		ldr_set_error(err, err_size, "Out of memory");
+		ldr_error_memory(err, err_size);
 	}
 	free(program);
 	ldr_buf_free(&disk);
@@ -747,20 +579,19 @@ static int m68k_identify(const char *path, char *ifid, size_t ifid_size,
 static int m68k_image(const type8 *data, size_t size, const char **ifid,
 	const char **title)
 {
-	static const int machines[] = { AMIGA, ATARI_ST, MAC };
+	static const int machines[] = { LDR_AMIGA, LDR_ATARI_ST, LDR_MAC };
 	int tracks = size >= 4 && (!memcmp(data, "CAPS", 4) || !memcmp(data, "RSY", 4));
 	const struct m68k_game *g = 0;
 	size_t i;
 
-	if (size > MAX_DISK_SIZE || (size >= sizeof(loose_mark) &&
-		!memcmp(data, loose_mark, sizeof(loose_mark))))
+	if (size > LDR_MAX_DISK_SIZE || m68k_is_loose(data, size))
 		return 0;
 	for (i = 0; i < LDR_COUNT(machines) && !g; i++)
 	{
 		struct ldr_buf disk = LDR_BUF_INIT;
 		type8 *program;
 
-		if (tracks && machines[i] != ATARI_ST)
+		if (tracks && machines[i] != LDR_ATARI_ST)
 			continue;
 		ldr_buf_add(&disk, data, (type32)size);
 		if ((g = open_image(machines[i], tracks, &disk, &program)))

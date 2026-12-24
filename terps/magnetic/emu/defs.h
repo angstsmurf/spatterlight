@@ -318,16 +318,6 @@ type8 ms_animate(struct ms_position ** positions, type16 * count);
 type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8 ** mask);
 
 /****************************************************************************\
-* Function: ms_anim_is_repeating
-*
-* Purpose: Detects whether an animation is repeating
-*
-* Return: True if repeating
-\****************************************************************************/
-
-type8 ms_anim_is_repeating(void);
-
-/****************************************************************************\
 * Magnetic Windows hint support
 * 
 * The windowed Magnetic Scrolls games included online hints. To add support

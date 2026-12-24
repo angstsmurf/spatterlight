@@ -1413,6 +1413,22 @@ static void extended(struct m68k *cpu, uint16_t op, int what, int size)
    address register forms SUBA, CMPA and ADDA. */
 enum { OP_OR, OP_SUB, OP_CMP_EOR, OP_AND, OP_ADD };
 
+/* The result of such an instruction with the flags set.
+   OP_CMP_EOR is EOR here; its callers see to CMP. */
+static uint32_t two_operand_result(struct m68k *cpu, int what, uint32_t src,
+	uint32_t dst, int size)
+{
+	uint32_t result;
+
+	if (what == OP_SUB)
+		return sub(cpu, src, dst, 0, size, 0, ARITH_FLAGS);
+	if (what == OP_ADD)
+		return add(cpu, src, dst, 0, size, 0);
+	result = what == OP_OR ? dst | src : what == OP_AND ? dst & src : dst ^ src;
+	logic_flags(cpu, result, size);
+	return result;
+}
+
 static void two_operand(struct m68k *cpu, uint16_t op, int what)
 {
 	int mode = (op >> 3) & 7, reg = op & 7, dreg = (op >> 9) & 7;
@@ -1453,26 +1469,13 @@ static void two_operand(struct m68k *cpu, uint16_t op, int what)
 		ea_decode(cpu, mode, reg, size, &ea);
 		src = ea_read(cpu, &ea, size);
 		dst = cpu->d[dreg] & size_mask[size];
-		switch (what)
+		if (what == OP_CMP_EOR)
 		{
-		case OP_OR:
-			result = dst | src;
-			logic_flags(cpu, result, size);
-			break;
-		case OP_AND:
-			result = dst & src;
-			logic_flags(cpu, result, size);
-			break;
-		case OP_SUB:
-			result = sub(cpu, src, dst, 0, size, 0, ARITH_FLAGS);
-			break;
-		case OP_ADD:
-			result = add(cpu, src, dst, 0, size, 0);
-			break;
-		default: /* CMP */
+			/* CMP */
 			sub(cpu, src, dst, 0, size, 0, COMPARE_FLAGS);
 			return;
 		}
+		result = two_operand_result(cpu, what, src, dst, size);
 		cpu->d[dreg] = (cpu->d[dreg] & ~size_mask[size]) | result;
 		return;
 	}
@@ -1506,28 +1509,7 @@ static void two_operand(struct m68k *cpu, uint16_t op, int what)
 	ea_decode(cpu, mode, reg, size, &ea);
 	dst = ea_read(cpu, &ea, size);
 	src = cpu->d[dreg] & size_mask[size];
-	switch (what)
-	{
-	case OP_OR:
-		result = dst | src;
-		logic_flags(cpu, result, size);
-		break;
-	case OP_AND:
-		result = dst & src;
-		logic_flags(cpu, result, size);
-		break;
-	case OP_SUB:
-		result = sub(cpu, src, dst, 0, size, 0, ARITH_FLAGS);
-		break;
-	case OP_ADD:
-		result = add(cpu, src, dst, 0, size, 0);
-		break;
-	default: /* EOR */
-		result = dst ^ src;
-		logic_flags(cpu, result, size);
-		break;
-	}
-	ea_write(cpu, &ea, size, result);
+	ea_write(cpu, &ea, size, two_operand_result(cpu, what, src, dst, size));
 }
 
 static void line_8(struct m68k *cpu, uint16_t op)

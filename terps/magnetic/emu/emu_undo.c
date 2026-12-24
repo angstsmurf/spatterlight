@@ -7,80 +7,91 @@
 #include "emu_internal.h"
 
 /* Undo goes back any number of turns, up to UNDO_LEVELS of them and
-   UNDO_BYTES of storage. undo_top is a copy of the game's memory as it was
-   when the game last asked for a command, if undo_have_top. Each level
+   UNDO_BYTES of storage. undo.top is a copy of the game's memory as it was
+   when the game last asked for a command, if undo.have_top. Each level
    under it is kept as the parts of memory that differed from the state
    that came after it (see undo_diff()), which is little for most turns,
-   with the registers that go with it. The levels are a ring: undo_first is
-   the oldest of undo_count. */
+   with the registers that go with it. The levels are a ring: undo.first is
+   the oldest of undo.count. */
 enum { UNDO_LEVELS = 100 };
 #define UNDO_BYTES (16L * 1024 * 1024)
 
-struct undo_cpu
+/* The state of the game at a turn, but for its memory. */
+struct undo_state
 {
 	type32 d[8], a[8], pc, i_count; /* i_count: versions before 5 */
 	type32 other_sp;                /* this and sr: version 5 */
 	type16 sr;
+	struct room_exits exits;
 };
 
-static struct undo_level
+struct undo_level
 {
 	type8 *diff;
 	type32 size;
-	struct undo_cpu cpu;
-	struct undo_exits exits;
-	type16 room_exits[256];
-} undo_levels[UNDO_LEVELS];
-static type8 *undo_top = 0;
-static type8 undo_have_top = 0;
-static struct undo_cpu undo_top_cpu;
-static struct undo_exits undo_top_exits;
-static type16 undo_top_room_exits[256];
-static int undo_first = 0, undo_count = 0;
-static type32 undo_bytes = 0;
+	struct undo_state state;
+};
+
+static struct
+{
+	type8 *top;
+	type8 have_top;
+	struct undo_state top_state;
+	struct undo_level levels[UNDO_LEVELS];
+	int first, count;
+	type32 bytes;	/* of all the diffs */
+} undo;
+
+static const char undo_ok[] = "\n[Previous turn undone.]";
+static const char undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
+
+/* Say whether an undo was done. */
+void undo_report(type8 done)
+{
+	output_text(done ? undo_ok : undo_fail);
+}
 
 /* The copy of the game's memory, undo_size bytes, made with the game. */
 type8 undo_alloc(void)
 {
-	return (undo_top = malloc(emu_game.undo_size)) != 0;
+	return (undo.top = malloc(emu_game.undo_size)) != 0;
 }
 
 void undo_free(void)
 {
-	free(undo_top);
-	undo_top = 0;
-	undo_top_exits.have = 0;
-}
-
-/* Forgets every state kept for undo. */
-void undo_clear(void)
-{
-	while (undo_count)
-	{
-		free(undo_levels[undo_first].diff);
-		undo_levels[undo_first].diff = 0;
-		undo_first = (undo_first + 1) % UNDO_LEVELS;
-		undo_count--;
-	}
-	undo_first = 0;
-	undo_bytes = 0;
-	undo_have_top = 0;
+	free(undo.top);
+	undo.top = 0;
 }
 
 /* Forgets the oldest state. */
 static void undo_drop(void)
 {
-	free(undo_levels[undo_first].diff);
-	undo_levels[undo_first].diff = 0;
-	undo_bytes -= undo_levels[undo_first].size;
-	undo_first = (undo_first + 1) % UNDO_LEVELS;
-	undo_count--;
+	struct undo_level *level = &undo.levels[undo.first];
+
+	free(level->diff);
+	level->diff = 0;
+	undo.bytes -= level->size;
+	undo.first = (undo.first + 1) % UNDO_LEVELS;
+	undo.count--;
 }
+
+/* Forgets every state kept for undo. */
+void undo_clear(void)
+{
+	while (undo.count)
+		undo_drop();
+	undo.first = 0;
+	undo.have_top = 0;
+}
+
+/* Each stretch of a diff starts with two counts, DIFF_HEAD bytes. So it
+   pays to end a stretch only where at least as many bytes are equal. */
+enum { DIFF_HEAD = 8, DIFF_GAP = DIFF_HEAD };
 
 /* Writes to out what it takes to make the older of two copies of memory
    from the newer: for each stretch that differs, the count of bytes before
    it that are the same, its length, and its bytes in the older copy. A
-   stretch runs on over fewer than eight equal bytes, so that the result is
+   stretch runs on over fewer than DIFF_GAP equal bytes, so that the result is
    never much larger than the memory. Returns the size; without out only
    that. */
 static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
@@ -106,9 +117,9 @@ static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
 				end = ++pos;
 				continue;
 			}
-			while (run < emu_game.undo_size && run - pos < 8 && older[run] == newer[run])
+			while (run < emu_game.undo_size && run - pos < DIFF_GAP && older[run] == newer[run])
 				run++;
-			if (run - pos >= 8 || run == emu_game.undo_size)
+			if (run - pos >= DIFF_GAP || run == emu_game.undo_size)
 				break;
 			pos = run;
 		}
@@ -117,9 +128,9 @@ static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
 		{
 			memcpy(out + size, &same, 4);
 			memcpy(out + size + 4, &length, 4);
-			memcpy(out + size + 8, older + start, length);
+			memcpy(out + size + DIFF_HEAD, older + start, length);
 		}
-		size += 8 + length;
+		size += DIFF_HEAD + length;
 		pos = end;
 	}
 	return size;
@@ -130,137 +141,126 @@ static void undo_patch(type8 *memory, const type8 *diff, type32 size)
 {
 	type32 pos = 0, at = 0;
 
-	while (size - pos >= 8)
+	while (size - pos >= DIFF_HEAD)
 	{
 		type32 same, length;
 
 		memcpy(&same, diff + pos, 4);
 		memcpy(&length, diff + pos + 4, 4);
 		at += same;
-		if (length > size - pos - 8 || at > emu_game.undo_size || length > emu_game.undo_size - at)
+		if (length > size - pos - DIFF_HEAD || at > emu_game.undo_size || length > emu_game.undo_size - at)
 			return;
-		memcpy(memory + at, diff + pos + 8, length);
+		memcpy(memory + at, diff + pos + DIFF_HEAD, length);
 		at += length;
-		pos += 8 + length;
+		pos += DIFF_HEAD + length;
 	}
+}
+
+/* Copies the state of the game but for its memory, and puts it back. The
+   status flags of the versions before 5 are left out on purpose. */
+static void state_keep(struct undo_state *state)
+{
+	int i, native = emu_game.version == 5;
+
+	memset(state, 0, sizeof *state);
+	for (i = 0; i < 8; i++)
+	{
+		state->d[i] = native ? native_cpu.d[i] : emu_cpu.dreg[i];
+		state->a[i] = native ? native_cpu.a[i] : emu_cpu.areg[i];
+	}
+	if (native)
+	{
+		state->pc = native_cpu.pc;
+		state->other_sp = native_cpu.other_sp;
+		state->sr = native_cpu.sr;
+	}
+	else
+	{
+		state->i_count = emu_cpu.i_count;
+		state->pc = emu_cpu.pc;
+	}
+	room_keep(&state->exits);
+}
+
+static void state_restore(const struct undo_state *state)
+{
+	if (emu_game.version == 5)
+	{
+		memcpy(native_cpu.d, state->d, sizeof state->d);
+		memcpy(native_cpu.a, state->a, sizeof state->a);
+		native_cpu.pc = state->pc;
+		native_cpu.other_sp = state->other_sp;
+		native_cpu.sr = state->sr;
+	}
+	else
+	{
+		memcpy(emu_cpu.dreg, state->d, sizeof state->d);
+		memcpy(emu_cpu.areg, state->a, sizeof state->a);
+		emu_cpu.i_count = state->i_count;
+		emu_cpu.pc = state->pc;
+	}
+	room_restore(&state->exits);
+}
+
+/* Puts the state before the one now asked for under it, as the difference
+   between the two. */
+static void undo_push(void)
+{
+	struct undo_level *level;
+	type32 size = undo_diff(undo.top, emu_game.code, 0);
+	type8 *diff = malloc(size ? size : 1);
+
+	if (!diff)
+	{
+		/* Undo then stops at this turn. */
+		LOG(("\nNo memory for undo\n"));
+		undo_clear();
+		return;
+	}
+	if (undo.count == UNDO_LEVELS)
+		undo_drop();
+	undo_diff(undo.top, emu_game.code, diff);
+	level = &undo.levels[(undo.first + undo.count) % UNDO_LEVELS];
+	level->diff = diff;
+	level->size = size;
+	level->state = undo.top_state;
+	undo.count++;
+	undo.bytes += size;
+	while (undo.count > 1 && undo.bytes > UNDO_BYTES)
+		undo_drop();
 }
 
 /* Keeps the state of the game, which is about to ask for a command, for
    undo to come back to. */
 void save_undo(void)
 {
-	struct undo_cpu saved;
-	int i;
-
-	memset(&saved, 0, sizeof saved);
-	if (emu_game.version == 5)
-	{
-		for (i = 0; i < 8; i++)
-		{
-			saved.d[i] = native_cpu.d[i];
-			saved.a[i] = native_cpu.a[i];
-		}
-		saved.pc = native_cpu.pc;
-		saved.other_sp = native_cpu.other_sp;
-		saved.sr = native_cpu.sr;
-	}
-	else
-	{
-		for (i = 0; i < 8; i++)
-		{
-			saved.d[i] = emu_cpu.dreg[i];
-			saved.a[i] = emu_cpu.areg[i];
-		}
-		saved.i_count = emu_cpu.i_count;
-		saved.pc = emu_cpu.pc;	/* status flags intentionally omitted */
-	}
-
-	if (undo_have_top)
-	{
-		/* The state before this one goes under it. */
-		type32 size = undo_diff(undo_top, emu_game.code, 0);
-		type8 *diff = malloc(size ? size : 1);
-
-		if (!diff)
-			undo_clear();
-		else
-		{
-			struct undo_level *level;
-
-			if (undo_count == UNDO_LEVELS)
-				undo_drop();
-			undo_diff(undo_top, emu_game.code, diff);
-			level = &undo_levels[(undo_first + undo_count) % UNDO_LEVELS];
-			level->diff = diff;
-			level->size = size;
-			level->cpu = undo_top_cpu;
-			level->exits = undo_top_exits;
-			memcpy(level->room_exits, undo_top_room_exits,
-				sizeof(level->room_exits));
-			undo_count++;
-			undo_bytes += size;
-			while (undo_count > 1 && undo_bytes > UNDO_BYTES)
-				undo_drop();
-		}
-	}
-	memcpy(undo_top, emu_game.code, emu_game.undo_size);
-	undo_top_cpu = saved;
-	undo_top_exits = emu_room.exits_last;
-	memcpy(undo_top_room_exits, room_exits, sizeof(room_exits));
-	undo_have_top = 1;
+	if (undo.have_top)
+		undo_push();
+	memcpy(undo.top, emu_game.code, emu_game.undo_size);
+	state_keep(&undo.top_state);
+	undo.have_top = 1;
 }
 
 /* Takes the game back to where it asked for the command before the last
    one. It asks again from there, which keeps that state anew, so the state
    is taken off here and each further undo goes one turn further back. */
-type8 ms_undo(void)
+type8 undo_turn(void)
 {
 	struct undo_level *level;
-	int i;
 
 	ms_flush();
-	if (!undo_have_top || !undo_count)
+	if (!undo.have_top || !undo.count)
 		return 0;
 
-	item_stale = STALE_BOTH;
-	level = &undo_levels[(undo_first + undo_count - 1) % UNDO_LEVELS];
-	undo_patch(undo_top, level->diff, level->size);
-	memcpy(emu_game.code, undo_top, emu_game.undo_size);
+	items_all_stale();
+	level = &undo.levels[(undo.first + undo.count - 1) % UNDO_LEVELS];
+	undo_patch(undo.top, level->diff, level->size);
+	memcpy(emu_game.code, undo.top, emu_game.undo_size);
 	free(level->diff);
 	level->diff = 0;
-	undo_bytes -= level->size;
-	undo_count--;
-	undo_have_top = 0;
-	emu_room.exits_last = level->exits;
-	memcpy(room_exits, level->room_exits, sizeof(room_exits));
-	emu_room.picture_wanted = emu_room.picture_shown = 0;
-	if (emu_room.exits_last.have)
-	{
-		ms_exits(emu_room.exits_last.data, emu_room.exits_last.count, emu_room.exits_last.room);
-		emu_room.picture_room = emu_room.exits_last.room;
-		if (emu_room.exits_last.data[2 * emu_room.exits_last.count])
-			emu_room.picture_wanted = emu_room.exits_last.room;
-	}
-
-	if (emu_game.version == 5)
-	{
-		for (i = 0; i < 8; i++)
-		{
-			native_cpu.d[i] = level->cpu.d[i];
-			native_cpu.a[i] = level->cpu.a[i];
-		}
-		native_cpu.pc = level->cpu.pc;
-		native_cpu.other_sp = level->cpu.other_sp;
-		native_cpu.sr = level->cpu.sr;
-		return 1;
-	}
-	for (i = 0; i < 8; i++)
-	{
-		emu_cpu.dreg[i] = level->cpu.d[i];
-		emu_cpu.areg[i] = level->cpu.a[i];
-	}
-	emu_cpu.i_count = level->cpu.i_count;
-	emu_cpu.pc = level->cpu.pc;	/* status flags intentionally omitted */
+	undo.bytes -= level->size;
+	undo.count--;
+	undo.have_top = 0;
+	state_restore(&level->state);
 	return 1;
 }
-

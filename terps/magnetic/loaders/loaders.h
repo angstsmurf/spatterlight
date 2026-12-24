@@ -80,17 +80,29 @@ type8 *ms_title_music(const struct ms_title_tune *tune, type32 *length,
 void ms_free_loaded_game(struct ms_loaded_game *game);
 
 /* Hotspots: the things in a picture that can be clicked on (Wonderland
-   only); their format is described in tables.c. ms_hotspot_at() finds the
+   only); their format is described in records.c. ms_hotspot_at() finds the
    thing at a point of a picture. It writes the name and returns 1, or
    returns 0 if there is nothing there. */
 int ms_hotspot_at(const type8 *hot, type32 hot_size, const char *picture,
 	int x, int y, char *name, size_t name_size);
 
 /* The map, which Wonderland and the games of the Collection have; its
-   format is described in tables.c. ms_map_table() finds a table by name and
+   format is described in records.c. ms_map_table() finds a table by name and
    returns it, or 0. */
 const type8 *ms_map_table(const type8 *map, type32 map_size, const char *name,
 	type32 *length);
+
+/* A picture of that buffer: a tile of the map, or the icon of a thing. Each
+   row is stride bytes at bits, the leftmost pixel in the lowest bit of the
+   first; a set bit is ink. ms_map_picture() returns 0 if there is no such
+   picture or it isn't all there. */
+struct ms_bitmap
+{
+	const type8 *bits;
+	int width, height, stride;
+};
+int ms_map_picture(const type8 *map, type32 map_size, const char *name,
+	struct ms_bitmap *picture);
 
 /* Identifies the game path belongs to without converting it, for a game
    library. Writes the Treaty of Babel IFID (e.g. "MAGNETIC-7") and the path

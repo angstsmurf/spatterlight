@@ -16,15 +16,10 @@
  * indicating right justify, and CR indicating the line is complete.  To get
  * this to fit with the Glk event and redraw model, here we'll buffer each
  * completed status line, so we have a stable string to output when needed.
- * It's also handy to have this buffer for Glk libraries that don't support
- * separate windows.
  */
 enum { GMS_STATBUFFER_LENGTH = 1024 };
 static char gms_status_buffer[GMS_STATBUFFER_LENGTH];
 static int gms_status_length = 0;
-
-/* Default width used for non-windowing Glk status lines. */
-static const int GMS_DEFAULT_STATUS_WIDTH = 74;
 
 
 /*
@@ -131,84 +126,16 @@ gms_status_update (void)
 
 
 /*
- * gms_status_print()
- *
- * Print the current contents of the completed status line buffer out in the
- * main window, if it has changed since the last call.  This is for non-
- * windowing Glk libraries.
- */
-static void
-gms_status_print (void)
-{
-  static char buffer[GMS_STATBUFFER_LENGTH];
-  static int length = 0;
-
-  int index, column;
-
-  /*
-   * Do nothing if there is no status line to print, or if the status
-   * line hasn't changed since last printed.
-   */
-  if (gms_status_length == 0
-      || (gms_status_length == length
-          && strncmp (buffer, gms_status_buffer, length)) == 0)
-    return;
-
-  /* Set fixed width font to try to preserve status line formatting. */
-  glk_set_style (style_Preformatted);
-
-  /* Bracket, and output the status line buffer. */
-  glk_put_string ("[ ");
-  column = 1;
-  for (index = 0; index < gms_status_length; index++)
-    {
-      /*
-       * If the character is Tab, position the cursor to eleven characters
-       * shy of the right edge.  In the absence of the real window dimensions,
-       * we'll select 74 characters, which gives us a 78 character status
-       * line; pretty standard.
-       */
-      if (gms_status_buffer[index] == '\t')
-        {
-          while (column <= GMS_DEFAULT_STATUS_WIDTH - 11)
-            {
-              glk_put_char (' ');
-              column++;
-            }
-        }
-      else
-        {
-          glk_put_char (gms_status_buffer[index]);
-          column++;
-        }
-    }
-
-  while (column <= GMS_DEFAULT_STATUS_WIDTH)
-    {
-      glk_put_char (' ');
-      column++;
-    }
-  glk_put_string (" ]\n");
-
-  /* Save the details of the printed status buffer. */
-  memcpy (buffer, gms_status_buffer, gms_status_length);
-  length = gms_status_length;
-}
-
-
-/*
  * gms_status_notify()
  *
- * Front end function for updating status.  Either updates the status window
- * or prints the status line to the main window.
+ * Front end function for updating status: updates the status window, if
+ * there is one.
  */
 void
 gms_status_notify (void)
 {
   if (gms_window.status)
     gms_status_update ();
-  else
-    gms_status_print ();
 }
 
 

@@ -34,19 +34,18 @@
 
 #if defined (SPATTERLIGHT)
 #include "glkimp.h"
-/* glkimp's per-session temp folder (glkimp/fileref.m), removed with
-   everything in it at glk_exit(); "" until gettempdir() has made it. */
-extern char tempdir[];
-extern void gettempdir (void);
+/* For tempdir and gettempdir(), glkimp's per-session temporary folder */
+#include "fileref.h"
 #endif
 
 /*
- * Music needs a way to make the sounds the interpreter makes into Glk
- * sounds: the temporary files of Spatterlight, or Gargoyle's
- * garglk_add_resource_from_memory().  Without one, the games are silent.
+ * Music and the icons of things need a way to make a file in memory into a
+ * Glk resource: the temporary files of Spatterlight, or Gargoyle's
+ * garglk_add_resource_from_memory().  Without one, the games are silent and
+ * the items window lists names only.  See gms_resource_append().
  */
 #if defined (SPATTERLIGHT) || defined (GLK_MODULE_GARGLK_MEMORY_RESOURCES)
-#define GMS_MUSIC
+#define GMS_MEMORY_RESOURCES
 #endif
 
 /*
@@ -61,7 +60,11 @@ extern void gettempdir (void);
 # define TRUE (!FALSE)
 #endif
 
-/* The gamma correction in use, see gms_graphics_... in glk_graphics.c */
+/* Room for the name of a room, a thing or a map level, and for the path of
+   a temporary file. */
+enum { GMS_NAME_SIZE = 64, GMS_PATH_SIZE = 1024 };
+
+/* The gamma correction in use, see glk_gamma.c */
 enum gms_gamma {
   GAMMA_OFF, GAMMA_NORMAL, GAMMA_HIGH
 };
@@ -93,7 +96,7 @@ struct gms_options {
 };
 
 /* The map tables and the icons of the items window, and the picture
-   hotspots, as the loader gave them (see loaders/tables.c); NULL if none. */
+   hotspots, as the loader gave them (see loaders/records.c); NULL if none. */
 struct gms_loaded_tables {
   type8 *map;
   type32 map_size;
@@ -105,18 +108,12 @@ struct gms_loaded_tables {
 struct gms_graphics_size {
   int possible;
   /* Pixel size multiplier for scaling the pictures. Recomputed for each
-     picture in gms_graphics_position_picture() unless the player set it
+     picture in gms_graphics_place_picture() unless the player set it
      with -sc, when pixel_user_set is TRUE. */
   int pixel, pixel_user_set;
   glui32 proportion;        /* of the display to give the pictures */
   glui32 height_pixels;     /* of the graphics window; if not 0, takes
                                precedence over pixel */
-};
-
-/* The picture shown: its size and its name. */
-struct gms_picture_shown {
-  type16 width, height;
-  char name[16];
 };
 
 /*
@@ -153,17 +150,43 @@ extern const glui32 GMS_MAP_BLINK_TIMEOUT;
 void
 gms_timer_arrange (void);
 void
-gms_fatal (const char *string);
+gms_fatal (const char *string) MS_NORETURN;
 void *
 gms_malloc (size_t size);
 void *
 gms_calloc (size_t count, size_t size);
+void *
+gms_realloc (void *ptr, size_t size);
+int
+gms_links_possible (glui32 wintype);
+glui32
+gms_get_buffer_crc (const void *void_buffer, size_t length);
 int
 gms_strncasecmp (const char *s1, const char *s2, size_t n);
 int
 gms_strcasecmp (const char *s1, const char *s2);
+void
+gms_event_dispatch (const event_t *event);
+void
+gms_event_wait (glui32 wait_type, event_t * event);
+void
+gms_redraw_all (void);
+void
+gms_window_resize (winid_t window, glui32 method, glui32 size, winid_t key);
+void
+gms_window_close (winid_t *window);
+
+/* glk_output.c */
 int
 gms_game_prompted (void);
+void
+gms_output_help_requested (void);
+void
+gms_output_help_silence (void);
+void
+gms_output_flush (void);
+void
+gms_output_drop_prompt (void);
 void
 gms_standout_string (const char *message);
 void
@@ -171,21 +194,15 @@ gms_normal_string (const char *message);
 void
 gms_normal_char (char c);
 void
-gms_event_wait (glui32 wait_type, event_t * event);
+gms_header_string (const char *message);
 void
-gms_output_flush (void);
-void
-gms_redraw_all (void);
+gms_banner_string (const char *message);
+
+/* glk_input.c */
 int
 gms_confirm (const char *prompt);
-void
-gms_window_resize (winid_t window, glui32 method, glui32 size, winid_t key);
-void
-gms_window_close (winid_t *window);
 
 /* glk_gameid.c */
-glui32
-gms_get_buffer_crc (const void *void_buffer, size_t length);
 void
 gms_gameid_identify_header (const type8 *header);
 void
@@ -200,7 +217,7 @@ void
 gms_status_redraw (void);
 
 /* glk_music.c */
-#if defined (GMS_MUSIC)
+#if defined (GMS_MEMORY_RESOURCES)
 void
 gms_title_music_notify (const event_t *event);
 int
@@ -212,7 +229,7 @@ gms_title_music_stop (void);
 #endif
 
 /* glk_files.c */
-#if defined (GMS_MUSIC)
+#if defined (GMS_MEMORY_RESOURCES)
 glui32
 gms_resource_append (glui32 usage, char *path, size_t path_size,
                      const char *pattern,
@@ -227,16 +244,55 @@ void
 gms_establish_filenames (char *name, char **text, char **graphics, char **hints);
 
 /* glk_title.c */
+extern rgbsurf_t gms_title_surface;
 void
 gms_title_paint (void);
 void
 gms_show_titles (const struct ms_title_screen *title,
                  const struct ms_title_tune *tune);
 
+/* glk_gamma.c */
+/* The colours a picture can have, and those of one with a single palette
+   as the games store it (see gms_graphics_merge_line_palettes()). */
+enum { GMS_PALETTE_SIZE = 256, GMS_PICTURE_PALETTE_SIZE = 16 };
+
+/* A gamma correction; the table of them ends with one whose level is NULL. */
+typedef const struct
+{
+  const char * const level;      /* Gamma correction level. */
+  const unsigned char table[8];  /* Color lookup table. */
+  const int is_corrected;        /* Flag if non-linear. */
+} gms_gamma_t;
+typedef gms_gamma_t *gms_gammaref_t;
+
+/* R,G,B color triple definition. */
+typedef struct
+{
+  int red, green, blue;
+} gms_rgb_t;
+typedef gms_rgb_t *gms_rgbref_t;
+
+extern gms_gamma_t GMS_GAMMA_TABLE[];
+void
+gms_graphics_count_colors (type8 bitmap[], type16 width, type16 height,
+                           int *color_count, long color_usage[]);
+void
+gms_graphics_split_color (glui32 color, gms_rgbref_t rgb_color);
+glui32
+gms_graphics_combine_color (gms_rgbref_t rgb_color);
+gms_gammaref_t
+gms_graphics_select_gamma (type8 bitmap[], type16 width, type16 height,
+                           type16 palette[]);
+void
+gms_graphics_convert_palette (type16 ms_palette[], gms_gammaref_t gamma,
+                              glui32 glk_palette[]);
+void
+gms_graphics_merge_line_palettes (type8 bitmap[], type16 width,
+                                  type16 height, const type16 lines[],
+                                  type16 palette[]);
+
 /* glk_graphics.c */
 extern struct gms_graphics_size gms_graphics;
-extern struct gms_picture_shown gms_picture;
-extern rgbsurf_t gms_title_surface;
 int
 gms_graphics_open (void);
 void
@@ -257,9 +313,8 @@ void
 gms_graphics_clear_and_border (winid_t glk_window, int x_offset, int y_offset,
                                int pixel_size, type16 width, type16 height);
 void
-gms_graphics_position_picture (winid_t glk_window,
-                               int pixel_size, type16 width, type16 height,
-                               int *x_offset, int *y_offset);
+gms_graphics_place_picture (winid_t glk_window, type16 width, type16 height,
+                            int *x_offset, int *y_offset);
 void
 gms_graphics_unfit_window (void);
 void
@@ -275,6 +330,8 @@ int
 gms_graphics_interpreter_enabled (void);
 void
 gms_graphics_cleanup (void);
+int
+gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size);
 
 /* glk_compass.c */
 extern struct gms_reported_room gms_room;
@@ -283,15 +340,11 @@ gms_compass_is_shown (void);
 glui32
 gms_compass_status_rows (void);
 int
-gms_compass_links_possible (void);
-int
 gms_compass_command (int direction, char *command, size_t size);
 void
 gms_compass_arrange (void);
 void
 gms_compass_draw (glui32 width, glui32 height);
-int
-gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size);
 int
 gms_click_compass (glui32 link, char *command, size_t size);
 

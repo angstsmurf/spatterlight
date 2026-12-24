@@ -1,5 +1,6 @@
 /*
- * glk_files.c -- saving and restoring, and the names of a game's files.
+ * glk_files.c -- saving and restoring, the names of a game's files, and
+ * the files made into Glk resources.
  *
  * See glk.c for the authors and the licence.
  */
@@ -166,7 +167,11 @@ ms_load_file (const char *name, type8 * ptr, type16 size)
 }
 
 
-#if defined (GMS_MUSIC)
+/*---------------------------------------------------------------------*/
+/*  Glk port resources made from memory                                */
+/*---------------------------------------------------------------------*/
+
+#if defined (GMS_MEMORY_RESOURCES)
 
 /*
  * gms_resource_append()

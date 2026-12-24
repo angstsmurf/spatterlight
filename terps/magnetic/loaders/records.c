@@ -1,12 +1,36 @@
 /*
- * tables.c -- the lookups of loaders.h that the front end makes during
- * play: the map's tables and the pictures' hotspots, which the loaders
- * put in the game's files.
+ * records.c -- the lookups of loaders.h that the front end makes during
+ * play, in the map's tables and the pictures' hotspots: buffers of named
+ * records, which loader_mw_media.c builds.
  */
 
 #include <string.h>
 
 #include "loader_internal.h"
+
+/* The record with a name in a buffer of records: a name in 8 bytes, NUL
+   padded, the length of the data as a big-endian long, and the data. */
+static const type8 *find_record(const type8 *records, type32 size, const char *name,
+	type32 *length)
+{
+	type32 pos = 0;
+
+	while (records && size - pos >= 12)
+	{
+		type32 len = be32(records + pos + 8);
+
+		if (len > size - pos - 12)
+			break;
+		if (!strncmp((const char *)records + pos, name, 8))
+		{
+			*length = len;
+			return records + pos + 12;
+		}
+		pos += 12 + len;
+	}
+	*length = 0;
+	return 0;
+}
 
 /* Map */
 
@@ -84,24 +108,24 @@
 const type8 *ms_map_table(const type8 *map, type32 map_size, const char *name,
 	type32 *length)
 {
-	type32 pos = 0;
+	return find_record(map, map_size, name, length);
+}
 
-	while (map && map_size - pos >= 12)
-	{
-		type32 len = (type32)map[pos + 8] << 24 | (type32)map[pos + 9] << 16 |
-			(type32)map[pos + 10] << 8 | map[pos + 11];
+int ms_map_picture(const type8 *map, type32 map_size, const char *name,
+	struct ms_bitmap *picture)
+{
+	type32 length;
+	const type8 *data = ms_map_table(map, map_size, name, &length);
 
-		if (len > map_size - pos - 12)
-			break;
-		if (!strncmp((const char *)map + pos, name, 8))
-		{
-			*length = len;
-			return map + pos + 12;
-		}
-		pos += 12 + len;
-	}
-	*length = 0;
-	return 0;
+	if (!data || length < 6)
+		return 0;
+	/* The third word is a length, but not of the same thing in every game. */
+	picture->width = le16(data);
+	picture->height = le16(data + 2);
+	picture->stride = (picture->width + 7) / 8;
+	picture->bits = data + 6;
+	return picture->width && picture->height &&
+		(type32)picture->stride * picture->height <= length - 6;
 }
 
 /* Hotspots */
@@ -123,51 +147,33 @@ const type8 *ms_map_table(const type8 *map, type32 map_size, const char *name,
 
    in little-endian words. */
 
-static type32 hot_le16(const type8 *p)
-{
-	return p[0] | (type32)p[1] << 8;
-}
-
 int ms_hotspot_at(const type8 *hot, type32 hot_size, const char *picture,
 	int x, int y, char *name, size_t name_size)
 {
-	type32 pos = 0, len = 0, p;
-	const type8 *t = 0;
+	type32 len, p;
+	const type8 *t = find_record(hot, hot_size, picture, &len);
 	long best = -1;
 
-	while (hot && hot_size - pos >= 12)
-	{
-		len = (type32)hot[pos + 8] << 24 | (type32)hot[pos + 9] << 16 |
-			(type32)hot[pos + 10] << 8 | hot[pos + 11];
-		if (len > hot_size - pos - 12)
-			return 0;
-		if (!strncmp((const char *)hot + pos, picture, 8))
-		{
-			t = hot + pos + 12;
-			break;
-		}
-		pos += 12 + len;
-	}
 	if (!t || !name_size)
 		return 0;
 
 	for (p = 0; len - p >= 2; )
 	{
-		type32 nlen = hot_le16(t + p), priority, count, i;
+		type32 nlen = le16(t + p), priority, count, i;
 		const type8 *nm = t + p + 2;
 
 		if (!nlen || nlen > len - p - 2 || len - p - 2 - nlen < 6)
 			break;
 		p += 2 + nlen;
-		priority = hot_le16(t + p);
-		count = hot_le16(t + p + 4);
+		priority = le16(t + p);
+		count = le16(t + p + 4);
 		p += 6;
 		if (count > (len - p) / 8)
 			break;
 		for (i = 0; i < count; i++, p += 8)
 		{
-			int x1 = (short)hot_le16(t + p), y1 = (short)hot_le16(t + p + 2);
-			int x2 = (short)hot_le16(t + p + 4), y2 = (short)hot_le16(t + p + 6);
+			int x1 = (short)le16(t + p), y1 = (short)le16(t + p + 2);
+			int x2 = (short)le16(t + p + 4), y2 = (short)le16(t + p + 6);
 
 			if (x >= x1 && x < x2 && y >= y1 && y < y2 && (long)priority > best)
 			{

@@ -49,6 +49,9 @@
 		4C44E5DB3A10C6F1FE7545B4 /* scrun_dispatch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 487DE1329A70886BDCED86FC /* scrun_dispatch.cpp */; };
 		4D57444F530000000000001B8 /* glk_graphics.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001B7 /* glk_graphics.c */; };
 		4D57444F530000000000001BA /* glk_compass.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001B9 /* glk_compass.c */; };
+		4D57444F53000000000001F2 /* glk_gamma.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F1 /* glk_gamma.c */; };
+		4D57444F53000000000001F0 /* glk_output.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001EF /* glk_output.c */; };
+		4D57444F53000000000001EE /* glk_input.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001ED /* glk_input.c */; };
 		4D57444F530000000000001BC /* glk_items.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BB /* glk_items.c */; };
 		4D57444F530000000000001BE /* glk_map.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BD /* glk_map.c */; };
 		4D57444F530000000000001C0 /* glk_hints.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BF /* glk_hints.c */; };
@@ -70,9 +73,13 @@
 		4D57444F5300000000000111 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
 		4D57444F5300000000000114 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
 		4D57444F5300000000000115 /* loader_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_68k.c */; };
+		4D57444F5300000000000200 /* disk_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FF /* disk_68k.c */; };
 		4D57444F5300000000000117 /* loader_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_68k.c */; };
+		4D57444F5300000000000201 /* disk_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FF /* disk_68k.c */; };
 		4D57444F5300000000000121 /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
+		4D57444F53000000000001FC /* apple2_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FB /* apple2_disk.c */; };
 		4D57444F5300000000000124 /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
+		4D57444F53000000000001FD /* apple2_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FB /* apple2_disk.c */; };
 		4D57444F5300000000000131 /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		4D57444F5300000000000134 /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		4D57444F5300000000000141 /* st_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000142 /* st_disk.c */; };
@@ -85,18 +92,23 @@
 		4D57444F53000000000001B3 /* emu_undo.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B2 /* emu_undo.c */; };
 		4D57444F53000000000001B5 /* emu_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B4 /* emu_native.c */; };
 		4D57444F53000000000001B8 /* emu_load.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B7 /* emu_load.c */; };
+		4D57444F53000000000001EC /* emu_stream.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001EB /* emu_stream.c */; };
 		4D57444F53000000000001BA /* emu_media.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B9 /* emu_media.c */; };
 		4D57444F53000000000001BC /* emu_hints.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BB /* emu_hints.c */; };
 		4D57444F53000000000001BF /* loader_mw_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BE /* loader_mw_native.c */; };
+		4D57444F53000000000001F8 /* loader_mw_rset.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F7 /* loader_mw_rset.c */; };
+		4D57444F53000000000001F4 /* loader_mw_media.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F3 /* loader_mw_media.c */; };
 		4D57444F53000000000001C0 /* loader_mw_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BE /* loader_mw_native.c */; };
+		4D57444F53000000000001F9 /* loader_mw_rset.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F7 /* loader_mw_rset.c */; };
+		4D57444F53000000000001F5 /* loader_mw_media.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F3 /* loader_mw_media.c */; };
 		4D57444F53000000000001C2 /* loader_68k_games.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C1 /* loader_68k_games.c */; };
 		4D57444F53000000000001C3 /* loader_68k_games.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C1 /* loader_68k_games.c */; };
 		4D57444F53000000000001C5 /* unpack_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C4 /* unpack_68k.c */; };
 		4D57444F53000000000001C6 /* unpack_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C4 /* unpack_68k.c */; };
 		4D57444F53000000000001C8 /* amiga_title.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C7 /* amiga_title.c */; };
 		4D57444F53000000000001C9 /* amiga_title.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C7 /* amiga_title.c */; };
-		4D57444F53000000000001D3 /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
-		4D57444F53000000000001D4 /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
+		4D57444F53000000000001D3 /* records.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* records.c */; };
+		4D57444F53000000000001D4 /* records.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* records.c */; };
 		4D57444F53000000000001D6 /* loader_util.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D5 /* loader_util.c */; };
 		4D57444F53000000000001D7 /* loader_util.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D5 /* loader_util.c */; };
 		4D57444F53000000000001D9 /* loader_mapi.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D8 /* loader_mapi.c */; };
@@ -1209,9 +1221,11 @@
 		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
 		C3C379602FD0DA290006039B /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		C3C379612FD0DA290006039B /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
+		4D57444F53000000000001FE /* apple2_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FB /* apple2_disk.c */; };
 		C3C379622FD0DA290006039B /* amiga_music.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001A2 /* amiga_music.c */; };
 		C3C379632FD0DA290006039B /* amiga_title.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C7 /* amiga_title.c */; };
 		C3C379642FD0DA290006039B /* loader_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_68k.c */; };
+		4D57444F5300000000000202 /* disk_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001FF /* disk_68k.c */; };
 		C3C379652FD0DA290006039B /* loader_68k_games.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C1 /* loader_68k_games.c */; };
 		C3C379662FD0DA290006039B /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
 		C3C379672FD0DA290006039B /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
@@ -1222,11 +1236,13 @@
 		C3C3796C2FD0DA290006039B /* loader_msdos.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000C2 /* loader_msdos.c */; };
 		C3C3796D2FD0DA290006039B /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
 		C3C3796E2FD0DA290006039B /* loader_mw_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BE /* loader_mw_native.c */; };
+		4D57444F53000000000001FA /* loader_mw_rset.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F7 /* loader_mw_rset.c */; };
+		4D57444F53000000000001F6 /* loader_mw_media.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001F3 /* loader_mw_media.c */; };
 		C3C3796F2FD0DA290006039B /* loader_util.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D5 /* loader_util.c */; };
 		C3C379702FD0DA290006039B /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
 		C3C379712FD0DA290006039B /* mac_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000152 /* mac_disk.c */; };
 		C3C379722FD0DA290006039B /* st_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000142 /* st_disk.c */; };
-		C3C379732FD0DA290006039B /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
+		C3C379732FD0DA290006039B /* records.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* records.c */; };
 		C3C379742FD0DA290006039B /* unpack_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C4 /* unpack_68k.c */; };
 		C3C506E526590E4B00763D3E /* MissingFilesFinder.m in Sources */ = {isa = PBXBuildFile; fileRef = C3C506E426590E4B00763D3E /* MissingFilesFinder.m */; };
 		C3C684E226137DC6002F1436 /* ImageHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = C3C684E126137DC6002F1436 /* ImageHandler.m */; };
@@ -2158,6 +2174,9 @@
 		4C84AFDAFFC3A247741DE10D /* textoutput.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = textoutput.h; sourceTree = "<group>"; usesTabs = 0; };
 		4D57444F530000000000001B7 /* glk_graphics.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_graphics.c; path = terps/magnetic/Glk/glk_graphics.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		4D57444F530000000000001B9 /* glk_compass.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_compass.c; path = terps/magnetic/Glk/glk_compass.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F53000000000001F1 /* glk_gamma.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_gamma.c; path = terps/magnetic/Glk/glk_gamma.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F53000000000001EF /* glk_output.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_output.c; path = terps/magnetic/Glk/glk_output.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F53000000000001ED /* glk_input.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_input.c; path = terps/magnetic/Glk/glk_input.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		4D57444F530000000000001BB /* glk_items.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_items.c; path = terps/magnetic/Glk/glk_items.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		4D57444F530000000000001BD /* glk_map.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_map.c; path = terps/magnetic/Glk/glk_map.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		4D57444F530000000000001BF /* glk_hints.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_hints.c; path = terps/magnetic/Glk/glk_hints.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
@@ -2174,8 +2193,11 @@
 		4D57444F5300000000000102 /* loader_apple2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_apple2.c; path = loaders/loader_apple2.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000112 /* loader_archimedes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_archimedes.c; path = loaders/loader_archimedes.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000116 /* loader_68k.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_68k.c; path = loaders/loader_68k.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001FF /* disk_68k.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = disk_68k.c; path = loaders/disk_68k.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000122 /* amiga_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = amiga_disk.c; path = loaders/amiga_disk.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001FB /* apple2_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = apple2_disk.c; path = loaders/apple2_disk.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000123 /* amiga_disk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = amiga_disk.h; path = loaders/amiga_disk.h; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000203 /* apple2_disk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = apple2_disk.h; path = loaders/apple2_disk.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000132 /* m68k.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = m68k.c; path = emu/m68k.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000133 /* m68k.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = m68k.h; path = emu/m68k.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000142 /* st_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = st_disk.c; path = loaders/st_disk.c; sourceTree = "<group>"; usesTabs = 1; };
@@ -2189,16 +2211,19 @@
 		4D57444F53000000000001B4 /* emu_native.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_native.c; path = emu/emu_native.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B6 /* emu_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = emu_internal.h; path = emu/emu_internal.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B7 /* emu_load.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_load.c; path = emu/emu_load.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001EB /* emu_stream.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_stream.c; path = emu/emu_stream.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B9 /* emu_media.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_media.c; path = emu/emu_media.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001BB /* emu_hints.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_hints.c; path = emu/emu_hints.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001BD /* ms_bytes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ms_bytes.h; path = emu/ms_bytes.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001BE /* loader_mw_native.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mw_native.c; path = loaders/loader_mw_native.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001F7 /* loader_mw_rset.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mw_rset.c; path = loaders/loader_mw_rset.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001F3 /* loader_mw_media.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mw_media.c; path = loaders/loader_mw_media.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001C1 /* loader_68k_games.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_68k_games.c; path = loaders/loader_68k_games.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001C4 /* unpack_68k.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = unpack_68k.c; path = loaders/unpack_68k.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001C7 /* amiga_title.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = amiga_title.c; path = loaders/amiga_title.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001CA /* loader_mw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loader_mw.h; path = loaders/loader_mw.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001CB /* loader_68k.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loader_68k.h; path = loaders/loader_68k.h; sourceTree = "<group>"; usesTabs = 1; };
-		4D57444F53000000000001D2 /* tables.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = tables.c; path = loaders/tables.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001D2 /* records.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = records.c; path = loaders/records.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001D5 /* loader_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_util.c; path = loaders/loader_util.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001D8 /* loader_mapi.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mapi.c; path = loaders/loader_mapi.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001DB /* glk_gameid.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_gameid.c; path = terps/magnetic/Glk/glk_gameid.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
@@ -5634,6 +5659,7 @@
 				C3D155671EDC4C820072D259 /* defs.h */,
 				965032C309F29EE20083E64E /* emu.c */,
 				4D57444F53000000000001B7 /* emu_load.c */,
+				4D57444F53000000000001EB /* emu_stream.c */,
 				4D57444F53000000000001B9 /* emu_media.c */,
 				4D57444F53000000000001BB /* emu_hints.c */,
 				4D57444F53000000000001B0 /* emu_items.c */,
@@ -5646,9 +5672,11 @@
 				4D57444F53000000000001BD /* ms_bytes.h */,
 				4D57444F53000000000000A2 /* loader_mw.c */,
 				4D57444F53000000000001BE /* loader_mw_native.c */,
+				4D57444F53000000000001F7 /* loader_mw_rset.c */,
+				4D57444F53000000000001F3 /* loader_mw_media.c */,
 				4D57444F53000000000001CA /* loader_mw.h */,
 				4D57444F53000000000000B2 /* loaders.c */,
-				4D57444F53000000000001D2 /* tables.c */,
+				4D57444F53000000000001D2 /* records.c */,
 				4D57444F53000000000001D5 /* loader_util.c */,
 				4D57444F53000000000001D8 /* loader_mapi.c */,
 				4D57444F53000000000000C2 /* loader_msdos.c */,
@@ -5658,15 +5686,18 @@
 				4D57444F5300000000000102 /* loader_apple2.c */,
 				4D57444F5300000000000112 /* loader_archimedes.c */,
 				4D57444F5300000000000116 /* loader_68k.c */,
+				4D57444F53000000000001FF /* disk_68k.c */,
 				4D57444F53000000000001C1 /* loader_68k_games.c */,
 				4D57444F53000000000001C4 /* unpack_68k.c */,
 				4D57444F53000000000001C7 /* amiga_title.c */,
 				4D57444F53000000000001CB /* loader_68k.h */,
 				4D57444F5300000000000122 /* amiga_disk.c */,
+				4D57444F53000000000001FB /* apple2_disk.c */,
 				4D57444F53000000000001A2 /* amiga_music.c */,
 				4D57444F5300000000000142 /* st_disk.c */,
 				4D57444F5300000000000152 /* mac_disk.c */,
 				4D57444F5300000000000123 /* amiga_disk.h */,
+				4D57444F5300000000000203 /* apple2_disk.h */,
 				4D57444F53000000000001A3 /* amiga_music.h */,
 				4D57444F5300000000000143 /* st_disk.h */,
 				4D57444F5300000000000153 /* mac_disk.h */,
@@ -5677,6 +5708,9 @@
 				965032C409F29EE20083E64E /* glk.c */,
 				4D57444F530000000000001B7 /* glk_graphics.c */,
 				4D57444F530000000000001B9 /* glk_compass.c */,
+				4D57444F53000000000001F1 /* glk_gamma.c */,
+				4D57444F53000000000001EF /* glk_output.c */,
+				4D57444F53000000000001ED /* glk_input.c */,
 				4D57444F530000000000001BB /* glk_items.c */,
 				4D57444F530000000000001BD /* glk_map.c */,
 				4D57444F530000000000001BF /* glk_hints.c */,
@@ -9119,7 +9153,7 @@
 				AC710000000000000000B001 /* agtifid.c in Sources */,
 				4D57444F53000000000000A4 /* loader_mw.c in Sources */,
 				4D57444F53000000000000B4 /* loaders.c in Sources */,
-				4D57444F53000000000001D4 /* tables.c in Sources */,
+				4D57444F53000000000001D4 /* records.c in Sources */,
 				4D57444F53000000000001D7 /* loader_util.c in Sources */,
 				4D57444F53000000000001DA /* loader_mapi.c in Sources */,
 				4D57444F53000000000000C4 /* loader_msdos.c in Sources */,
@@ -9129,11 +9163,15 @@
 				4D57444F5300000000000104 /* loader_apple2.c in Sources */,
 				4D57444F5300000000000114 /* loader_archimedes.c in Sources */,
 				4D57444F5300000000000117 /* loader_68k.c in Sources */,
+				4D57444F5300000000000201 /* disk_68k.c in Sources */,
 				4D57444F53000000000001C0 /* loader_mw_native.c in Sources */,
+				4D57444F53000000000001F9 /* loader_mw_rset.c in Sources */,
+				4D57444F53000000000001F5 /* loader_mw_media.c in Sources */,
 				4D57444F53000000000001C3 /* loader_68k_games.c in Sources */,
 				4D57444F53000000000001C6 /* unpack_68k.c in Sources */,
 				4D57444F53000000000001C9 /* amiga_title.c in Sources */,
 				4D57444F5300000000000124 /* amiga_disk.c in Sources */,
+				4D57444F53000000000001FD /* apple2_disk.c in Sources */,
 				4D57444F53000000000001A4 /* amiga_music.c in Sources */,
 				4D57444F5300000000000144 /* st_disk.c in Sources */,
 				4D57444F5300000000000154 /* mac_disk.c in Sources */,
@@ -9239,6 +9277,7 @@
 				D5C1A6E00000000000000005 /* dsk_image.c in Sources */,
 				9650381409F2A4910083E64E /* emu.c in Sources */,
 				4D57444F53000000000001B8 /* emu_load.c in Sources */,
+				4D57444F53000000000001EC /* emu_stream.c in Sources */,
 				4D57444F53000000000001BA /* emu_media.c in Sources */,
 				4D57444F53000000000001BC /* emu_hints.c in Sources */,
 				4D57444F53000000000001B1 /* emu_items.c in Sources */,
@@ -9249,7 +9288,7 @@
 				4D57444F53000000000001EA /* emu_native_amiga.c in Sources */,
 				4D57444F53000000000000A1 /* loader_mw.c in Sources */,
 				4D57444F53000000000000B1 /* loaders.c in Sources */,
-				4D57444F53000000000001D3 /* tables.c in Sources */,
+				4D57444F53000000000001D3 /* records.c in Sources */,
 				4D57444F53000000000001D6 /* loader_util.c in Sources */,
 				4D57444F53000000000001D9 /* loader_mapi.c in Sources */,
 				4D57444F53000000000000C1 /* loader_msdos.c in Sources */,
@@ -9259,11 +9298,15 @@
 				4D57444F5300000000000101 /* loader_apple2.c in Sources */,
 				4D57444F5300000000000111 /* loader_archimedes.c in Sources */,
 				4D57444F5300000000000115 /* loader_68k.c in Sources */,
+				4D57444F5300000000000200 /* disk_68k.c in Sources */,
 				4D57444F53000000000001BF /* loader_mw_native.c in Sources */,
+				4D57444F53000000000001F8 /* loader_mw_rset.c in Sources */,
+				4D57444F53000000000001F4 /* loader_mw_media.c in Sources */,
 				4D57444F53000000000001C2 /* loader_68k_games.c in Sources */,
 				4D57444F53000000000001C5 /* unpack_68k.c in Sources */,
 				4D57444F53000000000001C8 /* amiga_title.c in Sources */,
 				4D57444F5300000000000121 /* amiga_disk.c in Sources */,
+				4D57444F53000000000001FC /* apple2_disk.c in Sources */,
 				4D57444F53000000000001A1 /* amiga_music.c in Sources */,
 				4D57444F5300000000000141 /* st_disk.c in Sources */,
 				4D57444F5300000000000151 /* mac_disk.c in Sources */,
@@ -9271,6 +9314,9 @@
 				9650381509F2A4910083E64E /* glk.c in Sources */,
 				4D57444F530000000000001B8 /* glk_graphics.c in Sources */,
 				4D57444F530000000000001BA /* glk_compass.c in Sources */,
+				4D57444F53000000000001F2 /* glk_gamma.c in Sources */,
+				4D57444F53000000000001F0 /* glk_output.c in Sources */,
+				4D57444F53000000000001EE /* glk_input.c in Sources */,
 				4D57444F530000000000001BC /* glk_items.c in Sources */,
 				4D57444F530000000000001BE /* glk_map.c in Sources */,
 				4D57444F530000000000001C0 /* glk_hints.c in Sources */,
@@ -9579,9 +9625,11 @@
 				AA11UQ000000000000000278 /* z80snap.c in Sources */,
 				C3C379602FD0DA290006039B /* m68k.c in Sources */,
 				C3C379612FD0DA290006039B /* amiga_disk.c in Sources */,
+				4D57444F53000000000001FE /* apple2_disk.c in Sources */,
 				C3C379622FD0DA290006039B /* amiga_music.c in Sources */,
 				C3C379632FD0DA290006039B /* amiga_title.c in Sources */,
 				C3C379642FD0DA290006039B /* loader_68k.c in Sources */,
+				4D57444F5300000000000202 /* disk_68k.c in Sources */,
 				C3C379652FD0DA290006039B /* loader_68k_games.c in Sources */,
 				C3C379662FD0DA290006039B /* loader_apple2.c in Sources */,
 				C3C379672FD0DA290006039B /* loader_archimedes.c in Sources */,
@@ -9592,11 +9640,13 @@
 				C3C3796C2FD0DA290006039B /* loader_msdos.c in Sources */,
 				C3C3796D2FD0DA290006039B /* loader_mw.c in Sources */,
 				C3C3796E2FD0DA290006039B /* loader_mw_native.c in Sources */,
+				4D57444F53000000000001FA /* loader_mw_rset.c in Sources */,
+				4D57444F53000000000001F6 /* loader_mw_media.c in Sources */,
 				C3C3796F2FD0DA290006039B /* loader_util.c in Sources */,
 				C3C379702FD0DA290006039B /* loaders.c in Sources */,
 				C3C379712FD0DA290006039B /* mac_disk.c in Sources */,
 				C3C379722FD0DA290006039B /* st_disk.c in Sources */,
-				C3C379732FD0DA290006039B /* tables.c in Sources */,
+				C3C379732FD0DA290006039B /* records.c in Sources */,
 				C3C379742FD0DA290006039B /* unpack_68k.c in Sources */,
 				96A9BA880A065642001B5B9B /* babel_handler.c in Sources */,
 				C318F7BF2741C2F6006D626A /* jacl.c in Sources */,

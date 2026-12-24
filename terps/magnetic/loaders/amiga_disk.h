@@ -32,4 +32,10 @@ int amiga_disk_list(const type8 *image, size_t size, const char *path,
 type8 *amiga_disk_read(const type8 *image, size_t size, const char *path,
 	type32 *length);
 
+/* Reads a file of a game: a cracked disk may have the files of the game's
+   drawer in its root, so that is where it looks if there is none at
+   path. */
+type8 *amiga_disk_read_game(const type8 *image, size_t size, const char *path,
+	type32 *length);
+
 #endif

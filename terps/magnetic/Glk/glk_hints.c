@@ -94,7 +94,6 @@ gms_get_hint_max_node (const struct ms_hint hints[], type16 node)
 
     default:
       gms_fatal ("GLK: Invalid hints node type encountered");
-      glk_exit ();
     }
 
   /*
@@ -265,7 +264,7 @@ gms_hint_windows_available (void)
  * Limited formatting is available.
  */
 static void
-gms_hint_menu_print (int line, int column, const char *string,
+gms_hint_menu_print (glui32 line, glui32 column, const char *string,
                      glui32 width, glui32 height)
 {
   assert (string);
@@ -275,7 +274,7 @@ gms_hint_menu_print (int line, int column, const char *string,
     {
       if (gms_hint_windows_available ())
         {
-          int posn, index;
+          glui32 posn, index;
 
           glk_window_move_cursor (gms_window.hint_menu, column, line);
           glk_set_window (gms_window.hint_menu);
@@ -291,10 +290,10 @@ gms_hint_menu_print (int line, int column, const char *string,
         }
       else
         {
-          static int current_line = 0;    /* Retained line number */
-          static int current_column = 0;  /* Retained col number */
+          static glui32 current_line = 0;    /* Retained line number */
+          static glui32 current_column = 0;  /* Retained col number */
 
-          int index;
+          glui32 index;
 
           /*
            * Check the line number against the last one output.  If it is less,
@@ -336,10 +335,10 @@ gms_hint_menu_print (int line, int column, const char *string,
 }
 
 static void
-gms_hint_menu_header (int line, const char *string,
+gms_hint_menu_header (glui32 line, const char *string,
                       glui32 width, glui32 height)
 {
-  int posn, length;
+  glui32 posn, length;
   assert (string);
 
   /* Output the text in the approximate line center. */
@@ -349,11 +348,11 @@ gms_hint_menu_header (int line, const char *string,
 }
 
 static void
-gms_hint_menu_justify (int line,
+gms_hint_menu_justify (glui32 line,
                        const char *left_string, const char *right_string,
                        glui32 width, glui32 height)
 {
-  int posn, length;
+  glui32 posn, length;
   assert (left_string && right_string);
 
   /* Write left text normally to window left. */
@@ -615,7 +614,6 @@ gms_hint_display (const struct ms_hint hints[],
 
     default:
       gms_fatal ("GLK: Invalid hints node type encountered");
-      glk_exit ();
     }
 }
 
@@ -774,7 +772,6 @@ gms_hint_handle (const struct ms_hint hints[],
 
     default:
       gms_fatal ("GLK: Invalid hints node type encountered");
-      glk_exit ();
     }
 
   return next_node;
@@ -797,7 +794,6 @@ gms_hint_handle (const struct ms_hint hints[],
 type8
 ms_showhints (struct ms_hint * hints)
 {
-  static int is_initialized = FALSE;
   static glui32 current_crc = 0;
 
   type16 hint_count;
@@ -817,18 +813,14 @@ ms_showhints (struct ms_hint * hints)
    * this is the first call, assign a new cursor array.
    */
   crc = gms_get_buffer_crc (hints, hint_count * sizeof (*hints));
-  if (crc != current_crc || !is_initialized)
+  if (crc != current_crc || !gms_hint_cursor)
     {
       /* Allocate new cursors, and set all to zero initial state. */
       free (gms_hint_cursor);
       gms_hint_cursor = gms_calloc (hint_count, sizeof (*gms_hint_cursor));
 
-      /*
-       * Retain the hints CRC, for later comparisons, and set is_initialized
-       * flag.
-       */
+      /* Retain the hints CRC, for later comparisons. */
       current_crc = crc;
-      is_initialized = TRUE;
     }
 
   /*

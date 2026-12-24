@@ -956,7 +956,18 @@ marked *(unverified)* are guesses to be checked first.
     pictures on, which would switch them off otherwise.
   - Not covered: `Myth.rec` (no DOS Myth fixture; the Amiga disk has
     `MythAmiga.rec`), `Fish103.rec`,
-    `Jinxter13.rec` (no matching releases).
+    `Jinxter13.rec` (no matching releases) and `JinxterBug.rec`. No row of
+    the manifest names the last three.
+- [x] A restart asks the game for the opening room's picture again, as the
+      first start does (2026-12-24). The picture room was one of the things
+      a restart did not reset. Three DOS Magnetic Windows transcripts
+      (Wonderland, Collection Guild and Fish) and the two undo ones of
+      Wonderland and Guild have one more `[pic ...]` line each, and new
+      hashes; nothing else in them changed. The 68000 games restart by
+      another path (`native_reread()`), which still keeps the room.
+- [x] Damaged files (2026-12-24): `make -C test damage` cuts the `.mag`,
+      `.gfx` and `.hnt` of four DOS games short, and sets each byte of their
+      headers to 0 and to 255. 1452 files, no finding.
 
 ---
 

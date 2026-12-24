@@ -1,5 +1,5 @@
 /*
- * ms_bytes.h -- reading numbers out of bytes, and comparing names, for the
+ * ms_bytes.h -- numbers as bytes, and comparing names, for the
  * loaders and the disk readers. The disk readers don't include
  * loader_internal.h, so these live here for both. Also the header of the
  * .mag story file, which the loaders write and the emulator and the Glk
@@ -33,6 +33,18 @@ static inline type32 be32(const type8 *p)
 	return (be16(p) << 16) | be16(p + 2);
 }
 
+static inline void put_le16(type8 *p, type32 v)
+{
+	p[0] = (type8)v;
+	p[1] = (type8)(v >> 8);
+}
+
+static inline void put_le32(type8 *p, type32 v)
+{
+	put_le16(p, v);
+	put_le16(p + 2, v >> 16);
+}
+
 static inline void put_be16(type8 *p, type32 v)
 {
 	p[0] = (type8)(v >> 8);
@@ -56,8 +68,8 @@ static inline void put_be32(type8 *p, type32 v)
    the size of the header (42), the version at byte 13, then the sizes in
    bytes of the code, the two string sections and the dictionary. decode
    is where the decoding table starts in the strings, undo_size how much of
-   the code changes during play, and undo_pc the code offset (from the
-   start of the file) at which the game saves its undo state, or 0; the
+   the code changes during play, and undo_pc the offset in the
+   code, not in the file, at which the game saves its undo state, or 0; the
    last two together tell the games apart. */
 enum { MS_MAG_HEADER_SIZE = 42 };
 

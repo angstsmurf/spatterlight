@@ -20,13 +20,16 @@
 #define TREE_NODES 256
 #define PAST_END 8
 
+/* No program is larger than this unpacked. */
+#define MAX_UNPACKED 0x100000
+
 type8 *unpack_68k_program(type8 *packed, type32 *length)
 {
 	const type8 *tree = packed + 6, *bits = tree + 4 * TREE_NODES;
 	type32 size = *length, out_size, at = 0, bit = 0, node;
 	type8 *out = 0;
 
-	if (size > 6 + 4 * TREE_NODES && (out_size = be32(packed + 2)) <= 0x100000 &&
+	if (size > 6 + 4 * TREE_NODES && (out_size = be32(packed + 2)) <= MAX_UNPACKED &&
 		(out = malloc(out_size ? out_size : 1)))
 	{
 		size = (size - 6 - 4 * TREE_NODES) * 8;
@@ -183,7 +186,7 @@ type8 *unpack_68k_ice(type8 *packed, type32 *length)
 
 	if (size > ICE_DATA && memcmp(packed + 0x1E, "Pack-Ice", 8) == 0 &&
 		(in_size = be32(packed + 0x2E)) <= size - ICE_DATA &&
-		(out_size = be32(packed + 0x36)) - 1 < 0x100000 && (out = malloc(out_size)))
+		(out_size = be32(packed + 0x36)) - 1 < MAX_UNPACKED && (out = malloc(out_size)))
 	{
 		s.p = packed;
 		s.at = ICE_DATA + in_size;

@@ -33,21 +33,23 @@ LDR := ../loaders
 COMMON := ../../common_utils
 SRC := $(EMU)/emu.c $(EMU)/emu_load.c $(EMU)/emu_media.c $(EMU)/emu_hints.c \
 	$(EMU)/emu_items.c $(EMU)/emu_undo.c $(EMU)/emu_native.c $(EMU)/emu_native_amiga.c $(EMU)/m68k.c \
-	$(EMU)/emu_text.c $(EMU)/emu_parser.c \
+	$(EMU)/emu_text.c $(EMU)/emu_parser.c $(EMU)/emu_stream.c \
 	$(LDR)/amiga_disk.c $(LDR)/amiga_music.c \
-	$(LDR)/st_disk.c $(LDR)/mac_disk.c $(LDR)/loaders.c $(LDR)/tables.c \
+	$(LDR)/st_disk.c $(LDR)/mac_disk.c $(LDR)/loaders.c $(LDR)/records.c \
 	$(LDR)/loader_util.c $(LDR)/loader_mapi.c \
 	$(LDR)/loader_mw.c $(LDR)/loader_mw_native.c \
-	$(LDR)/loader_68k.c $(LDR)/loader_68k_games.c $(LDR)/unpack_68k.c \
+	$(LDR)/loader_mw_rset.c $(LDR)/loader_mw_media.c \
+	$(LDR)/loader_68k.c $(LDR)/disk_68k.c $(LDR)/loader_68k_games.c $(LDR)/unpack_68k.c \
 	$(LDR)/amiga_title.c $(LDR)/loader_msdos.c \
 	$(LDR)/loader_c64.c $(LDR)/loader_cpc.c $(LDR)/loader_atari8.c \
-	$(LDR)/loader_apple2.c $(LDR)/loader_archimedes.c \
+	$(LDR)/loader_apple2.c $(LDR)/apple2_disk.c $(LDR)/loader_archimedes.c \
 	$(COMMON)/dsk_image.c
 
 OBJDIR := obj
+MT := mt
 OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC))) $(OBJDIR)/magtest.o
 
-mt: $(OBJ)
+$(MT): $(OBJ)
 	$(CC) $(CFLAGS) -o $@ $(OBJ)
 
 $(OBJDIR)/%.o: $(EMU)/%.c | $(OBJDIR)
@@ -68,11 +70,23 @@ m68ktest: m68ktest.c $(OBJDIR)/m68k.o
 $(OBJDIR):
 	mkdir -p $@
 
-check: warnings check-headers check-sources mt
+check: warnings check-headers check-sources mt damage
 	./run_tests.sh
 
+# magtest with the sanitizers, for the damaged files of damage_test.py.
+# The alignment and shift checks are off: the 68000 code relies on both.
+ASANFLAGS := -g -O1 -w -fsanitize=address,undefined -fno-sanitize=alignment,shift
+ifneq ($(MT),mt-asan)
+mt-asan: FORCE
+	@$(MAKE) -s -j4 mt-asan OBJDIR=obj-asan MT=mt-asan CFLAGS="$(ASANFLAGS)"
+endif
+FORCE:
+
+damage: mt-asan
+	./damage_test.sh mt-asan
+
 WFLAGS := -Wall -Wextra -Wshadow -Wno-sign-compare -Werror
-GARGLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK -DMAGNETIC_GLKUNIX
+GARGLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK
 GLKFLAGS := $(GARGLKFLAGS) -DSPATTERLIGHT
 GARGLKMEMFLAGS := $(GARGLKFLAGS) -DGLK_MODULE_GARGLK_MEMORY_RESOURCES \
 	-include glk.h -include garglk_memory.h
@@ -98,8 +112,8 @@ appcheck:
 	./appcheck.sh $(COMMITS)
 
 clean:
-	rm -rf $(OBJDIR) mt m68ktest m68ktest.d
+	rm -rf $(OBJDIR) obj-asan mt mt-asan mt-asan.dSYM m68ktest m68ktest.d
 
-.PHONY: check check-headers check-sources appcheck warnings clean
+.PHONY: FORCE check damage check-headers check-sources appcheck warnings clean
 
 -include $(OBJ:.o=.d)

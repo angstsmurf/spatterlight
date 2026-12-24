@@ -12,6 +12,25 @@
 /*---------------------------------------------------------------------*/
 
 /*
+ * A title shown before the game that is no picture of the graphics file,
+ * as the Amiga's, in 0x00RRGGBB pixels each as wide as two rows are high
+ * (ms_loaded_game's title_rgb), while it is shown; px is NULL otherwise.
+ */
+rgbsurf_t gms_title_surface = { 0, 0, NULL };
+
+/* Wait for a key before going on from a title. */
+static void
+gms_title_wait_key (void)
+{
+  event_t event;
+
+  gms_normal_string ("[Press any key to begin.]\n");
+  gms_output_flush ();
+  glk_request_char_event (gms_window.main);
+  gms_event_wait (evtype_CharInput, &event);
+}
+
+/*
  * gms_show_title_picture()
  *
  * Show the title picture of a game that has one it doesn't show itself, as
@@ -21,15 +40,10 @@
 static void
 gms_show_title_picture (type32 picture)
 {
-  event_t event;
-
   ms_showpic (picture, 2);
   if (!gms_graphics_are_displayed ())
     return;
-  gms_normal_string ("[Press any key to begin.]\n");
-  gms_output_flush ();
-  glk_request_char_event (gms_window.main);
-  gms_event_wait (evtype_CharInput, &event);
+  gms_title_wait_key ();
   glk_window_clear (gms_window.main);
 }
 
@@ -89,18 +103,17 @@ gms_title_paint (void)
 
   if (!gms_window.graphics || !title->px)
     return;
-  gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
-                                 (type16) title->w, height,
-                                 &offset[0], &offset[1]);
+  gms_graphics_place_picture (gms_window.graphics, (type16) title->w, height,
+                              &offset[0], &offset[1]);
   if ((offset[0] < 0 || offset[1] < 0) && title->w > 1 && title->h > 1)
     half = gms_title_halved (title);
   if (half.px)
     {
       title = &half;
       height = (type16) ((title->h + 1) / 2);
-      gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
-                                     (type16) title->w, height,
-                                     &offset[0], &offset[1]);
+      gms_graphics_place_picture (gms_window.graphics,
+                                  (type16) title->w, height,
+                                  &offset[0], &offset[1]);
     }
   pixel = gms_graphics.pixel;
   gms_graphics_clear_and_border (gms_window.graphics, offset[0], offset[1],
@@ -161,35 +174,31 @@ static void
 gms_show_title_image (const struct ms_title_screen *title,
                       const struct ms_title_tune *tune)
 {
-  event_t event;
-
   if (!gms_graphics_open ())
     return;
   gms_title_surface.w = title->width;
   gms_title_surface.h = title->height;
   gms_title_surface.px = title->rgb;
   gms_title_paint ();
-#if defined (GMS_MUSIC)
+#if defined (GMS_MEMORY_RESOURCES)
   /* Making the Amiga's music is a pause, so say what it is. Spatterlight
      shows what was printed when the interpreter looks for events: a poll
      does that and carries on. */
   if (gms_title_music_wanted (tune) && tune->disk)
     {
+      event_t event;
+
       gms_normal_string ("[Making the Amiga title music...]\n");
       gms_output_flush ();
       glk_select_poll (&event);
-      if (event.type == evtype_Arrange || event.type == evtype_Redraw)
-        gms_redraw_all ();
+      gms_event_dispatch (&event);
     }
   gms_title_music_start (tune);
 #else
   (void) tune;
 #endif
-  gms_normal_string ("[Press any key to begin.]\n");
-  gms_output_flush ();
-  glk_request_char_event (gms_window.main);
-  gms_event_wait (evtype_CharInput, &event);
-#if defined (GMS_MUSIC)
+  gms_title_wait_key ();
+#if defined (GMS_MEMORY_RESOURCES)
   gms_title_music_stop ();
 #endif
   gms_title_surface.px = NULL;

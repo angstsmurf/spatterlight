@@ -225,7 +225,7 @@ static void show_items(void)
 		static int last_visited = 0;
 		int room, visited = 0;
 
-		for (room = 1; room < 256; room++)
+		for (room = 1; room < ROOM_COUNT; room++)
 			visited += ms_room_visited((type16)room);
 		if (visited != last_visited)
 		{
@@ -298,7 +298,7 @@ static int gfx_check(void)
 		int frames = 0, steps = 0;
 
 		media_picture_name(pos, name);
-		pix = ms_extract2(name, &w, &h, pal, &is_anim);
+		pix = media_extract_name(name, &w, &h, pal, &is_anim);
 		pictures++;
 		if (!pix)
 		{
@@ -333,8 +333,6 @@ static int gfx_check(void)
 							fh = fnv(mask, (type32)fhgt * ((((fw - 1) / 8) + 2) & ~1), fh);
 					}
 				}
-				if (ms_anim_is_repeating())
-					break;
 			}
 		}
 		printf("%-8s %3ux%-3u pic %08x", name, w, h, (unsigned)ph);
@@ -348,36 +346,31 @@ static int gfx_check(void)
 	return failures ? 1 : 0;
 }
 
-/* The hint array has no count (and is not zeroed), so walk it from the
-   root block through the folder links. */
-static void print_hint_block(int i, int depth, unsigned char *seen)
+/* The hint array has no count, so walk it from the root block through the
+   folder links, which init_hints() has checked are a tree. */
+static void print_hint_block(int i, int depth)
 {
 	const char *s;
 	int j;
 
-	if (i < 0 || i >= 260 || seen[i])
-		return;
-	seen[i] = 1;
 	s = hints[i].content;
 	for (j = 0; j < hints[i].elcount; j++)
 	{
 		printf("%*s%s\n", depth * 2, "", s);
-		if (hints[i].nodetype == 1 && j < MAX_HITEMS)
-			print_hint_block(hints[i].links[j], depth + 1, seen);
+		if (hints[i].nodetype == 1)
+			print_hint_block(hints[i].links[j], depth + 1);
 		s += strlen((const char *)s) + 1;
 	}
 }
 
 static void print_hints(void)
 {
-	unsigned char seen[260] = {0};
-
 	if (!hints)
 	{
 		printf("no hints\n");
 		return;
 	}
-	print_hint_block(0, 0, seen);
+	print_hint_block(0, 0);
 }
 
 static type8 *read_file(const char *name, type32 *size)
@@ -459,6 +452,14 @@ static int write_ppm(const char *dir, const char *name,
 	return 0;
 }
 
+/* The length of a record of a map or hotspot file: a name of eight bytes,
+   the length of the data, and the data. */
+static type32 record_length(const type8 *rec)
+{
+	return 12 + ((type32)rec[8] << 24 | (type32)rec[9] << 16 |
+	             (type32)rec[10] << 8 | rec[11]);
+}
+
 /* Lists the map's tables and tiles with their lengths and a checksum. */
 static void map_check(const struct ms_loaded_game *game)
 {
@@ -483,8 +484,7 @@ static void map_check(const struct ms_loaded_game *game)
 		sum = checksum(data, len);
 		printf("map %s: %lu bytes, %08lx\n", name, (unsigned long)len,
 		       (unsigned long)(sum & 0xffffffff));
-		pos += 12 + ((type32)rec[8] << 24 | (type32)rec[9] << 16 |
-		             (type32)rec[10] << 8 | rec[11]);
+		pos += record_length(rec);
 	}
 }
 
@@ -528,7 +528,7 @@ static void hotspot_check(const struct ms_loaded_game *game)
 		for (i = 0; i < count; i++)
 			printf(" %s=%d", names[i], hits[i]);
 		printf("\n");
-		pos += 12 + ((type32)rec[8] << 24 | (type32)rec[9] << 16 | (type32)rec[10] << 8 | rec[11]);
+		pos += record_length(rec);
 	}
 }
 
@@ -561,7 +561,7 @@ static int parse_args(int argc, char **argv, struct options *o)
 		else if (!strcmp(argv[i], "--hotspots"))
 			o->hotspots = 1;
 		else if (!strcmp(argv[i], "--gfx-off"))
-			ms_graphics_at_start = 0;
+			graphics_at_start = 0;
 		else if (!strcmp(argv[i], "--mem"))
 			o->mem = 1;
 		else if (!strcmp(argv[i], "--hints"))
