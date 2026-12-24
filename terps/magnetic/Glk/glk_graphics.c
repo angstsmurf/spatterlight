@@ -71,8 +71,8 @@ static const int GMS_GRAPHICS_FIT_ATTEMPTS = 10;
  *       and its bitmap's CRC, to see that a picture is the same again.
  *   new_picture, repaint, active  set on a new picture, set on resize or
  *       arrange events, and whether the background repaint is running.
- *   off_screen, on_screen  the frame to paint and the frame last painted
- *       (see gms_graphics_timeout()), malloc'ed.
+ *   off_screen  the frame to paint, malloc'ed; once an animation has ended,
+ *       its last frame.
  *   gamma, color_count  the gamma table entry and the number of palette
  *       colours the picture uses, set on the first timeout for a new
  *       picture.
@@ -84,14 +84,14 @@ struct gms_current_picture {
   type32 id;
   glui32 crc;
   int new_picture, repaint, active;
-  type8 *off_screen, *on_screen;
+  type8 *off_screen;
   gms_gammaref_t gamma;
   int color_count;
 };
 static struct gms_current_picture gms_current = {
   .bitmap = NULL, .animated = FALSE, .id = 0, .crc = 0,
   .new_picture = FALSE, .repaint = FALSE, .active = FALSE,
-  .off_screen = NULL, .on_screen = NULL,
+  .off_screen = NULL,
   .gamma = GMS_GAMMA_TABLE, .color_count = GMS_PALETTE_SIZE
 };
 /* The picture shown: its size and its name. */
@@ -755,16 +755,18 @@ gms_graphics_apply_animation_frame (type8 bitmap[],
 /*
  * gms_graphics_animate()
  *
- * This function finds and applies the next set of animation frames to the
- * given off-screen image buffer.  It's handed the width and height of the
- * main picture, and the off-screen buffer.
+ * Put the next animation frame in the off-screen buffer: the base picture
+ * with the next set of frames applied to it.
  *
- * It returns FALSE if at the end of animations, TRUE if more animations
- * remain.
+ * It returns FALSE if at the end of animations, leaving the buffer as it
+ * was, so that a repaint after the end shows the last frame and not the
+ * base picture, which isn't complete (and for type2 animations might be
+ * pure garbage).  It returns TRUE if more animations remain.
  */
 static int
-gms_graphics_animate (type8 off_screen[], type16 width, type16 height)
+gms_graphics_animate (void)
 {
+  type8 *off_screen = gms_current.off_screen;
   struct ms_position *positions;
   type16 count;
   type8 status;
@@ -776,7 +778,9 @@ gms_graphics_animate (type8 off_screen[], type16 width, type16 height)
   if (status == 0)
     return FALSE;
 
-  /* Apply each animation frame to the off-screen buffer. */
+  /* Apply each animation frame to a fresh copy of the base picture. */
+  memcpy (off_screen, gms_current.bitmap,
+          gms_picture_size () * sizeof (*off_screen));
   for (frame = 0; frame < count; frame++)
     {
       type8 *bitmap, *mask;
@@ -794,7 +798,8 @@ gms_graphics_animate (type8 off_screen[], type16 width, type16 height)
                                               frame_width, frame_height, mask,
                                               positions[frame].x,
                                               positions[frame].y,
-                                              off_screen, width, height);
+                                              off_screen, gms_picture.width,
+                                              gms_picture.height);
         }
     }
 
@@ -895,7 +900,7 @@ gms_graphics_prepare_picture (void)
    * first displayed image).
    */
   if (gms_current.animated)
-    gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height);
+    gms_graphics_animate ();
 
   /*
    * Select a suitable gamma for the picture, taking care to use the
@@ -919,8 +924,7 @@ gms_graphics_prepare_picture (void)
  * gms_graphics_start_paint()
  *
  * For a new picture, or a repaint of the one shown: centre the picture in
- * the graphics window, make sure there is an on-screen buffer for it, and
- * clear the window.
+ * the graphics window, and clear the window.
  */
 static void
 gms_graphics_start_paint (void)
@@ -929,48 +933,12 @@ gms_graphics_start_paint (void)
                               gms_picture.width, gms_picture.height,
                               &gms_paint.x_offset, &gms_paint.y_offset);
 
-  free (gms_current.on_screen);
-  gms_current.on_screen =
-      gms_malloc (gms_picture_size () * sizeof (*gms_current.on_screen));
   gms_graphics_forget_shown ();
 
   gms_graphics_clear_and_border (gms_window.graphics,
                                  gms_paint.x_offset, gms_paint.y_offset,
                                  gms_graphics.pixel,
                                  gms_picture.width, gms_picture.height);
-}
-
-/*
- * gms_graphics_next_frame()
- *
- * Put the next animation frame in the off-screen buffer and return TRUE,
- * or, if the animation has ended, leave its last frame there and return
- * FALSE.
- */
-static int
-gms_graphics_next_frame (void)
-{
-  long picture_size = gms_picture_size ();
-  type8 *off_screen = gms_current.off_screen;
-
-  /*
-   * Reset the off-screen buffer to a copy of the base picture.  This is
-   * the correct state for applying animation frames.
-   */
-  memcpy (off_screen, gms_current.bitmap,
-          picture_size * sizeof (*off_screen));
-  if (gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height))
-    return TRUE;
-
-  /*
-   * The base picture just put into the off-screen buffer isn't really
-   * complete (and for type2 animations, might be pure garbage), so a repaint
-   * after the animation has ended would show the wrong thing.  Put back the
-   * final frame, which the on-screen buffer still holds.
-   */
-  memcpy (off_screen, gms_current.on_screen,
-          picture_size * sizeof (*off_screen));
-  return FALSE;
 }
 
 /*
@@ -983,9 +951,8 @@ gms_graphics_next_frame (void)
  * is painted and the animation, if any, has ended, the function will turn
  * off Glk timers.
  *
- * The off-screen buffer holds the frame to paint; the on-screen buffer
- * holds the frame last painted, from which the final frame is restored when
- * an animation ends.
+ * The off-screen buffer holds the frame to paint, and keeps the last one
+ * when an animation ends.
  */
 void
 gms_graphics_timeout (void)
@@ -1037,15 +1004,13 @@ gms_graphics_timeout (void)
 
   gms_graphics_paint_everything (gms_current.off_screen,
                                  gms_picture.width, gms_picture.height);
-  memcpy (gms_current.on_screen, gms_current.off_screen,
-          gms_picture_size () * sizeof (*gms_current.on_screen));
 
   /*
    * If animated, and if animations are enabled, wait for the next frame;
    * otherwise there's no more to be done until something restarts us.
    */
   if (gms_option.animation && gms_current.animated
-      && gms_graphics_next_frame ())
+      && gms_graphics_animate ())
     gms_paint.ignore_counter = GMS_GRAPHICS_ANIMATION_WAIT - 1;
   else
     gms_graphics_stop ();
@@ -1315,8 +1280,6 @@ gms_graphics_cleanup (void)
   gms_current.bitmap = NULL;
   free (gms_current.off_screen);
   gms_current.off_screen = NULL;
-  free (gms_current.on_screen);
-  gms_current.on_screen = NULL;
   gms_graphics_forget_shown ();
 
   gms_current.animated = FALSE;
