@@ -20,14 +20,15 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "capture.h"
 #include "chars.h"
 #include "charset.h"
+#include "colours.h"
 #include "earlytext.h"
 #include "font.h"
 #include "glyphs.h"
 #include "output.h"
 #include "runner.h"
-#include "screen.h"
 #include "text.h"
 
 /* How the game's text is encoded, chosen by text_init(): the decoder for
@@ -42,6 +43,12 @@ static void expch_reset(void);
 void text_char(uchar c)
 {
     expch(c);
+}
+
+/* Whether a C64 character draws something, or a space (expch_c64). */
+static int c64_printable(uchar c)
+{
+    return (c & 0x7F) >= 0x20 && (c & 0x7F) < 0x60;
 }
 
 /* Whether the C64 line end 0x8D at addr - 1 only wraps a row: The Witch and
@@ -59,7 +66,7 @@ static int c64_row_wrap(ushort addr, uchar last)
 	return 0;
     while ((c = 0xFF - zmem(addr++)) != text_term && c != ' '
 	   && c != 0x0D && c != 0x8D)
-	if ((c & 0x7F) >= 0x20 && (c & 0x7F) < 0x60)
+	if (c64_printable(c))
 	    word++;
     return word && !word_would_fit(word, 40 - used);
 }
@@ -89,8 +96,10 @@ static void print_text_at(ushort addr)
 	    break;
 	if (arch == ARCH_C64 && cch == 0x8D && c64_row_wrap(addr, last))
 	{
+	    /* The rest of the row, as padding: not op_pad_row(), which hides
+	     * it from probe(), for this ends a row of words, not a frame's. */
 	    while (xpos)
-		opch32(' ');	/* the rest of the row, as padding */
+		opch32(' ');
 	    continue;
 	}
 	if (runner.pack == PACK_KELER && (cch & 0x80))
@@ -99,7 +108,7 @@ static void print_text_at(ushort addr)
 	    lance_code(cch, addr);
 	else
 	    expch(cch);
-	if ((cch & 0x7F) > 0x20 && (cch & 0x7F) < 0x60)
+	if (c64_printable(cch) && (cch & 0x7F) != ' ')	/* 0xA0 is a blank */
 	    last = cch;
     }
 }
@@ -156,7 +165,7 @@ static void expdict(uchar cch)
 {
     ushort d=dict;
 
-    cch -= 164;
+    cch -= DICT_CODE - 1;
     while (cch)
 	if (zmem(d++) > 0x7f) cch--;
 
@@ -191,9 +200,9 @@ static void expch_c64(uchar cch)
 
     if (cch == 0x0D || cch == 0x8D) opch32('\n');
     else if (cch == 0x9D) opch32(8);
-    else if (cch == 0x12) set_attr(cap.attr | 0x80);
-    else if (cch == 0x92) set_attr(cap.attr & 0x7F);
-    else if (c >= 0x20 && c < 0x60)
+    else if (cch == 0x12) set_attr(cap.attr | ATTR_INVERSE);
+    else if (cch == 0x92) set_attr(cap.attr & ~ATTR_INVERSE);
+    else if (c64_printable(cch))
     {
 	sc = (uchar)(cch - (cch & 0x80 ? 0x40 : 0) - (cch & 0x40 ? 0x40 : 0));
 	if (sc == 0x60) opch32(' ');
@@ -204,7 +213,7 @@ static void expch_c64(uchar cch)
     else
 	for (i = 0; i < 16; i++)
 	    if (cch == c64_colour_codes[i])
-		set_attr((uchar)((cap.attr & 0x80) | i));
+		set_attr((uchar)((cap.attr & ATTR_INVERSE) | i));
 }
 
 /* The CPC's text, as the runner's print routine (0x1981 in Lords of Magic)
@@ -229,17 +238,17 @@ static const uchar cpc_symbols[16] = {
 
 static void expch_cpc(uchar cch)
 {
-    if      (cch > 164 && zmem(dict) == 0x80) expdict(cch);
+    if      (cch >= DICT_CODE && zmem(dict) == 0x80) expdict(cch);
     else if (cch >= 0xA0 && cch <= 0xAF) opch32((char)cpc_symbols[cch - 0xA0]);
     else if (cch >= 0x80) opgfx(cch);
     else if (cch == 0x7F) opch32('#');		/* a chequered block */
     else if (cch >= 0x20) opch32(cch);
     else if (cch <= 4)
-	set_attr((uchar)((cap.attr & ~0x07) | ((cch + 3) & 3)));
+	set_attr((uchar)((cap.attr & ~ATTR_INK) | ((cch + 3) & 3)));
     else if (cch <= 8)
-	set_attr((uchar)((cap.attr & ~0x38) | (cch - 5) << 3));
+	set_attr((uchar)((cap.attr & ~ATTR_PAPER) | (cch - 5) << 3));
     else if (cch == 9)
-	set_attr((uchar)((cap.attr & 7) << 3 | (cap.attr >> 3 & 7)));
+	set_attr(attr_make(attr_paper(cap.attr), attr_ink(cap.attr), 0, 0));
     else if (cch == 0x0D) opch32('\n');
     else if (cch == 0x14)
 	op_pad_row();
@@ -281,14 +290,14 @@ static void expch_reset(void)
  * captured description cap.attr is left over from earlier text. */
 static int unseen(void)
 {
-    uchar ink = screen_colours & 7, paper = screen_colours >> 3 & 7;
+    uchar ink = attr_ink(screen_colours), paper = attr_paper(screen_colours);
 
     if (!zx.colours_set || (zx.colours_set != 3 && ink == paper))
 	return 0;
     if (zx.colours_set & 1)
-	ink = cap.attr & 7;
+	ink = attr_ink(cap.attr);
     if (zx.colours_set & 2)
-	paper = cap.attr >> 3 & 7;
+	paper = attr_paper(cap.attr);
     return ink == paper;
 }
 
@@ -314,13 +323,13 @@ static void zx_char(uchar cch)
     zx.spaced = cch == ' ';
 }
 
-/* The BASIC keywords, codes 0xA5 on, which the runner of an uncompressed
+/* The BASIC keywords, codes DICT_CODE on, which the runner of an uncompressed
  * game leaves to the ROM to print (Murder Hunt's, $6907): its TO, IN and AT
  * stand for the words. The spaces around one are those of the ROM's
  * PO-TABLE ($0C10). */
 static void zx_keyword(uchar cch)
 {
-    static const char *const keyword[256 - 0xA5] = {
+    static const char *const keyword[256 - DICT_CODE] = {
 	"RND", "INKEY$", "PI", "FN", "POINT", "SCREEN$", "ATTR", "AT", "TAB",
 	"VAL$", "CODE", "VAL", "LEN", "SIN", "COS", "TAN", "ASN", "ACS",
 	"ATN", "LN", "EXP", "INT", "SQR", "SGN", "ABS", "PEEK", "IN", "USR",
@@ -333,7 +342,7 @@ static void zx_keyword(uchar cch)
 	"LIST", "LET", "PAUSE", "NEXT", "POKE", "PRINT", "PLOT", "RUN",
 	"SAVE", "RANDOMIZE", "IF", "CLS", "DRAW", "CLEAR", "RETURN", "COPY"
     };
-    int n = cch - 0xA5;
+    int n = cch - DICT_CODE;
     const char *p = keyword[n];
     char last = 0;
 
@@ -352,11 +361,11 @@ static void zx_pending(uchar cch)
 {
     ushort tbsp;
 
-    if (zx.pend_code != 0x17)
+    if (zx.pend_code != ZX_TAB)
     {
 	opattr(zx.pend_code, cch);	/* stored complemented, as text is */
-	if (cch < 8 && zx.pend_code <= 0x11)
-	    zx.colours_set |= zx.pend_code == 0x10 ? 1 : 2;
+	if (cch < 8 && zx.pend_code <= ZX_PAPER)
+	    zx.colours_set |= zx.pend_code == ZX_INK ? 1 : 2;
     }
     else if (zx.pend_left == 2)
 	zx.pend_value = cch;
@@ -377,7 +386,7 @@ static void expch_spectrum(uchar cch)
     /* The runner expands a dictionary entry before the ROM prints any of
      * it, so a code's value can be an entry's first character: The Prince
      * of Tyndal's "You" is BRIGHT 1, INK, then the entry 6 "You". */
-    if (zx.pend_left && cch > 164 && has_dictionary())
+    if (zx.pend_left && cch >= DICT_CODE && has_dictionary())
     {
 	expdict(cch);
 	return;
@@ -387,7 +396,7 @@ static void expch_spectrum(uchar cch)
 	zx_pending(cch);
 	return;
     }
-    if (cch > 164)
+    if (cch >= DICT_CODE)
     {
 	if (has_dictionary())
 	    expdict(cch);
@@ -401,7 +410,7 @@ static void expch_spectrum(uchar cch)
     else if ((cch > 31) && (cch < 127)) zx_char(cch);
     else if (cch == 127) opch32((char)0xA9);	/* its copyright sign */
     else if (cch > 127)  opgfx(cch);	/* block graphics and UDGs */
-    else if (cch == 6)
+    else if (cch == ZX_COMMA)
     {
 	/* PRINT's comma: on to the next half of the row. The spaces are
 	 * counted first, as opch32() leaves xpos alone while a message is
@@ -410,14 +419,14 @@ static void expch_spectrum(uchar cch)
 	    opch32(' ');
 	zx.spaced = 1;
     }
-    else if (cch == 8)   opch32(8);
-    else if (cch ==0x0D) opch32('\n');
-    else if (cch == 0x17)
+    else if (cch == ZX_LEFT) opch32(8);
+    else if (cch == ZX_ENTER) opch32('\n');
+    else if (cch == ZX_TAB)
     {
 	zx.pend_code = cch;	/* TAB: its column next */
 	zx.pend_left = 2;
     }
-    else if ((cch > 0x0F) && (cch<0x16))
+    else if (cch >= ZX_INK && cch <= ZX_OVER)
     {
 	zx.pend_code = cch;	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER */
 	zx.pend_left = 1;

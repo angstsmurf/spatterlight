@@ -7,12 +7,12 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
+#include "capture.h"
 #include "chars.h"
 #include "glyphs.h"
 #include "layout.h"
 #include "output.h"
 #include "probe.h"
-#include "screen.h"
 #include "text.h"
 #include "words.h"
 

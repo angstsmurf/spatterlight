@@ -32,9 +32,8 @@
 #include <string.h>
 
 #include "unquill.h"
-#include "decompressz80.h"
-#include "illustrator.h"
 #include "picture.h"
+#include "zxplot.h"
 
 #define ILL_W    PIC_W
 #define ILL_H    PIC_H	/* ZX plot area; y is measured up from the bottom */
@@ -50,36 +49,17 @@
  * a clear bit shows paper. */
 static uchar *canvas;	/* the display file being drawn */
 
-/* The Illustrator plots in a 256x176 area with y measured up from the bottom;
- * the Spectrum screen is addressed top-down. These map a plot coordinate to a
- * display-file bitmap byte/bit and to its attribute byte. */
-static int ill_bmoff(int x, int y)	/* y is a top-down screen row 0..191 */
+static int ill_getpix(int x, int y)
 {
-    return ZXBitmapOffset(y, x >> 3);
-}
-static int ill_getpix(int x, int y)	/* y is a plot row (0 = bottom) */
-{
-    int sy = ILL_H - 1 - y;
-    return (canvas[ill_bmoff(x, sy)] >> (7 - (x & 7))) & 1;
-}
-static void ill_putpix(int x, int y, int set)
-{
-    int sy = ILL_H - 1 - y, off = ill_bmoff(x, sy), bit = 0x80 >> (x & 7);
-    if (set) canvas[off] |= (uchar)bit;
-    else     canvas[off] &= (uchar)~bit;
-}
-static uchar *ill_attrp(int x, int y)
-{
-    int sy = ILL_H - 1 - y;
-    return &canvas[ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS + (x >> 3)];
+    return zx_pixel(canvas, x, y);
 }
 
-/* The pen while drawing one picture: its position, its attribute, and
- * per-component "transparent" flags, mirroring the Spectrum's MASK_T:
- * INK/PAPER/BRIGHT/FLASH 8 means "leave this component of the cell
- * unchanged". When a flag is set, drawing into a cell keeps that component
- * of the cell's existing attribute (e.g. the Fag End recess fill, drawn
- * after PAPER 8, keeps the white wall paper and only lays down black ink).
+/* The pen while drawing one picture: its position and its colours. INK,
+ * PAPER, BRIGHT or FLASH 8 means "leave this component of the cell
+ * unchanged", and sets its bits in colours.mask_t: drawing into a cell then
+ * keeps that component of the cell's existing attribute (e.g. the Fag End
+ * recess fill, drawn after PAPER 8, keeps the white wall paper and only lays
+ * down black ink). INK and PAPER 9 change nothing here.
  * `sc` is the GOSUB scale factor (the command's sc field, 0 = unscaled):
  * when non-zero the relative deltas of the sub-picture's commands are
  * multiplied by sc/8, exactly as the Spectrum's coordinate routine (0xff5c
@@ -89,8 +69,7 @@ static uchar *ill_attrp(int x, int y)
  * sub-picture, as on the Spectrum. */
 static struct pen {
     int x, y;
-    int ink, paper, bright, flash;
-    int ink_t, paper_t, bright_t, flash_t;
+    struct zx_colours colours;
     int sc;
 } pen;
 
@@ -116,42 +95,31 @@ static const int ill_rmoves[8][2] = {
     {0,1}, {1,1}, {1,0}, {1,-1}, {0,-1}, {-1,-1}, {-1,0}, {-1,1}
 };
 
-/* Stamp the current pen attribute onto the cell containing pixel (x,y), leaving
- * any component flagged transparent (INK/PAPER/BRIGHT 8) at its existing value -
- * exactly as the ROM's PO-ATTR combines ATTR_T through MASK_T. */
+/* Colour the cell of the pixel (x, y) in the pen's colours. */
 static void ill_setcell(int x, int y)
 {
-    uchar *a, v;
-    x = ill_wrapx(x); y = ill_wrapy(y);
-    a = ill_attrp(x, y);
-    v = *a;
-    if (!pen.ink_t)    v = (uchar)((v & ~0x07) | (pen.ink & 7));
-    if (!pen.paper_t)  v = (uchar)((v & ~0x38) | ((pen.paper & 7) << 3));
-    if (!pen.bright_t) v = (uchar)((v & ~0x40) | (pen.bright << 6));
-    if (!pen.flash_t)  v = (uchar)((v & ~0x80) | (pen.flash << 7));
-    *a = v;
+    zx_po_attr(canvas, ill_wrapx(x), ill_wrapy(y), &pen.colours);
 }
 
 /* Set (ink) or clear (paper) one pixel and stamp its cell's attribute. */
 static void ill_plot(int x, int y, int set)
 {
-    x = ill_wrapx(x); y = ill_wrapy(y);
-    ill_putpix(x, y, set);
-    ill_setcell(x, y);
+    zx_plot(canvas, ill_wrapx(x), ill_wrapy(y), set ? 0 : PF_INVERSE,
+	    &pen.colours);
 }
 
-/* Plot as the ROM's PLOT-SUB (0x22e5) does for PLOT, LINE and RPLOT, whose
- * command byte sets OVER (0x08) and INVERSE (0x10) for that one command (0xfc50):
- * OVER toggles the pixel, INVERSE clears it, both leave it alone. The cell's
- * attribute is stamped in every case. A line drawn with OVER thus erases where
- * it crosses ink already there. */
+/* The two bits of a PLOT, LINE or RPLOT command that set OVER and INVERSE
+ * for it alone (0xfc50). A line drawn with OVER erases where it crosses ink
+ * already there; both together leave the pixel alone, and move the pen. */
+#define GF_OVER    0x08
+#define GF_INVERSE 0x10
+
 static void ill_plot_mode(int x, int y, uchar gflag)
 {
-    int over = (gflag & 0x08) != 0, inverse = (gflag & 0x10) != 0;
-    x = ill_wrapx(x); y = ill_wrapy(y);
-    if (!over || !inverse)
-	ill_putpix(x, y, inverse ? 0 : over ? !ill_getpix(x, y) : 1);
-    ill_setcell(x, y);
+    int mode = (gflag & GF_OVER ? PF_OVER : 0)
+	     | (gflag & GF_INVERSE ? PF_INVERSE : 0);
+
+    zx_plot(canvas, ill_wrapx(x), ill_wrapy(y), mode, &pen.colours);
 }
 
 /* Draw a line exactly as the ZX ROM's DRAW-LINE routine (0x24BA) does, since
@@ -231,8 +199,7 @@ static void ill_fill(int x, int y, int depth)
 	    c--;
 	    if (ill_getpix(c, b))
 		break;
-	    ill_putpix(c, b, 1);
-	    ill_setcell(c, b);
+	    ill_plot(c, b, 1);
 	    if (b != ILL_H - 1)
 	    {
 		if (ill_getpix(c, b + 1))
@@ -325,12 +292,86 @@ static void ill_shade(int x, int y, int pattern, int erase)
     }
 }
 
+/* The distances dx, dy that a command moves by, in its two argument bytes
+ * and, for their signs, the top bits of the command itself. */
+static void ill_deltas(ushort gptr, int *dx, int *dy)
+{
+    uchar gflag = zmem(gptr);
+
+    *dx = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
+    *dy = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
+}
+
+static void ill_moveto(int x, int y)
+{
+    pen.x = ill_wrapx(x);
+    pen.y = ill_wrapy(y);
+}
+
+/* BLOCK: recolour a rectangle of attribute cells. The ROM's handler (0xfd1a)
+ * writes only the attribute file, never the bitmap, so ink already plotted
+ * survives - e.g. the death screen washes the picture red over the
+ * ringwraith, which stays black on the new red paper. The arguments are the
+ * height, width, start column and start row, all in 8x8 cells, with rows
+ * numbered top-down as on the Spectrum's attribute file. */
+static void ill_block(ushort gptr)
+{
+    int bh = zmem(gptr + 1), bw = zmem(gptr + 2);
+    int bcol = zmem(gptr + 3), brow = zmem(gptr + 4);
+    int row, col;
+
+    for (row = brow; row <= brow + bh; row++)
+	for (col = bcol; col <= bcol + bw; col++)
+	    ill_setcell(col * 8, 175 - row * 8);
+}
+
+/* FILL, BLOCK, SHADE or BSHADE; returns how many arguments it has. FILL and
+ * the shades start at pen + (dx,dy) but do NOT move the pen - the ROM
+ * computes COORDS +/- args but never stores it back - so a run of shades
+ * stays anchored to the preceding MOVE rather than drifting. */
+static int ill_area(ushort gptr, int depth)
+{
+    uchar kind = zmem(gptr) & 0x30;
+    int dx, dy, x, y;
+
+    if (kind == 0x10)
+    {
+	ill_block(gptr);
+	return 4;
+    }
+    ill_deltas(gptr, &dx, &dy);
+    x = ill_wrapx(pen.x + dx);
+    y = ill_wrapy(pen.y + dy);
+    if (kind == 0x00)
+    {
+	ill_fill(x, y, depth);
+	return 2;
+    }
+    ill_shade(x, y, zmem(gptr + 3), kind == 0x30);	/* a dither */
+    return 3;
+}
+
+/* Set the pen's INK, PAPER, BRIGHT or FLASH, the attribute's `bits`, to v:
+ * a value, or 8 = transparent (leave unchanged), or 9 = contrast. The engine
+ * forms it the same way the ZX PRINT control code does, so honour 8 instead
+ * of masking it down to 0 (PAPER 8 is how a fill keeps the paper it
+ * inherited). */
+static void ill_set_colour(int v, uchar bits)
+{
+    struct zx_colours *c = &pen.colours;
+    int lowest = bits & -bits;
+
+    c->mask_t = (uchar)(v == 8 ? c->mask_t | bits : c->mask_t & ~bits);
+    if (v < 8)
+	c->attr_t = (uchar)((c->attr_t & ~bits) | (v * lowest & bits));
+}
+
 /* Decode and render one picture (a list of commands at gptr) into the bitmap.
  * `depth` guards against runaway GOSUB recursion. */
 static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 {
     uchar gflag;
-    int op, value, nargs, a0, a1;
+    int op, value, nargs, dx, dy;
 
     if (depth > 8)
 	return;
@@ -347,64 +388,20 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	case 0:	/* PLOT x,y  (over+inverse => AMOVE: the pixel is left alone,
 		 * though the ROM still stamps its cell's attribute) */
 	    nargs = 2;
-	    pen.x = ill_wrapx(zmem(gptr + 1));
-	    pen.y = ill_wrapy(zmem(gptr + 2));
+	    ill_moveto(zmem(gptr + 1), zmem(gptr + 2));
 	    ill_plot_mode(pen.x, pen.y, gflag);
 	    break;
 
 	case 1:	/* LINE dx,dy  (over+inverse => MOVE only) */
 	    nargs = 2;
-	    a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
-	    a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-	    if ((gflag & 0x08) && (gflag & 0x10))
-	    {
-		pen.x += a0; pen.y += a1;	/* MOVE */
-	    }
-	    else
-	    {
-		ill_line(pen.x, pen.y, pen.x + a0, pen.y + a1, gflag);
-		pen.x += a0; pen.y += a1;
-	    }
-	    pen.x = ill_wrapx(pen.x); pen.y = ill_wrapy(pen.y);
+	    ill_deltas(gptr, &dx, &dy);
+	    if (!((gflag & GF_OVER) && (gflag & GF_INVERSE)))
+		ill_line(pen.x, pen.y, pen.x + dx, pen.y + dy, gflag);
+	    ill_moveto(pen.x + dx, pen.y + dy);
 	    break;
 
 	case 2:	/* FILL / BLOCK / SHADE / BSHADE */
-	    switch (gflag & 0x30)
-	    {
-	    case 0x00:	/* FILL: flood at pen + (dx,dy). Does NOT move the pen -
-			 * the ROM computes COORDS +/- args but never stores it back. */
-		nargs = 2;
-		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
-		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_fill(ill_wrapx(pen.x + a0), ill_wrapy(pen.y + a1), depth);
-		break;
-	    case 0x10:	/* BLOCK: recolour a rectangle of attribute cells. The ROM's
-			 * handler (0xfd1a) writes only the attribute file, never the
-			 * bitmap, so ink already plotted survives - e.g. the death
-			 * screen washes the picture red over the ringwraith, which
-			 * stays black on the new red paper. */
-	    {
-		/* args: height, width, start col, start row (all in 8x8 cells,
-		 * rows numbered top-down as on the Spectrum's attribute file). */
-		int bh = zmem(gptr + 1), bw = zmem(gptr + 2);
-		int bcol = zmem(gptr + 3), brow = zmem(gptr + 4);
-		int row, col;
-		nargs = 4;
-		for (row = brow; row <= brow + bh; row++)
-		    for (col = bcol; col <= bcol + bw; col++)
-			ill_setcell(col * 8, 175 - row * 8);
-		break;
-	    }
-	    default:	/* SHADE (0x20) / BSHADE (0x30): dither at pen + (dx,dy),
-			 * again without moving the pen (so a run of shades stays
-			 * anchored to the preceding MOVE rather than drifting). */
-		nargs = 3;
-		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
-		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_shade(ill_wrapx(pen.x + a0), ill_wrapy(pen.y + a1), zmem(gptr + 3),
-			  (gflag & 0x10) != 0);
-		break;
-	    }
+	    nargs = ill_area(gptr, depth);
 	    break;
 
 	case 3:	/* GOSUB: draw sub-picture at scale sc. The pen is NOT restored
@@ -420,35 +417,20 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	}
 
 	case 4:	/* RPLOT: plot one step in a direction */
-	    nargs = 0;
-	    pen.x = ill_wrapx(pen.x + ill_rmoves[(value >> 2) & 7][0]);
-	    pen.y = ill_wrapy(pen.y + ill_rmoves[(value >> 2) & 7][1]);
+	    ill_moveto(pen.x + ill_rmoves[(value >> 2) & 7][0],
+		       pen.y + ill_rmoves[(value >> 2) & 7][1]);
 	    ill_plot_mode(pen.x, pen.y, gflag);
 	    break;
 
-	case 5:	/* PAPER / BRIGHT. The colour value is 0-7 to set, 8 = transparent
-		 * (leave unchanged), 9 = contrast; the engine forms it the same way
-		 * the ZX PRINT control code does, so honour 8 instead of masking it
-		 * down to 0 (PAPER 8 is how a fill keeps the paper it inherited). */
-	    nargs = 0;
-	    {
-		int v = value & 0x0F;
-		if (gflag & 0x80) { pen.bright_t = (v == 8); if (v < 8) pen.bright = v & 1; }
-		else              { pen.paper_t  = (v == 8); if (v < 8) pen.paper  = v;     }
-	    }
+	case 5:	/* PAPER / BRIGHT */
+	    ill_set_colour(value & 0x0F, (gflag & 0x80) ? 0x40 : 0x38);
 	    break;
 
-	case 6:	/* INK / FLASH; 8 is transparent, as above. */
-	    nargs = 0;
-	    {
-		int v = value & 0x0F;
-		if (gflag & 0x80) { pen.flash_t = (v == 8); if (v < 8) pen.flash = v & 1; }
-		else              { pen.ink_t   = (v == 8); if (v < 8) pen.ink   = v;     }
-	    }
+	case 6:	/* INK / FLASH */
+	    ill_set_colour(value & 0x0F, (gflag & 0x80) ? 0x80 : 0x07);
 	    break;
 
 	case 7:	/* END */
-	    nargs = 0;
 	    break;
 	}
 
@@ -505,7 +487,7 @@ static int ill_has_picture(uchar loc)
  * location's colours, a cleared screen, then the record. Sets *paper to the
  * starting paper colour. Returns 0, leaving `scr` alone, if the location has
  * no picture. */
-int ill_render_location(uchar loc, uchar *scr, int *paper)
+static int ill_render_location(uchar loc, uchar *scr, int *paper)
 {
     ushort gfx_ptrs, gptr;
     uchar gflag;
@@ -520,18 +502,22 @@ int ill_render_location(uchar loc, uchar *scr, int *paper)
      * from it, but not bright (pictures render without bright unless a BRIGHT
      * command turns it on). INK/PAPER/BRIGHT commands change these as it draws. */
     memset(&pen, 0, sizeof pen);
-    pen.ink    = gflag & 7;
-    pen.paper  = (gflag >> 3) & 7;
-    *paper = pen.paper;
+    pen.colours.attr_t = gflag & 0x3F;
+    *paper = (gflag >> 3) & 7;
 
     /* Clear the bitmap and set every cell to the location's initial attribute,
      * so the picture starts as a blank field of its paper colour. */
     memset(scr, 0, ZX_BITMAP_SIZE);
-    memset(scr + ZX_BITMAP_SIZE,
-	   (uchar)(pen.ink | (pen.paper << 3) | (pen.bright << 6)),
+    memset(scr + ZX_BITMAP_SIZE, pen.colours.attr_t,
 	   ZX_SCREEN_SIZE - ZX_BITMAP_SIZE);
 
     canvas = scr;
     ill_render(gfx_ptrs, gptr, 0);
     return 1;
 }
+
+/* The default engine, so never asked whether the game has it: render()
+ * finds that out. */
+const struct picture_engine illustrator_engine = {
+    NULL, ill_render_location, 0, 0, NULL
+};

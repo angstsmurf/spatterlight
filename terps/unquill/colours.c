@@ -5,7 +5,7 @@
 
 #include "unquill.h"
 #include "colours.h"
-#include "layout.h"
+#include "rows.h"
 #include "runner.h"
 #include "screen.h"
 #include "zx_title.h"	/* ZXPalette */
@@ -29,15 +29,41 @@ uchar zx_start_attr(ushort db)
     uchar before = zmem(ZX_ATTR_P), ink, paper, bright;
 
     if (!zx_signature(sig))
-	return before & 0x7F;	/* Bajke's messages run over it */
-    ink = sig[1] == 8 ? (before & 7) : (sig[1] & 7);
-    paper = sig[3] == 8 ? (before >> 3 & 7) : (sig[3] & 7);
+	return before & ~ATTR_INVERSE;	/* Bajke's messages run over it */
+    ink = sig[1] == 8 ? attr_ink(before) : (sig[1] & 7);
+    paper = sig[3] == 8 ? attr_paper(before) : (sig[3] & 7);
     bright = sig[7] == 8 ? (before >> 6 & 1) : sig[7];
     if (sig[3] == 9)
 	paper = ink >= 4 && sig[1] != 9 ? 0 : 7;
     if (sig[1] == 9)
 	ink = paper >= 4 ? 0 : 7;
-    return (uchar)(ink | paper << 3 | bright << 6 | sig[9] << 7);
+    return attr_make(ink, paper, bright, sig[9]);
+}
+
+/* Where the runners keep the colours they start in: the C64's ink and paper,
+ * before its database, and the CPC's four inks. */
+#define C64_INK 0x801
+#define C64_PAPER 0x802
+#define CPC_INKS 0x1BCC
+
+/* The screen's own colours, ATTR_P as the snapshot left it, without flash:
+ * those of text that no colour code has touched. On the C64, the ink the
+ * game sets before it prints, from C64_INK. On the CPC, pen 1 on pen 0, which
+ * the runner sets before each text it prints (Sub Sunk's 0x1A6D). */
+uchar plain_attr(void)
+{
+    if (arch == ARCH_C64)
+	return zmem(C64_INK) & ATTR_C64_INK;
+    if (arch == ARCH_CPC)
+	return 0x01;
+    return zmem(ZX_ATTR_P) & ~ATTR_INVERSE;
+}
+
+/* The C64 screen's paper: the game sets it, from C64_PAPER, as it starts, and
+ * the border from 0x803 (Blizzard Pass's $9893). */
+uchar c64_paper(void)
+{
+    return zmem(C64_PAPER) & 0x0F;
 }
 
 /* The C64's colours, as VICE shows them (its "pepto" palette). */
@@ -58,18 +84,19 @@ static glui32 cpc_colour(uchar n)
 
 /* The inks of pens 0-3: blue, bright yellow, bright cyan and bright red
  * are the firmware's own, for the runners that leave them. */
-uchar cpc_inks[4] = { 1, 24, 20, 6 };
+#define CPC_FIRMWARE_INKS { 1, 24, 20, 6 }
+uchar cpc_inks[4] = CPC_FIRMWARE_INKS;
 
 void cpc_inks_reset(void)
 {
-    static const uchar firmware[4] = { 1, 24, 20, 6 };
+    static const uchar firmware[4] = CPC_FIRMWARE_INKS;
     int i;
 
     for (i = 0; i < 4; i++)
 	cpc_inks[i] = firmware[i];
     if (arch == ARCH_CPC && runner.cpc.inks)
 	for (i = 0; i < 4; i++)
-	    cpc_set_ink((uchar)i, zmem((ushort)(0x1BCC + i)));
+	    cpc_set_ink((uchar)i, zmem((ushort)(CPC_INKS + i)));
 }
 
 /* SCR SET INK: colours 27-31 are the hardware's spare codes, which show
@@ -123,7 +150,7 @@ void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
  * which a tape's black on black makes likely, and that is the game's:
  * The Key to Time's INK 0 on yellow, Oregon's PAPER 0. */
 int colour_mode = 0;	/* off until #colours on */
-static uchar zx_page = 0x38;	/* zx_start_attr's, for the database */
+static uchar zx_page = ATTR_WHITE_PAPER;	/* zx_start_attr's, for the database */
 static int game_known = 0;	/* colour_game_start has run: the colours
 				 * can be read from the game's memory */
 
@@ -132,15 +159,13 @@ void colour_game_start(ushort db)
     if (arch == ARCH_SPECTRUM)
 	zx_page = zx_start_attr(db);
     colour_forget();
-    cap.attr = plain_attr();
-    cap.named = 0;
     if (!game_known)
     {
 	/* The window was opened before there were colours to paint it in. */
 	game_known = 1;
 	if (colour_mode)
 	    colour_window_clear(mainwin);
-    }	/* text the game hasn't coloured yet */
+    }
 }
 
 uchar shown_attr(uchar attr, uchar named)

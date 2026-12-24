@@ -109,6 +109,7 @@ at a fixed address.
 #include <string.h>
 
 #include "unquill.h"
+#include "capture.h"
 #include "charset.h"
 #include "colours.h"
 #include "decompressz80.h"
@@ -462,6 +463,7 @@ static void load_database(int part, int quiet)
     if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
 	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
     colour_game_start(db);	/* before anything is printed in them */
+    attr_restart();
     tell_loaded();
     loaded_free(&game);
     fix_known_games(db);	/* repairs to broken databases */

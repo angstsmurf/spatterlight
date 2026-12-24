@@ -887,33 +887,14 @@ static const short zx_packer_rle[] = {	/* ... LD HL,from; LD DE,to; LD BC,n */
     0xF3, 0x30, 0xF6, 0x23, 0x18, 0xF3 };
 
 
-int zx_unpack(uchar *img, unsigned at, size_t n)
+/* The packer's first stage: copies of what is already unpacked, and the
+ * rest as it is. Works down from the packed data's end `hl` and the
+ * unpacked data's top `de` until the two meet. Returns 0 if they do not. */
+static int zx_unpack_copies(uchar *img, unsigned hl, unsigned de, uchar marker)
 {
-    unsigned stub, src, dst, cnt, hl, de, bc, rle, steps;
-    uchar marker, a, c, run;
+    unsigned steps;
+    uchar a, c;
 
-    if (n < PAT_LEN(zx_packer_entry) || at + n > 0x10000
-	|| !code_at(img, 0x10000, at, zx_packer_entry,
-		    PAT_LEN(zx_packer_entry)))
-	return 0;
-    stub = le16(img + at + 1);
-    if (stub < at || stub + 0x34 + 2 > at + n
-	|| !code_at(img, 0x10000, stub, zx_packer_stub,
-		    PAT_LEN(zx_packer_stub)))
-	return 0;
-    src = stub + 0x34;		/* the packed data follows the stub */
-    dst = le16(img + stub + 1);
-    cnt = le16(img + stub + 4);
-    de = le16(img + stub + 10);		/* the top of the unpacked data */
-    marker = img[stub + 17];
-    rle = le16(img + (stub + PAT_LEN(zx_packer_stub)));
-    if (dst < 0x4000 || dst > src || src + cnt > 0x10000 || de <= dst + cnt)
-	return 0;
-    memmove(img + dst, img + src, cnt);
-
-    /* Back from the end of the packed data, until the unpacked data meets
-     * it. */
-    hl = dst + cnt;
     for (steps = 0; steps < 0x20000; steps++)
     {
 	if (hl <= 0x4000 || de <= 0x4000)
@@ -937,15 +918,16 @@ int zx_unpack(uchar *img, unsigned at, size_t n)
 	if (hl == de)
 	    break;
     }
-    if (hl != de
-	|| !code_at(img, 0x10000, rle, zx_packer_rle, PAT_LEN(zx_packer_rle)))
-	return 0;
+    return hl == de;
+}
 
-    /* Runs: a count byte, its top bit saying whether the one byte below it
-     * is repeated or that many bytes are copied. */
-    hl = le16(img + rle + 13);
-    de = le16(img + rle + 16);
-    bc = le16(img + rle + 19);
+/* Its second: runs, `bc` bytes of them, down from `hl` to `de`. A count
+ * byte's top bit says whether the one byte below it is repeated or that
+ * many bytes are copied. */
+static int zx_unpack_runs(uchar *img, unsigned hl, unsigned de, unsigned bc)
+{
+    uchar c, run;
+
     while (bc)
     {
 	c = img[hl];
@@ -967,6 +949,37 @@ int zx_unpack(uchar *img, unsigned at, size_t n)
 	}
     }
     return 1;
+}
+
+int zx_unpack(uchar *img, unsigned at, size_t n)
+{
+    unsigned stub, src, dst, cnt, de, rle;
+    uchar marker;
+
+    if (n < PAT_LEN(zx_packer_entry) || at + n > 0x10000
+	|| !code_at(img, 0x10000, at, zx_packer_entry,
+		    PAT_LEN(zx_packer_entry)))
+	return 0;
+    stub = le16(img + at + 1);
+    if (stub < at || stub + 0x34 + 2 > at + n
+	|| !code_at(img, 0x10000, stub, zx_packer_stub,
+		    PAT_LEN(zx_packer_stub)))
+	return 0;
+    src = stub + 0x34;		/* the packed data follows the stub */
+    dst = le16(img + stub + 1);
+    cnt = le16(img + stub + 4);
+    de = le16(img + stub + 10);		/* the top of the unpacked data */
+    marker = img[stub + 17];
+    rle = le16(img + (stub + PAT_LEN(zx_packer_stub)));
+    if (dst < 0x4000 || dst > src || src + cnt > 0x10000 || de <= dst + cnt)
+	return 0;
+    memmove(img + dst, img + src, cnt);
+
+    if (!zx_unpack_copies(img, dst + cnt, de, marker)
+	|| !code_at(img, 0x10000, rle, zx_packer_rle, PAT_LEN(zx_packer_rle)))
+	return 0;
+    return zx_unpack_runs(img, le16(img + rle + 13), le16(img + rle + 16),
+			  le16(img + rle + 19));
 }
 
 /* --- A tape put together ------------------------------------------------ */
@@ -1078,11 +1091,45 @@ static void tape_put(struct zx_tape_state *t, ushort addr, const uchar *p,
     memset(t->owner + addr, t->curpart, n);
 }
 
+/* Clears what program `part` loaded. */
+static void tape_clear_part(struct zx_tape_state *t, uchar part)
+{
+    size_t k;
+
+    for (k = 0; k < 0x10000; k++)
+	if (t->owner[k] == part)
+	    t->img[k] = t->owner[k] = 0;
+    t->moved = NULL;
+}
+
+/* Holds a block back, for tape_put_held(). */
+static void tape_hold(struct zx_tape_state *t, ushort addr,
+		      const uchar *payload, size_t n)
+{
+    if (t->nheld >= ZX_TAPE_PARTS_MAX)
+	return;
+    t->held[t->nheld].at = payload;
+    t->held[t->nheld].len = n;
+    t->held[t->nheld].addr = addr;
+    t->held[t->nheld].part = t->curpart;
+    t->nheld++;
+}
+
+/* Puts the current program's held blocks in place. */
+static void tape_put_held(struct zx_tape_state *t)
+{
+    int h;
+
+    for (h = 0; h < t->nheld; h++)
+	if (t->held[h].part == t->curpart)
+	    tape_put(t, t->held[h].addr, t->held[h].at, t->held[h].len);
+}
+
 /* A standard CODE block, whose header says `addr`. */
 static void tape_code_block(struct zx_tape_state *t, const uchar *payload,
 			    size_t paylen, ushort addr)
 {
-    size_t n = paylen, sigoff, k;
+    size_t n = paylen, sigoff;
     int packed, holds;
 
     /* LOAD "" CODE 60000 puts the block at 60000, whatever its header
@@ -1105,13 +1152,7 @@ static void tape_code_block(struct zx_tape_state *t, const uchar *payload,
     sigoff = zx_find_signature(t->img);
     if (sigoff && sigoff >= addr && sigoff < addr + n
 	&& t->owner[sigoff] && t->owner[sigoff] != t->curpart)
-    {
-	uchar old = t->owner[sigoff];
-	for (k = 0; k < 0x10000; k++)
-	    if (t->owner[k] == old)
-		t->img[k] = t->owner[k] = 0;
-	t->moved = NULL;
-    }
+	tape_clear_part(t, t->owner[sigoff]);
 
     /* A program after the game's that is no game itself would land on its
      * database: Bored of the Rings' side B goes on with Delta 4's tape
@@ -1121,23 +1162,11 @@ static void tape_code_block(struct zx_tape_state *t, const uchar *payload,
     if (t->gdbend && addr < t->gdbend && addr + n > t->gdbat
 	&& t->owner[t->gdbat] && t->owner[t->gdbat] != t->curpart && !holds)
     {
-	if (t->nheld < ZX_TAPE_PARTS_MAX)
-	{
-	    t->held[t->nheld].at = payload;
-	    t->held[t->nheld].len = n;
-	    t->held[t->nheld].addr = addr;
-	    t->held[t->nheld].part = t->curpart;
-	    t->nheld++;
-	}
+	tape_hold(t, addr, payload, n);
 	return;
     }
     if (holds)
-    {
-	int h;
-	for (h = 0; h < t->nheld; h++)
-	    if (t->held[h].part == t->curpart)
-		tape_put(t, t->held[h].addr, t->held[h].at, t->held[h].len);
-    }
+	tape_put_held(t);
     tape_put(t, addr, payload, n);
     packed = zx_unpack(t->img, addr, n);
     if (holds)

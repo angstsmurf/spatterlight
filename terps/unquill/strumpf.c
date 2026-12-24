@@ -14,7 +14,9 @@
 
 #include "unquill.h"
 #include "decompressz80.h"
-#include "strumpf.h"
+#include "picture.h"
+
+#define STRUMPF_PIC_H 96	/* the frame and picture fill the top 12 rows */
 
 /* The address of the picture table, found from the routine's
  * LD HL,(table); ADD HL,BC; ADD HL,BC; LD E,(HL); INC HL; LD D,(HL);
@@ -49,12 +51,6 @@ static ushort strumpf_table(void)
     return 0;
 }
 
-/* Offset in the display file of byte column `c` on screen pixel row `r`. */
-static int zx_byte_offset(int r, int c)
-{
-    return (r & 0xC0) << 5 | (r & 7) << 8 | (r & 0x38) << 2 | c;
-}
-
 /* The frame round the picture, as the loading screen draws it: a rounded
  * band of pixels round the edge of character rows 0-11, columns 0-19, the
  * same at the top and bottom, narrower at the sides in three places. Its
@@ -77,14 +73,14 @@ static void strumpf_frame(uchar *scr)
 		v = c == 0 ? 0x3F : c == 19 ? 0xFC : 0xFF;
 	    else
 		v = c == 0 ? 0x3E : c == 19 ? 0x7C : 0;
-	    scr[zx_byte_offset(r, c)] = v;
-	    scr[zx_byte_offset(STRUMPF_PIC_H - 1 - r, c)] = v;
+	    scr[ZXBitmapOffset(r, c)] = v;
+	    scr[ZXBitmapOffset(STRUMPF_PIC_H - 1 - r, c)] = v;
 	}
     for (r = 8; r < STRUMPF_PIC_H - 8; r++)
     {
 	int narrow = (r + 18) % 32 < 4;	/* rows 14-17, 46-49, 78-81 */
-	scr[zx_byte_offset(r, 0)] = narrow ? 0x1E : 0x3E;
-	scr[zx_byte_offset(r, 19)] = narrow && r != 49 ? 0x78 : 0x7C;
+	scr[ZXBitmapOffset(r, 0)] = narrow ? 0x1E : 0x3E;
+	scr[ZXBitmapOffset(r, 19)] = narrow && r != 49 ? 0x78 : 0x7C;
     }
 
     /* Clockwise from the top left corner. */
@@ -107,7 +103,7 @@ static void strumpf_frame(uchar *scr)
  * display file, the rest of which is cleared. A location with no picture
  * shows an empty black box, as the game leaves it. *paper is 0, black.
  * Returns 0 if the game doesn't draw pictures this way. */
-int strumpf_render(uchar loc, uchar *scr, int *paper)
+static int strumpf_render(uchar loc, uchar *scr, int *paper)
 {
     ushort table = strumpf_table(), p;
     int y, x, n, row, col;
@@ -141,7 +137,7 @@ int strumpf_render(uchar loc, uchar *scr, int *paper)
 		if ((b = zmem(p++)) == 0)
 		    n = (zmem(p++) - 1) & 0xFF;
 	    }
-	    scr[zx_byte_offset(y, x)] = b;
+	    scr[ZXBitmapOffset(y, x)] = b;
 	}
 
     /* The attributes, as (attribute, count) pairs, written backwards from
@@ -170,7 +166,11 @@ int strumpf_render(uchar loc, uchar *scr, int *paper)
 }
 
 /* Whether the game draws its pictures this way. */
-int strumpf_detect(void)
+static int strumpf_detect(void)
 {
     return strumpf_table() != 0;
 }
+
+const struct picture_engine strumpf_engine = {
+    strumpf_detect, strumpf_render, STRUMPF_PIC_H, 1, NULL
+};

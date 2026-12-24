@@ -145,12 +145,12 @@ findcheck-update:
 	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
 	JOBS=$(JOBS) ./findcheck.sh --update
 
-# The row classifier (layout.c) on the screens the walkthroughs laid out
+# The row classifier (rows.c, layout.c) on the screens the walkthroughs laid out
 # (layout/screens.txt, gathered by layout-collect): the kind of each row
 # against layout/spans.txt.
 LAYOUTCHECK := $(BUILD)/layoutcheck
-$(LAYOUTCHECK): layoutcheck.c ../layout.c ../*.h | $(OBJDIR)
-	$(CC) $(INC) $(CFLAGS) $(WFLAGS) -o $@ layoutcheck.c ../layout.c
+$(LAYOUTCHECK): layoutcheck.c ../rows.c ../layout.c ../*.h | $(OBJDIR)
+	$(CC) $(INC) $(CFLAGS) $(WFLAGS) -o $@ layoutcheck.c ../rows.c ../layout.c
 
 layoutcheck: $(LAYOUTCHECK)
 	@$(LAYOUTCHECK) < layout/screens.txt > $(BUILD)/spans.txt

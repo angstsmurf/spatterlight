@@ -23,6 +23,7 @@
 #include <ctype.h>
 
 #include "unquill.h"
+#include "capture.h"
 #include "charset.h"
 #include "colours.h"
 #include "eurorun.h"
@@ -187,11 +188,34 @@ static int try_move(uchar verb)
     return 0;
 }
 
+/* Take a turn, and the words of the player's line for it: VERB, NOUN and,
+ * in the runners that have them, the two nouns more. The noun is 0xFF if
+ * there was none. Returns 0, leaving them alone, if no word was known. */
+static int parse_command(char *line, uchar *verb, uchar *noun)
+{
+    char *p = line;
+
+    TURNLO++;
+    if (TURNLO == 0) TURNHI++;
+
+    *verb = matchword(&p);
+    if (*verb == 0xFF)
+	return 0;
+    VERB = *verb;
+    NOUN = *noun = matchword(&p);
+    if (runner.extra_nouns)	/* The Big Sleaze, Wolfman */
+    {
+	NOUN2 = matchword(&p);
+	NOUN3 = matchword(&p);
+    }
+    return 1;
+}
+
 void playgame(void)
 {
     uchar desc = 1, verb, noun;
     enum run_result r;
-    char line[LINE_LEN], *p;
+    char line[LINE_LEN];
 
     /* The undo stack is *not* cleared here. playgame() is re-entered to
      * resume the same game after an undo-after-death (see end_game_prompt),
@@ -206,9 +230,7 @@ void playgame(void)
 	    desc = 0;
 	}
 
-	in_process_table = 1;
 	r = doproc(proctab, 1, 0xFF, 0xFF);	/* The Process Table */
-	in_process_table = 0;
 	if (r == RUN_DESC)
 	{
 	    desc = 1;
@@ -235,24 +257,11 @@ void playgame(void)
 	    return;
 	}
 
-	TURNLO++;
-	if (TURNLO == 0) TURNHI++;
-
-	p = line;
-	verb = matchword(&p);
-	if (verb == 0xFF)
+	if (!parse_command(line, &verb, &noun))
 	{
 	    sysmess(SYS_NOT_UNDERSTOOD);
 	    opch32('\n');
 	    continue;
-	}
-	VERB = verb;
-	noun = matchword(&p);
-	NOUN = noun;	/* 0xFF if there was none */
-	if (runner.extra_nouns)	/* The Big Sleaze, Wolfman */
-	{
-	    NOUN2 = matchword(&p);
-	    NOUN3 = matchword(&p);
 	}
 
 	/* The response table runs after the attempt to move. */
@@ -362,6 +371,14 @@ static uchar word_match(uchar typed, uchar entry)
     return (uchar)(entry == 0xFF || entry == typed);
 }
 
+/* Set while the process table runs (running_process_table). */
+static int in_process_table;
+
+int running_process_table(void)
+{
+    return in_process_table;
+}
+
 /* Run a table: every entry if `run_all` (the process table), else those
  * whose words match, until one's actions say to stop. Each entry is four
  * bytes, the verb, the noun and the address of its conditions, and a
@@ -372,6 +389,7 @@ static enum run_result doproc(ushort table, int run_all, uchar verb, uchar noun)
     enum run_result done = RUN_ON;
     int ran_any = 0;
 
+    in_process_table = run_all;
     for (; zmem(table) && done == RUN_ON; table = (ushort)(table + 4))
     {
 	uchar tverb = zmem(table), tnoun = zmem((ushort)(table + 1));
@@ -386,6 +404,7 @@ static enum run_result doproc(ushort table, int run_all, uchar verb, uchar noun)
 	    ran_any = 1;
 	}
     }
+    in_process_table = 0;
     if (done == RUN_ON && ran_any)
 	done = RUN_DONE;
     return done;

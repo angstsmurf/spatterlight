@@ -395,20 +395,102 @@ static void do_score(void)
     opch32('\n');
 }
 
+/* DROPALL (note: not a true DROP ALL) */
+static void do_dropall(void)
+{
+    uchar n;
+
+    for (n=0;n<nobj;n++)
+	if (is_carried_or_worn(n))
+	    objpos[n]=CURLOC;
+    NUMCAR=0;
+    opch32('\n');
+}
+
+static void do_swap(uchar a, uchar b)
+{
+    uchar loc = objpos[a];
+
+    objpos[a] = objpos[b];
+    objpos[b] = loc;
+}
+
+/* PAUSE n, in fiftieths of a second, or one of the later runners' extra
+ * functions, which may say in *cdone what the play loop does next. */
+static void act_pause(uchar n, enum run_result *cdone)
+{
+    if (runner.pause_functions == 2 && n >= 254)
+    {
+	/* The later CPC runner's PAUSE 255 is RAMsave, 254 RAMload;
+	 * both then describe the room, and 254 with nothing saved is
+	 * no action at all. */
+	if (n == 255)
+	    ram_save();
+	else if (!ram_load())
+	    return;
+	if (!wedge_note())
+	    *cdone = RUN_DESC;
+	return;
+    }
+    if (runner.pause_functions == 1 && dbver > DB_EARLY
+	&& PAUSE_FN < PAUSE_FN_COUNT && pause_function(n, cdone))
+	return;
+    if (n>0) n--;
+    n=n/50;
+    n++;
+    do_pause((glui32)n * 1000);
+}
+
+/* INK and PAPER only do anything on a CPC. There most runners' INK takes a
+ * pen and a colour (SCR SET INK, Sub Sunk's 0x139D) and their PAPER is
+ * skipped; but some have an INK of one operand, pen 1's colour, and PAPER
+ * sets pen 0's (Wolfman's 0x13FB). */
+static int cpc_ink_takes_pen(void)
+{
+    return arch == ARCH_CPC && !runner.cpc.ink_pen;
+}
+
+static void act_ink(const uchar op[2])
+{
+    if (cpc_ink_takes_pen())
+	cpc_set_ink(op[0], op[1]);
+    else if (arch == ARCH_CPC)
+	cpc_set_ink(1, op[0]);
+}
+
+static void act_paper(uchar colour)
+{
+    if (arch == ARCH_CPC && !cpc_ink_takes_pen())
+	cpc_set_ink(0, colour);
+}
+
+/* PLUS stops at 255 and MINUS at 0, as in the runner (Alter Earth, 0x66CB
+ * and 0x66D4). April 7th takes 1 from flags 15 and 9 every turn; wrapping,
+ * they flooded level 4 at once and blew up the generator. Castle Thade
+ * Revisited's score wrapped past 255. */
+static void flag_add(uchar flag, uchar n)
+{
+    flags[flag] = flags[flag] + n > 255 ? 255 : (uchar)(flags[flag] + n);
+}
+
+static void flag_sub(uchar flag, uchar n)
+{
+    flags[flag] = flags[flag] < n ? 0 : (uchar)(flags[flag] - n);
+}
+
 /* Conditions have been met; execute the actions. Each action's operands
  * (act_operands_of) are read into op[] before it runs, and ccond is left
  * on the last of them. */
 enum run_result runact(ushort ccond,uchar noun)
 {
     enum run_result cdone = RUN_ON;
-    uchar n;
     uchar op[2] = { 0, 0 };
     int act, nops, k;
 
     while (zmem(ccond) != 0xFF && cdone == RUN_ON)
     {
 	act = act_opcode(zmem(ccond));
-	nops = act_operands_of(act, arch == ARCH_CPC && !runner.cpc.ink_pen);
+	nops = act_operands_of(act, cpc_ink_takes_pen());
 	for (k = 0; k < nops; k++)
 	    op[k] = zmem(++ccond);
 	switch(act)
@@ -459,12 +541,8 @@ enum run_result runact(ushort ccond,uchar noun)
 	case ACT_CLS:
 	    clrscr();
 	    break;
-	case ACT_DROPALL: /* (note: not a true DROP ALL) */
-	    for (n=0;n<nobj;n++)
-		if (is_carried_or_worn(n))
-		    objpos[n]=CURLOC;
-	    NUMCAR=0;
-	    opch32('\n');
+	case ACT_DROPALL:
+	    do_dropall();
 	    break;
 	case ACT_AUTOG:
 	    cdone = do_get(autobj(noun));
@@ -478,41 +556,14 @@ enum run_result runact(ushort ccond,uchar noun)
 	case ACT_AUTOR:
 	    cdone = do_auto_worn(noun, do_remove);
 	    break;
-	case ACT_PAUSE: /* and extra functions */
-	    n=op[0];
-	    if (runner.pause_functions == 2 && n >= 254)
-	    {
-		/* The later CPC runner's PAUSE 255 is RAMsave, 254 RAMload;
-		 * both then describe the room, and 254 with nothing saved is
-		 * no action at all. */
-		if (n == 255)
-		    ram_save();
-		else if (!ram_load())
-		    break;
-		if (!wedge_note())
-		    cdone = RUN_DESC;
-		break;
-	    }
-	    if (runner.pause_functions == 1 && dbver > DB_EARLY
-		&& PAUSE_FN < PAUSE_FN_COUNT && pause_function(n, &cdone))
-		break;
-	    if (n>0) n--;
-	    n=n/50;
-	    n++;
-	    do_pause((glui32)n * 1000);
+	case ACT_PAUSE:
+	    act_pause(op[0], &cdone);
 	    break;
 	case ACT_INK:
-	    if (arch == ARCH_CPC && !runner.cpc.ink_pen)
-		cpc_set_ink(op[0], op[1]);	/* INK pen, colour: SCR SET
-						 * INK (Sub Sunk's 0x139D) */
-	    else if (arch == ARCH_CPC)
-		cpc_set_ink(1, op[0]);	/* pen 1 only */
+	    act_ink(op);
 	    break;
 	case ACT_PAPER:
-	    /* On a CPC runner whose INK sets pen 1, PAPER sets pen 0's ink
-	     * (Wolfman's 0x13FB); the others skip it. */
-	    if (arch == ARCH_CPC && runner.cpc.ink_pen)
-		cpc_set_ink(0, op[0]);
+	    act_paper(op[0]);
 	    break;
 	case ACT_BORDER: 	/* Ignore its colour. */
 	    break;
@@ -544,9 +595,7 @@ enum run_result runact(ushort ccond,uchar noun)
 	    move_object(op[0], CURLOC);
 	    break;
 	case ACT_SWAP:
-	    n=objpos[op[0]];
-	    objpos[op[0]]=objpos[op[1]];
-	    objpos[op[1]]=n;
+	    do_swap(op[0], op[1]);
 	    break;
 	case ACT_PLACE:
 	    move_object(op[0], op[1]);
@@ -557,17 +606,11 @@ enum run_result runact(ushort ccond,uchar noun)
 	case ACT_CLEAR:
 	    flags[op[0]]=0;
 	    break;
-	/* PLUS stops at 255 and MINUS at 0, as in the runner (Alter Earth,
-	 * 0x66CB and 0x66D4). April 7th takes 1 from flags 15 and 9 every
-	 * turn; wrapping, they flooded level 4 at once and blew up the
-	 * generator. Castle Thade Revisited's score wrapped past 255. */
 	case ACT_PLUS:
-	    flags[op[0]] = flags[op[0]] + op[1] > 255 ? 255
-			   : (uchar)(flags[op[0]] + op[1]);
+	    flag_add(op[0], op[1]);
 	    break;
 	case ACT_MINUS:
-	    flags[op[0]] = flags[op[0]] < op[1] ? 0
-			   : (uchar)(flags[op[0]] - op[1]);
+	    flag_sub(op[0], op[1]);
 	    break;
 	case ACT_LET:
 	    flags[op[0]]=op[1];

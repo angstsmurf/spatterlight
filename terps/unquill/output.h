@@ -14,9 +14,10 @@
  *			They feed probe(), the next part (part_text), the
  *			raw log and cap.raw. Everything the game PRINTs
  *			comes through here.
- *   put_ch, put_str,	Text past the Spectrum's screen: into cap.text
- *   put_line_break	while a description is captured, else to the window.
- *   (screen.c)		The interpreter's own text inside a description
+ *   put_ch, put_str,	Text past the Spectrum's screen: into the running
+ *   put_line_break	text while a description is captured, else to the
+ *   (capture.c)		window.
+ *			The interpreter's own text inside a description
  *			goes here, such as listat()'s indent, so that it is
  *			not folded and takes no columns. put_line_break()
  *			also ends the row in cap.raw.

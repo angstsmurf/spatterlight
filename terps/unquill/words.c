@@ -1,8 +1,9 @@
 /* words.c: the game's words, and what joins two halves of a word that a
  * row's end broke. A word run across the row's end, with a hyphen or
  * without, is one word or two by the lists here and by what the game's
- * own texts show, learned when it is loaded (learn_words). opch32() and
- * op_flush() (output.c) and screen_print_prose() (screen.c) ask.
+ * own texts show, learned when it is loaded (learn_words). The padding
+ * tracker (output.c) asks for what is printed as it comes, and
+ * screen_print_prose() (screen.c) for a screen laid out.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -12,7 +13,6 @@
 #include "unquill.h"
 #include "chars.h"
 #include "probe.h"
-#include "screen.h"
 #include "text.h"
 #include "words.h"
 
@@ -403,7 +403,7 @@ static int compass(const char *w, int len)
  * Otherwise the hyphen goes if the game has the word whole ("drawbridge"),
  * and stays if both halves are its words of three letters or more
  * ("half-closed"); else it goes ("mira-culously"). */
-const char *hyphen_join(const char *left, int llen, const char *right,
+static const char *hyphen_join(const char *left, int llen, const char *right,
 			int rlen, int compound)
 {
     char w[2 * WORD_MAX];
@@ -432,6 +432,31 @@ const char *hyphen_join(const char *left, int llen, const char *right,
 	return "";
     return llen > 2 && rlen > 2 && word_known(left, llen)
 	&& word_known(right, rlen) ? "-" : "";
+}
+
+/* A hyphen that ends a row, as op_flush() and screen_print_prose() print it.
+ * Both leave out a hyphen that starts the next row, and give what it says of
+ * the two rows in `facts`. Two of these only one of them knows, and the other
+ * prints as it did without:
+ *
+ *   - HYPHEN_DOUBLE is op_flush()'s: "OPTIONS--SEARCH-" "-WAIT" is a list
+ *     of words with "--" between them;
+ *   - HYPHEN_TO_GRAPHIC is screen_print_prose()'s: a letter drawn as a
+ *     graphic comes next, not a dash. In the stream it is a dash.
+ *
+ * op_flush() settles first what a row of cells shows by itself: a hyphen
+ * before padding, or before a line feed. */
+const char *hyphen_at_row_end(const char *left, int llen, const char *right,
+			      int rlen, unsigned facts)
+{
+    if (!rlen && (facts & HYPHEN_TWICE) && (facts & HYPHEN_AFTER))
+	return EM_DASH_STR " -";	/* "out-" "---UM." */
+    if (!rlen)			/* "ZX-" "-80"; "watch-" "11.45pm" */
+	return facts & (HYPHEN_TWICE | HYPHEN_TO_GRAPHIC) ? "-" : EM_DASH_STR;
+    if ((facts & HYPHEN_TWICE) && (facts & HYPHEN_DOUBLE))
+	return "--";
+    return hyphen_join(left, llen, right, rlen,
+		       (int)(facts & (HYPHEN_BEFORE | HYPHEN_AFTER)));
 }
 
 /* A single letter that is no word in most languages. */

@@ -24,15 +24,20 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "decompressz80.h"
+#include "picture.h"
 #include "vises.h"
 #include "zx_rom_font.h"
 #include "zxarc.h"
 #include "zxfind.h"
 
+#define VISES_PIC_H 96	/* the pictures fill the top 12 character rows */
+
 #define V_ENTRY    0xF7A9	/* DI; EXX: the engine's entry point */
 #define V_DISPATCH 0xF86F	/* the command dispatcher */
 
-/* The engine's state block (IY = 0xFFBE). */
+/* The engine's state block. */
+#define STATE  0xFFBE	/* where IY points */
 #define P1X    0xFFBF	/* point 1 */
 #define P1Y    0xFFC0
 #define P2X    0xFFC1	/* point 2 */
@@ -53,12 +58,20 @@
 #define PICNUM 0x5B23	/* the picture number (the Quill's location flag) */
 #define COORDX 0x5C7D	/* the ROM's COORDS */
 #define COORDY 0x5C7E
+#define BORDCR 0x5C48
+#define BASIC_IY 0x5C3A	/* where BASIC has IY: ERR_NR */
+
+/* The attributes of the picture's half of the screen, and of the text's
+ * under it. */
+#define HALF_ATTRS	(12 * ZX_SCREEN_COLS)
+#define PICTURE_ATTRS	ZX_ATTR_BASE
+#define TEXT_ATTRS	(ZX_ATTR_BASE + HALF_ATTRS)
 
 /* The engine draws in a copy of memory, not in zxmemory: it writes the
  * screen, PICNUM and its state block, which are the game's memory too, and
  * a save or a walkthrough's memory hash would see them. */
 static uchar vm[0x10000];		/* the working copy of memory */
-static uchar vstate[0x10000 - 0xFFBE];	/* the state block, kept between calls */
+static uchar vstate[0x10000 - STATE];	/* the state block, kept between calls */
 static int vstate_valid = 0;
 static jmp_buf shape_abort;		/* a line ran off the screen */
 static int carry;			/* the Z80 carry flag, where it leaks */
@@ -507,9 +520,103 @@ static void fill(int cmd)
 
 static void draw_record(void);
 
-/* 0xF867: run one command; ix points just past its byte. */
-static int ix;
+static int ix;		/* the next byte of the picture's commands */
 
+/* Command 8: colour a block of cells, as many rows and columns as the next
+ * two bytes say, from point 1. */
+static void attr_block(void)
+{
+    int v = ((uchar)~rd(P1Y) >> 3) << 8 | rd(P1X);
+    uchar rows, w;
+    int hl;
+
+    v >>= 3;
+    hl = (v & 0xFF) | ((v >> 8) + 0x57) << 8;
+    rows = rd(ix++);
+    for (;;)
+    {
+	uchar l = (uchar)hl;
+
+	w = rd(ix);
+	do
+	    wr((hl & 0xFF00) | l++, rd(VATTR));
+	while (--w);
+	hl += 32;
+	if ((hl >> 8) >= 0x5B)
+	    break;
+	if (--rows == 0)
+	    break;
+    }
+    ix++;
+}
+
+/* Command 24: draw a shape a number of times, both points moving on after
+ * each. */
+static void repeat_shape(void)
+{
+    uchar type;
+
+    for (int i = 0; i < 5; i++)
+	wr(REP + i, rd(ix++));
+    type = rd(ix);
+    do
+    {
+	int p1 = rdw(P1X), p2 = rdw(P2X);
+
+	run_shape(type == 1 ? shape_arc : type == 2 ? shape_box
+		  : type == 3 ? shape_circle : shape_line);
+	wr(P2X, (p2 & 0xFF) + rd(REP + 2));
+	wr(P2Y, (p2 >> 8) + rd(REP + 3));
+	wr(P1X, (p1 & 0xFF) + rd(REP));
+	wr(P1Y, (p1 >> 8) + rd(REP + 1));
+	wr(REP + 4, rd(REP + 4) - 1);
+    } while (rd(REP + 4));
+    ix++;
+}
+
+/* Command 25: draw another picture as part of this one; a picture that
+ * names itself is not drawn again. */
+static void include_picture(void)
+{
+    uchar n = rd(ix);
+    int saved = rdw(PICNUM), sx = ix;
+
+    if (n != (uchar)saved)
+    {
+	wr(PICNUM, n);
+	wr(NESTED, 1);
+	draw_record();
+	ix = sx;
+	wrw(PICNUM, saved);
+	wrw(XOFF, 0);
+	wr(NESTED, 0);
+    }
+    ix++;
+}
+
+/* Commands from 46: a point, its y from the command and its x from the
+ * next byte. Those below 151 set point 1, the rest point 2; and the flags
+ * may have a line or the point itself drawn. */
+static void point_command(uchar cmd)
+{
+    int is1 = cmd < 151;
+    uchar y = (uchar)((is1 ? cmd + 50 : cmd - 55) + rd(YOFF));
+    uchar x = (uchar)(rd(ix) + rd(XOFF));
+
+    if (y < 96)
+	y = 96;
+    if (y >= 191)
+	y = 191;
+    wr(is1 ? P1X : P2X, x);
+    wr(is1 ? P1Y : P2Y, y);
+    if (rd(VFLAGS) & 2)
+	run_shape(shape_line);
+    else if (rd(VFLAGS) & 4)
+	plot(y, x);
+    ix++;
+}
+
+/* 0xF867: run one command; ix points just past its byte. */
 static void command(uchar cmd)
 {
     switch (cmd)
@@ -524,30 +631,7 @@ static void command(uchar cmd)
 	wrw(P2X, p1);
 	return;
     }
-    case 8:	/* a block of attributes, `rows` by `width`, from point 1 */
-    {
-	int v = ((uchar)~rd(P1Y) >> 3) << 8 | rd(P1X);
-	uchar rows, w;
-	int hl;
-	v >>= 3;
-	hl = (v & 0xFF) | ((v >> 8) + 0x57) << 8;
-	rows = rd(ix++);
-	for (;;)
-	{
-	    uchar l = (uchar)hl;
-	    w = rd(ix);
-	    do
-		wr((hl & 0xFF00) | l++, rd(VATTR));
-	    while (--w);
-	    hl += 32;
-	    if ((hl >> 8) >= 0x5B)
-		break;
-	    if (--rows == 0)
-		break;
-	}
-	ix++;
-	return;
-    }
+    case 8: attr_block(); return;
     case 11: case 12: case 13: case 14: case 15:
 	fill(cmd);
 	return;
@@ -558,45 +642,8 @@ static void command(uchar cmd)
     case 21: case 22: case 23:
 	wr(VFLAGS, (rd(VFLAGS) & 0xF1) | (cmd == 21 ? 4 : cmd == 22 ? 2 : 0));
 	return;
-    case 24:	/* repeat a shape */
-    {
-	uchar type;
-	for (int i = 0; i < 5; i++)
-	    wr(REP + i, rd(ix++));
-	type = rd(ix);
-	do
-	{
-	    int p1 = rdw(P1X), p2 = rdw(P2X);
-	    run_shape(type == 1 ? shape_arc : type == 2 ? shape_box
-		      : type == 3 ? shape_circle : shape_line);
-	    wr(P2X, (p2 & 0xFF) + rd(REP + 2));
-	    wr(P2Y, (p2 >> 8) + rd(REP + 3));
-	    wr(P1X, (p1 & 0xFF) + rd(REP));
-	    wr(P1Y, (p1 >> 8) + rd(REP + 1));
-	    wr(REP + 4, rd(REP + 4) - 1);
-	} while (rd(REP + 4));
-	ix++;
-	return;
-    }
-    case 25:	/* include another picture */
-    {
-	uchar n = rd(ix);
-	int saved = rdw(PICNUM), sx = ix;
-	if (n == (uchar)saved)
-	{
-	    ix++;
-	    return;
-	}
-	wr(PICNUM, n);
-	wr(NESTED, 1);
-	draw_record();
-	ix = sx;
-	wrw(PICNUM, saved);
-	wrw(XOFF, 0);
-	wr(NESTED, 0);
-	ix++;
-	return;
-    }
+    case 24: repeat_shape(); return;
+    case 25: include_picture(); return;
     case 10:
     {
 	int hl = rdw(ZX_CHARS);
@@ -611,7 +658,7 @@ static void command(uchar cmd)
 	wr(ZX_CHARS + 1, rd(ix++));
 	return;
     case 31:
-	wr(0x5C48, rd(ix++));	/* BORDCR; the border itself is not shown */
+	wr(BORDCR, rd(ix++));	/* the border itself is not shown */
 	return;
     case 32: wr(VFLAGS, rd(VFLAGS) | 0x10); return;
     case 33: wr(VFLAGS, rd(VFLAGS) & ~0x10); return;
@@ -625,23 +672,8 @@ static void command(uchar cmd)
     default:
 	break;
     }
-    if (cmd >= 46)	/* a point: y from the command, x from the next byte */
-    {
-	int is1 = cmd < 151;
-	uchar y = (uchar)((is1 ? cmd + 50 : cmd - 55) + rd(YOFF));
-	uchar x = (uchar)(rd(ix) + rd(XOFF));
-	if (y < 96)
-	    y = 96;
-	if (y >= 191)
-	    y = 191;
-	wr(is1 ? P1X : P2X, x);
-	wr(is1 ? P1Y : P2Y, y);
-	if (rd(VFLAGS) & 2)
-	    run_shape(shape_line);
-	else if (rd(VFLAGS) & 4)
-	    plot(y, x);
-	ix++;
-    }
+    if (cmd >= 46)
+	point_command(cmd);
 }
 
 /* 0xF7AB: draw picture (PICNUM), then clear the scratch half. */
@@ -659,7 +691,7 @@ static void draw_record(void)
 	command(cmd);
     }
     if (!rd(NESTED))	/* the outer call ends: the text area's colours */
-	memset(&vm[0x5980], rd(ZX_ATTR_P), 384);
+	memset(&vm[TEXT_ATTRS], rd(ZX_ATTR_P), HALF_ATTRS);
     for (int i = 0; i < 8; i++)
 	memset(&vm[0x4880 + i * 256], 0, 128);
     memset(&vm[0x5000], 0, 0x800);
@@ -678,8 +710,8 @@ static void load_memory(void)
 	memcpy(&vm[lo], &zxmemory[lo], hi - lo);
 }
 
-/* Whether a picture record starts at `a` and the chain to it stays below
- * the engine. */
+/* How many picture records there are: the chain ends where its next would
+ * be too short for one, or not between the screen and the engine. */
 static int record_count(void)
 {
     int hl = rdw(RECS), n = 0;
@@ -691,7 +723,7 @@ static int record_count(void)
     return n;
 }
 
-int vises_detect(void)
+static int vises_detect(void)
 {
     static const uchar sig[] = {
 	0xfe, 0x05, 0x20, 0x05, 0xfd, 0xcb, 0x05, 0xc6, 0xc9,
@@ -704,34 +736,35 @@ int vises_detect(void)
 	&& !memcmp(&zxmemory[V_DISPATCH], sig, sizeof sig);
 }
 
-int vises_render(uchar pic, uchar *scr, int *paper)
+/* Picture `pic`, which is the location's number, on paper 0. */
+static int vises_render(uchar pic, uchar *scr, int *paper)
 {
     *paper = 0;
     load_memory();
     if (vstate_valid)
-	memcpy(&vm[0xFFBE], vstate, sizeof vstate);
+	memcpy(&vm[STATE], vstate, sizeof vstate);
     if (pic >= record_count())
 	return 0;
 
     /* 0xF7B2: the outer call's set-up. */
-    memset(&vm[0x4000], 0, 0x1800);
-    memset(&vm[0x5800], 0x38, 384);
-    memset(&vm[0x5980], 0x09, 384);
+    memset(&vm[ZX_BITMAP_BASE], 0, ZX_BITMAP_SIZE);
+    memset(&vm[PICTURE_ATTRS], 0x38, HALF_ATTRS);	/* black on white */
+    memset(&vm[TEXT_ATTRS], 0x09, HALF_ATTRS);	/* blue on blue */
     wr(P1X, 0); wr(P1Y, 0x8F);
     wr(P2X, 0xFF); wr(P2Y, 0x8F);
     wr(VFLAGS, 0);
     wrw(XOFF, 0);
-    wr(VATTR, 0x2C);
-    wrw(SYSIY, 0x5C3A);
+    wr(VATTR, 0x2C);	/* green on cyan */
+    wrw(SYSIY, BASIC_IY);
     wr(NESTED, 0);
     wr(PICNUM, pic);
     flagsp = VFLAGS;
 
     draw_record();
 
-    memcpy(vstate, &vm[0xFFBE], sizeof vstate);
+    memcpy(vstate, &vm[STATE], sizeof vstate);
     vstate_valid = 1;
-    memcpy(scr, &vm[0x4000], 6912);
+    memcpy(scr, &vm[ZX_BITMAP_BASE], ZX_SCREEN_SIZE);
     return 1;
 }
 
@@ -739,3 +772,7 @@ void vises_reset(void)
 {
     vstate_valid = 0;
 }
+
+const struct picture_engine vises_engine = {
+    vises_detect, vises_render, VISES_PIC_H, 0, NULL
+};

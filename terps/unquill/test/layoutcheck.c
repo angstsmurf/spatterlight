@@ -3,7 +3,7 @@
  *
  * Reads screens as screen.c's layout_log() writes them (UNQUILL_LAYOUTLOG),
  * each after a "# name" line, and prints each one's rows as the screen
- * shows them, each with the kind of span screen_span() gives it: "prose"
+ * shows them, each with the kind of span layout_span() gives it: "prose"
  * for the rows that run on as text, then "blank", "box", "picture",
  * "dropcap" or "plain", a span's later rows marked "+". Every picture is
  * taken to be drawn, as it is in Spatterlight.
@@ -16,16 +16,19 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "glyphs.h"
 #include "layout.h"
-#include "screen.h"
+#include "rows.h"
 #include "settings.h"
 
-/* What layout.c uses of the rest of UnQuill, as the screen being read
- * gives it. */
+/* What rows.c and layout.c use of the rest of UnQuill, as the screen being
+ * read gives it. */
 char arch;
-Capture cap;
 static uchar screen_plain, screen_paper;
+static int screen_glyphs;
+static char raw[1 << 15];
+static size_t raw_len;
 static int screen_voiceover;
 static glui32 screen_uni[256];
 
@@ -33,24 +36,6 @@ uchar plain_attr(void) { return screen_plain; }
 uchar c64_paper(void) { return screen_paper; }
 int voiceover(void) { return screen_voiceover; }
 glui32 glyph_uni(uchar ch) { return screen_uni[ch]; }
-
-void sb_putc(strbuf *sb, char c)
-{
-    if (sb->len + 1 >= sb->cap)
-    {
-	size_t ncap = sb->cap ? sb->cap * 2 : 256;
-	char *nb = realloc(sb->buf, ncap);
-
-	if (!nb)
-	{
-	    fputs("layoutcheck: out of memory\n", stderr);
-	    exit(2);
-	}
-	sb->buf = nb;
-	sb->cap = ncap;
-    }
-    sb->buf[sb->len++] = c;
-}
 
 static void put_utf8(unsigned long u)
 {
@@ -81,8 +66,8 @@ static void print_row(const char *label, const screen_row *row)
     {
 	unsigned c = row->cells[i];
 
-	if (c >= 256)
-	    put_utf8(screen_uni[c - 256] ? screen_uni[c - 256] : '#');
+	if (cell_is_graphic(c))
+	    put_utf8(screen_uni[cell_glyph(c)] ? screen_uni[cell_glyph(c)] : '#');
 	else if (c < 0x20 || c == 0x7F)
 	    putchar('?');
 	else
@@ -95,28 +80,26 @@ static void check_screen(const char *name)
 {
     static const char *const archs[] = { "spectrum", "cpc", "c64" };
     screen_row *rows = NULL;
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, NULL, screen_plain,
+    int nrows = rows_lay_out(raw, raw_len, NULL, screen_plain,
 			      &rows);
-    struct screen_plan plan;
+    struct layout_plan plan;
     struct rows_span span;
     int r;
 
-    screen_plan(rows, nrows, screen_plain, cap.glyphs, &plan);
+    layout_plan(rows, nrows, screen_plain, screen_glyphs, &plan);
     printf("== %s: %s%s%s%s\n", name, archs[(int)arch],
-	   cap.glyphs ? ", graphics" : "", plan.page ? ", page" : "",
+	   screen_glyphs ? ", graphics" : "", plan.page ? ", page" : "",
 	   screen_voiceover ? ", voiceover" : "");
     for (r = 0; r < plan.head; r++)
 	print_row("prose", &rows[r]);
     for (r = plan.head; r < plan.prose; r = span.to)
     {
-	screen_span(rows, nrows, screen_plain, plan.page, plan.prose, r, 0,
+	layout_span(rows, nrows, screen_plain, plan.page, plan.prose, r, 0,
 		    &span);
 	print_row(rows_kind_name(span.kind), &rows[r]);
 	while (++r < span.to && r < nrows)
 	    print_row(span.kind == ROWS_PROSE ? "prose" : "+", &rows[r]);
-	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN
-	     || span.kind == ROWS_PICTURE || span.kind == ROWS_FRAME)
-	    && plan.prose < span.to)
+	if (rows_kind_is_art(span.kind) && plan.prose < span.to)
 	    plan.prose = span.to;
     }
     for (r = plan.prose; r < nrows; r++)
@@ -150,7 +133,7 @@ int main(void)
 	{
 	    arch = (char)a;
 	    screen_plain = (uchar)plain;
-	    cap.glyphs = glyphs;
+	    screen_glyphs = glyphs;
 	    screen_paper = (uchar)paper;
 	    screen_voiceover = vo;
 	    memset(screen_uni, 0, sizeof screen_uni);
@@ -162,14 +145,14 @@ int main(void)
 	    int used;
 
 	    for (p += 3; sscanf(p, " %x=%lx%n", &ch, &u, &used) == 2; p += used)
-		if (ch < 256)
+		if (ch < CELL_GRAPHIC)
 		    screen_uni[ch] = (glui32)u;
 	}
 	else if (!strncmp(line, "raw ", 4))
 	{
-	    cap.raw.len = 0;
+	    raw_len = 0;
 	    for (p += 4; p[0] && p[1]; p += 2)
-		sb_putc(&cap.raw, (char)(hex(p[0]) << 4 | hex(p[1])));
+		raw[raw_len++] = (char)(hex(p[0]) << 4 | hex(p[1]));
 	    if (n++)
 	    {
 		char numbered[300];

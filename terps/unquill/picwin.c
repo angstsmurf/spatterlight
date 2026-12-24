@@ -3,9 +3,9 @@
  * Four engines draw a location's picture into a Spectrum screen: The
  * Illustrator (illustrator.c), De Vises Sten's (vises.c), Die
  * Strumpfovi's (strumpf.c) and Eurorun's (eurorun.c). This file picks the
- * game's engine and shows what it drew in a graphics window above the text, with the screen's
- * FLASH; the picture test (cli_glk.c) takes the screen itself, through
- * picture_render().
+ * game's engine and shows what it drew in a graphics window above the text,
+ * with the screen's FLASH; the picture test (cli_glk.c) takes the screen
+ * itself, through picture_render().
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -13,14 +13,11 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "decompressz80.h"
-#include "illustrator.h"
 #include "picture.h"
 #include "screen.h"
 #include "settings.h"
-#include "eurorun.h"
-#include "strumpf.h"
-#include "vises.h"
 
 #define PIC_CX (PIC_W / 8)	/* attribute cells across (32) */
 
@@ -51,12 +48,18 @@ static int     pic_scale = 1, pic_xoff = 0, pic_yoff = 0;
  * shorter for sparsely drawn rooms. */
 static int     pic_draw_h = 0;	/* picture-area height in pixels (0 = unknown) */
 
-/* FLASH. A cell with the flash bit (0x80) set swaps its ink and paper every 16
+static int pic_height(void)
+{
+    return pic_draw_h > 0 ? pic_draw_h : PIC_H;
+}
+
+/* FLASH. A cell with the flash bit set swaps its ink and paper every 16
  * frames of the Spectrum's 50 Hz display, so 320 ms each way. We keep the bit
  * in the attribute file, show the cell swapped while pic_flash_phase is set,
  * and repaint only the flashing cells on a Glk timer. pic_flash_ms is the time
  * gathered towards the next swap. */
 #define PIC_FLASH_MS 320
+#define ATTR_FLASH 0x80	/* where the text's attributes have inverse */
 static int    pic_flash_phase = 0;
 static glui32 pic_flash_ms = 0;
 
@@ -74,22 +77,37 @@ static struct pic_look {
     int bg_known;
 } pic_shown_look;
 
+/* The share of the space above the text a picture window has before
+ * pic_layout crops it. */
+#define PIC_SHARE 55
+
+static void pic_share(winid_t parent)
+{
+    glk_window_set_arrangement(parent, winmethod_Above | winmethod_Proportional,
+			       PIC_SHARE, picwin);
+}
+
+/* The largest whole scale at which a picture `dh` pixels tall fits in `w`
+ * by `h`, but at least 1. */
+static int pic_fit(glui32 w, glui32 h, int dh)
+{
+    int sx = (int)w / PIC_W, sy = (int)h / dh;
+    int scale = sx < sy ? sx : sy;
+
+    return scale < 1 ? 1 : scale;
+}
+
 /* Recompute scaling/centring of the picture window, and crop the window's
  * height so the image fills it exactly (no empty vertical band above or below
  * the picture). */
 static void pic_layout(void)
 {
     glui32 w = 0, h = 0;
-    int sx, sy, target_h;
-    int dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;	/* drawn picture height */
+    int target_h, dh = pic_height();
     winid_t parent;
 
     glk_window_get_size(picwin, &w, &h);
-    sx = (int)w / PIC_W;
-    sy = (int)h / dh;
-    pic_scale = (sx < sy) ? sx : sy;
-    if (pic_scale < 1)
-	pic_scale = 1;
+    pic_scale = pic_fit(w, h, dh);
 
     /* Resize the window's height to the picture's exact rendered height (which,
      * for a split-screen game, is only the top band it actually draws into). */
@@ -101,11 +119,7 @@ static void pic_layout(void)
 				   winmethod_Above | winmethod_Fixed, (glui32)target_h, picwin);
 	glk_window_get_size(picwin, &w, &h);
 	/* The arrangement may have been clamped; honour the actual size. */
-	sx = (int)w / PIC_W;
-	sy = (int)h / dh;
-	pic_scale = (sx < sy) ? sx : sy;
-	if (pic_scale < 1)
-	    pic_scale = 1;
+	pic_scale = pic_fit(w, h, dh);
     }
 
     pic_xoff = ((int)w - PIC_W * pic_scale) / 2;
@@ -130,8 +144,7 @@ void pic_relayout(void)
 	return;
     parent = glk_window_get_parent(picwin);
     if (parent)
-	glk_window_set_arrangement(parent,
-				   winmethod_Above | winmethod_Proportional, 55, picwin);
+	pic_share(parent);
     pic_layout();
     pic_blit();
 }
@@ -153,12 +166,11 @@ static void pic_row(int sy, int phase, int x0, int x1, uchar out[PIC_W])
     for (x = x0; x < x1; x++)
     {
 	uchar a = attrs[x >> 3];
-	int bright = (a & 0x40) ? 8 : 0;
+	int bright = (a & ATTR_BRIGHT) ? 8 : 0;
 	int ink = (bits[x >> 3] >> (7 - (x & 7))) & 1;
-	if (phase && (a & 0x80))
+	if (phase && (a & ATTR_FLASH))
 	    ink = !ink;
-	out[x] = (uchar)(ink ? (a & 7) + bright		/* ink */
-			 : ((a >> 3) & 7) + bright);	/* paper */
+	out[x] = (uchar)((ink ? attr_ink(a) : attr_paper(a)) + bright);
     }
 }
 
@@ -187,15 +199,16 @@ static void pic_blit_span(int sy, int x0, int x1)
 static int pic_cell_flashes(int row, int col)
 {
     uchar a = picscr[ZX_BITMAP_SIZE + row * ZX_SCREEN_COLS + col];
-    int bright = (a & 0x40) ? 8 : 0;
-    return (a & 0x80)
-	   && ZXPalette[(a & 7) + bright] != ZXPalette[((a >> 3) & 7) + bright];
+    int bright = (a & ATTR_BRIGHT) ? 8 : 0;
+    return (a & ATTR_FLASH)
+	   && ZXPalette[attr_ink(a) + bright]
+		  != ZXPalette[attr_paper(a) + bright];
 }
 
 /* Whether a cell in the band the picture shows flashes. */
 static int pic_has_flash(void)
 {
-    int dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;
+    int dh = pic_height();
     int row, col;
     if (!picwin || !picscr)
 	return 0;
@@ -241,7 +254,7 @@ void pic_flash_advance(glui32 ms)
 	return;
     pic_flash_phase = !pic_flash_phase;
     pic_shown_valid = 0;
-    dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;
+    dh = pic_height();
     for (row = 0; row < dh / 8; row++)
 	for (col = 0; col < PIC_CX; col++)
 	    if (pic_cell_flashes(row, col))
@@ -253,7 +266,7 @@ void pic_flash_advance(glui32 ms)
 static void pic_measure_look(struct pic_look *look)
 {
     memset(look, 0, sizeof *look);
-    look->dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;
+    look->dh = pic_height();
     look->scale = pic_scale;
     look->xoff = pic_xoff;
     look->yoff = pic_yoff;
@@ -279,7 +292,7 @@ static int pic_already_shown(void)
 static void pic_blit(void)
 {
     int sy;
-    int dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;	/* drawn picture height */
+    int dh = pic_height();	/* drawn picture height */
     glui32 bg;
     if (!picwin || !picscr)
 	return;
@@ -330,7 +343,7 @@ static int pic_open(void)
 	winid_t split = (statuswin && glk_window_get_parent(statuswin))
 			    ? glk_window_get_parent(statuswin) : mainwin;
 	picwin = glk_window_open(split,
-				 winmethod_Above | winmethod_Proportional, 55,
+				 winmethod_Above | winmethod_Proportional, PIC_SHARE,
 				 wintype_Graphics, 0);
 	if (!picwin)
 	    return 0;
@@ -347,8 +360,7 @@ static void pic_set_height(int h)
     winid_t parent = glk_window_get_parent(picwin);
     pic_draw_h = h;
     if (parent)
-	glk_window_set_arrangement(parent,
-				   winmethod_Above | winmethod_Proportional, 55, picwin);
+	pic_share(parent);
 }
 
 /* The deepest screen row (0 = top) of the finished picture with a pixel that
@@ -375,33 +387,18 @@ static int pic_visible_depth(int paper)
 
 /* --- The engines ---------------------------------------------------------- */
 
-/* An engine draws location `loc`'s picture into `scr`, a ZX_SCREEN_SIZE
- * display file, and sets *paper to the paper the picture starts on;
- * render() returns 0 if the location has no picture. The picture fills
- * the top `height` pixel rows, or with height 0 as deep as it shows
- * anything (see pic_draw_h). A `framed` engine draws a frame that stays on
- * screen at a location without a picture. off(), if there is one, says
- * that the game has turned its pictures off. The last engine is the
- * default. */
-static const struct picture_engine {
-    int (*detect)(void);
-    int (*render)(uchar loc, uchar *scr, int *paper);
-    int height;
-    int framed;
-    int (*off)(void);
-} engines[] = {
-    { vises_detect, vises_render, VISES_PIC_H, 0, NULL },
-    { strumpf_detect, strumpf_render, STRUMPF_PIC_H, 1, NULL },
-    { eurorun_detect, eurorun_render, EURORUN_PIC_H, 0, eurorun_off },
-    { NULL, ill_render_location, 0, 0, NULL },
+/* In the order they are looked for. The last is the default. */
+static const struct picture_engine *const engines[] = {
+    &vises_engine, &strumpf_engine, &eurorun_engine, &illustrator_engine
 };
 
 static const struct picture_engine *picture_engine(void)
 {
-    const struct picture_engine *e = engines;
-    while (e->detect && !e->detect())
-	e++;
-    return e;
+    size_t i = 0;
+
+    while (i + 1 < sizeof engines / sizeof *engines && !engines[i]->detect())
+	i++;
+    return engines[i];
 }
 
 /* Draw the picture for location `loc` into `scr`, a ZX_SCREEN_SIZE display

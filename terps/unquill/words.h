@@ -11,11 +11,19 @@
 void learn_words(void);		/* the game's words, after loading */
 void learn_ch(char ch);		/* a character probed, while learning them */
 
-/* What goes between the halves of a word broken with a hyphen at the
- * row's end: "", "-" or an em dash; compound: 1 a hyphen before the left
- * half, 2 one after the right. */
-const char *hyphen_join(const char *left, int llen, const char *right,
-			int rlen, int compound);
+/* What goes for a hyphen at a row's end: `left`, the letters before it,
+ * `right`, those the next row goes on with, if any, and what else is known
+ * of the two rows. */
+enum {
+    HYPHEN_BEFORE = 1,		/* another comes before left */
+    HYPHEN_AFTER = 2,		/* another comes after right */
+    HYPHEN_TWICE = 4,		/* one starts the next row as well, left out
+				 * of right */
+    HYPHEN_DOUBLE = 8,		/* "--" comes before left */
+    HYPHEN_TO_GRAPHIC = 16	/* the next row goes on with a graphic */
+};
+const char *hyphen_at_row_end(const char *left, int llen, const char *right,
+			      int rlen, unsigned facts);
 
 /* Whether the first part of a word broken at the row's end, left, is
  * listed as such, and if right is given, right the rest of it. */

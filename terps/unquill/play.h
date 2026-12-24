@@ -11,6 +11,7 @@
 /* playgame.c */
 void initgame(void);		/* the game's starting state */
 void playgame(void);		/* until the game ends or the player leaves */
+int running_process_table(void);	/* and not the response table */
 char present(uchar obj);	/* carried, worn or here */
 void listat(uchar loc);		/* the objects at loc */
 uchar autobj(uchar noun);	/* the object AUTOx means, or 0xFF */

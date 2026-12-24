@@ -150,6 +150,10 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
+
+/* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
+#define SCREEN_COLS_MAX 40
+#define SCREEN_COLS (arch == ARCH_SPECTRUM ? 32 : 40)
 extern char dbver;		/* which engine the database is for: */
 enum {
     DB_EARLY = 0,		/* an early Spectrum game */
@@ -164,7 +168,10 @@ extern ushort vocab, dict;	/* the vocabulary; the text compression
 extern ushort loctab, objtab, msgtab;	/* location, object and message texts */
 extern uchar screen_colours;	/* Spectrum: the starting ink | paper << 3 */
 extern ushort sysbase;		/* the system messages */
-extern ushort udgbase;		/* Spectrum UDGs (144-164), 8 bytes each */
+extern ushort udgbase;		/* Spectrum UDGs, 8 bytes each: */
+#define UDG_GLYPH 144		/* the first one's code, */
+#define DICT_CODE 165		/* and the one after the last, the first of
+				 * the dictionary's entries, or a keyword */
 extern ushort conntab;		/* the connections */
 extern ushort postab;		/* where the objects start */
 extern ushort objmap;		/* which word names each object */

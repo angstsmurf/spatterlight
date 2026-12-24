@@ -1,7 +1,8 @@
 /* screen.c: the location's description, and messages, as the screen.
  *
- * A description is captured, and printed laid out as the Spectrum's
- * screen when it has graphics characters in it.
+ * A description is captured (capture.c), and printed laid out as the
+ * game's screen when it has graphics characters in it, or is laid out with
+ * spaces: its rows (rows.c) by the kinds layout.c finds them to be.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -9,6 +10,7 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "capture.h"
 #include "chars.h"
 #include "charset.h"
 #include "colours.h"
@@ -16,31 +18,18 @@
 #include "layout.h"
 #include "output.h"
 #include "probe.h"
+#include "rows.h"
 #include "screen.h"
 #include "settings.h"
 #include "text.h"
 #include "words.h"
 #include "zxfind.h"
 
-/* --- The location's description ------------------------------------------ *
- * The location description and the list of objects present are captured and
- * then printed in the main buffer, laid out as the Spectrum's screen when
- * they have graphics characters in them (describe_end). */
-
-/* A text grid kept at no height, to measure the grid font by. Shared with
- * picwin.c, which splits this window's parent to place the picture
- * window above the whole text stack. */
+/* The status grid: at no height, to measure the grid font by, until the
+ * game has a status line (status_grid). Shared with picwin.c, which splits
+ * this window's parent to place the picture window above the whole text
+ * stack. */
 winid_t statuswin = NULL;
-
-/* While capturing, description output produced through put_ch()/put_str() (and
- * therefore through opch32(), oneitem() and listat()) is collected into
- * cap.text instead of being sent to a window, ready to be laid out. A
- * graphics character is kept as CAP_GLYPH and its code, and a colour code in
- * cap.raw as CAP_ATTR and the attribute (see screen.h). Such a description
- * is laid out on the Spectrum's 32 columns (The Boggit centres its lines with
- * spaces and PRINT-comma tabs and stacks glyphs into letters two rows tall),
- * so it is printed as that screen, from cap.raw. */
-Capture cap = { .attr = 0x38 };
 
 /* Text to the current window: the game's bytes as the characters they
  * stand for (char_uni), so a KOI-7 game shows Cyrillic. */
@@ -57,213 +46,64 @@ void out_string(const char *s)
 	out_char((uchar)*s++);
 }
 
-/* Add c to sb, which grows as it needs to. Out of memory is fatal, as it
- * is in the loader: a capture missing characters would print wrong text. */
-void sb_putc(strbuf *sb, char c)
-{
-    if (sb->len + 1 >= sb->cap)
-    {
-	size_t ncap = sb->cap ? sb->cap * 2 : 256;
-	char *nb = realloc(sb->buf, ncap);
+/* --- The rows, printed --------------------------------------------------- */
 
-	if (!nb)
-	    die("Out of memory.");
-	sb->buf = nb;
-	sb->cap = ncap;
-    }
-    sb->buf[sb->len++] = c;
+/* Rows of text among those shown as the screen has them are printed as the
+ * story is, between these two, in a paragraph of their own; `beside` if it
+ * flowed round a picture in the margin. */
+static void prose_begin(void)
+{
+    glk_set_style(style_Normal);
 }
 
-/* Put c into sb before the character at `at`, which may be its length. */
-void sb_insert(strbuf *sb, size_t at, char c)
+static void prose_end(int beside)
 {
-    sb_putc(sb, c);	/* grow sb by one */
-    memmove(sb->buf + at + 1, sb->buf + at, sb->len - 1 - at);
-    sb->buf[at] = c;
+    if (beside)
+	glk_window_flow_break(mainwin);
+    glk_set_style(style_Preformatted);
 }
 
-/* Add c to cap.text, its colours to cap.tattr in the same place. */
-void text_putc(char c)
+/* Print graphic g of a row as a picture of its cell, or if it can't be
+ * drawn (no glyph pictures, as in Gargoyle) as the line or block character
+ * it is, or else the nearest ASCII. Of a row printed `as_screen`, one that
+ * is such a character is printed as it, in the font's columns; as a space
+ * for VoiceOver, which would read the lines' names out. */
+static void put_graphic(uchar g, int as_screen)
 {
-    sb_putc(&cap.text, c);
-    cap.tattr.len = cap.text.len - 1;	/* text may have been cut since */
-    sb_putc(&cap.tattr, (char)cap.attr);
-    cap.tnamed.len = cap.text.len - 1;
-    sb_putc(&cap.tnamed, (char)cap.named);
-}
+    glui32 u = glyph_uni(g);
 
-/* Put c into cap.text before the character at `at`, in the colours of the
- * one before it. */
-void text_insert(size_t at, char c)
-{
-    cap.tattr.len = cap.text.len;
-    sb_insert(&cap.text, at, c);
-    sb_insert(&cap.tattr, at, at ? cap.tattr.buf[at - 1] : (char)cap.attr);
-    cap.tnamed.len = cap.text.len - 1;
-    sb_insert(&cap.tnamed, at, at ? cap.tnamed.buf[at - 1] : (char)cap.named);
-}
-
-/* cap.text as a C string, to print. Its NUL is not counted in its length,
- * so more can be added after it. */
-static const char *cap_text_cstr(void)
-{
-    sb_putc(&cap.text, '\0');
-    cap.text.len--;
-    return cap.text.buf;
-}
-
-/* Print cap.text, in colour mode each character in its colours. A newline
- * goes in the plain colours: on the machines a new line moves the cursor and
- * paints nothing, but in a window it would fill the line's end with the paper
- * colour (King Otto's Quest's red PRESS ANY KEY, which ends without a reset). */
-static void print_cap_text(void)
-{
-    size_t i;
-
-    if (!colour_mode)
-    {
-	out_string(cap_text_cstr());
-	return;
-    }
-    for (i = 0; i < cap.text.len && cap.text.buf[i]; i++)
-    {
-	if (cap.text.buf[i] == '\n')
-	    colour_plain();
-	else if (i < cap.tattr.len)
-	    colour_text((uchar)cap.tattr.buf[i], (uchar)cap.tnamed.buf[i]);
-	else
-	    colour_text(cap.attr, cap.named);
-	out_char((uchar)cap.text.buf[i]);
-    }
-    colour_plain();
-}
-
-/* Routed output primitives: when capturing, divert to cap.text.buf; otherwise behave
- * exactly like the underlying Glk calls. opch32() and listat() use these so
- * that normal (non-description) output is unaffected. */
-void put_ch(char c)
-{
-    op_flush();
-    if (cap.on)
-	text_putc(c);
+    if (as_screen && u)
+	glk_put_char_uni(voiceover() ? ' ' : u);
+    else if (draw_glyph_cell(g))
+	;
+    else if (u && !voiceover())
+	glk_put_char_uni(u);
     else
+	out_char((uchar)glyph_ascii(g));
+}
+
+/* Print columns `from` to `to` - 1 of a row in their colours. */
+static void row_cells_print(const screen_row *row, int from, int to,
+			    int as_screen)
+{
+    int i;
+
+    for (i = from; i < to; i++)
     {
-	if (c == '\n')
-	    colour_plain();	/* paints nothing, as in print_cap_text() */
+	colour_text(row->attrs[i], row->named[i]);
+	if (cell_is_graphic(row->cells[i]))
+	    put_graphic(cell_glyph(row->cells[i]), as_screen);
 	else
-	    colour_text(cap.attr, cap.named);
-	out_char(c);
+	    out_char((uchar)row->cells[i]);
     }
 }
 
-void put_str(const char *s)
-{
-    op_flush();
-    if (cap.on)
-	while (*s)
-	    text_putc(*s++);
-    else
-    {
-	colour_text(cap.attr, cap.named);
-	out_string(s);
-    }
-}
-
-/* A line break of the interpreter's own, such as after each object listed:
- * a description laid out as the Spectrum's screen gets it too, where the game
- * starts each object on a line of its own (Sub Sunk's locker room). */
-void put_line_break(void)
-{
-    if (cap.on)
-	sb_putc(&cap.raw, '\n');
-    raw_log('\n');
-    put_ch('\n');
-}
-
-/* The screen's own colours, ATTR_P as the snapshot left it, without flash:
- * those of text that no colour code has touched. On the C64, the ink the
- * game sets before it prints, from 0x801. On the CPC, pen 1 on pen 0, which
- * the runner sets before each text it prints (Sub Sunk's 0x1A6D). */
-uchar plain_attr(void)
-{
-    if (arch == ARCH_C64)
-	return zmem(0x801) & 0x0F;
-    if (arch == ARCH_CPC)
-	return 0x01;
-    return zmem(ZX_ATTR_P) & 0x7F;
-}
-
-/* The C64 screen's paper: the game sets it, from 0x802, as it starts, and
- * the border from 0x803 (Blizzard Pass's $9893). */
-uchar c64_paper(void)
-{
-    return zmem(0x802) & 0x0F;
-}
-
-/* PRINT goes on in colours `a`, codes having named `named` of them. */
-static void set_attr_named(uchar a, uchar named)
-{
-    if (a == cap.attr && named == cap.named)
-	return;
-    cap.attr = a;
-    cap.named = named;
-    if (cap.on)
-    {
-	sb_putc(&cap.raw, CAP_ATTR);
-	sb_putc(&cap.raw, (char)a);
-	sb_putc(&cap.rnamed, (char)named);
-    }
-}
-
-void set_attr(uchar a)
-{
-    set_attr_named(a, cap.named);
-}
-
-void attr_reset(void)
-{
-    set_attr_named(plain_attr(), 0);
-}
-
-void opattr(uchar code, uchar value)
-{
-    uchar a = cap.attr, field;
-
-    switch (code)
-    {
-    case 0x10: field = 0x07; value = value < 8 ? value : 0xFF; break;
-    case 0x11: field = 0x38; value = value < 8 ? (uchar)(value << 3) : 0xFF; break;
-    case 0x13: field = 0x40; value = value < 2 ? (uchar)(value << 6) : 0xFF; break;
-    case 0x14: field = 0x80; value = value < 2 ? (uchar)(value << 7) : 0xFF; break;
-    default: return;	/* flash and over */
-    }
-    if (value == 0xFF)
-	return;		/* 8 and 9 (transparent, contrast) */
-    a = (uchar)((a & ~field) | value);
-    set_attr_named(a, (uchar)(cap.named | field));
-}
-
-void describe_begin(void)
-{
-    op_flush();
-    screen_flush();
-    pad_reset();
-    cap.text.len = 0;
-    cap.raw.len = 0;
-    cap.rnamed.len = 0;
-    cap.glyphs = 0;
-    cap.attr = plain_attr();
-    cap.named = 0;
-    cap.on = 1;
-    raw_log_mark("begin");
-}
-
-/* Print a row; a drop cap at column `cap` has `bottom` as its lower half.
+/* Print a row; a drop cap at column `dropcap` has `bottom` as its lower half.
  * The cells cell_in_picture() names are drawn in their colours, as a
  * picture of each cell. Letters, and spaces outside pictures, stay text,
  * without their colours, and graphics outside them are drawn in the text's
  * colours. */
-static void screen_row_print(const screen_row *row, int cap, uchar bottom,
+static void screen_row_print(const screen_row *row, int dropcap, uchar bottom,
 			     uchar plain)
 {
     /* Trailing spaces were kept for their colour, which text hasn't. */
@@ -271,138 +111,105 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 
     for (i = 0; i < n; i++)
     {
-	unsigned short cell = row->cells[i];
-
 	colour_text(row->attrs[i], row->named[i]);
-	if (i != cap && cell_in_picture(row, i, last, plain)
-	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
+	if (i == dropcap ? draw_dropcap(cell_glyph(row->cells[i]), bottom)
+	    : cell_in_picture(row, i, last, plain)
+	      && draw_colour_cells(row, 1, i, 1, plain, i <= last))
 	    continue;
-	if (cell < 256)
-	    out_char((uchar)cell);
-	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
-	    ;
-	else if (glyph_uni((uchar)(cell - 256)))
-	    /* As text, in the font's columns; a space for VoiceOver, which
-	     * would read the lines' names out. */
-	    glk_put_char_uni(voiceover() ? ' ' : glyph_uni((uchar)(cell - 256)));
-	else if (!draw_glyph_cell((uchar)(cell - 256)))
-	    out_char('?');
+	row_cells_print(row, i, i + 1, 1);
     }
     colour_plain();
     out_char('\n');
 }
 
-/* Print rows of text as running text, as the padding tracker in output.c
- * would have: a row runs on into the next unless a line feed ended it, or
- * it ends a sentence with three columns or more to spare, or the next row's
- * first word and a space would have fitted in it with a column to spare.
- * A row set in runs on without its margin, unless it is set in two columns
- * further than the one before, as a paragraph's first row is.
- * A word broken with a hyphen at a row's end is joined, keeping the hyphen
- * as hyphen_join() says, and leaving out one that starts the next row as
- * well (Subsunk's "majest-" "-ically"). Blank rows between text are one
- * blank line, as are those before it if rows were printed above
- * (`printed`). */
+/* Print what joins a word that `prev` breaks with a hyphen to the rest of
+ * it, which starts `row` at column `from`: a hyphen that starts the row as
+ * well (Subsunk's "majest-" "-ically") is left out. Returns the column the
+ * row goes on from. */
+static int print_broken_word(const screen_row *prev, const screen_row *row,
+			     int from)
+{
+    char left[SCREEN_COLS_MAX], right[SCREEN_COLS_MAX];
+    int prev_n = row_text_len(prev), n = row_text_len(row), ll, rl, before;
+    unsigned facts = 0;
+
+    if (from < n && row->cells[from] == '-')
+    {
+	facts |= HYPHEN_TWICE;
+	from++;
+    }
+    ll = row_word(prev, prev_n, prev_n - 2, 1, left);
+    rl = row_word(row, n, from, 0, right);
+    before = prev_n - 2 - ll;
+    if (before >= 0 && prev->cells[before] == '-')
+	facts |= HYPHEN_BEFORE;
+    if (from + rl < n && row->cells[from + rl] == '-')
+	facts |= HYPHEN_AFTER;
+    if (from < n && cell_is_graphic(row->cells[from]))
+	facts |= HYPHEN_TO_GRAPHIC;
+    out_string(hyphen_at_row_end(left, ll, right, rl, facts));
+    return from;
+}
+
+/* Print rows of text as running text, each joined to the one before it as
+ * row_join() says; one set in runs on without its margin. A hyphen that ends
+ * a row is held until the next row tells what it is. With `trim`, the rows
+ * are set in beside a picture in the margin, and start at their text. Blank
+ * rows between text are one blank line, as are those before it if rows were
+ * printed above (`printed`). */
 static void screen_print_prose(const screen_row *rows, int from, int nrows,
 			       int printed, int trim)
 {
-    int r, i, n, word, spare, blank = 0, prev_n = 0, prev_lead = 0, skip;
-    int held = 0;
+    int r, blank = 0, held = 0;
     const screen_row *prev = NULL;
 
     for (r = from; r < nrows; r++)
     {
 	const screen_row *row = &rows[r];
+	int n = row_text_len(row), skip = trim ? row_lead_from(row, n, 0) : 0;
 
-	n = row_text_len(row);
-	skip = 0;
 	colour_plain();		/* what goes between the rows */
-	while (trim && skip < n && row->cells[skip] == ' ')
-	    skip++;		/* set in beside a picture in the margin */
 	if (n == 0)
 	{
 	    blank = prev != NULL || printed;
 	    continue;
 	}
-	if (held && blank)
-	    out_char('-');
 	if (blank)
-	    out_string(prev ? "\n\n" : "\n");
-	else if (prev)
 	{
-	    unsigned short last = prev->cells[prev_n - 1];
-
-	    int lead = skip;
-
-	    /* a row set in runs on like any other, without its margin */
-	    while (lead < n && row->cells[lead] == ' ')
-		lead++;
-	    spare = SCREEN_COLS - prev_n;
-	    for (word = lead; word < n && row->cells[word] != ' '; word++)
-		;
-	    word -= lead;
-	    if (lead >= prev_lead + 2)
-		word = 0;	/* a paragraph's first row, or one centred */
-	    for (i = 0; i < n && lead > skip; i++)
-		if (row->cells[i] >= 256)
-		    word = 0;	/* or one set in beside a graphic */
-	    if (prev->fed || word_would_fit(word, spare)
-		|| (spare >= 3 && ends_sentence(last)
-		    && !(last == '.' && abbreviation(prev, prev_n))))
-		out_string(held ? "-\n" : "\n");
-	    else if (held)
-	    {
-		char left[40], right[40];
-		int ll, rl, dash;
-
-		while (skip < n && row->cells[skip] == ' ')
-		    skip++;	/* Regno di Ghorr's "appiso- " "  lato" */
-		dash = skip < n && row->cells[skip] == '-';
-		skip += dash;	/* a word broken, joined */
-		ll = row_word(prev, prev_n, prev_n - 2, 1, left);
-		rl = row_word(row, n, skip, 0, right);
-		if (!rl && dash && skip < n && row->cells[skip] == '-')
-		    out_char(EM_DASH), out_string(" -");	/* "out-" "---UM." */
-		else if (!rl && (dash || (skip < n && row->cells[skip] >= 256)))
-		    out_char('-');	/* "ZX-" "-80", or a drawn letter next */
-		else if (!rl)
-		    out_char(EM_DASH);
-		else
-		    out_string(hyphen_join(left, ll, right, rl,
-			(prev_n - 2 - ll >= 0
-			 && prev->cells[prev_n - 2 - ll] == '-')
-			| (skip + rl < n && row->cells[skip + rl] == '-') << 1));
-	    }
-	    else
-	    {
-		out_char(' ');
-		skip = lead;
-	    }
+	    if (held)
+		out_char('-');
+	    out_string(prev ? "\n\n" : "\n");
 	}
+	else if (prev)
+	    switch (row_join(prev, row, skip))
+	    {
+	    case JOIN_LINE:
+		out_string(held ? "-\n" : "\n");
+		break;
+	    case JOIN_SPACE:
+		out_char(' ');
+		skip = row_lead_from(row, n, skip);
+		break;
+	    case JOIN_HYPHEN:	/* Regno di Ghorr's "appiso- " "  lato" */
+		skip = print_broken_word(prev, row, row_lead_from(row, n, skip));
+		break;
+	    }
 	blank = 0;
 	held = row_hyphen(row, n);
-	for (i = skip; i < n - held; i++)
-	    if (colour_text(row->attrs[i], row->named[i]),
-		row->cells[i] < 256)
-		out_char((uchar)row->cells[i]);
-	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
-	    {
-		/* Not drawn (no glyph pictures, as in Gargoyle): its line or
-		 * block character, else the nearest ASCII. */
-		uchar g = (uchar)(row->cells[i] - 256);
-		glui32 u = voiceover() ? 0 : glyph_uni(g);
-
-		glk_put_char_uni(u ? u : (uchar)glyph_ascii(g));
-	    }
+	row_cells_print(row, skip, n - held, 0);
 	prev = row;
-	prev_n = n;
-	for (prev_lead = 0; prev_lead < n && row->cells[prev_lead] == ' ';
-	     prev_lead++)
-	    ;
     }
     colour_plain();
     if (held)
 	out_char('-');
+}
+
+/* A copy of `n` rows, to be changed and freed; NULL if out of memory. */
+static screen_row *rows_copy(const screen_row *rows, int n)
+{
+    screen_row *copy = malloc(sizeof *copy * (size_t)n);
+
+    return copy ? memcpy(copy, rows, sizeof *copy * (size_t)n) : NULL;
 }
 
 /* Print the framed initial `span` (a ROWS_BOX) as a picture in the left
@@ -411,34 +218,32 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 static int screen_print_box(const screen_row *rows, const struct rows_span *span,
 			    uchar plain)
 {
-    screen_row *para;
-    int r = span->from, end = span->to, w = span->w, h = span->h, k, c;
+    const screen_row *box = rows + span->from;
+    int n = span->to - span->from, w = span->w, h = span->h, k, c;
+    screen_row *para = rows_copy(box, n);	/* the text without the box */
 
-    para = malloc(sizeof *para * (size_t)(end - r));
     if (!para)
 	return 0;
-    memcpy(para, rows + r, sizeof *para * (size_t)(end - r));
     for (k = 0; k < h; k++)
 	for (c = 0; c < w; c++)
 	    para[k].cells[c] = ' ';
     colour_plain();
-    if (!draw_colour_margin(rows + r, h, 0, w, plain))
+    if (!draw_colour_margin(box, h, 0, w, plain))
     {
 	free(para);
 	return 0;
     }
-    glk_set_style(style_Normal);
+    prose_begin();
     for (k = 0; k < h && row_text_len(&para[k]) == 0; k++)
 	out_char('\n');	/* the frame's top, with nothing beside it */
     if (voiceover())		/* the letter, which VoiceOver can't see */
-	for (int i = r + 1; i < r + h - 1; i++)
+	for (int i = 1; i < h - 1; i++)
 	    for (c = 1; c < w - 1; c++)
-		if (rows[i].cells[c] < 256 && rows[i].cells[c] != ' ')
-		    out_char((uchar)rows[i].cells[c]);
-    screen_print_prose(para, k, end - r, 0, 1);
+		if (!cell_is_graphic(box[i].cells[c]) && box[i].cells[c] != ' ')
+		    out_char((uchar)box[i].cells[c]);
+    screen_print_prose(para, k, n, 0, 1);
     out_char('\n');
-    glk_window_flow_break(mainwin);
-    glk_set_style(style_Preformatted);
+    prose_end(1);
     free(para);
     return 1;
 }
@@ -450,28 +255,22 @@ static int screen_print_box(const screen_row *rows, const struct rows_span *span
 static int screen_print_margin(const screen_row *rows,
 			       const struct rows_span *span, uchar plain)
 {
-    int r, i, n, end = span->col + span->w;
+    int r, n;
 
     colour_plain();
     if (!draw_colour_margin(rows + span->from, span->h, span->col, span->w,
 			    plain))
 	return 0;
-    glk_set_style(style_Normal);
+    prose_begin();
     for (r = span->from; r < span->to; r++)
     {
 	n = row_text_len(&rows[r]);
-	for (i = end; i < n && rows[r].cells[i] == ' '; i++)
-	    ;
-	for (; i < n; i++)
-	{
-	    colour_text(rows[r].attrs[i], rows[r].named[i]);
-	    out_char((uchar)rows[r].cells[i]);
-	}
+	row_cells_print(&rows[r], row_lead_from(&rows[r], n,
+						span->col + span->w), n, 0);
 	colour_plain();
 	out_char('\n');
     }
-    glk_window_flow_break(mainwin);
-    glk_set_style(style_Preformatted);
+    prose_end(1);
     return 1;
 }
 
@@ -484,17 +283,17 @@ static int screen_print_frame(const screen_row *rows,
 			      const struct rows_span *span, uchar plain)
 {
     int n = span->to - span->from, r, c, drawn;
-    screen_row *frame = malloc(sizeof *frame * (size_t)n);
+    screen_row *frame = rows_copy(rows + span->from, n);
 
     if (!frame)
 	return 0;
-    memcpy(frame, rows + span->from, sizeof *frame * (size_t)n);
-    if (arch == ARCH_SPECTRUM && (plain & 7) == (plain >> 3 & 7))
+    if (arch == ARCH_SPECTRUM && attr_ink(plain) == attr_paper(plain))
 	for (r = 0; r < n; r++)
 	    for (c = 0; c < frame[r].n; c++)
-		if ((frame[r].attrs[c] & 0x3F) == (plain & 0x3F))
-		    frame[r].attrs[c] = (uchar)((frame[r].attrs[c] & ~7)
-						| (screen_colours & 7));
+		if (attr_ink(frame[r].attrs[c]) == attr_ink(plain)
+		    && attr_paper(frame[r].attrs[c]) == attr_paper(plain))
+		    frame[r].attrs[c] = (uchar)((frame[r].attrs[c] & ~ATTR_INK)
+						| attr_ink(screen_colours));
     colour_plain();
     drawn = draw_colour_cells(frame, n, 0, SCREEN_COLS, plain, 1);
     free(frame);
@@ -503,7 +302,7 @@ static int screen_print_frame(const screen_row *rows,
     return drawn;
 }
 
-/* Print a span of rows as screen_span() says; 0 if it is a picture that
+/* Print a span of rows as layout_span() says; 0 if it is a picture that
  * can't be drawn. */
 static int screen_print_span(const screen_row *rows,
 			     const struct rows_span *span, uchar plain)
@@ -527,13 +326,13 @@ static int screen_print_span(const screen_row *rows,
 	return 1;
     case ROWS_DROPCAP:
 	screen_row_print(row, span->cap,
-			 (uchar)(row[1].cells[span->cap] - 256), plain);
+			 cell_glyph(row[1].cells[span->cap]), plain);
 	return 1;
     case ROWS_PROSE:
-	glk_set_style(style_Normal);
+	prose_begin();
 	screen_print_prose(rows, span->from, span->to, 0, 0);
 	out_char('\n');
-	glk_set_style(style_Preformatted);
+	prose_end(0);
 	return 1;
     default:
 	screen_row_print(row, -1, 0, plain);
@@ -576,23 +375,26 @@ static void layout_log(uchar plain)
     fflush(log);
 }
 
-/* Print cap.raw.buf as the screen's rows: those screen_plan() says run on
+/* A CPC description laid out as the screen waits to be printed until
+ * something else is printed or the game waits for the player: an INK
+ * changes the colour a pen shows over the whole screen at once, and Sub
+ * Sunk sets pen 3 to pastel yellow just after it describes its first room.
+ * The cells keep their pens (cap.raw) until then. */
+static int screen_pending;
+
+/* Print rows as the screen shows them: those layout_plan() says run on
  * as text as prose, the rest in the Preformatted style, span by span
- * (screen_span). A span that can't be drawn is printed as the next kind it
+ * (layout_span). A span that can't be drawn is printed as the next kind it
  * can be. Blank rows between them stay, one at most in a row; none lead or
  * trail. */
-static void print_captured_screen(void)
+static void print_screen(const screen_row *rows, int nrows, uchar plain)
 {
-    screen_row *rows = NULL;
-    uchar plain = plain_attr();
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, cap.rnamed.buf,
-			      plain, &rows);
     int r, blanks = 0, printed = 0;
-    struct screen_plan plan;
+    struct layout_plan plan;
     struct rows_span span;
 
     layout_log(plain);
-    screen_plan(rows, nrows, plain, cap.glyphs, &plan);
+    layout_plan(rows, nrows, plain, cap.glyphs, &plan);
     if (plan.head)
     {
 	screen_print_prose(rows, 0, plan.head, 0, 0);
@@ -604,7 +406,7 @@ static void print_captured_screen(void)
     {
 	unsigned skip = 0;
 
-	screen_span(rows, nrows, plain, plan.page, plan.prose, r, 0, &span);
+	layout_span(rows, nrows, plain, plan.page, plan.prose, r, 0, &span);
 	if (span.kind == ROWS_BLANK)
 	{
 	    blanks = printed;
@@ -616,12 +418,10 @@ static void print_captured_screen(void)
 	while (!screen_print_span(rows, &span, plain))
 	{
 	    skip |= 1u << span.kind;
-	    screen_span(rows, nrows, plain, plan.page, plan.prose, r, skip,
+	    layout_span(rows, nrows, plain, plan.page, plan.prose, r, skip,
 			&span);
 	}
-	if ((span.kind == ROWS_BOX || span.kind == ROWS_MARGIN
-	     || span.kind == ROWS_PICTURE || span.kind == ROWS_FRAME)
-	    && plan.prose < span.to)
+	if (rows_kind_is_art(span.kind) && plan.prose < span.to)
 	    plan.prose = span.to;	/* it ran into the text */
 	printed = 1;
     }
@@ -633,7 +433,12 @@ static void print_captured_screen(void)
     }
     colour_plain();
     out_char('\n');
-    free(rows);
+}
+
+/* What was captured, as the screen's rows (rows_lay_out), to be freed. */
+static int capture_rows(uchar plain, screen_row **rows)
+{
+    return rows_lay_out(cap.raw.buf, cap.raw.len, cap.rnamed.buf, plain, rows);
 }
 
 /* A CPC description laid out as the screen waits to be printed until
@@ -651,8 +456,13 @@ void screen_flush(void)
     screen_pending = 0;
     if (mainwin)
     {
+	screen_row *rows = NULL;
+	uchar plain = plain_attr();
+	int nrows = capture_rows(plain, &rows);
+
 	glk_set_window(mainwin);	/* status_bar() flushes before it */
-	print_captured_screen();
+	print_screen(rows, nrows, plain);
+	free(rows);
     }
 }
 
@@ -661,36 +471,6 @@ void clrscr(void)
 {
     screen_flush();	/* shown, if only until it is cleared */
     colour_window_clear(mainwin);
-}
-
-/* Capture output in buffers of its own, keeping the capture under way, if
- * any, in *saved, as capture_pop() gives it back: a description's buffers
- * are kept for laying it out again. */
-static void capture_push(Capture *saved)
-{
-    op_flush();
-    *saved = cap;
-    memset(&cap, 0, sizeof cap);
-    cap.attr = plain_attr();
-    cap.on = 1;
-}
-
-/* Stop capturing, the buffers kept to be printed. */
-static void capture_stop(void)
-{
-    op_flush();
-    cap.on = 0;
-}
-
-/* Free the buffers capture_push() began, and go back to *saved. */
-static void capture_pop(const Capture *saved)
-{
-    free(cap.raw.buf);
-    free(cap.text.buf);
-    free(cap.tattr.buf);
-    free(cap.tnamed.buf);
-    free(cap.rnamed.buf);
-    cap = *saved;
 }
 
 /* Open the status grid above mainwin if it isn't open. With no rows it is
@@ -715,12 +495,25 @@ static void status_grid(glui32 rows)
 /* The location's description, captured between describe_begin() and
  * describe_end(), is printed in the buffer when the game describes the
  * location, as the screen shows it: one with graphics characters, or one
- * laid out with spaces (screen_laid_out), on the screen's 32 or 40 columns.
+ * laid out with spaces (description_laid_out), on the screen's 32 or 40 columns.
  * A text grid can't show the pictures, so the grid is kept at no height,
  * only to measure the grid font that the graphics cells are sized by
  * (glyph_cell_size). */
+void describe_begin(void)
+{
+    op_flush();
+    screen_flush();
+    pad_reset();
+    capture_begin();
+    raw_log_mark("begin");
+}
+
 void describe_end(void)
 {
+    screen_row *rows = NULL;
+    uchar plain = plain_attr();
+    int nrows;
+
     capture_stop();
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
@@ -728,24 +521,25 @@ void describe_end(void)
     if (!mainwin)
 	return;
     glk_set_window(mainwin);
-    if (cap.glyphs || screen_laid_out(1))
+    nrows = capture_rows(plain, &rows);
+    if (cap.glyphs || description_laid_out(rows, nrows))
     {
 	raw_log_mark("screen");
 	if (arch == ARCH_CPC)
 	    screen_pending = 1;	/* printed with the inks it is shown in */
 	else
-	    print_captured_screen();
+	    print_screen(rows, nrows, plain);
     }
-    else if (cap.text.buf && cap.text.len)
+    else if (text_len())
     {
 	/* Its line feeds at the end become one blank line, as after the
 	 * game's other messages. */
-	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n'
-				|| cap.text.buf[cap.text.len - 1] == ' '))
-	    cap.text.len--;
-	print_cap_text();
+	while (text_last() == '\n' || text_last() == ' ')
+	    text_unput();
+	text_print();
 	out_string("\n\n");
     }
+    free(rows);
 }
 
 /* A status line the game draws at the top of the screen, as `print` prints
@@ -770,7 +564,7 @@ void status_bar(void (*print)(void), int col)
 	glk_set_window(statuswin);
 	colour_window_clear(statuswin);
 	glk_window_move_cursor(statuswin, (glui32)col, 0);
-	print_cap_text();
+	text_print();
 	glk_set_window(mainwin);
     }
     capture_pop(&saved);
@@ -788,12 +582,14 @@ static void print_message(uchar n)
  * text ran into one another, and De Vises Sten's prompts start with a letter
  * in a frame of graphics three rows tall. A graphic on its own among
  * letters stays in the running text. So is a message laid out with spaces,
- * as a description is (screen_laid_out): Twelve Days' title page is a
+ * as a description is (message_laid_out): Twelve Days' title page is a
  * message of centred rows, with blank rows between them. */
 static void laid_out(void (*print)(uchar), uchar n)
 {
     Capture saved;
-    int screen, saved_xpos = xpos;
+    screen_row *rows = NULL;
+    uchar plain;
+    int nrows, screen, saved_xpos = xpos;
 
     if (cap.on || !mainwin)
     {
@@ -814,15 +610,18 @@ static void laid_out(void (*print)(uchar), uchar n)
     print(n);
     capture_stop();
 
-    screen = cap.glyphs || screen_laid_out(0);
+    plain = plain_attr();
+    nrows = capture_rows(plain, &rows);
+    screen = cap.glyphs || message_laid_out(rows, nrows);
     if (screen)
 	raw_log_mark("screen");
     if (screen && saved_xpos)
 	out_char('\n');	/* laid out from a line of its own */
     if (screen)
-	print_captured_screen();
-    else if (cap.text.buf)
-	print_cap_text();
+	print_screen(rows, nrows, plain);
+    else
+	text_print();
+    free(rows);
     capture_pop(&saved);
     if (screen)
 	op_at_line_start();	/* it ended with its line, and a blank one */

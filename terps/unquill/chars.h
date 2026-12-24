@@ -40,7 +40,7 @@ static inline int ends_sentence(int ch)
  * wide, and a space would have fitted in the `spare` columns a row ends
  * with, one being left over. If so, the row ended where the game wanted a
  * line to; if not, the row only ran out, and the text runs on. The padding
- * tracker (output.c), screen_print_prose (screen.c) and c64_row_wrap
+ * tracker (output.c), row_join (layout.c) and c64_row_wrap
  * (text.c) each add their own cases to it. */
 static inline int word_would_fit(int word, int spare)
 {

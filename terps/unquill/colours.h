@@ -7,6 +7,36 @@
 
 #include "unquill.h"
 
+/* An attribute as the Spectrum lays one out: ink in bits 0-2, paper 3-5 and
+ * bright 6. Bit 7 is inverse, where the Spectrum's own (picwin.c) is flash.
+ * The CPC has pens in the ink's and the paper's bits; the C64 has the ink in
+ * bits 0-3 and reverse in bit 7, the paper being the screen's (c64_paper),
+ * where its print routine keeps reverse in $C7 and the ink in $0286. */
+#define ATTR_INK 0x07
+#define ATTR_PAPER 0x38
+#define ATTR_BRIGHT 0x40
+#define ATTR_INVERSE 0x80
+#define ATTR_WHITE_PAPER 0x38	/* black on white, as the ROM starts */
+#define ATTR_C64_INK 0x0F
+
+static inline uchar attr_ink(uchar attr)
+{
+    return attr & ATTR_INK;
+}
+
+static inline uchar attr_paper(uchar attr)
+{
+    return (attr & ATTR_PAPER) >> 3;
+}
+
+static inline uchar attr_make(int ink, int paper, int bright, int inverse)
+{
+    return (uchar)(ink | paper << 3 | bright << 6 | inverse << 7);
+}
+
+uchar plain_attr(void);		/* the colours of text with no codes */
+uchar c64_paper(void);		/* the C64 screen's paper */
+
 /* The Spectrum's colours as the runner starts (ZX_ATTR_P's layout, with
  * inverse in bit 7), from the database at `db` (colours.c). */
 uchar zx_start_attr(ushort db);

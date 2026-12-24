@@ -661,6 +661,25 @@ static void sort_entries(const struct cpm_volume *vol, int *order)
     }
 }
 
+/* The 128K builds on a +3 disk, in the order of their names: how many of
+ * them `other` takes. */
+static int plus3_find(const struct cpm_volume *vol, uchar *img,
+		      cpc_other_fn other, void *ctx)
+{
+    int order[CPM_DIR_ENTRIES];
+    int k, count = 0;
+
+    for (k = 0; k < CPM_DIR_ENTRIES; k++)
+	order[k] = k;
+    sort_entries(vol, order);
+    for (k = 0; k < CPM_DIR_ENTRIES; k++)
+	if (cpm_first_entry(vol, order[k])
+	    && zx_z128_image(vol, order[k], img)
+	    && other(ctx, img, NULL, 0, 0))
+	    count++;
+    return count;
+}
+
 /* A disk's files, in the order of their first directory entries: each is
  * read whole, from its extents in order, and tried, and each game found is a
  * part (the +3 disk of Bugsy holds two). Zenobi's 128K builds on a +3 disk
@@ -680,8 +699,7 @@ int cpc_dsk_find(const uchar *raw, size_t len, cpc_found_fn found,
     struct cpm_volume vol;
     uchar *img = NULL, *data = NULL, *flat = NULL;
     size_t vlen;
-    int first, dirtrack, i, k, count = 0;
-    int order[CPM_DIR_ENTRIES];
+    int first, dirtrack, i, count = 0;
 
     if (!dsk_open(&disk, raw, len))
 	return -1;
@@ -695,19 +713,8 @@ int cpc_dsk_find(const uchar *raw, size_t len, cpc_found_fn found,
     vol.data = flat;
     vol.len = vlen;
 
-    if (first == 0x01 && other)	/* a +3 disk: 128K builds, by name */
-    {
-	for (k = 0; k < CPM_DIR_ENTRIES; k++)
-	    order[k] = k;
-	sort_entries(&vol, order);
-	for (k = 0; k < CPM_DIR_ENTRIES; k++)
-	    if (cpm_first_entry(&vol, order[k])
-		&& zx_z128_image(&vol, order[k], img))
-	    {
-		if (other(ctx, img, NULL, 0, 0))
-		    count++;
-	    }
-    }
+    if (first == 0x01 && other)
+	count = plus3_find(&vol, img, other, ctx);
     for (i = 0; i < CPM_DIR_ENTRIES; i++)
     {
 	size_t n, size;

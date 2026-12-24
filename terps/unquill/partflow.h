@@ -20,7 +20,6 @@ struct parts_now
 extern struct parts_now parts_now;
 
 /* Handing the position from one part of a game to the next. */
-extern int in_process_table;	/* set by playgame() while it runs */
 void handoff_reset(void);	/* a new game */
 int handoff_over(void);		/* the response table kept the position */
 int handoff_save_wanted(void);	/* a SAVE is the game's own, for the next part */

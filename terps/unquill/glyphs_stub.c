@@ -1,12 +1,11 @@
 /* glyphs_stub.c: the glyph pictures where there are none, without
- * SPATTERLIGHT (glyphs.c): nothing is drawn, and the text has its
+ * SPATTERLIGHT (glyphs.c, cellpics.c): nothing is drawn, and the text has its
  * characters instead.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
 #include "glyphs.h"
-#include "screen.h"
 
 #ifndef SPATTERLIGHT
 

@@ -24,7 +24,8 @@ struct zxarc_host
      * then only its low byte): the ROM stops with an error there. */
     void (*line)(unsigned char x, int minus_x, unsigned char y, int minus_y,
 	int overflow);
-    /* For circles only: plot a point, and move the pen without drawing */
+    /* For circles only, and NULL in an engine that never calls
+     * zxarc_circle(): plot a point, and move the pen without drawing */
     void (*plot)(unsigned char x, unsigned char y);
     void (*move)(unsigned char x, unsigned char y);
 };

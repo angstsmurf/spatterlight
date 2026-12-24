@@ -9,6 +9,7 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "capture.h"
 #include "chars.h"
 #include "charset.h"
 #include "colours.h"
@@ -89,7 +90,7 @@ void op_text_from_column_0(void)
  * edge with spaces where it wants the next to start on a line of its own.
  * Blizzard Pass on the C64 lays out its introduction this way, and puts each
  * location's exits on a line of their own. While a description is captured,
- * such a row is noted, and the space it folds into in cap.text.buf becomes a line
+ * such a row is noted, and the space it folds into in the running text becomes a line
  * end once the next row's first word is known: when the row ends a sentence,
  * or when that word and a space would have fitted in the padding with a
  * column to spare. Padding that only keeps a word whole leaves no room for
@@ -112,7 +113,8 @@ static struct {
     int row_spaces;	/* the current row's trailing spaces */
     int row_text;	/* whether it has anything else */
     char row_last;	/* its last character but a space */
-    long at;		/* the space in cap.text.buf the noted row folded into */
+    long at;		/* the space in the running text the noted row folded into,
+			 * or -1 */
     int spaces;		/* that row's padding */
     int blank;		/* a row of spaces after it */
     char last;		/* that row's last character but a space */
@@ -126,13 +128,25 @@ void pad_reset(void)
     pad.at = -1;
 }
 
+/* The running text ends with the space a row folded into: note the row, with
+ * `spaces` of padding, `last` before them, and whether a blank row came
+ * after it. No letter of the next word has come. */
+static void pad_note(int spaces, char last, int blank)
+{
+    pad.at = (long)text_len() - 1;
+    pad.spaces = spaces;
+    pad.last = last;
+    pad.blank = blank;
+    pad.word = 0;
+}
+
 /* The word after a noted row is known: end the line there, or not. */
 static void pad_resolve(void)
 {
     size_t at = (size_t)pad.at;
 
     pad.at = -1;
-    if (at >= cap.text.len || cap.text.buf[at] != ' ')
+    if (text_at(at) != ' ')
 	return;
     if (!ends_sentence(pad.last))
     {
@@ -143,12 +157,12 @@ static void pad_resolve(void)
 	    && pad.spaces < SCREEN_COLS / 2)
 	    return;	/* the sentence goes on */
     }
-    cap.text.buf[at] = '\n';
+    text_set(at, '\n');
     if (pad.blank)
-	text_insert((size_t)at, '\n');	/* a blank line */
+	text_insert(at, '\n');	/* a blank line */
 }
 
-/* A character reached cap.text.buf's row at column `col`; `wrapped` if it filled
+/* A character reached the running text's row at column `col`; `wrapped` if it filled
  * the row. */
 static void pad_track(char ch, int col, int wrapped)
 {
@@ -185,21 +199,11 @@ static void pad_track(char ch, int col, int wrapped)
     {
 	if (pad.at >= 0)
 	    pad.blank = 1;
-	else if (cap.text.len && cap.text.buf[cap.text.len - 1] == ' ')
-	{
-	    pad.at = (long)cap.text.len - 1;
-	    pad.blank = 1;
-	    pad.word = 0;
-	}
+	else if (text_last() == ' ')	/* after a row not noted itself */
+	    pad_note(pad.spaces, pad.last, 1);
     }
-    else if (pad.row_spaces >= 3 && cap.text.len && cap.text.buf[cap.text.len - 1] == ' ')
-    {
-	pad.at = (long)cap.text.len - 1;
-	pad.spaces = pad.row_spaces;
-	pad.last = pad.row_last;
-	pad.blank = 0;
-	pad.word = 0;
-    }
+    else if (pad.row_spaces >= 3 && text_last() == ' ')
+	pad_note(pad.row_spaces, pad.row_last, 0);
     pad.row_spaces = pad.row_text = 0;
 }
 
@@ -284,41 +288,30 @@ static void edge_flush_hyphen(void)
 	    put_ch(' ');
 	    if (cap.on && edge.pad >= 3)
 	    {
-		pad.at = (long)cap.text.len - 1;
-		pad.spaces = edge.pad;
-		pad.last = '-';
-		pad.blank = edge.spaces >= SCREEN_COLS;	/* a blank row */
-		pad.word = edge.held_len;
+		pad_note(edge.pad, '-', edge.spaces >= SCREEN_COLS);
+		pad.word = edge.held_len;	/* these come next */
 		pad.first = edge.held[0];
 	    }
 	}
     }
-    else if (!edge.held_len && edge.swallowed && edge.next == '-')
-    {
-	put_ch(EM_DASH);	/* "out-" "---UM." */
-	put_ch(' ');
-	put_ch('-');
-    }
-    else if (!edge.held_len && edge.swallowed)
-	put_ch('-');		/* Bimbles's "ZX-" "-80" */
-    else if (!edge.held_len && (!edge.next || edge.next == '\n'))
+    else if (!edge.held_len && !edge.swallowed
+	     && (!edge.next || edge.next == '\n'))
     {
 	put_ch('-');		/* the line's end: Moron's "-U-D-" */
 	put_ch(' ');
     }
-    else if (!edge.held_len)
-	put_ch(EM_DASH);	/* a dash: "watch-" "11.45pm" */
-    else if (edge.swallowed && edge.double_dash)
-    {
-	put_ch('-');		/* "OPTIONS--SEARCH-" "-WAIT" */
-	put_ch('-');
-    }
     else
-	for (const char *j = hyphen_join(edge.word_end, edge.word_end_len,
-					 edge.held, edge.held_len,
-					 edge.compound | (edge.next == '-') << 1);
+    {
+	unsigned facts = (edge.compound ? HYPHEN_BEFORE : 0)
+	    | (edge.next == '-' ? HYPHEN_AFTER : 0)
+	    | (edge.swallowed ? HYPHEN_TWICE : 0)
+	    | (edge.double_dash ? HYPHEN_DOUBLE : 0);
+
+	for (const char *j = hyphen_at_row_end(edge.word_end, edge.word_end_len,
+					       edge.held, edge.held_len, facts);
 	     *j; j++)
 	    put_ch(*j);
+    }
     edge.swallowed = 0;
     edge.spaces = 0;
     edge.pad = 0;
@@ -438,11 +431,10 @@ static int op_back_over(char ch)
 	    op.space_held = 0;
 	    taken = 1;
 	}
-	else if (cap.on && !edge.holding && cap.text.len
-		 && cap.text.buf[cap.text.len - 1] == ' '
-		 && pad.at != (long)cap.text.len - 1)
+	else if (cap.on && !edge.holding && text_last() == ' '
+		 && pad.at != (long)text_len() - 1)
 	{
-	    cap.text.len--;
+	    text_unput();
 	    taken = 1;
 	}
     }
@@ -517,7 +509,7 @@ void opch32(char ch)
     if (probe_ch(ch))
 	return;
     if (cap.on)
-	sb_putc(&cap.raw, ch);
+	raw_putc(ch);
     part_text(ch);
     raw_log(ch);
 
@@ -613,8 +605,8 @@ void opgfx(uchar ch)
     {
 	text_putc(CAP_GLYPH);
 	text_putc((char)ch);
-	sb_putc(&cap.raw, CAP_GLYPH);
-	sb_putc(&cap.raw, (char)ch);
+	raw_putc(CAP_GLYPH);
+	raw_putc((char)ch);
 	cap.glyphs = 1;
     }
     else if (cap.on || !draw_glyph(ch))

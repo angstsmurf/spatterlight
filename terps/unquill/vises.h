@@ -1,16 +1,11 @@
-/* vises.h - the picture engine of De Vises Sten (vises.c) */
+/* vises.h: De Vises Sten's picture engine (vises.c). Its pictures are
+ * drawn through picture.h.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
 
-#ifndef VISES_H
-#define VISES_H
+#ifndef UNQUILL_VISES_H
+#define UNQUILL_VISES_H
 
-#include "unquill.h"
+void vises_reset(void);		/* forget the engine's state */
 
-#define VISES_PIC_H 96	/* the pictures fill the top 12 character rows */
-
-int vises_detect(void);			/* the game has the engine */
-/* Draw picture `pic` into `scr`, a ZX_SCREEN_SIZE Spectrum screen, on
- * paper 0 (*paper); 0 if there is none. */
-int vises_render(uchar pic, uchar *scr, int *paper);
-void vises_reset(void);			/* forget the engine's state */
-
-#endif
+#endif /* UNQUILL_VISES_H */

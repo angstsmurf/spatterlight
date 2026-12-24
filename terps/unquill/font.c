@@ -107,7 +107,10 @@ void font_init(void)
      * Something has a delay where the PAUSE 8 half was. */
     for (a = 0x5C00; !found && a < 0xFFE0; a++)
 	if (pause7_code_at(a))
-	    found = a, half = 1;
+	{
+	    found = a;
+	    half = 1;
+	}
     if (!found)
 	return;
     a = found;
@@ -390,19 +393,17 @@ static uchar glyph_accented(const uchar glyph[8])
 uchar glyph_letter(uchar ch)
 {
     uchar glyph[8];
-    int r;
 
     if (arch != ARCH_SPECTRUM)
 	return 0;
-    if (ch >= FONT_GLYPH + FONT_LETTERS && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
-	return 0;	/* a lowercase letter, drawn as a piece of a picture */
-    if (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
-	font_rows((uchar)font_symbols[ch - FONT_GLYPH], glyph);
-    else if (ch >= 144 && ch < 165 && udgbase >= 0x4000)
-	for (r = 0; r < 8; r++)
-	    glyph[r] = zmem(udgbase + (ch - 144) * 8 + r);
-    else
+    if (ch >= FONT_GLYPH)
+    {
+	if (ch >= FONT_GLYPH + FONT_LETTERS)
+	    return 0;	/* a lowercase letter, drawn as a piece of a picture */
+    }
+    else if (ch < UDG_GLYPH || udgbase < 0x4000)
 	return 0;
+    glyph_rows(ch, glyph);
     return glyph_accented(glyph);
 }
 

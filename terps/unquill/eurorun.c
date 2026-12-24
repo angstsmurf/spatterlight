@@ -26,11 +26,14 @@
 #include <string.h>
 
 #include "unquill.h"
-#include "decompressz80.h"
 #include "eurorun.h"
+#include "picture.h"
 #include "text.h"
 #include "zx_rom_font.h"
 #include "zxarc.h"
+#include "zxplot.h"
+
+#define EURORUN_PIC_H 128	/* the pictures fill the top 16 rows */
 
 #define E_LOOP	   0xFC46	/* the interpreter's command loop */
 #define E_HANDLERS 0xFBDD	/* its table of the commands' handlers */
@@ -53,59 +56,23 @@ static uchar coord_x, coord_y;	/* COORDS */
 /* The colours: ATTR_T, MASK_T and P_FLAG. The interpreter makes each
  * change of colour permanent, and every drawing command ends by copying
  * the permanent colours to the temporary ones, so one set stands for
- * both. In P_FLAG bit 0 is OVER, bit 2 INVERSE, bit 4 INK 9 and bit 6
- * PAPER 9. */
-static uchar attr_t, mask_t, p_flag;
+ * both. */
+static struct zx_colours colours;
 static jmp_buf failed;		/* the ROM would have reported an error */
 
-static int display_offset(int row, int x)
-{
-    return (row & 0xC0) << 5 | (row & 7) << 8 | (row & 0x38) << 2 | x >> 3;
-}
-
-/* 0x0BDB, PO-ATTR: colour the cell of a pixel. */
-static void po_attr(int row, int x)
-{
-    uchar *a = screen + ZX_BITMAP_SIZE + (row >> 3) * 32 + (x >> 3);
-    uchar v = (uchar)((*a & mask_t) | (attr_t & ~mask_t));
-
-    if (p_flag & 0x40)		/* PAPER 9: black or white, against the ink */
-    {
-	v &= 0xC7;
-	if (!(v & 0x04))
-	    v ^= 0x38;
-    }
-    if (p_flag & 0x10)		/* INK 9 */
-    {
-	v &= 0xF8;
-	if (!(v & 0x20))
-	    v ^= 0x07;
-    }
-    *a = v;
-}
-
-/* 0x22AA, PIXEL-ADD: whether the pixel at (x, y) is set. */
+/* Whether the pixel at (x, y) is set. */
 static int pixel(uchar x, uchar y)
 {
-    if (y > 175)
+    if (y > ZX_PLOT_TOP)
 	longjmp(failed, 1);
-    return screen[display_offset(175 - y, x)] & (0x80 >> (x & 7));
+    return zx_pixel(screen, x, y);
 }
 
-/* 0x22EC, in PLOT-SUB: plot the pixel at (x, y), with INVERSE if
- * `inverse`. */
 static void plot_pixel(uchar x, uchar y, int inverse)
 {
-    uchar *p, bit = (uchar)(0x80 >> (x & 7));
-
-    if (y > 175)
+    if (y > ZX_PLOT_TOP)
 	longjmp(failed, 1);
-    p = screen + display_offset(175 - y, x);
-    if (!(p_flag & 0x01))
-	*p &= (uchar)~bit;
-    if (!(inverse || (p_flag & 0x04)))
-	*p ^= bit;
-    po_attr(175 - y, x);
+    zx_plot(screen, x, y, inverse ? PF_INVERSE : 0, &colours);
 }
 
 /* 0x22E5, PLOT-SUB. */
@@ -290,7 +257,7 @@ static void glyph(uchar c, uchar rows[8])
  * text ends with 0xFF; the address after it. */
 static ushort big_text(ushort text, uchar x, uchar row, uchar xs, uchar ys)
 {
-    uchar c, rows[8], colour = (uchar)(attr_t & ~mask_t);
+    uchar c, rows[8], colour = (uchar)(colours.attr_t & ~colours.mask_t);
 
     while ((c = zmem(text++)) != 0xFF)
     {
@@ -316,9 +283,9 @@ static ushort big_text(ushort text, uchar x, uchar row, uchar xs, uchar ys)
 			{
 			    uchar *a = screen + ZX_BITMAP_SIZE
 				+ (py >> 3) * 32 + (px >> 3);
-			    uchar *p = screen + display_offset(py, px);
+			    uchar *p = screen + ZXBitmapOffset(py, px >> 3);
 
-			    *a = (uchar)((*a & mask_t) | colour);
+			    *a = (uchar)((*a & colours.mask_t) | colour);
 			    if (rows[i] & bit)
 				*p |= (uchar)(0x80 >> (px & 7));
 			    else
@@ -341,17 +308,19 @@ static ushort big_text(ushort text, uchar x, uchar row, uchar xs, uchar ys)
 static void set_colour(uchar colour, uchar bits)
 {
     uchar value = (uchar)(bits == 0x07 ? colour : colour << 3);
-    uchar nine = bits == 0x07 ? 0x10 : 0x40;
+    uchar nine = bits == 0x07 ? PF_INK_9 : PF_PAPER_9;
 
     if (colour > 9)
 	longjmp(failed, 1);
     if (colour == 8)
-	value = attr_t;
+	value = colours.attr_t;
     else if (colour == 9)
-	value = (~(attr_t | bits) & 0x24) ? bits : 0;
-    attr_t = (uchar)((attr_t & ~bits) | (value & bits));
-    mask_t = (uchar)(colour > 7 ? mask_t | bits : mask_t & ~bits);
-    p_flag = (uchar)(colour > 8 ? p_flag | nine : p_flag & ~nine);
+	value = (~(colours.attr_t | bits) & 0x24) ? bits : 0;
+    colours.attr_t = (uchar)((colours.attr_t & ~bits) | (value & bits));
+    colours.mask_t = (uchar)(colour > 7 ? colours.mask_t | bits
+			     : colours.mask_t & ~bits);
+    colours.p_flag = (uchar)(colour > 8 ? colours.p_flag | nine
+			     : colours.p_flag & ~nine);
 }
 
 /* 0xFB56: the ink in the high four bits, the paper in the low. */
@@ -359,6 +328,31 @@ static void set_colours(uchar inks)
 {
     set_colour(inks >> 4, 0x07);
     set_colour(inks & 0x0F, 0x38);
+}
+
+/* Command 7: the paper of a run of cells. The cell is x's high five bits
+ * down and y's across, the paper x's low three, and the count y's low three
+ * and z, 0 being all there are. */
+static void paper_run(uchar x, uchar y, uchar z)
+{
+    unsigned from = (unsigned)(x >> 3) * 32 + (y >> 3);
+    unsigned count = (unsigned)(y & 7) << 8 | z;
+
+    if (count == 0)
+	count = 0x10000;
+    for (; count && from < ATTR_SIZE; count--, from++)
+	screen[ZX_BITMAP_SIZE + from] = (uchar)
+	    ((screen[ZX_BITMAP_SIZE + from] & 0xC7) | (x & 7) << 3);
+}
+
+/* Command 10: the border, which isn't shown, and the rows under the picture
+ * in its colour, with black or white text. */
+static void border(uchar colour)
+{
+    if (colour > 7)
+	longjmp(failed, 1);
+    memset(screen + ZX_BITMAP_SIZE + 16 * 32,
+	colour << 3 | (colour <= 3 ? 7 : 0), 8 * 32);
 }
 
 /* 0xFC46: run the commands at `at`. */
@@ -400,17 +394,8 @@ static void run_commands(ushort at)
 	    arc_to(x, y, z);
 	    break;
 	case 0x07:			/* the paper of a run of cells */
-	{
-	    unsigned from = (unsigned)(x >> 3) * 32 + (y >> 3);
-	    unsigned count = (unsigned)(y & 7) << 8 | z;
-
-	    if (count == 0)
-		count = 0x10000;
-	    for (; count && from < ATTR_SIZE; count--, from++)
-		screen[ZX_BITMAP_SIZE + from] = (uchar)
-		    ((screen[ZX_BITMAP_SIZE + from] & 0xC7) | (x & 7) << 3);
+	    paper_run(x, y, z);
 	    break;
-	}
 	case 0x09:			/* a circle, the pen left where it is */
 	    if (!zxarc_circle(&pen, zxnum_int(x), zxnum_int(y), zxnum_int(z)))
 		longjmp(failed, 1);
@@ -418,10 +403,7 @@ static void run_commands(ushort at)
 	    coord_y = save_y;
 	    break;
 	case 0x0A:			/* the border, and the text's rows */
-	    if (x > 7)
-		longjmp(failed, 1);
-	    memset(screen + ZX_BITMAP_SIZE + 16 * 32,
-		x << 3 | (x <= 3 ? 7 : 0), 8 * 32);
+	    border(x);
 	    break;
 	case 0x0B:			/* a line, the pen left where it is */
 	    line_to(x, y);
@@ -452,12 +434,14 @@ int eurorun_detect(void)
 	&& !memcmp(zxmemory + E_LOOP, loop, sizeof loop);
 }
 
-int eurorun_off(void)
+static int eurorun_off(void)
 {
     return flags[PICTURES_ON] == 0;
 }
 
-int eurorun_render(uchar loc, uchar *scr, int *paper)
+/* The picture on paper 7, or as much of it as was drawn before the ROM
+ * would have stopped with an error. */
+static int eurorun_render(uchar loc, uchar *scr, int *paper)
 {
     ushort pic;
 
@@ -472,8 +456,8 @@ int eurorun_render(uchar loc, uchar *scr, int *paper)
     memset(scr, 0, ZX_BITMAP_SIZE);
     memset(scr + ZX_BITMAP_SIZE, 0x38, ATTR_SIZE);
     coord_x = coord_y = 0;
-    attr_t = 0x38;
-    mask_t = p_flag = 0;
+    colours.attr_t = 0x38;
+    colours.mask_t = colours.p_flag = 0;
     *paper = 7;
     if (!setjmp(failed))
     {
@@ -483,6 +467,10 @@ int eurorun_render(uchar loc, uchar *scr, int *paper)
     }
     return 1;
 }
+
+const struct picture_engine eurorun_engine = {
+    eurorun_detect, eurorun_render, EURORUN_PIC_H, 0, eurorun_off
+};
 
 /* A text of the runner's own, stored complemented and ended by 0x1F. Its
  * carriage return and backspace are left to eurorun_exits(). */

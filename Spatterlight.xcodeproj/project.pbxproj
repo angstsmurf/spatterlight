@@ -695,6 +695,10 @@
 		AA11UQ000000000000000267 /* charset.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000264 /* charset.c */; };
 		AA11UQ000000000000000270 /* gamefixes.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000269 /* gamefixes.c */; };
 		AA11UQ000000000000000275 /* picwin.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000271 /* picwin.c */; };
+		AA11UQ000000000000000281 /* picfile.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000280 /* picfile.c */; };
+		AA11UQ000000000000000284 /* cellpics.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000283 /* cellpics.c */; };
+		AA11UQ000000000000000286 /* rows.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000285 /* rows.c */; };
+		AA11UQ000000000000000289 /* capture.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000288 /* capture.c */; };
 		AA11UQ000000000000000276 /* strumpf.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000272 /* strumpf.c */; };
 		AA11UQ000000000000000278 /* z80snap.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797B12EF0241E008A6A0D /* z80snap.c */; };
 		AA11UQ00000000000000027B /* eurorun.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000279 /* eurorun.c */; };
@@ -3431,13 +3435,19 @@
 		AA11UQ000000000000000269 /* gamefixes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = gamefixes.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000271 /* picwin.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = picwin.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000272 /* strumpf.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = strumpf.c; sourceTree = "<group>"; };
-		AA11UQ000000000000000273 /* strumpf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = strumpf.h; sourceTree = "<group>"; };
-		AA11UQ000000000000000274 /* illustrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = illustrator.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000277 /* quillhdr.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = quillhdr.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000279 /* eurorun.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = eurorun.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000027A /* eurorun.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = eurorun.h; sourceTree = "<group>"; };
 		AA11UQ00000000000000027C /* zxarc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zxarc.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000027D /* zxarc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zxarc.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000280 /* picfile.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = picfile.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000282 /* picfile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = picfile.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000283 /* cellpics.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cellpics.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000285 /* rows.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rows.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000287 /* rows.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rows.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000288 /* capture.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = capture.c; sourceTree = "<group>"; };
+		AA11UQ00000000000000028A /* capture.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = capture.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000028B /* zxplot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zxplot.h; sourceTree = "<group>"; };
 		AA11US7A09F29EE60083E64E /* illustrator.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = illustrator.c; sourceTree = "<group>"; };
 		AA889483D559290F70E80C64 /* scutils.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scutils.cpp; sourceTree = "<group>"; };
 		AACD49A13B6CCDC934F28451 /* a5restr.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = a5restr.cpp; sourceTree = "<group>"; };
@@ -6336,6 +6346,7 @@
 				AA11UQ000000000000000245 /* glyphs.h */,
 				AA11UQ000000000000000103 /* glyphs.c */,
 				AA11UQ000000000000000253 /* glyph_shapes.c */,
+				AA11UQ000000000000000283 /* cellpics.c */,
 				AA11UQ000000000000000254 /* glyphs_stub.c */,
 				AA11UQ000000000000000260 /* earlytext.h */,
 				AA11UQ000000000000000259 /* earlytext.c */,
@@ -6347,12 +6358,16 @@
 				AA11UQ000000000000000252 /* colours.c */,
 				AA11UQ000000000000000248 /* output.h */,
 				AA11UQ000000000000000104 /* output.c */,
+				AA11UQ00000000000000028A /* capture.h */,
+				AA11UQ000000000000000288 /* capture.c */,
 				AA11UQ00000000000000024B /* probe.h */,
 				AA11UQ00000000000000022C /* probe.c */,
 				AA11UQ000000000000000251 /* words.h */,
 				AA11UQ00000000000000022D /* words.c */,
 				AA11UQ000000000000000247 /* layout.h */,
 				AA11UQ000000000000000230 /* layout.c */,
+				AA11UQ000000000000000287 /* rows.h */,
+				AA11UQ000000000000000285 /* rows.c */,
 				AA11UQ00000000000000024E /* settings.h */,
 				AA11UQ000000000000000232 /* settings.c */,
 				AA11UQ000000000000000246 /* input.h */,
@@ -6361,16 +6376,17 @@
 				AA11UQ00000000000000024A /* picture.h */,
 				AA11UQ000000000000000277 /* quillhdr.h */,
 				AA11UQ000000000000000110 /* globals.c */,
-				AA11UQ000000000000000274 /* illustrator.h */,
 				AA11US7A09F29EE60083E64E /* illustrator.c */,
 				AA11UQ000000000000000112 /* vises.h */,
 				AA11UQ000000000000000111 /* vises.c */,
 				AA11UQ000000000000000271 /* picwin.c */,
+				AA11UQ000000000000000282 /* picfile.h */,
+				AA11UQ000000000000000280 /* picfile.c */,
 				AA11UQ00000000000000027A /* eurorun.h */,
 				AA11UQ000000000000000279 /* eurorun.c */,
 				AA11UQ00000000000000027D /* zxarc.h */,
 				AA11UQ00000000000000027C /* zxarc.c */,
-				AA11UQ000000000000000273 /* strumpf.h */,
+				AA11UQ00000000000000028B /* zxplot.h */,
 				AA11UQ000000000000000272 /* strumpf.c */,
 				AA11UQ000000000000000268 /* gamefix.h */,
 				AA11UQ000000000000000113 /* gamefix.c */,
@@ -9302,6 +9318,10 @@
 				AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */,
 				AA11UQ000000000000000211 /* vises.c in Sources */,
 				AA11UQ000000000000000275 /* picwin.c in Sources */,
+				AA11UQ000000000000000281 /* picfile.c in Sources */,
+				AA11UQ000000000000000284 /* cellpics.c in Sources */,
+				AA11UQ000000000000000286 /* rows.c in Sources */,
+				AA11UQ000000000000000289 /* capture.c in Sources */,
 				AA11UQ000000000000000276 /* strumpf.c in Sources */,
 				AA11UQ00000000000000027B /* eurorun.c in Sources */,
 				AA11UQ00000000000000027E /* zxarc.c in Sources */,

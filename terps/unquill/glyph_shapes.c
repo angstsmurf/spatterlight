@@ -12,7 +12,6 @@
 #include "cpc_font.h"
 #include "font.h"
 #include "glyphs.h"
-#include "screen.h"
 
 /* The eight rows of a graphics character's glyph: a block graphic, a UDG,
  * or a symbol the game's font draws as a graphic. */
@@ -30,7 +29,7 @@ void glyph_rows(uchar ch, uchar rows[8])
 	memcpy(rows, c64_font + (ch - C64_GLYPH + 0x40) * 8, 8);
 	return;
     }
-    if (ch < 144)
+    if (ch < UDG_GLYPH)
     {
 	/* Block graphics: bit 0 top right, 1 top left, 2 bottom right,
 	 * 3 bottom left. */
@@ -47,7 +46,55 @@ void glyph_rows(uchar ch, uchar rows[8])
 	return;
     }
     for (r = 0; r < 8; r++)
-	rows[r] = zmem(udgbase + (ch - 144) * 8 + r);
+	rows[r] = zmem(udgbase + (ch - UDG_GLYPH) * 8 + r);
+}
+
+/* The eight rows of a letter, as PRINT draws it: from the character set
+ * CHARS points 256 bytes before, the game's own if that is in RAM, else the
+ * ROM's. The pound and copyright signs are back in their Spectrum codes,
+ * and an accented letter in the symbol or UDG it was printed with (99Y's
+ * Å is its 1). */
+void char_rows(unsigned short cell, uchar rows[8])
+{
+    int ch = cell == 0xA3 ? 96 : cell == 0xA9 ? 127 : cell;
+
+    if (arch == ARCH_C64)
+    {
+	/* the C64's screen code: lower case letters 1-26, capitals as they
+	 * are, and the pound sign 0x1C */
+	ch = cell == 0xA3 ? 0x1C : cell >= 'a' && cell <= 'z' ? cell - 'a' + 1
+	   : cell == '@' ? 0 : cell >= 0x5B && cell <= 0x5F ? cell - 0x40
+	   : cell < 0x20 || cell > 0x5A ? 0x20 : cell;
+	memcpy(rows, c64_font + ch * 8, 8);
+	return;
+    }
+    memset(rows, 0, 8);
+    if (arch == ARCH_SPECTRUM && cell >= 0xC0 && cell < 256)
+    {
+	/* an accented letter: the symbol or UDG that drew it */
+	for (ch = 33; ch < 127; ch++)
+	    if (font_letter((uchar)ch) == cell)
+	    {
+		font_rows((uchar)ch, rows);
+		return;
+	    }
+	for (ch = UDG_GLYPH; ch < DICT_CODE; ch++)
+	    if (glyph_letter((uchar)ch) == cell)
+	    {
+		glyph_rows((uchar)ch, rows);
+		return;
+	    }
+	return;
+    }
+    if (ch < 32 || ch > 127)
+	return;
+    if (arch == ARCH_CPC)
+    {
+	/* the firmware's letters: the runner draws text in them */
+	memcpy(rows, cpc_font + (cell - 0x20) * 8, 8);
+	return;
+    }
+    font_rows((uchar)ch, rows);
 }
 
 /* --- Graphics characters as Unicode characters ------------------------ *

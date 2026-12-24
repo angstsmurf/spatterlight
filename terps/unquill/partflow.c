@@ -25,12 +25,8 @@
 
 /* --- Handing the position on ------------------------------------------- *
  * savefile.c's SAVE and LOAD ask here whether the game means to hand its
- * position to another part, and parts.c keeps the bytes between them. */
-
-/* Set while the process table runs: a SAVE or LOAD there is the game's own,
- * and the only ones that hand the position from one part of a game to the
- * next (see parts.c). */
-int in_process_table;
+ * position to another part, and parts.c keeps the bytes between them. A SAVE
+ * or LOAD that the process table runs is the game's own. */
 
 /* input_count when the process table last kept the position for the next
  * part (see handoff_kept). */
@@ -66,7 +62,7 @@ int handoff_over(void)
  * part 3, going west from the forest road, saves for part 1). */
 int handoff_save_wanted(void)
 {
-    return in_process_table || VERB < 20;
+    return running_process_table() || VERB < 20;
 }
 
 /* The position was kept for the next part: what savegame() returns, 1 if
@@ -83,7 +79,7 @@ int handoff_kept(void)
     kept_at = input_count;
     screen_flush();
     glk_put_string("[The position is kept for the next part.]\n");
-    if (!in_process_table)
+    if (!running_process_table())
 	end_at_prompt = 1;
     return 0;
 }
@@ -95,8 +91,8 @@ int handoff_kept(void)
  * on the CPC a title key press can reach the parser as a turn first. */
 int handoff_load_wanted(void)
 {
-    return (in_process_table && TURNLO == 0 && TURNHI == 0)
-	   || (!in_process_table && !player_loaded++);
+    return (running_process_table() && TURNLO == 0 && TURNHI == 0)
+	   || (!running_process_table() && !player_loaded++);
 }
 
 struct parts_now parts_now = { .part = 1, .count = 1, .medium = "tape" };
